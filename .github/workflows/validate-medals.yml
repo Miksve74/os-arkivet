@@ -21,13 +21,17 @@ jobs:
         run: python -m unittest discover -s data-validation -p 'test_*.py'
       - name: Audit historical database
         run: python data-validation/validate_medals.py
+      - name: Compare external medal sources
+        run: python data-validation/compare_sources.py
       - name: Publish audit summary
         run: |
           echo '## Olympic data audit' >> "$GITHUB_STEP_SUMMARY"
           echo '```json' >> "$GITHUB_STEP_SUMMARY"
           cat audit-output/summary.json >> "$GITHUB_STEP_SUMMARY"
+          cat audit-output/comparison_summary.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: olympic-medal-audit
           path: |
@@ -39,4 +43,5 @@ jobs:
             audit-output/reference_matches.csv
             audit-output/unresolved_reference.csv
             audit-output/verified_corrections.csv
+            audit-output/comparison_*.csv
           retention-days: 30
