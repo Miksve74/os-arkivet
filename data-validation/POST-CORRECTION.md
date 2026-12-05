@@ -1,0 +1,3 @@
+# Validator v1.4 / app v0.4.15
+
+Exact baseline preserved; additional aliases require a complete normalized token subset (no initials), unique edition/country/sport/event identity and consistent reference identity mapping. Both medal sources must agree. Post-correction audit uses actual JavaScript patch engine output and same pinned upstream snapshot. Top 100 ranked by total medals then gold in corrected data; this is not an authoritative world ranking. Every reference comparison and missing coverage is reported. Source reuse terms remain under review. No automatic changes to conflicts, missing participation rows or ambiguous identities.

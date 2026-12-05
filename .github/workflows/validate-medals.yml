@@ -27,6 +27,12 @@ jobs:
         run: python data-validation/ledger_2026.py
       - name: Compare event-level medal rosters
         run: python data-validation/event_ledger_2026.py
+      - name: Build and verify corrected app data
+        run: |
+          python data-validation/build_corrections.py audit-output/athlete_events_through_2026.csv public/medal-corrections.json
+          node data-validation/test_app_medals.cjs audit-output/athlete_events_through_2026.csv audit-output/corrected-athletes.json
+          python data-validation/post_correction_audit.py
+          rm audit-output/corrected-athletes.json
       - name: Publish audit summary
         run: |
           echo '## Olympic data audit' >> "$GITHUB_STEP_SUMMARY"
@@ -35,6 +41,7 @@ jobs:
           cat audit-output/comparison_summary.json >> "$GITHUB_STEP_SUMMARY"
           cat audit-output/ledger_2026_summary.json >> "$GITHUB_STEP_SUMMARY"
           cat audit-output/events_2026_summary.json >> "$GITHUB_STEP_SUMMARY"
+          cat audit-output/post_correction_summary.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -42,6 +49,9 @@ jobs:
           name: olympic-medal-audit
           path: |
             audit-output/*.json
+            !audit-output/corrected-athletes.json
+            audit-output/top100*.csv
+            audit-output/corrected_*.csv
             audit-output/national_gaps.csv
             audit-output/duplicate_awards.csv
             audit-output/possible_missing_medals.csv

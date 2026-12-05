@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only Olympic medal audit. No inferred awards are published."""
 import argparse, csv, json, collections, pathlib, urllib.request, unicodedata, re, hashlib
-BASE="https://raw.githubusercontent.com/moderndive/olympicAthletes/main/data-raw/"
+BASE="https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/"
 MEDALS=("Gold","Silver","Bronze")
 def norm(s):
     return " ".join(re.sub(r"[^\w]+"," ",unicodedata.normalize("NFKD",s.casefold()).encode("ascii","ignore").decode()).split())

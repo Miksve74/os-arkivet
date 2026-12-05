@@ -23,3 +23,4 @@ for(const [year,g,s,b] of [['2018',3,0,0],['2022',2,1,1],['2026',6,0,0]]){
 assert.equal(api.applyVerifiedMedals(data).added,0);
 assert.equal(api.applyVerifiedMedals(data).updated,0);
 console.log('Full database regression: PASS',JSON.stringify(totals));
+if(process.argv[3])fs.writeFileSync(process.argv[3],JSON.stringify(data));

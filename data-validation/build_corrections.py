@@ -68,27 +68,81 @@ def read_tokyo(path,nations):
             ev=r["event_name"]
             # Sports with a single team tournament can omit the event suffix.
             yield dict(year="2020",season="Summer",noc=noc,name=r["medalist_name"],ref_id=r["medalist_wikidata_id"],sport=sp,event=ev,medal=m)
-def match(athletes,A,B,label):
-    # All rows are indexed by edition and full normalized name. Require exact
-    # name token equality, same country, stable unique original ID and one row.
-    idx=C.defaultdict(set); u=C.defaultdict(list)
+def identity_index(athletes):
+    u=C.defaultdict(list);exact=C.defaultdict(set);short=C.defaultdict(set)
     for r in athletes:
-        if not r["id"]:continue
-        k=(r["year"],r["season"],r["id"]);u[k].append(r)
+        if r["id"]:u[r["year"],r["season"],r["id"]].append(r)
     for k,rs in u.items():
         nocs={r["noc"] for r in rs if r["noc"]}
         if len(nocs)!=1:continue
-        noc=next(iter(nocs))
-        for r in rs:idx[k[0],k[1],noc,names(r["name"])].add(k)
-    def mapped(refs):
-        out=C.defaultdict(list);counts=C.Counter()
-        for r in refs:
-            if len(names(r["name"]))<2:continue
-            ids=idx[r["year"],r["season"],r["noc"],names(r["name"])]
-            if len(ids)!=1:counts["unmatched_or_ambiguous"]+=1;continue
-            out[next(iter(ids))].append(r);counts["matched"]+=1
-        return out,counts
-    a,ac=mapped(A);b,bc=mapped(B)
+        noc=next(iter(nocs));base=(k[0],k[1],noc)
+        for r in rs:
+            ts=names(r["name"])
+            if len(ts)<2:continue
+            exact[(*base,ts)].add(k)
+            # Index every pair, but never accept initials, edit distance or
+            # arbitrary overlapping names. Candidate must be a full subset.
+            from itertools import combinations
+            for pair in set(combinations(ts,2)):
+                if all(len(x)>1 for x in pair):short[(*base,pair)].add(k)
+    return u,exact,short
+def identity(ref,u,exact,short,allow_alias=True):
+    ts=names(ref["name"]);base=(ref["year"],ref["season"],ref["noc"])
+    if len(ts)<2 or not ref["noc"]:return None,"unmatched"
+    ids=exact[(*base,ts)]
+    if len(ids)==1:return next(iter(ids)),"exact"
+    if ids:return None,"ambiguous"
+    if not allow_alias or any(len(t)<2 for t in ts):return None,"unmatched"
+    from itertools import combinations
+    pool=set().union(*(short[(*base,pair)] for pair in set(combinations(ts,2))))
+    hits=set()
+    for k in pool:
+        for r in u[k]:
+            other=names(r["name"])
+            if len(other)<2 or abs(len(ts)-len(other))>3:continue
+            a,b=C.Counter(ts),C.Counter(other)
+            if not (a<=b or b<=a):continue
+            if compatible(ref,r):hits.add(k)
+    if len(hits)==1:return next(iter(hits)),"alias"
+    return None,"ambiguous" if hits else "unmatched"
+def map_refs(refs,u,exact,short,allow_alias=True):
+    out=C.defaultdict(list);counts=C.Counter();groups=C.defaultdict(list)
+    for r in refs:
+        key=(r["year"],r["season"],r["noc"],r["ref_id"] or r["name"])
+        groups[key].append(r)
+    # A reference identity can map to just one participant per edition.
+    # Multiple source identities mapping to the same target are also rejected
+    # for alias matches; exact mappings retain existing baseline behavior.
+    pending=[]
+    for group,rs in groups.items():
+        found=[(r,*identity(r,u,exact,short,allow_alias)) for r in rs]
+        ids={k for _,k,_ in found if k is not None}
+        if len(ids)!=1:
+            counts["unmatched_or_ambiguous"]+=len(rs);continue
+        k=next(iter(ids))
+        for r,target,method in found:
+            if target==k:pending.append((group,k,r,method))
+            else:counts["unmatched_or_ambiguous"]+=1
+    owners=C.defaultdict(set)
+    for group,k,r,method in pending:owners[k].add(group)
+    for group,k,r,method in pending:
+        if method=="alias" and len(owners[k])!=1:
+            counts["unmatched_or_ambiguous"]+=1;continue
+        out[k].append(r);counts["matched"]+=1;counts[method]+=1
+    return out,counts
+def match(athletes,A,B,label,allow_alias=True):
+    u,exact,short=identity_index(athletes)
+    if allow_alias:
+        a,ac=map_refs(A,u,exact,short);b,bc=map_refs(B,u,exact,short)
+    else:
+        def baseline(refs):
+            out=C.defaultdict(list);counts=C.Counter()
+            for r in refs:
+                k,m=identity(r,u,exact,short,False)
+                if k is None:counts["unmatched_or_ambiguous"]+=1;continue
+                out[k].append(r);counts["matched"]+=1
+            return out,counts
+        a,ac=baseline(A);b,bc=baseline(B)
     # Only match a reference event to a participant row when both lists
     # independently identify the same person, event and medal.
     result=[];stats=C.Counter()
@@ -109,6 +163,11 @@ def match(athletes,A,B,label):
             stats[r["year"]+" "+r["season"]]+=1
     print("MATCH",label,json.dumps({"a":dict(ac),"b":dict(bc),"patches":len(result),"editions":dict(stats)},sort_keys=True),flush=True)
     return result
+def combined(athletes,a,b,label):
+    old=match(athletes,a,b,label+" baseline",False)
+    new=match(athletes,a,b,label+" alias",True)
+    # Preserve previously released patches; conflicting candidates are rejected.
+    return old+new
 def main():
     athlete_file=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2])
     athletes=read(athlete_file)
@@ -126,10 +185,10 @@ def main():
             if ident=="history":
                 download(TOKYO,d/"tokyo.csv");tokyo=list(read_tokyo(d/"tokyo.csv",nations))
                 if not tokyo:raise ValueError("empty Tokyo reference")
-                patches.extend(match(athletes,[r for r in a if r["year"]=="2020"],tokyo,"history+EDJNet Tokyo"))
+                patches.extend(combined(athletes,[r for r in a if r["year"]=="2020"],tokyo,"history+EDJNet Tokyo"))
                 a=[r for r in a if r["year"]!="2020"]
             if not a or not b:raise ValueError("empty source")
-            patches.extend(match(athletes,a,b,ident+"+"+(other or "olympanalyt")))
+            patches.extend(combined(athletes,a,b,ident+"+"+(other or "olympanalyt")))
         # Include prior roster-consensus 2026 method, but require that the
         # exact upstream row independently matches both source event labels.
         # The stricter method above is intentionally used for public patches.
