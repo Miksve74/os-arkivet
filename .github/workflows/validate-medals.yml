@@ -1,0 +1,42 @@
+name: OS Data Validator
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data-validation/**'
+      - '.github/workflows/validate-medals.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test audit rules
+        run: python -m unittest discover -s data-validation -p 'test_*.py'
+      - name: Audit historical database
+        run: python data-validation/validate_medals.py
+      - name: Publish audit summary
+        run: |
+          echo '## Olympic data audit' >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat audit-output/summary.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: olympic-medal-audit
+          path: |
+            audit-output/*.json
+            audit-output/national_gaps.csv
+            audit-output/duplicate_awards.csv
+            audit-output/possible_missing_medals.csv
+            audit-output/invalid_rows.csv
+            audit-output/reference_matches.csv
+            audit-output/unresolved_reference.csv
+            audit-output/verified_corrections.csv
+          retention-days: 30
