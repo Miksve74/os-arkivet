@@ -30,3 +30,6 @@ v0.4.23: manually verified the six 2026 cross-country 4 × 7.5 km podium rosters
 
 
 v0.4.24: explicit role exclusions for two original 2026 Swedish curling coach rows (Andreas Prytz, Kristian Heldin Lindström), verified by World Curling gold reports and Swedish Olympic Committee. Remove only the exact non-athlete event rows, not their historical athlete careers; Johanna Heldin is a medal-winning alternate and retained. Regression tests assert exact 2- and 5-member Swedish gold rosters; corrected audit export includes exclusions. National medal tables unchanged. Other nations' coach rows require separate review.
+
+
+v0.4.25: audited all nine 2026 curling medal rosters against official Olympic Medallists reports (World Curling/Omega, CURXTEAM2/CURMTEAM4/CURWTEAM4 92B v2.0). Exactly 36 athlete medal rows, including six team alternates. Nine original coach rows excluded only for the specified edition/event; historical athlete records preserved. Exact roster and total regression tests cover all three events. No changes to national medal counts.
