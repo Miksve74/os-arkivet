@@ -54,3 +54,18 @@ const ss=sportAPI.aggregateSportAwards(sportAPI.sportMedalAwards(tied),{country:
 assert.deepEqual(ss.map(r=>[r.year,r.total]),[['2024',2],['2020',0]]);
 assert.equal(sportAPI.aggregateSportAwards(sportAPI.sportMedalAwards(tied),{country:'SWE',byNation:true}).length,0);
 console.log('SPORT_STATISTICS PASS team deduplication, individual ties, zero editions and nation filters');
+
+// Paris 1900: display-name fixes are applied only after raw-source medal tests.
+{
+ const funcs=html.slice(html.indexOf('function correctParisGymnastNames('),html.indexOf('function layoutContext('));
+ const display=new Function(funcs+'return {correctParisGymnastNames,eventName};')();
+ const before=data.length;
+ const awardRows=data.filter(r=>r.year==='1900'&&r.season==='Summer'&&r.sport==='Gymnastics'&&r.noc==='FRA'&&['Gold','Silver','Bronze'].includes(r.medal));
+ assert.equal(awardRows.length,3);
+ const previous=awardRows.map(r=>[r.id,r.event,r.medal]);
+ const audit=display.correctParisGymnastNames(data);assert.equal(audit.corrected,3);assert.deepEqual(audit.unresolved,[]);
+ assert.equal(data.length,before);assert.deepEqual(awardRows.map(r=>[r.id,r.event,r.medal]),previous);
+ assert.deepEqual(['Gold','Silver','Bronze'].map(m=>awardRows.find(r=>r.medal===m).name),['Gustave Sandras','Noël Bas','Lucien Demanet']);
+ for(const row of awardRows)assert.equal(display.eventName(row),'Individuell mångkamp, herrar');
+ console.log('PARIS_1900_NAMES_AND_LABEL_OK');
+}
