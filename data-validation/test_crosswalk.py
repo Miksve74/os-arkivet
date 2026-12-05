@@ -10,3 +10,6 @@ class CrosswalkTests(unittest.TestCase):
         a,b,u=crosswalk()
         self.assertEqual(b[norm("figure skating at the 2026 Winter Olympics – pair skating")]["sport"],"Figure Skating")
         self.assertEqual(b[norm("cross-country skiing at the 2026 Winter Olympics – men's team sprint")]["upstream_event"],"Cross Country Skiing Team Sprint (Freestyle), Men")
+
+    def test_numeric_separator(self):
+        self.assertEqual(norm("1,000 metres"),norm("1000 metres"))

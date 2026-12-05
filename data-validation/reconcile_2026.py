@@ -5,7 +5,7 @@ from compare_sources import ROOT
 from build_corrections import identity_index,names
 from validate_medals import MEDALS
 def norm(v):
-    return " ".join(v.casefold().replace("’","'").replace("×","x").split())
+    return " ".join(re.sub(r"(?<=\d),(?=\d{3}\b)","",v.casefold().replace("’","'").replace("×","x")).split())
 def crosswalk():
     rows=json.loads((ROOT/"events_2026_crosswalk.json").read_text())
     assert len(rows)==116
