@@ -45,6 +45,8 @@ def main():
         rows.append(dict(rank=len(rows)+1,id=i,name=byid[i][0]["name"],gold=c["Gold"],silver=c["Silver"],bronze=c["Bronze"],total=sum(c.values()),medal_editions=len(ed),compared_medal_editions=len(ed&checked),source_comparisons=len(rr),discrepancies=sum(bool(r["deficit"] or r["excess"]) for r in rr),status="unmatched" if not rr else "discrepancy" if any(r["deficit"] or r["excess"] for r in rr) else "partial_coverage" if not ed<=checked else "matched_counts_agree"))
     summary["post_correction_reference_comparisons"]=comparison
     summary["top100_status"]=dict(C.Counter(r["status"] for r in rows))
+    summary["restored_event_rows"]=len(after)-len(before)
+    summary["note"]="Reference comparisons overlap and may be incomplete; discrepancies are not confirmed missing medals."
     for file,items in [("top100",rows),("top100_reference_detail",reports),("corrected_national_gaps",ar["national_gaps"]),("corrected_duplicate_awards",ar["duplicate_awards"])]:
         write(OUT/(file+".csv"),items,list(dict.fromkeys(k for r in items for k in r)) or ["no_findings"])
     (OUT/"post_correction_summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))

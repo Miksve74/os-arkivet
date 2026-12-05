@@ -163,11 +163,55 @@ def match(athletes,A,B,label,allow_alias=True):
             stats[r["year"]+" "+r["season"]]+=1
     print("MATCH",label,json.dumps({"a":dict(ac),"b":dict(bc),"patches":len(result),"editions":dict(stats)},sort_keys=True),flush=True)
     return result
+def missing_event_rows(athletes,A,B,label):
+    """Restore only explicitly listed individual medalists in existing events.
+    No new athlete IDs, no inferred country-level medal, no fuzzy event mapping."""
+    u,exact,short=identity_index(athletes)
+    a,ac=map_refs(A,u,exact,short);b,bc=map_refs(B,u,exact,short)
+    catalog=C.defaultdict(set)
+    for r in athletes:
+        if r["event"] and r["sport"]:
+            catalog[r["year"],r["season"],sk(r["sport"])].add((r["sport"],r["event"]))
+    result=[];stats=C.Counter()
+    for k,ar in a.items():
+        br=b.get(k,[])
+        if not br:continue
+        ur=u[k]
+        # Only a sport and country already represented by this person in this edition.
+        nocs={r["noc"] for r in ur if r["noc"]}
+        if len(nocs)!=1:continue
+        noc=next(iter(nocs))
+        for x in ar:
+            if x["noc"]!=noc or x["medal"] not in MEDALS:continue
+            # Deliberately use exact normalized event keys for new rows, not
+            # special-case skiing aliases or inferred roster membership.
+            def strict(p,q):
+                return sk(p["sport"])==sk(q["sport"]) and event(p["event"],p["sport"])==event(q["event"],q["sport"])
+            ys=[y for y in br if y["noc"]==noc and y["medal"]==x["medal"] and strict(x,y)]
+            if len(ys)!=1:continue
+            y=ys[0]
+            if sum(strict(z,y) for z in ar)!=1:continue
+            if any(compatible(x,r) or compatible(y,r) for r in ur):continue
+            choices=[(sp,ev) for sp,ev in catalog[k[0],k[1],sk(x["sport"])] if strict(x,{"sport":sp,"event":ev}) and strict(y,{"sport":sp,"event":ev})]
+            if len(choices)!=1:continue
+            sp,ev=choices[0]
+            same=[r for r in ur if r["sport"]==sp and r["noc"]==noc]
+            if not same:continue
+            # Existing aliases of this event on the athlete must not be duplicated.
+            if any(r["sport"]==sp and (r["event"]==ev or compatible({"sport":sp,"event":ev},r)) for r in ur):continue
+            if not gender(ev) or gender(ev)!=gender(x["event"]) or gender(ev)!=gender(y["event"]):continue
+            sx={r.get("sex","") for r in same if r.get("sex","")}
+            if gender(ev)=="men" and sx and sx!={"M"}:continue
+            if gender(ev)=="women" and sx and sx!={"F"}:continue
+            result.append(dict(id=k[2],name=same[0]["name"],year=k[0],season=k[1],noc=noc,sport=sp,event=ev,medal=x["medal"],source=label+" exact missing event",action="add"))
+            stats[k[0]+" "+k[1]]+=1
+    print("MISSING_ROWS",label,json.dumps({"rows":len(result),"editions":dict(stats)},sort_keys=True),flush=True)
+    return result
 def combined(athletes,a,b,label):
     old=match(athletes,a,b,label+" baseline",False)
     new=match(athletes,a,b,label+" alias",True)
     # Preserve previously released patches; conflicting candidates are rejected.
-    return old+new
+    return old+new+missing_event_rows(athletes,a,b,label)
 def main():
     athlete_file=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2])
     athletes=read(athlete_file)
@@ -198,5 +242,5 @@ def main():
         patches.sort(key=lambda r:(int(r["year"]),r["season"],r["id"],r["sport"],r["event"]))
         assert patches,"no safe cross-source corrections; refuse empty release"
         out.write_text(json.dumps(patches,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-        print("PATCH_SUMMARY",json.dumps({"corrections":len(patches),"athletes":len({r["id"] for r in patches}),"editions":dict(C.Counter(r["year"]+" "+r["season"] for r in patches))}),flush=True)
+        print("PATCH_SUMMARY",json.dumps({"corrections":len(patches),"athletes":len({r["id"] for r in patches}),"restored_rows":sum(r.get("action")=="add" for r in patches),"editions":dict(C.Counter(r["year"]+" "+r["season"] for r in patches))}),flush=True)
 if __name__=="__main__":main()
