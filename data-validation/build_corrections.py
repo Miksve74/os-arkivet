@@ -207,11 +207,78 @@ def missing_event_rows(athletes,A,B,label):
             stats[k[0]+" "+k[1]]+=1
     print("MISSING_ROWS",label,json.dumps({"rows":len(result),"editions":dict(stats)},sort_keys=True),flush=True)
     return result
+def tournament_key(r):
+    """Only unambiguous single-tournament events; preserve gender and variants."""
+    sp=r["sport"].casefold()
+    ev=r["event"].casefold().replace("’","'")
+    ev=re.sub(r"^.*? at the (?:2020 summer|2026 winter) olympics\s*[–—-]\s*","",ev)
+    ev=re.sub(r"\(olympic\)","",ev)
+    st=set(tokens(sp));et=set(tokens(ev));g=gender(ev)
+    if g not in ("men","women"):return None
+    if "men" in et and "women" in et:return None
+    # Variant markers must be explicit; never equate 3x3/5x5 or beach/indoor.
+    has3=bool(re.search(r"\b3\s*[x×]\s*3\b",sp+" "+ev))
+    if "basketball" in st:
+        sport="basketball 3x3" if has3 else "basketball"
+        allowed={"basketball","3","x","3x3"} if has3 else {"basketball"}
+    elif "volleyball" in st:
+        beach="beach" in st or "beach" in et
+        sport="beach volleyball" if beach else "volleyball"
+        allowed={"volleyball","beach"} if beach else {"volleyball"}
+    elif "hockey" in st:
+        ice="ice" in st
+        sport="ice hockey" if ice else "field hockey"
+        allowed={"hockey","ice"} if ice else {"hockey","field"}
+    elif st=={"water","polo"}:sport="water polo";allowed={"water","polo"}
+    elif st=={"football"}:sport="football";allowed={"football","soccer"}
+    elif st=={"handball"}:sport="handball";allowed={"handball"}
+    elif st in ({"rugby","sevens"},{"rugby","7s"},{"rugby","7"}):sport="rugby sevens";allowed={"rugby","sevens","7s","7"}
+    elif st=={"curling"}:sport="curling";allowed={"curling"}
+    else:return None
+    if et-(allowed|{"men","women","male","female","s","team","teams","tournament","competition","event","olympic"}):return None
+    return sport,g
+def tournament_patches(athletes,A,B,label):
+    u,exact,short=identity_index(athletes)
+    def map_tournament(refs):
+        out=C.defaultdict(list);owners=C.defaultdict(set)
+        for ref in refs:
+            tk=tournament_key(ref);ts=names(ref["name"])
+            if not tk or len(ts)<2 or not ref["noc"]:continue
+            base=(ref["year"],ref["season"],ref["noc"])
+            ids=exact[(*base,ts)]
+            if not ids and all(len(t)>1 for t in ts):
+                from itertools import combinations
+                pool=set().union(*(short[(*base,pair)] for pair in set(combinations(ts,2))))
+                ids={k for k in pool if any(
+                    tournament_key(r)==tk and abs(len(ts)-len(names(r["name"])))<=3
+                    and (C.Counter(ts)<=C.Counter(names(r["name"])) or C.Counter(names(r["name"]))<=C.Counter(ts))
+                    for r in u[k])}
+            if len(ids)!=1:continue
+            k=next(iter(ids))
+            if sum(tournament_key(r)==tk for r in u[k])!=1:continue
+            key=k,tk
+            owners[key].add(ref["ref_id"] or ref["name"])
+            out[key].append(ref)
+        return {k:v for k,v in out.items() if len(owners[k])==1 and len(v)==1}
+    a,b=map_tournament(A),map_tournament(B)
+    result=[]
+    for key,rs in a.items():
+        if key not in b:continue
+        x,y=rs[0],b[key][0]
+        if x["noc"]!=y["noc"] or x["medal"]!=y["medal"] or x["medal"] not in MEDALS:continue
+        k,tk=key
+        hits=[r for r in u[k] if tournament_key(r)==tk]
+        if len(hits)!=1:continue
+        r=hits[0]
+        if r["medal"] or (r["noc"] and r["noc"]!=x["noc"]):continue
+        result.append(dict(id=r["id"],name=r["name"],year=r["year"],season=r["season"],noc=x["noc"],sport=r["sport"],event=r["event"],medal=x["medal"],source=label+" tournament"))
+    print("TOURNAMENT_PATCHES",label,json.dumps({"rows":len(result),"editions":dict(C.Counter(r["year"]+" "+r["season"] for r in result))}),flush=True)
+    return result
 def combined(athletes,a,b,label):
     old=match(athletes,a,b,label+" baseline",False)
     new=match(athletes,a,b,label+" alias",True)
     # Preserve previously released patches; conflicting candidates are rejected.
-    return old+new+missing_event_rows(athletes,a,b,label)
+    return old+new+missing_event_rows(athletes,a,b,label)+tournament_patches(athletes,a,b,label)
 def main():
     athlete_file=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2])
     athletes=read(athlete_file)

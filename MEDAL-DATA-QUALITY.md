@@ -6,3 +6,6 @@ Tokyo 2020 secondary reference: EDJNet, Olympics2020nuts (CC BY 4.0), Wikipedia/
 
 
 v0.4.16: restoration of missing event rows is limited to already identified athletes with an existing same-sport/edition/country anchor, two explicitly named medalist sources agreeing on the exact normalized event and award, and one existing event label in the original dataset. No new athlete IDs or inferred team eligibility. All restored rows are marked action=add; the app rejects missing rows for ordinary updates and deployment asserts exact counts and idempotence. Source reuse terms remain under review.
+
+
+v0.4.17: add strict tournament label equivalence for team-only sports. Individual recipients must be explicitly present in both reference lists, unique identity and one matching original row; variants such as beach/indoor volleyball and 3x3/5x5 basketball are kept separate. No inferred medal recipients. Deployment checks existing correction-count floor (491) and known career totals for Klæbo, Phelps and Lewis. This is a count guard, not a row-by-row historical patch preservation guarantee.
