@@ -5,6 +5,7 @@ on:
     paths:
       - 'public/**'
       - 'firebase.json'
+      - 'data-validation/test_app_medals.cjs'
       - '.firebaserc'
       - '.github/workflows/firebase-hosting.yml'
   workflow_dispatch:
@@ -20,6 +21,10 @@ jobs:
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
+      - name: Verify corrected medals against full athlete database
+        run: |
+          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/main/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_OS_ARKIVET }}
