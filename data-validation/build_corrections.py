@@ -1,0 +1,120 @@
+"""Conservative cross-edition factual medal patches. No inferred team eligibility."""
+import collections as C, csv, json, pathlib, re, sys, tempfile
+from compare_sources import read_source,tokens,ROOT
+from ledger_2026 import folded
+from event_ledger_2026 import discipline
+from validate_medals import read,download,MEDALS
+ANALYT="https://raw.githubusercontent.com/sainsdataid/olympics-medalist-dataset/d598b149fb0d238389023f546764d06db21bc5ee/all_olympic_medalists.csv"
+PIN="https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/"
+def names(v):return folded(v)
+def sk(v):
+    k=discipline(v)
+    return {"artistic gymnastics":"gymnastics","road cycling":"cycling road","cycling":"cycling","cycling road":"cycling road","cycling track":"cycling track","track cycling":"cycling track","hockey ice":"hockey ice","ice hockey":"hockey ice"}.get(k,k)
+def event(v,sp):
+    v=v.casefold().replace("’","'").replace("×"," x ")
+    v=re.sub(r"^.*? at the 2026 winter olympics\s*[–—-]\s*","",v)
+    v=re.sub(r"\(olympic\)","",v)
+    # Strip leading sport label only, never words within the actual event.
+    if v.startswith(sp.casefold()+" "):v=v[len(sp)+1:]
+    v=re.sub(r"\bmen's\b","men",v);v=re.sub(r"\bwomen's\b","women",v)
+    v=re.sub(r"\bkilomet(?:re|er)s?\b","km",v);v=re.sub(r"\bmet(?:re|er)s?\b","m",v)
+    v=re.sub(r"(?<=\d),(?=\d{3}\b)","",v)
+    v=re.sub(r"(\d)(km|m)\b",r"\1 \2",v)
+    v=re.sub(r"(?<=\d)x(?=\d)"," x ",v)
+    v=re.sub(r"\bclassical\b","classic",v);v=re.sub(r"\bfreestyle\b","free",v)
+    v=re.sub(r"\bmetres?\b","m",v)
+    return tuple(tokens(v))
+def gender(v):
+    t=set(tokens(v))
+    if "mixed" in t:return "mixed"
+    if "women" in t or "female" in t:return "women"
+    if "men" in t or "male" in t:return "men"
+    return ""
+def ski_team(v):
+    t=set(tokens(v));g=gender(v)
+    if g not in ("men","women"):return None
+    if "relay" in t:return g,"relay"
+    if "team" in t and "sprint" in t:return g,"team sprint"
+    return None
+def compatible(a,b):
+    if sk(a["sport"])!=sk(b["sport"]):return False
+    if event(a["event"],a["sport"])==event(b["event"],b["sport"]):return True
+    if sk(a["sport"])=="country cross skiing":
+        k=ski_team(a["event"]);return k is not None and k==ski_team(b["event"])
+    return False
+def read_analyt(path):
+    with open(path,encoding="utf-8-sig",newline="") as f:
+        for r in csv.DictReader(f):
+            if r["medal"] not in MEDALS:continue
+            for n in r["athletes"].split(","):
+                n=n.strip()
+                if len(names(n))<2:continue
+                yield dict(year=r["year"],season=r["season"],noc=r["country_code"],name=n,ref_id=n,sport=r["sport"],event=r["event_gender"]+" "+r["event_name"],medal=r["medal"])
+def match(athletes,A,B,label):
+    # All rows are indexed by edition and full normalized name. Require exact
+    # name token equality, same country, stable unique original ID and one row.
+    idx=C.defaultdict(set); u=C.defaultdict(list)
+    for r in athletes:
+        if not r["id"]:continue
+        k=(r["year"],r["season"],r["id"]);u[k].append(r)
+    for k,rs in u.items():
+        nocs={r["noc"] for r in rs if r["noc"]}
+        if len(nocs)!=1:continue
+        noc=next(iter(nocs))
+        for r in rs:idx[k[0],k[1],noc,names(r["name"])].add(k)
+    def mapped(refs):
+        out=C.defaultdict(list);counts=C.Counter()
+        for r in refs:
+            if len(names(r["name"]))<2:continue
+            ids=idx[r["year"],r["season"],r["noc"],names(r["name"])]
+            if len(ids)!=1:counts["unmatched_or_ambiguous"]+=1;continue
+            out[next(iter(ids))].append(r);counts["matched"]+=1
+        return out,counts
+    a,ac=mapped(A);b,bc=mapped(B)
+    # Only match a reference event to a participant row when both lists
+    # independently identify the same person, event and medal.
+    result=[];stats=C.Counter()
+    for k,ar in a.items():
+        br=b.get(k,[])
+        if not br:continue
+        for r in u[k]:
+            if r["medal"]:continue
+            aa=[x for x in ar if compatible(x,r)]
+            bb=[x for x in br if compatible(x,r)]
+            if len(aa)!=1 or len(bb)!=1:continue
+            x,y=aa[0],bb[0]
+            if x["medal"]!=y["medal"] or x["noc"]!=y["noc"] or (r["noc"] and r["noc"]!=x["noc"]):continue
+            if not compatible(x,y):continue
+            same=[z for z in u[k] if z["sport"]==r["sport"] and z["event"]==r["event"]]
+            if len(same)!=1:continue
+            result.append(dict(id=r["id"],name=r["name"],year=r["year"],season=r["season"],noc=x["noc"],sport=r["sport"],event=r["event"],medal=x["medal"],source=label))
+            stats[r["year"]+" "+r["season"]]+=1
+    print("MATCH",label,json.dumps({"a":dict(ac),"b":dict(bc),"patches":len(result),"editions":dict(stats)},sort_keys=True),flush=True)
+    return result
+def main():
+    athlete_file=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2])
+    athletes=read(athlete_file)
+    src={r["id"]:r["url"] for r in json.loads((ROOT/"sources.json").read_text())}
+    with tempfile.TemporaryDirectory() as d:
+        d=pathlib.Path(d)
+        download(PIN+"medal_table_summary.csv",d/"nations.csv");nations=read(d/"nations.csv")
+        download(ANALYT,d/"analyt.csv");analyt=list(read_analyt(d/"analyt.csv"))
+        patches=[]
+        for ident,other in (("history",None),("paris",None),("winter2026","winter2026_wiki")):
+            download(src[ident],d/"a.csv");a=list(read_source(ident,d/"a.csv",nations))
+            if other:
+                download(src[other],d/"b.csv");b=list(read_source(other,d/"b.csv",nations))
+            else:b=analyt
+            if not a or not b:raise ValueError("empty source")
+            patches.extend(match(athletes,a,b,ident+"+"+(other or "olympanalyt")))
+        # Include prior roster-consensus 2026 method, but require that the
+        # exact upstream row independently matches both source event labels.
+        # The stricter method above is intentionally used for public patches.
+        groups=C.defaultdict(list)
+        for r in patches:groups[tuple(r[k] for k in ("id","year","season","sport","event"))].append(r)
+        patches=[v[0] for v in groups.values() if len({r["medal"] for r in v})==1]
+        patches.sort(key=lambda r:(int(r["year"]),r["season"],r["id"],r["sport"],r["event"]))
+        assert patches,"no safe cross-source corrections; refuse empty release"
+        out.write_text(json.dumps(patches,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+        print("PATCH_SUMMARY",json.dumps({"corrections":len(patches),"athletes":len({r["id"] for r in patches}),"editions":dict(C.Counter(r["year"]+" "+r["season"] for r in patches))}),flush=True)
+if __name__=="__main__":main()
