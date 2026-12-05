@@ -300,9 +300,13 @@ def main():
                 a=[r for r in a if r["year"]!="2020"]
             if not a or not b:raise ValueError("empty source")
             patches.extend(combined(athletes,a,b,ident+"+"+(other or "olympanalyt")))
-            if ident=="winter2026":
-                from reconcile_2026 import reconcile
-                additional=reconcile(athletes,a,b)
+            if ident in ("paris","winter2026"):
+                if ident=="paris":
+                    from reconcile_2024 import reconcile_paris
+                    additional=reconcile_paris(athletes,a,b)
+                else:
+                    from reconcile_2026 import reconcile
+                    additional=reconcile(athletes,a,b)
                 prior={tuple(r[k] for k in ("id","year","season","sport","event")):r for r in patches}
                 for r in additional:
                     key=tuple(r[k] for k in ("id","year","season","sport","event"))

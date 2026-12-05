@@ -1,0 +1,1074 @@
+[
+  {
+    "a_sport": "Basketball",
+    "a_event": "Men",
+    "b_sport": "Basketball",
+    "b_event": "Men's basketball",
+    "sport": "Basketball",
+    "upstream_event": "Basketball Basketball, Men"
+  },
+  {
+    "a_sport": "Football",
+    "a_event": "Men",
+    "b_sport": "Football",
+    "b_event": "Men's football",
+    "sport": "Football",
+    "upstream_event": "Football Football, Men"
+  },
+  {
+    "a_sport": "Handball",
+    "a_event": "Men",
+    "b_sport": "Handball",
+    "b_event": "Men's handball",
+    "sport": "Handball",
+    "upstream_event": "Handball Handball, Men"
+  },
+  {
+    "a_sport": "Hockey",
+    "a_event": "Men",
+    "b_sport": "Hockey",
+    "b_event": "Men's hockey",
+    "sport": "Hockey",
+    "upstream_event": "Hockey Hockey, Men"
+  },
+  {
+    "a_sport": "Rugby Sevens",
+    "a_event": "Men",
+    "b_sport": "Rugby",
+    "b_event": "Men's rugby-7",
+    "sport": "Rugby Sevens",
+    "upstream_event": "Rugby Sevens Rugby Sevens, Men"
+  },
+  {
+    "a_sport": "Volleyball",
+    "a_event": "Men",
+    "b_sport": "Volleyball",
+    "b_event": "Men's volleyball",
+    "sport": "Volleyball",
+    "upstream_event": "Volleyball Volleyball, Men"
+  },
+  {
+    "a_sport": "Beach Volleyball",
+    "a_event": "Men",
+    "b_sport": "Beach Volleyball",
+    "b_event": "Men's beach volleyball",
+    "sport": "Volleyball",
+    "upstream_event": "Beach Volleyball Beach Volleyball, Men"
+  },
+  {
+    "a_sport": "Water Polo",
+    "a_event": "Men",
+    "b_sport": "Water Polo",
+    "b_event": "Men's water polo",
+    "sport": "Water Polo",
+    "upstream_event": "Water Polo Water Polo, Men"
+  },
+  {
+    "a_sport": "Archery",
+    "a_event": "Men's Team",
+    "b_sport": "Archery",
+    "b_event": "Men's team (FITA Olympic round - 70m)",
+    "sport": "Archery",
+    "upstream_event": "Archery Team, Recurve, Men"
+  },
+  {
+    "a_sport": "Archery",
+    "a_event": "Men's Individual",
+    "b_sport": "Archery",
+    "b_event": "Men's individual (FITA Olympic round - 70m)",
+    "sport": "Archery",
+    "upstream_event": "Archery Individual, Recurve, Men"
+  },
+  {
+    "a_sport": "Artistic Gymnastics",
+    "a_event": "Men's Team",
+    "b_sport": "Gymnastics Artistic",
+    "b_event": "Men's team competition",
+    "sport": "Gymnastics",
+    "upstream_event": "Artistic Gymnastics Team, Men"
+  },
+  {
+    "a_sport": "Artistic Gymnastics",
+    "a_event": "Men's All-Around",
+    "b_sport": "Gymnastics Artistic",
+    "b_event": "Men's individual all-round",
+    "sport": "Gymnastics",
+    "upstream_event": "Artistic Gymnastics All-Around, Individual, Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Team Sprint",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's Team Sprint",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Team Sprint, Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Team Pursuit",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's Team Pursuit (4000m)",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Team Pursuit (4,000 metres), Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Madison",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's Madison",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Madison, Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Omnium",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's Omnium",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Omnium, Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Sprint",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's sprint individual",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Sprint, Men"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Men's Keirin",
+    "b_sport": "Cycling Track",
+    "b_event": "Men's Keirin",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Keirin, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Four",
+    "b_sport": "Rowing",
+    "b_event": "Men's four without coxswain (4-)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Coxless Fours, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Pair",
+    "b_sport": "Rowing",
+    "b_event": "Men's pair without coxswain (2-)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Coxless Pairs, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Eight",
+    "b_sport": "Rowing",
+    "b_event": "Men's eight with coxswain (8+)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Eights, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Quadruple Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Men's quadruple sculls without coxswain",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Quadruple Sculls, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Double Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Men's double sculls (2x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Double Sculls, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Men's Single Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Men's single sculls (1x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Single Sculls, Men"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Lightweight Men's Double Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Men's lightweight double sculls (2x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Lightweight Double Sculls, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Foil Individual",
+    "b_sport": "Fencing",
+    "b_event": "Men's foil individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Foil, Individual, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Foil Team",
+    "b_sport": "Fencing",
+    "b_event": "Men's foil team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Foil, Team, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Épée Individual",
+    "b_sport": "Fencing",
+    "b_event": "Men's épée individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Épée, Individual, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Épée Team",
+    "b_sport": "Fencing",
+    "b_event": "Men's épée team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Épée, Team, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Sabre Individual",
+    "b_sport": "Fencing",
+    "b_event": "Men's sabre individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Sabre, Individual, Men"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Men's Sabre Team",
+    "b_sport": "Fencing",
+    "b_event": "Men's sabre team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Sabre, Team, Men"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Men's Synchronised 3m Springboard",
+    "b_sport": "Diving",
+    "b_event": "Men's synchronized diving 3m springboard",
+    "sport": "Diving",
+    "upstream_event": "Diving Synchronized Springboard, Men"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Men's Synchronised 10m Platform",
+    "b_sport": "Diving",
+    "b_event": "Men's synchronized diving 10m platform",
+    "sport": "Diving",
+    "upstream_event": "Diving Synchronized Platform, Men"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Men's 3m Springboard",
+    "b_sport": "Diving",
+    "b_event": "Men's 3m springboard",
+    "sport": "Diving",
+    "upstream_event": "Diving Springboard, Men"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Men's 10m Platform",
+    "b_sport": "Diving",
+    "b_event": "Men's 10m platform",
+    "sport": "Diving",
+    "upstream_event": "Diving Platform, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 100m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 100m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 200m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 200m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 400m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 400m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 400 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 800m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 800m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 800 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 1500m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 1500m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 1,500 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 50m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Men's 50m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 50 metres Freestyle, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 100m Backstroke",
+    "b_sport": "Swimming",
+    "b_event": "Men's 100m backstroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Backstroke, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 200m Backstroke",
+    "b_sport": "Swimming",
+    "b_event": "Men's 200m backstroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Backstroke, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 100m Breaststroke",
+    "b_sport": "Swimming",
+    "b_event": "Men's 100m breaststroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Breaststroke, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 200m Breaststroke",
+    "b_sport": "Swimming",
+    "b_event": "Men's 200m breaststroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Breaststroke, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 100m Butterfly",
+    "b_sport": "Swimming",
+    "b_event": "Men's 100m butterfly",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Butterfly, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 200m Butterfly",
+    "b_sport": "Swimming",
+    "b_event": "Men's 200m butterfly",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Butterfly, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 200m Individual Medley",
+    "b_sport": "Swimming",
+    "b_event": "Men's 200m individual medley",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Individual Medley, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 400m Individual Medley",
+    "b_sport": "Swimming",
+    "b_event": "Men's 400m individual medley",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 400 metres Individual Medley, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 4 x 100m Freestyle Relay",
+    "b_sport": "Swimming",
+    "b_event": "Men's 4x100m freestyle relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 100 metres Freestyle Relay, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 4 x 200m Freestyle Relay",
+    "b_sport": "Swimming",
+    "b_event": "Men's 4x200m freestyle relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 200 metres Freestyle Relay, Men"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Men's 4 x 100m Medley Relay",
+    "b_sport": "Swimming",
+    "b_event": "Men's 4x100m medley relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 100 metres Medley Relay, Men"
+  },
+  {
+    "a_sport": "Athletics",
+    "a_event": "Men's 4 x 100m Relay",
+    "b_sport": "Athletics",
+    "b_event": "Men's 4x100m relay",
+    "sport": "Athletics",
+    "upstream_event": "Athletics 4 × 100 metres Relay, Men"
+  },
+  {
+    "a_sport": "Athletics",
+    "a_event": "Men's 4 x 400m Relay",
+    "b_sport": "Athletics",
+    "b_event": "Men's 4x400m relay",
+    "sport": "Athletics",
+    "upstream_event": "Athletics 4 × 400 metres Relay, Men"
+  },
+  {
+    "a_sport": "Canoe Sprint",
+    "a_event": "Men's Kayak Four 500m",
+    "b_sport": "Canoe Sprint",
+    "b_event": "Men's K-4 500m (kayak four)",
+    "sport": "Canoeing",
+    "upstream_event": "Canoe Sprint Kayak Fours (K4), 500 metres, Men"
+  },
+  {
+    "a_sport": "Badminton",
+    "a_event": "Men's Singles",
+    "b_sport": "Badminton",
+    "b_event": "Men's singles",
+    "sport": "Badminton",
+    "upstream_event": "Badminton Singles, Men"
+  },
+  {
+    "a_sport": "Badminton",
+    "a_event": "Men's Doubles",
+    "b_sport": "Badminton",
+    "b_event": "Men's doubles",
+    "sport": "Badminton",
+    "upstream_event": "Badminton Doubles, Men"
+  },
+  {
+    "a_sport": "Tennis",
+    "a_event": "Men's Singles",
+    "b_sport": "Tennis",
+    "b_event": "Men's singles",
+    "sport": "Tennis",
+    "upstream_event": "Tennis Singles, Men"
+  },
+  {
+    "a_sport": "Tennis",
+    "a_event": "Men's Doubles",
+    "b_sport": "Tennis",
+    "b_event": "Men's doubles",
+    "sport": "Tennis",
+    "upstream_event": "Tennis Doubles, Men"
+  },
+  {
+    "a_sport": "Table Tennis",
+    "a_event": "Men's Singles",
+    "b_sport": "Table Tennis",
+    "b_event": "Men's singles",
+    "sport": "Table Tennis",
+    "upstream_event": "Table Tennis Singles, Men"
+  },
+  {
+    "a_sport": "Table Tennis",
+    "a_event": "Men's Team",
+    "b_sport": "Table Tennis",
+    "b_event": "Men's team",
+    "sport": "Table Tennis",
+    "upstream_event": "Table Tennis Team, Men"
+  },
+  {
+    "a_sport": "Basketball",
+    "a_event": "Women",
+    "b_sport": "Basketball",
+    "b_event": "Women's basketball",
+    "sport": "Basketball",
+    "upstream_event": "Basketball Basketball, Women"
+  },
+  {
+    "a_sport": "Football",
+    "a_event": "Women",
+    "b_sport": "Football",
+    "b_event": "Women's football",
+    "sport": "Football",
+    "upstream_event": "Football Football, Women"
+  },
+  {
+    "a_sport": "Handball",
+    "a_event": "Women",
+    "b_sport": "Handball",
+    "b_event": "Women's handball",
+    "sport": "Handball",
+    "upstream_event": "Handball Handball, Women"
+  },
+  {
+    "a_sport": "Hockey",
+    "a_event": "Women",
+    "b_sport": "Hockey",
+    "b_event": "Women's hockey",
+    "sport": "Hockey",
+    "upstream_event": "Hockey Hockey, Women"
+  },
+  {
+    "a_sport": "Rugby Sevens",
+    "a_event": "Women",
+    "b_sport": "Rugby",
+    "b_event": "Women's rugby-7",
+    "sport": "Rugby Sevens",
+    "upstream_event": "Rugby Sevens Rugby Sevens, Women"
+  },
+  {
+    "a_sport": "Volleyball",
+    "a_event": "Women",
+    "b_sport": "Volleyball",
+    "b_event": "Women's volleyball",
+    "sport": "Volleyball",
+    "upstream_event": "Volleyball Volleyball, Women"
+  },
+  {
+    "a_sport": "Beach Volleyball",
+    "a_event": "Women",
+    "b_sport": "Beach Volleyball",
+    "b_event": "Women's beach volleyball",
+    "sport": "Volleyball",
+    "upstream_event": "Beach Volleyball Beach Volleyball, Women"
+  },
+  {
+    "a_sport": "Water Polo",
+    "a_event": "Women",
+    "b_sport": "Water Polo",
+    "b_event": "Women's water polo",
+    "sport": "Water Polo",
+    "upstream_event": "Water Polo Water Polo, Women"
+  },
+  {
+    "a_sport": "Archery",
+    "a_event": "Women's Team",
+    "b_sport": "Archery",
+    "b_event": "Women's team (FITA Olympic round - 70m)",
+    "sport": "Archery",
+    "upstream_event": "Archery Team, Recurve, Women"
+  },
+  {
+    "a_sport": "Archery",
+    "a_event": "Women's Individual",
+    "b_sport": "Archery",
+    "b_event": "Women's individual (FITA Olympic round - 70m)",
+    "sport": "Archery",
+    "upstream_event": "Archery Individual, Recurve, Women"
+  },
+  {
+    "a_sport": "Artistic Gymnastics",
+    "a_event": "Women's Team",
+    "b_sport": "Gymnastics Artistic",
+    "b_event": "Women's team competition",
+    "sport": "Gymnastics",
+    "upstream_event": "Artistic Gymnastics Team, Women"
+  },
+  {
+    "a_sport": "Artistic Gymnastics",
+    "a_event": "Women's All-Around",
+    "b_sport": "Gymnastics Artistic",
+    "b_event": "Women's individual all-round",
+    "sport": "Gymnastics",
+    "upstream_event": "Artistic Gymnastics All-Around, Individual, Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Team Sprint",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's Team Sprint",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Team Sprint, Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Team Pursuit",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's Team Pursuit (4000m)",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Team Pursuit (4,000 metres), Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Madison",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's Madison",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Madison, Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Omnium",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's Omnium",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Omnium, Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Sprint",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's sprint individual",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Sprint, Women"
+  },
+  {
+    "a_sport": "Cycling Track",
+    "a_event": "Women's Keirin",
+    "b_sport": "Cycling Track",
+    "b_event": "Women's Keirin",
+    "sport": "Cycling",
+    "upstream_event": "Cycling Track Keirin, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Four",
+    "b_sport": "Rowing",
+    "b_event": "Women's four without coxswain (4-)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Coxless Fours, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Pair",
+    "b_sport": "Rowing",
+    "b_event": "Women's pair without coxswain (2-)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Coxless Pairs, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Eight",
+    "b_sport": "Rowing",
+    "b_event": "Women's eight with coxswain (8+)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Eights, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Quadruple Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Women's quadruple sculls without coxswain",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Quadruple Sculls, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Double Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Women's double sculls (2x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Double Sculls, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Women's Single Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Women's single sculls (1x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Single Sculls, Women"
+  },
+  {
+    "a_sport": "Rowing",
+    "a_event": "Lightweight Women's Double Sculls",
+    "b_sport": "Rowing",
+    "b_event": "Women's lightweight double sculls (2x)",
+    "sport": "Rowing",
+    "upstream_event": "Rowing Lightweight Double Sculls, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Foil Individual",
+    "b_sport": "Fencing",
+    "b_event": "Women's foil individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Foil, Individual, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Foil Team",
+    "b_sport": "Fencing",
+    "b_event": "Women's foil team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Foil, Team, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Épée Individual",
+    "b_sport": "Fencing",
+    "b_event": "Women's épée individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Épée, Individual, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Épée Team",
+    "b_sport": "Fencing",
+    "b_event": "Women's épée team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Épée, Team, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Sabre Individual",
+    "b_sport": "Fencing",
+    "b_event": "Women's sabre individual",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Sabre, Individual, Women"
+  },
+  {
+    "a_sport": "Fencing",
+    "a_event": "Women's Sabre Team",
+    "b_sport": "Fencing",
+    "b_event": "Women's sabre team",
+    "sport": "Fencing",
+    "upstream_event": "Fencing Sabre, Team, Women"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Women's Synchronised 3m Springboard",
+    "b_sport": "Diving",
+    "b_event": "Women's synchronized diving 3m springboard",
+    "sport": "Diving",
+    "upstream_event": "Diving Synchronized Springboard, Women"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Women's Synchronised 10m Platform",
+    "b_sport": "Diving",
+    "b_event": "Women's synchronized diving 10m platform",
+    "sport": "Diving",
+    "upstream_event": "Diving Synchronized Platform, Women"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Women's 3m Springboard",
+    "b_sport": "Diving",
+    "b_event": "Women's 3m springboard",
+    "sport": "Diving",
+    "upstream_event": "Diving Springboard, Women"
+  },
+  {
+    "a_sport": "Diving",
+    "a_event": "Women's 10m Platform",
+    "b_sport": "Diving",
+    "b_event": "Women's 10m platform",
+    "sport": "Diving",
+    "upstream_event": "Diving Platform, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 100m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 100m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 200m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 200m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 400m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 400m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 400 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 800m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 800m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 800 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 1500m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 1500m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 1,500 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 50m Freestyle",
+    "b_sport": "Swimming",
+    "b_event": "Women's 50m freestyle",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 50 metres Freestyle, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 100m Backstroke",
+    "b_sport": "Swimming",
+    "b_event": "Women's 100m backstroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Backstroke, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 200m Backstroke",
+    "b_sport": "Swimming",
+    "b_event": "Women's 200m backstroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Backstroke, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 100m Breaststroke",
+    "b_sport": "Swimming",
+    "b_event": "Women's 100m breaststroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Breaststroke, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 200m Breaststroke",
+    "b_sport": "Swimming",
+    "b_event": "Women's 200m breaststroke",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Breaststroke, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 100m Butterfly",
+    "b_sport": "Swimming",
+    "b_event": "Women's 100m butterfly",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 100 metres Butterfly, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 200m Butterfly",
+    "b_sport": "Swimming",
+    "b_event": "Women's 200m butterfly",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Butterfly, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 200m Individual Medley",
+    "b_sport": "Swimming",
+    "b_event": "Women's 200m individual medley",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 200 metres Individual Medley, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 400m Individual Medley",
+    "b_sport": "Swimming",
+    "b_event": "Women's 400m individual medley",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 400 metres Individual Medley, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 4 x 100m Freestyle Relay",
+    "b_sport": "Swimming",
+    "b_event": "Women's 4x100m freestyle relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 100 metres Freestyle Relay, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 4 x 200m Freestyle Relay",
+    "b_sport": "Swimming",
+    "b_event": "Women's 4x200m freestyle relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 200 metres Freestyle Relay, Women"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Women's 4 x 100m Medley Relay",
+    "b_sport": "Swimming",
+    "b_event": "Women's 4x100m medley relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 100 metres Medley Relay, Women"
+  },
+  {
+    "a_sport": "Athletics",
+    "a_event": "Women's 4 x 100m Relay",
+    "b_sport": "Athletics",
+    "b_event": "Women's 4x100m relay",
+    "sport": "Athletics",
+    "upstream_event": "Athletics 4 × 100 metres Relay, Women"
+  },
+  {
+    "a_sport": "Athletics",
+    "a_event": "Women's 4 x 400m Relay",
+    "b_sport": "Athletics",
+    "b_event": "Women's 4x400m relay",
+    "sport": "Athletics",
+    "upstream_event": "Athletics 4 × 400 metres Relay, Women"
+  },
+  {
+    "a_sport": "Canoe Sprint",
+    "a_event": "Women's Kayak Four 500m",
+    "b_sport": "Canoe Sprint",
+    "b_event": "Women's K-4 500m (kayak four)",
+    "sport": "Canoeing",
+    "upstream_event": "Canoe Sprint Kayak Fours (K4), 500 metres, Women"
+  },
+  {
+    "a_sport": "Badminton",
+    "a_event": "Women's Singles",
+    "b_sport": "Badminton",
+    "b_event": "Women's singles",
+    "sport": "Badminton",
+    "upstream_event": "Badminton Singles, Women"
+  },
+  {
+    "a_sport": "Badminton",
+    "a_event": "Women's Doubles",
+    "b_sport": "Badminton",
+    "b_event": "Women's doubles",
+    "sport": "Badminton",
+    "upstream_event": "Badminton Doubles, Women"
+  },
+  {
+    "a_sport": "Tennis",
+    "a_event": "Women's Singles",
+    "b_sport": "Tennis",
+    "b_event": "Women's singles",
+    "sport": "Tennis",
+    "upstream_event": "Tennis Singles, Women"
+  },
+  {
+    "a_sport": "Tennis",
+    "a_event": "Women's Doubles",
+    "b_sport": "Tennis",
+    "b_event": "Women's doubles",
+    "sport": "Tennis",
+    "upstream_event": "Tennis Doubles, Women"
+  },
+  {
+    "a_sport": "Table Tennis",
+    "a_event": "Women's Singles",
+    "b_sport": "Table Tennis",
+    "b_event": "Women's singles",
+    "sport": "Table Tennis",
+    "upstream_event": "Table Tennis Singles, Women"
+  },
+  {
+    "a_sport": "Table Tennis",
+    "a_event": "Women's Team",
+    "b_sport": "Table Tennis",
+    "b_event": "Women's team",
+    "sport": "Table Tennis",
+    "upstream_event": "Table Tennis Team, Women"
+  },
+  {
+    "a_sport": "Archery",
+    "a_event": "Mixed Team",
+    "b_sport": "Archery",
+    "b_event": "Mixed team (FITA Olympic round - 70m)",
+    "sport": "Archery",
+    "upstream_event": "Archery Team, Recurve, Mixed"
+  },
+  {
+    "a_sport": "Swimming",
+    "a_event": "Mixed 4 x 100m Medley Relay",
+    "b_sport": "Swimming",
+    "b_event": "Mixed 4x100m medley relay",
+    "sport": "Swimming",
+    "upstream_event": "Swimming 4 × 100 metres Medley Relay, Mixed"
+  },
+  {
+    "a_sport": "Athletics",
+    "a_event": "4 x 400m Relay Mixed",
+    "b_sport": "Athletics",
+    "b_event": "Mixed 4x400m relay",
+    "sport": "Athletics",
+    "upstream_event": "Athletics 4 × 400 metres Relay, Mixed"
+  },
+  {
+    "a_sport": "Judo",
+    "a_event": "Mixed Team",
+    "b_sport": "Judo",
+    "b_event": "Mixed team",
+    "sport": "Judo",
+    "upstream_event": "Judo Team, Mixed"
+  },
+  {
+    "a_sport": "Triathlon",
+    "a_event": "Mixed Relay",
+    "b_sport": "Triathlon",
+    "b_event": "Mixed team relay",
+    "sport": "Triathlon",
+    "upstream_event": "Triathlon Relay, Mixed"
+  },
+  {
+    "a_sport": "Artistic Swimming",
+    "a_event": "Team",
+    "b_sport": "Artistic Swimming",
+    "b_event": "Women's team",
+    "sport": "Synchronized Swimming",
+    "upstream_event": "Artistic Swimming Team, Women"
+  },
+  {
+    "a_sport": "Artistic Swimming",
+    "a_event": "Duet",
+    "b_sport": "Artistic Swimming",
+    "b_event": "Women's duet",
+    "sport": "Synchronized Swimming",
+    "upstream_event": "Artistic Swimming Duet, Women"
+  },
+  {
+    "a_sport": "Rhythmic Gymnastics",
+    "a_event": "Group All-Around",
+    "b_sport": "Gymnastics Rhythmic",
+    "b_event": "Women's group competition",
+    "sport": "Gymnastics",
+    "upstream_event": "Rhythmic Gymnastics Group, Women"
+  },
+  {
+    "a_sport": "Rhythmic Gymnastics",
+    "a_event": "Individual All-Around",
+    "b_sport": "Gymnastics Rhythmic",
+    "b_event": "Women's individual all-round",
+    "sport": "Gymnastics",
+    "upstream_event": "Rhythmic Gymnastics Individual, Women"
+  },
+  {
+    "a_sport": "Badminton",
+    "a_event": "Mixed Doubles",
+    "b_sport": "Badminton",
+    "b_event": "Mixed doubles",
+    "sport": "Badminton",
+    "upstream_event": "Badminton Doubles, Mixed"
+  },
+  {
+    "a_sport": "Table Tennis",
+    "a_event": "Mixed Doubles",
+    "b_sport": "Table Tennis",
+    "b_event": "Mixed doubles",
+    "sport": "Table Tennis",
+    "upstream_event": "Table Tennis Doubles, Mixed"
+  },
+  {
+    "a_sport": "Tennis",
+    "a_event": "Mixed Doubles",
+    "b_sport": "Tennis",
+    "b_event": "Mixed mixed doubles",
+    "sport": "Tennis",
+    "upstream_event": "Tennis Doubles, Mixed"
+  }
+]

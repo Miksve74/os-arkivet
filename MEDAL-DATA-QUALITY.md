@@ -21,3 +21,6 @@ v0.4.20: explicit 2026 country aliases (South Korea/KOR, United Kingdom/GBR, Cze
 
 
 v0.4.21: Korean delegation names can be matched with or without hyphens and given/family name ordering, provided the complete normalized characters match, the identity is unique within KOR, and the original event row is unique. Both reference medal lists must still agree. No blank-country recovery based on compacted names. The previous 683 corrections are protected by the live patch gate. Distinct team recipient lists and unsupported name changes are left unresolved.
+
+
+v0.4.22: Paris 2024 explicit crosswalk, first pass prioritizing team and relay events. Only existing unique original event rows are updated; two named recipient sources and exact normalized full names must agree. Blank-country recovery is allowed with the same strict criteria as 2026. Missing original events are not invented. Earlier corrections remain protected by live row-level regression.
