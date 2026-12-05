@@ -24,3 +24,6 @@ v0.4.21: Korean delegation names can be matched with or without hyphens and give
 
 
 v0.4.22: Paris 2024 explicit crosswalk, first pass prioritizing team and relay events. Only existing unique original event rows are updated; two named recipient sources and exact normalized full names must agree. Blank-country recovery is allowed with the same strict criteria as 2026. Missing original events are not invented. Earlier corrections remain protected by live row-level regression.
+
+
+v0.4.23: manually verified the six 2026 cross-country 4 × 7.5 km podium rosters against official FIS races 49730 and 49731; exact original athlete IDs, event rows and country anchors required. Regression checks require four unique medalists per podium team. No raw FIS result tables republished; only factual medal corrections.

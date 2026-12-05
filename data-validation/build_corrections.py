@@ -313,6 +313,19 @@ def main():
                     if key in prior:
                         if prior[key]["medal"]!=r["medal"]:raise ValueError("crosswalk conflicts with prior patch: "+str(key))
                     else:patches.append(r);prior[key]=r
+        # Manually checked official FIS podium rosters; exact upstream identity and existing event required.
+        official=json.loads((ROOT/"official_relay_2026.json").read_text())
+        prior={tuple(r[k] for k in ("id","year","season","sport","event")):r for r in patches}
+        for c in official:
+            same=[r for r in athletes if all(r[k]==c[k] for k in ("id","name","year","season","sport"))]
+            hits=[r for r in same if r["event"]==c["event"]]
+            assert len(hits)==1 and {r["noc"] for r in same if r["noc"]}=={c["noc"]}, ("official roster identity mismatch",c)
+            assert hits[0]["medal"] in ("",c["medal"]) and hits[0]["noc"] in ("",c["noc"]), ("official roster conflict",c)
+            key=tuple(c[k] for k in ("id","year","season","sport","event"))
+            if key in prior:
+                assert prior[key]["medal"]==c["medal"] and prior[key]["noc"]==c["noc"], ("official roster patch conflict",c)
+            elif not hits[0]["medal"] or not hits[0]["noc"]:
+                patches.append(c);prior[key]=c
         # Include prior roster-consensus 2026 method, but require that the
         # exact upstream row independently matches both source event labels.
         # The stricter method above is intentionally used for public patches.
