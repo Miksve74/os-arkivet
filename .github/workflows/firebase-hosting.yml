@@ -14,17 +14,42 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: read
+  actions: read
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Validate JavaScript before deployment
         run: |
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
+      - name: Select deployment path
+        id: path
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Compare against the last successful deployment, not just the previous commit.
+          # A cancelled or failed data release must never be skipped by a later UI push.
+          previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/firebase-hosting.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].head_sha // ""' || true)
+          echo "Previous successful deploy: $previous"
+          if python3 data-validation/deploy_path.py "$previous" "$GITHUB_SHA"; then
+            echo "full=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "full=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Reuse last published medal corrections
+        id: reuse
+        if: steps.path.outputs.full == 'false'
+        continue-on-error: true
+        run: |
+          curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o public/medal-corrections.json
+          python3 -c 'import json; p=json.load(open("public/medal-corrections.json")); assert isinstance(p,list) and len(p)>=1063; assert all(isinstance(r,dict) and all(k in r for k in ("id","name","year","season","noc","sport","event","medal")) for r in p); print("Reused",len(p),"published corrections")'
       - name: Verify corrected medals against full athlete database
+        if: steps.path.outputs.full == 'true' || steps.reuse.outcome != 'success'
         run: |
           curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
