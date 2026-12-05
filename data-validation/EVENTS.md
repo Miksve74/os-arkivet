@@ -1,0 +1,3 @@
+# Validator v1.3
+
+Compare full medal-event rosters among reciprocally matched identities in two 2026 reference lists. Require at least three matched medalists, exact equality of matched recipient/medal sets, reciprocal unique event signature, matching sport, and unique compatible upstream event row. Missing country in a participant row can be handled if identity and country are anchored in the same edition. Cross-country skiing relay/team sprint aliases preserve gender and distinguish individual and team sprint. Output remains unreviewed candidate rows, not automatic changes; event rosters are restricted to matched identities, so equality is not proof of completeness. No source raw data published. Official roster verification and source reuse terms still required.

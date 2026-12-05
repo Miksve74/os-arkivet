@@ -25,6 +25,8 @@ jobs:
         run: python data-validation/compare_sources.py
       - name: Build 2026 two-source candidate ledger
         run: python data-validation/ledger_2026.py
+      - name: Compare event-level medal rosters
+        run: python data-validation/event_ledger_2026.py
       - name: Publish audit summary
         run: |
           echo '## Olympic data audit' >> "$GITHUB_STEP_SUMMARY"
@@ -32,6 +34,7 @@ jobs:
           cat audit-output/summary.json >> "$GITHUB_STEP_SUMMARY"
           cat audit-output/comparison_summary.json >> "$GITHUB_STEP_SUMMARY"
           cat audit-output/ledger_2026_summary.json >> "$GITHUB_STEP_SUMMARY"
+          cat audit-output/events_2026_summary.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -48,4 +51,5 @@ jobs:
             audit-output/verified_corrections.csv
             audit-output/comparison_*.csv
             audit-output/ledger_2026_*.csv
+            audit-output/events_2026_*.csv
           retention-days: 30
