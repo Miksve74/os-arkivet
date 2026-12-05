@@ -28,7 +28,8 @@ jobs:
         run: |
           curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
-          node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
+          curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
+          PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
       - uses: actions/upload-artifact@v4
         with:
           name: released-medal-corrections
