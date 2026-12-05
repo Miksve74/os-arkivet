@@ -55,6 +55,20 @@ jobs:
           python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
           curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
           PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
+      - name: Build result coverage from the live publication baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/firebase-hosting.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].head_sha // ""')
+          code=$(curl --silent --show-error --retry 2 -L -H 'Cache-Control: no-cache' -w '%{http_code}' 'https://os-arkivet.web.app/results-coverage.json' -o /tmp/os-prior-coverage.json)
+          if [ "$code" = 200 ]; then
+            node data-validation/build_result_coverage.cjs /tmp/os-prior-coverage.json
+          elif [ "$code" = 404 ] && { [ -z "$previous" ] || ! git cat-file -e "$previous:data-validation/build_result_coverage.cjs"; }; then
+            node data-validation/build_result_coverage.cjs
+          else
+            echo "Could not read the previous publication coverage; refusing to reset history (HTTP $code)"
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: released-medal-corrections
