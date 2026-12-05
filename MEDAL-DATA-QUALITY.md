@@ -27,3 +27,6 @@ v0.4.22: Paris 2024 explicit crosswalk, first pass prioritizing team and relay e
 
 
 v0.4.23: manually verified the six 2026 cross-country 4 × 7.5 km podium rosters against official FIS races 49730 and 49731; exact original athlete IDs, event rows and country anchors required. Regression checks require four unique medalists per podium team. No raw FIS result tables republished; only factual medal corrections.
+
+
+v0.4.24: explicit role exclusions for two original 2026 Swedish curling coach rows (Andreas Prytz, Kristian Heldin Lindström), verified by World Curling gold reports and Swedish Olympic Committee. Remove only the exact non-athlete event rows, not their historical athlete careers; Johanna Heldin is a medal-winning alternate and retained. Regression tests assert exact 2- and 5-member Swedish gold rosters; corrected audit export includes exclusions. National medal tables unchanged. Other nations' coach rows require separate review.
