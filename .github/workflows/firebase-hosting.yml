@@ -55,6 +55,8 @@ jobs:
           python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
           curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
           PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
+      - name: Validate result supplements
+        run: node data-validation/validate_result_supplements.cjs
       - name: Build result coverage from the live publication baseline
         env:
           GH_TOKEN: ${{ github.token }}

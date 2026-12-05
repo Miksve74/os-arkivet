@@ -1,0 +1,1127 @@
+{
+  "schema": 1,
+  "year": "1924",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Comité Olympique Français, Les Jeux de la VIIIe Olympiade Paris 1924, rapport officiel, s. 670, 672, 674, 676 (https://curlit.com/PDF/OWG1924_ResultsBook.pdf). Självständigt transkriberade historiska fakta; kontroll av namn, lika tider och avvikelser mot Olympedia 956–960. Inga bilder eller modern källtext återpubliceras.",
+  "note": "Originalrapporten klassificerar de sex främsta; * anger övriga placeringar härledda från dokumenterade tider eller poäng. Vid lika tider delas placering. I mångkampen har Strøm och Moen båda 17 poäng men placering 4 respektive 5 enligt rapporten. Tider från parlistan används när den sammanfattade tabellen innehåller tryckfel (bl.a. Skutnabb 5 000 m, Kaskey 10 000 m). Deltagarlistor omfattar startande enligt arkivets rådata; ej startande anmälda ingår inte. Mångkampen inkluderar Tebbit som inte fullföljde alla distanser, även om originalrapportens deltagarantal avviker med en.",
+  "events": [
+    {
+      "event": "Speed Skating Men's 500 metres",
+      "title": "500 m, herrar",
+      "date": "1924-01-26",
+      "sourcePage": 670,
+      "rows": [
+        {
+          "id": "54713",
+          "name": "Charley Jewtraw",
+          "noc": "USA",
+          "rank": 1,
+          "time": "44.0",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "88902",
+          "name": "Oskar Olsen",
+          "noc": "NOR",
+          "rank": 2,
+          "time": "44.2",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "66838",
+          "name": "Roald Larsen",
+          "noc": "NOR",
+          "rank": 3,
+          "time": "44.8",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "120150",
+          "name": "Clas Thunberg",
+          "noc": "FIN",
+          "rank": 3,
+          "time": "44.8",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "128194",
+          "name": "Asser Wallenius",
+          "noc": "FIN",
+          "rank": 5,
+          "time": "45.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "12335",
+          "name": "Axel Blomqvist",
+          "noc": "SWE",
+          "rank": 6,
+          "time": "45.2",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "41876",
+          "name": "Charlie Gorman",
+          "noc": "CAN",
+          "rank": 7,
+          "time": "45.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "115907",
+          "name": "Harald Strøm",
+          "noc": "NOR",
+          "rank": 8,
+          "time": "45.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "81657",
+          "name": "Joe Moore",
+          "noc": "USA",
+          "rank": 8,
+          "time": "45.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "111842",
+          "name": "Julius Skutnabb",
+          "noc": "FIN",
+          "rank": 10,
+          "time": "46.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "12330",
+          "name": "Eric Blomgren",
+          "noc": "SWE",
+          "rank": 11,
+          "time": "46.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "57872",
+          "name": "Harry Kaskey",
+          "noc": "USA",
+          "rank": 12,
+          "time": "47.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "80825",
+          "name": "Sigurd Moen",
+          "noc": "NOR",
+          "rank": 13,
+          "time": "47.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "114848",
+          "name": "Bill Steinmetz",
+          "noc": "USA",
+          "rank": 14,
+          "time": "47.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "97807",
+          "name": "Léon Quaglia",
+          "noc": "FRA",
+          "rank": 15,
+          "time": "48.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "103457",
+          "name": "Alberts Rumba",
+          "noc": "LAT",
+          "rank": 16,
+          "time": "48.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "56185",
+          "name": "Leon Jucewicz",
+          "noc": "POL",
+          "rank": 17,
+          "time": "49.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "46529",
+          "name": "Albert Hassler",
+          "noc": "FRA",
+          "rank": 18,
+          "time": "50.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26585",
+          "name": "Louis De Ridder",
+          "noc": "BEL",
+          "rank": 19,
+          "time": "52.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "39340",
+          "name": "André Gegout",
+          "noc": "FRA",
+          "rank": 20,
+          "time": "53.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26786",
+          "name": "Georges de Wilde",
+          "noc": "FRA",
+          "rank": 21,
+          "time": "54.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "124642",
+          "name": "Gaston Van Hazebroeck",
+          "noc": "BEL",
+          "rank": 22,
+          "time": "55.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "28806",
+          "name": "Fred Dix",
+          "noc": "GBR",
+          "rank": 23,
+          "time": "56.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "124974",
+          "name": "Philippe Van Volckxsom",
+          "noc": "BEL",
+          "rank": 23,
+          "time": "56.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "116752",
+          "name": "Tom Sutton",
+          "noc": "GBR",
+          "rank": 25,
+          "time": "1:00.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "80830",
+          "name": "Marcel Moens",
+          "noc": "BEL",
+          "rank": 26,
+          "time": "1:02.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "49952",
+          "name": "Cyril Horn",
+          "noc": "GBR",
+          "rank": 27,
+          "time": "1:04.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        }
+      ]
+    },
+    {
+      "event": "Speed Skating Men's 1,500 metres",
+      "title": "1 500 m, herrar",
+      "date": "1924-01-27",
+      "sourcePage": 672,
+      "rows": [
+        {
+          "id": "120150",
+          "name": "Clas Thunberg",
+          "noc": "FIN",
+          "rank": 1,
+          "time": "2:20.8",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "66838",
+          "name": "Roald Larsen",
+          "noc": "NOR",
+          "rank": 2,
+          "time": "2:22.0",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "80825",
+          "name": "Sigurd Moen",
+          "noc": "NOR",
+          "rank": 3,
+          "time": "2:25.6",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "111842",
+          "name": "Julius Skutnabb",
+          "noc": "FIN",
+          "rank": 4,
+          "time": "2:26.6",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "115907",
+          "name": "Harald Strøm",
+          "noc": "NOR",
+          "rank": 5,
+          "time": "2:29.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "88902",
+          "name": "Oskar Olsen",
+          "noc": "NOR",
+          "rank": 6,
+          "time": "2:29.2",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "57872",
+          "name": "Harry Kaskey",
+          "noc": "USA",
+          "rank": 7,
+          "time": "2:29.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "54713",
+          "name": "Charley Jewtraw",
+          "noc": "USA",
+          "rank": 8,
+          "time": "2:31.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "81657",
+          "name": "Joe Moore",
+          "noc": "USA",
+          "rank": 8,
+          "time": "2:31.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "103457",
+          "name": "Alberts Rumba",
+          "noc": "LAT",
+          "rank": 10,
+          "time": "2:32.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "41876",
+          "name": "Charlie Gorman",
+          "noc": "CAN",
+          "rank": 11,
+          "time": "2:35.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "114848",
+          "name": "Bill Steinmetz",
+          "noc": "USA",
+          "rank": 12,
+          "time": "2:36.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "12335",
+          "name": "Axel Blomqvist",
+          "noc": "SWE",
+          "rank": 13,
+          "time": "2:36.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "97807",
+          "name": "Léon Quaglia",
+          "noc": "FRA",
+          "rank": 14,
+          "time": "2:37.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "56185",
+          "name": "Leon Jucewicz",
+          "noc": "POL",
+          "rank": 15,
+          "time": "2:42.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "39340",
+          "name": "André Gegout",
+          "noc": "FRA",
+          "rank": 16,
+          "time": "2:54.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "124642",
+          "name": "Gaston Van Hazebroeck",
+          "noc": "BEL",
+          "rank": 17,
+          "time": "2:54.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26786",
+          "name": "Georges de Wilde",
+          "noc": "FRA",
+          "rank": 18,
+          "time": "2:55.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26585",
+          "name": "Louis De Ridder",
+          "noc": "BEL",
+          "rank": 19,
+          "time": "3:01.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "124974",
+          "name": "Philippe Van Volckxsom",
+          "noc": "BEL",
+          "rank": 20,
+          "time": "3:14.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "80830",
+          "name": "Marcel Moens",
+          "noc": "BEL",
+          "rank": 21,
+          "time": "3:16.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "128194",
+          "name": "Asser Wallenius",
+          "noc": "FIN",
+          "rank": null,
+          "time": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    },
+    {
+      "event": "Speed Skating Men's 5,000 metres",
+      "title": "5 000 m, herrar",
+      "date": "1924-01-26",
+      "sourcePage": 674,
+      "rows": [
+        {
+          "id": "120150",
+          "name": "Clas Thunberg",
+          "noc": "FIN",
+          "rank": 1,
+          "time": "8:39.0",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "111842",
+          "name": "Julius Skutnabb",
+          "noc": "FIN",
+          "rank": 2,
+          "time": "8:48.4",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "66838",
+          "name": "Roald Larsen",
+          "noc": "NOR",
+          "rank": 3,
+          "time": "8:50.2",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "80825",
+          "name": "Sigurd Moen",
+          "noc": "NOR",
+          "rank": 4,
+          "time": "8:51.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "115907",
+          "name": "Harald Strøm",
+          "noc": "NOR",
+          "rank": 5,
+          "time": "8:54.6",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "11235",
+          "name": "Valentine Bialas",
+          "noc": "USA",
+          "rank": 6,
+          "time": "8:55.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "92205",
+          "name": "Frithjof Paulsen",
+          "noc": "NOR",
+          "rank": 7,
+          "time": "8:59.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "29432",
+          "name": "Richard Donovan",
+          "noc": "USA",
+          "rank": 8,
+          "time": "9:05.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "97807",
+          "name": "Léon Quaglia",
+          "noc": "FRA",
+          "rank": 9,
+          "time": "9:08.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "128194",
+          "name": "Asser Wallenius",
+          "noc": "FIN",
+          "rank": 10,
+          "time": "9:12.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "103457",
+          "name": "Alberts Rumba",
+          "noc": "LAT",
+          "rank": 11,
+          "time": "9:14.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "12330",
+          "name": "Eric Blomgren",
+          "noc": "SWE",
+          "rank": 12,
+          "time": "9:14.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "54713",
+          "name": "Charley Jewtraw",
+          "noc": "USA",
+          "rank": 13,
+          "time": "9:27.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "114848",
+          "name": "Bill Steinmetz",
+          "noc": "USA",
+          "rank": 14,
+          "time": "9:35.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "12335",
+          "name": "Axel Blomqvist",
+          "noc": "SWE",
+          "rank": 15,
+          "time": "9:48.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "56185",
+          "name": "Leon Jucewicz",
+          "noc": "POL",
+          "rank": 16,
+          "time": "10:05.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "124642",
+          "name": "Gaston Van Hazebroeck",
+          "noc": "BEL",
+          "rank": 17,
+          "time": "10:13.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "39340",
+          "name": "André Gegout",
+          "noc": "FRA",
+          "rank": 18,
+          "time": "10:15.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26786",
+          "name": "Georges de Wilde",
+          "noc": "FRA",
+          "rank": 19,
+          "time": "10:39.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "118995",
+          "name": "Albert Tebbit",
+          "noc": "GBR",
+          "rank": 20,
+          "time": "11:01.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "80830",
+          "name": "Marcel Moens",
+          "noc": "BEL",
+          "rank": 21,
+          "time": "11:30.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "41876",
+          "name": "Charlie Gorman",
+          "noc": "CAN",
+          "rank": null,
+          "time": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    },
+    {
+      "event": "Speed Skating Men's 10,000 metres",
+      "title": "10 000 m, herrar",
+      "date": "1924-01-27",
+      "sourcePage": 674,
+      "rows": [
+        {
+          "id": "111842",
+          "name": "Julius Skutnabb",
+          "noc": "FIN",
+          "rank": 1,
+          "time": "18:04.8",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "120150",
+          "name": "Clas Thunberg",
+          "noc": "FIN",
+          "rank": 2,
+          "time": "18:07.8",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "66838",
+          "name": "Roald Larsen",
+          "noc": "NOR",
+          "rank": 3,
+          "time": "18:12.2",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "92205",
+          "name": "Frithjof Paulsen",
+          "noc": "NOR",
+          "rank": 4,
+          "time": "18:13.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "115907",
+          "name": "Harald Strøm",
+          "noc": "NOR",
+          "rank": 5,
+          "time": "18:18.6",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "80825",
+          "name": "Sigurd Moen",
+          "noc": "NOR",
+          "rank": 6,
+          "time": "18:19.0",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "97807",
+          "name": "Léon Quaglia",
+          "noc": "FRA",
+          "rank": 7,
+          "time": "18:25.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "11235",
+          "name": "Valentine Bialas",
+          "noc": "USA",
+          "rank": 8,
+          "time": "18:34.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "29432",
+          "name": "Richard Donovan",
+          "noc": "USA",
+          "rank": 9,
+          "time": "18:57.0",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "128194",
+          "name": "Asser Wallenius",
+          "noc": "FIN",
+          "rank": 10,
+          "time": "19:03.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "103457",
+          "name": "Alberts Rumba",
+          "noc": "LAT",
+          "rank": 11,
+          "time": "19:14.6",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "81657",
+          "name": "Joe Moore",
+          "noc": "USA",
+          "rank": 12,
+          "time": "19:36.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "57872",
+          "name": "Harry Kaskey",
+          "noc": "USA",
+          "rank": 13,
+          "time": "19:45.2",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "56185",
+          "name": "Leon Jucewicz",
+          "noc": "POL",
+          "rank": 14,
+          "time": "20:40.8",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "39340",
+          "name": "André Gegout",
+          "noc": "FRA",
+          "rank": 15,
+          "time": "21:03.4",
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "26786",
+          "name": "Georges de Wilde",
+          "noc": "FRA",
+          "rank": null,
+          "time": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    },
+    {
+      "event": "Speed Skating Men's Allround",
+      "title": "Mångkamp, herrar",
+      "date": "1924-01-26–27",
+      "sourcePage": 676,
+      "resultLabel": "Poäng",
+      "rows": [
+        {
+          "id": "120150",
+          "name": "Clas Thunberg",
+          "noc": "FIN",
+          "rank": 1,
+          "time": null,
+          "score": 5.5,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "66838",
+          "name": "Roald Larsen",
+          "noc": "NOR",
+          "rank": 2,
+          "time": null,
+          "score": 9.5,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "111842",
+          "name": "Julius Skutnabb",
+          "noc": "FIN",
+          "rank": 3,
+          "time": null,
+          "score": 11,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "115907",
+          "name": "Harald Strøm",
+          "noc": "NOR",
+          "rank": 4,
+          "time": null,
+          "score": 17,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "80825",
+          "name": "Sigurd Moen",
+          "noc": "NOR",
+          "rank": 5,
+          "time": null,
+          "score": 17,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "97807",
+          "name": "Léon Quaglia",
+          "noc": "FRA",
+          "rank": 6,
+          "time": null,
+          "score": 25,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "103457",
+          "name": "Alberts Rumba",
+          "noc": "LAT",
+          "rank": 7,
+          "time": null,
+          "score": 27,
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "56185",
+          "name": "Leon Jucewicz",
+          "noc": "POL",
+          "rank": 8,
+          "time": null,
+          "score": 32,
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "39340",
+          "name": "André Gegout",
+          "noc": "FRA",
+          "rank": 9,
+          "time": null,
+          "score": 36,
+          "status": "OK",
+          "medal": "",
+          "inferredRank": true
+        },
+        {
+          "id": "128194",
+          "name": "Asser Wallenius",
+          "noc": "FIN",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "26786",
+          "name": "Georges de Wilde",
+          "noc": "FRA",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "124642",
+          "name": "Gaston Van Hazebroeck",
+          "noc": "BEL",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "12335",
+          "name": "Axel Blomqvist",
+          "noc": "SWE",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "12330",
+          "name": "Eric Blomgren",
+          "noc": "SWE",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "41876",
+          "name": "Charlie Gorman",
+          "noc": "CAN",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "46529",
+          "name": "Albert Hassler",
+          "noc": "FRA",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "28806",
+          "name": "Fred Dix",
+          "noc": "GBR",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "116752",
+          "name": "Tom Sutton",
+          "noc": "GBR",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "49952",
+          "name": "Cyril Horn",
+          "noc": "GBR",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "26585",
+          "name": "Louis De Ridder",
+          "noc": "BEL",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "124974",
+          "name": "Philippe Van Volckxsom",
+          "noc": "BEL",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "80830",
+          "name": "Marcel Moens",
+          "noc": "BEL",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "118995",
+          "name": "Albert Tebbit",
+          "noc": "GBR",
+          "rank": null,
+          "time": null,
+          "score": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

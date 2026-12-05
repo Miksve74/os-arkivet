@@ -1,0 +1,22 @@
+// Small reusable supplement check. Source/identity validation must also be performed before import.
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const html=fs.readFileSync('public/index.html','utf8');
+const files=JSON.parse(html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/)[1]);
+let count=0,events=0;
+for(const [scope,url] of Object.entries(files)){
+ const d=JSON.parse(fs.readFileSync('public/'+url,'utf8'));assert.equal([d.year,d.season,d.sport].join('|'),scope);
+ const seenEvents=new Set();
+ for(const e of d.events){
+  assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
+  const ids=new Set();
+  for(const r of e.rows){
+   assert(r.name&&r.noc&&['OK','DNF','DNS','DSQ'].includes(r.status),'invalid row/status');
+   if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
+   assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
+   if(r.status!=='OK')assert(r.rank==null,'non-finisher has rank');
+   if(r.medal)assert.equal(r.medal,({1:'Gold',2:'Silver',3:'Bronze'})[r.rank],'medal/rank mismatch');
+   count++;
+  }
+ }
+}
+console.log('RESULT SUPPLEMENT CHECK',events,'events',count,'rows');
