@@ -5,6 +5,7 @@ from ledger_2026 import folded
 from event_ledger_2026 import discipline
 from validate_medals import read,download,MEDALS
 ANALYT="https://raw.githubusercontent.com/sainsdataid/olympics-medalist-dataset/d598b149fb0d238389023f546764d06db21bc5ee/all_olympic_medalists.csv"
+TOKYO="https://raw.githubusercontent.com/EDJNet/olympics2020nuts/6a3abd673737fe3ffdf30ac5580be670b68fe039/medalists_all.csv"
 PIN="https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/"
 def names(v):return folded(v)
 def sk(v):
@@ -12,7 +13,7 @@ def sk(v):
     return {"artistic gymnastics":"gymnastics","road cycling":"cycling road","cycling":"cycling","cycling road":"cycling road","cycling track":"cycling track","track cycling":"cycling track","hockey ice":"hockey ice","ice hockey":"hockey ice"}.get(k,k)
 def event(v,sp):
     v=v.casefold().replace("’","'").replace("×"," x ")
-    v=re.sub(r"^.*? at the 2026 winter olympics\s*[–—-]\s*","",v)
+    v=re.sub(r"^.*? at the (?:2020 summer|2026 winter) olympics\s*[–—-]\s*","",v)
     v=re.sub(r"\(olympic\)","",v)
     # Strip leading sport label only, never words within the actual event.
     if v.startswith(sp.casefold()+" "):v=v[len(sp)+1:]
@@ -50,6 +51,23 @@ def read_analyt(path):
                 n=n.strip()
                 if len(names(n))<2:continue
                 yield dict(year="2020" if r["year"]=="2021" and "tokyo" in r["games"].casefold() else r["year"],season=r["season"],noc=r["country_code"],name=n,ref_id=n,sport=r["sport"],event=r["event_gender"]+" "+r["event_name"],medal=r["medal"])
+def read_tokyo(path,nations):
+    idx=C.defaultdict(set)
+    for r in nations:
+        if r["year"]=="2020":idx[names(r["country"])].add(r["noc"])
+    aliases={"united states of america":"USA","great britain":"GBR","united kingdom":"GBR","russian olympic committee":"ROC","republic of korea":"KOR","south korea":"KOR","chinese taipei":"TPE","hong kong":"HKG","turkey":"TUR","türkiye":"TUR","people's republic of china":"CHN"}
+    with open(path,encoding="utf-8-sig",newline="") as f:
+        for r in csv.DictReader(f):
+            m=r["medal"].title()
+            if m not in MEDALS:continue
+            c=r["country_medal"];nocs=idx[names(c)]
+            noc=next(iter(nocs)) if len(nocs)==1 else aliases.get(c.casefold(),"")
+            if not noc:continue
+            sp=r["event_part_of"]
+            if not sp or "olympics" in sp.casefold():sp=re.sub(r"\s+at the 2020 summer olympics.*$","",r["event_sport"],flags=re.I)
+            ev=r["event_name"]
+            # Sports with a single team tournament can omit the event suffix.
+            yield dict(year="2020",season="Summer",noc=noc,name=r["medalist_name"],ref_id=r["medalist_wikidata_id"],sport=sp,event=ev,medal=m)
 def match(athletes,A,B,label):
     # All rows are indexed by edition and full normalized name. Require exact
     # name token equality, same country, stable unique original ID and one row.
@@ -105,6 +123,11 @@ def main():
             if other:
                 download(src[other],d/"b.csv");b=list(read_source(other,d/"b.csv",nations))
             else:b=analyt
+            if ident=="history":
+                download(TOKYO,d/"tokyo.csv");tokyo=list(read_tokyo(d/"tokyo.csv",nations))
+                if not tokyo:raise ValueError("empty Tokyo reference")
+                patches.extend(match(athletes,[r for r in a if r["year"]=="2020"],tokyo,"history+EDJNet Tokyo"))
+                a=[r for r in a if r["year"]!="2020"]
             if not a or not b:raise ValueError("empty source")
             patches.extend(match(athletes,a,b,ident+"+"+(other or "olympanalyt")))
         # Include prior roster-consensus 2026 method, but require that the

@@ -9,6 +9,9 @@ on:
       - '.firebaserc'
       - '.github/workflows/firebase-hosting.yml'
   workflow_dispatch:
+concurrency:
+  group: os-arkivet-live
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
