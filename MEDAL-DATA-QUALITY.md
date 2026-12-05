@@ -9,3 +9,6 @@ v0.4.16: restoration of missing event rows is limited to already identified athl
 
 
 v0.4.17: add strict tournament label equivalence for team-only sports. Individual recipients must be explicitly present in both reference lists, unique identity and one matching original row; variants such as beach/indoor volleyball and 3x3/5x5 basketball are kept separate. No inferred medal recipients. Deployment checks existing correction-count floor (491) and known career totals for Klæbo, Phelps and Lewis. This is a count guard, not a row-by-row historical patch preservation guarantee.
+
+
+v0.4.18: explicit crosswalk for the 116 events of Milano-Cortina 2026, keyed by exact source event labels and original event name. The Wikipedia/Wikidata event title is used rather than the sometimes missing/misclassified sport field. Both individual recipient lists must agree; missing identities, one-source results and conflicts remain in the audit report. Existing patches take precedence and conflicting additions fail the build. Crosswalk based on the three pinned source files and event naming checked against https://www.olympedia.org/editions/72/result. This is not a full official roster audit. No changes to national medal tables.
