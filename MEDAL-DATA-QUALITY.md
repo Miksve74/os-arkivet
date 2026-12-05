@@ -18,3 +18,6 @@ v0.4.19: a missing country may be restored for a 2026 medal row only when both p
 
 
 v0.4.20: explicit 2026 country aliases (South Korea/KOR, United Kingdom/GBR, Czech Republic/CZE) are valid only when the NOC exists in the original medal table; ambiguity remains unresolved. Secondary full-name transliteration (ue/u, aa/a) is restricted to unique same-country identities with one exact crosswalk event row. No blank-country recovery via this new alias rule. Both references must agree on the individual award. Previous live correction rows are protected by the deployment gate.
+
+
+v0.4.21: Korean delegation names can be matched with or without hyphens and given/family name ordering, provided the complete normalized characters match, the identity is unique within KOR, and the original event row is unique. Both reference medal lists must still agree. No blank-country recovery based on compacted names. The previous 683 corrections are protected by the live patch gate. Distinct team recipient lists and unsupported name changes are left unresolved.

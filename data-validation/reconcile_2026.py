@@ -39,6 +39,25 @@ def alternate_match(ref,ev,u,idx):
     k=next(iter(ids))
     hits=[r for r in u[k] if r["sport"]==ev["sport"] and r["event"]==ev["upstream_event"]]
     return {k} if len(hits)==1 else set()
+def compact_korean(v):
+    from itertools import permutations
+    ts=names(v)
+    if not 2<=len(ts)<=4 or any(len(t)<2 for t in ts):return set()
+    return {"".join(p) for p in permutations(ts)}
+def korean_index(u):
+    idx=C.defaultdict(set)
+    for k,rs in u.items():
+        nocs={r["noc"] for r in rs if r["noc"]}
+        if nocs!={"KOR"}:continue
+        for r in rs:
+            for sig in compact_korean(r["name"]):idx[k[0],k[1],sig].add(k)
+    return idx
+def korean_match(ref,ev,u,idx):
+    if ref["noc"]!="KOR":return set()
+    ids=set().union(*(idx[ref["year"],ref["season"],s] for s in compact_korean(ref["name"])))
+    if len(ids)!=1:return set()
+    k=next(iter(ids))
+    return {k} if sum(r["sport"]==ev["sport"] and r["event"]==ev["upstream_event"] for r in u[k])==1 else set()
 def recover_blank_country(ref,ev,u,all_names):
     # Only a complete exact normalized name, unique across the entire edition.
     # No alias matching for country recovery, no new people or participation rows.
@@ -57,6 +76,7 @@ def reconcile(athletes,A,B):
     absent=set(event_index)-catalog
     assert not absent,("crosswalk upstream event missing",sorted(absent))
     alt=alternate_index(u)
+    kor=korean_index(u)
     all_names=C.defaultdict(set)
     for k,rs in u.items():
         for r in rs:all_names[k[0],k[1],names(r['name'])].add(k)
@@ -80,6 +100,9 @@ def reconcile(athletes,A,B):
             if not ids:
                 ids=alternate_match(ref,ev,u,alt)
                 if ids:stats[side+"_alternate_transliteration"]+=1
+            if not ids:
+                ids=korean_match(ref,ev,u,kor)
+                if ids:stats[side+"_korean_name_match"]+=1
             if not ids:
                 recovered=recover_blank_country(ref,ev,u,all_names)
                 if recovered is not None:ids={recovered};stats[side+"_blank_country_matched"]+=1
