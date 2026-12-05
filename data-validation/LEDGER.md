@@ -1,0 +1,3 @@
+# Validator v1.2: 2026 medal ledger
+
+Internal read-only candidate ledger based on agreement of two reference lists in athlete, country, medal counts and discipline-level medal counts. Uses reciprocal unique name matching with conservative alternate transliterations. It does NOT certify event-level equivalence or source independence. Existing participant rows remain unchanged. Candidate totals are not added to original totals: if approved later they replace the corresponding edition totals only. No live app integration until evidence and data reuse terms reviewed. Missing or ambiguous identities remain unresolved. Reference overlap does not guarantee independent verification.
