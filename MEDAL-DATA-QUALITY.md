@@ -15,3 +15,6 @@ v0.4.18: explicit crosswalk for the 116 events of Milano-Cortina 2026, keyed by 
 
 
 v0.4.19: a missing country may be restored for a 2026 medal row only when both pinned individual-recipient sources agree on the exact normalized full name, country, medal and crosswalk event, the original athlete ID is unique by name in that edition, and all original rows for that edition have no country. No alias-based recovery or new rows under this rule. Other rows with unknown country are not inferred. The deploy gate compares each previous live correction by identity, event, country, medal and add/update action against the newly generated patch file, in addition to the count floor and career checks. Unverified source reuse terms and remaining discrepancies still require review.
+
+
+v0.4.20: explicit 2026 country aliases (South Korea/KOR, United Kingdom/GBR, Czech Republic/CZE) are valid only when the NOC exists in the original medal table; ambiguity remains unresolved. Secondary full-name transliteration (ue/u, aa/a) is restricted to unique same-country identities with one exact crosswalk event row. No blank-country recovery via this new alias rule. Both references must agree on the individual award. Previous live correction rows are protected by the deployment gate.

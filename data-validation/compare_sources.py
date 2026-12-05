@@ -10,10 +10,20 @@ def tokens(v):
 def namekey(v):return tokens(v)
 def year(v):return str(int(float(v)))
 def medal(v):return v.strip().split()[0].title() if v.strip() else ""
-def read_source(kind,path,nations):
+# Explicit delegation aliases, only for the 2026 edition and only when
+# that NOC actually exists in the original medal table.
+COUNTRY_ALIASES_2026={"South Korea":"KOR","United Kingdom":"GBR","Czech Republic":"CZE"}
+def country_index_2026(nations):
     country=C.defaultdict(set)
+    valid=set()
     for r in nations:
-        if r["year"]=="2026":country[tokens(r["country"])].add(r["noc"])
+        if r["year"]=="2026" and r["season"]=="Winter":
+            country[tokens(r["country"])].add(r["noc"]);valid.add(r["noc"])
+    for label,noc in COUNTRY_ALIASES_2026.items():
+        if noc in valid:country[tokens(label)].add(noc)
+    return country
+def read_source(kind,path,nations):
+    country=country_index_2026(nations)
     with open(path,encoding="utf-8-sig",newline="") as f:
         for r in csv.DictReader(f):
             if kind=="history":

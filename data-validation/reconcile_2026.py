@@ -14,6 +14,31 @@ def crosswalk():
     u={(norm(x["sport"]),norm(x["upstream_event"])):x for x in rows}
     assert len(a)==len(b)==len(u)==116
     return a,b,u
+def alternate_name(v):
+    # Secondary transliteration only, never used to override an exact match.
+    # Preserve complete name tokens; no edit distance or initials.
+    return tuple(sorted(t.replace("ue","u").replace("aa","a") for t in names(v)))
+def alternate_index(u):
+    idx=C.defaultdict(set)
+    for k,rs in u.items():
+        nocs={r["noc"] for r in rs if r["noc"]}
+        if len(nocs)!=1:continue
+        noc=next(iter(nocs))
+        for r in rs:
+            ts=alternate_name(r["name"])
+            if len(ts)>=2 and all(len(t)>1 for t in ts):
+                idx[k[0],k[1],noc,ts].add(k)
+    return idx
+def alternate_match(ref,ev,u,idx):
+    ts=alternate_name(ref["name"])
+    if len(ts)<2 or any(len(t)<2 for t in ts):return set()
+    ids=idx[ref["year"],ref["season"],ref["noc"],ts]
+    # Require unique identity before event filtering; do not resolve a
+    # name collision by guessing from medal eligibility.
+    if len(ids)!=1:return set()
+    k=next(iter(ids))
+    hits=[r for r in u[k] if r["sport"]==ev["sport"] and r["event"]==ev["upstream_event"]]
+    return {k} if len(hits)==1 else set()
 def recover_blank_country(ref,ev,u,all_names):
     # Only a complete exact normalized name, unique across the entire edition.
     # No alias matching for country recovery, no new people or participation rows.
@@ -31,6 +56,7 @@ def reconcile(athletes,A,B):
     catalog={(norm(r["sport"]),norm(r["event"])) for rs in u.values() for r in rs}
     absent=set(event_index)-catalog
     assert not absent,("crosswalk upstream event missing",sorted(absent))
+    alt=alternate_index(u)
     all_names=C.defaultdict(set)
     for k,rs in u.items():
         for r in rs:all_names[k[0],k[1],names(r['name'])].add(k)
@@ -51,6 +77,9 @@ def reconcile(athletes,A,B):
             if not ids and all(len(t)>1 for t in ts):
                 pool=set().union(*(short[(*base,pair)] for pair in set(combinations(ts,2))))
                 ids={k for k in pool if any(r["sport"]==ev["sport"] and r["event"]==ev["upstream_event"] and abs(len(ts)-len(names(r["name"])))<=3 and (C.Counter(ts)<=C.Counter(names(r["name"])) or C.Counter(names(r["name"]))<=C.Counter(ts)) for r in u[k])}
+            if not ids:
+                ids=alternate_match(ref,ev,u,alt)
+                if ids:stats[side+"_alternate_transliteration"]+=1
             if not ids:
                 recovered=recover_blank_country(ref,ev,u,all_names)
                 if recovered is not None:ids={recovered};stats[side+"_blank_country_matched"]+=1
