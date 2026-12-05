@@ -33,3 +33,6 @@ v0.4.24: explicit role exclusions for two original 2026 Swedish curling coach ro
 
 
 v0.4.25: audited all nine 2026 curling medal rosters against official Olympic Medallists reports (World Curling/Omega, CURXTEAM2/CURMTEAM4/CURWTEAM4 92B v2.0). Exactly 36 athlete medal rows, including six team alternates. Nine original coach rows excluded only for the specified edition/event; historical athlete records preserved. Exact roster and total regression tests cover all three events. No changes to national medal counts.
+
+
+v0.5.0: dedicated sport directory and medal result explorer, plus sport-filtered national medal leagues and historical charts. Unfiltered national totals still use the published medal_table_summary.csv. Sport-specific totals are derived from corrected individual participant data. Identified teams count once per edition, country, event and medal; identified individual events preserve distinct medal-winning athletes (including ties); uncertain historical events are grouped conservatively. Multiple same-country team awards or incomplete participation data can understate sport totals, so the UI labels them as archive-derived and provisional. Tests cover six official relay teams, curling, same-country individual ties, missing medal years and country filters. No additional downloads at startup.

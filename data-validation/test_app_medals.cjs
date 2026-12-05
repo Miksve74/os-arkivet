@@ -37,3 +37,20 @@ const people=[...peopleMap.values()];for(const p of people)p.summary=api.summari
 for(const [filter,order,id,g,s,b] of [[{},'gold','94406',23,3,2],[{season:'Summer'},'gold','94406',23,3,2],[{season:'Winter'},'gold','136452',11,1,1],[{country:'NOR',season:'Winter'},'gold','136452',11,1,1],[{},'total','94406',23,3,2]]){const x=rankOlympians(people,filter,order)[0];assert.equal(x.id,id);assert.deepEqual([x.g,x.s,x.b],[g,s,b]);assert.equal(x.rank,1)}
 const sample=[{id:'a',name:'A',records:[{year:'2024',season:'Summer',sport:'Swimming',event:'A',medal:'Gold',noc:'SWE'},{year:'2024',season:'Summer',sport:'Swimming',event:'A',medal:'Gold',noc:'SWE'},{year:'2026',season:'Winter',sport:'Skiing',event:'B',medal:'Silver',noc:'NOR'}]},{id:'b',name:'B',records:[{year:'2024',season:'Summer',sport:'Swimming',event:'C',medal:'Gold',noc:'SWE'}]},{id:'c',name:'C',records:[{year:'2024',season:'Summer',sport:'Swimming',event:'D',medal:'Bronze',noc:'SWE'}]}];
 assert.deepEqual(rankOlympians(sample,{country:'SWE'},'gold').map(r=>[r.id,r.rank,r.total]),[['a',1,1],['b',1,1],['c',3,1]]);assert.deepEqual(rankOlympians(sample,{season:'Winter'},'total').map(r=>[r.id,r.total]),[['a',1]]);console.log('OLYMPIAN_RANKINGS PASS season/country/ranking/ties/dedup');
+
+const sportCode=html.slice(html.indexOf("function sportAwardKind("),html.indexOf("let sportIndex="));
+const sportAPI=new Function(sportCode+"return {sportMedalAwards,aggregateSportAwards,sportAwardKind};")();
+const winterSki=data.filter(r=>r.year==='2026'&&r.season==='Winter'&&r.sport==='Cross Country Skiing');
+const norwayRelay=sportAPI.sportMedalAwards(winterSki).filter(r=>r.noc==='NOR'&&r.medal==='Gold'&&r.event.includes('Relay (4 × 7.5 kilometres)'));
+assert.equal(norwayRelay.length,2,'two national relay golds, not eight individual medals');
+const curl=data.filter(r=>r.year==='2026'&&r.season==='Winter'&&r.sport==='Curling');
+const curlingNations=sportAPI.aggregateSportAwards(sportAPI.sportMedalAwards(curl),{byNation:true});
+assert.equal(curlingNations.find(r=>r.noc==='SWE').g,2);
+assert.equal(curlingNations.reduce((n,r)=>n+r.total,0),9);
+const baseSportRow={year:'2024',season:'Summer',sport:'Swimming',event:'100 metres Freestyle, Men',noc:'USA',medal:'Silver'};
+const tied=[{...baseSportRow,id:'1'},{...baseSportRow,id:'2'},{...baseSportRow,id:'2'}];
+assert.equal(sportAPI.sportMedalAwards(tied).length,2,'preserve individual same-country ties and remove duplicate rows');
+const ss=sportAPI.aggregateSportAwards(sportAPI.sportMedalAwards(tied),{country:'USA',editions:[{year:'2024',season:'Summer'},{year:'2020',season:'Summer'}]});
+assert.deepEqual(ss.map(r=>[r.year,r.total]),[['2024',2],['2020',0]]);
+assert.equal(sportAPI.aggregateSportAwards(sportAPI.sportMedalAwards(tied),{country:'SWE',byNation:true}).length,0);
+console.log('SPORT_STATISTICS PASS team deduplication, individual ties, zero editions and nation filters');
