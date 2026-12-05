@@ -49,7 +49,7 @@ def read_analyt(path):
             for n in r["athletes"].split(","):
                 n=n.strip()
                 if len(names(n))<2:continue
-                yield dict(year=r["year"],season=r["season"],noc=r["country_code"],name=n,ref_id=n,sport=r["sport"],event=r["event_gender"]+" "+r["event_name"],medal=r["medal"])
+                yield dict(year="2020" if r["year"]=="2021" and "tokyo" in r["games"].casefold() else r["year"],season=r["season"],noc=r["country_code"],name=n,ref_id=n,sport=r["sport"],event=r["event_gender"]+" "+r["event_name"],medal=r["medal"])
 def match(athletes,A,B,label):
     # All rows are indexed by edition and full normalized name. Require exact
     # name token equality, same country, stable unique original ID and one row.
