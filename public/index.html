@@ -349,18 +349,19 @@ function loadResults(year,season,sport){
  return resultFileCache.get(url);
 }
 const resultStatus={OK:'Fullföljde',DNF:'Bröt',DNS:'Startade inte',DSQ:'Diskvalificerad'};
-function resultPlace(row){return row.rank!=null?({1:'🥇',2:'🥈',3:'🥉'}[row.rank]||String(row.rank))+(row.inferredRank?'*':''):(resultStatus[row.status]||row.status||'–')}
+function resultPlace(row){const medal=row.stage?({Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[row.medal]):({1:'🥇',2:'🥈',3:'🥉'}[row.rank]);return row.rank!=null?(medal||String(row.rank))+(row.inferredRank?'*':''):(resultStatus[row.status]||row.status||'–')}
 function resultTime(row){return row.score!=null?String(row.score).replace('.',','):row.time?String(row.time).replace('.',','):'–'}
 function resultPerson(row){
  const id=row.id?'id:'+row.id:'';
  return id&&personIndex.has(id)?'<button type="button" class="drill" data-result-person="'+esc(id)+'">'+esc(row.name)+'</button>':esc(row.name);
 }
+function resultSections(e){if(!e.phaseFormat)return [e];const q=e.rows.map(r=>({...r,...r.qualification,stage:'qualification',medal:''})).sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity));const f=e.rows.filter(r=>r.stage==='final').sort((a,b)=>a.rank-b.rank);return [{...e,title:e.title+' – Final',date:e.phaseRules.finalDate,rows:f},{...e,title:e.title+' – Kval',date:e.phaseRules.qualificationDate,rows:q}];}
 function fullResultsHTML(d,country='',event=''){
- const selected=d.events.filter(e=>!event||e.event===event);
+ const selected=d.events.filter(e=>!event||e.event===event).flatMap(resultSections);
  return selected.map(e=>{
   const all=e.rows,rows=all.filter(r=>!country||r.noc===country);
   const started=all.filter(r=>r.status!=='DNS').length,finished=all.filter(r=>r.status==='OK').length;
-  return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+started+' startande · '+finished+' fullföljde</p><div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Idrottare</th><th>Nation</th><th>'+esc(e.resultLabel||'Tid')+'</th></tr></thead><tbody>'+rows.map(r=>'<tr><td class="fullResultPlace">'+esc(resultPlace(r))+'</td><td>'+resultPerson(r)+'</td><td><span class="fullResultNation">'+flagHTML(r.noc)+esc(r.noc)+'</span></td><td class="fullResultTime">'+esc(resultTime(r))+'</td></tr>').join('')+'</tbody></table></div>'+(rows.length?'':'<p class="note">Inga resultat för vald nation.</p>')+'</article>';
+  return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+started+' startande · '+finished+' fullföljde</p><div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Idrottare</th><th>Nation</th><th>'+esc(e.resultLabel||(e.resultType==='score'?'Poäng':'Tid'))+'</th></tr></thead><tbody>'+rows.map(r=>'<tr><td class="fullResultPlace">'+esc(resultPlace(r))+'</td><td>'+resultPerson(r)+'</td><td><span class="fullResultNation">'+flagHTML(r.noc)+esc(r.noc)+'</span></td><td class="fullResultTime">'+esc(resultTime(r))+'</td></tr>').join('')+'</tbody></table></div>'+(rows.length?'':'<p class="note">Inga resultat för vald nation.</p>')+'</article>';
  }).join('')+'<p class="note">'+esc(d.note)+'</p><p class="note">Källa: '+esc(d.source)+'</p>';
 }
 function bindResultPeople(root,onBack){
@@ -386,7 +387,7 @@ function profileResultSlot(records){
  const root=document.createElement('section');root.className='gamePanel';const head=document.createElement('h3');head.textContent='Fullständiga tävlingsresultat';const button=document.createElement('button');button.type='button';button.className='gameExplore';button.textContent='Visa placeringar och resultat ›';root.append(head,button);
  const anchor=$('detailBody').querySelector('.profileMetrics');if(anchor)anchor.before(root);else $('detailBody').append(root);
  button.onclick=async()=>{button.disabled=true;button.textContent='Hämtar resultat…';try{
- const ids=new Set(records.map(r=>r.id).filter(Boolean));const found=(await Promise.all(scopes.map(r=>loadResults(r.year,r.season,r.sport)))).flatMap(d=>d.events.flatMap(e=>e.rows.filter(x=>x.id&&ids.has(x.id)&&records.some(r=>r.id===x.id&&r.year===d.year&&r.season===d.season&&r.sport===d.sport&&r.event===e.event)).map(x=>({year:d.year,title:e.title,...x}))));
+ const ids=new Set(records.map(r=>r.id).filter(Boolean));const found=(await Promise.all(scopes.map(r=>loadResults(r.year,r.season,r.sport)))).flatMap(d=>d.events.flatMap(e=>e.rows.filter(x=>x.id&&ids.has(x.id)&&records.some(r=>r.id===x.id&&r.year===d.year&&r.season===d.season&&r.sport===d.sport&&r.event===e.event)).flatMap(x=>e.phaseFormat?[...(x.stage==='final'?[{year:d.year,title:e.title+' – Final',...x}]:[]),{year:d.year,title:e.title+' – Kval',...x,...x.qualification,stage:'qualification',medal:''}]:[{year:d.year,title:e.title,...x}])));
  if(!root.isConnected)return;button.remove();root.insertAdjacentHTML('beforeend',found.length?'<div class="fullResultScroll"><table><thead><tr><th>OS</th><th>Gren</th><th>Plats</th><th>Resultat</th></tr></thead><tbody>'+found.map(r=>'<tr><td>'+esc(r.year)+'</td><td>'+esc(r.title)+'</td><td>'+esc(resultPlace(r))+'</td><td>'+esc(resultTime(r))+'</td></tr>').join('')+'</tbody></table></div><p class="note">* Placering efter sluttid där originalrapporten saknar formell placering.</p>':'<p>Inga matchade resultat.</p>');
  }catch{if(root.isConnected){button.disabled=false;button.textContent='Försök hämta resultaten igen';}}};
 }

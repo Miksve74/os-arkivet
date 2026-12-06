@@ -1,5 +1,6 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
+const {validatePhases}=require("./phase-results.cjs");
 function prepare(b,raw,reg,old,known=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
@@ -23,6 +24,7 @@ function prepare(b,raw,reg,old,known=[]){
   need(["time","score","rank"].includes(e.resultType),"unsupported resultType");
   need(!data.events.some(x=>x.event===e.event),"already registered event "+e.event);
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
+  validatePhases(e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
@@ -49,10 +51,11 @@ function prepare(b,raw,reg,old,known=[]){
    else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique,reviewCandidates:eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id).map(x=>({id:x.id,rawName:x.name,medal:x.medal}))});
    if(r.id!=null&&String(r.id)!==id)issues.push({event:e.event,name:r.name,reason:"provided ID conflict"});
    let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
-   if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;rows.push(row);
+   if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
-  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;data.events.push(ev);added+=rows.length;addedEvents++;
+  if(e.phaseFormat){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
+  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.resultLabel)ev.resultLabel=e.resultLabel;if(e.phaseFormat){ev.phaseFormat=e.phaseFormat;ev.phaseRules=e.phaseRules;validatePhases(ev);}if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;data.events.push(ev);added+=rows.length;addedEvents++;
  }
  if(issues.length)return {issues,added:0,addedEvents:0,matched,dns};
  if(old&&!data.source.includes(b.sourceUrl))data.source+="; "+b.source+" ("+b.sourceUrl+")";
@@ -89,6 +92,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("GYMNASTICS PHASE TESTS",require("./phase-results.cjs").selftest(JSON.parse(fs.readFileSync("results-drafts/2024-gymnastics-women-vault-phases.json","utf8"))));
  if(process.argv[2]!=="--selftest"){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");

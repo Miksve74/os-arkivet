@@ -69,7 +69,15 @@ jobs:
             sleep 2
           done
           test -n "$active"
+          # A UI/schema change in the same push can start hosting. Never cancel it.
+          for attempt in $(seq 1 36); do
+            if [ "$active" = 0 ]; then break; fi
+            sleep 10
+            active=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?branch=main&per_page=50" --jq '[.workflow_runs[] | select(.name == "Deploy OS-arkivet" and .status != "completed")] | length')
+          done
           test "$active" = 0
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
           git config user.name "OS Result Import"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "Import validated Olympic result batches"
