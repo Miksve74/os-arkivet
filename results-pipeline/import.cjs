@@ -1,6 +1,6 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
-function prepare(b,raw,reg,old){
+function prepare(b,raw,reg,old,known=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
  need(str(b.source)&&/^https:\/\//.test(b.sourceUrl||"")&&str(b.rights)&&b.sourceVerified===true,"missing source/rights attestation");
@@ -11,6 +11,12 @@ function prepare(b,raw,reg,old){
  const data=old?JSON.parse(JSON.stringify(old)):{schema:1,year:b.year,season:b.season,sport:b.sport,source:b.source+" ("+b.sourceUrl+")",note:b.note||"",events:[]};
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
+ const knownNames=new Map();
+ for(const d of known){if(d.year!==b.year||d.season!==b.season||d.sport!==b.sport)continue;
+  for(const e of d.events)for(const r of e.rows)if(r.id&&r.name&&r.noc){
+   const k=JSON.stringify([r.noc,norm(r.name)]),ids=knownNames.get(k)||new Set();ids.add(String(r.id));knownNames.set(k,ids);
+  }
+ }
  const issues=[];let added=0,matched=0,dns=0,addedEvents=0;
  for(const e of b.events){
   need(str(e.event)&&str(e.title)&&str(String(e.sourcePage??""))&&Number.isSafeInteger(e.expectedRows)&&e.expectedRows>0&&Array.isArray(e.rows)&&e.rows.length===e.expectedRows&&e.complete===true,"incomplete event "+e.event);
@@ -32,10 +38,15 @@ function prepare(b,raw,reg,old){
     need(!candidates.length,"unnecessary alias "+label);
     candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.reviewedAlias.rawName)]))||[]).filter(x=>x.id===r.reviewedAlias.id);
    }
+   // Reuse only already published mappings with a matching raw event and NOC.
+   if(!candidates.length&&!r.reviewedAlias){
+    const previous=knownNames.get(name);
+    if(previous&&previous.size===1)candidates=eventRows.get(e.event).filter(x=>x.noc===r.noc&&previous.has(x.id));
+   }
    const unique=[...new Set(candidates.map(x=>x.id))];let id=null;
    if(unique.length===1){id=unique[0];need(!ids.has(id),"duplicate ID "+label);ids.add(id);const medals=new Set(candidates.map(x=>x.medal||""));if(medals.size!==1||!medals.has(r.medal))issues.push({event:e.event,name:r.name,reason:"raw medal conflict",sourceMedal:r.medal,rawMedals:[...medals]});matched++}
    else if(!unique.length&&r.status==="DNS"&&!r.medal){dns++}
-   else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique});
+   else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique,reviewCandidates:eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id).map(x=>({id:x.id,rawName:x.name,medal:x.medal}))});
    if(r.id!=null&&String(r.id)!==id)issues.push({event:e.event,name:r.name,reason:"provided ID conflict"});
    let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
    if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;rows.push(row);
@@ -67,6 +78,13 @@ function selftest(){
  rejects(()=>prepare(a,raw,p.registry,p.data));
  b=copy(a);b.events[0].rows[0].medal="";check(prepare(b,raw,{},null).issues.length>0);
  check(parseCsv('id,name,year,season,noc,sport,event,medal\r\n1,"Test, Eva",1924,Winter,SWE,Example,"A ""quoted"" event",Gold\n')[0].event==='A "quoted" event');
+ let long=copy(raw);long[0].name="Eva Maria Test";
+ check(prepare(a,long,{},null).issues.length>0);
+ check(prepare(a,long,{},null,[p.data]).added===2);
+ let ambiguous=copy(p.data);ambiguous.events[0].rows[0].id="3";
+ check(prepare(a,long,{},null,[p.data,ambiguous]).issues.length>0);
+ let different=copy(p.data);different.year="1928";
+ check(prepare(a,long,{},null,[different]).issues.length>0);
  return n;
 }
 if(require.main===module){
@@ -78,7 +96,8 @@ if(require.main===module){
   const file="public/index.html",html=fs.readFileSync(file,"utf8"),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
   const registry=JSON.parse(html.match(rx)[1]),scope=[batch.year,batch.season,batch.sport].join("|");
   const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
-  const r=prepare(batch,raw,registry,old);
+  const known=Object.values(registry).map(url=>JSON.parse(fs.readFileSync(path.join("public",url),"utf8")));
+  const r=prepare(batch,raw,registry,old,known);
   console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,matched:r.matched,dns:r.dns},null,2));
   if(r.issues.length)process.exitCode=2;
   else if(mode==="--apply"){

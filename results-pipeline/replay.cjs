@@ -16,8 +16,8 @@ for(const [scope,file] of Object.entries(registry)){
   assert.throws(()=>prepare(b,raw,registry,original),/already registered event/);
   duplicatesBlocked++;
   try{
-   const r=prepare(b,raw,{},null);
-   if(r.issues.length){console.log("REPLAY REVIEW",e.event,JSON.stringify(r.issues));continue}
+   const r=prepare(b,raw,{},null,[original]);
+   if(r.issues.length){console.log("REPLAY REVIEW",e.event,r.issues.length,JSON.stringify(r.issues.slice(0,3)));continue}
    assert.equal(r.added,e.rows.length);
    for(let i=0;i<e.rows.length;i++)assert.equal(r.data.events[0].rows[i].id,e.rows[i].id??null);
    passed++;rowsPassed+=r.added;
@@ -26,6 +26,6 @@ for(const [scope,file] of Object.entries(registry)){
  }
 }
 assert(tested>=7&&rowsTested>=201,"expected historical fixtures missing");
-assert(passed>0,"no historical event could be replayed");
+assert.equal(passed,tested,"not all historical events could be replayed");
 assert.equal(duplicatesBlocked,tested);
 console.log("HISTORICAL REPLAY SUMMARY",JSON.stringify({tested,passed,rowsTested,rowsPassed,duplicatesBlocked,needsReview:tested-passed}));
