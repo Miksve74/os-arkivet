@@ -1,0 +1,507 @@
+{
+  "schema": 1,
+  "year": "2024",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "FIG Paris 2024 Women's Vault qualification standings; Paris 2024 official final results p. 1; corroborated against The Gymternet and Olympedia 2012277. Qualification: https://live.gymnastics.sport/live/Paris2024/womensqual.php?app=vt; comparison: https://thegymter.net/2024/08/05/2024-olympic-games-results/; cross-check: https://www.olympedia.org/results/2012277 (https://static.usagym.org/PDFs/Results/2024/w_24olympics_vt.pdf)",
+  "note": "Kval och final visas separat. Kvalplacering är inte slutplacering. 19 startande, en DNS och åtta finalister; 20 unika deltagarposter.",
+  "events": [
+    {
+      "event": "Artistic Gymnastics Vault, Women",
+      "title": "Hopp, damer",
+      "sourcePage": "FIG qualification; official final p. 1",
+      "source": "FIG Paris 2024 Women's Vault qualification standings; Paris 2024 official final results p. 1; corroborated against The Gymternet and Olympedia 2012277. Qualification: https://live.gymnastics.sport/live/Paris2024/womensqual.php?app=vt; comparison: https://thegymter.net/2024/08/05/2024-olympic-games-results/; cross-check: https://www.olympedia.org/results/2012277 (https://static.usagym.org/PDFs/Results/2024/w_24olympics_vt.pdf)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "137790",
+          "name": "Simone Biles",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 15.3,
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 15.3,
+            "vaultScores": [
+              15.8,
+              14.8
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.7,
+            14.9
+          ],
+          "qualificationRank": 1
+        },
+        {
+          "id": "137773",
+          "name": "Rebeca Andrade",
+          "noc": "BRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 14.966,
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 14.683,
+            "vaultScores": [
+              14.9,
+              14.466
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.1,
+            14.833
+          ],
+          "qualificationRank": 2
+        },
+        {
+          "id": "137777",
+          "name": "Jade Carey",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 14.466,
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 14.433,
+            "vaultScores": [
+              14.666,
+              14.2
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.733,
+            14.2
+          ],
+          "qualificationRank": 3
+        },
+        {
+          "id": "137805",
+          "name": "Jordan Chiles",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 14.216,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 14.216,
+            "vaultScores": [
+              14.333,
+              14.1
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.333,
+            14.1
+          ]
+        },
+        {
+          "id": "137820",
+          "name": "Yeo Seojeong",
+          "noc": "KOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 13.416,
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 14.183,
+            "vaultScores": [
+              14.4,
+              13.966
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.166,
+            12.666
+          ],
+          "qualificationRank": 5
+        },
+        {
+          "id": "144969",
+          "name": "An Chang Ok",
+          "noc": "PRK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 14.216,
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 14.183,
+            "vaultScores": [
+              14.066,
+              14.3
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.066,
+            14.366
+          ],
+          "qualificationRank": 6
+        },
+        {
+          "id": "137810",
+          "name": "Shallon Olsen",
+          "noc": "CAN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 13.366,
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 14.166,
+            "vaultScores": [
+              14.433,
+              13.9
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.1,
+            12.633
+          ],
+          "qualificationRank": 7
+        },
+        {
+          "id": "137795",
+          "name": "Elsabeth Black",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 13.933,
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 14,
+            "vaultScores": [
+              14.1,
+              13.9
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.1,
+            13.766
+          ],
+          "qualificationRank": 8
+        },
+        {
+          "id": "144970",
+          "name": "Valentina Georgieva",
+          "noc": "BUL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 13.983,
+          "stage": "final",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 13.999,
+            "vaultScores": [
+              14.166,
+              13.833
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.1,
+            13.866
+          ],
+          "qualificationRank": 9
+        },
+        {
+          "id": "137819",
+          "name": "Alexa Moreno",
+          "noc": "MEX",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 13.949,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 13.949,
+            "vaultScores": [
+              14.166,
+              13.733
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.166,
+            13.733
+          ]
+        },
+        {
+          "id": "144967",
+          "name": "Ming van Eijken",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 13.783,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 13.783,
+            "vaultScores": [
+              14.233,
+              13.333
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.233,
+            13.333
+          ]
+        },
+        {
+          "id": "144971",
+          "name": "Csenge Maria Bacskay",
+          "noc": "HUN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 13.766,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 13.766,
+            "vaultScores": [
+              13.9,
+              13.633
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.9,
+            13.633
+          ]
+        },
+        {
+          "id": "144966",
+          "name": "Coline Devillard",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 13.65,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 13.65,
+            "vaultScores": [
+              14.2,
+              13.1
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.2,
+            13.1
+          ]
+        },
+        {
+          "id": "144935",
+          "name": "Hillary Heron",
+          "noc": "PAN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 13.65,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 14,
+            "status": "OK",
+            "score": 13.65,
+            "vaultScores": [
+              13.8,
+              13.5
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.8,
+            13.5
+          ]
+        },
+        {
+          "id": "144918",
+          "name": "Ana Barbosu",
+          "noc": "ROU",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 13.633,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 13.633,
+            "vaultScores": [
+              13.8,
+              13.466
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.8,
+            13.466
+          ]
+        },
+        {
+          "id": "137823",
+          "name": "Lihie Raz",
+          "noc": "ISR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 13.449,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 13.449,
+            "vaultScores": [
+              13.666,
+              13.233
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.666,
+            13.233
+          ]
+        },
+        {
+          "id": "144937",
+          "name": "Aleah Finnegan",
+          "noc": "PHI",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 13.383,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 13.383,
+            "vaultScores": [
+              13.733,
+              13.033
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.733,
+            13.033
+          ]
+        },
+        {
+          "id": "144915",
+          "name": "Ruby Pass",
+          "noc": "AUS",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 13.35,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 13.35,
+            "vaultScores": [
+              13.8,
+              12.9
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.8,
+            12.9
+          ]
+        },
+        {
+          "id": "144944",
+          "name": "Ahtziri Sandoval",
+          "noc": "MEX",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 12.55,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 19,
+            "status": "OK",
+            "score": 12.55,
+            "vaultScores": [
+              12.5,
+              12.6
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            12.5,
+            12.6
+          ]
+        },
+        {
+          "id": "144948",
+          "name": "Natalia Escalera",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": null,
+            "status": "DNS",
+            "qualified": false
+          }
+        }
+      ],
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-two-vault",
+      "phaseRules": {
+        "qualificationRows": 20,
+        "finalists": 8,
+        "maxPerNoc": 2,
+        "qualificationDate": "2024-07-28",
+        "finalDate": "2024-08-03"
+      },
+      "date": "2024-08-03"
+    }
+  ]
+}
