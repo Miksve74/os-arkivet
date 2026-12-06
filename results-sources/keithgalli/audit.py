@@ -30,9 +30,11 @@ def rank(s):
 def audit(raw,src):
     f,r=read(raw)
     need=["id","name","year","season","noc","sport","event","medal"]
-    if not set(need)<=set(r.fieldnames):raise ValueError("base schema mismatch: "+str(r.fieldnames))
+    fields={k:getfield(r.fieldnames,k) for k in need}
+    if not all(fields.values()):raise ValueError("base schema mismatch: "+str(r.fieldnames))
     index=defaultdict(set); names=defaultdict(set); base_keys=set();base_editions=Counter()
-    for x in r:
+    for row in r:
+        x={k:row[v] for k,v in fields.items()}
         e=edition("",x["year"],x["season"])
         if not e:continue
         k=(*e,key(x["noc"]),core(x["name"]),key(x["sport"]),key(x["event"]))
