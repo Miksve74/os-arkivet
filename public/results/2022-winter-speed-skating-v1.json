@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "year": "2022",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Beijing 2022 individual speed skating results; cross-checked against the two Wikipedia event pages (https://speedskatingnews.nl/results/olympic-winter-games-beijing-2022/)",
+  "note": "Fact-only results. Cross-check URLs: https://en.wikipedia.org/wiki/Speed_skating_at_the_2022_Winter_Olympics_%E2%80%93_Women%27s_3000_metres and https://en.wikipedia.org/wiki/Speed_skating_at_the_2022_Winter_Olympics_%E2%80%93_Women%27s_5000_metres. 5000m also checked at https://www.lequipe.fr/Patinage-de-vitesse/jeux-olympiques/saison-2022/page-calendrier-resultats/5000m-femmes. Primary ISU final PDF not independently retrieved.",
+  "events": [
+    {
+      "event": "Speed Skating 3,000 metres, Women",
+      "title": "3000 meter, damer",
+      "sourcePage": "3000m Women",
+      "source": "Beijing 2022 individual speed skating results; cross-checked against the two Wikipedia event pages (https://speedskatingnews.nl/results/olympic-winter-games-beijing-2022/)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "137064",
+          "name": "Irene Schouten",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:56.93"
+        },
+        {
+          "id": "71120",
+          "name": "Francesca Lollobrigida",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:58.06"
+        },
+        {
+          "id": "137058",
+          "name": "Isabelle Weidemann",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:58.64"
+        },
+        {
+          "id": "137056",
+          "name": "Martina Sáblíková",
+          "noc": "CZE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "4:00.34"
+        },
+        {
+          "id": "144304",
+          "name": "Ragne Wiklund",
+          "noc": "NOR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "4:01.44"
+        },
+        {
+          "id": "117902",
+          "name": "Miho Takagi",
+          "noc": "JPN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "4:01.77"
+        },
+        {
+          "id": "137054",
+          "name": "Carlijn Achtereekte",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "4:02.21"
+        },
+        {
+          "id": "137055",
+          "name": "Antoinette de Jong",
+          "noc": "NED",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "4:02.37"
+        },
+        {
+          "id": "137059",
+          "name": "Ayano Sato",
+          "noc": "JPN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "4:03.40"
+        },
+        {
+          "id": "144310",
+          "name": "Evgeniia Lalenkova",
+          "noc": "ROC",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "4:03.42"
+        },
+        {
+          "id": "137060",
+          "name": "Natalya Voronina",
+          "noc": "ROC",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "4:03.84"
+        },
+        {
+          "id": "135951",
+          "name": "Valérie Maltais",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.27"
+        },
+        {
+          "id": "144301",
+          "name": "Nadezhda Morozova",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.97"
+        },
+        {
+          "id": "137057",
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "4:06.40"
+        },
+        {
+          "id": "144311",
+          "name": "Han Mei",
+          "noc": "CHN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "4:07.74"
+        },
+        {
+          "id": "137053",
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "4:08.70"
+        },
+        {
+          "id": "144312",
+          "name": "Adake Ahenaer",
+          "noc": "CHN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "4:12.28"
+        },
+        {
+          "id": "137040",
+          "name": "Nikola Zdráhalová",
+          "noc": "CZE",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "4:13.13"
+        },
+        {
+          "id": "144313",
+          "name": "Mia Kilburg",
+          "noc": "USA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "4:13.42"
+        },
+        {
+          "id": "92566",
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "4:17.16"
+        }
+      ],
+      "date": "2022-02-05",
+      "note": "Fact fields checked against Wikipedia's event results and SpeedSkatingNews; the published field size is 20. Name spelling variants are subject to existing ID validation."
+    },
+    {
+      "event": "Speed Skating 5,000 metres, Women",
+      "title": "5000 meter, damer",
+      "sourcePage": "5000m Women",
+      "source": "Beijing 2022 individual speed skating results; cross-checked against the two Wikipedia event pages (https://speedskatingnews.nl/results/olympic-winter-games-beijing-2022/)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "137064",
+          "name": "Irene Schouten",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "6:43.51"
+        },
+        {
+          "id": "137058",
+          "name": "Isabelle Weidemann",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "6:48.18"
+        },
+        {
+          "id": "137056",
+          "name": "Martina Sáblíková",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "6:50.09"
+        },
+        {
+          "id": "71120",
+          "name": "Francesca Lollobrigida",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "6:51.76"
+        },
+        {
+          "id": "144304",
+          "name": "Ragne Wiklund",
+          "noc": "NOR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "6:56.34"
+        },
+        {
+          "id": "137060",
+          "name": "Natalya Voronina",
+          "noc": "ROC",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "6:56.99"
+        },
+        {
+          "id": "144316",
+          "name": "Sanne in 't Hof",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "6:59.77"
+        },
+        {
+          "id": "89735",
+          "name": "Misaki Oshigiri",
+          "noc": "JPN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "7:01.17"
+        },
+        {
+          "id": "137053",
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "7:02.91"
+        },
+        {
+          "id": "144317",
+          "name": "Momoka Horikawa",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "7:06.92"
+        },
+        {
+          "id": "144311",
+          "name": "Han Mei",
+          "noc": "CHN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "7:08.37"
+        },
+        {
+          "id": "137070",
+          "name": "Magdalena Czyszczoń",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "7:21.49"
+        }
+      ],
+      "date": "2022-02-10",
+      "note": "Fact fields checked against Wikipedia's event results and SpeedSkatingNews; the L'Équipe finishing gaps were also checked. Name spelling variants are subject to existing ID validation."
+    }
+  ]
+}
