@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "status": "candidate_identity_experiment_only",
+  "publication_authorized": false,
+  "inputs": {
+    "base_sha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+    "source_sha256": "3a6fa35ab65d0f1a9f42c66929ec173328206ee9b341cdb0094d1b80710c55d1"
+  },
+  "summary": {
+    "new_identity_candidates": 487,
+    "stable_cross_edition_anchor": 294,
+    "exact_token_reordering": 254,
+    "ambiguous_source": 7,
+    "occupied_or_ambiguous_target": 8,
+    "stable_global_id_anchors": 66292,
+    "prior_identities": 88164,
+    "extended_identities": 88651,
+    "prior_rank_candidates": 92412,
+    "extended_rank_candidates": 93051,
+    "additional_rank_candidates": 639,
+    "structural_pass_events_excluding_registered": 10,
+    "structural_pass_rows_excluding_registered": 297,
+    "held_reasons": {
+      "roster_count_mismatch_or_skipped": 1456,
+      "incomplete_bijective_roster": 4515,
+      "missing_rank_or_unknown_status": 2108,
+      "medal_or_identity_mismatch": 4337,
+      "outside_individual_pilot": 2617,
+      "semantic_label_not_exact": 598,
+      "ties_or_noncontiguous_ranks_need_review": 1906,
+      "nonstandard_medal_rank_pattern": 671,
+      "duplicate_person_event": 24,
+      "already_published": 4
+    }
+  },
+  "by_edition": {
+    "1896 Summer": {
+      "source_rows": 562,
+      "unique_rank_candidates": 23
+    },
+    "1900 Summer": {
+      "source_rows": 2395,
+      "unique_rank_candidates": 296
+    },
+    "1904 Summer": {
+      "source_rows": 1895,
+      "unique_rank_candidates": 59
+    },
+    "1908 Summer": {
+      "source_rows": 3690,
+      "unique_rank_candidates": 418
+    },
+    "1912 Summer": {
+      "source_rows": 4883,
+      "unique_rank_candidates": 476
+    },
+    "1920 Summer": {
+      "source_rows": 4547,
+      "unique_rank_candidates": 697
+    },
+    "1924 Summer": {
+      "source_rows": 5562,
+      "unique_rank_candidates": 628
+    },
+    "1924 Winter": {
+      "source_rows": 551,
+      "unique_rank_candidates": 41
+    },
+    "1928 Summer": {
+      "source_rows": 4609,
+      "unique_rank_candidates": 687
+    },
+    "1928 Winter": {
+      "source_rows": 636,
+      "unique_rank_candidates": 114
+    },
+    "1932 Summer": {
+      "source_rows": 2105,
+      "unique_rank_candidates": 206
+    },
+    "1932 Winter": {
+      "source_rows": 550,
+      "unique_rank_candidates": 18
+    },
+    "1936 Summer": {
+      "source_rows": 6096,
+      "unique_rank_candidates": 1149
+    },
+    "1936 Winter": {
+      "source_rows": 977,
+      "unique_rank_candidates": 265
+    },
+    "1948 Summer": {
+      "source_rows": 6352,
+      "unique_rank_candidates": 836
+    },
+    "1948 Winter": {
+      "source_rows": 1150,
+      "unique_rank_candidates": 257
+    },
+    "1952 Summer": {
+      "source_rows": 8770,
+      "unique_rank_candidates": 1128
+    },
+    "1952 Winter": {
+      "source_rows": 1120,
+      "unique_rank_candidates": 301
+    },
+    "1956 Summer": {
+      "source_rows": 5215,
+      "unique_rank_candidates": 727
+    },
+    "1956 Winter": {
+      "source_rows": 1349,
+      "unique_rank_candidates": 410
+    },
+    "1960 Summer": {
+      "source_rows": 8417,
+      "unique_rank_candidates": 2117
+    },
+    "1960 Winter": {
+      "source_rows": 1143,
+      "unique_rank_candidates": 225
+    },
+    "1964 Summer": {
+      "source_rows": 7957,
+      "unique_rank_candidates": 1884
+    },
+    "1964 Winter": {
+      "source_rows": 1804,
+      "unique_rank_candidates": 613
+    },
+    "1968 Summer": {
+      "source_rows": 8995,
+      "unique_rank_candidates": 1978
+    },
+    "1968 Winter": {
+      "source_rows": 1920,
+      "unique_rank_candidates": 629
+    },
+    "1972 Summer": {
+      "source_rows": 10624,
+      "unique_rank_candidates": 2863
+    },
+    "1972 Winter": {
+      "source_rows": 1678,
+      "unique_rank_candidates": 557
+    },
+    "1976 Summer": {
+      "source_rows": 8963,
+      "unique_rank_candidates": 2430
+    },
+    "1976 Winter": {
+      "source_rows": 1881,
+      "unique_rank_candidates": 574
+    },
+    "1980 Summer": {
+      "source_rows": 7402,
+      "unique_rank_candidates": 1986
+    },
+    "1980 Winter": {
+      "source_rows": 1762,
+      "unique_rank_candidates": 551
+    },
+    "1984 Summer": {
+      "source_rows": 9768,
+      "unique_rank_candidates": 3363
+    },
+    "1984 Winter": {
+      "source_rows": 2149,
+      "unique_rank_candidates": 828
+    },
+    "1988 Summer": {
+      "source_rows": 12290,
+      "unique_rank_candidates": 4185
+    },
+    "1988 Winter": {
+      "source_rows": 2887,
+      "unique_rank_candidates": 996
+    },
+    "1992 Summer": {
+      "source_rows": 13088,
+      "unique_rank_candidates": 3878
+    },
+    "1992 Winter": {
+      "source_rows": 3544,
+      "unique_rank_candidates": 1117
+    },
+    "1994 Winter": {
+      "source_rows": 3205,
+      "unique_rank_candidates": 952
+    },
+    "1996 Summer": {
+      "source_rows": 13880,
+      "unique_rank_candidates": 4999
+    },
+    "1998 Winter": {
+      "source_rows": 3682,
+      "unique_rank_candidates": 1314
+    },
+    "2000 Summer": {
+      "source_rows": 13907,
+      "unique_rank_candidates": 4996
+    },
+    "2002 Winter": {
+      "source_rows": 4158,
+      "unique_rank_candidates": 1719
+    },
+    "2004 Summer": {
+      "source_rows": 13559,
+      "unique_rank_candidates": 4696
+    },
+    "2006 Winter": {
+      "source_rows": 4438,
+      "unique_rank_candidates": 1716
+    },
+    "2008 Summer": {
+      "source_rows": 13708,
+      "unique_rank_candidates": 4957
+    },
+    "2010 Summer": {
+      "source_rows": 752
+    },
+    "2010 Winter": {
+      "source_rows": 4417,
+      "unique_rank_candidates": 1587
+    },
+    "2012 Summer": {
+      "source_rows": 12975,
+      "unique_rank_candidates": 4772
+    },
+    "2012 Winter": {
+      "source_rows": 412
+    },
+    "2014 Summer": {
+      "source_rows": 592
+    },
+    "2014 Winter": {
+      "source_rows": 4940,
+      "unique_rank_candidates": 1894
+    },
+    "2016 Summer": {
+      "source_rows": 13742,
+      "unique_rank_candidates": 5675
+    },
+    "2016 Winter": {
+      "source_rows": 284
+    },
+    "2018 Summer": {
+      "source_rows": 47
+    },
+    "2018 Winter": {
+      "source_rows": 5140,
+      "unique_rank_candidates": 3045
+    },
+    "2020 Summer": {
+      "source_rows": 13951,
+      "unique_rank_candidates": 8707
+    },
+    "2020 Winter": {
+      "source_rows": 3988
+    },
+    "2022 Winter": {
+      "source_rows": 4743,
+      "unique_rank_candidates": 2512
+    }
+  },
+  "structural_event_queue": [
+    {
+      "year": 2020,
+      "season": "Summer",
+      "sport": "Shooting",
+      "event": "Shooting Air Rifle (10 metres), Women",
+      "rows": 50
+    },
+    {
+      "year": 2020,
+      "season": "Summer",
+      "sport": "Shooting",
+      "event": "Shooting Skeet, Men",
+      "rows": 30
+    },
+    {
+      "year": 2020,
+      "season": "Summer",
+      "sport": "Shooting",
+      "event": "Shooting Trap, Women",
+      "rows": 26
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Biathlon",
+      "event": "Biathlon Mass Start (15 kilometres), Men",
+      "rows": 30
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Biathlon",
+      "event": "Biathlon Pursuit (12.5 kilometres), Men",
+      "rows": 60
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Speed Skating",
+      "event": "Speed Skating 1,000 metres, Women",
+      "rows": 31
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Speed Skating",
+      "event": "Speed Skating 10,000 metres, Men",
+      "rows": 12
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Speed Skating",
+      "event": "Speed Skating 3,000 metres, Women",
+      "rows": 24
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Speed Skating",
+      "event": "Speed Skating 5,000 metres, Men",
+      "rows": 22
+    },
+    {
+      "year": 2018,
+      "season": "Winter",
+      "sport": "Speed Skating",
+      "event": "Speed Skating 5,000 metres, Women",
+      "rows": 12
+    }
+  ],
+  "limitations": [
+    "New identity links are hypotheses. Token reordering can conflate different people. Cross-edition stable IDs are inferred from prior exact matches, not independently verified.",
+    "Event hypotheses and shared-source agreement do not establish historic accuracy. No individual names, IDs, ranks or row-level data saved. No production import. No bulk reuse authorization."
+  ]
+}
