@@ -27,6 +27,8 @@ jobs:
           trap 'rm -rf "$tmp"' EXIT
           curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/3ead732224293bd4ab9a8280fe01867243a54970/clean-data/results.csv' -o "$tmp/source.csv"
           curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv' -o "$tmp/base.csv"
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/3ead732224293bd4ab9a8280fe01867243a54970/results/results.csv' -o "$tmp/original.csv"
+          python3 -c 'import csv,sys,json; print("ORIGINAL SCHEMA",json.dumps(next(csv.reader(open(sys.argv[1],encoding="utf-8-sig")))))' "$tmp/original.csv"
           mkdir -p /tmp/keithgalli-report
           python3 results-sources/keithgalli/audit.py --base "$tmp/base.csv" --source "$tmp/source.csv" --report /tmp/keithgalli-report/summary.json
       - name: Preserve aggregate report only

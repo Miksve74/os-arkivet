@@ -44,7 +44,7 @@ def audit(raw,src):
     f.close()
     f,r=read(src);fields=r.fieldnames
     c={k:getfield(fields,*v) for k,v in {
-      "name":["athlete","athlete_name","name","used_name"],"edition":["edition","games"],"year":["year"],"season":["season"],"noc":["country_noc","noc","nation_code"],"sport":["sport"],"event":["event"],"rank":["pos","position","rank","place"],"result":["result","time","score"],"medal":["medal"],"team":["isTeamSport","team_event","is_team_sport"]
+      "name":["athlete","athlete_name","name","used_name","as"],"edition":["edition","games"],"year":["year"],"season":["season","type"],"noc":["country_noc","noc","nation_code"],"sport":["sport","discipline"],"event":["event"],"rank":["pos","position","rank","place"],"result":["result","time","score"],"medal":["medal"],"team":["isTeamSport","team_event","is_team_sport"]
     }.items()}
     report={"source_columns":fields,"resolved_columns":c,"base_unique_athlete_events_through_2022":len(base_keys)}
     required=["name","noc","sport","event"]
