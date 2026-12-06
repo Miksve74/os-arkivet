@@ -34,6 +34,12 @@ function validatePhases(e){
  if(aa)check(["VT,UB,BB,FX","FX,PH,SR,VT,PB,HB"].includes(rules.apparatus?.join(",")),"unsupported all-around apparatus list");
  const scoreCheck=single?singleScore:aa?r=>allAroundScore(r,rules.apparatus.length):vaultScore;
  const components=single?"scoreParts":aa?"apparatusScores":"vaultScores";
+ const sharedCutoff=rules.sharedCutoff===true;
+ if(sharedCutoff){
+  check(single&&e.event==="Artistic Gymnastics Floor Exercise, Women"&&rules.qualificationDate==="2024-07-28"&&rules.finalDate==="2024-08-05"&&rules.finalists===9&&rules.qualificationRows===77,"unsupported qualification cutoff tie");
+  const tied=e.rows.filter(r=>r.qualification.rank===8);
+  check(tied.length===2&&tied.every(r=>r.qualification.qualified)&&e.rows.filter(r=>r.stage==="final").every(r=>r.qualification.rank<=8),"invalid ninth finalist");
+ }else if(single)check(rules.finalists===8,"unsupported single apparatus finalist count");
  const sharedBronze=rules.sharedBronze===true;
  if(sharedBronze)check(single&&e.event==="Artistic Gymnastics Horizontal Bar, Men"&&rules.finalDate==="2024-08-05"&&rules.finalists===8,"unsupported final tie profile");
  const names=new Set(),qr=new Set(),fr=new Set(),countries=new Map();

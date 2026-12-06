@@ -53,3 +53,5 @@ Workflow testar importern, matchar mot exakt samma pinnade rådata som appen, va
 
 ## Omega PDF text extraction pilot
 Use `pdftotext -layout -f 8 -l 9 m_24olympics_eventqual.pdf /tmp/pb.txt` (HB pages 10–11), then `pdftotext -layout m_24olympics_pb.pdf /tmp/pbf.txt` and `node results-pipeline/extract-paris-apparatus.cjs PB /tmp/pb.txt /tmp/pbf.txt public/results/2024-summer-gymnastics-v1.json`. The CLI produces a draft with sourceVerified=false; source review and raw-ID/medal matching remain required. Tested on verified complete extracted result lines for PB/HB (134 participants), not direct PDF download in this session. Parser preserves bib joins, explicit Q status, penalties, rank ties, scores and DNS; fails on missing/unknown rows. Shared final bronze is restricted to the documented Paris HB profile and both medals must match raw data. No generic historical format assumption.
+
+Paris 2024 women’s floor: source-backed joint eighth qualification rank yields nine finalists. Final is the FIG 11 Aug 2024 revision, with the ongoing CAS appeal explicitly displayed. No change to existing medal patches; raw medal conflicts stop the import.

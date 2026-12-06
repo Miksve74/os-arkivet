@@ -30,7 +30,7 @@ function parse(text,phase){
   check(ms(d)+ms(e)+ms(p)===ms(total),"score sum "+line);
   const fields={bib:+bib,sourceName,noc,rank:+rank,status:"OK",score:+total,scoreParts:{difficulty:+d,execution:+e,penalty:+p}};
   if(phase==="qualification"){check(/^(?:Q|NR|R[1-3])?$/.test(tail),"unknown qualification code");fields.qualified=tail==="Q";}
-  else{check(/^\d{1,2} [1-8]$/.test(tail),"missing final qualification rank/order");const [qr,order]=tail.split(" ").map(Number);fields.qualificationRank=qr;fields.startOrder=order;}
+  else{check(/^\d{1,2} [1-9]$/.test(tail),"missing final qualification rank/order");const [qr,order]=tail.split(" ").map(Number);fields.qualificationRank=qr;fields.startOrder=order;}
   rows.push(fields);
  }
  check(new Set(rows.map(r=>r.bib)).size===rows.length,"duplicate bib");

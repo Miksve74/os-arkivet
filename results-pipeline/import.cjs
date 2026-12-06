@@ -92,6 +92,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("WOMEN FLOOR CUTOFF TESTS",require("./floor-cutoff-test.cjs").selftest());
  console.log("PDF PARSER / SHARED BRONZE TESTS",require("./extract-paris-test.cjs").selftest());
  console.log("APPARATUS TESTS",require("./apparatus-test.cjs").selftest());
  console.log("ALL-AROUND TESTS",require("./all-around-test.cjs").selftest());
