@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "year": "1924",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "Comité Olympique Français, Les Jeux de la VIIIe Olympiade Paris 1924, rapport officiel, tryckt s. 680. Faktauppgifter självständigt transkriberade från originaltabellen; moderna placeringar och namn kontrollerade mot Olympedia 12622. (https://curlit.com/PDF/OWG1924_ResultsBook.pdf)",
+  "note": "Poäng = genomsnittlig domarpoäng enligt originalrapportens tryckta värde (inte modernt avrundade poäng). Originalrapporten klassificerar de sex främsta; 7–8 enligt dokumenterad ordningssumma och modern kontroll. Två anmälda ej startande.",
+  "events": [
+    {
+      "event": "Figure Skating Women's Singles",
+      "title": "Damer, singel",
+      "sourcePage": 680,
+      "source": "Comité Olympique Français, Les Jeux de la VIIIe Olympiade Paris 1924, rapport officiel, tryckt s. 680. Faktauppgifter självständigt transkriberade från originaltabellen; moderna placeringar och namn kontrollerade mot Olympedia 12622. (https://curlit.com/PDF/OWG1924_ResultsBook.pdf)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "95348",
+          "name": "Herma Planck-Szabo",
+          "noc": "AUT",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 299.17
+        },
+        {
+          "id": "71669",
+          "name": "Beatrix Loughran",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 279.85
+        },
+        {
+          "id": "82848",
+          "name": "Ethel Muckelt",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 250.07
+        },
+        {
+          "id": "129491",
+          "name": "Theresa Blanchard",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 249.53
+        },
+        {
+          "id": "15776",
+          "name": "Andrée Joly",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 231.92
+        },
+        {
+          "id": "112211",
+          "name": "Cecil Smith",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 230.75
+        },
+        {
+          "id": "109382",
+          "name": "Kathleen Shaw",
+          "noc": "GBR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 221,
+          "inferredRank": true
+        },
+        {
+          "id": "47618",
+          "name": "Sonja Henie",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 203.82,
+          "inferredRank": true
+        },
+        {
+          "id": null,
+          "name": "Svea Norén",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Z. Pandaković",
+          "noc": "YUG",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        }
+      ],
+      "date": "1924-01-29"
+    }
+  ]
+}
