@@ -47,3 +47,6 @@ Workflow testar importern, matchar mot exakt samma pinnade rådata som appen, va
 
 ## Individuell mångkamp – Paris 2024
 `gymnastics-all-around` supports four women's or six men's apparatus scores in official order. Incomplete all-around DNF retains partial scores but no rank or total; qualification and final remain separate. Only the two Paris all-around source reports have been checked for this profile. `node results-pipeline/all-around-test.cjs` validates counts, sums, final selection, medal ranks and negative cases. New events use separate inbox files in one commit so an alias conflict in one does not block the other. The actual pinned raw database identity match remains mandatory.
+
+## Individuella redskap – Paris 2024
+`gymnastics-single-apparatus` preserves D, E and penalty values; validates integer-thousandth sums, competition ranking with official score/E/D tie rules, final selection, distinct medal ranks, and DNS. Initially verified for women's uneven bars and balance beam only. Official shared qualification ranks (UB 13,20; BB 14) retained. No assumption of ties at medal positions, withdrawals or other disciplines. `node results-pipeline/apparatus-test.cjs` runs regression fixtures.

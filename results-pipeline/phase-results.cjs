@@ -15,22 +15,32 @@ function allAroundScore(r,n){
  check(r.status==="OK"&&Number.isSafeInteger(r.rank)&&r.rank>0&&Number.isFinite(r.score)&&v.every(s=>s!==null),"invalid all-around score");
  check(Math.abs(r.score*1000-v.reduce((a,b)=>a+Math.round(b*1000),0))<1e-7,"all-around total mismatch");
 }
+function singleScore(r){
+ if(r.status==="DNS"){check(r.rank===null&&r.score==null&&r.scoreParts==null,"DNS score/rank");return;}
+ check(r.status==="OK"&&Number.isSafeInteger(r.rank)&&r.rank>0&&Number.isFinite(r.score)&&r.score>=0,"invalid single apparatus score");
+ const p=r.scoreParts;check(p&&[p.difficulty,p.execution,p.penalty].every(x=>Number.isFinite(x)&&Math.abs(x*1000-Math.round(x*1000))<1e-7)&&p.difficulty>=0&&p.execution>=0&&p.execution<=10&&p.penalty<=0,"invalid D/E/penalty");
+ check(Math.abs(r.score*1000-[p.difficulty,p.execution,p.penalty].reduce((n,x)=>n+Math.round(x*1000),0))<1e-7,"single apparatus total mismatch");
+}
+function checkSingleRanking(rows){
+ const sorted=rows.filter(r=>r.status==="OK").sort((a,b)=>b.score-a.score||b.scoreParts.execution-a.scoreParts.execution||b.scoreParts.difficulty-a.scoreParts.difficulty);
+ for(let i=0;i<sorted.length;i++){const r=sorted[i],p=sorted[i-1],tie=p&&r.score===p.score&&r.scoreParts.execution===p.scoreParts.execution&&r.scoreParts.difficulty===p.scoreParts.difficulty;check(r.rank===(tie?p.rank:i+1),"single apparatus rank/tie mismatch");}
+}
 function validatePhases(e){
- if(!e.phaseFormat){check(!e.rows.some(r=>r.stage||r.qualification||r.vaultScores||r.apparatusScores),"phase data without format");return;}
- check(["gymnastics-two-vault","gymnastics-all-around"].includes(e.phaseFormat)&&e.resultType==="score","unsupported phase format");
+ if(!e.phaseFormat){check(!e.rows.some(r=>r.stage||r.qualification||r.vaultScores||r.apparatusScores||r.scoreParts),"phase data without format");return;}
+ check(["gymnastics-two-vault","gymnastics-all-around","gymnastics-single-apparatus"].includes(e.phaseFormat)&&e.resultType==="score","unsupported phase format");
  const rules=e.phaseRules;
  check(rules&&Number.isSafeInteger(rules.qualificationRows)&&rules.qualificationRows===e.rows.length&&Number.isSafeInteger(rules.finalists)&&rules.finalists>0&&Number.isSafeInteger(rules.maxPerNoc)&&rules.maxPerNoc>0&&/^\d{4}-\d{2}-\d{2}$/.test(rules.qualificationDate)&&/^\d{4}-\d{2}-\d{2}$/.test(rules.finalDate)&&rules.finalDate>=rules.qualificationDate,"missing phase rules or incomplete qualification");
- const aa=e.phaseFormat==="gymnastics-all-around";
+ const aa=e.phaseFormat==="gymnastics-all-around",single=e.phaseFormat==="gymnastics-single-apparatus";
  if(aa)check(["VT,UB,BB,FX","FX,PH,SR,VT,PB,HB"].includes(rules.apparatus?.join(",")),"unsupported all-around apparatus list");
- const scoreCheck=aa?r=>allAroundScore(r,rules.apparatus.length):vaultScore;
- const components=aa?"apparatusScores":"vaultScores";
+ const scoreCheck=single?singleScore:aa?r=>allAroundScore(r,rules.apparatus.length):vaultScore;
+ const components=single?"scoreParts":aa?"apparatusScores":"vaultScores";
  const names=new Set(),qr=new Set(),fr=new Set(),countries=new Map();
  let finals=0,eligible=0;
  for(const r of e.rows){
   const k=r.noc+"|"+r.name;check(!names.has(k),"duplicate phase participant");names.add(k);
   check(["qualification","final"].includes(r.stage)&&r.qualification&&typeof r.qualification.qualified==="boolean","missing qualification");
   const q=r.qualification;scoreCheck(q);scoreCheck(r);
-  if(q.rank!==null){check(!qr.has(q.rank),"duplicate qualification rank (unsupported tie model)");qr.add(q.rank)}
+  if(q.rank!==null){if(!single)check(!qr.has(q.rank),"duplicate qualification rank (unsupported tie model)");qr.add(q.rank)}
   if(q.qualified){eligible++;check(q.status==="OK"&&r.stage==="final","qualified athlete missing final");}
   if(r.stage==="final"){
    check(q.qualified&&r.status==="OK"&&r.qualificationRank===q.rank,"final/qualification mismatch");
@@ -42,7 +52,7 @@ function validatePhases(e){
   }
  }
  check(finals===rules.finalists&&eligible===finals,"incomplete final");
- for(let i=1;i<=qr.size;i++)check(qr.has(i),"qualification rank gap");
+ if(single){checkSingleRanking(e.rows.map(r=>r.qualification));checkSingleRanking(e.rows.filter(r=>r.stage==="final"));}else for(let i=1;i<=qr.size;i++)check(qr.has(i),"qualification rank gap");
  for(let i=1;i<=fr.size;i++)check(fr.has(i),"final rank gap");
  const qOrder=e.rows.filter(r=>r.qualification.status==="OK").sort((a,b)=>a.qualification.rank-b.qualification.rank);
  const byNoc=new Map();let selected=0;

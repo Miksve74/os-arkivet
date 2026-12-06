@@ -51,7 +51,7 @@ function prepare(b,raw,reg,old,known=[]){
    else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique,reviewCandidates:eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id).map(x=>({id:x.id,rawName:x.name,medal:x.medal}))});
    if(r.id!=null&&String(r.id)!==id)issues.push({event:e.event,name:r.name,reason:"provided ID conflict"});
    let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
-   if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
+   if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.scoreParts)row.scoreParts=r.scoreParts;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
   if(e.phaseFormat){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
@@ -92,6 +92,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("APPARATUS TESTS",require("./apparatus-test.cjs").selftest());
  console.log("ALL-AROUND TESTS",require("./all-around-test.cjs").selftest());
  console.log("GYMNASTICS PHASE TESTS",require("./phase-results.cjs").selftest(JSON.parse(fs.readFileSync("results-drafts/2024-gymnastics-women-vault-phases.json","utf8"))));
  console.log("RIO PHASE TESTS",require("./phase-results.cjs").rioSelftest(JSON.parse(fs.readFileSync("results-drafts/2016-gymnastics-women-vault-phases.json","utf8"))));

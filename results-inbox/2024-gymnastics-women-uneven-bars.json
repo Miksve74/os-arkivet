@@ -1,0 +1,2041 @@
+{
+  "schema": 1,
+  "year": "2024",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "Paris 2024 official GARW1APUB qualification and final sheets, visually inspected; qualification https://www.gymmedia.com/PARIS24/Artistic/AGw-qu-2ub.pdf; independent checks: FIG official https://live.gymnastics.sport/live/Paris2024/womensqual.php?app=ub, Olympedia https://www.olympedia.org/results/2012284 (starter count, identities and final medal order), and The Gymternet https://thegymter.net/2024/08/05/2024-olympic-games-results/ (final scores). Official printed qualification ties retained rather than Olympedia sequential ranks.",
+  "sourceUrl": "https://static.usagym.org/PDFs/Results/2024/w_24olympics_ub.pdf",
+  "rights": "Independent factual transcription from two official competition sheets for this event; no source prose, images or original presentation reproduced. Not a bulk extraction of a third-party database.",
+  "sourceVerified": true,
+  "note": "Kval och final separerade. Officiella delade kvalplaceringar bevarade. D-, E-poäng och avdrag sparade.",
+  "events": [
+    {
+      "event": "Artistic Gymnastics Uneven Bars, Women",
+      "title": "Barr, damer",
+      "date": "2024-08-04",
+      "sourcePage": "GARW1APUB qualification pp. 1–2 and final p. 1",
+      "complete": true,
+      "expectedRows": 80,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-single-apparatus",
+      "phaseRules": {
+        "qualificationRows": 80,
+        "finalists": 8,
+        "maxPerNoc": 2,
+        "qualificationDate": "2024-07-28",
+        "finalDate": "2024-08-04"
+      },
+      "rows": [
+        {
+          "name": "Kaylia Nemour",
+          "noc": "ALG",
+          "rank": 1,
+          "status": "OK",
+          "score": 15.7,
+          "scoreParts": {
+            "difficulty": 7.2,
+            "execution": 8.5,
+            "penalty": 0
+          },
+          "medal": "Gold",
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 15.6,
+            "scoreParts": {
+              "difficulty": 7.1,
+              "execution": 8.5,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 1
+        },
+        {
+          "name": "Qiu Qiyuan",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "score": 15.5,
+          "scoreParts": {
+            "difficulty": 7.2,
+            "execution": 8.3,
+            "penalty": 0
+          },
+          "medal": "Silver",
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 15.066,
+            "scoreParts": {
+              "difficulty": 6.8,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 2
+        },
+        {
+          "name": "Sunisa Lee",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "score": 14.8,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "Bronze",
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 14.866,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8.466,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 3
+        },
+        {
+          "name": "Nina Derwael",
+          "noc": "BEL",
+          "rank": 4,
+          "status": "OK",
+          "score": 14.766,
+          "scoreParts": {
+            "difficulty": 6.5,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 14.733,
+            "scoreParts": {
+              "difficulty": 6.5,
+              "execution": 8.233,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 4
+        },
+        {
+          "name": "Zhang Yihan",
+          "noc": "CHN",
+          "rank": 8,
+          "status": "OK",
+          "score": 12.8,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 6.7,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 14.7,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8.3,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 5
+        },
+        {
+          "name": "Alice D'Amato",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "score": 14.733,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.333,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 14.666,
+            "scoreParts": {
+              "difficulty": 6.3,
+              "execution": 8.366,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 6
+        },
+        {
+          "name": "Rebecca Downie",
+          "noc": "GBR",
+          "rank": 7,
+          "status": "OK",
+          "score": 13.633,
+          "scoreParts": {
+            "difficulty": 6.5,
+            "execution": 7.133,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 14.666,
+            "scoreParts": {
+              "difficulty": 6.6,
+              "execution": 8.066,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 7
+        },
+        {
+          "name": "Helen Kevric",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "score": 14.566,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 14.6,
+            "scoreParts": {
+              "difficulty": 6.2,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 8
+        },
+        {
+          "name": "Simone Biles",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "score": 14.433,
+          "scoreParts": {
+            "difficulty": 6.2,
+            "execution": 8.233,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 14.433,
+            "scoreParts": {
+              "difficulty": 6.2,
+              "execution": 8.233,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rebeca Andrade",
+          "noc": "BRA",
+          "rank": 10,
+          "status": "OK",
+          "score": 14.4,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 8.3,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 14.4,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 8.3,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Sanna Veerman",
+          "noc": "NED",
+          "rank": 11,
+          "status": "OK",
+          "score": 14.4,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 14.4,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Elisa Iorio",
+          "noc": "ITA",
+          "rank": 12,
+          "status": "OK",
+          "score": 14.366,
+          "scoreParts": {
+            "difficulty": 6.2,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 14.366,
+            "scoreParts": {
+              "difficulty": 6.2,
+              "execution": 8.166,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Naomi Visser",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "score": 14.266,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 14.266,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jordan Chiles",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "score": 14.266,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 14.266,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Manila Esposito",
+          "noc": "ITA",
+          "rank": 15,
+          "status": "OK",
+          "score": 14.166,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 14.166,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Elsabeth Black",
+          "noc": "CAN",
+          "rank": 16,
+          "status": "OK",
+          "score": 14.166,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 14.166,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.166,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ou Yushan",
+          "noc": "CHN",
+          "rank": 17,
+          "status": "OK",
+          "score": 13.966,
+          "scoreParts": {
+            "difficulty": 5.8,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 13.966,
+            "scoreParts": {
+              "difficulty": 5.8,
+              "execution": 8.166,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Bettina Lili Czifra",
+          "noc": "HUN",
+          "rank": 18,
+          "status": "OK",
+          "score": 13.933,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 8.033,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 13.933,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 8.033,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ruby Pass",
+          "noc": "AUS",
+          "rank": 19,
+          "status": "OK",
+          "score": 13.9,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 7.9,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 19,
+            "status": "OK",
+            "score": 13.9,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 7.9,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luo Huan",
+          "noc": "CHN",
+          "rank": 20,
+          "status": "OK",
+          "score": 13.9,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 7.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 20,
+            "status": "OK",
+            "score": 13.9,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 7.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Hezly Rivera",
+          "noc": "USA",
+          "rank": 20,
+          "status": "OK",
+          "score": 13.9,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 7.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 20,
+            "status": "OK",
+            "score": 13.9,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 7.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Filipa Martins",
+          "noc": "POR",
+          "rank": 22,
+          "status": "OK",
+          "score": 13.8,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 22,
+            "status": "OK",
+            "score": 13.8,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Flavia Saraiva",
+          "noc": "BRA",
+          "rank": 23,
+          "status": "OK",
+          "score": 13.8,
+          "scoreParts": {
+            "difficulty": 5.6,
+            "execution": 8.2,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 23,
+            "status": "OK",
+            "score": 13.8,
+            "scoreParts": {
+              "difficulty": 5.6,
+              "execution": 8.2,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Maellyse Brassart",
+          "noc": "BEL",
+          "rank": 24,
+          "status": "OK",
+          "score": 13.766,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 8.066,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 24,
+            "status": "OK",
+            "score": 13.766,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 8.066,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Caitlin Rooskrantz",
+          "noc": "RSA",
+          "rank": 25,
+          "status": "OK",
+          "score": 13.733,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 7.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 25,
+            "status": "OK",
+            "score": 13.733,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 7.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Georgia-Rose Brown",
+          "noc": "NZL",
+          "rank": 26,
+          "status": "OK",
+          "score": 13.666,
+          "scoreParts": {
+            "difficulty": 5.6,
+            "execution": 8.066,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 26,
+            "status": "OK",
+            "score": 13.666,
+            "scoreParts": {
+              "difficulty": 5.6,
+              "execution": 8.066,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Giorgia Villa",
+          "noc": "ITA",
+          "rank": 27,
+          "status": "OK",
+          "score": 13.666,
+          "scoreParts": {
+            "difficulty": 5.8,
+            "execution": 7.866,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 27,
+            "status": "OK",
+            "score": 13.666,
+            "scoreParts": {
+              "difficulty": 5.8,
+              "execution": 7.866,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kate McDonald",
+          "noc": "AUS",
+          "rank": 28,
+          "status": "OK",
+          "score": 13.633,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 8.133,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 28,
+            "status": "OK",
+            "score": 13.633,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 8.133,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nakamura Haruka",
+          "noc": "JPN",
+          "rank": 29,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 7.5,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 29,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 7.5,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kishi Rina",
+          "noc": "JPN",
+          "rank": 30,
+          "status": "OK",
+          "score": 13.566,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 8.066,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 30,
+            "status": "OK",
+            "score": 13.566,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 8.066,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Aurelie Tran",
+          "noc": "CAN",
+          "rank": 31,
+          "status": "OK",
+          "score": 13.5,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 8.2,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 31,
+            "status": "OK",
+            "score": 13.5,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 8.2,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Sarah Voss",
+          "noc": "GER",
+          "rank": 32,
+          "status": "OK",
+          "score": 13.466,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 32,
+            "status": "OK",
+            "score": 13.466,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ava Stewart",
+          "noc": "CAN",
+          "rank": 33,
+          "status": "OK",
+          "score": 13.466,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.966,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 33,
+            "status": "OK",
+            "score": 13.466,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.966,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Zoja Szekely",
+          "noc": "HUN",
+          "rank": 34,
+          "status": "OK",
+          "score": 13.433,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 7.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 34,
+            "status": "OK",
+            "score": 13.433,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 7.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "An Chang Ok",
+          "noc": "PRK",
+          "rank": 35,
+          "status": "OK",
+          "score": 13.433,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 7.333,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 35,
+            "status": "OK",
+            "score": 13.433,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 7.333,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Alba Petisco",
+          "noc": "ESP",
+          "rank": 36,
+          "status": "OK",
+          "score": 13.4,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 36,
+            "status": "OK",
+            "score": 13.4,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Okamura Mana",
+          "noc": "JPN",
+          "rank": 37,
+          "status": "OK",
+          "score": 13.266,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.766,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 37,
+            "status": "OK",
+            "score": 13.266,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.766,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lorrane Oliveira",
+          "noc": "BRA",
+          "rank": 38,
+          "status": "OK",
+          "score": 13.233,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 38,
+            "status": "OK",
+            "score": 13.233,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Marine Boyer",
+          "noc": "FRA",
+          "rank": 39,
+          "status": "OK",
+          "score": 13.2,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 7.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 39,
+            "status": "OK",
+            "score": 13.2,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 7.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Levi Ruivivar",
+          "noc": "PHI",
+          "rank": 40,
+          "status": "OK",
+          "score": 13.2,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.7,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 40,
+            "status": "OK",
+            "score": 13.2,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.7,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Laura Casabuena",
+          "noc": "ESP",
+          "rank": 41,
+          "status": "OK",
+          "score": 13.133,
+          "scoreParts": {
+            "difficulty": 5.1,
+            "execution": 8.033,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 41,
+            "status": "OK",
+            "score": 13.133,
+            "scoreParts": {
+              "difficulty": 5.1,
+              "execution": 8.033,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lucija Hribar",
+          "noc": "SLO",
+          "rank": 42,
+          "status": "OK",
+          "score": 13.133,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 7.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 42,
+            "status": "OK",
+            "score": 13.133,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 7.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Amalia Ghigoarta",
+          "noc": "ROU",
+          "rank": 43,
+          "status": "OK",
+          "score": 13.066,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 7.766,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 43,
+            "status": "OK",
+            "score": 13.066,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 7.766,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ming van Eijken",
+          "noc": "FRA",
+          "rank": 44,
+          "status": "OK",
+          "score": 13.033,
+          "scoreParts": {
+            "difficulty": 5.1,
+            "execution": 7.933,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 44,
+            "status": "OK",
+            "score": 13.033,
+            "scoreParts": {
+              "difficulty": 5.1,
+              "execution": 7.933,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ana Perez",
+          "noc": "ESP",
+          "rank": 45,
+          "status": "OK",
+          "score": 13.033,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 7.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 45,
+            "status": "OK",
+            "score": 13.033,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 7.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Anna Lashchevska",
+          "noc": "UKR",
+          "rank": 46,
+          "status": "OK",
+          "score": 13.033,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 46,
+            "status": "OK",
+            "score": 13.033,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Shin Solyi",
+          "noc": "KOR",
+          "rank": 47,
+          "status": "OK",
+          "score": 12.966,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 7.566,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 47,
+            "status": "OK",
+            "score": 12.966,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 7.566,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luisa Blanco",
+          "noc": "COL",
+          "rank": 48,
+          "status": "OK",
+          "score": 12.833,
+          "scoreParts": {
+            "difficulty": 4.6,
+            "execution": 8.233,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 48,
+            "status": "OK",
+            "score": 12.833,
+            "scoreParts": {
+              "difficulty": 4.6,
+              "execution": 8.233,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ushioku Kohane",
+          "noc": "JPN",
+          "rank": 49,
+          "status": "OK",
+          "score": 12.833,
+          "scoreParts": {
+            "difficulty": 5.1,
+            "execution": 7.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 49,
+            "status": "OK",
+            "score": 12.833,
+            "scoreParts": {
+              "difficulty": 5.1,
+              "execution": 7.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lihie Raz",
+          "noc": "ISR",
+          "rank": 50,
+          "status": "OK",
+          "score": 12.833,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 7.633,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 50,
+            "status": "OK",
+            "score": 12.833,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 7.633,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Georgia-Mae Fenton",
+          "noc": "GBR",
+          "rank": 51,
+          "status": "OK",
+          "score": 12.833,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 7.133,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 51,
+            "status": "OK",
+            "score": 12.833,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 7.133,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Natalia Escalera",
+          "noc": "MEX",
+          "rank": 52,
+          "status": "OK",
+          "score": 12.8,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 7.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 52,
+            "status": "OK",
+            "score": 12.8,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 7.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Tisha Volleman",
+          "noc": "NED",
+          "rank": 53,
+          "status": "OK",
+          "score": 12.766,
+          "scoreParts": {
+            "difficulty": 5.1,
+            "execution": 7.666,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 53,
+            "status": "OK",
+            "score": 12.766,
+            "scoreParts": {
+              "difficulty": 5.1,
+              "execution": 7.666,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Emma Nedov",
+          "noc": "AUS",
+          "rank": 54,
+          "status": "OK",
+          "score": 12.766,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 7.466,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 54,
+            "status": "OK",
+            "score": 12.766,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 7.466,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jade Barbosa",
+          "noc": "BRA",
+          "rank": 55,
+          "status": "OK",
+          "score": 12.733,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.233,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 55,
+            "status": "OK",
+            "score": 12.733,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.233,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Alexa Moreno",
+          "noc": "MEX",
+          "rank": 56,
+          "status": "OK",
+          "score": 12.633,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 7.233,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 56,
+            "status": "OK",
+            "score": 12.633,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 7.233,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ana Barbosu",
+          "noc": "ROU",
+          "rank": 57,
+          "status": "OK",
+          "score": 12.6,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 7.3,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 57,
+            "status": "OK",
+            "score": 12.6,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 7.3,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Aleah Finnegan",
+          "noc": "PHI",
+          "rank": 58,
+          "status": "OK",
+          "score": 12.566,
+          "scoreParts": {
+            "difficulty": 4.9,
+            "execution": 7.666,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 58,
+            "status": "OK",
+            "score": 12.566,
+            "scoreParts": {
+              "difficulty": 4.9,
+              "execution": 7.666,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lieke Wevers",
+          "noc": "NED",
+          "rank": 59,
+          "status": "OK",
+          "score": 12.566,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 7.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 59,
+            "status": "OK",
+            "score": 12.566,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 7.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Emma Malabuyo",
+          "noc": "PHI",
+          "rank": 60,
+          "status": "OK",
+          "score": 12.5,
+          "scoreParts": {
+            "difficulty": 4.5,
+            "execution": 8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 60,
+            "status": "OK",
+            "score": 12.5,
+            "scoreParts": {
+              "difficulty": 4.5,
+              "execution": 8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Sona Artamonova",
+          "noc": "CZE",
+          "rank": 61,
+          "status": "OK",
+          "score": 12.333,
+          "scoreParts": {
+            "difficulty": 4.8,
+            "execution": 7.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 61,
+            "status": "OK",
+            "score": 12.333,
+            "scoreParts": {
+              "difficulty": 4.8,
+              "execution": 7.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Emily Whitehead",
+          "noc": "AUS",
+          "rank": 62,
+          "status": "OK",
+          "score": 12.333,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 6.933,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 62,
+            "status": "OK",
+            "score": 12.333,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 6.933,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lee Yunseo",
+          "noc": "KOR",
+          "rank": 63,
+          "status": "OK",
+          "score": 12.333,
+          "scoreParts": {
+            "difficulty": 5.6,
+            "execution": 6.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 63,
+            "status": "OK",
+            "score": 12.333,
+            "scoreParts": {
+              "difficulty": 5.6,
+              "execution": 6.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lena Bickel",
+          "noc": "SUI",
+          "rank": 64,
+          "status": "OK",
+          "score": 12.266,
+          "scoreParts": {
+            "difficulty": 4.8,
+            "execution": 7.466,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 64,
+            "status": "OK",
+            "score": 12.266,
+            "scoreParts": {
+              "difficulty": 4.8,
+              "execution": 7.466,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ahtziri Sandoval",
+          "noc": "MEX",
+          "rank": 65,
+          "status": "OK",
+          "score": 12.266,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 6.866,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 65,
+            "status": "OK",
+            "score": 12.266,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 6.866,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Eom Dohyun",
+          "noc": "KOR",
+          "rank": 66,
+          "status": "OK",
+          "score": 12.233,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 6.733,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 66,
+            "status": "OK",
+            "score": 12.233,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 6.733,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Melanie de Jesus dos Santos",
+          "noc": "FRA",
+          "rank": 67,
+          "status": "OK",
+          "score": 12.233,
+          "scoreParts": {
+            "difficulty": 6.2,
+            "execution": 6.333,
+            "penalty": -0.3
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 67,
+            "status": "OK",
+            "score": 12.233,
+            "scoreParts": {
+              "difficulty": 6.2,
+              "execution": 6.333,
+              "penalty": -0.3
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Cassandra Lee",
+          "noc": "CAN",
+          "rank": 68,
+          "status": "OK",
+          "score": 12.166,
+          "scoreParts": {
+            "difficulty": 4.1,
+            "execution": 8.066,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 68,
+            "status": "OK",
+            "score": 12.166,
+            "scoreParts": {
+              "difficulty": 4.1,
+              "execution": 8.066,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Alice Kinsella",
+          "noc": "GBR",
+          "rank": 69,
+          "status": "OK",
+          "score": 11.9,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 6.2,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 69,
+            "status": "OK",
+            "score": 11.9,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 6.2,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Charlize Moerz",
+          "noc": "AUT",
+          "rank": 70,
+          "status": "OK",
+          "score": 11.766,
+          "scoreParts": {
+            "difficulty": 4.4,
+            "execution": 7.366,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 70,
+            "status": "OK",
+            "score": 11.766,
+            "scoreParts": {
+              "difficulty": 4.4,
+              "execution": 7.366,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Hillary Heron",
+          "noc": "PAN",
+          "rank": 71,
+          "status": "OK",
+          "score": 11.766,
+          "scoreParts": {
+            "difficulty": 4.7,
+            "execution": 7.066,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 71,
+            "status": "OK",
+            "score": 11.766,
+            "scoreParts": {
+              "difficulty": 4.7,
+              "execution": 7.066,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lee Dayeong",
+          "noc": "KOR",
+          "rank": 72,
+          "status": "OK",
+          "score": 11.766,
+          "scoreParts": {
+            "difficulty": 4.9,
+            "execution": 6.866,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 72,
+            "status": "OK",
+            "score": 11.766,
+            "scoreParts": {
+              "difficulty": 4.9,
+              "execution": 6.866,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Morgane Osyssek-Reimer",
+          "noc": "FRA",
+          "rank": 73,
+          "status": "OK",
+          "score": 11.6,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 6.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 73,
+            "status": "OK",
+            "score": 11.6,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 6.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lynnzee Brown",
+          "noc": "HAI",
+          "rank": 74,
+          "status": "OK",
+          "score": 11.5,
+          "scoreParts": {
+            "difficulty": 3.4,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 74,
+            "status": "OK",
+            "score": 11.5,
+            "scoreParts": {
+              "difficulty": 3.4,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Valentina Georgieva",
+          "noc": "BUL",
+          "rank": 75,
+          "status": "OK",
+          "score": 11.5,
+          "scoreParts": {
+            "difficulty": 4,
+            "execution": 7.5,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 75,
+            "status": "OK",
+            "score": 11.5,
+            "scoreParts": {
+              "difficulty": 4,
+              "execution": 7.5,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lilia Cosman",
+          "noc": "ROU",
+          "rank": 76,
+          "status": "OK",
+          "score": 11.333,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 6.333,
+            "penalty": -0.3
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 76,
+            "status": "OK",
+            "score": 11.333,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 6.333,
+              "penalty": -0.3
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ruby Evans",
+          "noc": "GBR",
+          "rank": 77,
+          "status": "OK",
+          "score": 11.2,
+          "scoreParts": {
+            "difficulty": 4.6,
+            "execution": 6.6,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 77,
+            "status": "OK",
+            "score": 11.2,
+            "scoreParts": {
+              "difficulty": 4.6,
+              "execution": 6.6,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jana Mahmoud",
+          "noc": "EGY",
+          "rank": 78,
+          "status": "OK",
+          "score": 11.066,
+          "scoreParts": {
+            "difficulty": 4.8,
+            "execution": 6.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 78,
+            "status": "OK",
+            "score": 11.066,
+            "scoreParts": {
+              "difficulty": 4.8,
+              "execution": 6.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Andreea Preda",
+          "noc": "ROU",
+          "rank": 79,
+          "status": "OK",
+          "score": 10.933,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 5.933,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 79,
+            "status": "OK",
+            "score": 10.933,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 5.933,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rifda Irfanaluthfi",
+          "noc": "INA",
+          "rank": 80,
+          "status": "OK",
+          "score": 9.166,
+          "scoreParts": {
+            "difficulty": 4,
+            "execution": 5.666,
+            "penalty": -0.5
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 80,
+            "status": "OK",
+            "score": 9.166,
+            "scoreParts": {
+              "difficulty": 4,
+              "execution": 5.666,
+              "penalty": -0.5
+            },
+            "qualified": false
+          }
+        }
+      ]
+    }
+  ]
+}
