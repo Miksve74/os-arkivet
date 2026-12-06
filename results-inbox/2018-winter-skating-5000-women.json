@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "year": "2018",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Wikipedia event article, PyeongChang 2018 women 5000 m; results section, referring to official event results",
+  "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1167209245",
+  "rights": "Individual race factual results, independently structured; names, NOC, ranks and finishing times only, no article prose or graphics. Attribution to source article, CC BY-SA 4.0 to extent applicable to reused source expression; no authorization for bulk extraction from other databases.",
+  "sourceVerified": true,
+  "note": "Single established source per event under updated production rule. Official PDF not independently retrieved. Exact source field count and all numeric placements transcribed.",
+  "events": [
+    {
+      "event": "Speed Skating 5,000 metres, Women",
+      "title": "5000 meter, damer",
+      "sourcePage": "Results",
+      "date": "2018-02-16",
+      "expectedRows": 12,
+      "complete": true,
+      "resultType": "time",
+      "rows": [
+        {
+          "name": "Esmee Visser",
+          "noc": "NED",
+          "time": "6:50.23",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "name": "Martina Sáblíková",
+          "noc": "CZE",
+          "time": "6:51.85",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "name": "Natalya Voronina",
+          "noc": "OAR",
+          "time": "6:53.98",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "name": "Annouk van der Weijden",
+          "noc": "NED",
+          "time": "6:54.17",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "time": "6:59.38",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Isabelle Weidemann",
+          "noc": "CAN",
+          "time": "6:59.88",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "time": "7:04.41",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "time": "7:05.43",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Misaki Oshigiri",
+          "noc": "JPN",
+          "time": "7:07.71",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Jelena Peeters",
+          "noc": "BEL",
+          "time": "7:10.26",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Carlijn Schoutens",
+          "noc": "USA",
+          "time": "7:13.28",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Nana Takagi",
+          "noc": "JPN",
+          "time": "7:17.45",
+          "rank": 12,
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
