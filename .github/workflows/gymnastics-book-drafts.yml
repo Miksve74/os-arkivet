@@ -1,0 +1,37 @@
+name: OS Gymnastics Book Drafts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'results-pipeline/extract-gymnastics-book.cjs'
+      - '.github/workflows/gymnastics-book-drafts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: os-gymnastics-book-drafts
+  cancel-in-progress: false
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test book parser
+        run: node results-pipeline/extract-gymnastics-book.cjs --selftest
+      - name: Download official Tokyo 2020 artistic gymnastics results book once
+        run: |
+          set -euo pipefail
+          if ! command -v pdftotext >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y poppler-utils; fi
+          curl --fail --location --retry 2 --max-time 90 'https://static.usagym.org/PDFs/Results/Olympics_2020_CompleteResults.pdf' -o /tmp/gymnastics-tokyo.pdf
+          pdfinfo /tmp/gymnastics-tokyo.pdf | grep '^Pages:'
+          pdftotext -layout /tmp/gymnastics-tokyo.pdf /tmp/gymnastics-tokyo.txt
+      - name: Extract all supported apparatus phases in one pass
+        run: node results-pipeline/extract-gymnastics-book.cjs 2020 /tmp/gymnastics-tokyo.txt /tmp/gymnastics-drafts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tokyo-2020-apparatus-review-candidates
+          path: /tmp/gymnastics-drafts
+          if-no-files-found: warn
+          retention-days: 30

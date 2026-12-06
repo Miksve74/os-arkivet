@@ -29,7 +29,7 @@ function parse(text,phase){
   const ms=x=>Math.round(Number(x)*1000);
   check(ms(d)+ms(e)+ms(p)===ms(total),"score sum "+line);
   const fields={bib:+bib,sourceName,noc,rank:+rank,status:"OK",score:+total,scoreParts:{difficulty:+d,execution:+e,penalty:+p}};
-  if(phase==="qualification"){check(/^(?:Q|NR|R[1-3])?$/.test(tail),"unknown qualification code");fields.qualified=tail==="Q";}
+  if(phase==="qualification"){check(/^(?:Q|NR|R[1-3])?$/.test(tail),"unknown qualification code");fields.qualified=tail==="Q";fields.qualificationCode=tail;}
   else{check(/^\d{1,2} [1-9]$/.test(tail),"missing final qualification rank/order");const [qr,order]=tail.split(" ").map(Number);fields.qualificationRank=qr;fields.startOrder=order;}
   rows.push(fields);
  }
