@@ -23,6 +23,10 @@ jobs:
           fetch-depth: 0
       - name: Test importer
         run: node results-pipeline/import.cjs --selftest
+      - name: Replay historical results against pinned raw dataset (read only)
+        run: |
+          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          node results-pipeline/replay.cjs /tmp/os-athletes.csv
       - name: Import complete batches
         id: import
         env:
@@ -42,7 +46,6 @@ jobs:
             echo "::warning::Deployment active; inbox preserved. Retry workflow after deploy."
             exit 0
           fi
-          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           mkdir -p results-processed /tmp/os-batch-reports
           for batch in "${files[@]}"; do
             name=$(basename "$batch")
