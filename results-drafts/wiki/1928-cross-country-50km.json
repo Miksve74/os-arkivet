@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "id": "1928-cross-country-50km",
+  "year": "1928",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "event": "Cross Country Skiing Men's 50 kilometres",
+  "sourceUrl": "https://en.wikipedia.org/w/index.php?title=Cross-country+skiing+at+the+1928+Winter+Olympics+%E2%80%93+Men%27s+50+kilometre&oldid=1343537686",
+  "sourceRevision": 1343537686,
+  "sha256": "f4ecae5efda85128b66c3145452df5dc2507641514776cb55386207e045e38b9",
+  "attribution": "Wikipedia contributors, Cross-country skiing at the 1928 Winter Olympics – Men's 50 kilometre",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "rightsStatus": "review-required",
+  "rightsNote": "Wikipedia CC BY-SA 4.0, references Sports Reference. Pilot factual comparison only; no automatic republication; independently verify against original report and resolve third-party rights before promoting.",
+  "officialSource": "https://digital.la84.org/digital/api/collection/p17103coll8/id/18411/download#page=8",
+  "sourceVerified": false,
+  "complete": false,
+  "expectedStatuses": {
+    "OK": 30,
+    "DNF": 11
+  },
+  "counts": {
+    "OK": 30,
+    "DNF": 11
+  },
+  "issues": [
+    {
+      "kind": "official-time-mismatch",
+      "official": {
+        "rank": 26,
+        "noc": "JPN",
+        "time": "6:08:50"
+      },
+      "candidates": [
+        {
+          "time": "6:05:50"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "Per-Erik Hedlund",
+      "noc": "SWE",
+      "rank": 1,
+      "time": "4:52:03",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Gustaf Jonsson",
+      "noc": "SWE",
+      "rank": 2,
+      "time": "5:05:30",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Volger Andersson",
+      "noc": "SWE",
+      "rank": 3,
+      "time": "5:05:46",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Olav Kjelbotn",
+      "noc": "NOR",
+      "rank": 4,
+      "time": "5:14:22",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Ole Hegge",
+      "noc": "NOR",
+      "rank": 5,
+      "time": "5:17:58",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Tauno Lappalainen",
+      "noc": "FIN",
+      "rank": 6,
+      "time": "5:18:33",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Anders Ström",
+      "noc": "SWE",
+      "rank": 7,
+      "time": "5:21:54",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Johan Støa",
+      "noc": "NOR",
+      "rank": 8,
+      "time": "5:25:30",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Martti Lappalainen",
+      "noc": "FIN",
+      "rank": 9,
+      "time": "5:30:09",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Otto Wahl",
+      "noc": "GER",
+      "rank": 10,
+      "time": "5:34:02",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Josef Německý",
+      "noc": "TCH",
+      "rank": 11,
+      "time": "5:35:46",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Hans Bauer",
+      "noc": "GER",
+      "rank": 12,
+      "time": "5:36:21",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Andrzej Krzeptowski",
+      "noc": "POL",
+      "rank": 13,
+      "time": "5:36:55",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Franz Donth",
+      "noc": "TCH",
+      "rank": 14,
+      "time": "5:37:36",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Walter Bussmann",
+      "noc": "SUI",
+      "rank": 15,
+      "time": "5:38:49",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Fritz Pellkofer",
+      "noc": "GER",
+      "rank": 16,
+      "time": "5:41:00",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Robert Wampfler",
+      "noc": "SUI",
+      "rank": 17,
+      "time": "5:42:40",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Václav Fišera",
+      "noc": "TCH",
+      "rank": 18,
+      "time": "5:42:55",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Józef Bujak",
+      "noc": "POL",
+      "rank": 19,
+      "time": "5:44:19",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Matteo Demetz",
+      "noc": "ITA",
+      "rank": 20,
+      "time": "5:47:47",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Ferdinando Glück",
+      "noc": "ITA",
+      "rank": 21,
+      "time": "5:49:52",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Carlo Gourlaouen",
+      "noc": "SUI",
+      "rank": 22,
+      "time": "5:55:09",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Joško Janša",
+      "noc": "YUG",
+      "rank": 23,
+      "time": "5:58:09",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Minoru Nagata",
+      "noc": "JPN",
+      "rank": 24,
+      "time": "6:02:24",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Akira Takahashi",
+      "noc": "JPN",
+      "rank": 25,
+      "time": "6:05:25",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Sakuta Takebushi",
+      "noc": "JPN",
+      "rank": 26,
+      "time": "6:05:50",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Franciszek Kawa",
+      "noc": "POL",
+      "rank": 27,
+      "time": "6:11:08",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Stane Kmet",
+      "noc": "YUG",
+      "rank": 28,
+      "time": "6:32:07",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Janko Janša",
+      "noc": "YUG",
+      "rank": 29,
+      "time": "6:34:59",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Stane Bervar",
+      "noc": "YUG",
+      "rank": 30,
+      "time": "6:46:48",
+      "status": "OK",
+      "medal": null
+    },
+    {
+      "name": "Adiel Paananen",
+      "noc": "FIN",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Matti Raivio",
+      "noc": "FIN",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "André Médy",
+      "noc": "FRA",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Henri Millan",
+      "noc": "FRA",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Évariste Prat",
+      "noc": "FRA",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Camille Tournier",
+      "noc": "FRA",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Takeharu Aso",
+      "noc": "JPN",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "John Røen",
+      "noc": "NOR",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Stanisław Wilczyński",
+      "noc": "POL",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Hans Zeier",
+      "noc": "SUI",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    },
+    {
+      "name": "Josef Feistauer",
+      "noc": "TCH",
+      "rank": null,
+      "time": null,
+      "status": "DNF",
+      "medal": null
+    }
+  ]
+}
