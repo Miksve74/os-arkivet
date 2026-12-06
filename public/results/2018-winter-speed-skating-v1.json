@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "year": "2018",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Wikipedia event article, PyeongChang 2018 men 10000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1308953662); Wikipedia event article, PyeongChang 2018 men 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1265489065)",
+  "note": "Single established source per event under updated production rule. Official PDF not independently retrieved. Exact source field count and all numeric placements transcribed.",
+  "events": [
+    {
+      "event": "Speed Skating 10,000 metres, Men",
+      "title": "10000 meter, herrar",
+      "sourcePage": "Results",
+      "source": "Wikipedia event article, PyeongChang 2018 men 10000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1308953662)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "136995",
+          "name": "Ted-Jan Bloemen",
+          "noc": "CAN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "12:39.77"
+        },
+        {
+          "id": "137006",
+          "name": "Jorrit Bergsma",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "12:41.98"
+        },
+        {
+          "id": "136996",
+          "name": "Nicola Tumolero",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "12:54.32"
+        },
+        {
+          "id": "68139",
+          "name": "Lee Seung-hoon",
+          "noc": "KOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "12:55.54"
+        },
+        {
+          "id": "137007",
+          "name": "Jordan Belchos",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "12:59.51"
+        },
+        {
+          "id": "63723",
+          "name": "Sven Kramer",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "13:01.02"
+        },
+        {
+          "id": "9230",
+          "name": "Patrick Beckert",
+          "noc": "GER",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "13:01.94"
+        },
+        {
+          "id": "136981",
+          "name": "Bart Swings",
+          "noc": "BEL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "13:03.53"
+        },
+        {
+          "id": "136998",
+          "name": "Moritz Geisreiter",
+          "noc": "GER",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "13:06.35"
+        },
+        {
+          "id": "137001",
+          "name": "Ryosuke Tsuchiya",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "13:10.31"
+        },
+        {
+          "id": "137002",
+          "name": "Håvard Bøkko",
+          "noc": "NOR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "13:17.47"
+        },
+        {
+          "id": "137003",
+          "name": "Davide Ghiotto",
+          "noc": "ITA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "13:27.09"
+        }
+      ],
+      "date": "2018-02-15"
+    },
+    {
+      "event": "Speed Skating 5,000 metres, Men",
+      "title": "5000 meter, herrar",
+      "sourcePage": "Results",
+      "source": "Wikipedia event article, PyeongChang 2018 men 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1265489065)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "63723",
+          "name": "Sven Kramer",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "6:09.76"
+        },
+        {
+          "id": "136995",
+          "name": "Ted-Jan Bloemen",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "6:11.616"
+        },
+        {
+          "id": "92676",
+          "name": "Sverre Lunde Pedersen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "6:11.618"
+        },
+        {
+          "id": "136984",
+          "name": "Peter Michael",
+          "noc": "NZL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "6:14.07"
+        },
+        {
+          "id": "68139",
+          "name": "Lee Seung-hoon",
+          "noc": "KOR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "6:14.15"
+        },
+        {
+          "id": "136981",
+          "name": "Bart Swings",
+          "noc": "BEL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "6:14.57"
+        },
+        {
+          "id": "12317",
+          "name": "Jan Blokhuijsen",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "6:14.75"
+        },
+        {
+          "id": "136996",
+          "name": "Nicola Tumolero",
+          "noc": "ITA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "6:15.48"
+        },
+        {
+          "id": "136997",
+          "name": "Seitaro Ichinohe",
+          "noc": "JPN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "6:16.55"
+        },
+        {
+          "id": "9230",
+          "name": "Patrick Beckert",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "6:17.91"
+        },
+        {
+          "id": "136987",
+          "name": "Alexis Contin",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "6:18.13"
+        },
+        {
+          "id": "136998",
+          "name": "Moritz Geisreiter",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "6:18.34"
+        },
+        {
+          "id": "86355",
+          "name": "Simen Spieler Nilsen",
+          "noc": "NOR",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "6:18.39"
+        },
+        {
+          "id": "136999",
+          "name": "Nils van der Poel",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "6:19.06"
+        },
+        {
+          "id": "137000",
+          "name": "Bob de Vries",
+          "noc": "NED",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "6:22.26"
+        },
+        {
+          "id": "137001",
+          "name": "Ryousuke Tsuchiya",
+          "noc": "JPN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "6:22.45"
+        },
+        {
+          "id": "136989",
+          "name": "Livio Wenger",
+          "noc": "SUI",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "6:24.16"
+        },
+        {
+          "id": "137002",
+          "name": "Håvard Bøkko",
+          "noc": "NOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "6:24.50"
+        },
+        {
+          "id": "137003",
+          "name": "Davide Ghiotto",
+          "noc": "ITA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "6:29.25"
+        },
+        {
+          "id": "40503",
+          "name": "Andrea Giovannini",
+          "noc": "ITA",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "6:30.71"
+        },
+        {
+          "id": "137004",
+          "name": "Emery Lehman",
+          "noc": "USA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "6:31.16"
+        },
+        {
+          "id": "137005",
+          "name": "Adrian Wielgat",
+          "noc": "POL",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "6:31.71"
+        }
+      ],
+      "date": "2018-02-11"
+    }
+  ]
+}
