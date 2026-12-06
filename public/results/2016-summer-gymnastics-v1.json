@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "year": "2016",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "Rio 2016 official qualification and final reports; qualification report GAW002900_73J revised 13 Aug 2016 after WAG Jury of Appeal; final report GAW002100_73J. Independently transcribed from official documents; corroborated against Gymart, Olympedia and contemporaneous appeal reporting. Qualification: https://static.usagym.org/PDFs/Results/Olympics_2016_CompleteResults.pdf#page=12; revised official report: https://www.scribd.com/document/483818136/Rio-2016-Gymnastic-Artistic-Results-Book-V2-0-pdf; corroboration: https://www.gymart.org/en/events/2016-olympic-games-rio/women/apparatus and https://www.olympedia.org/results/353683 (https://static.usagym.org/PDFs/Results/w_16olympics_vt.pdf)",
+  "note": "Original 7 Aug qualification sheet is superseded by 13 Aug revision: Courtney McGregor second vault 14.400, average 14.533, rank 13 rather than 16. Ranks of the former 13–15 shift accordingly. Exact archive event label and all participant IDs must be confirmed before promotion. 19 unique participants; 8 finalists.",
+  "events": [
+    {
+      "event": "Gymnastics Women's Horse Vault",
+      "title": "Hopp, damer",
+      "sourcePage": "GAW002900_73J revised 13 Aug 2016; GAW002100_73J p. 1",
+      "source": "Rio 2016 official qualification and final reports; qualification report GAW002900_73J revised 13 Aug 2016 after WAG Jury of Appeal; final report GAW002100_73J. Independently transcribed from official documents; corroborated against Gymart, Olympedia and contemporaneous appeal reporting. Qualification: https://static.usagym.org/PDFs/Results/Olympics_2016_CompleteResults.pdf#page=12; revised official report: https://www.scribd.com/document/483818136/Rio-2016-Gymnastic-Artistic-Results-Book-V2-0-pdf; corroboration: https://www.gymart.org/en/events/2016-olympic-games-rio/women/apparatus and https://www.olympedia.org/results/353683 (https://static.usagym.org/PDFs/Results/w_16olympics_vt.pdf)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "11495",
+          "name": "Simone Biles",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 15.966,
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 16.05,
+            "vaultScores": [
+              16,
+              16.1
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.9,
+            16.033
+          ],
+          "qualificationRank": 1
+        },
+        {
+          "id": "49742",
+          "name": "Hong Un Jong",
+          "noc": "PRK",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 14.9,
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 15.683,
+            "vaultScores": [
+              15.766,
+              15.6
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.4,
+            14.4
+          ],
+          "qualificationRank": 2
+        },
+        {
+          "id": "114826",
+          "name": "Giulia Steingruber",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 15.216,
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 15.266,
+            "vaultScores": [
+              15.6,
+              14.933
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.533,
+            14.9
+          ],
+          "qualificationRank": 3
+        },
+        {
+          "id": "91887",
+          "name": "Maria Paseka",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 15.253,
+          "stage": "final",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 15.049,
+            "vaultScores": [
+              14.733,
+              15.366
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            15.266,
+            15.241
+          ],
+          "qualificationRank": 4
+        },
+        {
+          "id": "21462",
+          "name": "Oksana Chusovitina",
+          "noc": "UZB",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 14.833,
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 14.999,
+            "vaultScores": [
+              15.166,
+              14.833
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.933,
+            14.733
+          ],
+          "qualificationRank": 5
+        },
+        {
+          "id": "88918",
+          "name": "Shallon Olsen",
+          "noc": "CAN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 14.816,
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 14.95,
+            "vaultScores": [
+              15.3,
+              14.6
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.966,
+            14.666
+          ],
+          "qualificationRank": 6
+        },
+        {
+          "id": "128618",
+          "name": "Wang Yan",
+          "noc": "CHN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 14.999,
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 14.949,
+            "vaultScores": [
+              14.933,
+              14.966
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.866,
+            15.133
+          ],
+          "qualificationRank": 7
+        },
+        {
+          "id": "57668",
+          "name": "Dipa Karmakar",
+          "noc": "IND",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 15.066,
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 14.85,
+            "vaultScores": [
+              15.1,
+              14.6
+            ],
+            "qualified": true
+          },
+          "vaultScores": [
+            14.866,
+            15.266
+          ],
+          "qualificationRank": 8
+        },
+        {
+          "id": "101945",
+          "name": "Brittany Rogers",
+          "noc": "CAN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 14.783,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 14.783,
+            "vaultScores": [
+              14.666,
+              14.9
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.666,
+            14.9
+          ]
+        },
+        {
+          "id": "122858",
+          "name": "Seda Tutkhalian",
+          "noc": "RUS",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 14.733,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 14.733,
+            "vaultScores": [
+              14.733,
+              14.733
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.733,
+            14.733
+          ]
+        },
+        {
+          "id": "29789",
+          "name": "Elissa Downie",
+          "noc": "GBR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 14.683,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 14.683,
+            "vaultScores": [
+              14.833,
+              14.533
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.833,
+            14.533
+          ]
+        },
+        {
+          "id": "81946",
+          "name": "Alexa Moreno",
+          "noc": "MEX",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 14.633,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 14.633,
+            "vaultScores": [
+              14.4,
+              14.866
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.4,
+            14.866
+          ]
+        },
+        {
+          "id": "77583",
+          "name": "Courtney McGregor",
+          "noc": "NZL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 14.533,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 14.533,
+            "vaultScores": [
+              14.666,
+              14.4
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.666,
+            14.4
+          ]
+        },
+        {
+          "id": "63419",
+          "name": "Zsofia Kovacs",
+          "noc": "HUN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 14.512,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 14,
+            "status": "OK",
+            "score": 14.512,
+            "vaultScores": [
+              14.866,
+              14.158
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.866,
+            14.158
+          ]
+        },
+        {
+          "id": "11978",
+          "name": "Elsabeth Black",
+          "noc": "CAN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 14.499,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 14.499,
+            "vaultScores": [
+              14.766,
+              14.233
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.766,
+            14.233
+          ]
+        },
+        {
+          "id": "80569",
+          "name": "Sae Miyakawa",
+          "noc": "JPN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 14.366,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 14.366,
+            "vaultScores": [
+              14.966,
+              13.766
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.966,
+            13.766
+          ]
+        },
+        {
+          "id": "94390",
+          "name": "Phan Thi Ha Thanh",
+          "noc": "VIE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 14.233,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 14.233,
+            "vaultScores": [
+              14.7,
+              13.766
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            14.7,
+            13.766
+          ]
+        },
+        {
+          "id": "126387",
+          "name": "Marcia Vidiaux",
+          "noc": "CUB",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 14.183,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 14.183,
+            "vaultScores": [
+              13.433,
+              14.933
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.433,
+            14.933
+          ]
+        },
+        {
+          "id": "9537",
+          "name": "Teja Belak",
+          "noc": "SLO",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 13.65,
+          "stage": "qualification",
+          "qualification": {
+            "rank": 19,
+            "status": "OK",
+            "score": 13.65,
+            "vaultScores": [
+              13.5,
+              13.8
+            ],
+            "qualified": false
+          },
+          "vaultScores": [
+            13.5,
+            13.8
+          ]
+        }
+      ],
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-two-vault",
+      "phaseRules": {
+        "qualificationRows": 19,
+        "finalists": 8,
+        "maxPerNoc": 2,
+        "qualificationDate": "2016-08-07",
+        "finalDate": "2016-08-14"
+      },
+      "date": "2016-08-14"
+    }
+  ]
+}
