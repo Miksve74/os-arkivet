@@ -16,7 +16,7 @@ def read(path):
     f=open(path,encoding="utf-8-sig",newline="")
     r=csv.DictReader(f);return f,r
 def edition(s,year=None,season=None):
-    if year and str(year).isdigit():y=int(year)
+    if year and re.fullmatch(r"\d{4}(?:\.0+)?",str(year).strip()):y=int(float(year))
     else:
         m=re.search(r"\b(18\d\d|19\d\d|20\d\d)\b",str(s or ""))
         if not m:return None
@@ -25,7 +25,7 @@ def edition(s,year=None,season=None):
     se="Winter" if "winter" in v else "Summer" if "summer" in v else None
     return (y,se) if se else None
 def rank(s):
-    m=re.fullmatch(r"\s*=?\s*(\d+)(?:\s*=|\s*T)?\s*",str(s or ""),re.I)
+    m=re.fullmatch(r"\s*=?\s*(\d+)(?:\.0+)?(?:\s*=|\s*T)?\s*",str(s or ""),re.I)
     return int(m.group(1)) if m and int(m.group(1))>0 else None
 def audit(raw,src):
     f,r=read(raw)
@@ -91,6 +91,7 @@ def selftest():
         a.write_text("id,name,year,season,noc,sport,event,medal\n1,Test Name (alias),2020,Summer,SWE,Swimming,100 m,Gold\n2,Test B,2020,Summer,NOR,Swimming,100 m,\n",encoding="utf-8")
         b.write_text("edition,athlete,country_noc,sport,event,pos,result,medal\n2020 Summer Olympics,Test Name,SWE,Swimming,100 m,1,55.2,Gold\n2020 Summer Olympics,Test B,NOR,Swimming,100 m,2,57.3,\n2020 Summer Olympics,Test B,NOR,Swimming,200 m,2,58,\n",encoding="utf-8")
         x=audit(a,b);assert x["unique_candidates_with_rank_or_result"]==2 and x["counts"]["no_exact_event_match"]==1,x
+    assert edition("", "1924.0", "Winter")== (1924,"Winter") and rank("5.0")==5
     print("AUDIT SELFTEST PASS")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--selftest",action="store_true");p.add_argument("--base",type=Path);p.add_argument("--source",type=Path);p.add_argument("--report",type=Path);a=p.parse_args()
@@ -100,4 +101,4 @@ if __name__=="__main__":
         x["sha256"]={k:hashlib.sha256(v.read_bytes()).hexdigest() for k,v in (("base",a.base),("source",a.source))}
         a.report.write_text(json.dumps(x,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
         print("AUDIT SUMMARY",json.dumps({k:v for k,v in x.items() if k!="by_edition"},ensure_ascii=False))
-        if "schema_error" in x:raise SystemExit(2)
+        if "schema_error" in x or x.get("counts",{}).get("unknown_edition",0)==x.get("counts",{}).get("source_rows",0):raise SystemExit(2)
