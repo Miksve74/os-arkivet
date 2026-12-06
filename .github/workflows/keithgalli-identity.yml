@@ -1,0 +1,50 @@
+name: OS KeithGalli Identity Extension
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'results-sources/keithgalli/identity_extend.py'
+      - '.github/workflows/keithgalli-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: keithgalli-identity
+  cancel-in-progress: false
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Test identity expansion
+        run: python3 results-sources/keithgalli/identity_extend.py --selftest
+      - name: Compare original and expanded identity candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(git rev-parse HEAD)
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/3ead732224293bd4ab9a8280fe01867243a54970/clean-data/results.csv' -o "$tmp/source.csv"
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv' -o "$tmp/base.csv"
+          python3 results-sources/keithgalli/identity_extend.py --base "$tmp/base.csv" --source "$tmp/source.csv" --crosswalk results-drafts/crosswalks/keithgalli-events.json --out results-drafts/crosswalks/keithgalli-identity-extension.json
+          git add results-drafts/crosswalks/keithgalli-identity-extension.json
+          if git diff --cached --quiet; then exit 0; fi
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          git config user.name "OS Identity Extension"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Save aggregate expanded identity match analysis"
+          git push origin HEAD:main
+      - name: Preserve aggregate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keithgalli-identity-extension
+          path: results-drafts/crosswalks/keithgalli-identity-extension.json
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,0 +1,3 @@
+# Identity expansion experiment
+
+Adds two candidate-linking methods to the original exact-normalized-name crosswalk: mutually unique cross-edition ID anchors and exact multiset name-token matching within a matched event/edition/NOC. Rejects contradictory/ambiguous mappings, occupied targets and initials. Not automatic identity verification. Runs the existing rank feasibility and full-event gate again, excluding already registered events. Saves only aggregates and event names in the private repository; no athlete result rows, no production deployment. Requires separate official-source verification and assessment of substantial database reuse before public imports.
