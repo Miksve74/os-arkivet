@@ -1,0 +1,39 @@
+name: OS KeithGalli Feasibility Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'results-sources/keithgalli/**'
+      - '.github/workflows/keithgalli-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: keithgalli-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test matcher
+        run: python3 results-sources/keithgalli/audit.py --selftest
+      - name: Download pinned public CSVs temporarily and compare
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/3ead732224293bd4ab9a8280fe01867243a54970/clean-data/results.csv' -o "$tmp/source.csv"
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 --proto '=https' --proto-redir '=https' -L 'https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv' -o "$tmp/base.csv"
+          mkdir -p /tmp/keithgalli-report
+          python3 results-sources/keithgalli/audit.py --base "$tmp/base.csv" --source "$tmp/source.csv" --report /tmp/keithgalli-report/summary.json
+      - name: Preserve aggregate report only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keithgalli-aggregate-audit
+          path: /tmp/keithgalli-report/summary.json
+          retention-days: 7
+          if-no-files-found: warn
