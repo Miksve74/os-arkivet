@@ -92,6 +92,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("PDF PARSER / SHARED BRONZE TESTS",require("./extract-paris-test.cjs").selftest());
  console.log("APPARATUS TESTS",require("./apparatus-test.cjs").selftest());
  console.log("ALL-AROUND TESTS",require("./all-around-test.cjs").selftest());
  console.log("GYMNASTICS PHASE TESTS",require("./phase-results.cjs").selftest(JSON.parse(fs.readFileSync("results-drafts/2024-gymnastics-women-vault-phases.json","utf8"))));

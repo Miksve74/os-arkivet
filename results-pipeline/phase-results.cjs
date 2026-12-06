@@ -34,6 +34,8 @@ function validatePhases(e){
  if(aa)check(["VT,UB,BB,FX","FX,PH,SR,VT,PB,HB"].includes(rules.apparatus?.join(",")),"unsupported all-around apparatus list");
  const scoreCheck=single?singleScore:aa?r=>allAroundScore(r,rules.apparatus.length):vaultScore;
  const components=single?"scoreParts":aa?"apparatusScores":"vaultScores";
+ const sharedBronze=rules.sharedBronze===true;
+ if(sharedBronze)check(single&&e.event==="Artistic Gymnastics Horizontal Bar, Men"&&rules.finalDate==="2024-08-05"&&rules.finalists===8,"unsupported final tie profile");
  const names=new Set(),qr=new Set(),fr=new Set(),countries=new Map();
  let finals=0,eligible=0;
  for(const r of e.rows){
@@ -44,7 +46,7 @@ function validatePhases(e){
   if(q.qualified){eligible++;check(q.status==="OK"&&r.stage==="final","qualified athlete missing final");}
   if(r.stage==="final"){
    check(q.qualified&&r.status==="OK"&&r.qualificationRank===q.rank,"final/qualification mismatch");
-   check(!fr.has(r.rank),"duplicate final rank (unsupported tie model)");fr.add(r.rank);
+   check(!fr.has(r.rank)||(sharedBronze&&r.rank===3),"duplicate final rank (unsupported tie model)");fr.add(r.rank);
    check(r.medal===({1:"Gold",2:"Silver",3:"Bronze"}[r.rank]||""),"final medal mismatch");
    countries.set(r.noc,(countries.get(r.noc)||0)+1);check(countries.get(r.noc)<=rules.maxPerNoc,"NOC final cap");finals++;
   }else{
@@ -53,7 +55,10 @@ function validatePhases(e){
  }
  check(finals===rules.finalists&&eligible===finals,"incomplete final");
  if(single){checkSingleRanking(e.rows.map(r=>r.qualification));checkSingleRanking(e.rows.filter(r=>r.stage==="final"));}else for(let i=1;i<=qr.size;i++)check(qr.has(i),"qualification rank gap");
- for(let i=1;i<=fr.size;i++)check(fr.has(i),"final rank gap");
+ if(sharedBronze){
+  const bronze=e.rows.filter(r=>r.stage==="final"&&r.rank===3);
+  check(bronze.length===2&&bronze.every(r=>r.medal==="Bronze")&&fr.size===7&&!fr.has(4)&&[1,2,3,5,6,7,8].every(r=>fr.has(r)),"invalid shared bronze");
+ }else for(let i=1;i<=fr.size;i++)check(fr.has(i),"final rank gap");
  const qOrder=e.rows.filter(r=>r.qualification.status==="OK").sort((a,b)=>a.qualification.rank-b.qualification.rank);
  const byNoc=new Map();let selected=0;
  for(const r of qOrder){const n=byNoc.get(r.noc)||0;const should=selected<rules.finalists&&n<rules.maxPerNoc;check(r.qualification.qualified===should,"qualification selection mismatch");if(should){selected++;byNoc.set(r.noc,n+1)}}
