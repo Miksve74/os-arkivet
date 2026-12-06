@@ -27,6 +27,17 @@ jobs:
         run: |
           curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           node results-pipeline/replay.cjs /tmp/os-athletes.csv
+      - name: Prepare reviewed Tokyo men's apparatus batches from saved artifact
+        if: hashFiles('results-pipeline/tokyo-men-2020-request.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tokyo-source /tmp/os-batch-reports
+          gh run download 47698304086 --name tokyo-2020-apparatus-review-candidates --dir /tmp/tokyo-source
+          node results-pipeline/promote-tokyo-men.cjs /tmp/tokyo-source /tmp/os-athletes.csv | tee /tmp/os-batch-reports/tokyo-preflight.json
+          git add results-inbox/2020-gymnastics-men-m*.json
+          git mv results-pipeline/tokyo-men-2020-request.json results-drafts/tokyo-men-2020-request-processed.json
       - name: Import complete batches
         id: import
         env:
@@ -58,6 +69,8 @@ jobs:
           node --check /tmp/os-app.js
           git add public/index.html public/results
           if git diff --cached --quiet; then exit 0; fi
+          changed_public=0
+          git diff --cached --quiet -- public/index.html public/results || changed_public=1
           git fetch origin main
           test "$(git rev-parse origin/main)" = "$base"
           # Query the runs collection directly rather than resolving workflow by filename.
@@ -82,7 +95,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "Import validated Olympic result batches"
           git push origin HEAD:main
-          echo "published_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if [ "$changed_public" = 1 ]; then echo "published_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; fi
       - name: Preserve import reports
         if: always()
         uses: actions/upload-artifact@v4
