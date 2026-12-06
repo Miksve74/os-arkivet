@@ -40,13 +40,23 @@ function validatePhases(e){
 function fromVaultDraft(d,event){
  check(d.draftSchema==="gymnastics-vault-phases-1"&&Array.isArray(d.phases)&&d.phases.length===2,"bad draft");
  const [q,f]=d.phases;check(q.phase==="qualification"&&f.phase==="final"&&q.rows.length===q.expectedRows&&f.rows.length===f.expectedRows,"phase counts");
- check(d.year==="2024"&&d.eventLabel==="Women's Vault"&&q.expectedRows===20&&f.expectedRows===8,"unsupported source profile");
+ const profiles={"2024":{rows:20,qualification:"2024-07-28",final:"2024-08-03",sourcePage:"FIG qualification; official final p. 1"},"2016":{rows:19,qualification:"2016-08-07",final:"2016-08-14",sourcePage:"GAW002900_73J revised 13 Aug 2016; GAW002100_73J p. 1"}};
+ const profile=profiles[d.year];
+ check(profile&&d.eventLabel==="Women's Vault"&&q.expectedRows===profile.rows&&f.expectedRows===8&&q.date===profile.qualification&&f.date===profile.final,"unsupported source profile");
  const key=r=>r.noc+"|"+r.name, byQ=new Map(q.rows.map(r=>[key(r),r])), byF=new Map(f.rows.map(r=>[key(r),r]));
  check(byQ.size===q.rows.length&&byF.size===f.rows.length&&f.rows.every(r=>byQ.has(key(r))),"duplicate or unmatched phase identity");
  const fields=r=>({rank:r.rank,status:r.status,...(r.score==null?{}:{score:r.score,vaultScores:copy(r.vaultScores)})});
  const rows=q.rows.map(r=>{const final=byF.get(key(r));return {name:r.name,noc:r.noc,...fields(final||r),medal:final?.medal||"",stage:final?"final":"qualification",qualification:{...fields(r),qualified:r.qualified},...(final?{qualificationRank:final.qualificationRank}:{})}});
- const e={event,title:"Hopp, damer",date:f.date,sourcePage:"FIG qualification; official final p. 1",complete:true,expectedRows:q.expectedRows,resultType:"score",resultLabel:"Poäng",phaseFormat:"gymnastics-two-vault",phaseRules:{qualificationRows:q.expectedRows,finalists:8,maxPerNoc:2,qualificationDate:q.date,finalDate:f.date},rows};
+ const e={event,title:"Hopp, damer",date:f.date,sourcePage:profile.sourcePage,complete:true,expectedRows:q.expectedRows,resultType:"score",resultLabel:"Poäng",phaseFormat:"gymnastics-two-vault",phaseRules:{qualificationRows:q.expectedRows,finalists:8,maxPerNoc:2,qualificationDate:q.date,finalDate:f.date},rows};
  validatePhases(e);return e;
+}
+function rioSelftest(d){
+ const e=fromVaultDraft(d,"Gymnastics Women\'s Horse Vault");let tests=0;
+ check(e.rows.length===19&&e.rows.filter(r=>r.stage==="final").length===8,"Rio count");tests++;
+ const mc=e.rows.find(r=>r.name==="Courtney McGregor");check(mc.qualification.rank===13&&mc.qualification.score===14.533&&mc.qualification.vaultScores[1]===14.4,"Rio appeal regression");tests++;
+ const b=copy(d);b.phases[0].rows.pop();let rejected=false;try{fromVaultDraft(b,e.event)}catch{rejected=true}check(rejected,"missing Rio row accepted");tests++;
+ const c=copy(d);c.year="2012";rejected=false;try{fromVaultDraft(c,e.event)}catch{rejected=true}check(rejected,"unsupported edition accepted");tests++;
+ return tests;
 }
 function selftest(d){
  const e=fromVaultDraft(d,"Artistic Gymnastics Vault, Women");let tests=0;
@@ -57,4 +67,4 @@ function selftest(d){
  return tests;
 }
 if(require.main===module){const fs=require("node:fs");console.log("GYMNASTICS PHASE TESTS",selftest(JSON.parse(fs.readFileSync("results-drafts/2024-gymnastics-women-vault-phases.json","utf8"))));}
-module.exports={validatePhases,fromVaultDraft,selftest};
+module.exports={validatePhases,fromVaultDraft,selftest,rioSelftest};

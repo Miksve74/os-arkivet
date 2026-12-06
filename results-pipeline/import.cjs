@@ -93,6 +93,7 @@ function selftest(){
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
  console.log("GYMNASTICS PHASE TESTS",require("./phase-results.cjs").selftest(JSON.parse(fs.readFileSync("results-drafts/2024-gymnastics-women-vault-phases.json","utf8"))));
+ console.log("RIO PHASE TESTS",require("./phase-results.cjs").rioSelftest(JSON.parse(fs.readFileSync("results-drafts/2016-gymnastics-women-vault-phases.json","utf8"))));
  if(process.argv[2]!=="--selftest"){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
