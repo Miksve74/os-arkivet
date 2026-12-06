@@ -1,0 +1,93 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path");
+function prepare(b,raw,reg,old){
+ const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
+ need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
+ need(str(b.source)&&/^https:\/\//.test(b.sourceUrl||"")&&str(b.rights)&&b.sourceVerified===true,"missing source/rights attestation");
+ need(Array.isArray(b.events)&&b.events.length,"empty batch");
+ const scope=[b.year,b.season,b.sport].join("|"),path=reg[scope]||"./results/"+b.year+"-"+b.season.toLowerCase()+"-"+b.sport.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-v1.json";
+ need(/^\.\/results\/[a-z0-9-]+\.json$/.test(path)&&!Object.entries(reg).some(([k,v])=>k!==scope&&v===path),"unsafe/colliding path");
+ if(reg[scope])need(old&&[old.year,old.season,old.sport].join("|")===scope&&Array.isArray(old.events),"existing scope missing");
+ const data=old?JSON.parse(JSON.stringify(old)):{schema:1,year:b.year,season:b.season,sport:b.sport,source:b.source+" ("+b.sourceUrl+")",note:b.note||"",events:[]};
+ const idx=new Map(),eventRows=new Map();
+ for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
+ const issues=[];let added=0,matched=0,dns=0,addedEvents=0;
+ for(const e of b.events){
+  need(str(e.event)&&str(e.title)&&str(String(e.sourcePage??""))&&Number.isSafeInteger(e.expectedRows)&&e.expectedRows>0&&Array.isArray(e.rows)&&e.rows.length===e.expectedRows&&e.complete===true,"incomplete event "+e.event);
+  need(["time","score","rank"].includes(e.resultType),"unsupported resultType");
+  need(!data.events.some(x=>x.event===e.event),"already registered event "+e.event);
+  need(eventRows.has(e.event),"unknown exact raw event "+e.event);
+  const rows=[],ids=new Set(),names=new Set();
+  for(const r of e.rows){
+   const label=e.event+": "+r.name;
+   need(str(r.name)&&/^[A-Z]{3}$/.test(r.noc)&&["OK","DNF","DNS","DSQ"].includes(r.status),"bad row "+label);
+   need(r.status==="OK"?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
+   if(r.status==="OK"&&e.resultType==="time")need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
+   if(r.status==="OK"&&e.resultType==="score")need(typeof r.score==="number"&&Number.isFinite(r.score),"bad score "+label);
+   need(["","Gold","Silver","Bronze"].includes(r.medal),"bad medal "+label);
+   if(r.medal)need(r.status==="OK"&&({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]===r.medal,"medal/rank mismatch "+label);
+   const name=JSON.stringify([r.noc,norm(r.name)]);need(!names.has(name),"duplicate name/NOC "+label);names.add(name);
+   let candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.name)]))||[]).filter(x=>x.id);
+   if(r.reviewedAlias&&str(r.reviewedAlias.rawName)&&str(r.reviewedAlias.evidence)&&str(r.reviewedAlias.id)){
+    need(!candidates.length,"unnecessary alias "+label);
+    candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.reviewedAlias.rawName)]))||[]).filter(x=>x.id===r.reviewedAlias.id);
+   }
+   const unique=[...new Set(candidates.map(x=>x.id))];let id=null;
+   if(unique.length===1){id=unique[0];need(!ids.has(id),"duplicate ID "+label);ids.add(id);const medals=new Set(candidates.map(x=>x.medal||""));if(medals.size!==1||!medals.has(r.medal))issues.push({event:e.event,name:r.name,reason:"raw medal conflict",sourceMedal:r.medal,rawMedals:[...medals]});matched++}
+   else if(!unique.length&&r.status==="DNS"&&!r.medal){dns++}
+   else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique});
+   if(r.id!=null&&String(r.id)!==id)issues.push({event:e.event,name:r.name,reason:"provided ID conflict"});
+   let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
+   if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;rows.push(row);
+  }
+  for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
+  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;data.events.push(ev);added+=rows.length;addedEvents++;
+ }
+ if(issues.length)return {issues,added:0,addedEvents:0,matched,dns};
+ if(old&&!data.source.includes(b.sourceUrl))data.source+="; "+b.source+" ("+b.sourceUrl+")";
+ return {issues,scope,path,data,registry:{...reg,[scope]:path},added,addedEvents,matched,dns};
+}
+function parseCsv(s){
+ let rows=[],row=[],field="",quoted=false;const finish=()=>{row.push(field);field="";rows.push(row);row=[]};s=s.replace(/^\uFEFF/,"");
+ for(let i=0;i<s.length;i++){let c=s[i];if(quoted){if(c==='"'&&s[i+1]==='"'){field+='"';i++}else if(c==='"')quoted=false;else field+=c}else if(c==='"'&&field===""){quoted=true}else if(c===","){row.push(field);field=""}else if(c==="\n"){finish()}else if(c==="\r"&&s[i+1]==="\n"){}else field+=c}
+ if(quoted)throw Error("unterminated CSV");if(row.length||field)finish();let headers=rows.shift().map(x=>x.trim().toLowerCase());for(let k of ["id","name","year","season","noc","sport","event","medal"])if(!headers.includes(k))throw Error("missing CSV header "+k);
+ return rows.filter(r=>r.length>1).map(r=>{if(r.length!==headers.length)throw Error("malformed CSV row");return Object.fromEntries(headers.map((k,i)=>[k,["NA","NaN"].includes(r[i].trim())?"":r[i].trim()]))});
+}
+function selftest(){
+ const a={schema:1,year:"1924",season:"Winter",sport:"Example",source:"Fixture",sourceUrl:"https://example.org/source",rights:"synthetic test",sourceVerified:true,events:[{event:"Example event",title:"Test",sourcePage:1,complete:true,expectedRows:2,resultType:"score",rows:[{name:"Éva Test",noc:"SWE",rank:1,score:10,status:"OK",medal:"Gold"},{name:"Bob Test",noc:"NOR",rank:2,score:9,status:"OK",medal:"Silver"}]}]};
+ const raw=[{year:"1924",season:"Winter",sport:"Example",event:"Example event",name:"Eva Test",noc:"SWE",id:"1",medal:"Gold"},{year:"1924",season:"Winter",sport:"Example",event:"Example event",name:"Bob Test",noc:"NOR",id:"2",medal:"Silver"}];
+ const copy=x=>JSON.parse(JSON.stringify(x));let n=0;const check=x=>{if(!x)throw Error("selftest "+n);n++};const rejects=fn=>{let b=false;try{fn()}catch{b=true}check(b)};
+ let p=prepare(a,raw,{},null);check(p.added===2&&p.matched===2&&p.data.events[0].rows[0].id==="1");
+ let b=copy(a);b.events[0].rows[0].rank=null;rejects(()=>prepare(b,raw,{},null));
+ b=copy(a);b.events[0].rows[0].score="10";rejects(()=>prepare(b,raw,{},null));
+ b=copy(a);b.events[0].expectedRows=3;rejects(()=>prepare(b,raw,{},null));
+ b=copy(a);b.events[0].rows[0].name="Unknown";check(prepare(b,raw,{},null).issues.length>0);
+ check(prepare(a,[...raw,{...raw[0],id:"3"}],{},null).issues.length>0);
+ b=copy(a);b.events[0].rows[1]=copy(b.events[0].rows[0]);rejects(()=>prepare(b,raw,{},null));
+ rejects(()=>prepare(a,raw,p.registry,p.data));
+ b=copy(a);b.events[0].rows[0].medal="";check(prepare(b,raw,{},null).issues.length>0);
+ check(parseCsv('id,name,year,season,noc,sport,event,medal\r\n1,"Test, Eva",1924,Winter,SWE,Example,"A ""quoted"" event",Gold\n')[0].event==='A "quoted" event');
+ return n;
+}
+if(require.main===module){
+ console.log("BATCH SELFTEST PASS",selftest());
+ if(process.argv[2]!=="--selftest"){
+  const [batchPath,csvPath,mode]=process.argv.slice(2);
+  if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
+  const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
+  const file="public/index.html",html=fs.readFileSync(file,"utf8"),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const registry=JSON.parse(html.match(rx)[1]),scope=[batch.year,batch.season,batch.sport].join("|");
+  const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
+  const r=prepare(batch,raw,registry,old);
+  console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,matched:r.matched,dns:r.dns},null,2));
+  if(r.issues.length)process.exitCode=2;
+  else if(mode==="--apply"){
+   const target=path.join("public",r.path);
+   if(!old&&fs.existsSync(target))throw Error("unregistered existing result file");
+   fs.mkdirSync(path.dirname(target),{recursive:true});
+   fs.writeFileSync(target,JSON.stringify(r.data,null,2)+"\n");
+   fs.writeFileSync(file,html.replace(rx,()=> "const resultFiles="+JSON.stringify(r.registry)+";"));
+  }
+ }
+}
+module.exports={prepare,parseCsv,selftest};

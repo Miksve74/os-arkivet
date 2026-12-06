@@ -1,0 +1,83 @@
+name: OS Result Batch Import
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'results-inbox/*.json'
+      - 'results-pipeline/**'
+      - '.github/workflows/result-batch-import.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: os-result-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Test importer
+        run: node results-pipeline/import.cjs --selftest
+      - name: Import complete batches
+        id: import
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(results-inbox/*.json)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No incoming batches"
+            exit 0
+          fi
+          base=$(git rev-parse HEAD)
+          active=$(gh run list --workflow firebase-hosting.yml --branch main --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" != 0 ]; then
+            echo "::warning::Deployment active; inbox preserved. Retry workflow after deploy."
+            exit 0
+          fi
+          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          mkdir -p results-processed /tmp/os-batch-reports
+          for batch in "${files[@]}"; do
+            name=$(basename "$batch")
+            if node results-pipeline/import.cjs "$batch" /tmp/os-athletes.csv > "/tmp/os-batch-reports/$name.log" 2>&1; then
+              node results-pipeline/import.cjs "$batch" /tmp/os-athletes.csv --apply >> "/tmp/os-batch-reports/$name.log" 2>&1
+              test ! -e "results-processed/$name"
+              git mv "$batch" "results-processed/$name"
+            else
+              echo "::warning::Batch $name requires review; inbox retained."
+            fi
+            cat "/tmp/os-batch-reports/$name.log"
+          done
+          node data-validation/validate_result_supplements.cjs
+          python3 -c 'from pathlib import Path; import re; Path("/tmp/os-app.js").write_text(re.search(r"<script>(.*?)</script>",Path("public/index.html").read_text(),re.S).group(1))'
+          node --check /tmp/os-app.js
+          git add public/index.html public/results
+          if git diff --cached --quiet; then exit 0; fi
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          active=$(gh run list --workflow firebase-hosting.yml --branch main --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+          test "$active" = 0
+          git config user.name "OS Result Import"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import validated Olympic result batches"
+          git push origin HEAD:main
+          echo "published_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Preserve import reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: result-batch-reports
+          path: /tmp/os-batch-reports
+          if-no-files-found: ignore
+      - name: Trigger existing Firebase deployment
+        if: steps.import.outputs.published_commit != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run firebase-hosting.yml --ref main

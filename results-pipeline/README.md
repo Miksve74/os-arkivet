@@ -1,0 +1,43 @@
+# Resultatpipeline v1 – individuell gren, fail closed
+
+Resultatagenten skriver EN komplett källverifierad fil i results-inbox/<år>-<sport>-<gren>-<unik>.json på main med compare-and-swap. Inga ändringar i public/, registry eller workflow. Push startar batchimporten. Spara ofullständigt material i results-drafts/ (ingen workflow). Bara fakta som får återpubliceras; källverifiering och rättigheter är agentens ansvar.
+
+Exempel (syntetiskt, publicera inte):
+```json
+{
+  "schema": 1,
+  "year": "1924",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "Originalrapportens titel och sida",
+  "sourceUrl": "https://example.org/original.pdf",
+  "rights": "Dokumenterad grund för tillåten återgivning av fakta",
+  "sourceVerified": true,
+  "note": "Individuell gren",
+  "events": [
+    {
+      "event": "EXAKT rådatagren",
+      "title": "Svensk titel",
+      "sourcePage": 680,
+      "complete": true,
+      "expectedRows": 1,
+      "resultType": "score",
+      "rows": [
+        {
+          "name": "Exempelnamn",
+          "noc": "SWE",
+          "rank": 1,
+          "score": 10,
+          "status": "OK",
+          "medal": "Gold"
+        }
+      ]
+    }
+  ]
+}
+```
+year, season, sport, event och NOC måste motsvara appens rådata. expectedRows räknas från originaltabellen; complete=true endast när hela grenen är verifierad. resultType time, score eller rank. time är källans tidssträng; score är tal. status OK/DNF/DNS/DSQ; rank null för ej fullföljande. medal "" eller Gold/Silver/Bronze. Delade placeringar är tillåtna. DNS utan rå-ID tillåts. Namnmatchning: exakt efter accent-/skiljeteckensnormalisering i samma OS, sport, gren, NOC. Inga fuzzyträffar. reviewedAlias {rawName,id,evidence} endast efter entydig källverifiering. Andra osäkra identiteter och medaljkonflikter stoppar hela filen och loggas i Actions-artifakten. Team-/kvalgrenar och särskilda resultatformat kräver separat utveckling. Ingen automatisk ändring av medaljkorrigeringar eller arkivnamn. Matchade source-namn sparas i supplementet; namnkorrektion i kärnarkivet är separat kvalitetsuppgift.
+
+Kvalitetsagent: läs senaste OS Result Batch Import-run och artifakten result-batch-reports. Åtgärda dokumenterade avvikelser i inkorgsfil med CAS; verifiera originalkällan, aldrig gissa. Om en batch är redan importerad, kontrollera results-processed/ och publicerad täckning. Inga ändringar i pågående batch samtidigt som annan agent skriver. Workflow kan köras manuellt efter en legitim deployblockering; inga extra schemalagda körningar. Inga tomma commits. Om deploy-dispatch misslyckas är data endast committad, inte publicerad; använd befintlig deploy när det är säkert.
+
+Workflow testar importern, matchar mot exakt samma pinnade rådata som appen, validerar alla supplement och app-JS, avstår vid ändrat main eller aktiv deploy, flyttar godkänd källfil till results-processed och startar befintlig deploy explicit (GITHUB_TOKEN-push triggar inte vanlig push-deploy). Befintliga filer och medaljpatchar bevaras. En batch kan inte ersätta en redan registrerad gren. Källattestering är inte oberoende källverifiering; kvalitetsagenten granskar källor och fullständighet. V1 är konservativ: medaljkonflikt mot rådata kräver manuell hantering även om en korrigering finns. Automatisering för korrigerade medaljer, lagtävlingar och komplexa format är inte införd.
