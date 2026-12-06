@@ -1,0 +1,455 @@
+{
+  "schema": 1,
+  "year": "2024",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "Paris 2024 official Men's Vault qualification report https://static.usagym.org/PDFs/Results/2024/m_24olympics_eventqual.pdf#page=7 and final, visually checked; independent match of names/NOCs, ranks and both jump scores against https://www.olympedia.org/results/2012233 . Only the two-vault event, not single team/all-around jumps.",
+  "sourceUrl": "https://static.usagym.org/PDFs/Results/2024/m_24olympics_vt.pdf",
+  "rights": "Independent factual transcription from official result sheets, with corroboration. No source prose, images or original layout reused.",
+  "sourceVerified": true,
+  "note": "Två hopp per deltagare, inte enskilda hopp i lag/mångkamp. 18 startande, 8 finalister.",
+  "events": [
+    {
+      "event": "Artistic Gymnastics Vault, Men",
+      "title": "Hopp, herrar",
+      "date": "2024-08-04",
+      "sourcePage": "GARM1APVT 73J qualification page 7 of combined apparatus PDF; final p. 1",
+      "complete": true,
+      "expectedRows": 18,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-two-vault",
+      "phaseRules": {
+        "qualificationRows": 18,
+        "finalists": 8,
+        "maxPerNoc": 2,
+        "qualificationDate": "2024-07-27",
+        "finalDate": "2024-08-04"
+      },
+      "rows": [
+        {
+          "name": "Nazar Chepurnyi",
+          "noc": "UKR",
+          "rank": 6,
+          "status": "OK",
+          "score": 14.899,
+          "vaultScores": [
+            14.833,
+            14.966
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 14.833,
+            "vaultScores": [
+              14.866,
+              14.8
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 1
+        },
+        {
+          "name": "Harry Hepworth",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "score": 14.949,
+          "vaultScores": [
+            14.833,
+            15.066
+          ],
+          "medal": "Bronze",
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 14.766,
+            "vaultScores": [
+              14.633,
+              14.9
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 2
+        },
+        {
+          "name": "Aurel Benovic",
+          "noc": "CRO",
+          "rank": 5,
+          "status": "OK",
+          "score": 14.9,
+          "vaultScores": [
+            15,
+            14.8
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 14.733,
+            "vaultScores": [
+              14.566,
+              14.9
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 3
+        },
+        {
+          "name": "Igor Radivilov",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "score": 14.166,
+          "vaultScores": [
+            14.9,
+            13.433
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 14.7,
+            "vaultScores": [
+              14.9,
+              14.5
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 4
+        },
+        {
+          "name": "Jake Jarman",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "score": 14.933,
+          "vaultScores": [
+            15.1,
+            14.766
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 14.699,
+            "vaultScores": [
+              15.166,
+              14.233
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 5
+        },
+        {
+          "name": "Carlos Edriel Yulo",
+          "noc": "PHI",
+          "rank": 1,
+          "status": "OK",
+          "score": 15.116,
+          "vaultScores": [
+            15.433,
+            14.8
+          ],
+          "medal": "Gold",
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 14.683,
+            "vaultScores": [
+              14.8,
+              14.566
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 6
+        },
+        {
+          "name": "Artur Davtyan",
+          "noc": "ARM",
+          "rank": 2,
+          "status": "OK",
+          "score": 14.966,
+          "vaultScores": [
+            14.966,
+            14.966
+          ],
+          "medal": "Silver",
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 14.666,
+            "vaultScores": [
+              14.533,
+              14.8
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 7
+        },
+        {
+          "name": "Mahdi Olfati",
+          "noc": "IRI",
+          "rank": 7,
+          "status": "OK",
+          "score": 14.266,
+          "vaultScores": [
+            14.166,
+            14.366
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 14.583,
+            "vaultScores": [
+              14.666,
+              14.5
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 8
+        },
+        {
+          "name": "Asher Hong",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "score": 14.566,
+          "vaultScores": [
+            14.7,
+            14.433
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 14.566,
+            "vaultScores": [
+              14.7,
+              14.433
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Adem Asil",
+          "noc": "TUR",
+          "rank": 10,
+          "status": "OK",
+          "score": 14.483,
+          "vaultScores": [
+            15.266,
+            13.7
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 14.483,
+            "vaultScores": [
+              15.266,
+              13.7
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lee Junho",
+          "noc": "KOR",
+          "rank": 11,
+          "status": "OK",
+          "score": 14.383,
+          "vaultScores": [
+            14.533,
+            14.233
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 14.383,
+            "vaultScores": [
+              14.533,
+              14.233
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Tanigawa Wataru",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "OK",
+          "score": 14.2,
+          "vaultScores": [
+            14.3,
+            14.1
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 14.2,
+            "vaultScores": [
+              14.3,
+              14.1
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Casimir Schmidt",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "score": 14.15,
+          "vaultScores": [
+            13.9,
+            14.4
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 14.15,
+            "vaultScores": [
+              13.9,
+              14.4
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Shek Wai Hung",
+          "noc": "HKG",
+          "rank": 14,
+          "status": "OK",
+          "score": 14.099,
+          "vaultScores": [
+            13.666,
+            14.533
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 14,
+            "status": "OK",
+            "score": 14.099,
+            "vaultScores": [
+              13.666,
+              14.533
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kevin Penev",
+          "noc": "BUL",
+          "rank": 15,
+          "status": "OK",
+          "score": 14,
+          "vaultScores": [
+            14,
+            14
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 14,
+            "vaultScores": [
+              14,
+              14
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Audrys Nin Reyes",
+          "noc": "DOM",
+          "rank": 16,
+          "status": "OK",
+          "score": 13.983,
+          "vaultScores": [
+            14.766,
+            13.2
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 13.983,
+            "vaultScores": [
+              14.766,
+              13.2
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rayderley Zapata",
+          "noc": "ESP",
+          "rank": 17,
+          "status": "OK",
+          "score": 13.733,
+          "vaultScores": [
+            14.3,
+            13.166
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 13.733,
+            "vaultScores": [
+              14.3,
+              13.166
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Omar Mohamed",
+          "noc": "EGY",
+          "rank": 18,
+          "status": "OK",
+          "score": 12.533,
+          "vaultScores": [
+            12.7,
+            12.366
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 12.533,
+            "vaultScores": [
+              12.7,
+              12.366
+            ],
+            "qualified": false
+          }
+        }
+      ]
+    }
+  ]
+}
