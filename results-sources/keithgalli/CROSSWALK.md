@@ -1,0 +1,9 @@
+# Edition-specific event crosswalk (private research)
+
+This is an internal feasibility tool, not a result importer. It uses two pinned public CSV files temporarily; does not retain source person rows, names, athlete IDs or ranks. Outputs event-label translation candidates and aggregate counts in results-drafts/crosswalks/keithgalli-events.json. For athlete names, the algorithm uses Unicode normalization, removal of parenthetical aliases, and mutual uniqueness of name/NOC/edition across source and target IDs. No fuzzy matching or assumed equal IDs. A participant who competes in multiple events is not assumed to be in the same event without an event crosswalk.
+
+Event hypotheses use overlap of matched participant identities, with deterministic 20% holdout. Strong candidates require at least three training overlaps, both coverage directions >=85%, mutual best with score margin >=0.12 in both directions, holdout F1 >=0.8 with at least one held-out shared participant, and no explicit gender or distance/weight conflicts. All other mappings are review candidates, not approved. Even a strong candidate must be checked before production use; shared ancestry, same fields in different events and matching errors remain possible. The mapping is per edition/sport/event, not an unrestricted global rename.
+
+Rank feasibility count requires linked identity, strong event candidate, matching target event, matching medal, positive numeric rank and no conflicting duplicate rank. This is potential coverage, not independently verified new rows. No changes to public/, inbox, deployment or medals. Any bulk public reuse needs a separate legal basis; MIT code license does not establish third-party database reuse rights.
+
+Run `python3 results-sources/keithgalli/crosswalk.py --selftest`; GitHub Actions downloads pinned inputs, builds crosswalk, and commits private metadata only using non-force/CAS. Outputs are outside the workflow trigger paths. No recurring schedule.

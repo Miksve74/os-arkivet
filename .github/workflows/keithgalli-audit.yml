@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'results-sources/keithgalli/**'
+      - 'results-sources/keithgalli/audit.py'
       - '.github/workflows/keithgalli-audit.yml'
   workflow_dispatch:
 permissions:
