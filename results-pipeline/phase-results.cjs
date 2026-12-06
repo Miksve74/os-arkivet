@@ -8,17 +8,28 @@ function vaultScore(r){
  const [a,b]=r.vaultScores.map(v=>Math.round(v*1000));
  check(Math.abs(r.score*1000-Math.floor((a+b)/2))<1e-7,"vault average mismatch");
 }
+function allAroundScore(r,n){
+ const v=r.apparatusScores;
+ check(Array.isArray(v)&&v.length===n&&v.every(s=>s===null||Number.isFinite(s)&&s>=0&&Math.abs(s*1000-Math.round(s*1000))<1e-7),"invalid apparatus scores");
+ if(r.status==="DNF"){check(r.rank===null&&r.score==null&&v.some(x=>x===null)&&v.some(x=>x!==null),"invalid incomplete all-around");return;}
+ check(r.status==="OK"&&Number.isSafeInteger(r.rank)&&r.rank>0&&Number.isFinite(r.score)&&v.every(s=>s!==null),"invalid all-around score");
+ check(Math.abs(r.score*1000-v.reduce((a,b)=>a+Math.round(b*1000),0))<1e-7,"all-around total mismatch");
+}
 function validatePhases(e){
- if(!e.phaseFormat){check(!e.rows.some(r=>r.stage||r.qualification||r.vaultScores),"phase data without format");return;}
- check(e.phaseFormat==="gymnastics-two-vault"&&e.resultType==="score","unsupported phase format");
+ if(!e.phaseFormat){check(!e.rows.some(r=>r.stage||r.qualification||r.vaultScores||r.apparatusScores),"phase data without format");return;}
+ check(["gymnastics-two-vault","gymnastics-all-around"].includes(e.phaseFormat)&&e.resultType==="score","unsupported phase format");
  const rules=e.phaseRules;
  check(rules&&Number.isSafeInteger(rules.qualificationRows)&&rules.qualificationRows===e.rows.length&&Number.isSafeInteger(rules.finalists)&&rules.finalists>0&&Number.isSafeInteger(rules.maxPerNoc)&&rules.maxPerNoc>0&&/^\d{4}-\d{2}-\d{2}$/.test(rules.qualificationDate)&&/^\d{4}-\d{2}-\d{2}$/.test(rules.finalDate)&&rules.finalDate>=rules.qualificationDate,"missing phase rules or incomplete qualification");
+ const aa=e.phaseFormat==="gymnastics-all-around";
+ if(aa)check(["VT,UB,BB,FX","FX,PH,SR,VT,PB,HB"].includes(rules.apparatus?.join(",")),"unsupported all-around apparatus list");
+ const scoreCheck=aa?r=>allAroundScore(r,rules.apparatus.length):vaultScore;
+ const components=aa?"apparatusScores":"vaultScores";
  const names=new Set(),qr=new Set(),fr=new Set(),countries=new Map();
  let finals=0,eligible=0;
  for(const r of e.rows){
   const k=r.noc+"|"+r.name;check(!names.has(k),"duplicate phase participant");names.add(k);
   check(["qualification","final"].includes(r.stage)&&r.qualification&&typeof r.qualification.qualified==="boolean","missing qualification");
-  const q=r.qualification;vaultScore(q);vaultScore(r);
+  const q=r.qualification;scoreCheck(q);scoreCheck(r);
   if(q.rank!==null){check(!qr.has(q.rank),"duplicate qualification rank (unsupported tie model)");qr.add(q.rank)}
   if(q.qualified){eligible++;check(q.status==="OK"&&r.stage==="final","qualified athlete missing final");}
   if(r.stage==="final"){
@@ -27,7 +38,7 @@ function validatePhases(e){
    check(r.medal===({1:"Gold",2:"Silver",3:"Bronze"}[r.rank]||""),"final medal mismatch");
    countries.set(r.noc,(countries.get(r.noc)||0)+1);check(countries.get(r.noc)<=rules.maxPerNoc,"NOC final cap");finals++;
   }else{
-   check(!q.qualified&&!r.medal&&r.rank===q.rank&&r.status===q.status&&r.score===q.score&&JSON.stringify(r.vaultScores)===JSON.stringify(q.vaultScores),"qualification-only mismatch");
+   check(!q.qualified&&!r.medal&&r.rank===q.rank&&r.status===q.status&&r.score===q.score&&JSON.stringify(r[components])===JSON.stringify(q[components]),"qualification-only mismatch");
   }
  }
  check(finals===rules.finalists&&eligible===finals,"incomplete final");

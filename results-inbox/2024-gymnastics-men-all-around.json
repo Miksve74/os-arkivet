@@ -1,0 +1,1429 @@
+{
+  "schema": 1,
+  "year": "2024",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "Paris 2024 official all-around qualification and final reports; independently transcribed printed factual results. Qualification https://static.usagym.org/PDFs/Results/2024/m_24olympics_aaqual.pdf; comparison https://www.gymart.org/en/events/2024-olympic-games-paris/men/all-around and https://www.gymart.org/en/events/2024-olympic-games-paris/men/all-around-final/all-around. Exact event label from data-validation/events_2024_crosswalk.json.",
+  "sourceUrl": "https://static.usagym.org/PDFs/Results/2024/m_24olympics_aa.pdf",
+  "rights": "Independently transcribed scores, ranks, names and NOCs from official result sheets for two events; no reproduction of source pages, text or third-party database compilation.",
+  "sourceVerified": true,
+  "note": "Qualification and final kept separate; one participant per event. Apparatus scores stored in official report order. DNF has no all-around total.",
+  "events": [
+    {
+      "event": "Artistic Gymnastics All-Around, Individual, Men",
+      "title": "Individuell mångkamp, herrar",
+      "date": "2024-07-31",
+      "sourcePage": "GARM1AA qualification pp. 1–2; final p. 1",
+      "complete": true,
+      "expectedRows": 44,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-all-around",
+      "phaseRules": {
+        "qualificationRows": 44,
+        "finalists": 24,
+        "maxPerNoc": 2,
+        "qualificationDate": "2024-07-27",
+        "finalDate": "2024-07-31",
+        "apparatus": [
+          "FX",
+          "PH",
+          "SR",
+          "VT",
+          "PB",
+          "HB"
+        ]
+      },
+      "rows": [
+        {
+          "name": "Zhang Boheng",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "score": 86.599,
+          "apparatusScores": [
+            13.233,
+            14.333,
+            14.6,
+            14.5,
+            15.3,
+            14.633
+          ],
+          "medal": "Silver",
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 88.597,
+            "apparatusScores": [
+              14.466,
+              14.333,
+              14.666,
+              14.666,
+              15.333,
+              15.133
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 1
+        },
+        {
+          "name": "Oka Shinnosuke",
+          "noc": "JPN",
+          "rank": 1,
+          "status": "OK",
+          "score": 86.832,
+          "apparatusScores": [
+            14.566,
+            14.5,
+            13.866,
+            14.3,
+            15.1,
+            14.5
+          ],
+          "medal": "Gold",
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 86.865,
+            "apparatusScores": [
+              14.333,
+              14.466,
+              14,
+              14.233,
+              15.3,
+              14.533
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 2
+        },
+        {
+          "name": "Hashimoto Daiki",
+          "noc": "JPN",
+          "rank": 6,
+          "status": "OK",
+          "score": 84.598,
+          "apparatusScores": [
+            14.633,
+            12.966,
+            13.4,
+            14.766,
+            14.433,
+            14.4
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 85.064,
+            "apparatusScores": [
+              13.733,
+              14.466,
+              13.733,
+              14.566,
+              14.833,
+              13.733
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 3
+        },
+        {
+          "name": "Xiao Ruoteng",
+          "noc": "CHN",
+          "rank": 3,
+          "status": "OK",
+          "score": 86.364,
+          "apparatusScores": [
+            14.333,
+            14.266,
+            13.8,
+            14.833,
+            14.766,
+            14.366
+          ],
+          "medal": "Bronze",
+          "stage": "final",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 84.898,
+            "apparatusScores": [
+              13.666,
+              14.266,
+              13.6,
+              14.733,
+              14.8,
+              13.833
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 4
+        },
+        {
+          "name": "Jake Jarman",
+          "noc": "GBR",
+          "rank": 7,
+          "status": "OK",
+          "score": 84.565,
+          "apparatusScores": [
+            14.9,
+            14.066,
+            12.8,
+            15.166,
+            14.3,
+            13.333
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 84.897,
+            "apparatusScores": [
+              14.966,
+              14.266,
+              12.9,
+              15.166,
+              14.266,
+              13.333
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 5
+        },
+        {
+          "name": "Joe Fraser",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "score": 85.532,
+          "apparatusScores": [
+            14.3,
+            13.7,
+            14,
+            14.333,
+            14.933,
+            14.266
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 84.666,
+            "apparatusScores": [
+              13.533,
+              14,
+              13.7,
+              14.3,
+              14.933,
+              14.2
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 6
+        },
+        {
+          "name": "Oleg Verniaiev",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "score": 84.399,
+          "apparatusScores": [
+            13.933,
+            14.833,
+            13.533,
+            14.4,
+            15,
+            12.7
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 84.631,
+            "apparatusScores": [
+              13.066,
+              15.033,
+              13.6,
+              14.866,
+              15.266,
+              12.8
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 7
+        },
+        {
+          "name": "Yumin Abbadini",
+          "noc": "ITA",
+          "rank": 11,
+          "status": "OK",
+          "score": 83.198,
+          "apparatusScores": [
+            13.9,
+            14.166,
+            13.333,
+            14.033,
+            13.966,
+            13.8
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 83.933,
+            "apparatusScores": [
+              13.933,
+              14.2,
+              13.4,
+              14,
+              14.2,
+              14.2
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 8
+        },
+        {
+          "name": "Carlos Edriel Yulo",
+          "noc": "PHI",
+          "rank": 12,
+          "status": "OK",
+          "score": 83.032,
+          "apparatusScores": [
+            14.333,
+            11.9,
+            13.933,
+            14.766,
+            14.5,
+            13.6
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 83.631,
+            "apparatusScores": [
+              14.766,
+              13.066,
+              13,
+              14.8,
+              14.533,
+              13.466
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 9
+        },
+        {
+          "name": "Frederick Richard",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "score": 82.166,
+          "apparatusScores": [
+            13.2,
+            12.733,
+            13.6,
+            14.1,
+            14.133,
+            14.4
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 83.498,
+            "apparatusScores": [
+              13.833,
+              13.633,
+              13.5,
+              13.933,
+              14.433,
+              14.166
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 10
+        },
+        {
+          "name": "Illia Kovtun",
+          "noc": "UKR",
+          "rank": 4,
+          "status": "OK",
+          "score": 86.165,
+          "apparatusScores": [
+            14.7,
+            14.633,
+            13.333,
+            14.266,
+            15.4,
+            13.833
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 83.163,
+            "apparatusScores": [
+              14.533,
+              13.466,
+              13.066,
+              14.166,
+              15.166,
+              12.766
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 11
+        },
+        {
+          "name": "Matteo Giubellini",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "score": 83.332,
+          "apparatusScores": [
+            14.1,
+            14.533,
+            13.3,
+            13.8,
+            14.033,
+            13.566
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 83.066,
+            "apparatusScores": [
+              13.8,
+              14.233,
+              13.233,
+              13.9,
+              14.5,
+              13.4
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 12
+        },
+        {
+          "name": "Paul Juda",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "score": 82.197,
+          "apparatusScores": [
+            13.533,
+            13.866,
+            13.433,
+            13.733,
+            13.866,
+            13.766
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 82.865,
+            "apparatusScores": [
+              13.966,
+              13.6,
+              13.4,
+              14.533,
+              14.033,
+              13.333
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 13
+        },
+        {
+          "name": "Krisztofer Meszaros",
+          "noc": "HUN",
+          "rank": 9,
+          "status": "OK",
+          "score": 83.899,
+          "apparatusScores": [
+            13.933,
+            14.1,
+            13.4,
+            14.4,
+            14.3,
+            13.766
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 14,
+            "status": "OK",
+            "score": 82.798,
+            "apparatusScores": [
+              12.9,
+              13.633,
+              13.5,
+              14.366,
+              14.733,
+              13.666
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 14
+        },
+        {
+          "name": "Jesse Moore",
+          "noc": "AUS",
+          "rank": 21,
+          "status": "OK",
+          "score": 80.43,
+          "apparatusScores": [
+            12.533,
+            14.466,
+            12.866,
+            14.333,
+            13.866,
+            12.366
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 82.698,
+            "apparatusScores": [
+              13.966,
+              13.7,
+              13.033,
+              14.233,
+              14.2,
+              13.566
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 15
+        },
+        {
+          "name": "Mario Macchiati",
+          "noc": "ITA",
+          "rank": 19,
+          "status": "OK",
+          "score": 81.497,
+          "apparatusScores": [
+            13.666,
+            13.966,
+            13.3,
+            14.166,
+            13.233,
+            13.166
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 82.231,
+            "apparatusScores": [
+              13.566,
+              13.833,
+              13.4,
+              14.5,
+              13.766,
+              13.166
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 16
+        },
+        {
+          "name": "Casimir Schmidt",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "score": 82.498,
+          "apparatusScores": [
+            13.666,
+            13.9,
+            13.833,
+            14.4,
+            13.633,
+            13.066
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 82.098,
+            "apparatusScores": [
+              13.7,
+              13.3,
+              13.766,
+              13.9,
+              14.066,
+              13.366
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 17
+        },
+        {
+          "name": "Milad Karimi",
+          "noc": "KAZ",
+          "rank": 24,
+          "status": "OK",
+          "score": 76.065,
+          "apparatusScores": [
+            13.433,
+            8.533,
+            12.933,
+            14.4,
+            14.066,
+            12.7
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 82.065,
+            "apparatusScores": [
+              14.433,
+              13.266,
+              13,
+              14.3,
+              14.366,
+              12.7
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 18
+        },
+        {
+          "name": "Diogo Soares",
+          "noc": "BRA",
+          "rank": 23,
+          "status": "OK",
+          "score": 78.698,
+          "apparatusScores": [
+            13.133,
+            11.566,
+            12.033,
+            14.5,
+            13.733,
+            13.733
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 19,
+            "status": "OK",
+            "score": 81.999,
+            "apparatusScores": [
+              13.1,
+              13.6,
+              13.033,
+              14.2,
+              13.933,
+              14.133
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 19
+        },
+        {
+          "name": "Florian Langenegger",
+          "noc": "SUI",
+          "rank": 16,
+          "status": "OK",
+          "score": 81.864,
+          "apparatusScores": [
+            14.066,
+            13.566,
+            13.366,
+            14.133,
+            13.7,
+            13.033
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 20,
+            "status": "OK",
+            "score": 81.898,
+            "apparatusScores": [
+              13.633,
+              13.633,
+              12.933,
+              14.433,
+              14.166,
+              13.1
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 20
+        },
+        {
+          "name": "Noe Seifert",
+          "noc": "SUI",
+          "rank": 21,
+          "status": "OK",
+          "score": 81.798,
+          "apparatusScores": [
+            14.1,
+            13.866,
+            13.366,
+            14.066,
+            14.6,
+            11.8
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 21,
+            "status": "OK",
+            "score": 81.798,
+            "apparatusScores": [
+              14.1,
+              13.866,
+              13.366,
+              14.066,
+              14.6,
+              11.8
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Felix Dolci",
+          "noc": "CAN",
+          "rank": 20,
+          "status": "OK",
+          "score": 81.097,
+          "apparatusScores": [
+            14.366,
+            12.533,
+            13.766,
+            14.366,
+            14.333,
+            11.733
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 22,
+            "status": "OK",
+            "score": 81.498,
+            "apparatusScores": [
+              14.133,
+              11.133,
+              13.366,
+              14.333,
+              14.4,
+              14.133
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 22
+        },
+        {
+          "name": "Frank Rijken",
+          "noc": "NED",
+          "rank": 22,
+          "status": "OK",
+          "score": 80.298,
+          "apparatusScores": [
+            13.433,
+            12.733,
+            12.733,
+            13.733,
+            14.266,
+            13.4
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 23,
+            "status": "OK",
+            "score": 81.233,
+            "apparatusScores": [
+              13.6,
+              13.4,
+              12.933,
+              13.3,
+              14.6,
+              13.4
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 23
+        },
+        {
+          "name": "Nils Dunkel",
+          "noc": "GER",
+          "rank": 18,
+          "status": "OK",
+          "score": 81.697,
+          "apparatusScores": [
+            13.333,
+            14.466,
+            13.566,
+            13.7,
+            13.466,
+            13.166
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 24,
+            "status": "OK",
+            "score": 81.232,
+            "apparatusScores": [
+              12.6,
+              14.566,
+              13.7,
+              13.6,
+              13.966,
+              12.8
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 24
+        },
+        {
+          "name": "Lorenzo Minh Casali",
+          "noc": "ITA",
+          "rank": 25,
+          "status": "OK",
+          "score": 81.166,
+          "apparatusScores": [
+            14,
+            11.7,
+            13.6,
+            14.433,
+            14,
+            13.433
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 25,
+            "status": "OK",
+            "score": 81.166,
+            "apparatusScores": [
+              14,
+              11.7,
+              13.6,
+              14.433,
+              14,
+              13.433
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rene Cournoyer",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "score": 81.733,
+          "apparatusScores": [
+            13.6,
+            13.1,
+            13.7,
+            13.733,
+            14.3,
+            13.3
+          ],
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 26,
+            "status": "OK",
+            "score": 80.798,
+            "apparatusScores": [
+              13.333,
+              13.033,
+              13.933,
+              13.766,
+              14.333,
+              12.4
+            ],
+            "qualified": true
+          },
+          "qualificationRank": 26
+        },
+        {
+          "name": "Joel Plata",
+          "noc": "ESP",
+          "rank": 27,
+          "status": "OK",
+          "score": 80.197,
+          "apparatusScores": [
+            14.166,
+            13.566,
+            13.433,
+            12.933,
+            12.433,
+            13.666
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 27,
+            "status": "OK",
+            "score": 80.197,
+            "apparatusScores": [
+              14.166,
+              13.566,
+              13.433,
+              12.933,
+              12.433,
+              13.666
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Abdulla Azimov",
+          "noc": "UZB",
+          "rank": 28,
+          "status": "OK",
+          "score": 79.964,
+          "apparatusScores": [
+            12.966,
+            14.4,
+            12.166,
+            13.866,
+            13.766,
+            12.8
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 28,
+            "status": "OK",
+            "score": 79.964,
+            "apparatusScores": [
+              12.966,
+              14.4,
+              12.166,
+              13.866,
+              13.766,
+              12.8
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Samuel Zakutney",
+          "noc": "CAN",
+          "rank": 29,
+          "status": "OK",
+          "score": 79.698,
+          "apparatusScores": [
+            13.233,
+            12.233,
+            12.6,
+            13.633,
+            13.966,
+            14.033
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 29,
+            "status": "OK",
+            "score": 79.698,
+            "apparatusScores": [
+              13.233,
+              12.233,
+              12.6,
+              13.633,
+              13.966,
+              14.033
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Brody Malone",
+          "noc": "USA",
+          "rank": 30,
+          "status": "OK",
+          "score": 79.598,
+          "apparatusScores": [
+            12.666,
+            12.1,
+            14.233,
+            13.833,
+            14.533,
+            12.233
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 30,
+            "status": "OK",
+            "score": 79.598,
+            "apparatusScores": [
+              12.666,
+              12.1,
+              14.233,
+              13.833,
+              14.533,
+              12.233
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Emre Dodanli",
+          "noc": "TUR",
+          "rank": 31,
+          "status": "OK",
+          "score": 79.597,
+          "apparatusScores": [
+            12.8,
+            11.766,
+            12.866,
+            14.466,
+            13.966,
+            13.733
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 31,
+            "status": "OK",
+            "score": 79.597,
+            "apparatusScores": [
+              12.8,
+              11.766,
+              12.866,
+              14.466,
+              13.966,
+              13.733
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luke Whitehouse",
+          "noc": "GBR",
+          "rank": 32,
+          "status": "OK",
+          "score": 79.532,
+          "apparatusScores": [
+            14.533,
+            11.733,
+            12.4,
+            14.5,
+            13.9,
+            12.466
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 32,
+            "status": "OK",
+            "score": 79.532,
+            "apparatusScores": [
+              14.533,
+              11.733,
+              12.4,
+              14.5,
+              13.9,
+              12.466
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Marios Georgiou",
+          "noc": "CYP",
+          "rank": 33,
+          "status": "OK",
+          "score": 79.498,
+          "apparatusScores": [
+            13.266,
+            13.4,
+            12.9,
+            13.966,
+            11.6,
+            14.366
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 33,
+            "status": "OK",
+            "score": 79.498,
+            "apparatusScores": [
+              13.266,
+              13.4,
+              12.9,
+              13.966,
+              11.6,
+              14.366
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ahmet Onder",
+          "noc": "TUR",
+          "rank": 34,
+          "status": "OK",
+          "score": 79.498,
+          "apparatusScores": [
+            13.733,
+            12.766,
+            13.066,
+            14.3,
+            13.833,
+            11.8
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 34,
+            "status": "OK",
+            "score": 79.498,
+            "apparatusScores": [
+              13.733,
+              12.766,
+              13.066,
+              14.3,
+              13.833,
+              11.8
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nestor Abad",
+          "noc": "ESP",
+          "rank": 35,
+          "status": "OK",
+          "score": 79.332,
+          "apparatusScores": [
+            14,
+            13.166,
+            13.6,
+            14.5,
+            10.766,
+            13.3
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 35,
+            "status": "OK",
+            "score": 79.332,
+            "apparatusScores": [
+              14,
+              13.166,
+              13.6,
+              14.5,
+              10.766,
+              13.3
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Pascal Brendel",
+          "noc": "GER",
+          "rank": 36,
+          "status": "OK",
+          "score": 79.332,
+          "apparatusScores": [
+            13.6,
+            12.233,
+            13,
+            13.9,
+            13.133,
+            13.466
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 36,
+            "status": "OK",
+            "score": 79.332,
+            "apparatusScores": [
+              13.6,
+              12.233,
+              13,
+              13.9,
+              13.133,
+              13.466
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luka van den Keybus",
+          "noc": "BEL",
+          "rank": 37,
+          "status": "OK",
+          "score": 79.098,
+          "apparatusScores": [
+            13.533,
+            12.266,
+            12.7,
+            14.166,
+            13.033,
+            13.4
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 37,
+            "status": "OK",
+            "score": 79.098,
+            "apparatusScores": [
+              13.533,
+              12.266,
+              12.7,
+              14.166,
+              13.033,
+              13.4
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lee Junho",
+          "noc": "KOR",
+          "rank": 38,
+          "status": "OK",
+          "score": 78.899,
+          "apparatusScores": [
+            13.7,
+            11.2,
+            13.6,
+            14.533,
+            13.6,
+            12.266
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 38,
+            "status": "OK",
+            "score": 78.899,
+            "apparatusScores": [
+              13.7,
+              11.2,
+              13.6,
+              14.533,
+              13.6,
+              12.266
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Timo Eder",
+          "noc": "GER",
+          "rank": 39,
+          "status": "OK",
+          "score": 78.798,
+          "apparatusScores": [
+            13.4,
+            12.8,
+            13.066,
+            13.9,
+            13.366,
+            12.266
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 39,
+            "status": "OK",
+            "score": 78.798,
+            "apparatusScores": [
+              13.4,
+              12.8,
+              13.066,
+              13.9,
+              13.366,
+              12.266
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Omar Mohamed",
+          "noc": "EGY",
+          "rank": 40,
+          "status": "OK",
+          "score": 78.665,
+          "apparatusScores": [
+            12.466,
+            13.066,
+            13.6,
+            12.7,
+            14.133,
+            12.7
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 40,
+            "status": "OK",
+            "score": 78.665,
+            "apparatusScores": [
+              12.466,
+              13.066,
+              13.6,
+              12.7,
+              14.133,
+              12.7
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Khabibullo Ergashev",
+          "noc": "UZB",
+          "rank": 41,
+          "status": "OK",
+          "score": 78.498,
+          "apparatusScores": [
+            13.1,
+            13.833,
+            12.466,
+            12.9,
+            13.733,
+            12.466
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 41,
+            "status": "OK",
+            "score": 78.498,
+            "apparatusScores": [
+              13.1,
+              13.833,
+              12.466,
+              12.9,
+              13.733,
+              12.466
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kevin Penev",
+          "noc": "BUL",
+          "rank": 42,
+          "status": "OK",
+          "score": 77.631,
+          "apparatusScores": [
+            14.166,
+            11.633,
+            13.166,
+            14,
+            12.466,
+            12.2
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 42,
+            "status": "OK",
+            "score": 77.631,
+            "apparatusScores": [
+              14.166,
+              11.633,
+              13.166,
+              14,
+              12.466,
+              12.2
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jermain Gruenberg",
+          "noc": "NED",
+          "rank": 43,
+          "status": "OK",
+          "score": 76.932,
+          "apparatusScores": [
+            13.533,
+            11.8,
+            13,
+            13.833,
+            13,
+            11.766
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 43,
+            "status": "OK",
+            "score": 76.932,
+            "apparatusScores": [
+              13.533,
+              11.8,
+              13,
+              13.833,
+              13,
+              11.766
+            ],
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nicolau Mir",
+          "noc": "ESP",
+          "rank": 44,
+          "status": "OK",
+          "score": 72.83,
+          "apparatusScores": [
+            13.666,
+            12.666,
+            12.966,
+            12.733,
+            7.466,
+            13.333
+          ],
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 44,
+            "status": "OK",
+            "score": 72.83,
+            "apparatusScores": [
+              13.666,
+              12.666,
+              12.966,
+              12.733,
+              7.466,
+              13.333
+            ],
+            "qualified": false
+          }
+        }
+      ]
+    }
+  ]
+}
