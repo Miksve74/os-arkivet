@@ -1,0 +1,37 @@
+name: OS Swimming Source Pilot
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'results-sources/swimming/audit.py'
+      - '.github/workflows/swimming-source-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test and compare SCORE swimming data
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          mkdir -p /tmp/swimming-report
+          curl -fL --retry 1 --max-time 90 --max-filesize 100000000 'https://raw.githubusercontent.com/SCOREnetworkorg/sports-data-repository/5f1d6bd9767017002b35f69bf48ac4d963612297/data/Olympic_Swimming_1912-2020.csv' -o "$tmp/swim.csv"
+          curl -fL --retry 1 --max-time 90 --max-filesize 100000000 'https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv' -o "$tmp/base.csv"
+          python3 results-sources/swimming/audit.py "$tmp/base.csv" "$tmp/swim.csv" /tmp/swimming-report/score-summary.json
+      - name: Inspect Figshare research dataset metadata
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/swimming-report
+          curl -fL --max-time 30 --max-filesize 2000000 'https://api.figshare.com/v2/articles/32666775' -o /tmp/figshare-meta.json
+          python3 -c 'import json; d=json.load(open("/tmp/figshare-meta.json")); s={k:d.get(k) for k in ("title","doi","license","files")}; print("FIGSHARE METADATA",json.dumps(s)); json.dump(s,open("/tmp/swimming-report/figshare-summary.json","w"),indent=2)'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swimming-source-summary
+          path: /tmp/swimming-report/
+          retention-days: 7
