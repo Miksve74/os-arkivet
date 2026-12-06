@@ -1,0 +1,72 @@
+{
+  "id": "1924-figure-skating-men",
+  "format": "pdf-grid",
+  "year": "1924",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "Comité Olympique Français, Les Jeux de la VIIIe Olympiade Paris 1924, official report, printed p. 684",
+  "sourceUrl": "https://curlit.com/PDF/OWG1924_ResultsBook.pdf",
+  "rights": "Draft extraction of individual historical facts only. No page image, OCR prose or original table is published. Verify source reuse rights before promotion to inbox.",
+  "pdfPage": 43,
+  "sourceEvent": "men",
+  "fields": {
+    "name": "name",
+    "noc": "noc",
+    "rank": "rank",
+    "score": "score"
+  },
+  "columns": {
+    "rank": [
+      0.052,
+      0.077
+    ],
+    "name": [
+      0.079,
+      0.24
+    ],
+    "noc": [
+      0.245,
+      0.305
+    ],
+    "score": [
+      0.87,
+      0.916
+    ]
+  },
+  "rowBounds": [
+    0.23017543859649123,
+    0.28982456140350876,
+    0.3494736842105263,
+    0.40912280701754383,
+    0.46807017543859647,
+    0.527719298245614,
+    0.5873684210526315,
+    0.6470175438596492,
+    0.7066666666666667,
+    0.7656140350877193,
+    0.8245614035087719,
+    0.8828070175438596
+  ],
+  "nocMap": {
+    "Suède": "SWE",
+    "Autr.": "AUT",
+    "Suis.": "SUI",
+    "T. Sl.": "TCH",
+    "Gr. Br.": "GBR",
+    "E.-U.": "USA",
+    "Cana.": "CAN",
+    "Fran.": "FRA",
+    "Belg.": "BEL"
+  },
+  "events": [
+    {
+      "sourceEvent": "men",
+      "event": "Figure Skating Men's Singles",
+      "title": "Herrar, singel",
+      "sourcePage": 684,
+      "resultType": "score",
+      "expectedRows": 13
+    }
+  ],
+  "reviewNote": "11 scanned starters; two DNS printed below grid. Non-classified ranks and medal fields require review; row count must remain flagged until DNS added."
+}
