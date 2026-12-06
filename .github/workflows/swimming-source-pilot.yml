@@ -29,6 +29,11 @@ jobs:
           mkdir -p /tmp/swimming-report
           curl -fL --max-time 30 --max-filesize 2000000 'https://api.figshare.com/v2/articles/32666775' -o /tmp/figshare-meta.json
           python3 -c 'import json; d=json.load(open("/tmp/figshare-meta.json")); s={k:d.get(k) for k in ("title","doi","license","files")}; print("FIGSHARE METADATA",json.dumps(s)); json.dump(s,open("/tmp/swimming-report/figshare-summary.json","w"),indent=2)'
+      - name: Inspect research workbook structure
+        continue-on-error: true
+        run: |
+          curl -fL --max-time 30 --max-filesize 1000000 'https://ndownloader.figshare.com/files/65526396' -o /tmp/swim-research.xlsx
+          python3 results-sources/swimming/inspect_research.py /tmp/swim-research.xlsx /tmp/swimming-report/research-schema.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
