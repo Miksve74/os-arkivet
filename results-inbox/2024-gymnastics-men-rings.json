@@ -1,0 +1,1617 @@
+{
+  "schema": 1,
+  "year": "2024",
+  "season": "Summer",
+  "sport": "Gymnastics",
+  "source": "Independent transcription of factual results from official Paris 2024 qualification report https://static.usagym.org/PDFs/Results/2024/m_24olympics_eventqual.pdf#page=5 (two pages) and final report. Qualification compared with https://www.gymart.org/en/events/2024-olympic-games-paris/men/apparatus/rings; final order cross-check https://en.wikipedia.org/wiki/Gymnastics_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_rings.",
+  "sourceUrl": "https://static.usagym.org/PDFs/Results/2024/m_24olympics_sr.pdf",
+  "rights": "Independently transcribed facts from official competition protocols; no original prose, images or layout copied. Secondary databases used for corroboration only.",
+  "sourceVerified": true,
+  "note": "62 startande, 2 DNS, åtta finalister. Delade kvalplaceringar bevarade.",
+  "events": [
+    {
+      "event": "Artistic Gymnastics Rings, Men",
+      "title": "Ringar, herrar",
+      "date": "2024-08-04",
+      "sourcePage": "GARM1APSR qualification pp. 1–2 and final p. 1",
+      "complete": true,
+      "expectedRows": 64,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "phaseFormat": "gymnastics-single-apparatus",
+      "phaseRules": {
+        "qualificationRows": 64,
+        "finalists": 8,
+        "maxPerNoc": 2,
+        "qualificationDate": "2024-07-27",
+        "finalDate": "2024-08-04"
+      },
+      "rows": [
+        {
+          "name": "Zou Jingyuan",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "score": 15.233,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.833,
+            "penalty": 0
+          },
+          "medal": "Silver",
+          "stage": "final",
+          "qualification": {
+            "rank": 1,
+            "status": "OK",
+            "score": 15.3,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8.9,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 1
+        },
+        {
+          "name": "Liu Yang",
+          "noc": "CHN",
+          "rank": 1,
+          "status": "OK",
+          "score": 15.3,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.9,
+            "penalty": 0
+          },
+          "medal": "Gold",
+          "stage": "final",
+          "qualification": {
+            "rank": 2,
+            "status": "OK",
+            "score": 15.233,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8.833,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 2
+        },
+        {
+          "name": "Samir Ait Said",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "score": 15,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 8.9,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 3,
+            "status": "OK",
+            "score": 14.966,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 8.866,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 3
+        },
+        {
+          "name": "Glen Cuyle",
+          "noc": "BEL",
+          "rank": 8,
+          "status": "OK",
+          "score": 13.833,
+          "scoreParts": {
+            "difficulty": 6.3,
+            "execution": 7.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 4,
+            "status": "OK",
+            "score": 14.9,
+            "scoreParts": {
+              "difficulty": 6.3,
+              "execution": 8.6,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 4
+        },
+        {
+          "name": "Adem Asil",
+          "noc": "TUR",
+          "rank": 5,
+          "status": "OK",
+          "score": 14.966,
+          "scoreParts": {
+            "difficulty": 6.4,
+            "execution": 8.566,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 5,
+            "status": "OK",
+            "score": 14.866,
+            "scoreParts": {
+              "difficulty": 6.4,
+              "execution": 8.466,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 5
+        },
+        {
+          "name": "Eleftherios Petrounias",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "score": 15.1,
+          "scoreParts": {
+            "difficulty": 6.3,
+            "execution": 8.8,
+            "penalty": 0
+          },
+          "medal": "Bronze",
+          "stage": "final",
+          "qualification": {
+            "rank": 6,
+            "status": "OK",
+            "score": 14.8,
+            "scoreParts": {
+              "difficulty": 6.3,
+              "execution": 8.5,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 6
+        },
+        {
+          "name": "Vahagn Davtyan",
+          "noc": "ARM",
+          "rank": 6,
+          "status": "OK",
+          "score": 14.866,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.866,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 7,
+            "status": "OK",
+            "score": 14.733,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.733,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 7
+        },
+        {
+          "name": "Harry Hepworth",
+          "noc": "GBR",
+          "rank": 7,
+          "status": "OK",
+          "score": 14.8,
+          "scoreParts": {
+            "difficulty": 6.1,
+            "execution": 8.7,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "final",
+          "qualification": {
+            "rank": 8,
+            "status": "OK",
+            "score": 14.7,
+            "scoreParts": {
+              "difficulty": 6.1,
+              "execution": 8.6,
+              "penalty": 0
+            },
+            "qualified": true
+          },
+          "qualificationRank": 8
+        },
+        {
+          "name": "Zhang Boheng",
+          "noc": "CHN",
+          "rank": 9,
+          "status": "OK",
+          "score": 14.666,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.666,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 9,
+            "status": "OK",
+            "score": 14.666,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.666,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Asher Hong",
+          "noc": "USA",
+          "rank": 10,
+          "status": "OK",
+          "score": 14.633,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.633,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 10,
+            "status": "OK",
+            "score": 14.633,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.633,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ibrahim Colak",
+          "noc": "TUR",
+          "rank": 11,
+          "status": "OK",
+          "score": 14.533,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 8.633,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 11,
+            "status": "OK",
+            "score": 14.533,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 8.633,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Tanigawa Wataru",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "OK",
+          "score": 14.466,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.466,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 12,
+            "status": "OK",
+            "score": 14.466,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.466,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "William Emard",
+          "noc": "CAN",
+          "rank": 13,
+          "status": "OK",
+          "score": 14.4,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 8.7,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 13,
+            "status": "OK",
+            "score": 14.4,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 8.7,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Brody Malone",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "score": 14.233,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 8.333,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 14,
+            "status": "OK",
+            "score": 14.233,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 8.333,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Igor Radivilov",
+          "noc": "UKR",
+          "rank": 15,
+          "status": "OK",
+          "score": 14.166,
+          "scoreParts": {
+            "difficulty": 6,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 15,
+            "status": "OK",
+            "score": 14.166,
+            "scoreParts": {
+              "difficulty": 6,
+              "execution": 8.166,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kaya Kazuma",
+          "noc": "JPN",
+          "rank": 16,
+          "status": "OK",
+          "score": 14.066,
+          "scoreParts": {
+            "difficulty": 5.8,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 16,
+            "status": "OK",
+            "score": 14.066,
+            "scoreParts": {
+              "difficulty": 5.8,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Oka Shinnosuke",
+          "noc": "JPN",
+          "rank": 17,
+          "status": "OK",
+          "score": 14,
+          "scoreParts": {
+            "difficulty": 5.9,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 17,
+            "status": "OK",
+            "score": 14,
+            "scoreParts": {
+              "difficulty": 5.9,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rene Cournoyer",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "score": 13.933,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 8.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 18,
+            "status": "OK",
+            "score": 13.933,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 8.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Rayderley Zapata",
+          "noc": "ESP",
+          "rank": 19,
+          "status": "OK",
+          "score": 13.9,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 19,
+            "status": "OK",
+            "score": 13.9,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Casimir Schmidt",
+          "noc": "NED",
+          "rank": 20,
+          "status": "OK",
+          "score": 13.766,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 20,
+            "status": "OK",
+            "score": 13.766,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Hashimoto Daiki",
+          "noc": "JPN",
+          "rank": 21,
+          "status": "OK",
+          "score": 13.733,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 8.033,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 21,
+            "status": "OK",
+            "score": 13.733,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 8.033,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Joe Fraser",
+          "noc": "GBR",
+          "rank": 22,
+          "status": "OK",
+          "score": 13.7,
+          "scoreParts": {
+            "difficulty": 5.6,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 22,
+            "status": "OK",
+            "score": 13.7,
+            "scoreParts": {
+              "difficulty": 5.6,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nils Dunkel",
+          "noc": "GER",
+          "rank": 22,
+          "status": "OK",
+          "score": 13.7,
+          "scoreParts": {
+            "difficulty": 5.6,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 22,
+            "status": "OK",
+            "score": 13.7,
+            "scoreParts": {
+              "difficulty": 5.6,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lee Junho",
+          "noc": "KOR",
+          "rank": 24,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.6,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 24,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.6,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Oleg Verniaiev",
+          "noc": "UKR",
+          "rank": 24,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.6,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 24,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.6,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Lorenzo Minh Casali",
+          "noc": "ITA",
+          "rank": 26,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 26,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nestor Abad",
+          "noc": "ESP",
+          "rank": 27,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5.3,
+            "execution": 8.3,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 27,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5.3,
+              "execution": 8.3,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Xiao Ruoteng",
+          "noc": "CHN",
+          "rank": 28,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 28,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Omar Mohamed",
+          "noc": "EGY",
+          "rank": 29,
+          "status": "OK",
+          "score": 13.6,
+          "scoreParts": {
+            "difficulty": 5.7,
+            "execution": 7.9,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 29,
+            "status": "OK",
+            "score": 13.6,
+            "scoreParts": {
+              "difficulty": 5.7,
+              "execution": 7.9,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Krisztofer Meszaros",
+          "noc": "HUN",
+          "rank": 30,
+          "status": "OK",
+          "score": 13.5,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.5,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 30,
+            "status": "OK",
+            "score": 13.5,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.5,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Frederick Richard",
+          "noc": "USA",
+          "rank": 31,
+          "status": "OK",
+          "score": 13.5,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 8.3,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 31,
+            "status": "OK",
+            "score": 13.5,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 8.3,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Joel Plata",
+          "noc": "ESP",
+          "rank": 32,
+          "status": "OK",
+          "score": 13.433,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.433,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 32,
+            "status": "OK",
+            "score": 13.433,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.433,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Yumin Abbadini",
+          "noc": "ITA",
+          "rank": 33,
+          "status": "OK",
+          "score": 13.4,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 33,
+            "status": "OK",
+            "score": 13.4,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Mario Macchiati",
+          "noc": "ITA",
+          "rank": 33,
+          "status": "OK",
+          "score": 13.4,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 33,
+            "status": "OK",
+            "score": 13.4,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Paul Juda",
+          "noc": "USA",
+          "rank": 35,
+          "status": "OK",
+          "score": 13.4,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 8.2,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 35,
+            "status": "OK",
+            "score": 13.4,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 8.2,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Noe Seifert",
+          "noc": "SUI",
+          "rank": 36,
+          "status": "OK",
+          "score": 13.366,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.366,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 36,
+            "status": "OK",
+            "score": 13.366,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.366,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Felix Dolci",
+          "noc": "CAN",
+          "rank": 37,
+          "status": "OK",
+          "score": 13.366,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.866,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 37,
+            "status": "OK",
+            "score": 13.366,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.866,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Matteo Giubellini",
+          "noc": "SUI",
+          "rank": 38,
+          "status": "OK",
+          "score": 13.233,
+          "scoreParts": {
+            "difficulty": 4.8,
+            "execution": 8.433,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 38,
+            "status": "OK",
+            "score": 13.233,
+            "scoreParts": {
+              "difficulty": 4.8,
+              "execution": 8.433,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Martijn de Veer",
+          "noc": "NED",
+          "rank": 39,
+          "status": "OK",
+          "score": 13.2,
+          "scoreParts": {
+            "difficulty": 4.4,
+            "execution": 8.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 39,
+            "status": "OK",
+            "score": 13.2,
+            "scoreParts": {
+              "difficulty": 4.4,
+              "execution": 8.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Kevin Penev",
+          "noc": "BUL",
+          "rank": 40,
+          "status": "OK",
+          "score": 13.166,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 8.166,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 40,
+            "status": "OK",
+            "score": 13.166,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 8.166,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Timo Eder",
+          "noc": "GER",
+          "rank": 41,
+          "status": "OK",
+          "score": 13.066,
+          "scoreParts": {
+            "difficulty": 4.6,
+            "execution": 8.466,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 41,
+            "status": "OK",
+            "score": 13.066,
+            "scoreParts": {
+              "difficulty": 4.6,
+              "execution": 8.466,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Ahmet Onder",
+          "noc": "TUR",
+          "rank": 42,
+          "status": "OK",
+          "score": 13.066,
+          "scoreParts": {
+            "difficulty": 4.7,
+            "execution": 8.366,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 42,
+            "status": "OK",
+            "score": 13.066,
+            "scoreParts": {
+              "difficulty": 4.7,
+              "execution": 8.366,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Illia Kovtun",
+          "noc": "UKR",
+          "rank": 43,
+          "status": "OK",
+          "score": 13.066,
+          "scoreParts": {
+            "difficulty": 5.5,
+            "execution": 7.566,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 43,
+            "status": "OK",
+            "score": 13.066,
+            "scoreParts": {
+              "difficulty": 5.5,
+              "execution": 7.566,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jesse Moore",
+          "noc": "AUS",
+          "rank": 44,
+          "status": "OK",
+          "score": 13.033,
+          "scoreParts": {
+            "difficulty": 4.5,
+            "execution": 8.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 44,
+            "status": "OK",
+            "score": 13.033,
+            "scoreParts": {
+              "difficulty": 4.5,
+              "execution": 8.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Diogo Soares",
+          "noc": "BRA",
+          "rank": 44,
+          "status": "OK",
+          "score": 13.033,
+          "scoreParts": {
+            "difficulty": 4.5,
+            "execution": 8.533,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 44,
+            "status": "OK",
+            "score": 13.033,
+            "scoreParts": {
+              "difficulty": 4.5,
+              "execution": 8.533,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jermain Gruenberg",
+          "noc": "NED",
+          "rank": 46,
+          "status": "OK",
+          "score": 13,
+          "scoreParts": {
+            "difficulty": 4.3,
+            "execution": 8.7,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 46,
+            "status": "OK",
+            "score": 13,
+            "scoreParts": {
+              "difficulty": 4.3,
+              "execution": 8.7,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Milad Karimi",
+          "noc": "KAZ",
+          "rank": 47,
+          "status": "OK",
+          "score": 13,
+          "scoreParts": {
+            "difficulty": 4.4,
+            "execution": 8.6,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 47,
+            "status": "OK",
+            "score": 13,
+            "scoreParts": {
+              "difficulty": 4.4,
+              "execution": 8.6,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Pascal Brendel",
+          "noc": "GER",
+          "rank": 48,
+          "status": "OK",
+          "score": 13,
+          "scoreParts": {
+            "difficulty": 4.6,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 48,
+            "status": "OK",
+            "score": 13,
+            "scoreParts": {
+              "difficulty": 4.6,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Carlos Edriel Yulo",
+          "noc": "PHI",
+          "rank": 49,
+          "status": "OK",
+          "score": 13,
+          "scoreParts": {
+            "difficulty": 5.2,
+            "execution": 7.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 49,
+            "status": "OK",
+            "score": 13,
+            "scoreParts": {
+              "difficulty": 5.2,
+              "execution": 7.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nicolau Mir",
+          "noc": "ESP",
+          "rank": 50,
+          "status": "OK",
+          "score": 12.966,
+          "scoreParts": {
+            "difficulty": 4.7,
+            "execution": 8.266,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 50,
+            "status": "OK",
+            "score": 12.966,
+            "scoreParts": {
+              "difficulty": 4.7,
+              "execution": 8.266,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Andreas Toba",
+          "noc": "GER",
+          "rank": 51,
+          "status": "OK",
+          "score": 12.966,
+          "scoreParts": {
+            "difficulty": 5.4,
+            "execution": 7.566,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 51,
+            "status": "OK",
+            "score": 12.966,
+            "scoreParts": {
+              "difficulty": 5.4,
+              "execution": 7.566,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Frank Rijken",
+          "noc": "NED",
+          "rank": 52,
+          "status": "OK",
+          "score": 12.933,
+          "scoreParts": {
+            "difficulty": 4.5,
+            "execution": 8.433,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 52,
+            "status": "OK",
+            "score": 12.933,
+            "scoreParts": {
+              "difficulty": 4.5,
+              "execution": 8.433,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Florian Langenegger",
+          "noc": "SUI",
+          "rank": 53,
+          "status": "OK",
+          "score": 12.933,
+          "scoreParts": {
+            "difficulty": 4.7,
+            "execution": 8.233,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 53,
+            "status": "OK",
+            "score": 12.933,
+            "scoreParts": {
+              "difficulty": 4.7,
+              "execution": 8.233,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Radomyr Stelmakh",
+          "noc": "UKR",
+          "rank": 54,
+          "status": "OK",
+          "score": 12.933,
+          "scoreParts": {
+            "difficulty": 5,
+            "execution": 7.933,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 54,
+            "status": "OK",
+            "score": 12.933,
+            "scoreParts": {
+              "difficulty": 5,
+              "execution": 7.933,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Jake Jarman",
+          "noc": "GBR",
+          "rank": 55,
+          "status": "OK",
+          "score": 12.9,
+          "scoreParts": {
+            "difficulty": 4.4,
+            "execution": 8.5,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 55,
+            "status": "OK",
+            "score": 12.9,
+            "scoreParts": {
+              "difficulty": 4.4,
+              "execution": 8.5,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Marios Georgiou",
+          "noc": "CYP",
+          "rank": 56,
+          "status": "OK",
+          "score": 12.9,
+          "scoreParts": {
+            "difficulty": 4.8,
+            "execution": 8.1,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 56,
+            "status": "OK",
+            "score": 12.9,
+            "scoreParts": {
+              "difficulty": 4.8,
+              "execution": 8.1,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Emre Dodanli",
+          "noc": "TUR",
+          "rank": 57,
+          "status": "OK",
+          "score": 12.866,
+          "scoreParts": {
+            "difficulty": 4.5,
+            "execution": 8.366,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 57,
+            "status": "OK",
+            "score": 12.866,
+            "scoreParts": {
+              "difficulty": 4.5,
+              "execution": 8.366,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luka van den Keybus",
+          "noc": "BEL",
+          "rank": 58,
+          "status": "OK",
+          "score": 12.7,
+          "scoreParts": {
+            "difficulty": 4.3,
+            "execution": 8.4,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 58,
+            "status": "OK",
+            "score": 12.7,
+            "scoreParts": {
+              "difficulty": 4.3,
+              "execution": 8.4,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Samuel Zakutney",
+          "noc": "CAN",
+          "rank": 59,
+          "status": "OK",
+          "score": 12.6,
+          "scoreParts": {
+            "difficulty": 4.3,
+            "execution": 8.3,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 59,
+            "status": "OK",
+            "score": 12.6,
+            "scoreParts": {
+              "difficulty": 4.3,
+              "execution": 8.3,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Khabibullo Ergashev",
+          "noc": "UZB",
+          "rank": 60,
+          "status": "OK",
+          "score": 12.466,
+          "scoreParts": {
+            "difficulty": 4,
+            "execution": 8.466,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 60,
+            "status": "OK",
+            "score": 12.466,
+            "scoreParts": {
+              "difficulty": 4,
+              "execution": 8.466,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luke Whitehouse",
+          "noc": "GBR",
+          "rank": 61,
+          "status": "OK",
+          "score": 12.4,
+          "scoreParts": {
+            "difficulty": 4.6,
+            "execution": 7.8,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 61,
+            "status": "OK",
+            "score": 12.4,
+            "scoreParts": {
+              "difficulty": 4.6,
+              "execution": 7.8,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Abdulla Azimov",
+          "noc": "UZB",
+          "rank": 62,
+          "status": "OK",
+          "score": 12.166,
+          "scoreParts": {
+            "difficulty": 3.8,
+            "execution": 8.366,
+            "penalty": 0
+          },
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": 62,
+            "status": "OK",
+            "score": 12.166,
+            "scoreParts": {
+              "difficulty": 3.8,
+              "execution": 8.366,
+              "penalty": 0
+            },
+            "qualified": false
+          }
+        },
+        {
+          "name": "Nicola Bartolini",
+          "noc": "ITA",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": null,
+            "status": "DNS",
+            "qualified": false
+          }
+        },
+        {
+          "name": "Luca Giubellini",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "stage": "qualification",
+          "qualification": {
+            "rank": null,
+            "status": "DNS",
+            "qualified": false
+          }
+        }
+      ]
+    }
+  ]
+}
