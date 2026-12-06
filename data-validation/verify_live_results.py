@@ -1,0 +1,31 @@
+# Compare actual public bytes, not just deployment status. No secrets or writes.
+import hashlib
+import json
+import os
+import re
+import time
+import urllib.request
+from pathlib import Path
+
+root = Path("public")
+registry = json.loads(re.search(r"const resultFiles\s*=\s*(\{[^\n]*\})\s*;", (root / "index.html").read_text()).group(1))
+paths = ["index.html", "sw.js", "results-coverage.json", *[p.removeprefix("./") for p in registry.values()]]
+release = os.environ.get("GITHUB_SHA", "local")
+for name in paths:
+    expected = hashlib.sha256((root / name).read_bytes()).hexdigest()
+    for attempt in range(5):
+        try:
+            url = f"https://os-arkivet.web.app/{name}?release={release}"
+            request = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "OS-arkivet-release-check"})
+            with urllib.request.urlopen(request, timeout=20) as response:
+                actual = hashlib.sha256(response.read()).hexdigest()
+            if actual != expected:
+                raise ValueError(f"Hash mismatch: {name}")
+            print(f"LIVE VERIFIED {name}")
+            break
+        except Exception as error:
+            if attempt == 4:
+                raise
+            print(f"Retry {name}: {error}")
+            time.sleep(3)
+print(f"Verified {len(paths)} production files.")

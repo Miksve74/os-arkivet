@@ -1,1 +1,22 @@
-const C='os-arkivet-v0803';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'])).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;if(new URL(e.request.url).pathname.endsWith('/results-coverage.json'))return;e.respondWith(fetch(e.request).then(r=>{if(r.ok)caches.open(C).then(c=>c.put(e.request,r.clone()));return r}).catch(()=>caches.match(e.request)))})
+const C='os-arkivet-results-20261206-1';
+const shell=['./','./index.html','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+ const req=e.request,u=new URL(req.url);
+ if(req.method!=='GET'||u.origin!==location.origin)return;
+ if(u.pathname.endsWith('/results-coverage.json'))return;
+ const fresh=req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||u.pathname==='/medal-corrections.json';
+ e.respondWith((async()=>{
+  try{
+   const r=await fetch(req,fresh?{cache:'no-store'}:undefined);
+   if(r.ok){try{const c=await caches.open(C);await c.put(req,r.clone());}catch{}}
+   return r;
+  }catch(err){
+   const c=await caches.open(C);const cached=await c.match(req);
+   if(cached)return cached;
+   if(req.mode==='navigate'){const page=await c.match('./index.html');if(page)return page;}
+   throw err;
+  }
+ })());
+});
