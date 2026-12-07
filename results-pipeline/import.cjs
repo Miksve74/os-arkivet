@@ -63,10 +63,14 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    const shared=aliasIndex.get(name);
    if(!candidates.length&&!r.reviewedAlias&&shared)candidates=eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id===shared.id&&norm(x.name)===norm(shared.rawName));
    if(shared&&candidates.length&&candidates.some(x=>x.id!==shared.id))issues.push({event:e.event,name:r.name,reason:"shared alias conflict"});
-   // Orthographic fallback only; exact current edition, event, sport and NOC.
-   if(!candidates.length&&!r.reviewedAlias&&!shared){
+   // Check orthographic collisions even when the ordinary spelling matches.
+   // Scope stays exact; an explicit reviewed mapping can resolve a collision.
+   if(!r.reviewedAlias&&!shared){
     const previous=knownNames.get(name);
-    if(!previous||previous.size===1)candidates=eventRows.get(e.event).filter(x=>x.id&&x.noc===r.noc&&orthographicMatch(x.name,r.name));
+    if(!previous||previous.size===1){
+     const variants=eventRows.get(e.event).filter(x=>x.id&&x.noc===r.noc&&orthographicMatch(x.name,r.name));
+     candidates=[...new Set([...candidates,...variants])];
+    }
    }
    const unique=[...new Set(candidates.map(x=>x.id))];let id=null;
    if(unique.length===1){id=unique[0];need(!ids.has(id),"duplicate ID "+label);ids.add(id);const medals=new Set(candidates.map(x=>x.medal||""));if(medals.size!==1||!medals.has(r.medal))issues.push({event:e.event,name:r.name,reason:"raw medal conflict",sourceMedal:r.medal,rawMedals:[...medals]});matched++}
