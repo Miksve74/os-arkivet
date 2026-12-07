@@ -33,12 +33,14 @@ def reference(noc):
     nordic={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"')}
     entity,langs=nordic.get(noc,(None,'"en"'))
     country=f'VALUES ?country {{ wd:{entity} }}' if entity else f'?country wdt:P984 "{noc}" .'
+    country_qid={'NOR':'Q20','SWE':'Q34','DEN':'Q35','FIN':'Q33','ISL':'Q189'}.get(noc)
+    country_clause=f"VALUES ?country {{ wd:{country_qid} }}" if country_qid else f'?country wdt:P984 "{noc}" .'
     query=f"""SELECT DISTINCT ?person ?name ?native ?birth ?sportLabel ?olympedia WHERE {{
       {country}
       ?person wdt:P27 ?country; wdt:P8286 ?olympedia; wdt:P569 ?birth; wdt:P641 ?sport.
       ?person rdfs:label ?name. FILTER(LANG(?name) IN ({langs}))
       ?sport rdfs:label ?sportLabel. FILTER(LANG(?sportLabel)="en")
-      OPTIONAL {{ ?person wdt:P1559 ?native. }}
+      OPTIONAL {{ {{ ?person wdt:P1559 ?native. }} UNION {{ ?person skos:altLabel ?native. FILTER(LANG(?native)="en") }} UNION {{ ?person rdfs:label ?native. FILTER(LANG(?native) IN ("sv","nb","nn","da","fi","is")) }} }}
     }}"""
     url='https://query.wikidata.org/sparql?'+urllib.parse.urlencode({'query':query,'format':'json'})
     req=urllib.request.Request(url,headers={'Accept':'application/sparql-results+json','User-Agent':'OS-arkivet name-quality audit/1.0 (https://github.com/Miksve74/os-arkivet)'})
@@ -62,7 +64,8 @@ def match(people,refs,noc):
             if not original.isascii():continue
             for r,n,birth in index.get(tokens(original),[]):
                 stats['signature_hits']+=1
-                if not p['births'] or any(abs(y-birth)>1 for y in p['births']):continue
+                if not p['births'] or not any(abs(y-birth)<=1 for y in p['births']):continue
+                # Outlying age records are retained for review, never auto-published.
                 stats['compatible_birth_hits']+=1
                 scopes=sorted(s for s in p['scopes'] if s[0]==original and sport(s[3])==sport(r['sportLabel']))
                 if not scopes:continue
