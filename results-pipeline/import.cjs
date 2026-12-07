@@ -145,6 +145,9 @@ if(require.main===module){
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
   const file="public/index.html",html=fs.readFileSync(file,"utf8"),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const missingCode=html.slice(html.indexOf("const verifiedMissingAthletes="),html.indexOf("const verifiedNonAthleteRows="));
+  const missingAudit=new Function(missingCode+"return applyVerifiedMissingAthletes")()(raw);
+  if(missingAudit.unresolved.length)throw Error("Unresolved supplemental identities: "+JSON.stringify(missingAudit.unresolved));
   const registry=JSON.parse(html.match(rx)[1]),scope=[batch.year,batch.season,batch.sport].join("|");
   const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
   const known=Object.values(registry).map(url=>JSON.parse(fs.readFileSync(path.join("public",url),"utf8")));
