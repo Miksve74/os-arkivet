@@ -15,6 +15,15 @@ def sport(s):
     return {'cross country skiing':'cross country skiing','artistic gymnastics':'gymnastics',
             'speed skating':'speed skating','track and field':'athletics',
             'road cycling':'cycling','cycle sport':'cycling'}.get(k,k)
+def estimated_birth(age,year):
+    try:
+        a=float(age)
+        y=int(year)
+        if a.is_integer() and 8<=a<=100 and 1896<=y<=2100:return y-int(a)
+    except (TypeError,ValueError,OverflowError):
+        pass
+    return None
+
 def read_raw(path,noc):
     people={}
     with path.open(encoding='utf-8-sig',newline='') as f:
@@ -23,8 +32,8 @@ def read_raw(path,noc):
             p=people.setdefault(r['ID'],{'id':r['ID'],'names':set(),'scopes':set(),'births':set(),'medalist':False})
             p['names'].add(r['Name'])
             p['scopes'].add((r['Name'],r['Year'],r['Season'],r['Sport']))
-            if r['Age'].isdigit() and 8<=int(r['Age'])<=100 and r['Year'].isdigit():
-                p['births'].add(int(r['Year'])-int(r['Age']))
+            birth=estimated_birth(r['Age'],r['Year'])
+            if birth is not None:p['births'].add(birth)
             p['medalist'] |= r['Medal'] in ('Gold','Silver','Bronze')
     return people
 
@@ -98,7 +107,21 @@ def selftest():
     assert not match({'1':p},[{**r,'sportLabel':'swimming'}],'NOR')['candidates']
     assert not match({'1':p},[r,{**r,'person':'https://www.wikidata.org/entity/Q2'}],'NOR')['candidates']
     assert not match({'1':p,'2':{**p,'id':'2'}},[r],'NOR')['candidates']
-    print('Mass name audit: 5 tests passed')
+    assert estimated_birth('24.0','1896')==1872
+    assert estimated_birth('24','1896')==1872
+    assert estimated_birth('','1896') is None
+    assert estimated_birth('NA','1896') is None
+    assert estimated_birth('24.5','1896') is None
+    assert estimated_birth('nan','1896') is None
+    assert estimated_birth('101.0','1896') is None
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        path=Path(d)/'athletes.csv'
+        path.write_text('ID,Name,NOC,Age,Year,Season,Sport,Medal\n1,Marit Bjrgen,NOR,30.0,2010,Winter,Cross Country Skiing,Gold\n',encoding='utf-8')
+        people=read_raw(path,'NOR')
+        assert people['1']['births']=={1980}
+        assert len(match(people,[r],'NOR')['candidates'])==1
+    print('Mass name audit: 14 tests passed (including raw decimal CSV age)')
 def main():
     a=argparse.ArgumentParser()
     a.add_argument('--csv',type=Path);a.add_argument('--nocs',default='NOR,SWE,DEN,FIN,ISL')
