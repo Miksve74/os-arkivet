@@ -13,6 +13,11 @@ def signatures(s):
     variants=[raw,raw.translate(str.maketrans({'æ':'a','Æ':'A','ø':'o','Ø':'O','å':'a','Å':'A','ö':'o','Ö':'O','ä':'a','Ä':'A'})),raw.encode('ascii','ignore').decode()]
     return {t for v in variants if len(t:=tokens(v))>=2}
 
+def edition(r):
+    try:y=str(int(float(r['year'])))
+    except (ValueError,TypeError):y=str(r['year'])
+    return (y,str(r['season']).strip().title(),str(r['noc']).strip().upper())
+
 def source_awards(rows):
     return {(r['year'],r['season'],sk(r['sport']),event(r['event'],r['sport']),r['medal']):r for r in rows if r['medal'] in MEDALS}
 
@@ -21,10 +26,13 @@ class Index:
         self.by_id=C.defaultdict(list);self.scope=C.defaultdict(list)
         self.edition=C.defaultdict(set);self.career=C.defaultdict(set)
         self.pairs=C.defaultdict(set);self.forms=C.defaultdict(set)
+        self.nation_forms=C.defaultdict(set);self.nation_pairs=C.defaultdict(set)
+        self.nation_exact=C.defaultdict(set);self.editions_by_id=C.defaultdict(set)
         for r in rows:
             i=r['id'];noc=r['noc'];sp=sk(r['sport'])
             if not i or not noc:continue
-            k=(r['year'],r['season'],noc,sp)
+            k=edition(r)+(sp,)
+            self.editions_by_id[i].add(k[:3])
             self.by_id[i].append(r);self.scope[k+(i,)].append(r)
             self.forms[k+(i,)].update(t for n in [r['name'],*r.get('aliases',[])] for t in signatures(n))
         for k,forms in self.forms.items():
@@ -32,10 +40,14 @@ class Index:
             for form in forms:
                 self.edition[y,se,noc,sp,form].add(i)
                 self.career[noc,sp,form].add(i)
+                self.nation_forms[noc,i].add(form)
+                self.nation_exact[noc,form].add(i)
                 for pair in set(itertools.combinations(form,2)):
-                    if all(len(x)>1 for x in pair):self.pairs[y,se,noc,sp,pair].add(i)
+                    if all(len(x)>1 for x in pair):
+                        self.pairs[y,se,noc,sp,pair].add(i)
+                        self.nation_pairs[noc,pair].add(i)
     def lookup(self,r):
-        scope=(r['year'],r['season'],r['noc'],sk(r['sport']))
+        scope=edition(r)+(sk(r['sport']),)
         sig=signatures(r['name'])
         hits=set().union(*(self.edition.get(scope+(s,),set()) for s in sig))
         if hits:return hits,'exact_or_documented_alias'
@@ -49,7 +61,19 @@ class Index:
                 hits.add(i)
         if hits:return hits,'short_or_full_name_candidate'
         career=set().union(*(self.career.get(scope[2:]+(s,),set()) for s in sig))
-        return career,'other_edition_name_candidate' if career else 'no_identity_match'
+        if career:return career,'other_edition_name_candidate'
+        # Sport and event taxonomies differ across sources. Search the whole
+        # national career before calling an identity unmatched.
+        noc=scope[2]
+        loose=set().union(*(self.nation_exact.get((noc,s),set()) for s in sig))
+        for s in sig:
+            if all(len(x)>1 for x in s):
+                for pair in itertools.combinations(s,2):
+                    for i in self.nation_pairs.get((noc,pair),set()):
+                        if any(abs(len(s)-len(t))<=3 and (C.Counter(s)<=C.Counter(t) or C.Counter(t)<=C.Counter(s)) for t in self.nation_forms[noc,i]):loose.add(i)
+        if not loose:return set(),'no_identity_match'
+        same={i for i in loose if scope[:3] in self.editions_by_id[i]}
+        return (same,'same_edition_sport_unmapped') if same else (loose,'other_edition_name_candidate')
 
 def audit(index,refs,source,url):
     groups=C.defaultdict(list)
@@ -70,10 +94,10 @@ def audit(index,refs,source,url):
             issue=None
             if len(hits)>1:issue='ambiguous_identity'
             elif method=='no_identity_match':issue='possible_missing_athlete'
-            elif method=='other_edition_name_candidate':issue='possible_missing_edition_or_sport'
+            elif method in ('other_edition_name_candidate','same_edition_sport_unmapped'):issue='possible_missing_edition_or_sport'
             else:
                 i=next(iter(hits));matched_ids.add(i)
-                scope=(r['year'],r['season'],noc,sk(r['sport']),i)
+                scope=edition(r)+(sk(r['sport']),i)
                 existing=index.scope[scope]
                 # For report purposes, normalized event labels can still differ.
                 same=[x for x in existing if event(x['event'],x['sport'])==event(r['event'],r['sport'])]
@@ -109,12 +133,24 @@ def selftest():
     s,q=audit(Index([r,{**r,'id':'b'}]),[ref],'test','url');assert q[0]['findings'][0]['reason']=='ambiguous_identity'
     s,q=audit(Index([r]),[{**ref,'event':"Men's 30 kilometres"}],'test','url');assert q[0]['findings'][0]['reason']=='unmapped_event_or_missing_start'
     s,q=audit(Index([r]),[ref,ref],'test','url');assert s['reference_awards']==1
-    print('Reference-first audit: 7 regression tests passed')
+    # A sport taxonomy mismatch must never classify an already present person as absent.
+    s,q=audit(Index([r]),[{**ref,'sport':'Cross Country Skiing, Nordic'}],'test','url')
+    assert q[0]['findings'][0]['reason']=='possible_missing_edition_or_sport'
+    p={**r,'id':'p','name':'Michael Fred Phelps, II','aliases':[],'noc':'USA','sport':'Swimming','year':'2004','season':'Summer','event':"Swimming Men's 400 metres Individual Medley"}
+    h,m=Index([p]).lookup({**p,'name':'Michael Phelps','sport':'Aquatics','year':'2004.0','season':'summer'})
+    assert h=={'p'} and m=='same_edition_sport_unmapped'
+    print('Reference-first audit: 9 regression tests passed')
 
 def main():
     a=argparse.ArgumentParser();a.add_argument('--snapshot',type=pathlib.Path);a.add_argument('--nations',type=pathlib.Path);a.add_argument('--out',type=pathlib.Path);a.add_argument('--selftest',action='store_true');x=a.parse_args();selftest()
     if x.selftest:return
     data=json.loads(x.snapshot.read_text(encoding='utf-8'));index=Index(data['rows']);nations=read(x.nations)
+    nation_labels=C.defaultdict(set)
+    for n in nations:
+        if n.get('country'):nation_labels[n['noc']].update(signatures(n['country']))
+    # Additional common delegation labels in team-only references.
+    for noc,label in [('USA','United States'),('GBR','Great Britain'),('URS','Soviet Union'),('ROC','Russian Olympic Committee')]:
+        nation_labels[noc].update(signatures(label))
     sources={s['id']:s['url'] for s in json.loads((ROOT/'sources.json').read_text())}
     sources.update(tokyo=TOKYO,olympanalyt=ANALYT)
     summaries={};queue=[]
@@ -126,8 +162,17 @@ def main():
                 download(url,path)
                 refs=list(read_tokyo(path,nations) if ident=='tokyo' else read_analyt(path) if ident=='olympanalyt' else read_source(ident,path,nations))
                 if not refs:raise ValueError('empty reference')
+                original_count=len(refs)
+                refs=[r for r in refs if not (signatures(r['name']) & nation_labels[r['noc']])]
+                if not refs:raise ValueError('no individual reference rows')
+                # Source-side sentinel: Phelps and Dæhlie must not be falsely
+                # reported as completely missing if the live snapshot contains them.
+                for target,noc in [('Michael Phelps','USA'),('Bjørn Dæhlie','NOR')]:
+                    check=[r for r in refs if r['noc']==noc and signatures(r['name']) & signatures(target)]
+                    if check and (target!='Bjørn Dæhlie' or data['meta']['restoredRows']>=15):
+                        assert any(index.lookup(r)[0] for r in check),'known present athlete falsely absent: '+target
                 stats,q=audit(index,refs,ident,url)
-                summaries[ident]={'status':'compared',**stats,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+                summaries[ident]={'status':'compared','delegation_labels_excluded':original_count-len(refs),**stats,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
                 queue.extend(q);print('REFERENCE',ident,json.dumps(stats,sort_keys=True),flush=True)
             except Exception as e:
                 summaries[ident]={'status':'failed','error':str(e)}
