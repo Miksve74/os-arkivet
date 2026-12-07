@@ -1,0 +1,70 @@
+name: OS Reference-First Quality Audit
+on:
+  push:
+    branches: [main]
+    paths: ['quality-audit/**', '.github/workflows/reference-quality.yml']
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: os-reference-quality
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test reference-first matching
+        run: |
+          python3 quality-audit/audit.py --selftest
+          node --check quality-audit/live-snapshot.cjs
+      - name: Fetch released app and identify data version
+        id: fingerprint
+        run: |
+          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-arkivet.web.app/index.html?quality=${GITHUB_RUN_ID}" -o /tmp/live-index.html
+          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-arkivet.web.app/medal-corrections.json?quality=${GITHUB_RUN_ID}" -o /tmp/live-medals.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import hashlib,pathlib,re
+          h=hashlib.sha256()
+          t=pathlib.Path('/tmp/live-index.html').read_text()
+          for a,b in [('const verifiedCorrections=','function buildPersonIndex('),('function correctParisGymnastNames(','function layoutContext(')]:
+              i=t.index(a);j=t.index(b,i+len(a));h.update(t[i:j].encode())
+          for p in ['/tmp/live-medals.json','quality-audit/audit.py','quality-audit/live-snapshot.cjs','data-validation/sources.json','data-validation/build_corrections.py']:
+              h.update(pathlib.Path(p).read_bytes())
+          print('key='+h.hexdigest())
+          PY
+      - uses: actions/cache@v4
+        id: auditcache
+        with:
+          path: quality-output
+          key: reference-quality-v1-${{ steps.fingerprint.outputs.key }}
+      - name: Fetch pinned raw data
+        if: steps.auditcache.outputs.cache-hit != 'true'
+        run: |
+          base=https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw
+          curl --fail --retry 2 -sSL "$base/athlete_events_through_2026.csv" -o /tmp/os-athletes.csv
+          curl --fail --retry 2 -sSL "$base/medal_table_summary.csv" -o /tmp/os-nations.csv
+      - name: Reconstruct actual released athlete rows
+        if: steps.auditcache.outputs.cache-hit != 'true'
+        run: node quality-audit/live-snapshot.cjs /tmp/live-index.html /tmp/os-athletes.csv /tmp/live-medals.json /tmp/quality-snapshot.json
+      - name: Audit external medalist identities and awards
+        if: steps.auditcache.outputs.cache-hit != 'true'
+        run: python3 quality-audit/audit.py --snapshot /tmp/quality-snapshot.json --nations /tmp/os-nations.csv --out quality-output
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f quality-output/summary.json ]; then
+            echo '## Reference-first quality audit (review candidates, not verified errors)' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat quality-output/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reference-quality-review
+          path: quality-output/
+          retention-days: 30
