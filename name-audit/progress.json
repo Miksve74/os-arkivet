@@ -1,0 +1,62 @@
+{
+  "countries": {
+    "DEN": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "raw_ids": 2127,
+      "reference_rows": 0
+    },
+    "FIN": {
+      "added": 76,
+      "attempts": 1,
+      "candidates": 80,
+      "complete": true,
+      "held": 3,
+      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "raw_ids": 2607,
+      "reference_rows": 28720
+    },
+    "ISL": {
+      "added": 141,
+      "attempts": 1,
+      "candidates": 151,
+      "complete": true,
+      "held": 10,
+      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "raw_ids": 315,
+      "reference_rows": 1085
+    },
+    "NOR": {
+      "added": 264,
+      "attempts": 1,
+      "candidates": 288,
+      "complete": true,
+      "held": 24,
+      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "raw_ids": 2498,
+      "reference_rows": 40061
+    },
+    "SWE": {
+      "added": 143,
+      "attempts": 1,
+      "candidates": 147,
+      "complete": true,
+      "held": 5,
+      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "raw_ids": 4206,
+      "reference_rows": 34306
+    }
+  },
+  "last_batch": {
+    "added": 624,
+    "candidates": 666,
+    "created": "2026-12-07T17:40:29.667943+00:00",
+    "errors": [],
+    "held": 37
+  },
+  "schema": 1
+}
