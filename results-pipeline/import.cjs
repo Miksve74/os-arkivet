@@ -1,7 +1,7 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
-function prepare(b,raw,reg,old,known=[]){
+function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
  need(str(b.source)&&/^https:\/\//.test(b.sourceUrl||"")&&str(b.rights)&&b.sourceVerified===true,"missing source/rights attestation");
@@ -18,11 +18,23 @@ function prepare(b,raw,reg,old,known=[]){
    const k=JSON.stringify([r.noc,norm(r.name)]),ids=knownNames.get(k)||new Set();ids.add(String(r.id));knownNames.set(k,ids);
   }
  }
- const issues=[];let added=0,matched=0,dns=0,addedEvents=0;
+ const aliasIndex=new Map();
+ for(const a of reviewedAliases){
+  need(str(a.name)&&str(a.rawName)&&str(a.id)&&str(a.evidence)&&str(a.sport)&&/^[A-Z]{3}$/.test(a.noc),"invalid shared alias");
+  if(a.sport!==b.sport)continue;
+  const k=JSON.stringify([a.noc,norm(a.name)]),prior=aliasIndex.get(k);
+  need(!prior||prior.id===a.id&&norm(prior.rawName)===norm(a.rawName),"conflicting shared alias "+a.name);
+  aliasIndex.set(k,a);
+ }
+ const issues=[];let added=0,matched=0,dns=0,addedEvents=0,upgradedEvents=0;
  for(const e of b.events){
   need(str(e.event)&&str(e.title)&&str(String(e.sourcePage??""))&&Number.isSafeInteger(e.expectedRows)&&e.expectedRows>0&&Array.isArray(e.rows)&&e.rows.length===e.expectedRows&&e.complete===true,"incomplete event "+e.event);
   need(["time","score","rank"].includes(e.resultType),"unsupported resultType");
-  need(!data.events.some(x=>x.event===e.event),"already registered event "+e.event);
+  const existingIndex=data.events.findIndex(x=>x.event===e.event),existing=data.events[existingIndex];
+  const ranking=e.detailLevel==="classification";
+  if(e.detailLevel!=null)need(ranking&&!e.phaseFormat&&e.resultType==="rank"&&e.classificationBasis==="official-overall","invalid classification profile");
+  const upgrade=!!existing&&existing.detailLevel==="classification"&&!ranking&&!e.phaseFormat&&["score","time"].includes(e.resultType);
+  need(!existing||upgrade,"already registered event "+e.event);
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
   validatePhases(e);
   const rows=[],ids=new Set(),names=new Set();
@@ -45,6 +57,11 @@ function prepare(b,raw,reg,old,known=[]){
     const previous=knownNames.get(name);
     if(previous&&previous.size===1)candidates=eventRows.get(e.event).filter(x=>x.noc===r.noc&&previous.has(x.id));
    }
+   // Shared reviewed mapping is stable across editions only when the exact current
+   // event, NOC, raw ID and raw-name variant agree. Never use a fuzzy or medal-only match.
+   const shared=aliasIndex.get(name);
+   if(!candidates.length&&!r.reviewedAlias&&shared)candidates=eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id===shared.id&&norm(x.name)===norm(shared.rawName));
+   if(shared&&candidates.length&&candidates.some(x=>x.id!==shared.id))issues.push({event:e.event,name:r.name,reason:"shared alias conflict"});
    const unique=[...new Set(candidates.map(x=>x.id))];let id=null;
    if(unique.length===1){id=unique[0];need(!ids.has(id),"duplicate ID "+label);ids.add(id);const medals=new Set(candidates.map(x=>x.medal||""));if(medals.size!==1||!medals.has(r.medal))issues.push({event:e.event,name:r.name,reason:"raw medal conflict",sourceMedal:r.medal,rawMedals:[...medals]});matched++}
    else if(!unique.length&&r.status==="DNS"&&!r.medal){dns++}
@@ -54,12 +71,24 @@ function prepare(b,raw,reg,old,known=[]){
    if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.scoreParts)row.scoreParts=r.scoreParts;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
-  if(e.phaseFormat){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
-  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.resultLabel)ev.resultLabel=e.resultLabel;if(e.phaseFormat){ev.phaseFormat=e.phaseFormat;ev.phaseRules=e.phaseRules;validatePhases(ev);}if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;data.events.push(ev);added+=rows.length;addedEvents++;
+  if(e.phaseFormat||ranking){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
+  if(ranking){
+   need(e.rows.every(r=>r.time==null&&r.score==null&&!r.inferredRank),"classification must preserve official ranks only");
+   const sorted=rows.filter(r=>r.status==="OK").sort((a,b)=>a.rank-b.rank);
+   need(sorted.length>0&&sorted[0].rank===1,"classification missing winner");
+   for(let i=1;i<sorted.length;i++)need(sorted[i].rank===sorted[i-1].rank||sorted[i].rank===i+1,"classification rank gap");
+   for(const r of rows)need(r.medal===({1:"Gold",2:"Silver",3:"Bronze"}[r.rank]||""),"classification medal/rank mismatch");
+  }
+  if(upgrade){
+   const key=r=>r.id?String(r.id):JSON.stringify([r.noc,norm(r.name)]);
+   const byId=new Map(existing.rows.map(r=>[key(r),r]));
+   need(rows.length===existing.rows.length&&rows.every(r=>{const p=byId.get(key(r));return p&&p.noc===r.noc&&p.rank===r.rank&&p.status===r.status&&p.medal===r.medal}),"classification upgrade changes verified results");
+  }
+  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.resultLabel)ev.resultLabel=e.resultLabel;if(e.phaseFormat){ev.phaseFormat=e.phaseFormat;ev.phaseRules=e.phaseRules;validatePhases(ev);}if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;if(ranking){ev.detailLevel="classification";ev.classificationBasis="official-overall";}if(upgrade){data.events[existingIndex]=ev;upgradedEvents++;}else{data.events.push(ev);added+=rows.length;addedEvents++;}
  }
  if(issues.length)return {issues,added:0,addedEvents:0,matched,dns};
  if(old&&!data.source.includes(b.sourceUrl))data.source+="; "+b.source+" ("+b.sourceUrl+")";
- return {issues,scope,path,data,registry:{...reg,[scope]:path},added,addedEvents,matched,dns};
+ return {issues,scope,path,data,registry:{...reg,[scope]:path},added,addedEvents,matched,dns,upgradedEvents};
 }
 function parseCsv(s){
  let rows=[],row=[],field="",quoted=false;const finish=()=>{row.push(field);field="";rows.push(row);row=[]};s=s.replace(/^\uFEFF/,"");
@@ -92,6 +121,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("CLASSIFICATION / ALIAS TESTS",require("./classification-test.cjs").selftest());
  console.log("BOOK EXTRACTION TESTS",require("./extract-gymnastics-book.cjs").selftest());
  console.log("WOMEN FLOOR CUTOFF TESTS",require("./floor-cutoff-test.cjs").selftest());
  console.log("PDF PARSER / SHARED BRONZE TESTS",require("./extract-paris-test.cjs").selftest());
@@ -107,8 +137,9 @@ if(require.main===module){
   const registry=JSON.parse(html.match(rx)[1]),scope=[batch.year,batch.season,batch.sport].join("|");
   const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
   const known=Object.values(registry).map(url=>JSON.parse(fs.readFileSync(path.join("public",url),"utf8")));
-  const r=prepare(batch,raw,registry,old,known);
-  console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,matched:r.matched,dns:r.dns},null,2));
+  const sharedAliases=JSON.parse(fs.readFileSync("results-pipeline/reviewed-aliases.json","utf8")).aliases;
+  const r=prepare(batch,raw,registry,old,known,sharedAliases);
+  console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,upgradedEvents:r.upgradedEvents||0,matched:r.matched,dns:r.dns},null,2));
   if(r.issues.length)process.exitCode=2;
   else if(mode==="--apply"){
    const target=path.join("public",r.path);

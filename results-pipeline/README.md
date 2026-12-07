@@ -61,3 +61,6 @@ The read-only `OS Gymnastics Book Drafts` workflow downloads the official Tokyo 
 
 ## Tokyo 2020 five men's apparatus: one-shot artifact promotion
 The request marker triggers preparation in the existing serialized import job. `promote-tokyo-men.cjs` uses the reviewed artifact, exact official page/count/medal anchors and pinned raw CSV; it maps identities only by unambiguous exact tokens or documented aliases. All five batches are saved in one run, but only those passing the original import checks reach public data. Unresolved name conflicts remain in inbox and appear in a consolidated preflight report. The marker is moved to private drafts after successful preparation. No recurring schedule. No deployment for an inbox-only commit.
+
+## Broad coverage first (2026-12-07)
+See PRODUCTION-PLAN.md. New official overall rank-only individual events use `detailLevel: classification`, `classificationBasis: official-overall`, `resultType: rank`. Require full participant identity coverage, source counts, rank and medal checks; no invented rank for a qualification result. Published results may be upgraded to score/time when all existing ranks, statuses, IDs and medals agree. Shared reviewed aliases are checked against exact current event, NOC, pinned ID and raw name. All existing validation remains. Team and phase upgrades are separate work.
