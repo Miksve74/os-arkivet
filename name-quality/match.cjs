@@ -1,9 +1,18 @@
 'use strict';
 // Reusable read-only candidate resolver for importers. No changes to raw records or athlete IDs.
-function forms(value){
- const base=String(value??'').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'');
- const map={æ:'ae',ø:'o',ł:'l',đ:'d',ð:'d',þ:'th',ı:'i',œ:'oe',ß:'ss'};
- return [...new Set([base.replace(/[æøłđðþıœß]/g,c=>map[c]),base.replace(/[æøłđðþıœß]/g,c=>c==='ø'?'oe':map[c])].map(s=>s.replace(/[^\p{L}\p{N}]+/gu,' ').trim()).filter(Boolean))];
+function nameSearchForms(value){
+ const raw=String(value??'').normalize('NFC').toLowerCase();
+ const plain={æ:'a',ø:'o',ł:'l',đ:'d',ð:'d',þ:'th',ı:'i',œ:'oe',ß:'ss'};
+ const expanded={...plain,æ:'ae',ø:'oe',å:'aa',ä:'ae',ö:'oe',ü:'ue'};
+ const fold=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const convert=map=>fold(Array.from(raw,c=>map[c]??c).join(''));
+ return [...new Set([convert(plain),convert(expanded),convert({...plain,æ:'ae'}),fold(raw)].filter(Boolean))];
+}
+const forms=nameSearchForms;
+function orthographicMatch(a,b){
+ const aa=nameSearchForms(a).map(s=>s.split(' ')),bb=nameSearchForms(b).map(s=>s.split(' '));
+ if(!aa.length||!bb.length||aa[0].length!==bb[0].length)return false;
+ return aa[0].every((_,i)=>aa.some(x=>bb.some(y=>x.length===aa[0].length&&y.length===bb[0].length&&x[i]===y[i])));
 }
 const tokens=s=>s.split(' ').filter(Boolean);
 const ordered=s=>tokens(s).sort().join(' ');
@@ -34,6 +43,7 @@ function createMatcher(rows,verified=[]){
   for(const [id,names] of bucket){
    const all=[...new Set([...names,...(aliases.get(id)||[])])];
    let score=0,reason='';
+   if(all.some(n=>orthographicMatch(n,get(query,'name')))){score=2;reason='exact_normalized_or_documented_alias';}
    for(const n of all)for(const a of forms(n))for(const b of q){
     if(ordered(a)===ordered(b)){if(score<2){score=2;reason='exact_normalized_or_documented_alias';}}
     else{const x=tokens(a),y=tokens(b),short=x.length<=y.length?x:y,long=x.length<=y.length?y:x;
@@ -72,5 +82,5 @@ function selftest(){
  assert.equal(match({...a,name:'Gunde Svan',year:'1900'}).status,'not_found');
  console.log('Name matcher: 7 regression checks passed');
 }
-module.exports={forms,createMatcher,existingAliases};
+module.exports={forms,orthographicMatch,createMatcher,existingAliases};
 if(require.main===module)selftest();

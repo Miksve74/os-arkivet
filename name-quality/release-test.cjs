@@ -1,0 +1,18 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const {forms,orthographicMatch}=require('./match.cjs'),{prepare}=require('../results-pipeline/import.cjs');
+const html=fs.readFileSync('public/index.html','utf8');
+const code=html.slice(html.indexOf('function nameSearchForms('),html.indexOf('function buildPersonIndex('));
+const suggest=html.slice(html.indexOf('function nameTokens('),html.indexOf('function closeSuggestions('));
+const browser=new Function("const unique=a=>[...new Set(a)],collator=new Intl.Collator('sv'),prefixIndex=new Map();let personList=[];"+code+suggest+"return {nameSearchForms,search:(people,q)=>{personList=people;for(const p of people)p.search=personNameForms(p).join(' ');buildSuggestionIndex();return findSuggestions(q).map(p=>p.id)}}")();
+const person={id:'136452',name:'Johannes Høsflot Klæbo',records:[{name:'Johannes Høsflot Klæbo'}],summary:{total:13,games:3}};
+for(const q of ['klæbo','kläbo','klaebo','klabo','johann','Hösflot Klaebo','Hoesflot Kläbo','Johannes Kläbo'])assert.deepEqual(browser.search([person],q),[person.id],q);
+for(const n of ['Høsflot Klæbo','Sven Våge Johansson','Müller','Brägger','Štěpán Hevák','Łukasz'])assert.deepEqual(browser.nameSearchForms(n),forms(n));
+const raw={id:'1',name:person.name,noc:'NOR',sport:'Cross Country Skiing',year:'2018',season:'Winter',event:'Sprint',medal:'Gold'};
+const batch={schema:1,year:raw.year,season:raw.season,sport:raw.sport,source:'Test',sourceUrl:'https://example.org',rights:'Test',sourceVerified:true,events:[{event:raw.event,title:'Sprint',sourcePage:'1',expectedRows:1,complete:true,resultType:'time',rows:[{name:'Johannes Hösflot Klaebo',noc:'NOR',rank:1,status:'OK',medal:'Gold',time:'3:01'}]}]};
+assert.equal(prepare(batch,[raw],{},null).data.events[0].rows[0].id,'1');
+assert.ok(prepare(batch,[raw,{...raw,id:'2',name:'Johannes Hosflot Klabo',medal:''}],{},null).issues.some(i=>i.reason==='ambiguous ID'));
+assert.ok(prepare(batch,[{...raw,noc:'SWE'}],{},null).issues.length>0);
+assert.ok(!orthographicMatch('Gunde Anders Svan','Gunde Svan'));
+assert.ok(!orthographicMatch('Jane Doe','Doe Jane'));
+console.log('Name release tests passed');

@@ -43,6 +43,11 @@ jobs:
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
+      - name: Test athlete spelling variants and import safety
+        run: |
+          node name-quality/match.cjs
+          node name-quality/release-test.cjs
+          node results-pipeline/import.cjs --selftest
       - name: Select deployment path
         id: path
         env:

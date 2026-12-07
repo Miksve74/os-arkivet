@@ -1,6 +1,7 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
+const {orthographicMatch}=require("../name-quality/match.cjs");
 function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
@@ -62,6 +63,11 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    const shared=aliasIndex.get(name);
    if(!candidates.length&&!r.reviewedAlias&&shared)candidates=eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id===shared.id&&norm(x.name)===norm(shared.rawName));
    if(shared&&candidates.length&&candidates.some(x=>x.id!==shared.id))issues.push({event:e.event,name:r.name,reason:"shared alias conflict"});
+   // Orthographic fallback only; exact current edition, event, sport and NOC.
+   if(!candidates.length&&!r.reviewedAlias&&!shared){
+    const previous=knownNames.get(name);
+    if(!previous||previous.size===1)candidates=eventRows.get(e.event).filter(x=>x.id&&x.noc===r.noc&&orthographicMatch(x.name,r.name));
+   }
    const unique=[...new Set(candidates.map(x=>x.id))];let id=null;
    if(unique.length===1){id=unique[0];need(!ids.has(id),"duplicate ID "+label);ids.add(id);const medals=new Set(candidates.map(x=>x.medal||""));if(medals.size!==1||!medals.has(r.medal))issues.push({event:e.event,name:r.name,reason:"raw medal conflict",sourceMedal:r.medal,rawMedals:[...medals]});matched++}
    else if(!unique.length&&r.status==="DNS"&&!r.medal){dns++}
