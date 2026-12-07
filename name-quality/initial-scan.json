@@ -1,0 +1,1052 @@
+{
+  "metrics": {
+    "source": "moderndive/olympicAthletes@aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a",
+    "unique_ids": 157377,
+    "scanned": 157377,
+    "medalists_raw": 31545,
+    "flagged": 2826,
+    "ambiguous_ids": 1628,
+    "nordic_medalist_queue": 86,
+    "verified_new": 0,
+    "corrected_new": 0,
+    "checkpoint": 0,
+    "scan_method": "JS initial scan; Python scanner is canonical for future runs"
+  },
+  "queue": [
+    {
+      "id": "92613",
+      "names": [
+        "Carl Frederik Pedersen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "103134",
+      "names": [
+        "Thorleiv Bugge Rhn"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "98999",
+      "names": [
+        "Bjrn Vilhelm Ravn Rasmussen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "61408",
+      "names": [
+        "Carl Klth"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "11905",
+      "names": [
+        "Ernst Gunnar Bjrk"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "71248",
+      "names": [
+        "Karl Algot Lnn"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "115906",
+      "names": [
+        "Einar Johan Strm"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "92612",
+      "names": [
+        "Carl Frederik Pedersen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "11919",
+      "names": [
+        "Waldemar Bjrkstn"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "11933",
+      "names": [
+        "Jacob Carl Gustaf Herman Bjrnstrm"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "104783",
+      "names": [
+        "Rikard Hugo Sllstrm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "96259",
+      "names": [
+        "Frans Wilhelm \"Ville\" Prhl (Horneman-)"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "86924",
+      "names": [
+        "Svea Placida Mariana Norn (-Kllstrm)"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "14439",
+      "names": [
+        "Eilert Steensrud Bhm"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "82750",
+      "names": [
+        "Peter Mller"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "111685",
+      "names": [
+        "Bjrn Skjrpe"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "106926",
+      "names": [
+        "Halfdan Schjtt"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "106928",
+      "names": [
+        "Trygve Schjtt"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "115340",
+      "names": [
+        "Hans Henrik Stoermann-Nss"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "94226",
+      "names": [
+        "Erik Albert Pettersson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "94221",
+      "names": [
+        "Erik Albert Pettersson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "111725",
+      "names": [
+        "Alf Gunnar Skld"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "1341",
+      "names": [
+        "Johan Petter hln (Andersson-)"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "55264",
+      "names": [
+        "Sven Bertil Johansson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "92214",
+      "names": [
+        "Bjrn Andreas Paulson"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "11908",
+      "names": [
+        "Nils Torolf Bjrklf"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "97333",
+      "names": [
+        "Carl Aage Andersen Prst"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "84876",
+      "names": [
+        "Leif Trygve Nss"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "32961",
+      "names": [
+        "Krng Erik Gunnar Eriksson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "118546",
+      "names": [
+        "Nils Bertil Tpp (Persson-)"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "37302",
+      "names": [
+        "Karl Folke Frln"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "71245",
+      "names": [
+        "Paavo Olavi Lonkila (Lng-)"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "11924",
+      "names": [
+        "Lars Gunnar Raldo Bjrn"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "102424",
+      "names": [
+        "Eva Rnstrm (-Ericsson)"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "120060",
+      "names": [
+        "Lars Einar Vilhelm Thrn"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "113586",
+      "names": [
+        "Jrn Srensen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "10578",
+      "names": [
+        "Bjrn Bergvall"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "98620",
+      "names": [
+        "Rolf Ingemar Rmgrd"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "46466",
+      "names": [
+        "Bjrn Borgen Haslv"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "72796",
+      "names": [
+        "Yngve Eilert Mtt"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "15669",
+      "names": [
+        "Bjrn Richard \"Ricky\" Bruch"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "34729",
+      "names": [
+        "Bjrn Bernt Ewald Ferm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "63652",
+      "names": [
+        "Jrn Krab"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "72251",
+      "names": [
+        "Jrn Lund"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "49246",
+      "names": [
+        "Leif Nils Oskar Hgstrm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "35869",
+      "names": [
+        "Carl Henrik Fljt"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "28395",
+      "names": [
+        "Jrn Didriksen"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "54345",
+      "names": [
+        "Bjrg Eva Jensen"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "123763",
+      "names": [
+        "Bjrne Viktor Vgg"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "72799",
+      "names": [
+        "Pirkko Sisko Mtt"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "1342",
+      "names": [
+        "Thomas Valter hln"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "48871",
+      "names": [
+        "Peter Michael Hjlm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "82337",
+      "names": [
+        "Tommy Jan Mrth"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "55156",
+      "names": [
+        "Bjrn Olof Johansson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "57642",
+      "names": [
+        "Lars Olof Karlsson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "60981",
+      "names": [
+        "Jyri Gran Kjll"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "120579",
+      "names": [
+        "Heidi Marie Tjugum (-Mrk-)"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "113555",
+      "names": [
+        "dne Sndrl"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "116058",
+      "names": [
+        "Steffen Skr Strseth"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "1340",
+      "names": [
+        "Annica Gunilla hln"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "82331",
+      "names": [
+        "Karin rnhj Mortensen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "35064",
+      "names": [
+        "Bjrn Lars Johannes Erik Ferry"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "48877",
+      "names": [
+        "Odd-Bjrn Hjelmeset"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "70033",
+      "names": [
+        "Bjrn Johan Lind"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "15961",
+      "names": [
+        "Kjersti stgrd Buaas"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "61371",
+      "names": [
+        "Carolina Evelyn Klft"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "110383",
+      "names": [
+        "Sigfs Sigursson"
+      ],
+      "nocs": [
+        "ISL"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "50415",
+      "names": [
+        "Jonas Hgh Christensen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "116872",
+      "names": [
+        "Anna Maria Svrd-Le Moine (Bergstrm-)"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "72346",
+      "names": [
+        "Bjrn Henrik Lundqvist"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "102372",
+      "names": [
+        "Bjrn Einar Romren"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "82764",
+      "names": [
+        "Michael Mrkv (-Christiansen)"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "21255",
+      "names": [
+        "Michael Frk Christensen"
+      ],
+      "nocs": [
+        "DEN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "44121",
+      "names": [
+        "Bjrgvin Pll Gustavsson"
+      ],
+      "nocs": [
+        "ISL"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "114897",
+      "names": [
+        "Sanna Tutteli Stn"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "111543",
+      "names": [
+        "Sarah Frederica Sjstrm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "60982",
+      "names": [
+        "Viktor Erik Kjll"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "6611",
+      "names": [
+        "Lars Nicklas Bckstrm"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "6612",
+      "names": [
+        "Niklas Oskar Bckstrm"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "86427",
+      "names": [
+        "Tpp Karin Stina Nilsson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "72798",
+      "names": [
+        "Olli Mtt"
+      ],
+      "nocs": [
+        "FIN"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "105073",
+      "names": [
+        "Jessica Eva Katarina Samuelsson"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "flags": [
+        "ambiguous_normalized_name"
+      ]
+    },
+    {
+      "id": "82763",
+      "names": [
+        "Nora Mrk"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "140286",
+      "names": [
+        "Sarah Sjöström"
+      ],
+      "nocs": [
+        "SWE",
+        ""
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "143865",
+      "names": [
+        "Anna Odine Strøm"
+      ],
+      "nocs": [
+        "NOR",
+        ""
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    },
+    {
+      "id": "146994",
+      "names": [
+        "Truls Möregårdh"
+      ],
+      "nocs": [
+        "SWE",
+        ""
+      ],
+      "flags": [
+        "possible_missing_letters"
+      ]
+    }
+  ]
+}
