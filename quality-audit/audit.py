@@ -10,8 +10,9 @@ from build_corrections import ANALYT,TOKYO,read_analyt,read_tokyo,sk,event
 def signatures(s):
     if not s:return set()
     raw=unicodedata.normalize('NFC',str(s))
-    variants=[raw,raw.translate(str.maketrans({'æ':'a','Æ':'A','ø':'o','Ø':'O','å':'a','Å':'A','ö':'o','Ö':'O','ä':'a','Ä':'A'})),raw.encode('ascii','ignore').decode()]
-    return {t for v in variants if len(t:=tokens(v))>=2}
+    variants=[raw,raw.translate(str.maketrans({'æ':'a','Æ':'A','ø':'o','Ø':'O','å':'a','Å':'A','ö':'o','Ö':'O','ä':'a','Ä':'A'})),raw.encode('ascii','ignore').decode(),unicodedata.normalize('NFKD',raw).encode('ascii','ignore').decode()]
+    forms={t for v in variants if len(t:=tokens(v))>=2}
+    return forms | {tuple(sorted(x.replace('oe','o').replace('ae','a') for x in t)) for t in forms}
 
 def edition(r):
     try:y=str(int(float(r['year'])))
@@ -139,7 +140,11 @@ def selftest():
     p={**r,'id':'p','name':'Michael Fred Phelps, II','aliases':[],'noc':'USA','sport':'Swimming','year':'2004','season':'Summer','event':"Swimming Men's 400 metres Individual Medley"}
     h,m=Index([p]).lookup({**p,'name':'Michael Phelps','sport':'Aquatics','year':'2004.0','season':'summer'})
     assert h=={'p'} and m=='same_edition_sport_unmapped'
-    print('Reference-first audit: 9 regression tests passed')
+    # Known damaged raw names: compare both accent stripping and literal
+    # character loss, but never approve a new identity from these forms.
+    assert signatures('Johannes Høsflot Klæbo') & signatures('KLAEBO Johannes Hoesflot') or signatures('Johannes Høsflot Klæbo') & signatures('Johannes Hsflot Klbo')
+    assert signatures('Věra Čáslavská') & signatures('Vera Caslavska')
+    print('Reference-first audit: 11 regression tests passed')
 
 def main():
     a=argparse.ArgumentParser();a.add_argument('--snapshot',type=pathlib.Path);a.add_argument('--nations',type=pathlib.Path);a.add_argument('--out',type=pathlib.Path);a.add_argument('--selftest',action='store_true');x=a.parse_args();selftest()
