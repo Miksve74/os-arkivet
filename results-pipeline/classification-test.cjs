@@ -1,6 +1,5 @@
 "use strict";
-const {prepare}=require("./import.cjs");
-function selftest(){
+function selftest(prepare){
  const a={schema:1,year:"2020",season:"Summer",sport:"Example",source:"Official overall classification test",sourceUrl:"https://example.org",rights:"Test",sourceVerified:true,events:[{event:"Individual",title:"Test",sourcePage:"1",complete:true,expectedRows:3,resultType:"rank",detailLevel:"classification",classificationBasis:"official-overall",rows:["Gold","Silver","Bronze"].map((medal,i)=>({name:["DOE Jane","Bob Test","Carol Test"][i],noc:["AAA","BBB","CCC"][i],rank:i+1,status:"OK",medal}))}]};
  const raw=a.events[0].rows.map((r,i)=>({year:a.year,season:a.season,sport:a.sport,event:"Individual",name:i===0?"Jane Doe":r.name,noc:r.noc,medal:r.medal,id:String(i+1)}));
  const aliases=[{sport:"Example",noc:"AAA",name:"DOE Jane",id:"1",rawName:"Jane Doe",evidence:"reviewed source"}];

@@ -121,7 +121,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
- console.log("CLASSIFICATION / ALIAS TESTS",require("./classification-test.cjs").selftest());
+ console.log("CLASSIFICATION / ALIAS TESTS",require("./classification-test.cjs").selftest(prepare));
  console.log("BOOK EXTRACTION TESTS",require("./extract-gymnastics-book.cjs").selftest());
  console.log("WOMEN FLOOR CUTOFF TESTS",require("./floor-cutoff-test.cjs").selftest());
  console.log("PDF PARSER / SHARED BRONZE TESTS",require("./extract-paris-test.cjs").selftest());
