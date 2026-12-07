@@ -30,10 +30,13 @@ def read_raw(path,noc):
 
 def reference(noc):
     if not re.fullmatch('[A-Z]{3}',noc):raise ValueError(noc)
+    nordic={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"')}
+    entity,langs=nordic.get(noc,(None,'"en"'))
+    country=f'VALUES ?country {{ wd:{entity} }}' if entity else f'?country wdt:P984 "{noc}" .'
     query=f"""SELECT DISTINCT ?person ?name ?native ?birth ?sportLabel ?olympedia WHERE {{
-      ?country wdt:P984 "{noc}" .
+      {country}
       ?person wdt:P27 ?country; wdt:P8286 ?olympedia; wdt:P569 ?birth; wdt:P641 ?sport.
-      ?person rdfs:label ?name. FILTER(LANG(?name)="en")
+      ?person rdfs:label ?name. FILTER(LANG(?name) IN ({langs}))
       ?sport rdfs:label ?sportLabel. FILTER(LANG(?sportLabel)="en")
       OPTIONAL {{ ?person wdt:P1559 ?native. }}
     }}"""
@@ -58,9 +61,12 @@ def match(people,refs,noc):
         for original in p['names']:
             if not original.isascii():continue
             for r,n,birth in index.get(tokens(original),[]):
+                stats['signature_hits']+=1
                 if not p['births'] or any(abs(y-birth)>1 for y in p['births']):continue
+                stats['compatible_birth_hits']+=1
                 scopes=sorted(s for s in p['scopes'] if s[0]==original and sport(s[3])==sport(r['sportLabel']))
                 if not scopes:continue
+                stats['compatible_sport_hits']+=1
                 _,year,season,sp=scopes[0]
                 hits[r['person']].append({'id':p['id'],'original':original,'name':n,'noc':noc,
                     'year':year,'season':season,'sport':sp,'birthYear':birth,
@@ -78,7 +84,7 @@ def match(people,refs,noc):
         if reverse[x['source']]!=1:ambiguous.append({'id':x['id'],'candidates':[x],'reason':'same reference matched multiple raw IDs'})
         else:safe.append(x)
     safe.sort(key=lambda x:(not x['medalist'],x['name']))
-    return {'noc':noc,'raw_ids':len(people),'reference_rows':len(refs),'candidates':safe,'ambiguous':ambiguous}
+    return {'noc':noc,'raw_ids':len(people),'reference_rows':len(refs),'diagnostics':{'reference_signatures':len(index),**stats},'candidates':safe,'ambiguous':ambiguous}
 
 def selftest():
     p={'id':'1','names':{'Marit Bjrgen'},'births':{1980,1981},'scopes':{('Marit Bjrgen','2010','Winter','Cross Country Skiing')},'medalist':True}
