@@ -11,7 +11,9 @@ for(const n of ['Høsflot Klæbo','Sven Våge Johansson','Müller','Brägger','�
 const raw={id:'1',name:person.name,noc:'NOR',sport:'Cross Country Skiing',year:'2018',season:'Winter',event:'Sprint',medal:'Gold'};
 const batch={schema:1,year:raw.year,season:raw.season,sport:raw.sport,source:'Test',sourceUrl:'https://example.org',rights:'Test',sourceVerified:true,events:[{event:raw.event,title:'Sprint',sourcePage:'1',expectedRows:1,complete:true,resultType:'time',rows:[{name:'Johannes Hösflot Klaebo',noc:'NOR',rank:1,status:'OK',medal:'Gold',time:'3:01'}]}]};
 assert.equal(prepare(batch,[raw],{},null).data.events[0].rows[0].id,'1');
-assert.ok(prepare(batch,[raw,{...raw,id:'2',name:'Johannes Hosflot Klabo',medal:''}],{},null).issues.some(i=>i.reason==='ambiguous ID'));
+const ambiguous=JSON.parse(JSON.stringify(batch));ambiguous.events[0].rows[0].name='Johannes Hösflot Kläbo';
+assert.ok(prepare(ambiguous,[raw,{...raw,id:'2',name:'Johannes Hosflot Klabo',medal:''}],{},null).issues.some(i=>i.reason==='ambiguous ID'));
+assert.ok(prepare(batch,[raw,{...raw,id:'2',name:'Johannes Hösflot Klæbo',medal:''}],{},null).issues.some(i=>i.reason==='ambiguous ID'));
 assert.ok(prepare(batch,[{...raw,noc:'SWE'}],{},null).issues.length>0);
 assert.ok(!orthographicMatch('Gunde Anders Svan','Gunde Svan'));
 assert.ok(!orthographicMatch('Jane Doe','Doe Jane'));
