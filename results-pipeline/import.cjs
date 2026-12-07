@@ -151,8 +151,9 @@ if(require.main===module){
   const sharedAliases=JSON.parse(fs.readFileSync("results-pipeline/reviewed-aliases.json","utf8")).aliases;
   const existingKeys=new Set(sharedAliases.map(a=>JSON.stringify([a.sport,a.noc,normForAlias(a.name)])));
   const verified=resolveVerifiedNamePatches(raw,existingAliases(html)).patches;
+  const rawScopes=new Set(raw.map(r=>JSON.stringify([r.id,r.name,r.noc,r.sport,r.year,r.season])));
   for(const a of verified){
-   if(!raw.some(r=>r.id===a.id&&r.name===a.original&&r.noc===a.noc&&r.sport===a.sport&&r.year===a.year&&r.season===a.season))continue;
+   if(!rawScopes.has(JSON.stringify([a.id,a.original,a.noc,a.sport,a.year,a.season])))continue;
    for(const name of [a.name,...(a.aliases||[])]){
     if(normForAlias(name)===normForAlias(a.original))continue;
     const k=JSON.stringify([a.sport,a.noc,normForAlias(name)]);

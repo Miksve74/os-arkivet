@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Conservative promotion of character-restoration candidates. No result or ID edits."""
+import argparse,csv,json,re,hashlib,unicodedata
+from collections import defaultdict,Counter
+from pathlib import Path
+from mass import deleted,tokens,estimated_birth
+RX=re.compile(r'(const verifiedResultNames=)(\[[\s\S]*?\]);(\s*function applyResultNameCorrections)')
+NORDIC=['NOR','SWE','FIN','ISL','DEN']
+def load(path,default):
+    return json.loads(path.read_text(encoding='utf-8')) if path.exists() else default
+def write(path,data):
+    path.write_text(json.dumps(data,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
+def select(csvpath,state,n=5):
+    with csvpath.open(encoding='utf-8-sig',newline='') as f:
+        counts=Counter(r['NOC'] for r in csv.DictReader(f) if re.fullmatch('[A-Z]{3}',r['NOC'] or ''))
+    order=NORDIC+[k for k,_ in counts.most_common() if k not in NORDIC]
+    stats=state.get('countries',{})
+    remaining=[k for k in order if not stats.get(k,{}).get('complete') and stats.get(k,{}).get('attempts',0)<3]
+    remaining.sort(key=lambda k:(stats.get(k,{}).get('attempts',0),order.index(k)))
+    return remaining[:n]
+def raw_index(path):
+    ids=defaultdict(list);names=defaultdict(set)
+    with path.open(encoding='utf-8-sig',newline='') as f:
+        for r in csv.DictReader(f):
+            if not r['ID']:continue
+            ids[r['ID']].append(r)
+            names[(r['NOC'],tokens(r['Name']))].add(r['ID'])
+    return ids,names
+def raw_scope(r):
+    return (r['Name'],r['NOC'],r['Year'],r['Season'],r['Sport'])
+def patch_scope(p):
+    return (p['original'],p['noc'],p['year'],p['season'],p['sport'])
+def strict_candidate(c,ids,names):
+    if not re.fullmatch(r'\d+',str(c.get('id',''))):return 'invalid_id'
+    if not re.fullmatch(r'https?://www\.wikidata\.org/entity/Q[1-9]\d*',c.get('source','')):return 'invalid_source'
+    if not re.fullmatch(r'\d+',str(c.get('olympediaId',''))):return 'missing_reference_id'
+    original=c['original'];name=c['name']
+    if not original.isascii() or original==name or name.isascii() or deleted(name)!=tokens(original):return 'not_exact_letter_restoration'
+    # Require the exact full raw name, not merely a shortened or fuzzy match.
+    if len(tokens(original).split())<2:return 'short_name'
+    rr=ids.get(c['id'],[])
+    if not rr or not any(raw_scope(r)==patch_scope(c) for r in rr):return 'scope_mismatch'
+    if {r['Name'] for r in rr}!={original}:return 'multiple_raw_names'
+    if names[(c['noc'],tokens(original))]!={c['id']}:return 'raw_name_collision'
+    births={estimated_birth(r['Age'],r['Year']) for r in rr}-{None}
+    if not births or any(abs(b-c['birthYear'])>1 for b in births):return 'age_conflict'
+    # Restrict automatic changes to pure lost-letter restorations, retaining punctuation.
+    fold=lambda s:' '.join(unicodedata.normalize('NFC',s).encode('ascii','ignore').decode().casefold().split())
+    if fold(original)!=fold(name):return 'punctuation_or_order_change'
+    return None
+def promote(report,patches,ids,names):
+    existing_ids={str(p['id']) for p in patches if p.get('id')}
+    existing_names={(p['original'],p['noc']) for p in patches}
+    existing_sources={p.get('source','').replace('http:','https:'):str(p.get('id','')) for p in patches if 'wikidata.org/entity/' in p.get('source','')}
+    all_candidates=[c for r in report['results'] for c in r['candidates']]
+    by_id=defaultdict(set);by_ref=defaultdict(set)
+    for c in all_candidates:
+        by_id[c['id']].add((c['name'],c['source']))
+        by_ref[c['source']].add(c['id'])
+    held=[];added=[];seen=set()
+    for c in all_candidates:
+        ident=c['id'];ref=c['source'].replace('http:','https:')
+        if ident in existing_ids or (c['original'],c['noc']) in existing_names or ident in seen:continue
+        reason=None
+        if len(by_id[ident])!=1 or len(by_ref[c['source']])!=1 or (ref in existing_sources and existing_sources[ref]!=ident):reason='cross_country_identity_collision'
+        else:reason=strict_candidate(c,ids,names)
+        if reason:held.append({**c,'reason':reason});continue
+        p={k:c[k] for k in ('id','original','name','noc','year','season','sport','source','birthYear','olympediaId','evidence')}
+        p['source']=ref;p['aliases']=[p['original']];p['validation']='unique_full_name_letter_restoration_and_consistent_raw_identity'
+        added.append(p);seen.add(ident)
+    return added,held
+def main():
+    a=argparse.ArgumentParser()
+    a.add_argument('--csv',type=Path,required=True);a.add_argument('--state',type=Path,default=Path('name-audit/progress.json'))
+    a.add_argument('--report',type=Path);a.add_argument('--html',type=Path,default=Path('public/index.html'))
+    a.add_argument('--select',action='store_true');a.add_argument('--review',type=Path,default=Path('/tmp/name-review.json'))
+    x=a.parse_args();state=load(x.state,{'schema':1,'countries':{}})
+    if x.select:print(','.join(select(x.csv,state)));return
+    report=load(x.report,None)
+    if not report:raise ValueError('Missing report')
+    html=x.html.read_text(encoding='utf-8');m=RX.search(html)
+    if not m:raise ValueError('Missing verified registry')
+    patches=json.loads(m[2]);ids,names=raw_index(x.csv)
+    added,held=promote(report,patches,ids,names)
+    if added:
+        updated=html[:m.start(2)]+json.dumps(patches+added,ensure_ascii=False,separators=(',',':'))+html[m.end(2):]
+        updated=updated.replace('Version 0.8.5','Version 0.8.6')
+        x.html.write_text(updated,encoding='utf-8')
+    results={r['noc']:r for r in report['results']}
+    for noc in set(results)|{e['noc'] for e in report['errors']}:
+        r=results.get(noc,{});prior=state['countries'].get(noc,{})
+        state['countries'][noc]={'attempts':prior.get('attempts',0)+1,'complete':bool(r.get('reference_rows',0)),
+            'raw_ids':r.get('raw_ids',0),'reference_rows':r.get('reference_rows',0),'candidates':len(r.get('candidates',[])),
+            'added':prior.get('added',0)+sum(p['noc']==noc for p in added),
+            'held':sum(p['noc']==noc for p in held)+len(r.get('ambiguous',[])),'last_run':report['created']}
+    state['last_batch']={'created':report['created'],'candidates':sum(len(r['candidates']) for r in report['results']),'added':len(added),'held':len(held),'errors':report['errors']}
+    write(x.state,state)
+    write(x.review,{'added':added,'held':held,'ambiguous':[a for r in report['results'] for a in r['ambiguous']]})
+    print('PROMOTION',json.dumps(state['last_batch'],ensure_ascii=False))
+    print('TOTAL REGISTRY',len(patches)+len(added))
+if __name__=='__main__':main()

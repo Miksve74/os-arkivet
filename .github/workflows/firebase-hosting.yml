@@ -12,9 +12,10 @@ on:
       - '.firebaserc'
       - '.github/workflows/firebase-hosting.yml'
   workflow_dispatch:
+  workflow_call:
 concurrency:
   group: os-arkivet-live
-  cancel-in-progress: true
+  cancel-in-progress: false
 permissions:
   contents: read
   actions: read
@@ -24,6 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
       - name: Bundle and verify local national flags
         run: |
@@ -60,7 +62,7 @@ jobs:
           # A cancelled or failed data release must never be skipped by a later UI push.
           previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/firebase-hosting.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].head_sha // ""' || true)
           echo "Previous successful deploy: $previous"
-          if python3 data-validation/deploy_path.py "$previous" "$GITHUB_SHA"; then
+          if python3 data-validation/deploy_path.py "$previous" "$(git rev-parse HEAD)"; then
             echo "full=false" >> "$GITHUB_OUTPUT"
           else
             echo "full=true" >> "$GITHUB_OUTPUT"
