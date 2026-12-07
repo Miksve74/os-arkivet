@@ -1,0 +1,32 @@
+name: OS Name Quality Mass Audit
+on:
+  push:
+    branches: [main]
+    paths: ['name-audit/**', '.github/workflows/name-mass-audit.yml']
+  workflow_dispatch:
+    inputs:
+      nocs:
+        description: Comma separated IOC country codes
+        required: false
+        default: NOR,SWE,DEN,FIN,ISL
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run matching tests
+        run: python3 name-audit/mass.py --selftest
+      - name: Download pinned athlete source
+        run: curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+      - name: Audit names using Wikidata
+        env:
+          NOCS: ${{ inputs.nocs || 'NOR,SWE,DEN,FIN,ISL' }}
+        run: python3 name-audit/mass.py --csv /tmp/os-athletes.csv --nocs "$NOCS" --out /tmp/name-audit-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: name-audit-report
+          path: /tmp/name-audit-report.json
