@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'public/**'
+      - 'name-quality/**'
+      - 'results-pipeline/import.cjs'
+      - 'results-pipeline/reviewed-aliases.json'
       - 'firebase.json'
       - 'data-validation/**'
       - '.firebaserc'
