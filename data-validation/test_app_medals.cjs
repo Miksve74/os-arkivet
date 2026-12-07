@@ -69,3 +69,15 @@ console.log('SPORT_STATISTICS PASS team deduplication, individual ties, zero edi
  for(const row of awardRows)assert.equal(display.eventName(row),'Individuell mångkamp, herrar');
  console.log('PARIS_1900_NAMES_AND_LABEL_OK');
 }
+
+const nameCode=html.slice(html.indexOf('const verifiedResultNames='),html.indexOf('function buildPersonIndex('));
+const nameApi=new Function(nameCode+'return {applyResultNameCorrections,verifiedResultNames};')();
+const norSeeds=nameApi.verifiedResultNames.filter(p=>['Ole Einar Bjrndalen','Marit Bjrgen'].includes(p.original));
+assert.equal(norSeeds.length,2);
+const norway=data.filter(r=>r.noc==='NOR'&&norSeeds.some(p=>r.name===p.original));
+const oldIds=new Set(norway.map(r=>r.id));
+const namesAudit=nameApi.applyResultNameCorrections(norway,norSeeds);
+assert.equal(namesAudit.corrected,2,JSON.stringify(namesAudit));
+assert.equal(namesAudit.unresolved.length,0);
+assert.deepEqual(new Set(norway.map(r=>r.id)),oldIds);
+console.log('NORWEGIAN NAME CORRECTIONS VERIFIED ON FULL SOURCE',namesAudit);

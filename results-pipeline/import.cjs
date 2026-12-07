@@ -1,7 +1,8 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
-const {orthographicMatch}=require("../name-quality/match.cjs");
+const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
+const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
@@ -148,6 +149,17 @@ if(require.main===module){
   const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
   const known=Object.values(registry).map(url=>JSON.parse(fs.readFileSync(path.join("public",url),"utf8")));
   const sharedAliases=JSON.parse(fs.readFileSync("results-pipeline/reviewed-aliases.json","utf8")).aliases;
+  const existingKeys=new Set(sharedAliases.map(a=>JSON.stringify([a.sport,a.noc,normForAlias(a.name)])));
+  const verified=resolveVerifiedNamePatches(raw,existingAliases(html)).patches;
+  for(const a of verified){
+   if(!raw.some(r=>r.id===a.id&&r.name===a.original&&r.noc===a.noc&&r.sport===a.sport&&r.year===a.year&&r.season===a.season))continue;
+   for(const name of [a.name,...(a.aliases||[])]){
+    if(normForAlias(name)===normForAlias(a.original))continue;
+    const k=JSON.stringify([a.sport,a.noc,normForAlias(name)]);
+    if(existingKeys.has(k))continue;
+    existingKeys.add(k);sharedAliases.push({id:a.id,name,rawName:a.original,noc:a.noc,sport:a.sport,evidence:a.source});
+   }
+  }
   const r=prepare(batch,raw,registry,old,known,sharedAliases);
   console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,upgradedEvents:r.upgradedEvents||0,matched:r.matched,dns:r.dns},null,2));
   if(r.issues.length)process.exitCode=2;

@@ -18,3 +18,16 @@ assert.ok(prepare(batch,[{...raw,noc:'SWE'}],{},null).issues.length>0);
 assert.ok(!orthographicMatch('Gunde Anders Svan','Gunde Svan'));
 assert.ok(!orthographicMatch('Jane Doe','Doe Jane'));
 console.log('Name release tests passed');
+
+
+const nameCode=html.slice(html.indexOf('const verifiedResultNames='),html.indexOf('function buildPersonIndex('));
+const nameApi=new Function(nameCode+'return {applyResultNameCorrections,verifiedResultNames};')();
+const norSeeds=nameApi.verifiedResultNames.filter(p=>['Ole Einar Bjrndalen','Marit Bjrgen'].includes(p.original));
+assert.equal(norSeeds.length,2);
+const seedRows=norSeeds.map((p,i)=>({...p,name:p.original,id:String(i+1)}));
+const oldRows=seedRows.map(r=>({...r,year:'2006'}));
+const sampleRows=[...seedRows,...oldRows];
+assert.equal(nameApi.applyResultNameCorrections(sampleRows,norSeeds).corrected,2);
+for(const r of sampleRows){const p=norSeeds.find(x=>x.original===r.originalName);assert.equal(r.name,p.name);assert.equal(r.originalName,p.original);}
+const collision=[{...seedRows[0],name:norSeeds[0].original},{...seedRows[0],id:'999',name:norSeeds[0].original}];
+assert.equal(nameApi.applyResultNameCorrections(collision,[norSeeds[0]]).corrected,0);

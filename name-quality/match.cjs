@@ -61,6 +61,20 @@ function createMatcher(rows,verified=[]){
   return {status:h.score===2?'unique_exact_candidate':'review_short_name',candidateId:h.id,candidates:hits};
  };
 }
+function resolveVerifiedNamePatches(rows,patches){
+ const byScope=new Map(),unresolved=[],resolved=[];
+ const key=r=>JSON.stringify([r.name,r.noc,r.year,r.season,r.sport]);
+ const pending=patches.filter(p=>!p.id),wanted=new Set(pending.flatMap(p=>[key({...p,name:p.original}),key(p)]));
+ if(wanted.size)for(const r of rows){const k=key(r);if(r.id&&wanted.has(k)){if(!byScope.has(k))byScope.set(k,new Set());byScope.get(k).add(String(r.id));}}
+ for(const p of patches){
+  if(p.id){resolved.push(p);continue;}
+  const ids=new Set([...(byScope.get(key({...p,name:p.original}))||[]),...(byScope.get(key(p))||[])]);
+  if(ids.size!==1){unresolved.push(p.original);continue;}
+  resolved.push({...p,id:[...ids][0]});
+ }
+ const counts=new Map();for(const p of resolved)counts.set(p.id,(counts.get(p.id)||0)+1);
+ return {patches:resolved.filter(p=>{if(counts.get(p.id)===1)return true;unresolved.push(p.original);return false;}),unresolved};
+}
 function existingAliases(html){
  const match=String(html).match(/const verifiedResultNames=(\[[\s\S]*?\]);\s*function applyResultNameCorrections/);
  if(!match)throw Error('Verified name corrections not found');
@@ -82,5 +96,5 @@ function selftest(){
  assert.equal(match({...a,name:'Gunde Svan',year:'1900'}).status,'not_found');
  console.log('Name matcher: 7 regression checks passed');
 }
-module.exports={forms,orthographicMatch,createMatcher,existingAliases};
+module.exports={forms,orthographicMatch,createMatcher,existingAliases,resolveVerifiedNamePatches};
 if(require.main===module)selftest();
