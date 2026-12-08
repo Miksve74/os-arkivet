@@ -15,9 +15,17 @@ def select(csvpath,state,n=5):
         counts=Counter(r['NOC'] for r in csv.DictReader(f) if re.fullmatch('[A-Z]{3}',r['NOC'] or ''))
     order=NORDIC+[k for k,_ in counts.most_common() if k not in NORDIC]
     stats=state.get('countries',{})
-    remaining=[k for k in order if not stats.get(k,{}).get('complete') and stats.get(k,{}).get('attempts',0)<3]
-    remaining.sort(key=lambda k:(stats.get(k,{}).get('attempts',0),order.index(k)))
-    return remaining[:n]
+    remaining=[k for k in order if not stats.get(k,{}).get('complete')]
+    fresh=[k for k in remaining if not stats.get(k,{}).get('attempts',0)]
+    retries=[k for k in remaining if stats.get(k,{}).get('attempts',0)]
+    # Rotate failed/partial countries fairly without starving new countries.
+    retries.sort(key=lambda k:(stats[k].get('last_run',''),stats[k].get('attempts',0),order.index(k)))
+    if not fresh:return retries[:n]
+    if not retries or n<2:return fresh[:n]
+    retry_slots=min(2,n-1)
+    first=fresh[:n-retry_slots]
+    second=retries[:n-len(first)]
+    return (first+second+fresh[len(first):])[:n]
 def raw_index(path):
     ids=defaultdict(list);names=defaultdict(set)
     with path.open(encoding='utf-8-sig',newline='') as f:
