@@ -1,5 +1,15 @@
 {
   "countries": {
+    "AUS": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "raw_ids": 4403,
+      "reference_rows": 7757
+    },
     "CAN": {
       "added": 98,
       "attempts": 1,
@@ -50,6 +60,26 @@
       "raw_ids": 0,
       "reference_rows": 0
     },
+    "GER": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "raw_ids": 0,
+      "reference_rows": 0
+    },
+    "HUN": {
+      "added": 1066,
+      "attempts": 1,
+      "candidates": 1163,
+      "complete": true,
+      "held": 102,
+      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "raw_ids": 3029,
+      "reference_rows": 5559
+    },
     "ISL": {
       "added": 141,
       "attempts": 1,
@@ -70,6 +100,16 @@
       "raw_ids": 5528,
       "reference_rows": 22051
     },
+    "JPN": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "raw_ids": 4895,
+      "reference_rows": 11582
+    },
     "NOR": {
       "added": 264,
       "attempts": 1,
@@ -79,6 +119,16 @@
       "last_run": "2026-12-07T17:40:29.667943+00:00",
       "raw_ids": 2498,
       "reference_rows": 40061
+    },
+    "SUI": {
+      "added": 292,
+      "attempts": 1,
+      "candidates": 300,
+      "complete": true,
+      "held": 8,
+      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "raw_ids": 3249,
+      "reference_rows": 4660
     },
     "SWE": {
       "added": 143,
@@ -102,24 +152,16 @@
     }
   },
   "last_batch": {
-    "added": 153,
-    "candidates": 158,
-    "created": "2026-12-08T05:52:39.070144+00:00",
+    "added": 1358,
+    "candidates": 1463,
+    "created": "2026-12-08T10:17:47.409964+00:00",
     "errors": [
       {
-        "error": "HTTP Error 504: Gateway Timeout",
-        "noc": "USA"
-      },
-      {
-        "error": "HTTP Error 502: Bad Gateway",
-        "noc": "FRA"
-      },
-      {
-        "error": "HTTP Error 502: Bad Gateway",
-        "noc": "GBR"
+        "error": "GER: time budget; resume 1910-1915",
+        "noc": "GER"
       }
     ],
-    "held": 5
+    "held": 103
   },
   "schema": 1
 }
