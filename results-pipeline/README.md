@@ -64,3 +64,7 @@ The request marker triggers preparation in the existing serialized import job. `
 
 ## Broad coverage first (2026-12-07)
 See PRODUCTION-PLAN.md. New official overall rank-only individual events use `detailLevel: classification`, `classificationBasis: official-overall`, `resultType: rank`. Require full participant identity coverage, source counts, rank and medal checks; no invented rank for a qualification result. Published results may be upgraded to score/time when all existing ranks, statuses, IDs and medals agree. Shared reviewed aliases are checked against exact current event, NOC, pinned ID and raw name. All existing validation remains. Team and phase upgrades are separate work.
+
+
+## Persistent queue (2026-12-08)
+`node results-pipeline/queue.cjs select` lists ready batches, newest edition first. `results-queue/state.json` is written by the importer and records structured review issues; a reviewed batch is not retried until its bytes or identity/import inputs change. Unexpected errors remain eligible. The existing workflow also runs a lightweight queue preflight on identity/UI changes; no CSV download or deployment when no eligible work exists. Manual dispatch may set retry_blocked to recheck unchanged review issues. Queue-only commits do not deploy. The original source, raw identity, medal and replay checks remain mandatory. Agents use this state as the shared handoff, not as permission to guess a match.

@@ -5,8 +5,15 @@ on:
     paths:
       - 'results-inbox/*.json'
       - 'results-pipeline/**'
+      - 'name-quality/**'
+      - 'public/index.html'
       - '.github/workflows/result-batch-import.yml'
   workflow_dispatch:
+    inputs:
+      retry_blocked:
+        description: Recheck unchanged review-blocked batches
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: write
@@ -21,14 +28,32 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Select eligible batches without downloading raw data
+        id: queue
+        env:
+          FORCE_RETRY: ${{ inputs.retry_blocked }}
+        run: |
+          set -euo pipefail
+          node results-pipeline/queue.cjs --selftest
+          args=()
+          if [ "$FORCE_RETRY" = true ]; then args+=(--force); fi
+          node results-pipeline/queue.cjs select "${args[@]}" > /tmp/os-eligible
+          if grep -q '^results-inbox/' /tmp/os-eligible || [ -f results-pipeline/tokyo-men-2020-request.json ]; then
+            echo "work=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "work=false" >> "$GITHUB_OUTPUT"
+            echo "No new or changed batches; review queue retained" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Test importer
+        if: steps.queue.outputs.work == 'true'
         run: node results-pipeline/import.cjs --selftest
       - name: Replay historical results against pinned raw dataset (read only)
+        if: steps.queue.outputs.work == 'true'
         run: |
           curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           node results-pipeline/replay.cjs /tmp/os-athletes.csv
       - name: Prepare reviewed Tokyo men's apparatus batches from saved artifact
-        if: hashFiles('results-pipeline/tokyo-men-2020-request.json') != ''
+        if: steps.queue.outputs.work == 'true' && hashFiles('results-pipeline/tokyo-men-2020-request.json') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -40,17 +65,17 @@ jobs:
           git mv results-pipeline/tokyo-men-2020-request.json results-drafts/tokyo-men-2020-request-processed.json
       - name: Import complete batches
         id: import
+        if: steps.queue.outputs.work == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          FORCE_RETRY: ${{ inputs.retry_blocked }}
         shell: bash
         run: |
           set -euo pipefail
-          shopt -s nullglob
-          files=(results-inbox/*.json)
-          if [ "${#files[@]}" -eq 0 ]; then
-            echo "No incoming batches"
-            exit 0
-          fi
+          args=()
+          if [ "$FORCE_RETRY" = true ]; then args+=(--force); fi
+          node results-pipeline/queue.cjs select "${args[@]}" > /tmp/os-eligible
+          mapfile -t files < <(grep '^results-inbox/' /tmp/os-eligible || true)
           base=$(git rev-parse HEAD)
           mkdir -p results-processed /tmp/os-batch-reports
           for batch in "${files[@]}"; do
@@ -60,10 +85,15 @@ jobs:
               test ! -e "results-processed/$name"
               git mv "$batch" "results-processed/$name"
             else
-              echo "::warning::Batch $name requires review; inbox retained."
+              rc=$?
+              node results-pipeline/queue.cjs record "$batch" "/tmp/os-batch-reports/$name.log" "$rc"
+              echo "::warning::Batch $name requires review or retry; inbox retained."
             fi
             cat "/tmp/os-batch-reports/$name.log"
           done
+          node results-pipeline/queue.cjs finish | tee /tmp/os-batch-reports/queue-summary.json
+          if [ -f results-queue/state.json ]; then git add results-queue/state.json; fi
+          cat /tmp/os-batch-reports/queue-summary.json >> "$GITHUB_STEP_SUMMARY"
           node data-validation/validate_result_supplements.cjs
           python3 -c 'from pathlib import Path; import re; Path("/tmp/os-app.js").write_text(re.search(r"<script>(.*?)</script>",Path("public/index.html").read_text(),re.S).group(1))'
           node --check /tmp/os-app.js
@@ -73,6 +103,7 @@ jobs:
           git diff --cached --quiet -- public/index.html public/results || changed_public=1
           git fetch origin main
           test "$(git rev-parse origin/main)" = "$base"
+          if [ "$changed_public" = 1 ]; then
           # Query the runs collection directly rather than resolving workflow by filename.
           # Fail closed after retries; the committed inbox remains intact.
           active=""
@@ -89,6 +120,7 @@ jobs:
             active=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?branch=main&per_page=50" --jq '[.workflow_runs[] | select(.name == "Deploy OS-arkivet" and .status != "completed")] | length')
           done
           test "$active" = 0
+          fi
           git fetch origin main
           test "$(git rev-parse origin/main)" = "$base"
           git config user.name "OS Result Import"
@@ -97,7 +129,7 @@ jobs:
           git push origin HEAD:main
           if [ "$changed_public" = 1 ]; then echo "published_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; fi
       - name: Preserve import reports
-        if: always()
+        if: always() && steps.queue.outputs.work == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: result-batch-reports
