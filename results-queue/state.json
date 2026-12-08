@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "blocked": {
+    "2018-winter-skating-1000-women.json": {
+      "status": "review",
+      "fingerprint": "af12ccea6778f5085f7547eb1ff31705a94f1c0857e0c4422f2178bd60f89372",
+      "issues": [
+        {
+          "event": "Speed Skating 1,000 metres, Women",
+          "name": "Ida Njåtun",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Speed Skating 1,000 metres, Women",
+          "name": "Hege Bøkko",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Speed Skating 1,000 metres, Women",
+          "name": "Angelina Golikova",
+          "noc": "OAR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        }
+      ]
+    },
+    "2018-winter-skating-3000-women.json": {
+      "status": "review",
+      "fingerprint": "4ff7c819e2e912418849e5f36fa52d6799dd51b10d2f8477865eefc091f53fc8",
+      "issues": [
+        {
+          "event": "Speed Skating 3,000 metres, Women",
+          "name": "Natalya Voronina",
+          "noc": "OAR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Speed Skating 3,000 metres, Women",
+          "name": "Ida Njåtun",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Speed Skating 3,000 metres, Women",
+          "name": "Luiza Złotkowska",
+          "reason": "shared alias conflict"
+        }
+      ]
+    },
+    "2018-winter-skating-5000-women.json": {
+      "status": "review",
+      "fingerprint": "f850d0e4ad042299fc55240ad2088ee1808ac5cc27e1ff0a6021d9bd1066e32d",
+      "issues": [
+        {
+          "event": "Speed Skating 5,000 metres, Women",
+          "name": "Natalya Voronina",
+          "noc": "OAR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Speed Skating 5,000 metres, Women",
+          "name": "Nataliya Voronina",
+          "reason": "raw medalist missing"
+        }
+      ]
+    }
+  }
+}
