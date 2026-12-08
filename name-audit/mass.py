@@ -37,24 +37,74 @@ def read_raw(path,noc):
             p['medalist'] |= r['Medal'] in ('Gold','Silver','Bronze')
     return people
 
-def reference(noc):
+# Cache only successful complete query responses. Never promote a partial country.
+CACHE=Path('/tmp/os-name-reference-v2')
+class IncompleteReference(RuntimeError):pass
+
+def reference_query(noc,lo,hi,timeout=22):
     if not re.fullmatch('[A-Z]{3}',noc):raise ValueError(noc)
-    nordic={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"')}
-    entity,langs=nordic.get(noc,(None,'"en"'))
+    countries={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"'),'CAN':('Q16','"en","fr"'),'USA':('Q30','"en"'),'GBR':('Q145','"en"'),'FRA':('Q142','"en","fr"'),'ITA':('Q38','"en","it"'),'CZE':('Q213','"en","cs"'),'TCH':('Q33946','"en","cs","sk"')}
+    entity,langs=countries.get(noc,(None,'"en"'))
     country=f'VALUES ?country {{ wd:{entity} }}' if entity else f'?country wdt:P984 "{noc}" .'
-    country_qid={'NOR':'Q20','SWE':'Q34','DEN':'Q35','FIN':'Q33','ISL':'Q189'}.get(noc)
-    country_clause=f"VALUES ?country {{ wd:{country_qid} }}" if country_qid else f'?country wdt:P984 "{noc}" .'
-    query=f"""SELECT DISTINCT ?person ?name ?native ?birth ?sportLabel ?olympedia WHERE {{
+    query=f"""PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+    SELECT DISTINCT ?person ?name ?native ?birth ?sportLabel ?olympedia WHERE {{
       {country}
       ?person wdt:P27 ?country; wdt:P8286 ?olympedia; wdt:P569 ?birth; wdt:P641 ?sport.
+      FILTER(?birth >= "{lo:04d}-01-01T00:00:00Z"^^xsd:dateTime && ?birth < "{hi:04d}-01-01T00:00:00Z"^^xsd:dateTime)
       ?person rdfs:label ?name. FILTER(LANG(?name) IN ({langs}))
       ?sport rdfs:label ?sportLabel. FILTER(LANG(?sportLabel)="en")
-      OPTIONAL {{ {{ ?person wdt:P1559 ?native. }} UNION {{ ?person skos:altLabel ?native. FILTER(LANG(?native)="en") }} UNION {{ ?person rdfs:label ?native. FILTER(LANG(?native) IN ("sv","nb","nn","da","fi","is")) }} }}
+      OPTIONAL {{ {{ ?person wdt:P1559 ?native. }} UNION {{ ?person skos:altLabel ?native. FILTER(LANG(?native)="en") }} UNION {{ ?person rdfs:label ?native. FILTER(LANG(?native) IN ({langs})) }} }}
     }}"""
     url='https://query.wikidata.org/sparql?'+urllib.parse.urlencode({'query':query,'format':'json'})
-    req=urllib.request.Request(url,headers={'Accept':'application/sparql-results+json','User-Agent':'OS-arkivet name-quality audit/1.0 (https://github.com/Miksve74/os-arkivet)'})
-    with urllib.request.urlopen(req,timeout=85) as r:
-        return [{k:v['value'] for k,v in x.items()} for x in json.load(r)['results']['bindings']]
+    req=urllib.request.Request(url,headers={'Accept':'application/sparql-results+json','User-Agent':'OS-arkivet name-quality audit/2.0 (https://github.com/Miksve74/os-arkivet)'})
+    with urllib.request.urlopen(req,timeout=timeout) as r:
+        payload=json.load(r)
+        return [{k:v['value'] for k,v in x.items()} for x in payload['results']['bindings']]
+
+def reference(noc,people,cache=CACHE,fetch=reference_query,budget=100):
+    import time
+    from urllib.error import URLError, HTTPError
+    if not re.fullmatch('[A-Z]{3}',noc):raise ValueError(noc)
+    # Include every birth year that could satisfy the existing +/-1-year gate.
+    # No birth evidence => no match possible under the existing strict matcher.
+    years={y+d for p in people.values() for y in p['births'] for d in (-1,0,1)}
+    if not years:return []
+    cache.mkdir(parents=True,exist_ok=True)
+    deadline=time.monotonic()+budget
+    def store(path,obj):
+        tmp=path.with_suffix('.tmp')
+        tmp.write_text(json.dumps(obj,ensure_ascii=False),encoding='utf-8')
+        tmp.replace(path)
+    def shard(lo,hi):
+        path=cache/f'{noc}-{lo}-{hi}.json'
+        if path.exists():
+            obj=json.loads(path.read_text(encoding='utf-8'))
+            if obj.get('split'):
+                mid=(lo+hi)//2
+                return shard(lo,mid)+shard(mid,hi)
+            return obj['rows']
+        remaining=deadline-time.monotonic()
+        if remaining<3:raise IncompleteReference(f'{noc}: time budget; resume {lo}-{hi}')
+        try:
+            rows=fetch(noc,lo,hi,timeout=min(22,max(1,int(remaining))))
+        except (URLError,TimeoutError,ConnectionError) as e:
+            if isinstance(e,HTTPError) and e.code not in (408,429,500,502,503,504):raise
+            # Respect rate limiting; leave the shard pending for a later run.
+            if isinstance(e,HTTPError) and e.code==429:
+                raise IncompleteReference(f'{noc}: rate limited; resume {lo}-{hi}') from e
+            if hi-lo>2:
+                store(path,{'split':True})
+                mid=(lo+hi)//2
+                return shard(lo,mid)+shard(mid,hi)
+            raise IncompleteReference(f'{noc}: retry shard {lo}-{hi}: {e}') from e
+        if not isinstance(rows,list):raise ValueError('invalid reference response')
+        store(path,{'rows':rows})
+        return rows
+    refs=[]
+    # Stable 10-year shards, including all relevant raw birth years.
+    for lo in sorted({(y//10)*10 for y in years}):
+        refs.extend(shard(lo,lo+10))
+    return refs
 
 def match(people,refs,noc):
     index=defaultdict(list)
@@ -121,6 +171,34 @@ def selftest():
         people=read_raw(path,'NOR')
         assert people['1']['births']=={1980}
         assert len(match(people,[r],'NOR')['candidates'])==1
+
+    # A timeout splits the query, and successful shards are reused on retry.
+    from urllib.error import HTTPError
+    with tempfile.TemporaryDirectory() as d:
+        cache=Path(d);calls=[]
+        def fake(noc,lo,hi,timeout):
+            calls.append((lo,hi))
+            if hi-lo>5:raise HTTPError('https://query.wikidata.org/sparql',504,'timeout',{},None)
+            return [r] if lo<=1980<hi else []
+        people={'1':{**p,'births':{1980}}}
+        assert reference('NOR',people,cache,fake)==[r]
+        assert any(hi-lo==10 for lo,hi in calls)
+        calls.clear()
+        assert reference('NOR',people,cache,fake)==[r] and not calls
+    with tempfile.TemporaryDirectory() as d:
+        cache=Path(d);calls=[]
+        def partial(noc,lo,hi,timeout):
+            calls.append((lo,hi))
+            if lo>=1980:raise HTTPError('https://query.wikidata.org/sparql',429,'rate limited',{},None)
+            return []
+        try:reference('NOR',people,cache,partial)
+        except IncompleteReference:pass
+        else:raise AssertionError('partial country must not be returned')
+        calls.clear()
+        assert reference('NOR',people,cache,lambda *a,**k: [r])==[r]
+        assert (cache/'NOR-1970-1980.json').exists()
+    print('Reference shard/cache/partial-response tests passed')
+
     print('Mass name audit: 14 tests passed (including raw decimal CSV age)')
 def main():
     a=argparse.ArgumentParser()
@@ -133,7 +211,7 @@ def main():
     for noc in args.nocs.split(','):
         try:
             p=read_raw(args.csv,noc)
-            x=match(p,reference(noc),noc);results.append(x)
+            x=match(p,reference(noc,p),noc);results.append(x)
             print(json.dumps({k:v if k not in ('candidates','ambiguous') else len(v) for k,v in x.items()},ensure_ascii=False),flush=True)
             for c in x['candidates'][:15]:print('CANDIDATE '+json.dumps(c,ensure_ascii=False),flush=True)
         except Exception as e:
