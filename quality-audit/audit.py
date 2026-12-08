@@ -29,6 +29,7 @@ class Index:
         self.pairs=C.defaultdict(set);self.forms=C.defaultdict(set)
         self.nation_forms=C.defaultdict(set);self.nation_pairs=C.defaultdict(set)
         self.nation_exact=C.defaultdict(set);self.editions_by_id=C.defaultdict(set)
+        self.token_index=C.defaultdict(set)
         for r in rows:
             i=r['id'];noc=r['noc'];sp=sk(r['sport'])
             if not i or not noc:continue
@@ -43,6 +44,8 @@ class Index:
                 self.career[noc,sp,form].add(i)
                 self.nation_forms[noc,i].add(form)
                 self.nation_exact[noc,form].add(i)
+                for token in form:
+                    if len(token)>=4:self.token_index[y,se,noc,token].add(i)
                 for pair in set(itertools.combinations(form,2)):
                     if all(len(x)>1 for x in pair):
                         self.pairs[y,se,noc,sp,pair].add(i)
@@ -72,7 +75,15 @@ class Index:
                 for pair in itertools.combinations(s,2):
                     for i in self.nation_pairs.get((noc,pair),set()):
                         if any(abs(len(s)-len(t))<=3 and (C.Counter(s)<=C.Counter(t) or C.Counter(t)<=C.Counter(s)) for t in self.nation_forms[noc,i]):loose.add(i)
-        if not loose:return set(),'no_identity_match'
+        if not loose:
+            # One shared long token in the same edition and delegation is
+            # only a lead for manual review, never a resolved identity.
+            leads=set()
+            for form in sig:
+                for token in form:
+                    if len(token)>=4:leads.update(self.token_index.get(scope[:3]+(token,),set()))
+            if leads:return leads,'partial_name_review'
+            return set(),'no_identity_match'
         same={i for i in loose if scope[:3] in self.editions_by_id[i]}
         return (same,'same_edition_sport_unmapped') if same else (loose,'other_edition_name_candidate')
 
@@ -93,7 +104,8 @@ def audit(index,refs,source,url):
             counts['awards_examined']+=1
             hits,method=index.lookup(r)
             issue=None
-            if len(hits)>1:issue='ambiguous_identity'
+            if method=='partial_name_review':issue='partial_name_review'
+            elif len(hits)>1:issue='ambiguous_identity'
             elif method=='no_identity_match':issue='possible_missing_athlete'
             elif method in ('other_edition_name_candidate','same_edition_sport_unmapped'):issue='possible_missing_edition_or_sport'
             else:
@@ -144,7 +156,9 @@ def selftest():
     # character loss, but never approve a new identity from these forms.
     assert signatures('Johannes Høsflot Klæbo') & signatures('KLAEBO Johannes Hoesflot') or signatures('Johannes Høsflot Klæbo') & signatures('Johannes Hsflot Klbo')
     assert signatures('Věra Čáslavská') & signatures('Vera Caslavska')
-    print('Reference-first audit: 11 regression tests passed')
+    s,q=audit(Index([r]),[{**ref,'name':'Bjørn Unknown'}],'test','url')
+    assert q[0]['findings'][0]['reason']=='partial_name_review' and not s.get('matched_awards')
+    print('Reference-first audit: 12 regression tests passed')
 
 def main():
     a=argparse.ArgumentParser();a.add_argument('--snapshot',type=pathlib.Path);a.add_argument('--nations',type=pathlib.Path);a.add_argument('--out',type=pathlib.Path);a.add_argument('--selftest',action='store_true');x=a.parse_args();selftest()
@@ -188,6 +202,10 @@ def main():
     for path,obj in [('summary.json',summary),('review-queue.json',queue)]:
         (x.out/path).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     for q in queue[:30]:print('PRIORITY',json.dumps({k:v for k,v in q.items() if k!='findings'},ensure_ascii=False),flush=True)
+    for target in ('latynina','shakhlin','caslavska','scherbo','comaneci','nykanen'):
+        for q in [q for q in queue if target in ''.join(tokens(q['name']))][:2]:
+            ids={i for f in q['findings'] for i in f['candidate_ids']}
+            print('DIAGNOSTIC',json.dumps({'name':q['name'],'source':q['source'],'status':q['status'],'candidates':[{'id':i,'names':sorted({r['name'] for r in index.by_id[i]}),'sports':sorted({r['sport'] for r in index.by_id[i]})} for i in sorted(ids)[:20]]},ensure_ascii=False),flush=True)
     print('AUDIT_SUMMARY',json.dumps(summary,ensure_ascii=False),flush=True)
     if any(v['status']!='compared' for v in summaries.values()):raise SystemExit(2)
 if __name__=='__main__':main()
