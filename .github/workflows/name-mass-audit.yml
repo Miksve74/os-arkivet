@@ -43,12 +43,26 @@ jobs:
           if [ -z "$NOCS" ]; then NOCS=$(python3 name-audit/promote.py --csv /tmp/os-athletes.csv --select); fi
           echo "Country batch: $NOCS"
           echo "nocs=$NOCS" >> "$GITHUB_OUTPUT"
+      - name: Restore successful reference shards
+        if: steps.countries.outputs.nocs != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/os-name-reference-v2
+          key: os-name-ref-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            os-name-ref-v2-
       - name: Audit names using Wikidata
         if: steps.countries.outputs.nocs != ''
         env:
           NOCS: ${{ steps.countries.outputs.nocs }}
         run: |
           python3 name-audit/mass.py --csv /tmp/os-athletes.csv --nocs "$NOCS" --out /tmp/name-audit-report.json || test -s /tmp/name-audit-report.json
+      - name: Save reference shards for next run
+        if: always() && steps.countries.outputs.nocs != ''
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/os-name-reference-v2
+          key: os-name-ref-v2-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Validate and commit conservative name restorations
         id: publish
         run: |
