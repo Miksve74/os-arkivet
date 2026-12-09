@@ -48,6 +48,7 @@ jobs:
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
+          node data-validation/test_odd_archive.cjs
       - name: Test athlete spelling variants and import safety
         run: |
           node name-quality/match.cjs
