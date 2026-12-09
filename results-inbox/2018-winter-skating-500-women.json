@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "year": "2018",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Wikipedia contributors, PyeongChang 2018 women 500 m, individual result facts (adapted; verified against ISU)",
+  "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1276432645",
+  "rights": "Selected factual result fields only; attribution to Wikipedia contributors. CC BY-SA 4.0 applies to any reused Wikipedia source expression (https://creativecommons.org/licenses/by-sa/4.0/). ISU used for cross-check, not as a bulk redistribution source.",
+  "sourceVerified": true,
+  "note": "Independent event table. ISU match by pair, lane, status, rank, time, medal and compatible federation; keep Olympic delegation. No picture, splits or profile data. All ranks, statuses, times and medals checked against the official ISU classification: https://api.isuresults.eu/events/2018_KOR_0001/competitions/9/results/. Uses the independently reviewed Olympic delegation.",
+  "events": [
+    {
+      "event": "Speed Skating 500 metres, Women",
+      "title": "500 meter, damer",
+      "sourcePage": "Final classification",
+      "date": "2018-02-18",
+      "expectedRows": 31,
+      "complete": true,
+      "resultType": "time",
+      "rows": [
+        {
+          "name": "Nao Kodaira",
+          "noc": "JPN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "36.94"
+        },
+        {
+          "name": "Lee Sang-hwa",
+          "noc": "KOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "37.33"
+        },
+        {
+          "name": "Karolína Erbanová",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "37.34"
+        },
+        {
+          "name": "Vanessa Herzog",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "37.51"
+        },
+        {
+          "name": "Brittany Bowe",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "37.530"
+        },
+        {
+          "name": "Jorien ter Mors",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "37.539"
+        },
+        {
+          "name": "Angelina Golikova",
+          "noc": "OAR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "37.62",
+          "reviewedAlias": {
+            "rawName": "Angelina Golikova",
+            "id": "137016",
+            "rawNoc": "ROC",
+            "evidence": "2018 Olympic 500 m final classification and exact raw athlete row; https://api.isuresults.eu/events/2018_KOR_0001/competitions/9/results/ ; Olympic delegation OAR per IOC https://www.olympics.com/ioc/news/ioc-suspends-russian-noc-and-creates-a-path-for-clean-individual-athletes-to-compete-in-pyeongchang-2018-under-the-olympic-flag"
+          }
+        },
+        {
+          "name": "Arisa Go",
+          "noc": "JPN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "37.67"
+        },
+        {
+          "name": "Yu Jing",
+          "noc": "CHN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "37.81"
+        },
+        {
+          "name": "Marsha Hudey",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "37.88"
+        },
+        {
+          "name": "Heather Bergsma",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "38.13"
+        },
+        {
+          "name": "Kim Hyun-yung",
+          "noc": "KOR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "38.251"
+        },
+        {
+          "name": "Erina Kamiya",
+          "noc": "JPN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "38.255"
+        },
+        {
+          "name": "Heather McLean",
+          "noc": "CAN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "38.29"
+        },
+        {
+          "name": "Zhang Hong",
+          "noc": "CHN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "38.39"
+        },
+        {
+          "name": "Judith Dannhauer",
+          "noc": "GER",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "38.534"
+        },
+        {
+          "name": "Kim Min-sun",
+          "noc": "KOR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "38.534",
+          "reviewedAlias": {
+            "rawName": "Kim Min-Seon",
+            "id": "137022",
+            "evidence": "ISU profile https://www.isu-skating.com/en/speed-skating/skaters/min-sun-kim/ confirms 16th in this exact Olympic 500 m; official result per pair/lane and same KOR athlete in pinned CSV."
+          }
+        },
+        {
+          "name": "Hege Bøkko",
+          "noc": "NOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "38.538"
+        },
+        {
+          "name": "Anice Das",
+          "noc": "NED",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "38.75"
+        },
+        {
+          "name": "Tian Ruining",
+          "noc": "CHN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "38.86"
+        },
+        {
+          "name": "Yekaterina Aydova",
+          "noc": "KAZ",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "38.96"
+        },
+        {
+          "name": "Huang Yu-ting",
+          "noc": "TPE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "38.98"
+        },
+        {
+          "name": "Lotte van Beek",
+          "noc": "NED",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "39.18"
+        },
+        {
+          "name": "Erin Jackson",
+          "noc": "USA",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "39.20"
+        },
+        {
+          "name": "Kaja Ziomek",
+          "noc": "POL",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "39.26"
+        },
+        {
+          "name": "Yvonne Daldossi",
+          "noc": "ITA",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "39.28"
+        },
+        {
+          "name": "Ida Njåtun",
+          "noc": "NOR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "39.33"
+        },
+        {
+          "name": "Elina Risku",
+          "noc": "FIN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "39.36"
+        },
+        {
+          "name": "Francesca Bettrone",
+          "noc": "ITA",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "39.52"
+        },
+        {
+          "name": "Kseniya Sadouskaya",
+          "noc": "BLR",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "39.64"
+        },
+        {
+          "name": "Alexandra Ianculescu",
+          "noc": "ROU",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "40.70"
+        }
+      ]
+    }
+  ]
+}

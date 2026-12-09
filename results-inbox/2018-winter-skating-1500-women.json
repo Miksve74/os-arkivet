@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "year": "2018",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Wikipedia contributors, PyeongChang 2018 women 1500 m, individual result facts (adapted; verified against ISU)",
+  "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1368993795",
+  "rights": "Selected factual result fields only; attribution to Wikipedia contributors. CC BY-SA 4.0 applies to any reused Wikipedia source expression (https://creativecommons.org/licenses/by-sa/4.0/). ISU used for cross-check, not as a bulk redistribution source.",
+  "sourceVerified": true,
+  "note": "Independent event table. ISU match by pair, lane, status, rank, time, medal and compatible federation; keep Olympic delegation. No picture, splits or profile data. Source discrepancy at rank 13: ISU official final classification gives 1:58.510, corroborated by the independent entry https://www.olympedia.org/results/9001055 . The Wikipedia result is 1:58.53; use the official final time. No other row changed. All ranks, statuses, times and medals checked against the official ISU classification: https://api.isuresults.eu/events/2018_KOR_0001/competitions/3/results/. Uses the independently reviewed Olympic delegation.",
+  "events": [
+    {
+      "event": "Speed Skating 1,500 metres, Women",
+      "title": "1500 meter, damer",
+      "sourcePage": "Final classification",
+      "date": "2018-02-12",
+      "expectedRows": 27,
+      "complete": true,
+      "resultType": "time",
+      "rows": [
+        {
+          "name": "Ireen Wüst",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:54.35"
+        },
+        {
+          "name": "Miho Takagi",
+          "noc": "JPN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:54.55"
+        },
+        {
+          "name": "Marrit Leenstra",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:55.26"
+        },
+        {
+          "name": "Lotte van Beek",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:55.27"
+        },
+        {
+          "name": "Brittany Bowe",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:55.54"
+        },
+        {
+          "name": "Nao Kodaira",
+          "noc": "JPN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:56.11"
+        },
+        {
+          "name": "Ida Njåtun",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:56.46"
+        },
+        {
+          "name": "Heather Bergsma",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:56.74"
+        },
+        {
+          "name": "Natalia Czerwonka",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:57.85"
+        },
+        {
+          "name": "Francesca Lollobrigida",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:57.94"
+        },
+        {
+          "name": "Nikola Zdráhalová",
+          "noc": "CZE",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.03"
+        },
+        {
+          "name": "Gabriele Hirschbichler",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.24"
+        },
+        {
+          "name": "Katarzyna Bachleda-Curuś",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.51"
+        },
+        {
+          "name": "Noh Seon-yeong",
+          "noc": "KOR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.75",
+          "reviewedAlias": {
+            "rawName": "No Seon-Yeong",
+            "id": "86658",
+            "evidence": "Same KOR athlete, pair, lane, finish and rank in ISU official 1500m classification https://api.isuresults.eu/events/2018_KOR_0001/competitions/3/results/ ; unique exact historical raw event and federation."
+          }
+        },
+        {
+          "name": "Brianne Tutt",
+          "noc": "CAN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.77"
+        },
+        {
+          "name": "Ayaka Kikuchi",
+          "noc": "JPN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.92"
+        },
+        {
+          "name": "Luiza Złotkowska",
+          "noc": "POL",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:58.99"
+        },
+        {
+          "name": "Yekaterina Aydova",
+          "noc": "KAZ",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:59.05"
+        },
+        {
+          "name": "Kali Christ",
+          "noc": "CAN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:59.42"
+        },
+        {
+          "name": "Hao Jiachen",
+          "noc": "CHN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:59.58"
+        },
+        {
+          "name": "Josie Morrison",
+          "noc": "CAN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:59.77"
+        },
+        {
+          "name": "Mia Manganello",
+          "noc": "USA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:59.93"
+        },
+        {
+          "name": "Tian Ruining",
+          "noc": "CHN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "2:00.29"
+        },
+        {
+          "name": "Roxanne Dufter",
+          "noc": "GER",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "2:00.33"
+        },
+        {
+          "name": "Francesca Bettrone",
+          "noc": "ITA",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "2:00.43"
+        },
+        {
+          "name": "Huang Yu-ting",
+          "noc": "TPE",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "2:18.84"
+        },
+        {
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
