@@ -92,11 +92,11 @@
     },
     "GER": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 0,
       "complete": false,
       "held": 0,
-      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "last_run": "2026-12-09T02:55:38.515984+00:00",
       "raw_ids": 0,
       "reference_rows": 0
     },
@@ -140,13 +140,23 @@
       "raw_ids": 4895,
       "reference_rows": 11582
     },
-    "NED": {
+    "KOR": {
       "added": 0,
       "attempts": 1,
       "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_run": "2026-12-09T02:55:38.515984+00:00",
+      "raw_ids": 2753,
+      "reference_rows": 5331
+    },
+    "NED": {
+      "added": 0,
+      "attempts": 2,
+      "candidates": 0,
       "complete": false,
       "held": 0,
-      "last_run": "2026-12-08T10:23:34.905227+00:00",
+      "last_run": "2026-12-09T02:55:38.515984+00:00",
       "raw_ids": 3263,
       "reference_rows": 0
     },
@@ -169,6 +179,26 @@
       "last_run": "2026-12-08T10:23:34.905227+00:00",
       "raw_ids": 3280,
       "reference_rows": 4887
+    },
+    "ROU": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_run": "2026-12-09T02:55:38.515984+00:00",
+      "raw_ids": 0,
+      "reference_rows": 0
+    },
+    "RUS": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_run": "2026-12-09T02:55:38.515984+00:00",
+      "raw_ids": 2429,
+      "reference_rows": 10512
     },
     "SUI": {
       "added": 292,
@@ -212,11 +242,20 @@
     }
   },
   "last_batch": {
-    "added": 1093,
-    "candidates": 1115,
-    "created": "2026-12-08T17:24:37.520422+00:00",
-    "errors": [],
-    "held": 16
+    "added": 0,
+    "candidates": 0,
+    "created": "2026-12-09T02:55:38.515984+00:00",
+    "errors": [
+      {
+        "error": "ROU: time budget; resume 2015-2017",
+        "noc": "ROU"
+      },
+      {
+        "error": "GER: retry shard 1857-1858: HTTP Error 502: Bad Gateway",
+        "noc": "GER"
+      }
+    ],
+    "held": 0
   },
   "schema": 1
 }
