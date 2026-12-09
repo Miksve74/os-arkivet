@@ -3,7 +3,7 @@
   "year": "2018",
   "season": "Winter",
   "sport": "Speed Skating",
-  "source": "Wikipedia event article, PyeongChang 2018 men 10000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1308953662); Wikipedia event article, PyeongChang 2018 men 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1265489065)",
+  "source": "Wikipedia event article, PyeongChang 2018 men 10000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1308953662); Wikipedia event article, PyeongChang 2018 men 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1265489065); Wikipedia event article, PyeongChang 2018 women 1000 m; results section, referring to official event results (https://en.wikipedia.org/wiki/Speed_skating_at_the_2018_Winter_Olympics_%E2%80%93_Women%27s_1000_metres); Wikipedia event article, PyeongChang 2018 women 3000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1368963643); Wikipedia event article, PyeongChang 2018 women 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1167209245)",
   "note": "Single established source per event under updated production rule. Official PDF not independently retrieved. Exact source field count and all numeric placements transcribed.",
   "events": [
     {
@@ -331,6 +331,639 @@
         }
       ],
       "date": "2018-02-11"
+    },
+    {
+      "event": "Speed Skating 1,000 metres, Women",
+      "title": "1000 meter, damer",
+      "sourcePage": "Results",
+      "source": "Wikipedia event article, PyeongChang 2018 women 1000 m; results section, referring to official event results (https://en.wikipedia.org/wiki/Speed_skating_at_the_2018_Winter_Olympics_%E2%80%93_Women%27s_1000_metres)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "119226",
+          "name": "Jorien ter Mors",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:13.56"
+        },
+        {
+          "id": "61845",
+          "name": "Nao Kodaira",
+          "noc": "JPN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:13.82"
+        },
+        {
+          "id": "117902",
+          "name": "Miho Takagi",
+          "noc": "JPN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13.98"
+        },
+        {
+          "id": "137015",
+          "name": "Brittany Bowe",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.36"
+        },
+        {
+          "id": "137014",
+          "name": "Vanessa Herzog",
+          "noc": "AUT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.47"
+        },
+        {
+          "id": "68244",
+          "name": "Marrit Leenstra",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.85"
+        },
+        {
+          "id": "137013",
+          "name": "Karolína Erbanová",
+          "noc": "CZE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.95"
+        },
+        {
+          "id": "137019",
+          "name": "Heather Bergsma",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.15"
+        },
+        {
+          "id": "137037",
+          "name": "Ireen Wüst",
+          "noc": "NED",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.32"
+        },
+        {
+          "id": "137032",
+          "name": "Ida Njåtun",
+          "noc": "NOR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.43"
+        },
+        {
+          "id": "134463",
+          "name": "Zhang Hong",
+          "noc": "CHN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.67"
+        },
+        {
+          "id": "137038",
+          "name": "Natalia Czerwonka",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.77"
+        },
+        {
+          "id": "137017",
+          "name": "Arisa Go",
+          "noc": "JPN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.84"
+        },
+        {
+          "id": "137024",
+          "name": "Hege Bøkko",
+          "noc": "NOR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.98"
+        },
+        {
+          "id": "137039",
+          "name": "Gabriele Hirschbichler",
+          "noc": "GER",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.03"
+        },
+        {
+          "id": "91605",
+          "name": "Park Seung-hi",
+          "noc": "KOR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.11"
+        },
+        {
+          "id": "133335",
+          "name": "Yu Jing",
+          "noc": "CHN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.361"
+        },
+        {
+          "id": "59985",
+          "name": "Kim Hyun-yung",
+          "noc": "KOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.366"
+        },
+        {
+          "id": "137040",
+          "name": "Nikola Zdráhalová",
+          "noc": "CZE",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.43"
+        },
+        {
+          "id": "137028",
+          "name": "Huang Yu-ting",
+          "noc": "TPE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.44"
+        },
+        {
+          "id": "137026",
+          "name": "Tian Ruining",
+          "noc": "CHN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.69"
+        },
+        {
+          "id": "137016",
+          "name": "Angelina Golikova",
+          "noc": "OAR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.85"
+        },
+        {
+          "id": "137041",
+          "name": "Kaylin Irvine",
+          "noc": "CAN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.90"
+        },
+        {
+          "id": "137027",
+          "name": "Yekaterina Aydova",
+          "noc": "KAZ",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17.09"
+        },
+        {
+          "id": "137021",
+          "name": "Heather McLean",
+          "noc": "CAN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17.25"
+        },
+        {
+          "id": "137023",
+          "name": "Judith Dannhauer",
+          "noc": "GER",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17.41"
+        },
+        {
+          "id": "137034",
+          "name": "Francesca Bettrone",
+          "noc": "ITA",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17.83"
+        },
+        {
+          "id": "137042",
+          "name": "Jerica Tandiman",
+          "noc": "USA",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "1:18.02"
+        },
+        {
+          "id": "137043",
+          "name": "Karolina Bosiek",
+          "noc": "POL",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "1:18.53"
+        },
+        {
+          "id": "24957",
+          "name": "Yvonne Daldossi",
+          "noc": "ITA",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:19.33"
+        },
+        {
+          "id": "137044",
+          "name": "Michelle Uhrig",
+          "noc": "GER",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:20.81"
+        }
+      ],
+      "date": "2018-02-14"
+    },
+    {
+      "event": "Speed Skating 3,000 metres, Women",
+      "title": "3000 meter, damer",
+      "sourcePage": "Results",
+      "source": "Wikipedia event article, PyeongChang 2018 women 3000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1368963643)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "137054",
+          "name": "Carlijn Achtereekte",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:59.21"
+        },
+        {
+          "id": "137037",
+          "name": "Ireen Wüst",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:59.29"
+        },
+        {
+          "id": "137055",
+          "name": "Antoinette de Jong",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "4:00.02"
+        },
+        {
+          "id": "137056",
+          "name": "Martina Sáblíková",
+          "noc": "CZE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "4:00.54"
+        },
+        {
+          "id": "117902",
+          "name": "Miho Takagi",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "4:01.35"
+        },
+        {
+          "id": "137057",
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.14"
+        },
+        {
+          "id": "137058",
+          "name": "Isabelle Weidemann",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.26"
+        },
+        {
+          "id": "137059",
+          "name": "Ayano Sato",
+          "noc": "JPN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.35"
+        },
+        {
+          "id": "92566",
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.49"
+        },
+        {
+          "id": "137060",
+          "name": "Natalya Voronina",
+          "noc": "OAR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "4:05.85"
+        },
+        {
+          "id": "137053",
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "4:05.96"
+        },
+        {
+          "id": "137032",
+          "name": "Ida Njåtun",
+          "noc": "NOR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "4:06.67"
+        },
+        {
+          "id": "71120",
+          "name": "Francesca Lollobrigida",
+          "noc": "ITA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "4:08.58"
+        },
+        {
+          "id": "137047",
+          "name": "Luiza Złotkowska",
+          "noc": "POL",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "4:09.69"
+        },
+        {
+          "id": "137040",
+          "name": "Nikola Zdráhalová",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "4:11.36"
+        },
+        {
+          "id": "137043",
+          "name": "Karolina Bosiek",
+          "noc": "POL",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "4:12.44"
+        },
+        {
+          "id": "137045",
+          "name": "Katarzyna Bachleda-Curuś",
+          "noc": "POL",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "4:12.57"
+        },
+        {
+          "id": "59765",
+          "name": "Kim Bo-reum",
+          "noc": "KOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "4:12.79"
+        },
+        {
+          "id": "59682",
+          "name": "Ayaka Kikuchi",
+          "noc": "JPN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "4:13.25"
+        },
+        {
+          "id": "137046",
+          "name": "Brianne Tutt",
+          "noc": "CAN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "4:13.70"
+        },
+        {
+          "id": "137049",
+          "name": "Hao Jiachen",
+          "noc": "CHN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "4:15.56"
+        },
+        {
+          "id": "137061",
+          "name": "Carlijn Schoutens",
+          "noc": "USA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "4:15.60"
+        },
+        {
+          "id": "137052",
+          "name": "Roxanne Dufter",
+          "noc": "GER",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "4:16.87"
+        },
+        {
+          "id": "70599",
+          "name": "Liu Jing",
+          "noc": "CHN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "4:20.95"
+        }
+      ],
+      "date": "2018-02-10"
+    },
+    {
+      "event": "Speed Skating 5,000 metres, Women",
+      "title": "5000 meter, damer",
+      "sourcePage": "Results",
+      "source": "Wikipedia event article, PyeongChang 2018 women 5000 m; results section, referring to official event results (https://en.wikipedia.org/w/index.php?oldid=1167209245)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "137062",
+          "name": "Esmee Visser",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "6:50.23"
+        },
+        {
+          "id": "137056",
+          "name": "Martina Sáblíková",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "6:51.85"
+        },
+        {
+          "id": "137060",
+          "name": "Natalya Voronina",
+          "noc": "OAR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "6:53.98"
+        },
+        {
+          "id": "137063",
+          "name": "Annouk van der Weijden",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "6:54.17"
+        },
+        {
+          "id": "137057",
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "6:59.38"
+        },
+        {
+          "id": "137058",
+          "name": "Isabelle Weidemann",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "6:59.88"
+        },
+        {
+          "id": "137053",
+          "name": "Maryna Zuyeva",
+          "noc": "BLR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "7:04.41"
+        },
+        {
+          "id": "92566",
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "7:05.43"
+        },
+        {
+          "id": "89735",
+          "name": "Misaki Oshigiri",
+          "noc": "JPN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "7:07.71"
+        },
+        {
+          "id": "92735",
+          "name": "Jelena Peeters",
+          "noc": "BEL",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "7:10.26"
+        },
+        {
+          "id": "137061",
+          "name": "Carlijn Schoutens",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "7:13.28"
+        },
+        {
+          "id": "117903",
+          "name": "Nana Takagi",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "7:17.45"
+        }
+      ],
+      "date": "2018-02-16"
     }
   ]
 }
