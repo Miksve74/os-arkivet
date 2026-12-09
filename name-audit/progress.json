@@ -20,6 +20,26 @@
       "raw_ids": 2563,
       "reference_rows": 3387
     },
+    "BEL": {
+      "added": 98,
+      "attempts": 1,
+      "candidates": 100,
+      "complete": true,
+      "held": 4,
+      "last_run": "2026-12-09T15:51:06.647357+00:00",
+      "raw_ids": 2275,
+      "reference_rows": 3051
+    },
+    "BRA": {
+      "added": 162,
+      "attempts": 1,
+      "candidates": 163,
+      "complete": true,
+      "held": 1,
+      "last_run": "2026-12-09T15:51:06.647357+00:00",
+      "raw_ids": 2477,
+      "reference_rows": 4944
+    },
     "CAN": {
       "added": 98,
       "attempts": 1,
@@ -181,14 +201,14 @@
       "reference_rows": 4887
     },
     "ROU": {
-      "added": 0,
-      "attempts": 1,
-      "candidates": 0,
-      "complete": false,
-      "held": 0,
-      "last_run": "2026-12-09T02:55:38.515984+00:00",
-      "raw_ids": 0,
-      "reference_rows": 0
+      "added": 252,
+      "attempts": 2,
+      "candidates": 258,
+      "complete": true,
+      "held": 26,
+      "last_run": "2026-12-09T15:51:06.647357+00:00",
+      "raw_ids": 1937,
+      "reference_rows": 2978
     },
     "RUS": {
       "added": 0,
@@ -220,6 +240,16 @@
       "raw_ids": 4206,
       "reference_rows": 34306
     },
+    "TCH": {
+      "added": 722,
+      "attempts": 1,
+      "candidates": 745,
+      "complete": true,
+      "held": 21,
+      "last_run": "2026-12-09T15:51:06.647357+00:00",
+      "raw_ids": 2093,
+      "reference_rows": 17994
+    },
     "URS": {
       "added": 66,
       "attempts": 1,
@@ -231,31 +261,22 @@
       "reference_rows": 8720
     },
     "USA": {
-      "added": 0,
-      "attempts": 2,
-      "candidates": 0,
-      "complete": false,
-      "held": 0,
-      "last_run": "2026-12-08T10:23:34.905227+00:00",
-      "raw_ids": 0,
-      "reference_rows": 0
+      "added": 4,
+      "attempts": 3,
+      "candidates": 8,
+      "complete": true,
+      "held": 3,
+      "last_run": "2026-12-09T15:51:06.647357+00:00",
+      "raw_ids": 10837,
+      "reference_rows": 22129
     }
   },
   "last_batch": {
-    "added": 0,
-    "candidates": 0,
-    "created": "2026-12-09T02:55:38.515984+00:00",
-    "errors": [
-      {
-        "error": "ROU: time budget; resume 2015-2017",
-        "noc": "ROU"
-      },
-      {
-        "error": "GER: retry shard 1857-1858: HTTP Error 502: Bad Gateway",
-        "noc": "GER"
-      }
-    ],
-    "held": 0
+    "added": 1238,
+    "candidates": 1274,
+    "created": "2026-12-09T15:51:06.647357+00:00",
+    "errors": [],
+    "held": 30
   },
   "schema": 1
 }
