@@ -8,3 +8,8 @@ for(const c of cards){const panel=c.match(/class="archive" data-entry="([^"]+)"/
 new Function(html.match(/<script>([\s\S]*?)<\/script>/)[1]);new Function(main.match(/<script>([\s\S]*?)<\/script>/)[1]);
 assert(main.includes('window.osArchiveReady=archiveLoadPromise'));assert(html.includes('index.html?archiveBridge=1'));
 console.log('150 articles, no external links, all ordinary event panels and scripts checked');
+const searchHelper=html.slice(html.indexOf('function oddSearchNormalize'),html.indexOf('const alpha='));
+const oddScore=new Function(searchHelper+'\nreturn oddSearchScore')();
+const rope={title:'Repklättring',aliases:'rope climbing',sport:'Gymnastik',years:'OS: 1896, 1904, 1924, 1932',body:'Klättra uppför ett rep.'};
+assert(oddScore(rope,'rep')>oddScore({title:'Gymnastisk mångkamp',body:'Ett rep användes.'},'rep'));
+assert.equal(oddScore(rope,'repklattring'),1000);assert(oddScore(rope,'rope climbing')>0);assert.equal(oddScore(rope,'basketboll'),-1);assert(html.includes('role="combobox"'));console.log('Article prefix and accent-insensitive search verified');
