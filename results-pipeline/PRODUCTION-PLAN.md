@@ -31,3 +31,9 @@ At each scheduled run, discover the actual GitHub tools and read current main. R
 - **Retry policy:** the import queue now fingerprints the actual importer inputs (name corrections, missing-athlete supplement code, reviewed aliases, matching and validation code, result registry and its files), plus batch bytes. Unrelated UI changes do not cause blocked batches to be reprocessed. A genuine input change can trigger a new attempt; the existing forced retry option remains available. All safeguards and no-cost constraints remain in place. The fingerprint version change may trigger a one-time retry of existing blocked batches.
 
 All three scheduled agents retain their existing hourly schedule and silent operation. No new paid service, runner or workflow is required. Verify actual import and deployment before claiming success.
+
+## PyeongChang 2018 skating handoff
+
+The women's 1,000 m, 3,000 m and 5,000 m batches have been cross-checked against the ISU's official result records. The importer keeps name-audit aliases within their exact edition and resolves explicitly reviewed 2018 OAR rows to the pinned file's ROC-labelled IDs only for matching, without changing the displayed delegation. Do not retry the old failures or alter raw athletes. Check hosting and the public coverage index before counting the 67 rows as delivered.
+
+The ISU lists the rest of the same official edition at https://api.isuresults.eu/events/2018_KOR_0001/competitions/ . Candidate next batches: women's 500 m and 1,500 m (independent events, competition numbers 9 and 3). Check the complete classification, validated athlete IDs and reuse terms before creating inbox files. Preserve the historical OAR designation; ISU skater profiles can use RUS and later surnames. Do not copy lap splits, profile metadata or photos. If reuse or matching is blocked, continue with another verified event rather than re-running unchanged batches.

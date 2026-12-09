@@ -3,6 +3,23 @@ const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
 const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+function appendEditionNameAliases(sharedAliases,verified,raw,batch){
+ const key=a=>JSON.stringify([a.sport,a.noc,normForAlias(a.name)]);
+ const existingKeys=new Set(sharedAliases.map(key));
+ const rawScopes=new Set(raw.filter(r=>r.year===batch.year&&r.season===batch.season&&r.sport===batch.sport)
+  .map(r=>JSON.stringify([r.id,r.name,r.noc])));
+ for(const a of verified){
+  // Verified spellings are tied to the raw ID within an edition. A later edition
+  // can contain the same athlete with a different ID and an already correct name.
+  if(a.year!==batch.year||a.season!==batch.season||a.sport!==batch.sport||!rawScopes.has(JSON.stringify([a.id,a.original,a.noc])))continue;
+  for(const name of [a.name,...(a.aliases||[])]){
+   if(normForAlias(name)===normForAlias(a.original))continue;
+   const alias={id:a.id,name,rawName:a.original,noc:a.noc,sport:a.sport,evidence:a.source};
+   if(existingKeys.has(key(alias)))continue;
+   existingKeys.add(key(alias));sharedAliases.push(alias);
+  }
+ }
+}
 function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  const need=(v,m)=>{if(!v)throw Error(m)},norm=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim(),str=s=>typeof s==="string"&&s.trim().length>0;
  need(b.schema===1&&typeof b.year==="string"&&/^\d{4}$/.test(b.year)&&["Winter","Summer"].includes(b.season)&&str(b.sport),"bad scope");
@@ -50,9 +67,16 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    if(r.medal)need(r.status==="OK"&&({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]===r.medal,"medal/rank mismatch "+label);
    const name=JSON.stringify([r.noc,norm(r.name)]);need(!names.has(name),"duplicate name/NOC "+label);names.add(name);
    let candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.name)]))||[]).filter(x=>x.id);
-   if(r.reviewedAlias&&str(r.reviewedAlias.rawName)&&str(r.reviewedAlias.evidence)&&str(r.reviewedAlias.id)){
+   if(r.reviewedAlias){
+    const alias=r.reviewedAlias;
+    need(str(alias.rawName)&&str(alias.evidence)&&str(alias.id),"incomplete reviewed alias "+label);
     need(!candidates.length,"unnecessary alias "+label);
-    candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.reviewedAlias.rawName)]))||[]).filter(x=>x.id===r.reviewedAlias.id);
+    const rawNoc=alias.rawNoc??r.noc;
+    // The pinned athlete file labels some 2018 OAR athletes as ROC. Resolve only the
+    // explicitly reviewed raw row in this event, never rewrite the published delegation.
+    need(rawNoc===r.noc||(b.year==="2018"&&b.season==="Winter"&&r.noc==="OAR"&&rawNoc==="ROC"),"unsupported reviewed raw NOC "+label);
+    candidates=(idx.get(JSON.stringify([e.event,rawNoc,norm(alias.rawName)]))||[]).filter(x=>x.id===alias.id);
+    need(candidates.length>0,"reviewed alias does not identify a raw row "+label);
    }
    // Reuse only already published mappings with a matching raw event and NOC.
    if(!candidates.length&&!r.reviewedAlias){
@@ -128,6 +152,20 @@ function selftest(){
  check(prepare(a,long,{},null,[p.data,ambiguous]).issues.length>0);
  let different=copy(p.data);different.year="1928";
  check(prepare(a,long,{},null,[different]).issues.length>0);
+ const scoped=copy(a);scoped.year="2018";scoped.events[0].rows[0].noc="OAR";
+ const exactRaw=raw.map(r=>({...r,year:"2018"}));exactRaw[0].noc="ROC";
+ scoped.events[0].rows[0].reviewedAlias={rawNoc:"ROC",rawName:"Eva Test",id:"1",evidence:"Verified event and Olympic delegation"};
+ const crossNoc=prepare(scoped,exactRaw,{},null);
+ check(crossNoc.data.events[0].rows[0].noc==="OAR"&&crossNoc.data.events[0].rows[0].id==="1");
+ const badNoc=copy(scoped);badNoc.events[0].rows[0].reviewedAlias.rawNoc="NOR";rejects(()=>prepare(badNoc,exactRaw,{},null));
+ const badID=copy(scoped);badID.events[0].rows[0].reviewedAlias.id="missing";rejects(()=>prepare(badID,exactRaw,{},null));
+ const badYear=copy(scoped);badYear.year="2022";rejects(()=>prepare(badYear,exactRaw.map(r=>({...r,year:"2022"})),{},null));
+ const badMedal=exactRaw.map(r=>r.id==="1"?{...r,medal:"Silver"}:r);check(prepare(scoped,badMedal,{},null).issues.some(i=>i.reason==="raw medal conflict"));
+ const editionAliases=[], verified=[{id:"1",original:"Eva Test",name:"Eva Marie Test",noc:"SWE",year:"1924",season:"Winter",sport:"Example",source:"fixture"}];
+ appendEditionNameAliases(editionAliases,verified,raw,a);check(editionAliases.length===1);
+ appendEditionNameAliases(editionAliases,verified,raw,a);check(editionAliases.length===1);
+ const later={...a,year:"1928"},laterAliases=[];
+ appendEditionNameAliases(laterAliases,verified,[{...raw[0],year:"1928",id:"3",name:"Eva Marie Test"}],later);check(laterAliases.length===0);
  return n;
 }
 if(require.main===module){
@@ -152,18 +190,8 @@ if(require.main===module){
   const old=registry[scope]?JSON.parse(fs.readFileSync(path.join("public",registry[scope]),"utf8")):null;
   const known=Object.values(registry).map(url=>JSON.parse(fs.readFileSync(path.join("public",url),"utf8")));
   const sharedAliases=JSON.parse(fs.readFileSync("results-pipeline/reviewed-aliases.json","utf8")).aliases;
-  const existingKeys=new Set(sharedAliases.map(a=>JSON.stringify([a.sport,a.noc,normForAlias(a.name)])));
   const verified=resolveVerifiedNamePatches(raw,existingAliases(html)).patches;
-  const rawScopes=new Set(raw.map(r=>JSON.stringify([r.id,r.name,r.noc,r.sport,r.year,r.season])));
-  for(const a of verified){
-   if(!rawScopes.has(JSON.stringify([a.id,a.original,a.noc,a.sport,a.year,a.season])))continue;
-   for(const name of [a.name,...(a.aliases||[])]){
-    if(normForAlias(name)===normForAlias(a.original))continue;
-    const k=JSON.stringify([a.sport,a.noc,normForAlias(name)]);
-    if(existingKeys.has(k))continue;
-    existingKeys.add(k);sharedAliases.push({id:a.id,name,rawName:a.original,noc:a.noc,sport:a.sport,evidence:a.source});
-   }
-  }
+  appendEditionNameAliases(sharedAliases,verified,raw,batch);
   const r=prepare(batch,raw,registry,old,known,sharedAliases);
   console.log(JSON.stringify({batch:batchPath,issues:r.issues,added:r.added,addedEvents:r.addedEvents,upgradedEvents:r.upgradedEvents||0,matched:r.matched,dns:r.dns},null,2));
   if(r.issues.length)process.exitCode=2;
@@ -176,4 +204,4 @@ if(require.main===module){
   }
  }
 }
-module.exports={prepare,parseCsv,selftest};
+module.exports={prepare,parseCsv,selftest,appendEditionNameAliases};

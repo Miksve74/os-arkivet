@@ -7,7 +7,7 @@
   "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1167209245",
   "rights": "Individual race factual results, independently structured; names, NOC, ranks and finishing times only, no article prose or graphics. Attribution to source article, CC BY-SA 4.0 to extent applicable to reused source expression; no authorization for bulk extraction from other databases.",
   "sourceVerified": true,
-  "note": "Single established source per event under updated production rule. Official PDF not independently retrieved. Exact source field count and all numeric placements transcribed.",
+  "note": "Single established source per event under updated production rule. Official PDF not independently retrieved. Exact source field count and all numeric placements transcribed. All ranks, finish times, medals and federation codes cross-checked against the official ISU results: https://api.isuresults.eu/events/2018_KOR_0001/competitions/7/results/. For 2018 neutral participants, the Olympic delegation OAR is retained per the IOC decision (https://www.olympics.com/ioc/news/ioc-suspends-russian-noc-and-creates-a-path-for-clean-individual-athletes-to-compete-in-pyeongchang-2018-under-the-olympic-flag); the ISU skater profile may list RUS.",
   "events": [
     {
       "event": "Speed Skating 5,000 metres, Women",
@@ -40,7 +40,13 @@
           "time": "6:53.98",
           "rank": 3,
           "status": "OK",
-          "medal": "Bronze"
+          "medal": "Bronze",
+          "reviewedAlias": {
+            "rawName": "Nataliya Voronina",
+            "id": "137060",
+            "rawNoc": "ROC",
+            "evidence": "Exact 5000 meter, damer identity, rank and medal in ISU https://api.isuresults.eu/events/2018_KOR_0001/competitions/7/results/; PyeongChang delegation OAR per IOC https://www.olympics.com/ioc/news/ioc-suspends-russian-noc-and-creates-a-path-for-clean-individual-athletes-to-compete-in-pyeongchang-2018-under-the-olympic-flag; pinned athlete file uses ROC for this raw row only."
+          }
         },
         {
           "name": "Annouk van der Weijden",
