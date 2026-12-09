@@ -32,7 +32,7 @@ function officialRows(rows){
  const seen=new Set(),bi=new Set();
  const out=rows.map(r=>{
   const c=r.competitor,s=c?.skater,status=resultStatus[r.status],rank=r.rank;
-  need(r.isOfficial===true&&r.type==="ind"&&int(s?.id)&&int(c.number)&&text(s.firstName)&&text(s.lastName)&&/^[A-Z]{3}$/.test(s.country),"Unofficial or incomplete skater record");
+  need(r.isOfficial===true&&r.type==="ind"&&int(s?.id)&&int(c.number)&&text(s.firstName)&&text(s.lastName)&&/^(?:[A-Z]{3}|AIN[1-9])$/.test(s.country),"Unofficial or incomplete skater record");
   need(!seen.has(s.id),"Duplicate ISU athlete");seen.add(s.id);
   need(int(r.startNumber)&&["I","O"].includes(r.startLane),"Missing pair/lane");
   const pair=r.startNumber+":"+r.startLane;need(!bi.has(pair),"Duplicate pair/lane");bi.add(pair);
