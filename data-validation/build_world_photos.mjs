@@ -22,7 +22,7 @@ async function request(url,{binary=false,retries=2}={}){
   try{
    const r=await fetch(url,{headers:{'User-Agent':UA,'Accept':binary?'image/jpeg,image/png,image/webp':'application/json'},signal:AbortSignal.timeout(15000),redirect:'follow'});
    if(!r.ok){const e=new Error('HTTP '+r.status);if(r.status===404||r.status===400)throw Object.assign(e,{permanent:true});const delay=Number(r.headers.get('retry-after'));if(r.status===429||r.status===503)await wait(Number.isFinite(delay)&&delay>0?Math.min(delay,30)*1000:1500*(attempt+1));throw e;}
-   if(!binary)return await r.json();
+   if(!binary){const data=await r.json();if(data?.error)throw Error(data.error.code||'API error');return data;}
    if(Number(r.headers.get('content-length'))>MAX)throw Object.assign(new Error('image too large'),{permanent:true});
    const data=Buffer.from(await r.arrayBuffer());if(data.length>MAX||!typeOf(data))throw Object.assign(new Error('not a supported raster photograph'),{permanent:true});return data;
   }catch(e){err=e;if(e.permanent||attempt===retries)break;await wait(800*(attempt+1));}

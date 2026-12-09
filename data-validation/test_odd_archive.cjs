@@ -91,6 +91,14 @@ console.log('Historical overview verified:',overviewRecords.length,'articles;',n
  assert.equal(wm.filterPlaces(c.places,{...filters,query:'ingenmatchxyz'}).length,0);
  for(const z of [1,2,5,12]){const groups=wm.clusterPlaces(c.places,z);assert.equal(groups.flatMap(g=>g.items).length,c.places.length);assert.equal(new Set(groups.flatMap(g=>g.items.map(p=>p.id))).size,c.places.length);}
  assert.deepEqual(wm.project([0,0]),[360,180]);assert.equal(wm.bounds(2,0,0).x,0);assert.equal(wm.bounds(2,720,360).y,180);
- assert(main.includes('world-map.mjs?v=20261209-2'));assert(main.includes('id="worldMapPanel"'));assert(main.includes('worldMapSweden'));assert(main.includes("if(typeof worldMapActive!=='undefined'&&worldMapActive)return"));
- console.log('Olympic world map: 65 editions, 67 locations, shared host, filters, map projection and cluster invariants verified');
+ assert(/world-map\.mjs\?v=\d+-\d+/.test(main));assert(main.includes('id="worldMapPanel"'));assert(main.includes('worldMapSweden'));assert(main.includes("if(typeof worldMapActive!=='undefined'&&worldMapActive)return"));
+ const years=wm.timelineYears(c.places,filters);
+ assert(years.includes(1896)&&years.includes(1972)&&years.includes(2026)&&years.includes(2034));assert(!years.includes(1973));
+ assert.equal(wm.snapYear(1973,years),1972);assert.equal(wm.snapYear(1973,years,'from'),1976);
+ assert.equal(wm.snapYear(2034,[]),null);assert.equal(wm.hostPhotoTitles.length,46);
+ assert.equal(wm.timelineYears(c.places,{...filters,status:'future'}).join(','),'2028,2030,2032,2034');
+ assert.equal(wm.filterPlaces(c.places,{...filters,from:1972,to:1972}).length,2);
+ assert.equal(wm.localPhotoInfo({path:'https://example.com/image.jpg',artist:'Test',license:'CC BY 4.0',file:'Test.jpg'}),null);
+ assert(wm.localPhotoInfo({path:'world-photos/'+'a'.repeat(64)+'.jpg',artist:'Test',license:'CC BY 4.0',file:'Test.jpg'}).url.startsWith('./world-photos/'));
+ console.log('Olympic world map: 65 editions, 67 locations, discrete Olympic timeline, 46 photo locations, filters and map invariants verified');
 })().catch(err=>{console.error(err);process.exitCode=1;});

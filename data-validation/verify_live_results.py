@@ -10,6 +10,16 @@ from pathlib import Path
 root = Path("public")
 registry = json.loads(re.search(r"const resultFiles\s*=\s*(\{[^\n]*\})\s*;", (root / "index.html").read_text()).group(1))
 paths = ["index.html", "sw.js", "results-coverage.json", *[p.removeprefix("./") for p in registry.values()]]
+# Verify the map module and every bundled photograph, not just the HTML.
+paths.append("world-map.mjs")
+photo_manifest = root / "world-photos/manifest.json"
+if photo_manifest.exists():
+    manifest = json.loads(photo_manifest.read_text())
+    assert manifest["expected"] == manifest["available"] + len(manifest["missing"])
+    assert manifest["available"] == len(manifest["photos"])
+    paths.append("world-photos/manifest.json")
+    paths.extend(sorted({entry["path"] for entry in manifest["photos"].values()}))
+    print(f"Host city photo coverage: {manifest['available']}/{manifest['expected']}; missing: {manifest['missing']}")
 release = os.environ.get("GITHUB_SHA", "local")
 for name in paths:
     expected = hashlib.sha256((root / name).read_bytes()).hexdigest()

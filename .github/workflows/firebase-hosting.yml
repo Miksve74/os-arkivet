@@ -49,6 +49,9 @@ jobs:
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
           node data-validation/test_odd_archive.cjs
+          node --check public/world-map.mjs
+          node --check data-validation/build_world_photos.mjs
+          node data-validation/build_world_photos.mjs --selftest
       - name: Test athlete spelling variants and import safety
         run: |
           node name-quality/match.cjs
@@ -98,6 +101,8 @@ jobs:
             echo "Could not read the previous publication coverage; refusing to reset history (HTTP $code)"
             exit 1
           fi
+      - name: Bundle licence-verified Olympic host photographs
+        run: node data-validation/build_world_photos.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: released-medal-corrections
