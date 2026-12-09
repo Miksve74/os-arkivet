@@ -2,9 +2,21 @@
 const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),assert=require("node:assert/strict");
 const STATE="results-queue/state.json";
 const digest=b=>crypto.createHash("sha256").update(b).digest("hex");
+// Hash actual importer inputs, not presentation/UI changes in index.html.
+function importContext(html){
+ const registry=html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/);
+ const names=html.match(/const verifiedResultNames=(\[[\s\S]*?\]);\s*function applyResultNameCorrections/);
+ const first=html.indexOf("const verifiedMissingAthletes="),last=html.indexOf("const verifiedNonAthleteRows=");
+ if(!registry||!names||first<0||last<=first)throw Error("Cannot identify importer data sections; refusing unsafe queue fingerprint");
+ const files=Object.values(JSON.parse(registry[1])).sort();
+ if(files.some(f=>!/^\.\/results\/[a-z0-9-]+\.json$/.test(f)))throw Error("Unsafe result registry");
+ return {registry:registry[1],names:names[1],missing:html.slice(first,last),files};
+}
 function inputs(){
  const h=crypto.createHash("sha256");
- for(const p of ["public/index.html","results-pipeline/reviewed-aliases.json","name-quality/match.cjs","results-pipeline/import.cjs","results-pipeline/phase-results.cjs"]){h.update(p+"\0");h.update(fs.readFileSync(p));}
+ const context=importContext(fs.readFileSync("public/index.html","utf8"));
+ for(const k of ["registry","names","missing"])h.update(k+"\0"+context[k]+"\0");
+ for(const p of ["results-pipeline/reviewed-aliases.json","name-quality/match.cjs","results-pipeline/import.cjs","results-pipeline/phase-results.cjs",...context.files.map(f=>"public/"+f.slice(2))]){h.update(p+"\0");h.update(fs.readFileSync(p));}
  return h.digest("hex");
 }
 function readState(){return fs.existsSync(STATE)?JSON.parse(fs.readFileSync(STATE,"utf8")):{schema:1,blocked:{}};}
@@ -37,9 +49,30 @@ function finish(){
  const out={pending:pending.length,review:Object.values(s.blocked).filter(x=>x.status==="review").length,retry:Object.values(s.blocked).filter(x=>x.status==="retry").length,eligible:select(false).length};
  console.log(JSON.stringify(out));
 }
+
+// Read-only work handoff: do not infer identity equivalence from similar names.
+function handoff(state){
+ const tasks=new Map();
+ for(const [batch,entry] of Object.entries(state.blocked||{})){
+  if(entry.status!=="review")continue;
+  for(const issue of entry.issues||[]){
+   const owner=/^(?:unmatched ID|ambiguous ID|shared alias conflict|provided ID conflict)$/i.test(issue.reason||"")?"name":"quality";
+   const key=JSON.stringify([owner,issue.name||"",issue.noc||"",issue.reason||""]);
+   if(!tasks.has(key))tasks.set(key,{owner,name:issue.name||"",noc:issue.noc||"",reason:issue.reason||"",occurrences:[]});
+   tasks.get(key).occurrences.push({batch,...issue});
+  }
+ }
+ return [...tasks.values()].map(t=>({...t,affectedBatches:new Set(t.occurrences.map(i=>i.batch)).size})).sort((a,b)=>b.affectedBatches-a.affectedBatches||a.owner.localeCompare(b.owner)||a.name.localeCompare(b.name));
+}
 function test(){
  assert(eligible(undefined,"a"));assert(!eligible({status:"review",fingerprint:"a"},"a"));assert(eligible({status:"review",fingerprint:"a"},"b"));assert(eligible({status:"retry",fingerprint:"a"},"a"));assert(eligible({status:"review",fingerprint:"a"},"a",true));
  assert.deepEqual(report('TEST PASS\n{"issues":[{"reason":"unmatched ID"}]}\n').issues,[{reason:"unmatched ID"}]);assert.equal(report("unexpected error"),null);
+ const sample='const resultFiles={"a":"./results/a.json"};\nconst verifiedMissingAthletes=[];\nconst verifiedNonAthleteRows=[];\nconst verifiedResultNames=[];\nfunction applyResultNameCorrections(){}';
+ assert.deepEqual(importContext(sample),importContext("<h1>New UI</h1>"+sample+"<footer>UI</footer>"));
+ assert.notDeepEqual(importContext(sample),importContext(sample.replace("verifiedResultNames=[]",'verifiedResultNames=[{"id":"1"}]')));
+ assert.throws(()=>importContext("missing sections"));
+ const jobs=handoff({blocked:{a:{status:"review",issues:[{name:"A",reason:"unmatched ID"}]},b:{status:"review",issues:[{name:"A",reason:"unmatched ID"},{name:"A",reason:"raw medalist missing"}]},c:{status:"retry",issues:[{name:"A",reason:"unmatched ID"}]}}});
+ assert.equal(jobs[0].owner,"name");assert.equal(jobs[0].affectedBatches,2);assert.equal(jobs[1].owner,"quality");assert.equal(jobs.length,2);
  console.log("QUEUE SELFTEST PASS");
 }
 if(require.main===module){
@@ -48,5 +81,6 @@ if(require.main===module){
  else if(cmd==="select")console.log(select(args.includes("--force")).join("\n"));
  else if(cmd==="record")record(args[0],args[1],Number(args[2]));
  else if(cmd==="finish")finish();
+ else if(cmd==="handoff")console.log(JSON.stringify(handoff(readState()),null,2));
  else throw Error("unknown queue command");
 }
