@@ -14,7 +14,8 @@
       "codex": 2461,
       "starters": 70,
       "format": "distance",
-      "state": "source-identified"
+      "state": "imported-deploy-success",
+      "rows": 70
     },
     {
       "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
@@ -22,7 +23,8 @@
       "codex": 2462,
       "starters": 74,
       "format": "distance",
-      "state": "source-identified"
+      "state": "alias-resolved-retry",
+      "rows": 75
     },
     {
       "event": "Cross Country Skiing Sprint (Classical), Women",
@@ -31,7 +33,9 @@
       "starters": 89,
       "format": "sprint",
       "qualificationCodex": 2463,
-      "state": "source-identified"
+      "state": "overall-classification-submitted",
+      "rows": 89,
+      "phaseDraft": "qualification-times-prepared"
     },
     {
       "event": "Cross Country Skiing Sprint (Classical), Men",
@@ -40,7 +44,9 @@
       "starters": 94,
       "format": "sprint",
       "qualificationCodex": 2464,
-      "state": "source-identified"
+      "state": "overall-classification-submitted",
+      "rows": 95,
+      "phaseDraft": "qualification-times-prepared"
     },
     {
       "event": "Cross Country Skiing 10 kilometres (Freestyle), Women",
@@ -48,7 +54,7 @@
       "codex": 2467,
       "starters": 111,
       "format": "distance",
-      "state": "submitted-for-identity-validation",
+      "state": "imported-deploy-success",
       "sourceUrl": "https://www.maastohiihto.com/wp-content/uploads/sites/16/2026/02/2026CC2467RL.pdf",
       "rows": 111
     },
@@ -58,7 +64,7 @@
       "codex": 2468,
       "starters": 113,
       "format": "distance",
-      "state": "submitted-for-identity-validation",
+      "state": "imported-deploy-success",
       "sourceUrl": "https://www.langrenn.com/wp-content/uploads/sites/15/2026/02/2026CC2468RL.pdf",
       "rows": 113
     },
@@ -102,7 +108,8 @@
       "codex": 2475,
       "starters": 62,
       "format": "distance",
-      "state": "official-report-checked-draft"
+      "state": "alias-resolved-retry",
+      "rows": 65
     },
     {
       "event": "Cross Country Skiing 50 kilometres (Classical), Women",
@@ -110,8 +117,9 @@
       "codex": 2476,
       "starters": 41,
       "format": "distance",
-      "state": "official-report-checked-draft"
+      "state": "imported-deploy-success",
+      "rows": 45
     }
   ],
-  "next": "Inspect 10 km import validation and resolve only independently evidenced raw ID conflicts. Implement ranked LAP support through importer, supplement validation, UI and replay before submitting the already checked 50 km drafts. Then skiathlon, sprint, relays and team sprint."
+  "next": "Check retry for men's mass starts and sprint overall imports. Review any name variants. Add validated sprint phase upgrade (qualifying, quarterfinals, semifinals and final), then team events. No phase ranks treated as final ranks."
 }
