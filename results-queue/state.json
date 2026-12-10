@@ -1,116 +1,2912 @@
 {
   "schema": 1,
   "blocked": {
-    "2026-cross-country-men-sprint.json": {
+    "2026-cross-country-men-relay.json": {
       "status": "review",
-      "fingerprint": "e1b2d3e202cd9b027413a333b51955b1754aa08bde6b51657e404d564654f157",
+      "fingerprint": "f160d6fd8b3df87d22f07cf77b5f8a225105a2fcfbb5be0bf1fb17f85ac0c648",
       "issues": [
         {
-          "event": "Cross Country Skiing Sprint (Classical), Men",
-          "name": "JC Schoonmaker",
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Emil Iversen",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Martin Løwstrøm Nyenget",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Einar Hedegart",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Johannes Høsflot Klæbo",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Théo Schely",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Hugo Lapalus",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Mathis Desloges",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Victor Lovera",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Davide Graz",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Elia Barp",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Martino Carollo",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Federico Pellegrino",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Lauri Vuorinen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Iivo Niskanen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Arsi Ruuskanen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Niko Anttola",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Xavier McKeever",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Antoine Cyr",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Rémi Drolet",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Thomas Stephen",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Ben Ogden",
           "noc": "USA",
           "reason": "unmatched ID",
           "candidates": [],
-          "reviewCandidates": [
-            {
-              "id": "143891",
-              "rawName": "Ben Ogden",
-              "medal": "Silver"
-            },
-            {
-              "id": "143893",
-              "rawName": "J. C. Schoonmaker",
-              "medal": ""
-            },
-            {
-              "id": "143952",
-              "rawName": "Gus Schumacher",
-              "medal": ""
-            },
-            {
-              "id": "149306",
-              "rawName": "Zak Ketterson",
-              "medal": ""
-            }
-          ]
+          "reviewCandidates": []
         },
         {
-          "event": "Cross Country Skiing Sprint (Classical), Men",
-          "name": "J. C. Schoonmaker",
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Gus Schumacher",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "John Steel Hagenbuch",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Zak Ketterson",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Jiří Tuž",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Michal Novák",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Matyáš Bauer",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Mike Ophoff",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Janosch Brugger",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Friedrich Moch",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Florian Notz",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Jan Stölben",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Valerio Grond",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Nicola Wigger",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Beda Klee",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Noe Näff",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Johan Häggström",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Calle Halfvarsson",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "William Poromaa",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Edvin Anger",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Federico Pellegrino",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Johannes Høsflot Klæbo",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Emil Iversen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Calle Halfvarsson",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Iivo Niskanen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Lauri Vuorinen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Michal Novák",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Ben Ogden",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Johan Häggström",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Valerio Grond",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Davide Graz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Janosch Brugger",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Antoine Cyr",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Hugo Lapalus",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "William Poromaa",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Rémi Drolet",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Gus Schumacher",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Florian Notz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Friedrich Moch",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Jiří Tuž",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Noe Näff",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Edvin Anger",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Jan Stölben",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Elia Barp",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Théo Schely",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Zak Ketterson",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Xavier McKeever",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Tom Stephen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Mathis Desloges",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Einar Hedegart",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Martin Nyenget",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Martino Carollo",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Victor Lovera",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Matyáš Bauer",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "John Steel Hagenbuch",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Arsi Ruuskanen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Beda Klee",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Nicola Wigger",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Niko Anttola",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+          "name": "Mike Ophoff",
           "reason": "raw participant missing from full phase batch"
         }
       ]
     },
-    "2026-cross-country-women-sprint.json": {
+    "2026-cross-country-men-team-sprint.json": {
       "status": "review",
-      "fingerprint": "d3beb704c8b0451ebc191d237f9dac02fe253662ff1f4390e876e434e8d99496",
+      "fingerprint": "31afeada2c851201756f46b70f096ed167ebca37e6cf0f0c85568b7609f8287c",
       "issues": [
         {
-          "event": "Cross Country Skiing Sprint (Classical), Women",
-          "name": "Kristine Stavås Skistad",
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Einar Hedegart",
           "noc": "NOR",
           "reason": "unmatched ID",
           "candidates": [],
-          "reviewCandidates": [
-            {
-              "id": "149369",
-              "rawName": "Julie Bjervig Drivenes",
-              "medal": ""
-            },
-            {
-              "id": "149370",
-              "rawName": "Kristine Skistad",
-              "medal": ""
-            },
-            {
-              "id": "149371",
-              "rawName": "Milla Grosberghaugen Andreassen",
-              "medal": ""
-            },
-            {
-              "id": "149379",
-              "rawName": "Ingrid Bergene Aabrekk",
-              "medal": ""
-            }
-          ]
+          "reviewCandidates": []
         },
         {
-          "event": "Cross Country Skiing Sprint (Classical), Women",
-          "name": "Samantha Smith",
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Johannes Høsflot Klæbo",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ben Ogden",
           "noc": "USA",
           "reason": "unmatched ID",
           "candidates": [],
-          "reviewCandidates": [
-            {
-              "id": "136584",
-              "rawName": "Jessie Diggins",
-              "medal": ""
-            },
-            {
-              "id": "143975",
-              "rawName": "Julia Kern",
-              "medal": ""
-            },
-            {
-              "id": "149375",
-              "rawName": "Sammy Smith",
-              "medal": ""
-            },
-            {
-              "id": "149382",
-              "rawName": "Lauren Jortberg",
-              "medal": ""
-            }
-          ]
+          "reviewCandidates": []
         },
         {
-          "event": "Cross Country Skiing Sprint (Classical), Women",
-          "name": "Kristine Skistad",
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Gus Schumacher",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Elia Barp",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Federico Pellegrino",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Janik Riebli",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Valerio Grond",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Andrew Musgrave",
+          "noc": "GBR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "James Clugnet",
+          "noc": "GBR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Antoine Cyr",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Xavier McKeever",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Michael Föttinger",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Benjamin Moser",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jiří Tuž",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Michal Novák",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jakob Elias Moch",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jan Stölben",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Johan Häggström",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Edvin Anger",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lauri Vuorinen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Joni Mäki",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mathis Desloges",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jules Chappaz",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Maciej Staręga",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Dominik Bury",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lars Young Vik",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Hugo Hinckfuss",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jaume Pueyo",
+          "noc": "ESP",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Marc Colell Pantebre",
+          "noc": "ESP",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Miha Šimenc",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Nejc Štern",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lauris Kaparkalējs",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Niks Saulītis",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Karl Sebastian Dremljuga",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Martin Himma",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Wang Qiang",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Li Minglin",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Tomáš Cenek",
+          "noc": "SVK",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Peter Hinds",
+          "noc": "SVK",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Modestas Vaičiulis",
+          "noc": "LTU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Tautvydas Strolia",
+          "noc": "LTU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mario Matikanov",
+          "noc": "BUL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Daniel Peshkov",
+          "noc": "BUL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Dmytro Drahun",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Oleksandr Lisohor",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Paul Constantin Pepene",
+          "noc": "ROU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Gabriel Cojocaru",
+          "noc": "ROU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Franco Dal Farra",
+          "noc": "ARG",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mateo Lorenzo Sauma",
+          "noc": "ARG",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ádám Kónya",
+          "noc": "HUN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ádám Büki",
+          "noc": "HUN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Nail Bashmakov",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Amirgali Muratbekov",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Andrew Musgrave",
           "reason": "raw participant missing from full phase batch"
         },
         {
-          "event": "Cross Country Skiing Sprint (Classical), Women",
-          "name": "Sammy Smith",
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Federico Pellegrino",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Wang Qiang",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Johannes Høsflot Klæbo",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lauri Vuorinen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Miha Šimenc",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Maciej Staręga",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Modestas Vaičiulis",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Michal Novák",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ádám Kónya",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Dominik Bury",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Paul Pepene",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Joni Mäki",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ben Ogden",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Johan Häggström",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Valerio Grond",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jaume Pueyo",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Michael Föttinger",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "James Clugnet",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Benjamin Moser",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Martin Himma",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lars Vik",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Antoine Cyr",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Hugo Hinckfuss",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Tautvydas Strolia",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Franco dal Farra",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Gus Schumacher",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jiří Tuž",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jules Chappaz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Edvin Anger",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jan Stölben",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Janik Riebli",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Elia Barp",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Xavier McKeever",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Peter Hinds",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Nejc Štern",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Marc Colell Pantebre",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Lauris Kaparkalējs",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Tomáš Cenek",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Karl Sebastian Dremljuga",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Dmytro Drahun",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Gabriel Cojocaru",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Li Minglin",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Oleksandr Lisohor",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Daniel Peshkov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mario Matikanov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Amirgali Muratbekov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Niks Saulītis",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mateo Lorenzo Sauma",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Nail Bashmakov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Ádám Büki",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Mathis Desloges",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Einar Hedegart",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+          "name": "Jakob Moch",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
+    "2026-cross-country-women-relay.json": {
+      "status": "review",
+      "fingerprint": "c238fb0855bbd43871c943c98d71f6a6bc3e653719bd3440629580faa40b2554",
+      "issues": [
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kristin Austgulen Fosnæs",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Astrid Øyre Slind",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Karoline Simpson-Larsen",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Heidi Weng",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Linn Svahn",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Ebba Andersson",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Frida Karlsson",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jonna Sundling",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Johanna Matintalo",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kerttu Niskanen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Vilma Ryytty",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jasmi Joensuu",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Laura Gimmler",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Katharina Hennig Dotzler",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Helen Hoffmann",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Pia Fink",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Julia Kern",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Rosie Brennan",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Novie McCabe",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jessie Diggins",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Iris De Martin Pinter",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Caterina Ganz",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Martina Di Centa",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Federica Cassol",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anja Weber",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadja Kälin",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Marina Kälin",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadine Fähndrich",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Alison Mackie",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jasmine Drolet",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Liliane Gagnon",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sonjaa Schmidt",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Julie Pierrel",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Cloé Pagnier",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Léonie Perry",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Delphine Claudel",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Teresa Stadlober",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Heidi Bucher",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Katharina Brudermann",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Lisa Achleitner",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kateřina Janatová",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sandra Schützová",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Milerská",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Marie Jaklová",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Monika Skinder",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Eliza Rucka-Michałek",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Aleksandra Kołodziej",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Izabela Marcisz",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kaidy Kaasiku",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Keidy Kaasiku",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Mariel Merlii Pulles",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Teesi Tuul",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Ellen Søhol Lie",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Phoebe Cridland",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Rosie Fordham",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Maddie Hooker",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Xeniya Shalygina",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Melnik",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadezhda Stepashkina",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Darya Ryazhko",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anastasiia Nikon",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Daryna Myhal",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sofiia Shkatula",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Yelizaveta Nopriienko",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Patrīcija Eiduka",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kitija Auziņa",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Linda Kaparkalēja",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Samanta Krampe",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anja Mandeljc",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Neža Žerjav",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Tia Janežič",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Lucija Medja",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Dinigeer Yilamujiang",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Chi Chunxue",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "He Kaile",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Wang Yundi",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Teresa Stadlober",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Heidi Weng",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jessie Diggins",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Johanna Matintalo",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadine Fähndrich",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kerttu Niskanen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Chi Chunxue",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Patrīcija Eiduka",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Ebba Andersson",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Delphine Claudel",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Rosie Brennan",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jonna Sundling",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Pia Fink",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Julia Kern",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kateřina Janatová",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jasmi Joensuu",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Caterina Ganz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Izabela Marcisz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Mariel Pulles",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Monika Skinder",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kaidy Kaasiku",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anja Weber",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadezhda Stepashkina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Yilamujiang Dinigeer",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anja Mandeljc",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Keidy Kaasiku",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kseniya Shalygina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Samanta Krampe",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kitija Auzina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Frida Karlsson",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Novie McCabe",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Laura Gimmler",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Martina Di Centa",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Nadja Kälin",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Neža Žerjav",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Linn Svahn",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Federica Cassol",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Iris De Martin Pinter",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Julie Pierrel",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Heidi Bucher",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Marie Jaklová",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Aleksandra Kołodziej",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Jasmine Drolet",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Alison Mackie",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sonjaa Schmidt",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Ellen Soehol Lie",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Teesi Tuul",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Darya Ryazhko",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Lucija Medja",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Melnik",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anastasiya Nikon",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sofiya Shkatula",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Tia Janežič",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Maddie Hooker",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Wang Yundi",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Yelizaveta Nopriyenko",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Daryna Myhal",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Linda Kaparkalēja",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "He Kaile",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Astrid Slind",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Karoline Simpson-Larsen",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Kristin Fosnæs",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Léonie Perry",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Liliane Gagnon",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Vilma Ryytty",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Marina Kälin",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Eliza Rucka-Michałek",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Helen Hoffmann",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Rosie Fordham",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Katharina Brudermann",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Phoebe Cridland",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Anna Milerská",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Lisa Achleitner",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Katharina Hennig Dotzler",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Cloé Pagnier",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+          "name": "Sandra Schützová",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
+    "2026-cross-country-women-team-sprint.json": {
+      "status": "review",
+      "fingerprint": "75af3fccef8c706a2edddb74d37ed4de73a2c26830a5a2c1f3c4d6094c96b0a0",
+      "issues": [
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jonna Sundling",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Maja Dahlqvist",
+          "noc": "SWE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadja Kälin",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadine Fähndrich",
+          "noc": "SUI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Laura Gimmler",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Coletta Rydzek",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Astrid Øyre Slind",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Julie Bjervig Drivenes",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jessie Diggins",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Julia Kern",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Alison Mackie",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Liliane Gagnon",
+          "noc": "CAN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Léonie Perry",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Mélissa Gal",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Caterina Ganz",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Iris De Martin Pinter",
+          "noc": "ITA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jasmi Joensuu",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jasmin Kähärä",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Heidi Bucher",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Magdalena Scherz",
+          "noc": "AUT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Izabela Marcisz",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Monika Skinder",
+          "noc": "POL",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Mariel Merlii Pulles",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Keidy Kaasiku",
+          "noc": "EST",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Kitija Auziņa",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Patrīcija Eiduka",
+          "noc": "LAT",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sandra Schützová",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Kateřina Janatová",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Dinigeer Yilamujiang",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Chi Chunxue",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lucija Medja",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Anja Mandeljc",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Darya Ryazhko",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadezhda Stepashkina",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Phoebe Cridland",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Rosie Fordham",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Tena Hadžić",
+          "noc": "CRO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Ema Sobol",
+          "noc": "CRO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Anastasiia Nikon",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sofiia Shkatula",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Eduarda Ribera",
+          "noc": "BRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Bruna Moura",
+          "noc": "BRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Eglė Savickaitė",
+          "noc": "LTU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Ieva Dainytė",
+          "noc": "LTU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Han Da-som",
+          "noc": "KOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lee Eui-jin",
+          "noc": "KOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nahiara Díaz Gonzalez",
+          "noc": "ARG",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Agustina Groetzner",
+          "noc": "ARG",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sára Pónya",
+          "noc": "HUN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lara Vanda Laczkó",
+          "noc": "HUN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Konstantina Charalampidou",
+          "noc": "GRE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nefeli Tita",
+          "noc": "GRE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": []
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jessie Diggins",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadine Fähndrich",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Chi Chunxue",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Patrīcija Eiduka",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jonna Sundling",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Maja Dahlqvist",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Julia Kern",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Kateřina Janatová",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jasmin Kähärä",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Jasmi Joensuu",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Caterina Ganz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Coletta Rydzek",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Izabela Marcisz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Mariel Pulles",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Monika Skinder",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadezhda Stepashkina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Yilamujiang Dinigeer",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Anja Mandeljc",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Keidy Kaasiku",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Tena Hadžić",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Han Da-Som",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Kitija Auzina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lee Ui-Jin",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Eglė Savickaitė",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nahiara Díaz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Ieva Dainytė",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nefeli Tita",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Eduarda Ribera",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Laura Gimmler",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Mélissa Gal",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Nadja Kälin",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sára Pónya",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Julie Bjervig Drivenes",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Iris De Martin Pinter",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Heidi Bucher",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Magdalena Scherz",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Alison Mackie",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Darya Ryazhko",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lucija Medja",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Anastasiya Nikon",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sofiya Shkatula",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Bruna Moura",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Ema Sobol",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Agustina Groetzner",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Astrid Slind",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Léonie Perry",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Liliane Gagnon",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Rosie Fordham",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Phoebe Cridland",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Konstantina Charalampidou",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Lara Vanda Laczkó",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "name": "Sandra Schützová",
           "reason": "raw participant missing from full phase batch"
         }
       ]
