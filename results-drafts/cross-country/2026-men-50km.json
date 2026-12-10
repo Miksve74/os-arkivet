@@ -8,12 +8,12 @@
   "comparisonUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49736&sectorcode=CC",
   "rights": "Private review draft. Wikipedia attribution CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); source-specific and third-party reuse review remains before public promotion. No FIS automated scraping.",
   "sourceVerified": false,
-  "note": "Manual transcription of result facts; compare raw identities, times and final official result-book revision before import. LAP retains the official classification rank but no invented finish time. FIS classifies bib 64 at 55 and bib 60 at 56; Wikipedia revision reverses them. Draft follows FIS; verify against results book.",
+  "note": "Rank, bib, nation, time and status checked against the official final classification. Draft only: exact raw identity matching, ranked LAP model, and reuse review remain before publication. Official report confirms 57 ranked including 14 LAP, 5 DNF and 3 DNS. Photo finish distinguishes ranks 33 and 34 at the same recorded time. Original PDF confirms bib 64 at rank 55 and bib 60 at rank 56.",
   "events": [
     {
       "event": "Cross Country Skiing 50 kilometres (Classical), Men",
       "title": "50 km klassiskt, herrar",
-      "sourcePage": "Final classification",
+      "sourcePage": "Official report v1.0, pp. 1–2",
       "date": "2026-02-21",
       "complete": false,
       "expectedRows": 65,
@@ -614,5 +614,26 @@
         }
       ]
     }
-  ]
+  ],
+  "officialReport": {
+    "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c35ebf85-64da-11f1-b635-1866da7ef77e.pdf",
+    "version": "1.0",
+    "pages": [
+      1,
+      2
+    ],
+    "checked": "2026-12-10",
+    "checkedFields": [
+      "rank",
+      "bib",
+      "NOC",
+      "finish time",
+      "status",
+      "entry and ranked counts"
+    ],
+    "entries": 65,
+    "ranked": 57,
+    "starters": 62,
+    "notes": "Official report confirms 57 ranked including 14 LAP, 5 DNF and 3 DNS. Photo finish distinguishes ranks 33 and 34 at the same recorded time. Original PDF confirms bib 64 at rank 55 and bib 60 at rank 56."
+  }
 }
