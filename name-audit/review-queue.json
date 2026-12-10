@@ -1,5 +1,145 @@
 {
   "cases": {
+    "CUB:93334": {
+      "candidates": [
+        {
+          "birthYear": 1937,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "93334",
+          "medalist": false,
+          "name": "Joaquín Pérez-Febles",
+          "noc": "CUB",
+          "olympediaId": "36422",
+          "original": "Joaqun Prez Febles",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q56254184",
+          "sport": "Rowing",
+          "year": "1956"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "93334",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "CUB",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "CUB:93365": {
+      "candidates": [
+        {
+          "birthYear": 1969,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "93365",
+          "medalist": true,
+          "name": "Luis Alberto Pérez-Rionda",
+          "noc": "CUB",
+          "olympediaId": "66823",
+          "original": "Luis Alberto Prez Rionda",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q264159",
+          "sport": "Athletics",
+          "year": "1996"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "93365",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "CUB",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "FIN:60783": {
+      "candidates": [
+        {
+          "birthYear": 1955,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "60783",
+          "medalist": true,
+          "name": "Marja-Liisa Kirvesniemi Hämäläinen",
+          "noc": "FIN",
+          "olympediaId": "81339",
+          "original": "Marja-Liisa Kirvesniemi-Hmlinen",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q234498",
+          "sport": "Cross Country Skiing",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "60783",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "FIN",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "FIN:68857": {
+      "candidates": [
+        {
+          "birthYear": 1984,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "68857",
+          "medalist": true,
+          "name": "Sami Lepistö",
+          "noc": "FIN",
+          "olympediaId": "119368",
+          "original": "Sami Lepist",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q944069",
+          "sport": "Ice Hockey",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "68857",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "FIN",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "FIN:73799": {
+      "candidates": [
+        {
+          "birthYear": 1983,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "73799",
+          "medalist": false,
+          "name": "Kaisa-Leena Mäkäräinen",
+          "noc": "FIN",
+          "olympediaId": "118530",
+          "original": "Kaisa Leena Mkrinen",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q240663",
+          "sport": "Biathlon",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "73799",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "FIN",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "FRG:112500": {
       "candidates": [
         {
@@ -50,6 +190,398 @@
       "id": "83165",
       "last_seen": "2026-12-10T04:07:25.782695+00:00",
       "noc": "FRG",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "GDR:102013": {
+      "candidates": [
+        {
+          "birthYear": 1954,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "102013",
+          "medalist": true,
+          "name": "Brigitte Rohde-Köhn",
+          "noc": "GDR",
+          "olympediaId": "69724",
+          "original": "Brigitte Rohde (-Khn)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q444287",
+          "sport": "Athletics",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "102013",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "GDR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "GDR:13405": {
+      "candidates": [
+        {
+          "birthYear": 1954,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "13405",
+          "medalist": true,
+          "name": "Anke Borchmann-Grünberg",
+          "noc": "GDR",
+          "olympediaId": "37527",
+          "original": "Anke Borchmann (Grnberg-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q541937",
+          "sport": "Rowing",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "13405",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "GDR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "GDR:49145": {
+      "candidates": [
+        {
+          "birthYear": 1963,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "49145",
+          "medalist": true,
+          "name": "Jörg Hoffmann",
+          "noc": "GDR",
+          "olympediaId": "86702",
+          "original": "Jrg Hoffmann",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q72320",
+          "sport": "Luge",
+          "year": "1984"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "49145",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "GDR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "GDR:83163": {
+      "candidates": [
+        {
+          "birthYear": 1943,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "83163",
+          "medalist": false,
+          "name": "Wolfgang Müller",
+          "noc": "GDR",
+          "olympediaId": "69845",
+          "original": "Wolfgang Mller",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q1630883",
+          "sport": "Athletics",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "83163",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "GDR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:110367": {
+      "candidates": [
+        {
+          "birthYear": 1941,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110367",
+          "medalist": false,
+          "name": "Árni Sigurðsson",
+          "noc": "ISL",
+          "olympediaId": "97526",
+          "original": "rni Sigursson",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q50529121",
+          "sport": "Alpine Skiing",
+          "year": "1964"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "110367",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:110375": {
+      "candidates": [
+        {
+          "birthYear": 1956,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110375",
+          "medalist": false,
+          "name": "Haukur Sigurðsson",
+          "noc": "ISL",
+          "olympediaId": "97528",
+          "original": "Haukur Sigursson",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q16557127",
+          "sport": "Cross Country Skiing",
+          "year": "1980"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "110375",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:110376": {
+      "candidates": [
+        {
+          "birthYear": 1930,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110376",
+          "medalist": false,
+          "name": "Haukur Sigurðsson",
+          "noc": "ISL",
+          "olympediaId": "97527",
+          "original": "Haukur Sigursson",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q11708706",
+          "sport": "Alpine Skiing",
+          "year": "1952"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "110376",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:110383": {
+      "candidates": [
+        {
+          "birthYear": 1975,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110383",
+          "medalist": true,
+          "name": "Sigfús Sigurðsson",
+          "noc": "ISL",
+          "olympediaId": "108715",
+          "original": "Sigfs Sigursson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q538397",
+          "sport": "Handball",
+          "year": "2004"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "110383",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:110384": {
+      "candidates": [
+        {
+          "birthYear": 1922,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110384",
+          "medalist": false,
+          "name": "Sigfús Sigurðsson",
+          "noc": "ISL",
+          "olympediaId": "71668",
+          "original": "Sigfs Sigursson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q20714074",
+          "sport": "Athletics",
+          "year": "1948"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "110384",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:11903": {
+      "candidates": [
+        {
+          "birthYear": 1949,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "11903",
+          "medalist": false,
+          "name": "Björgvin Björgvinsson",
+          "noc": "ISL",
+          "olympediaId": "32249",
+          "original": "Bjrgvin Bjrgvinsson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4845736",
+          "sport": "Handball",
+          "year": "1972"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "11903",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:11904": {
+      "candidates": [
+        {
+          "birthYear": 1980,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "11904",
+          "medalist": false,
+          "name": "Björgvin Björgvinsson",
+          "noc": "ISL",
+          "olympediaId": "101812",
+          "original": "Bjrgvin Bjrgvinsson",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q879491",
+          "sport": "Alpine Skiing",
+          "year": "2002"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "11904",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:44298": {
+      "candidates": [
+        {
+          "birthYear": 1920,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "44298",
+          "medalist": false,
+          "name": "Guðmundur Guðmundsson",
+          "noc": "ISL",
+          "olympediaId": "86283",
+          "original": "Gumundur Gumundsson",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q9282972",
+          "sport": "Alpine Skiing",
+          "year": "1948"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "44298",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:44299": {
+      "candidates": [
+        {
+          "birthYear": 1960,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "44299",
+          "medalist": false,
+          "name": "Guðmundur Guðmundsson",
+          "noc": "ISL",
+          "olympediaId": "32259",
+          "original": "Gumundur Gumundsson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q1557753",
+          "sport": "Handball",
+          "year": "1984"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "44299",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ISL:55845": {
+      "candidates": [
+        {
+          "birthYear": 1944,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "55845",
+          "medalist": false,
+          "name": "Stefán Jónsson",
+          "noc": "ISL",
+          "olympediaId": "32269",
+          "original": "Stefn Jnsson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4845779",
+          "sport": "Handball",
+          "year": "1972"
+        }
+      ],
+      "first_seen": "2026-12-10T06:02:26.001233+00:00",
+      "id": "55845",
+      "last_seen": "2026-12-10T06:02:26.001233+00:00",
+      "noc": "ISL",
       "reasons": [
         "raw_name_collision"
       ],
@@ -797,5 +1329,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-10T04:07:25.782695+00:00"
+  "updated": "2026-12-10T06:02:26.001233+00:00"
 }

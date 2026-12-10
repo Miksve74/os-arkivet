@@ -80,6 +80,19 @@
       "raw_ids": 3240,
       "reference_rows": 5688
     },
+    "CUB": {
+      "added": 110,
+      "attempts": 1,
+      "candidates": 113,
+      "complete": true,
+      "held": 2,
+      "last_error": null,
+      "last_run": "2026-12-10T06:02:26.001233+00:00",
+      "quality_version": 2,
+      "raw_ids": 1374,
+      "reference_people": 1261,
+      "reference_rows": 2296
+    },
     "DEN": {
       "added": 0,
       "attempts": 3,
@@ -103,13 +116,16 @@
     },
     "FIN": {
       "added": 76,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 80,
       "complete": true,
       "held": 3,
-      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "last_error": null,
+      "last_run": "2026-12-10T06:02:26.001233+00:00",
+      "quality_version": 2,
       "raw_ids": 2607,
-      "reference_rows": 28720
+      "reference_people": 2893,
+      "reference_rows": 24190
     },
     "FRA": {
       "added": 620,
@@ -144,6 +160,19 @@
       "raw_ids": 6792,
       "reference_rows": 11962
     },
+    "GDR": {
+      "added": 136,
+      "attempts": 1,
+      "candidates": 140,
+      "complete": true,
+      "held": 4,
+      "last_error": null,
+      "last_run": "2026-12-10T06:02:26.001233+00:00",
+      "quality_version": 2,
+      "raw_ids": 1360,
+      "reference_people": 1694,
+      "reference_rows": 2488
+    },
     "GER": {
       "added": 0,
       "attempts": 3,
@@ -176,13 +205,16 @@
     },
     "ISL": {
       "added": 141,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 151,
       "complete": true,
       "held": 10,
-      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "last_error": null,
+      "last_run": "2026-12-10T06:02:26.001233+00:00",
+      "quality_version": 2,
       "raw_ids": 315,
-      "reference_rows": 1085
+      "reference_people": 303,
+      "reference_rows": 825
     },
     "ITA": {
       "added": 55,
@@ -249,6 +281,19 @@
       "raw_ids": 2498,
       "reference_people": 2742,
       "reference_rows": 28454
+    },
+    "NZL": {
+      "added": 1,
+      "attempts": 1,
+      "candidates": 1,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-10T06:02:26.001233+00:00",
+      "quality_version": 2,
+      "raw_ids": 1607,
+      "reference_people": 1796,
+      "reference_rows": 3325
     },
     "POL": {
       "added": 584,
@@ -341,34 +386,25 @@
     }
   },
   "last_batch": {
-    "added": 165,
-    "candidates": 457,
-    "created": "2026-12-10T04:07:25.782695+00:00",
-    "errors": [
-      {
-        "error": "UKR: rate limited; resume 1950-1960",
-        "noc": "UKR"
-      },
-      {
-        "error": "SWE: time budget; resume 1920-1930",
-        "noc": "SWE"
-      }
-    ],
-    "held": 24
+    "added": 247,
+    "candidates": 485,
+    "created": "2026-12-10T06:02:26.001233+00:00",
+    "errors": [],
+    "held": 19
   },
   "metrics": {
-    "coverage_gated_countries": 3,
-    "legacy_provisional_countries": 25,
-    "legacy_reported_held_not_yet_recovered": 231,
-    "open_review_cases": 27,
-    "open_review_unique_ids": 27,
+    "coverage_gated_countries": 8,
+    "legacy_provisional_countries": 23,
+    "legacy_reported_held_not_yet_recovered": 218,
+    "open_review_cases": 46,
+    "open_review_unique_ids": 46,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 5439,
-    "registered_correction_entries": 5441,
-    "unique_ids_in_coverage_gated_countries": 5970,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 94622,
-    "unique_ids_not_yet_in_coverage_gated_countries": 151407,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 62755
+    "registered_corrected_unique_raw_ids": 5686,
+    "registered_correction_entries": 5688,
+    "unique_ids_in_coverage_gated_countries": 13232,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 98944,
+    "unique_ids_not_yet_in_coverage_gated_countries": 144145,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 58433
   },
   "schema": 1
 }
