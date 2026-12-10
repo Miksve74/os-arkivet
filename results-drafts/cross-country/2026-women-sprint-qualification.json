@@ -8,7 +8,7 @@
   "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49724&sectorcode=CC",
   "overallSource": "https://www.fis-ski.com/DB/general/results.html?raceid=49726&sectorcode=CC",
   "comparisonUrl": "https://en.wikipedia.org/wiki/Cross-country_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Women%27s_sprint",
-  "note": "Private phase review draft: qualification times calculated in integer centiseconds from official leader time and gaps; qualification seed is not overall rank. Heat results and validation/UI upgrade remain. For men, official qualifying report lists some same displayed times at different ranks by tie-break; overall shared 31st preserved.",
+  "note": "Private phase review draft: qualification times and heat times derived in integer centiseconds from official leader times and gaps. Separate overall rank, qualification rank and heat place. PF retains official photo finish place; RAL retains jury result without fabricated time or heat rank. Requires importer/UI phase upgrade and independent source/ID review before publication.",
   "rows": [
     {
       "name": "Linn Svahn",
@@ -20,7 +20,33 @@
         "time": "3:36.21",
         "bib": 8,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 1,
+          "status": "OK",
+          "time": "3:55.44",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 2,
+          "status": "OK",
+          "time": "4:10.36",
+          "gapSeconds": 0.76
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 1,
+          "status": "OK",
+          "time": "4:03.05",
+          "gapSeconds": 0
+        }
+      ]
     },
     {
       "name": "Jonna Sundling",
@@ -32,7 +58,33 @@
         "time": "3:37.24",
         "bib": 24,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 1,
+          "status": "OK",
+          "time": "3:55.29",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 1,
+          "status": "OK",
+          "time": "4:09.60",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 2,
+          "status": "OK",
+          "time": "4:04.64",
+          "gapSeconds": 1.59
+        }
+      ]
     },
     {
       "name": "Maja Dahlqvist",
@@ -44,7 +96,33 @@
         "time": "3:41.47",
         "bib": 18,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 1,
+          "status": "OK",
+          "time": "3:58.22",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 2,
+          "status": "OK",
+          "time": "4:14.85",
+          "gapSeconds": 1.69
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 3,
+          "status": "OK",
+          "time": "4:07.88",
+          "gapSeconds": 4.83
+        }
+      ]
     },
     {
       "name": "Julie Bjervig Drivenes",
@@ -52,11 +130,37 @@
       "overallRank": 4,
       "stage": "final",
       "qualification": {
-        "rank": 15,
-        "time": "3:45.34",
-        "bib": 27,
+        "rank": 14,
+        "time": "3:45.25",
+        "bib": 31,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 3,
+          "status": "OK",
+          "time": "3:55.88",
+          "gapSeconds": 0.71
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 1,
+          "status": "OK",
+          "time": "4:13.16",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 4,
+          "status": "OK",
+          "time": "4:11.74",
+          "gapSeconds": 8.69
+        }
+      ]
     },
     {
       "name": "Kristine Stavås Skistad",
@@ -68,7 +172,33 @@
         "time": "3:45.48",
         "bib": 14,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 2,
+          "status": "OK",
+          "time": "3:56.05",
+          "gapSeconds": 0.76
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 3,
+          "status": "OK",
+          "time": "4:10.75",
+          "gapSeconds": 1.15
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:32.47",
+          "gapSeconds": 29.42
+        }
+      ]
     },
     {
       "name": "Julia Kern",
@@ -80,7 +210,33 @@
         "time": "3:48.77",
         "bib": 29,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 3,
+          "status": "OK",
+          "time": "3:56.32",
+          "gapSeconds": 0.88
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 4,
+          "status": "OK",
+          "time": "4:12.32",
+          "gapSeconds": 2.72
+        },
+        {
+          "phase": "final",
+          "heat": 1,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:43.41",
+          "gapSeconds": 40.36
+        }
+      ]
     },
     {
       "name": "Laura Gimmler",
@@ -92,7 +248,25 @@
         "time": "3:45.81",
         "bib": 12,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 2,
+          "status": "OK",
+          "time": "3:55.58",
+          "gapSeconds": 0.41
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 3,
+          "status": "OK",
+          "time": "4:15.48",
+          "gapSeconds": 2.32
+        }
+      ]
     },
     {
       "name": "Coletta Rydzek",
@@ -104,7 +278,25 @@
         "time": "3:47.80",
         "bib": 16,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 1,
+          "status": "OK",
+          "time": "3:57.75",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 4,
+          "status": "OK",
+          "time": "4:17.67",
+          "gapSeconds": 4.51
+        }
+      ]
     },
     {
       "name": "Caterina Ganz",
@@ -116,7 +308,25 @@
         "time": "3:42.13",
         "bib": 17,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 2,
+          "status": "OK",
+          "time": "3:56.05",
+          "gapSeconds": 0.61
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:12.52",
+          "gapSeconds": 2.92
+        }
+      ]
     },
     {
       "name": "Milla Grosberghaugen Andreassen",
@@ -128,7 +338,26 @@
         "time": "3:44.18",
         "bib": 9,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 2,
+          "status": "OK",
+          "time": "3:57.92",
+          "gapSeconds": 0.17,
+          "photoFinish": true
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:19.06",
+          "gapSeconds": 5.9
+        }
+      ]
     },
     {
       "name": "Federica Cassol",
@@ -140,7 +369,25 @@
         "time": "3:42.48",
         "bib": 20,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 2,
+          "status": "OK",
+          "time": "3:59.10",
+          "gapSeconds": 0.88
+        },
+        {
+          "phase": "semifinal",
+          "heat": 2,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:33.14",
+          "gapSeconds": 19.98
+        }
+      ]
     },
     {
       "name": "Johanna Matintalo",
@@ -152,7 +399,25 @@
         "time": "3:42.80",
         "bib": 26,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 1,
+          "status": "OK",
+          "time": "3:55.17",
+          "gapSeconds": 0
+        },
+        {
+          "phase": "semifinal",
+          "heat": 1,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:16.74",
+          "gapSeconds": 7.14
+        }
+      ]
     },
     {
       "name": "Johanna Hagström",
@@ -164,7 +429,18 @@
         "time": "3:38.85",
         "bib": 28,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 3,
+          "status": "OK",
+          "time": "3:57.96",
+          "gapSeconds": 0.21,
+          "photoFinish": true
+        }
+      ]
     },
     {
       "name": "Jasmi Joensuu",
@@ -176,7 +452,17 @@
         "time": "3:39.64",
         "bib": 6,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 3,
+          "status": "OK",
+          "time": "3:56.59",
+          "gapSeconds": 1.3
+        }
+      ]
     },
     {
       "name": "Kateřina Janatová",
@@ -188,7 +474,17 @@
         "time": "3:47.84",
         "bib": 15,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 3,
+          "status": "OK",
+          "time": "3:59.20",
+          "gapSeconds": 0.98
+        }
+      ]
     },
     {
       "name": "Iris De Martin Pinter",
@@ -200,7 +496,17 @@
         "time": "3:46.30",
         "bib": 2,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 4,
+          "status": "OK",
+          "time": "3:59.25",
+          "gapSeconds": 1.5
+        }
+      ]
     },
     {
       "name": "Jessie Diggins",
@@ -212,7 +518,17 @@
         "time": "3:46.67",
         "bib": 30,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 4,
+          "status": "OK",
+          "time": "3:59.33",
+          "gapSeconds": 1.11
+        }
+      ]
     },
     {
       "name": "Anja Weber",
@@ -224,7 +540,17 @@
         "time": "3:47.27",
         "bib": 10,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 4,
+          "status": "OK",
+          "time": "3:56.54",
+          "gapSeconds": 1.1
+        }
+      ]
     },
     {
       "name": "Samantha Smith",
@@ -236,7 +562,17 @@
         "time": "3:47.97",
         "bib": 5,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 4,
+          "status": "OK",
+          "time": "3:59.07",
+          "gapSeconds": 3.78
+        }
+      ]
     },
     {
       "name": "Lea Fischer",
@@ -248,7 +584,17 @@
         "time": "3:48.82",
         "bib": 13,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 4,
+          "status": "OK",
+          "time": "4:00.74",
+          "gapSeconds": 5.57
+        }
+      ]
     },
     {
       "name": "Nadine Fähndrich",
@@ -260,7 +606,17 @@
         "time": "3:39.87",
         "bib": 4,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 5,
+          "status": "OK",
+          "time": "3:57.49",
+          "gapSeconds": 2.05
+        }
+      ]
     },
     {
       "name": "Nicole Monsorno",
@@ -272,7 +628,17 @@
         "time": "3:39.97",
         "bib": 11,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:00.68",
+          "gapSeconds": 5.39
+        }
+      ]
     },
     {
       "name": "Jasmin Kähärä",
@@ -280,11 +646,21 @@
       "overallRank": 23,
       "stage": "quarterfinal",
       "qualification": {
-        "rank": 14,
-        "time": "3:45.25",
-        "bib": 31,
+        "rank": 13,
+        "time": "3:45.12",
+        "bib": 22,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:00.49",
+          "gapSeconds": 2.27
+        }
+      ]
     },
     {
       "name": "Amanda Saari",
@@ -292,11 +668,21 @@
       "overallRank": 24,
       "stage": "quarterfinal",
       "qualification": {
-        "rank": 13,
-        "time": "3:45.12",
-        "bib": 22,
+        "rank": 15,
+        "time": "3:45.34",
+        "bib": 27,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:03.86",
+          "gapSeconds": 8.69
+        }
+      ]
     },
     {
       "name": "Ingrid Bergene Aabrekk",
@@ -308,7 +694,17 @@
         "time": "3:46.94",
         "bib": 25,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 5,
+          "status": "OK",
+          "time": "4:00.47",
+          "gapSeconds": 2.72
+        }
+      ]
     },
     {
       "name": "Mélissa Gal",
@@ -320,7 +716,17 @@
         "time": "3:43.39",
         "bib": 23,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 3,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:07.84",
+          "gapSeconds": 12.67
+        }
+      ]
     },
     {
       "name": "Julie Pierrel",
@@ -332,7 +738,17 @@
         "time": "3:46.22",
         "bib": 36,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 5,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:13.57",
+          "gapSeconds": 15.82
+        }
+      ]
     },
     {
       "name": "Sofie Krehl",
@@ -344,7 +760,17 @@
         "time": "3:46.81",
         "bib": 19,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 2,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:04.40",
+          "gapSeconds": 8.96
+        }
+      ]
     },
     {
       "name": "Heidi Bucher",
@@ -356,7 +782,17 @@
         "time": "3:48.73",
         "bib": 47,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 4,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:06.62",
+          "gapSeconds": 8.4
+        }
+      ]
     },
     {
       "name": "Lauren Jortberg",
@@ -368,7 +804,17 @@
         "time": "3:49.23",
         "bib": 41,
         "status": "OK"
-      }
+      },
+      "heats": [
+        {
+          "phase": "quarterfinal",
+          "heat": 1,
+          "rank": 6,
+          "status": "OK",
+          "time": "4:00.89",
+          "gapSeconds": 5.6
+        }
+      ]
     },
     {
       "name": "Alina Meier",
@@ -1076,5 +1522,7 @@
         "bib": 84
       }
     }
-  ]
+  ],
+  "heatSource": "https://medias3.fis-ski.com/pdf/2026/CC/2465/2026CC2465RL.pdf",
+  "heatReportVersion": "74D v1.0"
 }
