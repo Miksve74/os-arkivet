@@ -14,7 +14,8 @@
       "codex": 2461,
       "starters": 70,
       "format": "distance",
-      "state": "source-identified"
+      "state": "classification-draft",
+      "rows": 70
     },
     {
       "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
@@ -22,7 +23,8 @@
       "codex": 2462,
       "starters": 74,
       "format": "distance",
-      "state": "source-identified"
+      "state": "classification-draft",
+      "rows": 75
     },
     {
       "event": "Cross Country Skiing Sprint (Classical), Women",
@@ -113,5 +115,5 @@
       "state": "official-report-checked-draft"
     }
   ],
-  "next": "Inspect 10 km import validation and resolve only independently evidenced raw ID conflicts. Implement ranked LAP support through importer, supplement validation, UI and replay before submitting the already checked 50 km drafts. Then skiathlon, sprint, relays and team sprint."
+  "next": "Check 10 km alias retry. Add ranked LAP support for four distance races before submitting skiathlon and 50 km drafts."
 }
