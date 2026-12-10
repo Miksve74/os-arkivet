@@ -1,4 +1,75 @@
 {
   "schema": 1,
-  "blocked": {}
+  "blocked": {
+    "2026-cross-country-men-50km.json": {
+      "status": "review",
+      "fingerprint": "a19582666b8c47e9a5e0fe343f7af3ad840d787c09fa6cefb013cf681e833aa3",
+      "issues": [
+        {
+          "event": "Cross Country Skiing 50 kilometres (Classical), Men",
+          "name": "Jakob Elias Moch",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143961",
+              "rawName": "Florian Notz",
+              "medal": ""
+            },
+            {
+              "id": "143962",
+              "rawName": "Friedrich Moch",
+              "medal": ""
+            },
+            {
+              "id": "149366",
+              "rawName": "Jakob Moch",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Classical), Men",
+          "name": "Jakob Moch",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
+    "2026-cross-country-men-skiathlon.json": {
+      "status": "review",
+      "fingerprint": "66f000a3f9a5578e4fa7625f901a9e4197fc5dfee898396c123ea193721d9ffd",
+      "issues": [
+        {
+          "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
+          "name": "Jakob Elias Moch",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143961",
+              "rawName": "Florian Notz",
+              "medal": ""
+            },
+            {
+              "id": "143962",
+              "rawName": "Friedrich Moch",
+              "medal": ""
+            },
+            {
+              "id": "149366",
+              "rawName": "Jakob Moch",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
+          "name": "Jakob Moch",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    }
+  }
 }

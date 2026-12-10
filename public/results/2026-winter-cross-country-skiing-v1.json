@@ -3,7 +3,7 @@
   "year": "2026",
   "season": "Winter",
   "sport": "Cross Country Skiing",
-  "source": "Milano Cortina 2026 official results, individual 10 km freestyle; Wikipedia contributors (name spelling comparison) (https://www.langrenn.com/wp-content/uploads/sites/15/2026/02/2026CC2468RL.pdf); Milano Cortina 2026 official results, individual 10 km freestyle; Wikipedia contributors (name spelling comparison) (https://www.maastohiihto.com/wp-content/uploads/sites/16/2026/02/2026CC2467RL.pdf)",
+  "source": "Milano Cortina 2026 official results, individual 10 km freestyle; Wikipedia contributors (name spelling comparison) (https://www.langrenn.com/wp-content/uploads/sites/15/2026/02/2026CC2468RL.pdf); Milano Cortina 2026 official results, individual 10 km freestyle; Wikipedia contributors (name spelling comparison) (https://www.maastohiihto.com/wp-content/uploads/sites/16/2026/02/2026CC2467RL.pdf); Milano Cortina 2026 official individual cross-country results, FIS; attributed name comparison (https://www.fis-ski.com/DB/v2/download/competition-attachment/c35ecdcf-64da-11f1-b635-1866da7ef77e.pdf); Milano Cortina 2026 official individual cross-country results, FIS; attributed name comparison (https://www.fis-ski.com/DB/general/results.html?raceid=49722&sectorcode=CC)",
   "note": "All ranks, bibs, NOCs, finish times and statuses transcribed from the official v1.0 report, pp. 1–3, compared with attributed Wikipedia classification. No guessed athlete IDs. The importer must verify all identities and medals against pinned data before publication.",
   "events": [
     {
@@ -2036,6 +2036,1034 @@
         }
       ],
       "date": "2026-02-12"
+    },
+    {
+      "event": "Cross Country Skiing 50 kilometres (Classical), Women",
+      "title": "50 km klassiskt, damer",
+      "sourcePage": "73E v1.0, pp. 1–2",
+      "source": "Milano Cortina 2026 official individual cross-country results, FIS; attributed name comparison (https://www.fis-ski.com/DB/v2/download/competition-attachment/c35ecdcf-64da-11f1-b635-1866da7ef77e.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "136637",
+          "name": "Ebba Andersson",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:16:28.2"
+        },
+        {
+          "id": "129619",
+          "name": "Heidi Weng",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "2:18:43.5"
+        },
+        {
+          "id": "144039",
+          "name": "Nadja Kälin",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:23:09.7"
+        },
+        {
+          "id": "149421",
+          "name": "Kristin Austgulen Fosnæs",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:12.1"
+        },
+        {
+          "id": "136584",
+          "name": "Jessie Diggins",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:14.6"
+        },
+        {
+          "id": "114156",
+          "name": "Teresa Stadlober",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:23.9"
+        },
+        {
+          "id": "136596",
+          "name": "Kerttu Niskanen",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:27.2"
+        },
+        {
+          "id": "149428",
+          "name": "Eliza Rucka-Michałek",
+          "noc": "POL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:47.6"
+        },
+        {
+          "id": "149446",
+          "name": "Katharina Hennig Dotzler",
+          "noc": "GER",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "2:25:16.4"
+        },
+        {
+          "id": "143968",
+          "name": "Emma Ribom",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "2:25:18.6"
+        },
+        {
+          "id": "136625",
+          "name": "Patrīcija Eiduka",
+          "noc": "LAT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "2:25:42.1"
+        },
+        {
+          "id": "149447",
+          "name": "Cloé Pagnier",
+          "noc": "FRA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "2:27:52.1"
+        },
+        {
+          "id": "144005",
+          "name": "Keidy Kaasiku",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "2:28:54.3"
+        },
+        {
+          "id": "149420",
+          "name": "Karoline Simpson-Larsen",
+          "noc": "NOR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "2:29:30.3"
+        },
+        {
+          "id": "136675",
+          "name": "Rosie Brennan",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "2:29:30.8"
+        },
+        {
+          "id": "136674",
+          "name": "Anna Comarella",
+          "noc": "ITA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "2:31:01.4"
+        },
+        {
+          "id": "149390",
+          "name": "Jasmine Drolet",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "2:31:34.1"
+        },
+        {
+          "id": "149448",
+          "name": "Sandra Schützová",
+          "noc": "CZE",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "2:31:38.8"
+        },
+        {
+          "id": "144033",
+          "name": "Hailey Swirbul",
+          "noc": "USA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "2:32:09.7"
+        },
+        {
+          "id": "143996",
+          "name": "Kaidy Kaasiku",
+          "noc": "EST",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:32.0"
+        },
+        {
+          "id": "149427",
+          "name": "Krista Pärmäkoski",
+          "noc": "FIN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:38.5"
+        },
+        {
+          "id": "149396",
+          "name": "Sophia Tsu Velicer",
+          "noc": "TPE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "2:34:01.5"
+        },
+        {
+          "id": "144040",
+          "name": "Masae Tsuchiya",
+          "noc": "JPN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "2:34:23.9"
+        },
+        {
+          "id": "136652",
+          "name": "Barbora Havlíčková",
+          "noc": "CZE",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "2:34:32.5"
+        },
+        {
+          "id": "149392",
+          "name": "Sonjaa Schmidt",
+          "noc": "CAN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "2:34:44.7"
+        },
+        {
+          "id": "149432",
+          "name": "Kendall Kramer",
+          "noc": "USA",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "2:35:00.4"
+        },
+        {
+          "id": "144035",
+          "name": "Katherine Stewart-Jones",
+          "noc": "CAN",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "2:36:35.1"
+        },
+        {
+          "id": "149449",
+          "name": "Amelia Wells",
+          "noc": "CAN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "2:36:47.9"
+        },
+        {
+          "id": "149431",
+          "name": "Rosie Fordham",
+          "noc": "AUS",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "2:38:30.6"
+        },
+        {
+          "id": "149397",
+          "name": "Teesi Tuul",
+          "noc": "EST",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "2:39:07.5"
+        },
+        {
+          "id": "143999",
+          "name": "Nadezhda Stepashkina",
+          "noc": "KAZ",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "2:40:22.6"
+        },
+        {
+          "id": "149384",
+          "name": "Justine Gaillard",
+          "noc": "FRA",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "2:45:17.7"
+        },
+        {
+          "id": "136622",
+          "name": "Chi Chunxue",
+          "noc": "CHN",
+          "rank": 33,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144045",
+          "name": "Neža Žerjav",
+          "noc": "SLO",
+          "rank": 34,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149401",
+          "name": "Anna Melnik",
+          "noc": "KAZ",
+          "rank": 35,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144001",
+          "name": "Dinigeer Yilamujiang",
+          "noc": "CHN",
+          "rank": 36,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149411",
+          "name": "Wang Yundi",
+          "noc": "CHN",
+          "rank": 37,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149416",
+          "name": "He Kaile",
+          "noc": "CHN",
+          "rank": 38,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149419",
+          "name": "Astrid Øyre Slind",
+          "noc": "NOR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "136594",
+          "name": "Johanna Matintalo",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "149386",
+          "name": "Dariya Nepryaeva",
+          "noc": "AIN",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        },
+        {
+          "id": "144028",
+          "name": "Frida Karlsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "143966",
+          "name": "Jonna Sundling",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "144027",
+          "name": "Katherine Sauerbrey",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "149380",
+          "name": "Julie Pierrel",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "cross-country-ranked-lap",
+      "date": "2026-02-22",
+      "note": "Varvad (LAP) enligt officiell klassificering; placering bibehållen utan sluttid."
+    },
+    {
+      "event": "Cross Country Skiing Skiathlon (20 kilometres), Women",
+      "title": "Skiathlon 20 km, damer",
+      "sourcePage": "Official final classification",
+      "source": "Milano Cortina 2026 official individual cross-country results, FIS; attributed name comparison (https://www.fis-ski.com/DB/general/results.html?raceid=49722&sectorcode=CC)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "144028",
+          "name": "Frida Karlsson",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "53:45.2"
+        },
+        {
+          "id": "136637",
+          "name": "Ebba Andersson",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "54:36.2"
+        },
+        {
+          "id": "129619",
+          "name": "Heidi Weng",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "55:11.9"
+        },
+        {
+          "id": "144039",
+          "name": "Nadja Kälin",
+          "noc": "SUI",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "55:36.7"
+        },
+        {
+          "id": "136596",
+          "name": "Kerttu Niskanen",
+          "noc": "FIN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "55:39.2"
+        },
+        {
+          "id": "149419",
+          "name": "Astrid Øyre Slind",
+          "noc": "NOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "55:41.3"
+        },
+        {
+          "id": "143976",
+          "name": "Kateřina Janatová",
+          "noc": "CZE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "55:59.0"
+        },
+        {
+          "id": "136584",
+          "name": "Jessie Diggins",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "56:06.3"
+        },
+        {
+          "id": "114156",
+          "name": "Teresa Stadlober",
+          "noc": "AUT",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "56:11.6"
+        },
+        {
+          "id": "149421",
+          "name": "Kristin Austgulen Fosnæs",
+          "noc": "NOR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "56:25.6"
+        },
+        {
+          "id": "143966",
+          "name": "Jonna Sundling",
+          "noc": "SWE",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "56:49.5"
+        },
+        {
+          "id": "143973",
+          "name": "Pia Fink",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "56:50.1"
+        },
+        {
+          "id": "149420",
+          "name": "Karoline Simpson-Larsen",
+          "noc": "NOR",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "56:57.8"
+        },
+        {
+          "id": "149423",
+          "name": "Moa Ilar",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "57:26.2"
+        },
+        {
+          "id": "149425",
+          "name": "Vilma Ryytty",
+          "noc": "FIN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "57:37.3"
+        },
+        {
+          "id": "149422",
+          "name": "Léonie Perry",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "57:40.4"
+        },
+        {
+          "id": "149386",
+          "name": "Dariya Nepryaeva",
+          "noc": "AIN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "57:41.3"
+        },
+        {
+          "id": "149429",
+          "name": "Helen Hoffmann",
+          "noc": "GER",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "57:44.6"
+        },
+        {
+          "id": "149426",
+          "name": "Marina Kälin",
+          "noc": "SUI",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "57:46.5"
+        },
+        {
+          "id": "149427",
+          "name": "Krista Pärmäkoski",
+          "noc": "FIN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "57:46.7"
+        },
+        {
+          "id": "149380",
+          "name": "Julie Pierrel",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "57:47.5"
+        },
+        {
+          "id": "149391",
+          "name": "Alison Mackie",
+          "noc": "CAN",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "57:48.3"
+        },
+        {
+          "id": "136625",
+          "name": "Patrīcija Eiduka",
+          "noc": "LAT",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "58:02.4"
+        },
+        {
+          "id": "143975",
+          "name": "Julia Kern",
+          "noc": "USA",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "58:02.4"
+        },
+        {
+          "id": "143997",
+          "name": "Anja Weber",
+          "noc": "SUI",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "58:05.8"
+        },
+        {
+          "id": "144031",
+          "name": "Novie McCabe",
+          "noc": "USA",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "58:06.1"
+        },
+        {
+          "id": "149447",
+          "name": "Cloé Pagnier",
+          "noc": "FRA",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "58:29.4"
+        },
+        {
+          "id": "144036",
+          "name": "Martina Di Centa",
+          "noc": "ITA",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "58:35.2"
+        },
+        {
+          "id": "149428",
+          "name": "Eliza Rucka-Michałek",
+          "noc": "POL",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "58:35.5"
+        },
+        {
+          "id": "149446",
+          "name": "Katharina Hennig Dotzler",
+          "noc": "GER",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "58:45.6"
+        },
+        {
+          "id": "136651",
+          "name": "Delphine Claudel",
+          "noc": "FRA",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "59:00.3"
+        },
+        {
+          "id": "149448",
+          "name": "Sandra Schützová",
+          "noc": "CZE",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "59:18.5"
+        },
+        {
+          "id": "144027",
+          "name": "Katherine Sauerbrey",
+          "noc": "GER",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "59:26.9"
+        },
+        {
+          "id": "144056",
+          "name": "Hanna Karaliova",
+          "noc": "AIN",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "59:45.6"
+        },
+        {
+          "id": "144040",
+          "name": "Masae Tsuchiya",
+          "noc": "JPN",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "59:50.4"
+        },
+        {
+          "id": "136674",
+          "name": "Anna Comarella",
+          "noc": "ITA",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "59:53.7"
+        },
+        {
+          "id": "136675",
+          "name": "Rosie Brennan",
+          "noc": "USA",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:06.0"
+        },
+        {
+          "id": "149390",
+          "name": "Jasmine Drolet",
+          "noc": "CAN",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:18.8"
+        },
+        {
+          "id": "136652",
+          "name": "Barbora Havlíčková",
+          "noc": "CZE",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:28.5"
+        },
+        {
+          "id": "149430",
+          "name": "Vilma Nissinen",
+          "noc": "FIN",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:37.7"
+        },
+        {
+          "id": "143990",
+          "name": "Monika Skinder",
+          "noc": "POL",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:06.2"
+        },
+        {
+          "id": "149383",
+          "name": "Anna Pryce",
+          "noc": "GBR",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:09.5"
+        },
+        {
+          "id": "143996",
+          "name": "Kaidy Kaasiku",
+          "noc": "EST",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:18.5"
+        },
+        {
+          "id": "149394",
+          "name": "Gina del Rio",
+          "noc": "AND",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:36.0"
+        },
+        {
+          "id": "144035",
+          "name": "Katherine Stewart-Jones",
+          "noc": "CAN",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:47.4"
+        },
+        {
+          "id": "149450",
+          "name": "Fabienne Alder",
+          "noc": "SUI",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:51.5"
+        },
+        {
+          "id": "144005",
+          "name": "Keidy Kaasiku",
+          "noc": "EST",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:51.7"
+        },
+        {
+          "id": "149437",
+          "name": "Maria Gismondi",
+          "noc": "ITA",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:11.9"
+        },
+        {
+          "id": "149431",
+          "name": "Rosie Fordham",
+          "noc": "AUS",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:17.8"
+        },
+        {
+          "id": "149449",
+          "name": "Amelia Wells",
+          "noc": "CAN",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:29.4"
+        },
+        {
+          "id": "149435",
+          "name": "Anna Milerská",
+          "noc": "CZE",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:04.4"
+        },
+        {
+          "id": "149396",
+          "name": "Sophia Tsu Velicer",
+          "noc": "TPE",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:57.5"
+        },
+        {
+          "id": "144008",
+          "name": "Xeniya Shalygina",
+          "noc": "KAZ",
+          "rank": 53,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144017",
+          "name": "Lee Eui-jin",
+          "noc": "KOR",
+          "rank": 54,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "136622",
+          "name": "Chi Chunxue",
+          "noc": "CHN",
+          "rank": 55,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144045",
+          "name": "Neža Žerjav",
+          "noc": "SLO",
+          "rank": 56,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149395",
+          "name": "Ellen Søhol Lie",
+          "noc": "AUS",
+          "rank": 57,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149434",
+          "name": "Phoebe Cridland",
+          "noc": "AUS",
+          "rank": 58,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149406",
+          "name": "Maddie Hooker",
+          "noc": "AUS",
+          "rank": 59,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "143999",
+          "name": "Nadezhda Stepashkina",
+          "noc": "KAZ",
+          "rank": 60,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149402",
+          "name": "Anastasiia Nikon",
+          "noc": "UKR",
+          "rank": 61,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149411",
+          "name": "Wang Yundi",
+          "noc": "CHN",
+          "rank": 62,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149413",
+          "name": "Daryna Myhal",
+          "noc": "UKR",
+          "rank": 63,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149416",
+          "name": "He Kaile",
+          "noc": "CHN",
+          "rank": 64,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144015",
+          "name": "Han Da-som",
+          "noc": "KOR",
+          "rank": 65,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149399",
+          "name": "Teiloora Ojaste",
+          "noc": "EST",
+          "rank": 66,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149404",
+          "name": "Sofiia Shkatula",
+          "noc": "UKR",
+          "rank": 67,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "144001",
+          "name": "Dinigeer Yilamujiang",
+          "noc": "CHN",
+          "rank": 68,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "38179",
+          "name": "Katya Galstyan",
+          "noc": "ARM",
+          "rank": 69,
+          "status": "LAP",
+          "medal": ""
+        },
+        {
+          "id": "149412",
+          "name": "Yelizaveta Nopriienko",
+          "noc": "UKR",
+          "rank": 70,
+          "status": "LAP",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "cross-country-ranked-lap",
+      "date": "2026-02-07",
+      "note": "Varvad (LAP) enligt officiell klassificering; placering bibehållen utan sluttid."
     }
   ]
 }
