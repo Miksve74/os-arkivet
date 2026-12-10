@@ -1,0 +1,976 @@
+{
+  "schema": 1,
+  "year": "2022",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "Cross-country skiing at the 2022 Winter Olympics – Men's team sprint — Wikipedia contributors; pinned revision 1353354835",
+  "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1353354835",
+  "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b988aa-64da-11f1-b635-1866da7ef77e.pdf",
+  "officialOverall": null,
+  "sourceVerified": false,
+  "rights": "Private comparison draft; CC BY-SA 4.0 for Wikipedia contributions; review underlying source rights and independently verify each result before promotion.",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "events": [
+    {
+      "event": "Cross Country Skiing Team Sprint (Classical), Men",
+      "date": "2022-02-16",
+      "title": "Cross Country Skiing Team Sprint (Classical), Men",
+      "complete": false,
+      "expectedRows": 50,
+      "resultType": "time",
+      "note": null,
+      "rows": [
+        {
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "time": "19:22.99",
+          "bib": "1",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 1,
+            "time": "20:17.28",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Erik Valnes",
+          "medal": "Gold",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "time": "19:22.99",
+          "bib": "1",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 1,
+            "time": "20:17.28",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Johannes Høsflot Klæbo",
+          "medal": "Gold",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "rank": 2,
+          "status": "OK",
+          "time": "19:25.45",
+          "bib": "2",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 3,
+            "time": "20:17.81",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Iivo Niskanen",
+          "medal": "Silver",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "rank": 2,
+          "status": "OK",
+          "time": "19:25.45",
+          "bib": "2",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 3,
+            "time": "20:17.81",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Joni Mäki",
+          "medal": "Silver",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROC",
+          "rank": 3,
+          "status": "OK",
+          "time": "19:27.28",
+          "bib": "14",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 5,
+            "time": "20:07.85",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Alexander Bolshunov",
+          "medal": "Bronze",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROC",
+          "rank": 3,
+          "status": "OK",
+          "time": "19:27.28",
+          "bib": "14",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 5,
+            "time": "20:07.85",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Alexander Terentyev",
+          "medal": "Bronze",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "time": "19:38.05",
+          "bib": "16",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 2,
+            "time": "20:07.57",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "William Poromaa",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "time": "19:38.05",
+          "bib": "16",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 2,
+            "time": "20:07.57",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Oskar Svensson",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "time": "19:45.30",
+          "bib": "7",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 4,
+            "time": "20:18.71",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Antoine Cyr",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "time": "19:45.30",
+          "bib": "7",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 4,
+            "time": "20:18.71",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Graham Ritchie",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "time": "19:48.42",
+          "bib": "15",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 1,
+            "time": "20:06.99",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Francesco De Fabiani",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "time": "19:48.42",
+          "bib": "15",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 1,
+            "time": "20:06.99",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Federico Pellegrino",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "time": "19:58.37",
+          "bib": "3",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 2,
+            "time": "20:17.36",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Hugo Lapalus",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "time": "19:58.37",
+          "bib": "3",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 2,
+            "time": "20:17.36",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "final",
+          "name": "Richard Jouve",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "time": "20:04.35",
+          "bib": "17",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 3,
+            "time": "20:07.67",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Jonas Baumann",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "time": "20:04.35",
+          "bib": "17",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 3,
+            "time": "20:07.67",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Jovian Hediger",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "time": "20:28.07",
+          "bib": "19",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 6,
+            "time": "20:11.42",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Ben Ogden",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "time": "20:28.07",
+          "bib": "19",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 6,
+            "time": "20:11.42",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "JC Schoonmaker",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "rank": 10,
+          "status": "OK",
+          "time": "21:15.00",
+          "bib": "21",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 4,
+            "time": "20:07.78",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Michael Föttinger",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "rank": 10,
+          "status": "OK",
+          "time": "21:15.00",
+          "bib": "21",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 4,
+            "time": "20:07.78",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "final",
+          "name": "Benjamin Moser",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "rank": 11,
+          "status": "OK",
+          "time": null,
+          "bib": "11",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 5,
+            "time": "20:24.29",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Henri Roos",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "rank": 11,
+          "status": "OK",
+          "time": null,
+          "bib": "11",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 5,
+            "time": "20:24.29",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Martin Himma",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "time": null,
+          "bib": "9",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 6,
+            "time": "20:34.07",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Aliaksandr Voranau",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "time": null,
+          "bib": "9",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 6,
+            "time": "20:34.07",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Yahor Shpuntau",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "rank": 13,
+          "status": "OK",
+          "time": null,
+          "bib": "20",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 7,
+            "time": "20:12.40",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Wang Qiang",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "rank": 13,
+          "status": "OK",
+          "time": null,
+          "bib": "20",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 7,
+            "time": "20:12.40",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Shang Jincai",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "time": null,
+          "bib": "5",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 7,
+            "time": "20:36.70",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Luděk Šeller",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "time": null,
+          "bib": "5",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 7,
+            "time": "20:36.70",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Michal Novák",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "rank": 15,
+          "status": "OK",
+          "time": null,
+          "bib": "23",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 8,
+            "time": "20:19.87",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Maciej Staręga",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "rank": 15,
+          "status": "OK",
+          "time": null,
+          "bib": "23",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 8,
+            "time": "20:19.87",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Kamil Bury",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "rank": 16,
+          "status": "OK",
+          "time": null,
+          "bib": "8",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 8,
+            "time": "20:43.03",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Vili Črv",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "rank": 16,
+          "status": "OK",
+          "time": null,
+          "bib": "8",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 8,
+            "time": "20:43.03",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Miha Šimenc",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "rank": 17,
+          "status": "OK",
+          "time": null,
+          "bib": "24",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 9,
+            "time": "20:48.40",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Oleksiy Krasovsky",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "rank": 17,
+          "status": "OK",
+          "time": null,
+          "bib": "24",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 9,
+            "time": "20:48.40",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Ruslan Perekhoda",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROU",
+          "rank": 18,
+          "status": "OK",
+          "time": null,
+          "bib": "6",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 9,
+            "time": "21:03.35",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Paul Pepene",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROU",
+          "rank": 18,
+          "status": "OK",
+          "time": null,
+          "bib": "6",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 9,
+            "time": "21:03.35",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Raul Popa",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ISL",
+          "rank": 19,
+          "status": "OK",
+          "time": null,
+          "bib": "25",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 10,
+            "time": "21:05.66",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Snorri Einarsson",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ISL",
+          "rank": 19,
+          "status": "OK",
+          "time": null,
+          "bib": "25",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 10,
+            "time": "21:05.66",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Isak Stianson Pedersen",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GBR",
+          "rank": 20,
+          "status": "OK",
+          "time": null,
+          "bib": "4",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 10,
+            "time": "21:15.27",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "James Clugnet",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GBR",
+          "rank": 20,
+          "status": "OK",
+          "time": null,
+          "bib": "4",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 10,
+            "time": "21:15.27",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Andrew Young",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "rank": 21,
+          "status": "OK",
+          "time": null,
+          "bib": "22",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 11,
+            "time": "21:06.82",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Raimo Vīgants",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "rank": 21,
+          "status": "OK",
+          "time": null,
+          "bib": "22",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 11,
+            "time": "21:06.82",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Roberts Slotiņš",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "rank": 22,
+          "status": "OK",
+          "time": null,
+          "bib": "12",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 11,
+            "time": "21:17.35",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Phillip Bellingham",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "rank": 22,
+          "status": "OK",
+          "time": null,
+          "bib": "12",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 11,
+            "time": "21:17.35",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Seve de Campo",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "rank": 23,
+          "status": "OK",
+          "time": null,
+          "bib": "18",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 12,
+            "time": "21:20.39",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Albert Kuchler",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "rank": 23,
+          "status": "OK",
+          "time": null,
+          "bib": "18",
+          "heat": "2",
+          "teamSemifinal": {
+            "rank": 12,
+            "time": "21:20.39",
+            "status": "OK",
+            "heat": "2"
+          },
+          "teamStage": "semifinal",
+          "name": "Janosch Brugger",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "rank": 24,
+          "status": "OK",
+          "time": null,
+          "bib": "13",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 12,
+            "time": "22:17.79",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Modestas Vaičiulis",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "rank": 24,
+          "status": "OK",
+          "time": null,
+          "bib": "13",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 12,
+            "time": "22:17.79",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Tautvydas Strolia",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "KOR",
+          "rank": 25,
+          "status": "OK",
+          "time": null,
+          "bib": "10",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 13,
+            "time": "22:56.16",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Kim Min-woo",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "KOR",
+          "rank": 25,
+          "status": "OK",
+          "time": null,
+          "bib": "10",
+          "heat": "1",
+          "teamSemifinal": {
+            "rank": 13,
+            "time": "22:56.16",
+            "status": "OK",
+            "heat": "1"
+          },
+          "teamStage": "semifinal",
+          "name": "Jeong Jong-won",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 2
+        }
+      ]
+    }
+  ]
+}
