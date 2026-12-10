@@ -62,11 +62,13 @@
     },
     "CAN": {
       "added": 98,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 101,
-      "complete": true,
+      "complete": false,
       "held": 3,
-      "last_run": "2026-12-08T05:52:39.070144+00:00",
+      "last_error": "CAN: time budget; resume 1940-1945",
+      "last_run": "2026-12-10T22:34:27.836445+00:00",
+      "quality_version": 2,
       "raw_ids": 5562,
       "reference_rows": 19360
     },
@@ -92,6 +94,19 @@
       "raw_ids": 1374,
       "reference_people": 1261,
       "reference_rows": 2296
+    },
+    "CZE": {
+      "added": 346,
+      "attempts": 1,
+      "candidates": 389,
+      "complete": true,
+      "held": 18,
+      "last_error": null,
+      "last_run": "2026-12-10T22:34:27.836445+00:00",
+      "quality_version": 2,
+      "raw_ids": 1102,
+      "reference_people": 1477,
+      "reference_rows": 8839
     },
     "DEN": {
       "added": 0,
@@ -218,11 +233,13 @@
     },
     "ITA": {
       "added": 55,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 57,
-      "complete": true,
+      "complete": false,
       "held": 3,
-      "last_run": "2026-12-08T05:52:39.070144+00:00",
+      "last_error": "ITA: rate limited; resume 1920-1930",
+      "last_run": "2026-12-10T22:34:27.836445+00:00",
+      "quality_version": 2,
       "raw_ids": 5528,
       "reference_rows": 22051
     },
@@ -315,6 +332,19 @@
       "raw_ids": 1937,
       "reference_rows": 2978
     },
+    "RSA": {
+      "added": 3,
+      "attempts": 1,
+      "candidates": 3,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-10T22:34:27.836445+00:00",
+      "quality_version": 2,
+      "raw_ids": 1204,
+      "reference_people": 1173,
+      "reference_rows": 1796
+    },
     "RUS": {
       "added": 0,
       "attempts": 1,
@@ -383,28 +413,50 @@
       "last_run": "2026-12-09T15:51:06.647357+00:00",
       "raw_ids": 10837,
       "reference_rows": 22129
+    },
+    "YUG": {
+      "added": 206,
+      "attempts": 1,
+      "candidates": 207,
+      "complete": true,
+      "held": 6,
+      "last_error": null,
+      "last_run": "2026-12-10T22:34:27.836445+00:00",
+      "quality_version": 2,
+      "raw_ids": 1270,
+      "reference_people": 593,
+      "reference_rows": 876
     }
   },
   "last_batch": {
-    "added": 247,
-    "candidates": 485,
-    "created": "2026-12-10T06:02:26.001233+00:00",
-    "errors": [],
-    "held": 19
+    "added": 555,
+    "candidates": 599,
+    "created": "2026-12-10T22:34:27.836445+00:00",
+    "errors": [
+      {
+        "error": "ITA: rate limited; resume 1920-1930",
+        "noc": "ITA"
+      },
+      {
+        "error": "CAN: time budget; resume 1940-1945",
+        "noc": "CAN"
+      }
+    ],
+    "held": 18
   },
   "metrics": {
-    "coverage_gated_countries": 8,
-    "legacy_provisional_countries": 23,
-    "legacy_reported_held_not_yet_recovered": 218,
-    "open_review_cases": 46,
-    "open_review_unique_ids": 46,
+    "coverage_gated_countries": 11,
+    "legacy_provisional_countries": 21,
+    "legacy_reported_held_not_yet_recovered": 212,
+    "open_review_cases": 70,
+    "open_review_unique_ids": 70,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 5686,
-    "registered_correction_entries": 5688,
-    "unique_ids_in_coverage_gated_countries": 13232,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 98944,
-    "unique_ids_not_yet_in_coverage_gated_countries": 144145,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 58433
+    "registered_corrected_unique_raw_ids": 6241,
+    "registered_correction_entries": 6243,
+    "unique_ids_in_coverage_gated_countries": 16807,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 91375,
+    "unique_ids_not_yet_in_coverage_gated_countries": 140570,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 66002
   },
   "schema": 1
 }
