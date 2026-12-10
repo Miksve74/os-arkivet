@@ -1,0 +1,421 @@
+{
+  "schema": 1,
+  "year": "2022",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "sourcePolicy": "Pinned Wikipedia revisions, CC BY-SA 4.0 attribution. FIS report links and manually reviewed control totals only; no automated access to FIS. Drafts are not verified for publication. Raw event keys are provisional until checked against pinned athlete CSV.",
+  "events": [
+    {
+      "id": "women-skiathlon",
+      "sex": "Women",
+      "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+      "date": "2022-02-05",
+      "codex": 2689,
+      "revision": 1344119958,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344119958",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b6c745-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 65,
+      "expectedStatuses": {
+        "OK": 62,
+        "LAP": 1,
+        "DNF": 1,
+        "DNS": 1
+      },
+      "podium": [
+        "NOR",
+        "ROC",
+        "AUT"
+      ],
+      "podiumTimes": [
+        "44:13.7",
+        "44:43.9",
+        "44:44.2"
+      ],
+      "kind": "distance"
+    },
+    {
+      "id": "men-skiathlon",
+      "sex": "Men",
+      "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+      "date": "2022-02-06",
+      "codex": 2690,
+      "revision": 1344120896,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344120896",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b721d4-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 70,
+      "expectedStatuses": {
+        "OK": 49,
+        "LAP": 18,
+        "DNF": 2,
+        "DNS": 1
+      },
+      "podium": [
+        "ROC",
+        "ROC",
+        "FIN"
+      ],
+      "podiumTimes": [
+        "1:16:09.8",
+        "1:17:20.8",
+        "1:18:10.0"
+      ],
+      "kind": "distance"
+    },
+    {
+      "id": "women-sprint",
+      "sex": "Women",
+      "event": "Cross Country Skiing Sprint (Freestyle), Women",
+      "date": "2022-02-08",
+      "codex": 2693,
+      "revision": 1344121200,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344121200",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2eadc26-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 91,
+      "expectedStatuses": {
+        "OK": 89,
+        "DSQ": 1,
+        "DNS": 1
+      },
+      "podium": [
+        "SWE",
+        "SWE",
+        "USA"
+      ],
+      "podiumTimes": [],
+      "kind": "sprint",
+      "overallQualificationOrder": [
+        1,
+        6,
+        5,
+        2,
+        3,
+        11,
+        12,
+        16,
+        7,
+        10,
+        8,
+        26,
+        17,
+        20,
+        21,
+        4,
+        9,
+        14,
+        15,
+        22,
+        19,
+        23,
+        24,
+        27,
+        28,
+        13,
+        18,
+        25,
+        29,
+        30
+      ],
+      "officialOverall": "https://www.fis-ski.com/DB/general/results.html?raceid=39413&sectorcode=CC"
+    },
+    {
+      "id": "men-sprint",
+      "sex": "Men",
+      "event": "Cross Country Skiing Sprint (Freestyle), Men",
+      "date": "2022-02-08",
+      "codex": 2694,
+      "revision": 1353354752,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1353354752",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b7ba57-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 90,
+      "expectedStatuses": {
+        "OK": 88,
+        "DNS": 2
+      },
+      "podium": [
+        "NOR",
+        "ITA",
+        "ROC"
+      ],
+      "podiumTimes": [],
+      "kind": "sprint",
+      "overallQualificationOrder": [
+        3,
+        6,
+        12,
+        23,
+        10,
+        17,
+        4,
+        2,
+        1,
+        7,
+        15,
+        19,
+        8,
+        11,
+        13,
+        18,
+        22,
+        24,
+        26,
+        28,
+        14,
+        20,
+        21,
+        27,
+        30,
+        9,
+        16,
+        25,
+        29,
+        5
+      ],
+      "officialOverall": "https://www.fis-ski.com/DB/general/results.html?raceid=39414&sectorcode=CC"
+    },
+    {
+      "id": "women-10km",
+      "sex": "Women",
+      "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+      "date": "2022-02-10",
+      "codex": 2695,
+      "revision": 1344119722,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344119722",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2eadd95-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 98,
+      "expectedStatuses": {
+        "OK": 97,
+        "DSQ": 1
+      },
+      "podium": [
+        "NOR",
+        "FIN",
+        "FIN"
+      ],
+      "podiumTimes": [
+        "28:06.3",
+        "28:06.7",
+        "28:37.8"
+      ],
+      "kind": "distance"
+    },
+    {
+      "id": "men-15km",
+      "sex": "Men",
+      "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+      "date": "2022-02-11",
+      "codex": 2696,
+      "revision": 1383818630,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1383818630",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b83912-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 99,
+      "expectedStatuses": {
+        "OK": 95,
+        "DNF": 2,
+        "DNS": 2
+      },
+      "podium": [
+        "FIN",
+        "ROC",
+        "NOR"
+      ],
+      "podiumTimes": [
+        "37:54.8",
+        "38:18.0",
+        "38:32.3"
+      ],
+      "kind": "distance"
+    },
+    {
+      "id": "women-relay",
+      "sex": "Women",
+      "event": "Cross Country Skiing Relay (4 × 5 kilometres), Women",
+      "date": "2022-02-12",
+      "codex": 2697,
+      "revision": 1355426690,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1355426690",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2eadceb-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 72,
+      "expectedStatuses": {
+        "OK": 68,
+        "DSQ": 4
+      },
+      "podium": [
+        "ROC",
+        "GER",
+        "SWE"
+      ],
+      "podiumTimes": [
+        "53:41.0",
+        "53:59.2",
+        "54:01.7"
+      ],
+      "kind": "relay"
+    },
+    {
+      "id": "men-relay",
+      "sex": "Men",
+      "event": "Cross Country Skiing Relay (4 × 10 kilometres), Men",
+      "date": "2022-02-13",
+      "codex": 2698,
+      "revision": 1344119127,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344119127",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b8cd79-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 60,
+      "expectedStatuses": {
+        "OK": 48,
+        "LAP": 12
+      },
+      "podium": [
+        "ROC",
+        "NOR",
+        "FRA"
+      ],
+      "podiumTimes": [
+        "1:54:50.7",
+        "1:55:57.9",
+        "1:56:07.1"
+      ],
+      "kind": "relay"
+    },
+    {
+      "id": "women-team-sprint",
+      "sex": "Women",
+      "event": "Cross Country Skiing Team Sprint (Classical), Women",
+      "date": "2022-02-16",
+      "codex": 2701,
+      "revision": 1344121422,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344121422",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b98809-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 54,
+      "expectedStatuses": {
+        "OK": 44,
+        "LAP": 8,
+        "DNS": 2
+      },
+      "podium": [
+        "GER",
+        "SWE",
+        "ROC"
+      ],
+      "podiumTimes": [
+        "22:09.85",
+        "22:10.02",
+        "22:10.56"
+      ],
+      "kind": "team-sprint",
+      "nonfinalRanks": {
+        "CHN": 11,
+        "CAN": 12,
+        "ITA": 13,
+        "SLO": 14,
+        "CZE": 15,
+        "AUS": 16,
+        "EST": 17,
+        "UKR": 18,
+        "KAZ": 19,
+        "CRO": 20,
+        "LAT": 21,
+        "KOR": 22,
+        "BRA": 23,
+        "GRE": 23,
+        "LTU": 23,
+        "TUR": 23,
+        "BLR": null
+      }
+    },
+    {
+      "id": "men-team-sprint",
+      "sex": "Men",
+      "event": "Cross Country Skiing Team Sprint (Classical), Men",
+      "date": "2022-02-16",
+      "codex": 2704,
+      "revision": 1353354835,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1353354835",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2b988aa-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 50,
+      "expectedStatuses": {
+        "OK": 50
+      },
+      "podium": [
+        "NOR",
+        "FIN",
+        "ROC"
+      ],
+      "podiumTimes": [
+        "19:22.99",
+        "19:25.45",
+        "19:27.28"
+      ],
+      "kind": "team-sprint",
+      "nonfinalRanks": {
+        "EST": 11,
+        "BLR": 12,
+        "CHN": 13,
+        "CZE": 14,
+        "POL": 15,
+        "SLO": 16,
+        "UKR": 17,
+        "ROU": 18,
+        "ISL": 19,
+        "GBR": 20,
+        "LAT": 21,
+        "AUS": 22,
+        "GER": 23,
+        "LTU": 24,
+        "KOR": 25
+      }
+    },
+    {
+      "id": "men-50km",
+      "sex": "Men",
+      "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+      "date": "2022-02-19",
+      "codex": 2705,
+      "revision": 1344120751,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344120751",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2ba0f4a-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 61,
+      "expectedStatuses": {
+        "OK": 59,
+        "DNF": 1,
+        "DNS": 1
+      },
+      "podium": [
+        "ROC",
+        "ROC",
+        "NOR"
+      ],
+      "podiumTimes": [
+        "1:11:32.7",
+        "1:11:38.2",
+        "1:11:39.7"
+      ],
+      "kind": "distance",
+      "note": "Official event 50 km; shortened course, 4 × 7100 m (28.4 km). Preserve official event key."
+    },
+    {
+      "id": "women-30km",
+      "sex": "Women",
+      "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+      "date": "2022-02-20",
+      "codex": 2706,
+      "revision": 1344120410,
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1344120410",
+      "officialReport": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c2ba2b4a-64da-11f1-b635-1866da7ef77e.pdf",
+      "entries": 65,
+      "expectedStatuses": {
+        "OK": 60,
+        "LAP": 1,
+        "DNF": 2,
+        "DNS": 2
+      },
+      "podium": [
+        "NOR",
+        "USA",
+        "FIN"
+      ],
+      "podiumTimes": [],
+      "kind": "distance"
+    }
+  ]
+}
