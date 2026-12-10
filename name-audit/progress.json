@@ -86,10 +86,10 @@
       "candidates": 0,
       "complete": false,
       "held": 0,
+      "last_error": "Insufficient reference coverage: 10 rows for 2127 raw IDs",
       "last_run": "2026-12-10T03:30:17.552004+00:00",
       "raw_ids": 2127,
-      "reference_rows": 10,
-      "last_error": "Insufficient reference coverage: 10 rows for 2127 raw IDs"
+      "reference_rows": 10
     },
     "ESP": {
       "added": 267,
@@ -120,6 +120,19 @@
       "last_run": "2026-12-08T17:24:37.520422+00:00",
       "raw_ids": 6952,
       "reference_rows": 34858
+    },
+    "FRG": {
+      "added": 36,
+      "attempts": 1,
+      "candidates": 38,
+      "complete": true,
+      "held": 2,
+      "last_error": null,
+      "last_run": "2026-12-10T04:07:25.782695+00:00",
+      "quality_version": 2,
+      "raw_ids": 1708,
+      "reference_people": 578,
+      "reference_rows": 772
     },
     "GBR": {
       "added": 1,
@@ -201,6 +214,19 @@
       "raw_ids": 2753,
       "reference_rows": 5331
     },
+    "MEX": {
+      "added": 128,
+      "attempts": 1,
+      "candidates": 130,
+      "complete": true,
+      "held": 2,
+      "last_error": null,
+      "last_run": "2026-12-10T04:07:25.782695+00:00",
+      "quality_version": 2,
+      "raw_ids": 1765,
+      "reference_people": 1706,
+      "reference_rows": 2998
+    },
     "NED": {
       "added": 0,
       "attempts": 2,
@@ -212,14 +238,17 @@
       "reference_rows": 0
     },
     "NOR": {
-      "added": 264,
-      "attempts": 1,
-      "candidates": 288,
+      "added": 265,
+      "attempts": 2,
+      "candidates": 289,
       "complete": true,
-      "held": 24,
-      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "held": 23,
+      "last_error": null,
+      "last_run": "2026-12-10T04:07:25.782695+00:00",
+      "quality_version": 2,
       "raw_ids": 2498,
-      "reference_rows": 40061
+      "reference_people": 2742,
+      "reference_rows": 28454
     },
     "POL": {
       "added": 584,
@@ -263,11 +292,13 @@
     },
     "SWE": {
       "added": 143,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 147,
-      "complete": true,
+      "complete": false,
       "held": 5,
-      "last_run": "2026-12-07T17:40:29.667943+00:00",
+      "last_error": "SWE: time budget; resume 1920-1930",
+      "last_run": "2026-12-10T04:07:25.782695+00:00",
+      "quality_version": 2,
       "raw_ids": 4206,
       "reference_rows": 34306
     },
@@ -280,6 +311,13 @@
       "last_run": "2026-12-09T15:51:06.647357+00:00",
       "raw_ids": 2093,
       "reference_rows": 17994
+    },
+    "UKR": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "UKR: rate limited; resume 1950-1960",
+      "last_run": "2026-12-10T04:07:25.782695+00:00",
+      "quality_version": 2
     },
     "URS": {
       "added": 66,
@@ -303,16 +341,34 @@
     }
   },
   "last_batch": {
-    "added": 156,
-    "candidates": 156,
-    "created": "2026-12-10T03:30:17.552004+00:00",
+    "added": 165,
+    "candidates": 457,
+    "created": "2026-12-10T04:07:25.782695+00:00",
     "errors": [
       {
-        "error": "GER: time budget; resume 1880-1885",
-        "noc": "GER"
+        "error": "UKR: rate limited; resume 1950-1960",
+        "noc": "UKR"
+      },
+      {
+        "error": "SWE: time budget; resume 1920-1930",
+        "noc": "SWE"
       }
     ],
-    "held": 0
+    "held": 24
+  },
+  "metrics": {
+    "coverage_gated_countries": 3,
+    "legacy_provisional_countries": 25,
+    "legacy_reported_held_not_yet_recovered": 231,
+    "open_review_cases": 27,
+    "open_review_unique_ids": 27,
+    "raw_unique_ids": 157377,
+    "registered_corrected_unique_raw_ids": 5439,
+    "registered_correction_entries": 5441,
+    "unique_ids_in_coverage_gated_countries": 5970,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 94622,
+    "unique_ids_not_yet_in_coverage_gated_countries": 151407,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 62755
   },
   "schema": 1
 }

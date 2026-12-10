@@ -1,4 +1,801 @@
 {
+  "cases": {
+    "FRG:112500": {
+      "candidates": [
+        {
+          "birthYear": 1960,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "112500",
+          "medalist": false,
+          "name": "Sigrid Smuda-Fröschl",
+          "noc": "FRG",
+          "olympediaId": "82414",
+          "original": "Sigrid Smuda (-Frschl)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q47529586",
+          "sport": "Speed Skating",
+          "year": "1980"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "112500",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "FRG",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "FRG:83165": {
+      "candidates": [
+        {
+          "birthYear": 1955,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "83165",
+          "medalist": false,
+          "name": "Wolfgang Müller",
+          "noc": "FRG",
+          "olympediaId": "95679",
+          "original": "Wolfgang Mller",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q18223189",
+          "sport": "Cross Country Skiing",
+          "year": "1980"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "83165",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "FRG",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "MEX:100227": {
+      "candidates": [
+        {
+          "birthYear": 1987,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "100227",
+          "medalist": false,
+          "name": "Miguel Ángel Reyes-Varela",
+          "noc": "MEX",
+          "olympediaId": "135152",
+          "original": "Miguel ngel Reyes Varela",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q13513039",
+          "sport": "Tennis",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "100227",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "MEX",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "MEX:48047": {
+      "candidates": [
+        {
+          "birthYear": 1955,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "48047",
+          "medalist": false,
+          "name": "Luis Hernández",
+          "noc": "MEX",
+          "olympediaId": "73524",
+          "original": "Luis Hernndez",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q6700704",
+          "sport": "Athletics",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "48047",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "MEX",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:111677": {
+      "candidates": [
+        {
+          "birthYear": 1974,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "111677",
+          "medalist": true,
+          "name": "Liv Grete Skjelbreid Poirée",
+          "noc": "NOR",
+          "olympediaId": "99560",
+          "original": "Liv Grete Skjelbreid-Poire",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q236675",
+          "sport": "Biathlon",
+          "year": "1998"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "111677",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:111686": {
+      "candidates": [
+        {
+          "birthYear": 1962,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "111686",
+          "medalist": false,
+          "name": "Anne Brit Skjæveland Sandberg",
+          "noc": "NOR",
+          "olympediaId": "74092",
+          "original": "Anne Brit Skjveland (-Sandberg)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4768188",
+          "sport": "Athletics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "111686",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:112902": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "112902",
+          "medalist": false,
+          "name": "Sebastian Foss Solevåg",
+          "noc": "NOR",
+          "olympediaId": "128183",
+          "original": "Sebastian Foss Solevg",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q3953706",
+          "sport": "Alpine Skiing",
+          "year": "2014"
+        },
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "112902",
+          "medalist": false,
+          "name": "Sebastian-Foss Solevåg",
+          "noc": "NOR",
+          "olympediaId": "128183",
+          "original": "Sebastian Foss Solevg",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q3953706",
+          "sport": "Alpine Skiing",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "112902",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:113612": {
+      "candidates": [
+        {
+          "birthYear": 1978,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "113612",
+          "medalist": true,
+          "name": "Else-Marthe Sørlie Lybekk",
+          "noc": "NOR",
+          "olympediaId": "91364",
+          "original": "Else-Marthe Srlie Lybekk",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q436083",
+          "sport": "Handball",
+          "year": "2000"
+        },
+        {
+          "birthYear": 1978,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "113612",
+          "medalist": true,
+          "name": "Else Marthe Sørlie Lybekk",
+          "noc": "NOR",
+          "olympediaId": "91364",
+          "original": "Else-Marthe Srlie Lybekk",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q436083",
+          "sport": "Handball",
+          "year": "2000"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "113612",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:113615": {
+      "candidates": [
+        {
+          "birthYear": 1951,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "113615",
+          "medalist": false,
+          "name": "Wenche Sørum Lønnquist",
+          "noc": "NOR",
+          "olympediaId": "74094",
+          "original": "Wenche Srum (-Lnnquist)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q3663011",
+          "sport": "Athletics",
+          "year": "1972"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "113615",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:121005": {
+      "candidates": [
+        {
+          "birthYear": 1977,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "121005",
+          "medalist": false,
+          "name": "Anita Tomulevski Bjerregård",
+          "noc": "NOR",
+          "olympediaId": "28902",
+          "original": "Anita Tomulevski (-Bjerregrd)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q9154887",
+          "sport": "Gymnastics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "121005",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:122981": {
+      "candidates": [
+        {
+          "birthYear": 1972,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "122981",
+          "medalist": true,
+          "name": "Kjersti Tysse Plätzer",
+          "noc": "NOR",
+          "olympediaId": "88341",
+          "original": "Kjersti Tysse-Pltzer",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q243009",
+          "sport": "Athletics",
+          "year": "2000"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "122981",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:129057": {
+      "candidates": [
+        {
+          "birthYear": 1951,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "129057",
+          "medalist": false,
+          "name": "Anne Lise Wærness Wraa",
+          "noc": "NOR",
+          "olympediaId": "74097",
+          "original": "Anne Lise Wrness (-Wraa)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q3663059",
+          "sport": "Athletics",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "129057",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:135365": {
+      "candidates": [
+        {
+          "birthYear": 1987,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "135365",
+          "medalist": false,
+          "name": "Mats André Zuccarello Aasen",
+          "noc": "NOR",
+          "olympediaId": "119297",
+          "original": "Mats Andr Zuccarello-Aasen",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q252043",
+          "sport": "Ice Hockey",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "135365",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:14434": {
+      "candidates": [
+        {
+          "birthYear": 1993,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "14434",
+          "medalist": false,
+          "name": "Johannes Thingnes Bø",
+          "noc": "NOR",
+          "olympediaId": "128188",
+          "original": "Johannes Thingnes B",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q1334428",
+          "sport": "Biathlon",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "14434",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:14435": {
+      "candidates": [
+        {
+          "birthYear": 1988,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "14435",
+          "medalist": true,
+          "name": "Tarjei Bø",
+          "noc": "NOR",
+          "olympediaId": "118590",
+          "original": "Tarjei B",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q120479",
+          "sport": "Biathlon",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "14435",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:15911": {
+      "candidates": [
+        {
+          "birthYear": 1889,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "15911",
+          "medalist": true,
+          "name": "Alexia Marie Bryn-Schøien",
+          "noc": "NOR",
+          "olympediaId": "82324",
+          "original": "Alexia Marie Bryn (Schien-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q289705",
+          "sport": "Figure Skating",
+          "year": "1920"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "15911",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:16448": {
+      "candidates": [
+        {
+          "birthYear": 1939,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "16448",
+          "medalist": false,
+          "name": "Carl Fredrik Bunæs",
+          "noc": "NOR",
+          "olympediaId": "74118",
+          "original": "Carl Fredrik Buns",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q5040168",
+          "sport": "Athletics",
+          "year": "1960"
+        },
+        {
+          "birthYear": 1939,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "16448",
+          "medalist": false,
+          "name": "Carl-Fredrik Bunæs",
+          "noc": "NOR",
+          "olympediaId": "74118",
+          "original": "Carl Fredrik Buns",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q5040168",
+          "sport": "Athletics",
+          "year": "1960"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "16448",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:24892": {
+      "candidates": [
+        {
+          "birthYear": 1970,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "24892",
+          "medalist": false,
+          "name": "Ole Eskild Dahlstrøm",
+          "noc": "NOR",
+          "olympediaId": "84979",
+          "original": "Ole-Eskild Dahlstrm",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q328434",
+          "sport": "Ice Hockey",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "24892",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:30943": {
+      "candidates": [
+        {
+          "birthYear": 1974,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "30943",
+          "medalist": true,
+          "name": "Kristine Duvholt Havnås",
+          "noc": "NOR",
+          "olympediaId": "32468",
+          "original": "Kristine Duvholt (-Havns)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2152538",
+          "sport": "Handball",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "30943",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:40662": {
+      "candidates": [
+        {
+          "birthYear": 1979,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "40662",
+          "medalist": false,
+          "name": "Ella Gjømle Berg",
+          "noc": "NOR",
+          "olympediaId": "110059",
+          "original": "Ella Gjmle (-Berg)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q4783",
+          "sport": "Cross Country Skiing",
+          "year": "2006"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "40662",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:41092": {
+      "candidates": [
+        {
+          "birthYear": 1970,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "41092",
+          "medalist": true,
+          "name": "Susann Goksør Bjerkrheim",
+          "noc": "NOR",
+          "olympediaId": "32473",
+          "original": "Susann Goksr-Bjerkrheim",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2153171",
+          "sport": "Handball",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "41092",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:44894": {
+      "candidates": [
+        {
+          "birthYear": 1968,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "44894",
+          "medalist": false,
+          "name": "Anita Håkenstad Evertsen",
+          "noc": "NOR",
+          "olympediaId": "74089",
+          "original": "Anita Hkenstad (-Evertsen)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q521210",
+          "sport": "Athletics",
+          "year": "1996"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "44894",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:82761": {
+      "candidates": [
+        {
+          "birthYear": 1940,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "82761",
+          "medalist": true,
+          "name": "Berit Mørdre Lammedal",
+          "noc": "NOR",
+          "olympediaId": "81899",
+          "original": "Berit Mrdre-Lammedal",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q265702",
+          "sport": "Cross Country Skiing",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "82761",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:87564": {
+      "candidates": [
+        {
+          "birthYear": 1967,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "87564",
+          "medalist": false,
+          "name": "Minna Rosita Nystedt Rødseth",
+          "noc": "NOR",
+          "olympediaId": "81962",
+          "original": "Minna Rosita Nystedt (-Rdseth-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q6867909",
+          "sport": "Speed Skating",
+          "year": "1988"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "87564",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:88046": {
+      "candidates": [
+        {
+          "birthYear": 1988,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "88046",
+          "medalist": false,
+          "name": "Henrik Ødegaard",
+          "noc": "NOR",
+          "olympediaId": "128209",
+          "original": "Henrik degaard",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q15643544",
+          "sport": "Ice Hockey",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "88046",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:88692": {
+      "candidates": [
+        {
+          "birthYear": 1989,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "88692",
+          "medalist": false,
+          "name": "Ken André Olimb",
+          "noc": "NOR",
+          "olympediaId": "128211",
+          "original": "Ken Andr Olimb",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q977885",
+          "sport": "Ice Hockey",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "88692",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "NOR:89896": {
+      "candidates": [
+        {
+          "birthYear": 1990,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "89896",
+          "medalist": true,
+          "name": "Ingvild Flugstad Østberg",
+          "noc": "NOR",
+          "olympediaId": "128189",
+          "original": "Ingvild Flugstad stberg",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q252749",
+          "sport": "Cross Country Skiing",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-10T04:07:25.782695+00:00",
+      "id": "89896",
+      "last_seen": "2026-12-10T04:07:25.782695+00:00",
+      "noc": "NOR",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    }
+  },
   "schema": 1,
-  "cases": {}
+  "updated": "2026-12-10T04:07:25.782695+00:00"
 }
