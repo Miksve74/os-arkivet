@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "year": 2026,
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "sourceBook": "https://wmr-static-assets.scd.dgplatform.net/wmr/static/_PDF/OWG2026/CCS/Results_Book_CCS.pdf",
+  "sourceBookVersion": "1.0, 2026-02-22",
+  "fisEvent": "https://www.fis-ski.com/DB/general/event-details.html?eventid=58250&seasoncode=2026&sectorcode=CC",
+  "participantCountReference": "https://www.olympedia.org/editions/72/sports/CCS",
+  "events": [
+    {
+      "event": "Cross Country Skiing Skiathlon (20 kilometres), Women",
+      "date": "2026-02-07",
+      "codex": 2461,
+      "starters": 70,
+      "format": "distance",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
+      "date": "2026-02-08",
+      "codex": 2462,
+      "starters": 74,
+      "format": "distance",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Sprint (Classical), Women",
+      "date": "2026-02-10",
+      "codex": 2465,
+      "starters": 89,
+      "format": "sprint",
+      "qualificationCodex": 2463,
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Sprint (Classical), Men",
+      "date": "2026-02-10",
+      "codex": 2466,
+      "starters": 94,
+      "format": "sprint",
+      "qualificationCodex": 2464,
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing 10 kilometres (Freestyle), Women",
+      "date": "2026-02-12",
+      "codex": 2467,
+      "starters": 111,
+      "format": "distance",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing 10 kilometres (Freestyle), Men",
+      "date": "2026-02-13",
+      "codex": 2468,
+      "starters": 113,
+      "format": "distance",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
+      "date": "2026-02-14",
+      "codex": 2469,
+      "starters": 76,
+      "format": "relay",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+      "date": "2026-02-15",
+      "codex": 2470,
+      "starters": 40,
+      "format": "relay",
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+      "date": "2026-02-18",
+      "codex": 2473,
+      "starters": 52,
+      "format": "team-sprint",
+      "qualificationCodex": 2471,
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+      "date": "2026-02-18",
+      "codex": 2474,
+      "starters": 54,
+      "format": "team-sprint",
+      "qualificationCodex": 2472,
+      "state": "source-identified"
+    },
+    {
+      "event": "Cross Country Skiing 50 kilometres (Classical), Men",
+      "date": "2026-02-21",
+      "codex": 2475,
+      "starters": 62,
+      "format": "distance",
+      "state": "draft"
+    },
+    {
+      "event": "Cross Country Skiing 50 kilometres (Classical), Women",
+      "date": "2026-02-22",
+      "codex": 2476,
+      "starters": 41,
+      "format": "distance",
+      "state": "draft"
+    }
+  ],
+  "next": "Validate and promote the two 50 km drafts after adding explicit ranked LAP support through importer, supplement validation, UI and replay. Verify exact raw IDs and any AIN discrepancies; then 10 km, skiathlon, individual sprint, relays and team sprint. Continue 2022 after 2026."
+}
