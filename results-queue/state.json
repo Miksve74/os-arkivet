@@ -1,72 +1,116 @@
 {
   "schema": 1,
   "blocked": {
-    "2026-cross-country-men-50km.json": {
+    "2026-cross-country-men-sprint.json": {
       "status": "review",
-      "fingerprint": "a19582666b8c47e9a5e0fe343f7af3ad840d787c09fa6cefb013cf681e833aa3",
+      "fingerprint": "e1b2d3e202cd9b027413a333b51955b1754aa08bde6b51657e404d564654f157",
       "issues": [
         {
-          "event": "Cross Country Skiing 50 kilometres (Classical), Men",
-          "name": "Jakob Elias Moch",
-          "noc": "GER",
+          "event": "Cross Country Skiing Sprint (Classical), Men",
+          "name": "JC Schoonmaker",
+          "noc": "USA",
           "reason": "unmatched ID",
           "candidates": [],
           "reviewCandidates": [
             {
-              "id": "143961",
-              "rawName": "Florian Notz",
+              "id": "143891",
+              "rawName": "Ben Ogden",
+              "medal": "Silver"
+            },
+            {
+              "id": "143893",
+              "rawName": "J. C. Schoonmaker",
               "medal": ""
             },
             {
-              "id": "143962",
-              "rawName": "Friedrich Moch",
+              "id": "143952",
+              "rawName": "Gus Schumacher",
               "medal": ""
             },
             {
-              "id": "149366",
-              "rawName": "Jakob Moch",
+              "id": "149306",
+              "rawName": "Zak Ketterson",
               "medal": ""
             }
           ]
         },
         {
-          "event": "Cross Country Skiing 50 kilometres (Classical), Men",
-          "name": "Jakob Moch",
+          "event": "Cross Country Skiing Sprint (Classical), Men",
+          "name": "J. C. Schoonmaker",
           "reason": "raw participant missing from full phase batch"
         }
       ]
     },
-    "2026-cross-country-men-skiathlon.json": {
+    "2026-cross-country-women-sprint.json": {
       "status": "review",
-      "fingerprint": "66f000a3f9a5578e4fa7625f901a9e4197fc5dfee898396c123ea193721d9ffd",
+      "fingerprint": "d3beb704c8b0451ebc191d237f9dac02fe253662ff1f4390e876e434e8d99496",
       "issues": [
         {
-          "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
-          "name": "Jakob Elias Moch",
-          "noc": "GER",
+          "event": "Cross Country Skiing Sprint (Classical), Women",
+          "name": "Kristine Stavås Skistad",
+          "noc": "NOR",
           "reason": "unmatched ID",
           "candidates": [],
           "reviewCandidates": [
             {
-              "id": "143961",
-              "rawName": "Florian Notz",
+              "id": "149369",
+              "rawName": "Julie Bjervig Drivenes",
               "medal": ""
             },
             {
-              "id": "143962",
-              "rawName": "Friedrich Moch",
+              "id": "149370",
+              "rawName": "Kristine Skistad",
               "medal": ""
             },
             {
-              "id": "149366",
-              "rawName": "Jakob Moch",
+              "id": "149371",
+              "rawName": "Milla Grosberghaugen Andreassen",
+              "medal": ""
+            },
+            {
+              "id": "149379",
+              "rawName": "Ingrid Bergene Aabrekk",
               "medal": ""
             }
           ]
         },
         {
-          "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
-          "name": "Jakob Moch",
+          "event": "Cross Country Skiing Sprint (Classical), Women",
+          "name": "Samantha Smith",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136584",
+              "rawName": "Jessie Diggins",
+              "medal": ""
+            },
+            {
+              "id": "143975",
+              "rawName": "Julia Kern",
+              "medal": ""
+            },
+            {
+              "id": "149375",
+              "rawName": "Sammy Smith",
+              "medal": ""
+            },
+            {
+              "id": "149382",
+              "rawName": "Lauren Jortberg",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Sprint (Classical), Women",
+          "name": "Kristine Skistad",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Sprint (Classical), Women",
+          "name": "Sammy Smith",
           "reason": "raw participant missing from full phase batch"
         }
       ]
