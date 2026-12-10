@@ -84,11 +84,12 @@
       "added": 0,
       "attempts": 3,
       "candidates": 0,
-      "complete": true,
+      "complete": false,
       "held": 0,
       "last_run": "2026-12-10T03:30:17.552004+00:00",
       "raw_ids": 2127,
-      "reference_rows": 10
+      "reference_rows": 10,
+      "last_error": "Insufficient reference coverage: 10 rows for 2127 raw IDs"
     },
     "ESP": {
       "added": 267,

@@ -1,5 +1,6 @@
 import unittest
 from promote import promote,strict_candidate
+from coverage import sufficient,complete_country,legacy_plausible,update_queue,metrics
 class PromotionTest(unittest.TestCase):
     def setUp(self):
         self.c={'id':'1','original':'Marit Bjrgen','name':'Marit Bjørgen','noc':'NOR','year':'2010','season':'Winter','sport':'Cross Country Skiing','source':'https://www.wikidata.org/entity/Q1','birthYear':1980,'olympediaId':'123','evidence':'fixture'}
@@ -23,4 +24,30 @@ class PromotionTest(unittest.TestCase):
         report={'results':[{'candidates':[self.c]}]}
         p,h=promote(report,[],self.ids,self.names)
         self.assertEqual(len(p),1);self.assertEqual(h,[]);self.assertEqual(p[0]['aliases'],['Marit Bjrgen'])
+class CoverageTest(unittest.TestCase):
+    def test_denmark_not_complete(self):
+        self.assertFalse(sufficient(2127,10))
+        self.assertFalse(complete_country({'complete':True,'raw_ids':2127,'reference_people':10,'quality_version':2}))
+        self.assertFalse(legacy_plausible({'complete':True,'raw_ids':2127,'reference_rows':10}))
+    def test_gate_and_legacy(self):
+        self.assertFalse(complete_country({'complete':True,'raw_ids':10,'reference_people':10}))
+        self.assertFalse(complete_country({'complete':False,'raw_ids':10,'reference_people':10,'quality_version':2}))
+        self.assertTrue(complete_country({'complete':True,'raw_ids':10,'reference_people':2,'quality_version':2}))
+        self.assertFalse(sufficient(0,100))
+    def test_persistent_queue(self):
+        r={'created':'first','results':[{'noc':'NOR','ambiguous':[{'id':'1','candidates':[]}]}]}
+        q=update_queue({},r,[],[])
+        q=update_queue(q,{'created':'second','results':[]},[],[])
+        self.assertEqual(len(q['cases']),1)
+        self.assertEqual(q['cases']['NOR:1']['first_seen'],'first')
+        q=update_queue(q,r,[],[{'id':'1'}])
+        self.assertEqual(q['cases']['NOR:1']['status'],'open')
+        self.assertTrue(q['cases']['NOR:1']['registry_present'])
+    def test_deduplicated_metrics(self):
+        countries={n:{'complete':True,'raw_ids':10,'reference_people':5,'quality_version':2} for n in ('NOR','SWE')}
+        ids={'1':[{'NOC':'NOR'},{'NOC':'SWE'}],'2':[{'NOC':'DEN'}]}
+        m=metrics(ids,countries,[{'id':'1','name':'Bjørgen','original':'Bjrgen'},{'id':'1','name':'Bjørgen','original':'Bjrgen'}],{'cases':{}})
+        self.assertEqual(m['unique_ids_in_coverage_gated_countries'],1)
+        self.assertEqual(m['unique_ids_not_yet_in_coverage_gated_countries'],1)
+        self.assertEqual(m['registered_corrected_unique_raw_ids'],1)
 if __name__=='__main__':unittest.main()

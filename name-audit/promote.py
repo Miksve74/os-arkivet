@@ -4,6 +4,7 @@ import argparse,csv,json,re,hashlib,unicodedata
 from collections import defaultdict,Counter
 from pathlib import Path
 from mass import deleted,tokens,estimated_birth
+from coverage import QUALITY_VERSION,sufficient,complete_country,update_queue,metrics
 RX=re.compile(r'(const verifiedResultNames=)(\[[\s\S]*?\]);(\s*function applyResultNameCorrections)')
 NORDIC=['NOR','SWE','FIN','ISL','DEN']
 def load(path,default):
@@ -15,7 +16,7 @@ def select(csvpath,state,n=5):
         counts=Counter(r['NOC'] for r in csv.DictReader(f) if re.fullmatch('[A-Z]{3}',r['NOC'] or ''))
     order=NORDIC+[k for k,_ in counts.most_common() if k not in NORDIC]
     stats=state.get('countries',{})
-    remaining=[k for k in order if not stats.get(k,{}).get('complete')]
+    remaining=[k for k in order if not complete_country(stats.get(k,{}))]
     fresh=[k for k in remaining if not stats.get(k,{}).get('attempts',0)]
     retries=[k for k in remaining if stats.get(k,{}).get('attempts',0)]
     # Rotate failed/partial countries fairly without starving new countries.
@@ -82,6 +83,7 @@ def main():
     a.add_argument('--csv',type=Path,required=True);a.add_argument('--state',type=Path,default=Path('name-audit/progress.json'))
     a.add_argument('--report',type=Path);a.add_argument('--html',type=Path,default=Path('public/index.html'))
     a.add_argument('--select',action='store_true');a.add_argument('--review',type=Path,default=Path('/tmp/name-review.json'))
+    a.add_argument('--queue',type=Path,default=Path('name-audit/review-queue.json'))
     x=a.parse_args();state=load(x.state,{'schema':1,'countries':{}})
     if x.select:print(','.join(select(x.csv,state)));return
     report=load(x.report,None)
@@ -89,7 +91,12 @@ def main():
     html=x.html.read_text(encoding='utf-8');m=RX.search(html)
     if not m:raise ValueError('Missing verified registry')
     patches=json.loads(m[2]);ids,names=raw_index(x.csv)
-    added,held=promote(report,patches,ids,names)
+    # Fail closed on insufficient reference-person coverage; retain candidates for review.
+    eligible=[r for r in report['results'] if sufficient(r.get('raw_ids',0),r.get('reference_people',0))]
+    added,held=promote({**report,'results':eligible},patches,ids,names)
+    for r in report['results']:
+        if r not in eligible:
+            held.extend({**c,'reason':'insufficient_reference_coverage'} for c in r['candidates'])
     if added:
         updated=html[:m.start(2)]+json.dumps(patches+added,ensure_ascii=False,separators=(',',':'))+html[m.end(2):]
         updated=updated.replace('Version 0.8.5','Version 0.8.6')
@@ -97,11 +104,24 @@ def main():
     results={r['noc']:r for r in report['results']}
     for noc in set(results)|{e['noc'] for e in report['errors']}:
         r=results.get(noc,{});prior=state['countries'].get(noc,{})
-        state['countries'][noc]={'attempts':prior.get('attempts',0)+1,'complete':bool(r.get('reference_rows',0)),
-            'raw_ids':r.get('raw_ids',0),'reference_rows':r.get('reference_rows',0),'candidates':len(r.get('candidates',[])),
+        if not r:
+            # Do not destroy prior evidence, counts or ambiguity records on timeout.
+            state['countries'][noc]={**prior,'attempts':prior.get('attempts',0)+1,
+                'complete':False,'quality_version':QUALITY_VERSION,'last_run':report['created'],
+                'last_error':next((e['error'] for e in report['errors'] if e['noc']==noc),'missing report')}
+            continue
+        ok=sufficient(r.get('raw_ids',0),r.get('reference_people',0))
+        state['countries'][noc]={'attempts':prior.get('attempts',0)+1,'complete':ok,
+            'quality_version':QUALITY_VERSION,'raw_ids':r.get('raw_ids',0),
+            'reference_rows':r.get('reference_rows',0),'reference_people':r.get('reference_people',0),
+            'candidates':len(r.get('candidates',[])),
             'added':prior.get('added',0)+sum(p['noc']==noc for p in added),
-            'held':sum(p['noc']==noc for p in held)+len(r.get('ambiguous',[])),'last_run':report['created']}
+            'held':sum(p['noc']==noc for p in held)+len(r.get('ambiguous',[])),
+            'last_run':report['created'],'last_error':None if ok else (r.get('alternate_error') or 'insufficient unique reference persons')}
     state['last_batch']={'created':report['created'],'candidates':sum(len(r['candidates']) for r in report['results']),'added':len(added),'held':len(held),'errors':report['errors']}
+    queue=update_queue(load(x.queue,{'schema':1,'cases':{}}),report,held,patches+added)
+    write(x.queue,queue)
+    state['metrics']=metrics(ids,state['countries'],patches+added,queue)
     write(x.state,state)
     write(x.review,{'added':added,'held':held,'ambiguous':[a for r in report['results'] for a in r['ambiguous']]})
     print('PROMOTION',json.dumps(state['last_batch'],ensure_ascii=False))

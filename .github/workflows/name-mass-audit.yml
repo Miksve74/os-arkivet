@@ -75,7 +75,7 @@ jobs:
               git reset --hard origin/main
               python3 name-audit/promote.py --csv /tmp/os-athletes.csv --report /tmp/name-audit-report.json
               node name-quality/release-test.cjs
-              git add public/index.html name-audit/progress.json
+              git add public/index.html name-audit/progress.json name-audit/review-queue.json
               if git diff --cached --quiet; then pushed=true; break; fi
               git commit -m "Name audit: validated letter restorations and country checkpoint"
               if git push origin HEAD:main; then pushed=true; break; fi
@@ -84,7 +84,7 @@ jobs:
           fi
           # Retry publishing an earlier committed batch if Firebase deployment failed.
           if curl --fail --silent --show-error --retry 2 -L https://os-arkivet.web.app/index.html -o /tmp/live-index.html; then
-            if python3 -c 'import re,json,pathlib; rx=r"const verifiedResultNames=(\[[\s\S]*?\]);"; a=json.loads(re.search(rx,pathlib.Path("public/index.html").read_text()).group(1)); b=json.loads(re.search(rx,pathlib.Path("/tmp/live-index.html").read_text()).group(1)); assert a==b'; then
+            if python3 -c 'import re,json,pathlib; rx=r"const verifiedResultNames=(\[[\s\S]*?\]);"; a=json.loads(re.search(rx,pathlib.Path("public/index.html").read_text()).group(1)); b=json.loads(re.search(rx,pathlib.Path("/tmp/live-index.html").read_text()).group(1)); print("Registry entries: repo",len(a),"live",len(b)); print("Unique corrected IDs: repo",len({str(p["id"]) for p in a if p.get("id") and p.get("name")!=p.get("original")}),"live",len({str(p["id"]) for p in b if p.get("id") and p.get("name")!=p.get("original")})); assert a==b'; then
               echo "deploy=false" >> "$GITHUB_OUTPUT"
             else
               echo "deploy=true" >> "$GITHUB_OUTPUT"

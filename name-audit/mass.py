@@ -4,6 +4,7 @@ import argparse, csv, json, re, unicodedata, urllib.request, urllib.parse
 from collections import defaultdict, Counter
 from pathlib import Path
 from datetime import datetime, timezone
+from coverage import sufficient
 
 def tokens(s):
     return ' '.join(re.findall(r'[a-z0-9]+',s.casefold()))
@@ -41,15 +42,16 @@ def read_raw(path,noc):
 CACHE=Path('/tmp/os-name-reference-v2')
 class IncompleteReference(RuntimeError):pass
 
-def reference_query(noc,lo,hi,timeout=22):
+def reference_query(noc,lo,hi,timeout=22,alternate=False):
     if not re.fullmatch('[A-Z]{3}',noc):raise ValueError(noc)
-    countries={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"'),'CAN':('Q16','"en","fr"'),'USA':('Q30','"en"'),'GBR':('Q145','"en"'),'FRA':('Q142','"en","fr"'),'ITA':('Q38','"en","it"'),'CZE':('Q213','"en","cs"'),'TCH':('Q33946','"en","cs","sk"')}
+    countries={'NOR':('Q20','"en","nb","nn","no"'),'SWE':('Q34','"en","sv"'),'DEN':('Q35','"en","da"'),'FIN':('Q33','"en","fi","sv"'),'ISL':('Q189','"en","is"'),'CAN':('Q16','"en","fr"'),'USA':('Q30','"en"'),'GBR':('Q145','"en"'),'FRA':('Q142','"en","fr"'),'ITA':('Q38','"en","it"'),'CZE':('Q213','"en","cs"'),'TCH':('Q33946','"en","cs","sk"'),'GER':('Q183','"en","de"'),'NED':('Q55','"en","nl"')}
     entity,langs=countries.get(noc,(None,'"en"'))
     country=f'VALUES ?country {{ wd:{entity} }}' if entity else f'?country wdt:P984 "{noc}" .'
+    citizenship='wdt:P27|wdt:P1532' if alternate else 'wdt:P27'
     query=f"""PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT DISTINCT ?person ?name ?native ?birth ?sportLabel ?olympedia WHERE {{
       {country}
-      ?person wdt:P27 ?country; wdt:P8286 ?olympedia; wdt:P569 ?birth; wdt:P641 ?sport.
+      ?person {citizenship} ?country; wdt:P8286 ?olympedia; wdt:P569 ?birth; wdt:P641 ?sport.
       FILTER(?birth >= "{lo:04d}-01-01T00:00:00Z"^^xsd:dateTime && ?birth < "{hi:04d}-01-01T00:00:00Z"^^xsd:dateTime)
       ?person rdfs:label ?name. FILTER(LANG(?name) IN ({langs}))
       ?sport rdfs:label ?sportLabel. FILTER(LANG(?sportLabel)="en")
@@ -61,7 +63,7 @@ def reference_query(noc,lo,hi,timeout=22):
         payload=json.load(r)
         return [{k:v['value'] for k,v in x.items()} for x in payload['results']['bindings']]
 
-def reference(noc,people,cache=CACHE,fetch=reference_query,budget=100):
+def reference(noc,people,cache=CACHE,fetch=reference_query,budget=100,shard_years=10):
     import time
     from urllib.error import URLError, HTTPError
     if not re.fullmatch('[A-Z]{3}',noc):raise ValueError(noc)
@@ -102,8 +104,8 @@ def reference(noc,people,cache=CACHE,fetch=reference_query,budget=100):
         return rows
     refs=[]
     # Stable 10-year shards, including all relevant raw birth years.
-    for lo in sorted({(y//10)*10 for y in years}):
-        refs.extend(shard(lo,lo+10))
+    for lo in sorted({(y//shard_years)*shard_years for y in years}):
+        refs.extend(shard(lo,lo+shard_years))
     return refs
 
 def match(people,refs,noc):
@@ -146,7 +148,7 @@ def match(people,refs,noc):
         if reverse[x['source']]!=1:ambiguous.append({'id':x['id'],'candidates':[x],'reason':'same reference matched multiple raw IDs'})
         else:safe.append(x)
     safe.sort(key=lambda x:(not x['medalist'],x['name']))
-    return {'noc':noc,'raw_ids':len(people),'reference_rows':len(refs),'diagnostics':{'reference_signatures':len(index),**stats},'candidates':safe,'ambiguous':ambiguous}
+    return {'noc':noc,'raw_ids':len(people),'reference_rows':len(refs),'reference_people':len({r['person'] for r in refs if r.get('person')}),'diagnostics':{'reference_signatures':len(index),**stats},'candidates':safe,'ambiguous':ambiguous}
 
 def selftest():
     p={'id':'1','names':{'Marit Bjrgen'},'births':{1980,1981},'scopes':{('Marit Bjrgen','2010','Winter','Cross Country Skiing')},'medalist':True}
@@ -211,7 +213,23 @@ def main():
     for noc in args.nocs.split(','):
         try:
             p=read_raw(args.csv,noc)
-            x=match(p,reference(noc,p),noc);results.append(x)
+            refs=reference(noc,p)
+            ref_people=len({r['person'] for r in refs if r.get('person')})
+            fallback_error=None
+            if not sufficient(len(p),ref_people):
+                # Independently cached, narrower country-for-sport/citizenship query.
+                # Preserve primary evidence; partial alternate queries never count as complete.
+                from functools import partial
+                try:
+                    extra=reference(noc,p,cache=CACHE/'country-for-sport-v1',
+                        fetch=partial(reference_query,alternate=True),budget=65,shard_years=5)
+                    refs=list({json.dumps(r,sort_keys=True,ensure_ascii=False):r for r in refs+extra}.values())
+                except IncompleteReference as e:
+                    fallback_error=str(e)
+            x=match(p,refs,noc)
+            x['coverage_sufficient']=sufficient(len(p),x['reference_people'])
+            x['alternate_error']=fallback_error
+            results.append(x)
             print(json.dumps({k:v if k not in ('candidates','ambiguous') else len(v) for k,v in x.items()},ensure_ascii=False),flush=True)
             for c in x['candidates'][:15]:print('CANDIDATE '+json.dumps(c,ensure_ascii=False),flush=True)
         except Exception as e:
