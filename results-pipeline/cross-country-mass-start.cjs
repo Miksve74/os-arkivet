@@ -4,7 +4,7 @@ const assert=require("node:assert/strict");
 function validateMassStart(scope,e){
  const profile=e.resultProfile==="cross-country-ranked-lap";
  const hasLap=e.rows.some(r=>r.status==="LAP");
- if(!profile){assert(!hasLap,"LAP requires a supported result profile");return;}
+ if(!profile){assert(!hasLap||e.resultProfile==="cross-country-team","LAP requires a supported result profile");return;}
  assert(scope.season==="Winter"&&scope.sport==="Cross Country Skiing"&&e.resultType==="time"&&!e.phaseFormat&&!e.detailLevel,"unsupported LAP scope");
  assert(/Skiathlon|50 kilometres|Mass Start/i.test(e.event),"unsupported LAP event");
  const ranked=e.rows.filter(r=>r.status==="OK"||r.status==="LAP");

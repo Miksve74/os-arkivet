@@ -1,0 +1,889 @@
+{
+  "schema": 1,
+  "year": "2026",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "FIS official Olympic team classification and qualification",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49734&sectorcode=CC",
+  "rights": "Manually transcribed factual results of one event, with source attribution; no copied presentation, narrative, pictures or proprietary feed. No general FIS database licence claimed.",
+  "sourceVerified": true,
+  "note": "Team rank and team time, never individual finish time. Qualification source: https://www.fis-ski.com/DB/general/results.html?raceid=49732&sectorcode=CC; final and qualifying results remain distinct.",
+  "events": [
+    {
+      "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
+      "title": "Sprintstafett fristil, damer",
+      "date": "2026-02-18",
+      "sourcePage": "FIS 2473, official classification",
+      "complete": true,
+      "expectedRows": 52,
+      "resultType": "time",
+      "resultProfile": "cross-country-team",
+      "resultLabel": "Lagtid",
+      "note": "Kvaltid visas separat. Lag 16 och senare gick inte vidare till final.",
+      "rows": [
+        {
+          "noc": "SWE",
+          "bib": 2,
+          "rank": 1,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Gold",
+          "time": "20:29.99",
+          "teamQualification": {
+            "rank": 1,
+            "time": "6:29.94",
+            "qualified": true
+          },
+          "name": "Jonna Sundling",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SWE",
+          "bib": 2,
+          "rank": 1,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Gold",
+          "time": "20:29.99",
+          "teamQualification": {
+            "rank": 1,
+            "time": "6:29.94",
+            "qualified": true
+          },
+          "name": "Maja Dahlqvist",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "bib": 4,
+          "rank": 2,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Silver",
+          "time": "20:31.39",
+          "teamQualification": {
+            "rank": 4,
+            "time": "6:47.54",
+            "qualified": true
+          },
+          "name": "Nadja Kälin",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "bib": 4,
+          "rank": 2,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Silver",
+          "time": "20:31.39",
+          "teamQualification": {
+            "rank": 4,
+            "time": "6:47.54",
+            "qualified": true
+          },
+          "name": "Nadine Fähndrich",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "bib": 6,
+          "rank": 3,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Bronze",
+          "time": "20:35.86",
+          "teamQualification": {
+            "rank": 6,
+            "time": "6:49.02",
+            "qualified": true
+          },
+          "name": "Laura Gimmler",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "bib": 6,
+          "rank": 3,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Bronze",
+          "time": "20:35.86",
+          "teamQualification": {
+            "rank": 6,
+            "time": "6:49.02",
+            "qualified": true
+          },
+          "name": "Coletta Rydzek",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "NOR",
+          "bib": 1,
+          "rank": 4,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:36.00",
+          "teamQualification": {
+            "rank": 5,
+            "time": "6:47.89",
+            "qualified": true
+          },
+          "name": "Astrid Øyre Slind",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "NOR",
+          "bib": 1,
+          "rank": 4,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:36.00",
+          "teamQualification": {
+            "rank": 5,
+            "time": "6:47.89",
+            "qualified": true
+          },
+          "name": "Julie Bjervig Drivenes",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "bib": 3,
+          "rank": 5,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:41.53",
+          "teamQualification": {
+            "rank": 7,
+            "time": "6:49.43",
+            "qualified": true
+          },
+          "name": "Jessie Diggins",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "bib": 3,
+          "rank": 5,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:41.53",
+          "teamQualification": {
+            "rank": 7,
+            "time": "6:49.43",
+            "qualified": true
+          },
+          "name": "Julia Kern",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "bib": 9,
+          "rank": 6,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:49.43",
+          "teamQualification": {
+            "rank": 3,
+            "time": "6:46.66",
+            "qualified": true
+          },
+          "name": "Alison Mackie",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "bib": 9,
+          "rank": 6,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:49.43",
+          "teamQualification": {
+            "rank": 3,
+            "time": "6:46.66",
+            "qualified": true
+          },
+          "name": "Liliane Gagnon",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "bib": 8,
+          "rank": 7,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:53.61",
+          "teamQualification": {
+            "rank": 10,
+            "time": "6:52.54",
+            "qualified": true
+          },
+          "name": "Léonie Perry",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "bib": 8,
+          "rank": 7,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "20:53.61",
+          "teamQualification": {
+            "rank": 10,
+            "time": "6:52.54",
+            "qualified": true
+          },
+          "name": "Mélissa Gal",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "bib": 7,
+          "rank": 8,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:10.87",
+          "teamQualification": {
+            "rank": 9,
+            "time": "6:51.19",
+            "qualified": true
+          },
+          "name": "Caterina Ganz",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "bib": 7,
+          "rank": 8,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:10.87",
+          "teamQualification": {
+            "rank": 9,
+            "time": "6:51.19",
+            "qualified": true
+          },
+          "name": "Iris De Martin Pinter",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "bib": 5,
+          "rank": 9,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:13.37",
+          "teamQualification": {
+            "rank": 2,
+            "time": "6:44.86",
+            "qualified": true
+          },
+          "name": "Jasmi Joensuu",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "bib": 5,
+          "rank": 9,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:13.37",
+          "teamQualification": {
+            "rank": 2,
+            "time": "6:44.86",
+            "qualified": true
+          },
+          "name": "Jasmin Kähärä",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "bib": 14,
+          "rank": 10,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:30.95",
+          "teamQualification": {
+            "rank": 8,
+            "time": "6:50.97",
+            "qualified": true
+          },
+          "name": "Heidi Bucher",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "bib": 14,
+          "rank": 10,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:30.95",
+          "teamQualification": {
+            "rank": 8,
+            "time": "6:50.97",
+            "qualified": true
+          },
+          "name": "Magdalena Scherz",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "bib": 11,
+          "rank": 11,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:31.80",
+          "teamQualification": {
+            "rank": 11,
+            "time": "6:58.52",
+            "qualified": true
+          },
+          "name": "Izabela Marcisz",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "bib": 11,
+          "rank": 11,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:31.80",
+          "teamQualification": {
+            "rank": 11,
+            "time": "6:58.52",
+            "qualified": true
+          },
+          "name": "Monika Skinder",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "bib": 12,
+          "rank": 12,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:34.95",
+          "teamQualification": {
+            "rank": 13,
+            "time": "7:01.38",
+            "qualified": true
+          },
+          "name": "Mariel Merlii Pulles",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "bib": 12,
+          "rank": 12,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:34.95",
+          "teamQualification": {
+            "rank": 13,
+            "time": "7:01.38",
+            "qualified": true
+          },
+          "name": "Keidy Kaasiku",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "bib": 15,
+          "rank": 13,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:56.05",
+          "teamQualification": {
+            "rank": 12,
+            "time": "6:59.90",
+            "qualified": true
+          },
+          "name": "Kitija Auziņa",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "bib": 15,
+          "rank": 13,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "21:56.05",
+          "teamQualification": {
+            "rank": 12,
+            "time": "6:59.90",
+            "qualified": true
+          },
+          "name": "Patrīcija Eiduka",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "bib": 10,
+          "rank": 14,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "22:11.43",
+          "teamQualification": {
+            "rank": 14,
+            "time": "7:01.82",
+            "qualified": true
+          },
+          "name": "Sandra Schützová",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "bib": 10,
+          "rank": 14,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "22:11.43",
+          "teamQualification": {
+            "rank": 14,
+            "time": "7:01.82",
+            "qualified": true
+          },
+          "name": "Kateřina Janatová",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "bib": 19,
+          "rank": 15,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "23:17.61",
+          "teamQualification": {
+            "rank": 15,
+            "time": "7:13.01",
+            "qualified": true
+          },
+          "name": "Dinigeer Yilamujiang",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "bib": 19,
+          "rank": 15,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "23:17.61",
+          "teamQualification": {
+            "rank": 15,
+            "time": "7:13.01",
+            "qualified": true
+          },
+          "name": "Chi Chunxue",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "bib": 18,
+          "rank": 16,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 16,
+            "time": "7:14.31",
+            "qualified": false
+          },
+          "name": "Lucija Medja",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "bib": 18,
+          "rank": 16,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 16,
+            "time": "7:14.31",
+            "qualified": false
+          },
+          "name": "Anja Mandeljc",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "KAZ",
+          "bib": 16,
+          "rank": 17,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 17,
+            "time": "7:14.61",
+            "qualified": false
+          },
+          "name": "Darya Ryazhko",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "KAZ",
+          "bib": 16,
+          "rank": 17,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 17,
+            "time": "7:14.61",
+            "qualified": false
+          },
+          "name": "Nadezhda Stepashkina",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "bib": 13,
+          "rank": 18,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 18,
+            "time": "7:18.56",
+            "qualified": false
+          },
+          "name": "Phoebe Cridland",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "bib": 13,
+          "rank": 18,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 18,
+            "time": "7:18.56",
+            "qualified": false
+          },
+          "name": "Rosie Fordham",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CRO",
+          "bib": 25,
+          "rank": 19,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 19,
+            "time": "7:25.15",
+            "qualified": false
+          },
+          "name": "Tena Hadžić",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CRO",
+          "bib": 25,
+          "rank": 19,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 19,
+            "time": "7:25.15",
+            "qualified": false
+          },
+          "name": "Ema Sobol",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "bib": 20,
+          "rank": 20,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 20,
+            "time": "7:32.35",
+            "qualified": false
+          },
+          "name": "Anastasiia Nikon",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "bib": 20,
+          "rank": 20,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 20,
+            "time": "7:32.35",
+            "qualified": false
+          },
+          "name": "Sofiia Shkatula",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "BRA",
+          "bib": 26,
+          "rank": 21,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 21,
+            "time": "7:37.26",
+            "qualified": false
+          },
+          "name": "Eduarda Ribera",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "BRA",
+          "bib": 26,
+          "rank": 21,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 21,
+            "time": "7:37.26",
+            "qualified": false
+          },
+          "name": "Bruna Moura",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "bib": 22,
+          "rank": 22,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 22,
+            "time": "7:38.53",
+            "qualified": false
+          },
+          "name": "Eglė Savickaitė",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "bib": 22,
+          "rank": 22,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 22,
+            "time": "7:38.53",
+            "qualified": false
+          },
+          "name": "Ieva Dainytė",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "KOR",
+          "bib": 17,
+          "rank": 23,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 23,
+            "time": "7:50.72",
+            "qualified": false
+          },
+          "name": "Han Da-som",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "KOR",
+          "bib": 17,
+          "rank": 23,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 23,
+            "time": "7:50.72",
+            "qualified": false
+          },
+          "name": "Lee Eui-jin",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ARG",
+          "bib": 23,
+          "rank": 24,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 24,
+            "time": "7:51.15",
+            "qualified": false
+          },
+          "name": "Nahiara Díaz Gonzalez",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ARG",
+          "bib": 23,
+          "rank": 24,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 24,
+            "time": "7:51.15",
+            "qualified": false
+          },
+          "name": "Agustina Groetzner",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "HUN",
+          "bib": 21,
+          "rank": 25,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 25,
+            "time": "7:52.85",
+            "qualified": false
+          },
+          "name": "Sára Pónya",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "HUN",
+          "bib": 21,
+          "rank": 25,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 25,
+            "time": "7:52.85",
+            "qualified": false
+          },
+          "name": "Lara Vanda Laczkó",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GRE",
+          "bib": 24,
+          "rank": 26,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 26,
+            "time": "8:06.30",
+            "qualified": false
+          },
+          "name": "Konstantina Charalampidou",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GRE",
+          "bib": 24,
+          "rank": 26,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 26,
+            "time": "8:06.30",
+            "qualified": false
+          },
+          "name": "Nefeli Tita",
+          "teamOrder": 2,
+          "teamSize": 2
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {validatePhases}=require('../results-pipeline/phase-results.cjs');
 const {validateMassStart}=require('../results-pipeline/cross-country-mass-start.cjs');
+const {validateTeam}=require('../results-pipeline/cross-country-team.cjs');
 const html=fs.readFileSync('public/index.html','utf8');
 const files=JSON.parse(html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/)[1]);
 let count=0,events=0;
@@ -12,6 +13,7 @@ for(const [scope,url] of Object.entries(files)){
   assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
   validatePhases(e);
   validateMassStart(d,e);
+  validateTeam(d,e);
   const ids=new Set();
   for(const r of e.rows){
    assert(r.name&&r.noc&&['OK','DNF','DNS','DSQ','LAP'].includes(r.status),'invalid row/status');

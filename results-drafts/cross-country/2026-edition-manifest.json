@@ -14,7 +14,7 @@
       "codex": 2461,
       "starters": 70,
       "format": "distance",
-      "state": "imported-deploy-success",
+      "state": "imported",
       "rows": 70
     },
     {
@@ -23,7 +23,7 @@
       "codex": 2462,
       "starters": 74,
       "format": "distance",
-      "state": "alias-resolved-retry",
+      "state": "imported",
       "rows": 75
     },
     {
@@ -33,7 +33,7 @@
       "starters": 89,
       "format": "sprint",
       "qualificationCodex": 2463,
-      "state": "overall-classification-submitted",
+      "state": "alias-resolved-retry",
       "rows": 89,
       "phaseDraft": "qualification-times-prepared"
     },
@@ -44,7 +44,7 @@
       "starters": 94,
       "format": "sprint",
       "qualificationCodex": 2464,
-      "state": "overall-classification-submitted",
+      "state": "alias-resolved-retry",
       "rows": 95,
       "phaseDraft": "qualification-times-prepared"
     },
@@ -54,7 +54,7 @@
       "codex": 2467,
       "starters": 111,
       "format": "distance",
-      "state": "imported-deploy-success",
+      "state": "imported",
       "sourceUrl": "https://www.maastohiihto.com/wp-content/uploads/sites/16/2026/02/2026CC2467RL.pdf",
       "rows": 111
     },
@@ -64,7 +64,7 @@
       "codex": 2468,
       "starters": 113,
       "format": "distance",
-      "state": "imported-deploy-success",
+      "state": "imported",
       "sourceUrl": "https://www.langrenn.com/wp-content/uploads/sites/15/2026/02/2026CC2468RL.pdf",
       "rows": 113
     },
@@ -74,7 +74,10 @@
       "codex": 2469,
       "starters": 76,
       "format": "relay",
-      "state": "source-identified"
+      "state": "team-batch-submitted",
+      "rows": 76,
+      "teams": 19,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49730&sectorcode=CC"
     },
     {
       "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
@@ -82,7 +85,10 @@
       "codex": 2470,
       "starters": 40,
       "format": "relay",
-      "state": "source-identified"
+      "state": "team-batch-submitted",
+      "rows": 40,
+      "teams": 10,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49731&sectorcode=CC"
     },
     {
       "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
@@ -91,7 +97,10 @@
       "starters": 52,
       "format": "team-sprint",
       "qualificationCodex": 2471,
-      "state": "source-identified"
+      "state": "team-batch-submitted",
+      "rows": 52,
+      "teams": 26,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49734&sectorcode=CC"
     },
     {
       "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
@@ -100,7 +109,10 @@
       "starters": 54,
       "format": "team-sprint",
       "qualificationCodex": 2472,
-      "state": "source-identified"
+      "state": "team-batch-submitted",
+      "rows": 54,
+      "teams": 27,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49735&sectorcode=CC"
     },
     {
       "event": "Cross Country Skiing 50 kilometres (Classical), Men",
@@ -108,7 +120,7 @@
       "codex": 2475,
       "starters": 62,
       "format": "distance",
-      "state": "alias-resolved-retry",
+      "state": "imported",
       "rows": 65
     },
     {
@@ -117,9 +129,9 @@
       "codex": 2476,
       "starters": 41,
       "format": "distance",
-      "state": "imported-deploy-success",
+      "state": "imported",
       "rows": 45
     }
   ],
-  "next": "Check retry for men's mass starts and sprint overall imports. Review any name variants. Add validated sprint phase upgrade (qualifying, quarterfinals, semifinals and final), then team events. No phase ranks treated as final ranks."
+  "next": "Check all four team batch imports and sprint alias retry; resolve precise raw-ID discrepancies, verify deployment. Then implement sprint heat upgrade from separate review branch and relay leg-time enrichment. Proceed to Beijing 2022 once all 12 overall events are published."
 }

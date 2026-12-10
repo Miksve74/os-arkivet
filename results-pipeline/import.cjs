@@ -2,6 +2,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
 const {validateMassStart}=require("./cross-country-mass-start.cjs");
+const {validateTeam}=require("./cross-country-team.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
 const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function appendEditionNameAliases(sharedAliases,verified,raw,batch){
@@ -58,12 +59,13 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
   validatePhases(e);
   validateMassStart(b,e);
+  validateTeam(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
    need(str(r.name)&&/^[A-Z]{3}$/.test(r.noc)&&["OK","DNF","DNS","DSQ","LAP"].includes(r.status),"bad row "+label);
    need(["OK","LAP"].includes(r.status)?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
-   if(r.status==="OK"&&e.resultType==="time")need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
+   if(r.status==="OK"&&e.resultType==="time"&&!(e.resultProfile==="cross-country-team"&&r.teamStage==="qualification"))need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
    if(r.status==="OK"&&e.resultType==="score")need(typeof r.score==="number"&&Number.isFinite(r.score),"bad score "+label);
    need(["","Gold","Silver","Bronze"].includes(r.medal),"bad medal "+label);
    if(r.medal)need(r.status==="OK"&&({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]===r.medal,"medal/rank mismatch "+label);
@@ -105,10 +107,11 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    else issues.push({event:e.event,name:r.name,noc:r.noc,reason:unique.length?"ambiguous ID":"unmatched ID",candidates:unique,reviewCandidates:eventRows.get(e.event).filter(x=>x.noc===r.noc&&x.id).map(x=>({id:x.id,rawName:x.name,medal:x.medal}))});
    if(r.id!=null&&String(r.id)!==id)issues.push({event:e.event,name:r.name,reason:"provided ID conflict"});
    let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
+   if(e.resultProfile==="cross-country-team"){row.teamOrder=r.teamOrder;row.teamSize=r.teamSize;row.teamStage=r.teamStage;if(r.teamQualification)row.teamQualification=r.teamQualification;}
    if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.scoreParts)row.scoreParts=r.scoreParts;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
-  if(e.phaseFormat||ranking||e.resultProfile==="cross-country-ranked-lap"){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
+  if(e.phaseFormat||ranking||["cross-country-ranked-lap","cross-country-team"].includes(e.resultProfile)){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
   if(ranking){
    need(e.rows.every(r=>r.time==null&&r.score==null&&!r.inferredRank),"classification must preserve official ranks only");
    const sorted=rows.filter(r=>r.status==="OK").sort((a,b)=>a.rank-b.rank);
@@ -173,6 +176,7 @@ function selftest(){
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
  console.log("CROSS COUNTRY MASS START TESTS",require("./cross-country-mass-start.cjs").selftest());
+ console.log("CROSS COUNTRY TEAM TESTS",require("./cross-country-team.cjs").selftest());
  console.log("CLASSIFICATION / ALIAS TESTS",require("./classification-test.cjs").selftest(prepare));
  console.log("BOOK EXTRACTION TESTS",require("./extract-gymnastics-book.cjs").selftest());
  console.log("WOMEN FLOOR CUTOFF TESTS",require("./floor-cutoff-test.cjs").selftest());

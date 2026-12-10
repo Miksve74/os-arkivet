@@ -398,15 +398,22 @@ function loadResults(year,season,sport){
 }
 const resultStatus={OK:'Fullföljde',DNF:'Bröt',DNS:'Startade inte',DSQ:'Diskvalificerad',LAP:'Varvad'};
 function resultPlace(row){const medal=row.stage?({Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[row.medal]):({1:'🥇',2:'🥈',3:'🥉'}[row.rank]);return row.rank!=null?(medal||String(row.rank))+(row.inferredRank?'*':''):(resultStatus[row.status]||row.status||'–')}
-function resultTime(row){if(row.status==='LAP')return resultStatus.LAP;return row.score!=null?String(row.score).replace('.',','):row.time?String(row.time).replace('.',','):'–'}
+function resultTime(row){if(row.status==='LAP')return resultStatus.LAP;if(row.teamStage==='qualification'&&row.teamQualification)return 'Kval: '+String(row.teamQualification.time).replace('.',',');return row.score!=null?String(row.score).replace('.',','):row.time?String(row.time).replace('.',','):'–'}
 function resultPerson(row){
  const id=row.id?'id:'+row.id:'';
  return id&&personIndex.has(id)?'<button type="button" class="drill" data-result-person="'+esc(id)+'">'+esc(row.name)+'</button>':esc(row.name);
 }
 function resultSections(e){if(!e.phaseFormat)return [e];const q=e.rows.map(r=>({...r,...r.qualification,stage:'qualification',medal:''})).sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity));const f=e.rows.filter(r=>r.stage==='final').sort((a,b)=>a.rank-b.rank);return [{...e,title:e.title+' – Final',date:e.phaseRules.finalDate,rows:f},{...e,title:e.title+' – Kval',date:e.phaseRules.qualificationDate,note:'',rows:q}];}
+function teamResultsHTML(e,country=''){
+ const groups=new Map();for(const r of e.rows){if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r)}
+ const teams=[...groups.values()].sort((a,b)=>a[0].rank-b[0].rank);
+ const show=teams.filter(g=>!country||g[0].noc===country),qual=teams.some(g=>g[0].teamQualification);
+ return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+teams.length+' lag · '+e.rows.length+' åkare</p><div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Nation</th><th>Laguppställning</th><th>Lagtid</th>'+(qual?'<th>Kval (plats/tid)</th>':'')+'</tr></thead><tbody>'+show.map(g=>{const r=g[0];return '<tr><td class="fullResultPlace">'+esc(resultPlace(r))+'</td><td>'+flagHTML(r.noc)+esc(r.noc)+'</td><td>'+g.slice().sort((a,b)=>a.teamOrder-b.teamOrder).map(x=>'<div>'+esc(x.teamOrder)+'. '+resultPerson(x)+'</div>').join('')+'</td><td>'+esc(r.teamStage==='qualification'?'Ej till final':resultTime(r))+'</td>'+(qual?'<td>'+esc(r.teamQualification?r.teamQualification.rank+' · '+String(r.teamQualification.time).replace('.',','):'–')+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>'+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
+}
 function fullResultsHTML(d,country='',event=''){
  const selected=d.events.filter(e=>!event||e.event===event).flatMap(resultSections);
  return selected.map(e=>{
+  if(e.resultProfile==='cross-country-team')return teamResultsHTML(e,country);
   const all=e.rows,rows=all.filter(r=>!country||r.noc===country);
   const started=all.filter(r=>r.status!=='DNS').length,finished=all.filter(r=>r.status==='OK').length;const rankOnly=e.detailLevel==='classification'||e.resultType==='rank';
   return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+started+' startande · '+finished+' fullföljde</p>'+(e.detailLevel==='classification'?'<p class="note">Officiella slutplaceringar · detaljerade resultat kompletteras senare.</p>':'')+'<div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Idrottare</th><th>Nation</th>'+(rankOnly?'':'<th>'+esc(e.resultLabel||(e.resultType==='score'?'Poäng':'Tid'))+'</th>')+'</tr></thead><tbody>'+rows.map(r=>'<tr><td class="fullResultPlace">'+esc(resultPlace(r))+'</td><td>'+resultPerson(r)+'</td><td><span class="fullResultNation">'+flagHTML(r.noc)+esc(r.noc)+'</span></td>'+(rankOnly?'':'<td class="fullResultTime">'+esc(resultTime(r))+'</td>')+'</tr>').join('')+'</tbody></table></div>'+(rows.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';

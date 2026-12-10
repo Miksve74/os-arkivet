@@ -1,0 +1,921 @@
+{
+  "schema": 1,
+  "year": "2026",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "FIS official Olympic team classification and qualification",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49735&sectorcode=CC",
+  "rights": "Manually transcribed factual results of one event, with source attribution; no copied presentation, narrative, pictures or proprietary feed. No general FIS database licence claimed.",
+  "sourceVerified": true,
+  "note": "Team rank and team time, never individual finish time. Qualification source: https://www.fis-ski.com/DB/general/results.html?raceid=49733&sectorcode=CC; final and qualifying results remain distinct.",
+  "events": [
+    {
+      "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+      "title": "Sprintstafett fristil, herrar",
+      "date": "2026-02-18",
+      "sourcePage": "FIS 2474, official classification",
+      "complete": true,
+      "expectedRows": 54,
+      "resultType": "time",
+      "resultProfile": "cross-country-team",
+      "resultLabel": "Lagtid",
+      "note": "Kvaltid visas separat. Lag 16 och senare gick inte vidare till final.",
+      "rows": [
+        {
+          "noc": "NOR",
+          "bib": 1,
+          "rank": 1,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Gold",
+          "time": "18:28.98",
+          "teamQualification": {
+            "rank": 2,
+            "time": "5:48.39",
+            "qualified": true
+          },
+          "name": "Einar Hedegart",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "NOR",
+          "bib": 1,
+          "rank": 1,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Gold",
+          "time": "18:28.98",
+          "teamQualification": {
+            "rank": 2,
+            "time": "5:48.39",
+            "qualified": true
+          },
+          "name": "Johannes Høsflot Klæbo",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "bib": 2,
+          "rank": 2,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Silver",
+          "time": "18:30.35",
+          "teamQualification": {
+            "rank": 1,
+            "time": "5:45.72",
+            "qualified": true
+          },
+          "name": "Ben Ogden",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "USA",
+          "bib": 2,
+          "rank": 2,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Silver",
+          "time": "18:30.35",
+          "teamQualification": {
+            "rank": 1,
+            "time": "5:45.72",
+            "qualified": true
+          },
+          "name": "Gus Schumacher",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "bib": 3,
+          "rank": 3,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Bronze",
+          "time": "18:32.29",
+          "teamQualification": {
+            "rank": 3,
+            "time": "5:49.10",
+            "qualified": true
+          },
+          "name": "Elia Barp",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ITA",
+          "bib": 3,
+          "rank": 3,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "Bronze",
+          "time": "18:32.29",
+          "teamQualification": {
+            "rank": 3,
+            "time": "5:49.10",
+            "qualified": true
+          },
+          "name": "Federico Pellegrino",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "bib": 8,
+          "rank": 4,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:33.20",
+          "teamQualification": {
+            "rank": 4,
+            "time": "5:50.34",
+            "qualified": true
+          },
+          "name": "Janik Riebli",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SUI",
+          "bib": 8,
+          "rank": 4,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:33.20",
+          "teamQualification": {
+            "rank": 4,
+            "time": "5:50.34",
+            "qualified": true
+          },
+          "name": "Valerio Grond",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GBR",
+          "bib": 9,
+          "rank": 5,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:36.59",
+          "teamQualification": {
+            "rank": 13,
+            "time": "5:55.49",
+            "qualified": true
+          },
+          "name": "Andrew Musgrave",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GBR",
+          "bib": 9,
+          "rank": 5,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:36.59",
+          "teamQualification": {
+            "rank": 13,
+            "time": "5:55.49",
+            "qualified": true
+          },
+          "name": "James Clugnet",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "bib": 10,
+          "rank": 6,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:38.69",
+          "teamQualification": {
+            "rank": 14,
+            "time": "5:56.69",
+            "qualified": true
+          },
+          "name": "Antoine Cyr",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CAN",
+          "bib": 10,
+          "rank": 6,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:38.69",
+          "teamQualification": {
+            "rank": 14,
+            "time": "5:56.69",
+            "qualified": true
+          },
+          "name": "Xavier McKeever",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "bib": 11,
+          "rank": 7,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:39.37",
+          "teamQualification": {
+            "rank": 7,
+            "time": "5:53.19",
+            "qualified": true
+          },
+          "name": "Michael Föttinger",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUT",
+          "bib": 11,
+          "rank": 7,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:39.37",
+          "teamQualification": {
+            "rank": 7,
+            "time": "5:53.19",
+            "qualified": true
+          },
+          "name": "Benjamin Moser",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "bib": 6,
+          "rank": 8,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:42.61",
+          "teamQualification": {
+            "rank": 11,
+            "time": "5:54.97",
+            "qualified": true
+          },
+          "name": "Jiří Tuž",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CZE",
+          "bib": 6,
+          "rank": 8,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:42.61",
+          "teamQualification": {
+            "rank": 11,
+            "time": "5:54.97",
+            "qualified": true
+          },
+          "name": "Michal Novák",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "bib": 12,
+          "rank": 9,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:43.14",
+          "teamQualification": {
+            "rank": 10,
+            "time": "5:54.42",
+            "qualified": true
+          },
+          "name": "Jakob Elias Moch",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "GER",
+          "bib": 12,
+          "rank": 9,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:43.14",
+          "teamQualification": {
+            "rank": 10,
+            "time": "5:54.42",
+            "qualified": true
+          },
+          "name": "Jan Stölben",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SWE",
+          "bib": 5,
+          "rank": 10,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:46.67",
+          "teamQualification": {
+            "rank": 12,
+            "time": "5:55.20",
+            "qualified": true
+          },
+          "name": "Johan Häggström",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SWE",
+          "bib": 5,
+          "rank": 10,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:46.67",
+          "teamQualification": {
+            "rank": 12,
+            "time": "5:55.20",
+            "qualified": true
+          },
+          "name": "Edvin Anger",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "bib": 7,
+          "rank": 11,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:46.67",
+          "teamQualification": {
+            "rank": 8,
+            "time": "5:53.62",
+            "qualified": true
+          },
+          "name": "Lauri Vuorinen",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FIN",
+          "bib": 7,
+          "rank": 11,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:46.67",
+          "teamQualification": {
+            "rank": 8,
+            "time": "5:53.62",
+            "qualified": true
+          },
+          "name": "Joni Mäki",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "bib": 4,
+          "rank": 12,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:47.87",
+          "teamQualification": {
+            "rank": 6,
+            "time": "5:52.67",
+            "qualified": true
+          },
+          "name": "Mathis Desloges",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "FRA",
+          "bib": 4,
+          "rank": 12,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:47.87",
+          "teamQualification": {
+            "rank": 6,
+            "time": "5:52.67",
+            "qualified": true
+          },
+          "name": "Jules Chappaz",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "bib": 13,
+          "rank": 13,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:49.03",
+          "teamQualification": {
+            "rank": 15,
+            "time": "5:57.70",
+            "qualified": true
+          },
+          "name": "Maciej Staręga",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "POL",
+          "bib": 13,
+          "rank": 13,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:49.03",
+          "teamQualification": {
+            "rank": 15,
+            "time": "5:57.70",
+            "qualified": true
+          },
+          "name": "Dominik Bury",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "bib": 17,
+          "rank": 14,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:54.65",
+          "teamQualification": {
+            "rank": 9,
+            "time": "5:53.68",
+            "qualified": true
+          },
+          "name": "Lars Young Vik",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "AUS",
+          "bib": 17,
+          "rank": 14,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "18:54.65",
+          "teamQualification": {
+            "rank": 9,
+            "time": "5:53.68",
+            "qualified": true
+          },
+          "name": "Hugo Hinckfuss",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ESP",
+          "bib": 14,
+          "rank": 15,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "19:06.33",
+          "teamQualification": {
+            "rank": 5,
+            "time": "5:52.21",
+            "qualified": true
+          },
+          "name": "Jaume Pueyo",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ESP",
+          "bib": 14,
+          "rank": 15,
+          "status": "OK",
+          "teamStage": "final",
+          "medal": "",
+          "time": "19:06.33",
+          "teamQualification": {
+            "rank": 5,
+            "time": "5:52.21",
+            "qualified": true
+          },
+          "name": "Marc Colell Pantebre",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "bib": 15,
+          "rank": 16,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 16,
+            "time": "6:01.37",
+            "qualified": false
+          },
+          "name": "Miha Šimenc",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SLO",
+          "bib": 15,
+          "rank": 16,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 16,
+            "time": "6:01.37",
+            "qualified": false
+          },
+          "name": "Nejc Štern",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "bib": 18,
+          "rank": 17,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 17,
+            "time": "6:05.25",
+            "qualified": false
+          },
+          "name": "Lauris Kaparkalējs",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LAT",
+          "bib": 18,
+          "rank": 17,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 17,
+            "time": "6:05.25",
+            "qualified": false
+          },
+          "name": "Niks Saulītis",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "bib": 16,
+          "rank": 18,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 18,
+            "time": "6:05.36",
+            "qualified": false
+          },
+          "name": "Karl Sebastian Dremljuga",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "EST",
+          "bib": 16,
+          "rank": 18,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 18,
+            "time": "6:05.36",
+            "qualified": false
+          },
+          "name": "Martin Himma",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "bib": 19,
+          "rank": 19,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 19,
+            "time": "6:12.91",
+            "qualified": false
+          },
+          "name": "Wang Qiang",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "CHN",
+          "bib": 19,
+          "rank": 19,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 19,
+            "time": "6:12.91",
+            "qualified": false
+          },
+          "name": "Li Minglin",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "SVK",
+          "bib": 24,
+          "rank": 20,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 20,
+            "time": "6:15.18",
+            "qualified": false
+          },
+          "name": "Tomáš Cenek",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "SVK",
+          "bib": 24,
+          "rank": 20,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 20,
+            "time": "6:15.18",
+            "qualified": false
+          },
+          "name": "Peter Hinds",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "bib": 27,
+          "rank": 21,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 21,
+            "time": "6:17.24",
+            "qualified": false
+          },
+          "name": "Modestas Vaičiulis",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "LTU",
+          "bib": 27,
+          "rank": 21,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 21,
+            "time": "6:17.24",
+            "qualified": false
+          },
+          "name": "Tautvydas Strolia",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "BUL",
+          "bib": 23,
+          "rank": 22,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 22,
+            "time": "6:18.21",
+            "qualified": false
+          },
+          "name": "Mario Matikanov",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "BUL",
+          "bib": 23,
+          "rank": 22,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 22,
+            "time": "6:18.21",
+            "qualified": false
+          },
+          "name": "Daniel Peshkov",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "bib": 21,
+          "rank": 23,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 23,
+            "time": "6:20.13",
+            "qualified": false
+          },
+          "name": "Dmytro Drahun",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "UKR",
+          "bib": 21,
+          "rank": 23,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 23,
+            "time": "6:20.13",
+            "qualified": false
+          },
+          "name": "Oleksandr Lisohor",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROU",
+          "bib": 20,
+          "rank": 24,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 24,
+            "time": "6:20.24",
+            "qualified": false
+          },
+          "name": "Paul Constantin Pepene",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ROU",
+          "bib": 20,
+          "rank": 24,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 24,
+            "time": "6:20.24",
+            "qualified": false
+          },
+          "name": "Gabriel Cojocaru",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "ARG",
+          "bib": 25,
+          "rank": 25,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 25,
+            "time": "6:23.54",
+            "qualified": false
+          },
+          "name": "Franco Dal Farra",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "ARG",
+          "bib": 25,
+          "rank": 25,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 25,
+            "time": "6:23.54",
+            "qualified": false
+          },
+          "name": "Mateo Lorenzo Sauma",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "HUN",
+          "bib": 26,
+          "rank": 26,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 26,
+            "time": "6:34.91",
+            "qualified": false
+          },
+          "name": "Ádám Kónya",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "HUN",
+          "bib": 26,
+          "rank": 26,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 26,
+            "time": "6:34.91",
+            "qualified": false
+          },
+          "name": "Ádám Büki",
+          "teamOrder": 2,
+          "teamSize": 2
+        },
+        {
+          "noc": "KAZ",
+          "bib": 22,
+          "rank": 27,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 27,
+            "time": "6:35.34",
+            "qualified": false
+          },
+          "name": "Nail Bashmakov",
+          "teamOrder": 1,
+          "teamSize": 2
+        },
+        {
+          "noc": "KAZ",
+          "bib": 22,
+          "rank": 27,
+          "status": "OK",
+          "teamStage": "qualification",
+          "medal": "",
+          "teamQualification": {
+            "rank": 27,
+            "time": "6:35.34",
+            "qualified": false
+          },
+          "name": "Amirgali Muratbekov",
+          "teamOrder": 2,
+          "teamSize": 2
+        }
+      ]
+    }
+  ]
+}

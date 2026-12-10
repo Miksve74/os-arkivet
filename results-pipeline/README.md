@@ -71,3 +71,6 @@ See PRODUCTION-PLAN.md. New official overall rank-only individual events use `de
 
 ## Cross-country ranked mass starts (2026)
 `resultProfile: cross-country-ranked-lap` preserves official ranks for lapped athletes, without finish time or medals. Scope is restricted to individual winter cross-country mass-start distances. The validator rejects rank gaps, medals on LAP, invented times and cross-sport use. Full raw-participant coverage and existing identity/medal checks apply. The UI displays the official place and Varvad instead of a time. Same displayed finish times do not imply shared ranks in these source-backed mass starts. Do not apply this profile to interval-start or team events. Earlier historical ties require an independently verified profile.
+
+## Cross-country Olympic team results (2026)
+The `cross-country-team` profile is restricted to the verified 2026 relay/team sprint formats. Each athlete row retains its own raw ID and medal check, but rank and time belong to the team. `teamOrder` and `teamSize` validate complete rosters, `teamStage` separates non-finalists, and `teamQualification` preserves the separate rank/time and top-15 selection. The UI groups one row per NOC and links each member. Ranked LAP is allowed only for a valid relay roster. Relay leg times are not yet imported. No inferred medals, changed raw data or fictitious final times.
