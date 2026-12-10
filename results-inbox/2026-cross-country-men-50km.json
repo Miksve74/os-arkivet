@@ -1,0 +1,641 @@
+{
+  "schema": 1,
+  "year": "2026",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "Milano Cortina 2026 official individual cross-country results, FIS; attributed name comparison",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49736&sectorcode=CC",
+  "comparisonUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=49736&sectorcode=CC",
+  "rights": "Independently checked factual competition records for individual events, with source attribution; no report layout, narrative, pictures or proprietary feed copied. Name spelling comparison attributed to https://www.fis-ski.com/DB/general/results.html?raceid=49736&sectorcode=CC (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). No general FIS database licence claimed.",
+  "sourceVerified": true,
+  "note": "Official rank, bib, nation, finish time and status checked against the FIS classification. Ranked LAP is not a finish. Raw identity and medals must pass importer before publication.",
+  "events": [
+    {
+      "event": "Cross Country Skiing 50 kilometres (Classical), Men",
+      "title": "50 km klassiskt, herrar",
+      "sourcePage": "Official final classification",
+      "date": "2026-02-21",
+      "complete": true,
+      "expectedRows": 65,
+      "expectedStarters": 62,
+      "statusCounts": {
+        "OK": 43,
+        "LAP": 14,
+        "DNF": 5,
+        "DNS": 3,
+        "DSQ": 0
+      },
+      "resultType": "time",
+      "rows": [
+        {
+          "bib": 1,
+          "name": "Johannes Høsflot Klæbo",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "time": "2:06:44.8",
+          "medal": "Gold"
+        },
+        {
+          "bib": 3,
+          "name": "Martin Løwstrøm Nyenget",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "time": "2:06:53.7",
+          "medal": "Silver"
+        },
+        {
+          "bib": 4,
+          "name": "Emil Iversen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "time": "2:07:15.5",
+          "medal": "Bronze"
+        },
+        {
+          "bib": 23,
+          "name": "Théo Schely",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "time": "2:09:44.5",
+          "medal": ""
+        },
+        {
+          "bib": 12,
+          "name": "Savelii Korostelev",
+          "noc": "AIN",
+          "rank": 5,
+          "status": "OK",
+          "time": "2:10:23.1",
+          "medal": ""
+        },
+        {
+          "bib": 9,
+          "name": "Andrew Musgrave",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "time": "2:10:43.5",
+          "medal": ""
+        },
+        {
+          "bib": 14,
+          "name": "Arsi Ruuskanen",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "time": "2:10:51.0",
+          "medal": ""
+        },
+        {
+          "bib": 17,
+          "name": "Victor Lovera",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "time": "2:11:29.9",
+          "medal": ""
+        },
+        {
+          "bib": 13,
+          "name": "Gustaf Berglund",
+          "noc": "SWE",
+          "rank": 9,
+          "status": "OK",
+          "time": "2:11:58.5",
+          "medal": ""
+        },
+        {
+          "bib": 15,
+          "name": "Florian Notz",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "time": "2:13:14.0",
+          "medal": ""
+        },
+        {
+          "bib": 19,
+          "name": "Antoine Cyr",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "time": "2:13:37.8",
+          "medal": ""
+        },
+        {
+          "bib": 29,
+          "name": "Dominik Bury",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "time": "2:13:39.7",
+          "medal": ""
+        },
+        {
+          "bib": 5,
+          "name": "Gus Schumacher",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "time": "2:14:11.6",
+          "medal": ""
+        },
+        {
+          "bib": 26,
+          "name": "Beda Klee",
+          "noc": "SUI",
+          "rank": 14,
+          "status": "OK",
+          "time": "2:14:45.1",
+          "medal": ""
+        },
+        {
+          "bib": 22,
+          "name": "Alvar Johannes Alev",
+          "noc": "EST",
+          "rank": 15,
+          "status": "OK",
+          "time": "2:14:47.3",
+          "medal": ""
+        },
+        {
+          "bib": 25,
+          "name": "Joe Davies",
+          "noc": "GBR",
+          "rank": 16,
+          "status": "OK",
+          "time": "2:14:52.7",
+          "medal": ""
+        },
+        {
+          "bib": 31,
+          "name": "Thomas Stephen",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "time": "2:15:07.9",
+          "medal": ""
+        },
+        {
+          "bib": 24,
+          "name": "Simone Daprà",
+          "noc": "ITA",
+          "rank": 18,
+          "status": "OK",
+          "time": "2:15:12.7",
+          "medal": ""
+        },
+        {
+          "bib": 36,
+          "name": "Nicola Wigger",
+          "noc": "SUI",
+          "rank": 19,
+          "status": "OK",
+          "time": "2:15:37.8",
+          "medal": ""
+        },
+        {
+          "bib": 16,
+          "name": "Friedrich Moch",
+          "noc": "GER",
+          "rank": 20,
+          "status": "OK",
+          "time": "2:16:29.6",
+          "medal": ""
+        },
+        {
+          "bib": 34,
+          "name": "Matyáš Bauer",
+          "noc": "CZE",
+          "rank": 21,
+          "status": "OK",
+          "time": "2:17:23.6",
+          "medal": ""
+        },
+        {
+          "bib": 11,
+          "name": "Elia Barp",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "time": "2:18:22.9",
+          "medal": ""
+        },
+        {
+          "bib": 32,
+          "name": "Thomas Maloney Westgård",
+          "noc": "IRL",
+          "rank": 23,
+          "status": "OK",
+          "time": "2:18:56.5",
+          "medal": ""
+        },
+        {
+          "bib": 20,
+          "name": "Calle Halfvarsson",
+          "noc": "SWE",
+          "rank": 24,
+          "status": "OK",
+          "time": "2:19:24.3",
+          "medal": ""
+        },
+        {
+          "bib": 30,
+          "name": "Johan Häggström",
+          "noc": "SWE",
+          "rank": 25,
+          "status": "OK",
+          "time": "2:19:55.5",
+          "medal": ""
+        },
+        {
+          "bib": 28,
+          "name": "Naoto Baba",
+          "noc": "JPN",
+          "rank": 26,
+          "status": "OK",
+          "time": "2:20:02.0",
+          "medal": ""
+        },
+        {
+          "bib": 37,
+          "name": "Lauri Vuorinen",
+          "noc": "FIN",
+          "rank": 27,
+          "status": "OK",
+          "time": "2:20:30.1",
+          "medal": ""
+        },
+        {
+          "bib": 42,
+          "name": "Mike Ophoff",
+          "noc": "CZE",
+          "rank": 28,
+          "status": "OK",
+          "time": "2:20:43.8",
+          "medal": ""
+        },
+        {
+          "bib": 33,
+          "name": "Martin Himma",
+          "noc": "EST",
+          "rank": 29,
+          "status": "OK",
+          "time": "2:21:13.2",
+          "medal": ""
+        },
+        {
+          "bib": 41,
+          "name": "Vili Črv",
+          "noc": "SLO",
+          "rank": 30,
+          "status": "OK",
+          "time": "2:21:55.5",
+          "medal": ""
+        },
+        {
+          "bib": 43,
+          "name": "Raimo Vīgants",
+          "noc": "LAT",
+          "rank": 31,
+          "status": "OK",
+          "time": "2:22:20.2",
+          "medal": ""
+        },
+        {
+          "bib": 35,
+          "name": "Ryo Hirose",
+          "noc": "JPN",
+          "rank": 32,
+          "status": "OK",
+          "time": "2:22:41.2",
+          "medal": ""
+        },
+        {
+          "bib": 6,
+          "name": "Mathis Desloges",
+          "noc": "FRA",
+          "rank": 33,
+          "status": "OK",
+          "time": "2:22:53.6",
+          "medal": ""
+        },
+        {
+          "bib": 8,
+          "name": "Hugo Lapalus",
+          "noc": "FRA",
+          "rank": 34,
+          "status": "OK",
+          "time": "2:22:53.6",
+          "medal": ""
+        },
+        {
+          "bib": 39,
+          "name": "Hunter Wonders",
+          "noc": "USA",
+          "rank": 35,
+          "status": "OK",
+          "time": "2:23:34.3",
+          "medal": ""
+        },
+        {
+          "bib": 38,
+          "name": "Jakob Elias Moch",
+          "noc": "GER",
+          "rank": 36,
+          "status": "OK",
+          "time": "2:23:44.8",
+          "medal": ""
+        },
+        {
+          "bib": 40,
+          "name": "Miha Šimenc",
+          "noc": "SLO",
+          "rank": 37,
+          "status": "OK",
+          "time": "2:24:25.3",
+          "medal": ""
+        },
+        {
+          "bib": 48,
+          "name": "Peter Hinds",
+          "noc": "SVK",
+          "rank": 38,
+          "status": "OK",
+          "time": "2:25:05.5",
+          "medal": ""
+        },
+        {
+          "bib": 47,
+          "name": "Franco Dal Farra",
+          "noc": "ARG",
+          "rank": 39,
+          "status": "OK",
+          "time": "2:25:30.2",
+          "medal": ""
+        },
+        {
+          "bib": 44,
+          "name": "Oleksandr Lisohor",
+          "noc": "UKR",
+          "rank": 40,
+          "status": "OK",
+          "time": "2:27:02.6",
+          "medal": ""
+        },
+        {
+          "bib": 49,
+          "name": "Seve de Campo",
+          "noc": "AUS",
+          "rank": 41,
+          "status": "OK",
+          "time": "2:29:22.8",
+          "medal": ""
+        },
+        {
+          "bib": 56,
+          "name": "Daniel Peshkov",
+          "noc": "BUL",
+          "rank": 42,
+          "status": "OK",
+          "time": "2:33:00.0",
+          "medal": ""
+        },
+        {
+          "bib": 54,
+          "name": "Dmytro Drahun",
+          "noc": "UKR",
+          "rank": 43,
+          "status": "OK",
+          "time": "2:33:29.1",
+          "medal": ""
+        },
+        {
+          "bib": 58,
+          "name": "Ádám Kónya",
+          "noc": "HUN",
+          "rank": 44,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 53,
+          "name": "Li Minglin",
+          "noc": "CHN",
+          "rank": 45,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 51,
+          "name": "Amirgali Muratbekov",
+          "noc": "KAZ",
+          "rank": 46,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 45,
+          "name": "Paul Constantin Pepene",
+          "noc": "ROU",
+          "rank": 47,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 46,
+          "name": "Dagur Benediktsson",
+          "noc": "ISL",
+          "rank": 48,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 52,
+          "name": "Gabriel Cojocaru",
+          "noc": "ROU",
+          "rank": 49,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 63,
+          "name": "Timo Juhani Grönlund",
+          "noc": "BOL",
+          "rank": 50,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 57,
+          "name": "Niks Saulitis",
+          "noc": "LAT",
+          "rank": 51,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 59,
+          "name": "Mark Chanloung",
+          "noc": "THA",
+          "rank": 52,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 55,
+          "name": "Fredrik Fodstad",
+          "noc": "COL",
+          "rank": 53,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 65,
+          "name": "Ádám Büki",
+          "noc": "HUN",
+          "rank": 54,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 64,
+          "name": "Marko Skender",
+          "noc": "CRO",
+          "rank": 55,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 60,
+          "name": "Sebastián Endrestad",
+          "noc": "CHI",
+          "rank": 56,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 61,
+          "name": "Tautvydas Strolia",
+          "noc": "LTU",
+          "rank": 57,
+          "status": "LAP",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 2,
+          "name": "Harald Østberg Amundsen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "DNF",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 7,
+          "name": "Iivo Niskanen",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNF",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 18,
+          "name": "Michal Novák",
+          "noc": "CZE",
+          "rank": null,
+          "status": "DNF",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 50,
+          "name": "Nail Bashmakov",
+          "noc": "KAZ",
+          "rank": null,
+          "status": "DNF",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 62,
+          "name": "Stevenson Savart",
+          "noc": "HAI",
+          "rank": null,
+          "status": "DNF",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 10,
+          "name": "Federico Pellegrino",
+          "noc": "ITA",
+          "rank": null,
+          "status": "DNS",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 21,
+          "name": "Ristomatti Hakola",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNS",
+          "time": null,
+          "medal": ""
+        },
+        {
+          "bib": 27,
+          "name": "Ben Ogden",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNS",
+          "time": null,
+          "medal": ""
+        }
+      ],
+      "resultProfile": "cross-country-ranked-lap",
+      "note": "Varvad (LAP) enligt officiell klassificering; placering bibehållen utan sluttid."
+    }
+  ],
+  "officialReport": {
+    "url": "https://www.fis-ski.com/DB/v2/download/competition-attachment/c35ebf85-64da-11f1-b635-1866da7ef77e.pdf",
+    "version": "1.0",
+    "pages": [
+      1,
+      2
+    ],
+    "checked": "2026-12-10",
+    "checkedFields": [
+      "rank",
+      "bib",
+      "NOC",
+      "finish time",
+      "status",
+      "entry and ranked counts"
+    ],
+    "entries": 65,
+    "ranked": 57,
+    "starters": 62,
+    "notes": "Official report confirms 57 ranked including 14 LAP, 5 DNF and 3 DNS. Photo finish distinguishes ranks 33 and 34 at the same recorded time. Original PDF confirms bib 64 at rank 55 and bib 60 at rank 56."
+  }
+}

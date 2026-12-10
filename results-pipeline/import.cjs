@@ -1,6 +1,7 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
+const {validateMassStart}=require("./cross-country-mass-start.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
 const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function appendEditionNameAliases(sharedAliases,verified,raw,batch){
@@ -56,11 +57,12 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(!existing||upgrade,"already registered event "+e.event);
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
   validatePhases(e);
+  validateMassStart(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
-   need(str(r.name)&&/^[A-Z]{3}$/.test(r.noc)&&["OK","DNF","DNS","DSQ"].includes(r.status),"bad row "+label);
-   need(r.status==="OK"?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
+   need(str(r.name)&&/^[A-Z]{3}$/.test(r.noc)&&["OK","DNF","DNS","DSQ","LAP"].includes(r.status),"bad row "+label);
+   need(["OK","LAP"].includes(r.status)?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
    if(r.status==="OK"&&e.resultType==="time")need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
    if(r.status==="OK"&&e.resultType==="score")need(typeof r.score==="number"&&Number.isFinite(r.score),"bad score "+label);
    need(["","Gold","Silver","Bronze"].includes(r.medal),"bad medal "+label);
@@ -106,7 +108,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.scoreParts)row.scoreParts=r.scoreParts;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
-  if(e.phaseFormat||ranking){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
+  if(e.phaseFormat||ranking||e.resultProfile==="cross-country-ranked-lap"){for(const a of eventRows.get(e.event))if(a.id&&!ids.has(a.id))issues.push({event:e.event,name:a.name,reason:"raw participant missing from full phase batch"});}
   if(ranking){
    need(e.rows.every(r=>r.time==null&&r.score==null&&!r.inferredRank),"classification must preserve official ranks only");
    const sorted=rows.filter(r=>r.status==="OK").sort((a,b)=>a.rank-b.rank);
@@ -119,7 +121,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    const byId=new Map(existing.rows.map(r=>[key(r),r]));
    need(rows.length===existing.rows.length&&rows.every(r=>{const p=byId.get(key(r));return p&&p.noc===r.noc&&p.rank===r.rank&&p.status===r.status&&p.medal===r.medal}),"classification upgrade changes verified results");
   }
-  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.resultLabel)ev.resultLabel=e.resultLabel;if(e.phaseFormat){ev.phaseFormat=e.phaseFormat;ev.phaseRules=e.phaseRules;validatePhases(ev);}if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;if(ranking){ev.detailLevel="classification";ev.classificationBasis="official-overall";}if(upgrade){data.events[existingIndex]=ev;upgradedEvents++;}else{data.events.push(ev);added+=rows.length;addedEvents++;}
+  const ev={event:e.event,title:e.title,sourcePage:e.sourcePage,source:b.source+" ("+b.sourceUrl+")",resultType:e.resultType,rows};if(e.resultProfile)ev.resultProfile=e.resultProfile;if(e.resultLabel)ev.resultLabel=e.resultLabel;if(e.phaseFormat){ev.phaseFormat=e.phaseFormat;ev.phaseRules=e.phaseRules;validatePhases(ev);}if(e.date)ev.date=e.date;if(e.note)ev.note=e.note;if(ranking){ev.detailLevel="classification";ev.classificationBasis="official-overall";}if(upgrade){data.events[existingIndex]=ev;upgradedEvents++;}else{data.events.push(ev);added+=rows.length;addedEvents++;}
  }
  if(issues.length)return {issues,added:0,addedEvents:0,matched,dns};
  if(old&&!data.source.includes(b.sourceUrl))data.source+="; "+b.source+" ("+b.sourceUrl+")";
@@ -170,6 +172,7 @@ function selftest(){
 }
 if(require.main===module){
  console.log("BATCH SELFTEST PASS",selftest());
+ console.log("CROSS COUNTRY MASS START TESTS",require("./cross-country-mass-start.cjs").selftest());
  console.log("CLASSIFICATION / ALIAS TESTS",require("./classification-test.cjs").selftest(prepare));
  console.log("BOOK EXTRACTION TESTS",require("./extract-gymnastics-book.cjs").selftest());
  console.log("WOMEN FLOOR CUTOFF TESTS",require("./floor-cutoff-test.cjs").selftest());

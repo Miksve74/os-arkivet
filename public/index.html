@@ -396,9 +396,9 @@ function loadResults(year,season,sport){
  }
  return resultFileCache.get(url);
 }
-const resultStatus={OK:'Fullföljde',DNF:'Bröt',DNS:'Startade inte',DSQ:'Diskvalificerad'};
+const resultStatus={OK:'Fullföljde',DNF:'Bröt',DNS:'Startade inte',DSQ:'Diskvalificerad',LAP:'Varvad'};
 function resultPlace(row){const medal=row.stage?({Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[row.medal]):({1:'🥇',2:'🥈',3:'🥉'}[row.rank]);return row.rank!=null?(medal||String(row.rank))+(row.inferredRank?'*':''):(resultStatus[row.status]||row.status||'–')}
-function resultTime(row){return row.score!=null?String(row.score).replace('.',','):row.time?String(row.time).replace('.',','):'–'}
+function resultTime(row){if(row.status==='LAP')return resultStatus.LAP;return row.score!=null?String(row.score).replace('.',','):row.time?String(row.time).replace('.',','):'–'}
 function resultPerson(row){
  const id=row.id?'id:'+row.id:'';
  return id&&personIndex.has(id)?'<button type="button" class="drill" data-result-person="'+esc(id)+'">'+esc(row.name)+'</button>':esc(row.name);
