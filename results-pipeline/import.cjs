@@ -192,6 +192,10 @@ if(require.main===module){
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
   const file="public/index.html",html=fs.readFileSync(file,"utf8"),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const beijingStart=html.indexOf("const verifiedBeijingTeamRows="),beijingEnd=html.indexOf("const verifiedMissingAthletes=");
+  if(beijingStart<0||beijingEnd<=beijingStart)throw Error("Missing verified Beijing team registry");
+  const beijingAudit=new Function(html.slice(beijingStart,beijingEnd)+"return applyVerifiedBeijingTeamRows")()(raw);
+  if(beijingAudit.unresolved.length)throw Error("Unresolved Beijing team corrections: "+JSON.stringify(beijingAudit.unresolved));
   const missingCode=html.slice(html.indexOf("const verifiedMissingAthletes="),html.indexOf("const verifiedNonAthleteRows="));
   const missingAudit=new Function(missingCode+"return applyVerifiedMissingAthletes")()(raw);
   if(missingAudit.unresolved.length)throw Error("Unresolved supplemental identities: "+JSON.stringify(missingAudit.unresolved));
