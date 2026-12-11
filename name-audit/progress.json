@@ -12,11 +12,13 @@
     },
     "AUS": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 0,
-      "complete": true,
+      "complete": false,
       "held": 0,
-      "last_run": "2026-12-08T10:17:47.409964+00:00",
+      "last_error": "AUS: time budget; resume 2000-2010",
+      "last_run": "2026-12-11T11:51:04.570593+00:00",
+      "quality_version": 2,
       "raw_ids": 4403,
       "reference_rows": 7757
     },
@@ -39,6 +41,19 @@
       "last_run": "2026-12-09T15:51:06.647357+00:00",
       "raw_ids": 2275,
       "reference_rows": 3051
+    },
+    "BLR": {
+      "added": 1,
+      "attempts": 1,
+      "candidates": 2,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-11T11:51:04.570593+00:00",
+      "quality_version": 2,
+      "raw_ids": 888,
+      "reference_people": 972,
+      "reference_rows": 2429
     },
     "BRA": {
       "added": 162,
@@ -118,6 +133,19 @@
       "last_run": "2026-12-10T03:30:17.552004+00:00",
       "raw_ids": 2127,
       "reference_rows": 10
+    },
+    "EGY": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-11T11:51:04.570593+00:00",
+      "quality_version": 2,
+      "raw_ids": 1191,
+      "reference_people": 1188,
+      "reference_rows": 2037
     },
     "ESP": {
       "added": 267,
@@ -245,13 +273,28 @@
     },
     "JPN": {
       "added": 0,
+      "attempts": 2,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_error": "JPN: retry shard 1885-1887: The read operation timed out",
+      "last_run": "2026-12-11T11:51:04.570593+00:00",
+      "quality_version": 2,
+      "raw_ids": 4895,
+      "reference_rows": 11582
+    },
+    "KAZ": {
+      "added": 0,
       "attempts": 1,
       "candidates": 0,
       "complete": true,
       "held": 0,
-      "last_run": "2026-12-08T10:17:47.409964+00:00",
-      "raw_ids": 4895,
-      "reference_rows": 11582
+      "last_error": null,
+      "last_run": "2026-12-11T11:51:04.570593+00:00",
+      "quality_version": 2,
+      "raw_ids": 914,
+      "reference_people": 845,
+      "reference_rows": 1581
     },
     "KOR": {
       "added": 0,
@@ -429,34 +472,34 @@
     }
   },
   "last_batch": {
-    "added": 555,
-    "candidates": 599,
-    "created": "2026-12-10T22:34:27.836445+00:00",
+    "added": 1,
+    "candidates": 2,
+    "created": "2026-12-11T11:51:04.570593+00:00",
     "errors": [
       {
-        "error": "ITA: rate limited; resume 1920-1930",
-        "noc": "ITA"
+        "error": "JPN: retry shard 1885-1887: The read operation timed out",
+        "noc": "JPN"
       },
       {
-        "error": "CAN: time budget; resume 1940-1945",
-        "noc": "CAN"
+        "error": "AUS: time budget; resume 2000-2010",
+        "noc": "AUS"
       }
     ],
-    "held": 18
+    "held": 0
   },
   "metrics": {
-    "coverage_gated_countries": 11,
-    "legacy_provisional_countries": 21,
+    "coverage_gated_countries": 14,
+    "legacy_provisional_countries": 19,
     "legacy_reported_held_not_yet_recovered": 212,
     "open_review_cases": 70,
     "open_review_unique_ids": 70,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 6241,
-    "registered_correction_entries": 6243,
-    "unique_ids_in_coverage_gated_countries": 16807,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 91375,
-    "unique_ids_not_yet_in_coverage_gated_countries": 140570,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 66002
+    "registered_corrected_unique_raw_ids": 6242,
+    "registered_correction_entries": 6244,
+    "unique_ids_in_coverage_gated_countries": 19798,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 85041,
+    "unique_ids_not_yet_in_coverage_gated_countries": 137579,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 72336
   },
   "schema": 1
 }
