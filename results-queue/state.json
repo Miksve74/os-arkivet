@@ -975,6 +975,153 @@
         }
       ]
     },
+    "2022-cross-country-women-30km.json": {
+      "status": "review",
+      "fingerprint": "4a95d8aabb48b5002d25d9e5cdcde8f68a41c3388f17606998540a469e6bfb32",
+      "issues": [
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Tatiana Sorina",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144051",
+              "rawName": "Mariya Istomina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Krista Pärmäkoski",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Anastasia Rygalina",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144051",
+              "rawName": "Mariya Istomina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Bayani Jialin",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "69533",
+              "rawName": "Li Xin",
+              "medal": ""
+            },
+            {
+              "id": "136622",
+              "rawName": "Chi Chunxue",
+              "medal": ""
+            },
+            {
+              "id": "144001",
+              "rawName": "Yilamujiang Dinigeer",
+              "medal": ""
+            },
+            {
+              "id": "144007",
+              "rawName": "Jialin Bayani",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Natalya Nepryayeva",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144051",
+              "rawName": "Mariya Istomina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Nataliya Nepryayeva",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Jialin Bayani",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Tatyana Sorina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 30 kilometres (Freestyle), Women",
+          "name": "Anastasiya Rygalina",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
     "2022-cross-country-women-skiathlon.json": {
       "status": "review",
       "fingerprint": "a9c70c26f333dd9a05334c83a744733bd4629979a824fc85b416610563eb9a38",
