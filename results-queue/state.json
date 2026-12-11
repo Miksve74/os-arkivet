@@ -1,6 +1,407 @@
 {
   "schema": 1,
   "blocked": {
+    "2022-cross-country-men-15km.json": {
+      "status": "review",
+      "fingerprint": "c2d7348f4d75f3bfd8ce5e54782ee1042c8ed4ce700fbaa4f0a71321435d4f26",
+      "issues": [
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Alexander Bolshunov",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Silver"
+            },
+            {
+              "id": "136570",
+              "rawName": "Aleksey Chervotkin",
+              "medal": ""
+            },
+            {
+              "id": "143941",
+              "rawName": "Ilya Semikov",
+              "medal": ""
+            },
+            {
+              "id": "143943",
+              "rawName": "Ivan Yakimushkin",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Ilia Semikov",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Silver"
+            },
+            {
+              "id": "136570",
+              "rawName": "Aleksey Chervotkin",
+              "medal": ""
+            },
+            {
+              "id": "143941",
+              "rawName": "Ilya Semikov",
+              "medal": ""
+            },
+            {
+              "id": "143943",
+              "rawName": "Ivan Yakimushkin",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Yevgeniy Velichko",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136540",
+              "rawName": "Vitaly Pukhkalo",
+              "medal": ""
+            },
+            {
+              "id": "136543",
+              "rawName": "Yevgeny Velichko",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Hadesi Badelihan",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143921",
+              "rawName": "Ciren Zhandui",
+              "medal": ""
+            },
+            {
+              "id": "143925",
+              "rawName": "Shang Jincai",
+              "medal": ""
+            },
+            {
+              "id": "143933",
+              "rawName": "Liu Rongsheng",
+              "medal": ""
+            },
+            {
+              "id": "143954",
+              "rawName": "Badelihan Hadesi",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Raul Popa",
+          "noc": "ROU",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136535",
+              "rawName": "Paul Pepene",
+              "medal": ""
+            },
+            {
+              "id": "143913",
+              "rawName": "Raul Mihai Popa",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Phillip Bellingham",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136501",
+              "rawName": "Phil Bellingham",
+              "medal": ""
+            },
+            {
+              "id": "143917",
+              "rawName": "Lars Vik",
+              "medal": ""
+            },
+            {
+              "id": "143922",
+              "rawName": "Hugo Hinckfuss",
+              "medal": ""
+            },
+            {
+              "id": "143923",
+              "rawName": "Seve de Campo",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Oleksiy Krasovsky",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136505",
+              "rawName": "Oleksiy Krasovskyi",
+              "medal": ""
+            },
+            {
+              "id": "143912",
+              "rawName": "Ruslan Perekhoda",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Kim Min-woo",
+          "noc": "KOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143935",
+              "rawName": "Jeong Jong-Won",
+              "medal": ""
+            },
+            {
+              "id": "143936",
+              "rawName": "Kim Min-U",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Danial Saveh Shemshaki",
+          "noc": "IRI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143956",
+              "rawName": "Danyal Saveh Shemshaki",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Yonathan Jesús Fernández",
+          "noc": "CHI",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136554",
+              "rawName": "Yonathan Fernández",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Yusuf Emre Fırat",
+          "noc": "TUR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143934",
+              "rawName": "Emre Fırat",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 15 kilometres (Classical), Men",
+          "name": "Aleksandr Bolshunov",
+          "reason": "raw medalist missing"
+        }
+      ]
+    },
+    "2022-cross-country-men-50km.json": {
+      "status": "review",
+      "fingerprint": "2430619e9b6edd17b3abac371006254fe3a60bf36819eada3edf885d9a29a33c",
+      "issues": [
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Alexander Bolshunov",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Gold"
+            },
+            {
+              "id": "136518",
+              "rawName": "Denis Spitsov",
+              "medal": ""
+            },
+            {
+              "id": "143887",
+              "rawName": "Artyom Maltsev",
+              "medal": ""
+            },
+            {
+              "id": "143943",
+              "rawName": "Ivan Yakimushkin",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Artem Maltsev",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Gold"
+            },
+            {
+              "id": "136518",
+              "rawName": "Denis Spitsov",
+              "medal": ""
+            },
+            {
+              "id": "143887",
+              "rawName": "Artyom Maltsev",
+              "medal": ""
+            },
+            {
+              "id": "143943",
+              "rawName": "Ivan Yakimushkin",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Yevgeniy Velichko",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136543",
+              "rawName": "Yevgeny Velichko",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Hadesi Badelihan",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "128544",
+              "rawName": "Wang Qiang",
+              "medal": ""
+            },
+            {
+              "id": "143933",
+              "rawName": "Liu Rongsheng",
+              "medal": ""
+            },
+            {
+              "id": "143954",
+              "rawName": "Badelihan Hadesi",
+              "medal": ""
+            },
+            {
+              "id": "143965",
+              "rawName": "Chen Degen",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Phillip Bellingham",
+          "noc": "AUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136501",
+              "rawName": "Phil Bellingham",
+              "medal": ""
+            },
+            {
+              "id": "143923",
+              "rawName": "Seve de Campo",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Aleksandr Bolshunov",
+          "reason": "raw medalist missing"
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Aleksandr Bolshunov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Phil Bellingham",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Yevgeny Velichko",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Artyom Maltsev",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing 50 kilometres (Freestyle), Men",
+          "name": "Badelihan Hadesi",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
     "2022-cross-country-men-skiathlon.json": {
       "status": "review",
       "fingerprint": "7453aab12553c66bd100d197401600d63a7820e6f8066f05427ac2ff697afb71",
@@ -183,6 +584,113 @@
           "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
           "name": "Badelihan Hadesi",
           "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
+    "2022-cross-country-women-10km.json": {
+      "status": "review",
+      "fingerprint": "ee86ff0c6901a699da3a77cfe49f7e569f631524bfad4292aad4bc5c3902c12f",
+      "issues": [
+        {
+          "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+          "name": "Krista Pärmäkoski",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+          "name": "Natalya Nepryayeva",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": ""
+            },
+            {
+              "id": "143974",
+              "rawName": "Yuliya Stupak",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144029",
+              "rawName": "Liliya Vasilyeva",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+          "name": "Tatiana Sorina",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": ""
+            },
+            {
+              "id": "143974",
+              "rawName": "Yuliya Stupak",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144029",
+              "rawName": "Liliya Vasilyeva",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+          "name": "Jaqueline Mourão",
+          "noc": "BRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136658",
+              "rawName": "Jaque Mourão",
+              "medal": ""
+            },
+            {
+              "id": "144024",
+              "rawName": "Eduarda Ribera",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing 10 kilometres (Classical), Women",
+          "name": "Özlem Ceren Dursun",
+          "noc": "TUR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136666",
+              "rawName": "Ayşenur Duman",
+              "medal": ""
+            },
+            {
+              "id": "144047",
+              "rawName": "Ceren Dursun",
+              "medal": ""
+            }
+          ]
         }
       ]
     },
