@@ -42,7 +42,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  const aliasIndex=new Map();
  for(const a of reviewedAliases){
   need(str(a.name)&&str(a.rawName)&&str(a.id)&&str(a.evidence)&&str(a.sport)&&/^[A-Z]{3}$/.test(a.noc),"invalid shared alias");
-  if(a.sport!==b.sport)continue;
+  if(a.sport!==b.sport||a.onlyYear!=null&&String(a.onlyYear)!==b.year)continue;
   const k=JSON.stringify([a.noc,norm(a.name)]),prior=aliasIndex.get(k);
   need(!prior||prior.id===a.id&&norm(prior.rawName)===norm(a.rawName),"conflicting shared alias "+a.name);
   aliasIndex.set(k,a);
@@ -171,6 +171,8 @@ function selftest(){
  appendEditionNameAliases(editionAliases,verified,raw,a);check(editionAliases.length===1);
  const later={...a,year:"1928"},laterAliases=[];
  appendEditionNameAliases(laterAliases,verified,[{...raw[0],year:"1928",id:"3",name:"Eva Marie Test"}],later);check(laterAliases.length===0);
+ const scopedAlias={sport:"Example",noc:"SWE",name:"Éva Test",rawName:"Eva Maria Test",id:"99",evidence:"other edition",onlyYear:"1928"};
+ check(prepare(a,raw,{},null,[],[scopedAlias]).added===2);
  return n;
 }
 if(require.main===module){
