@@ -1,6 +1,191 @@
 {
   "schema": 1,
   "blocked": {
+    "2022-cross-country-men-skiathlon.json": {
+      "status": "review",
+      "fingerprint": "7453aab12553c66bd100d197401600d63a7820e6f8066f05427ac2ff697afb71",
+      "issues": [
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Alexander Bolshunov",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Gold"
+            },
+            {
+              "id": "136518",
+              "rawName": "Denis Spitsov",
+              "medal": "Silver"
+            },
+            {
+              "id": "136570",
+              "rawName": "Aleksey Chervotkin",
+              "medal": ""
+            },
+            {
+              "id": "143887",
+              "rawName": "Artyom Maltsev",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Artem Maltsev",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136453",
+              "rawName": "Aleksandr Bolshunov",
+              "medal": "Gold"
+            },
+            {
+              "id": "136518",
+              "rawName": "Denis Spitsov",
+              "medal": "Silver"
+            },
+            {
+              "id": "136570",
+              "rawName": "Aleksey Chervotkin",
+              "medal": ""
+            },
+            {
+              "id": "143887",
+              "rawName": "Artyom Maltsev",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Hadesi Badelihan",
+          "noc": "CHN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143925",
+              "rawName": "Shang Jincai",
+              "medal": ""
+            },
+            {
+              "id": "143933",
+              "rawName": "Liu Rongsheng",
+              "medal": ""
+            },
+            {
+              "id": "143954",
+              "rawName": "Badelihan Hadesi",
+              "medal": ""
+            },
+            {
+              "id": "143965",
+              "rawName": "Chen Degen",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Yevgeniy Velichko",
+          "noc": "KAZ",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136540",
+              "rawName": "Vitaly Pukhkalo",
+              "medal": ""
+            },
+            {
+              "id": "136543",
+              "rawName": "Yevgeny Velichko",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Oleksii Krasovskyi",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136505",
+              "rawName": "Oleksiy Krasovskyi",
+              "medal": ""
+            },
+            {
+              "id": "143912",
+              "rawName": "Ruslan Perekhoda",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Kim Min-woo",
+          "noc": "KOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "143935",
+              "rawName": "Jeong Jong-Won",
+              "medal": ""
+            },
+            {
+              "id": "143936",
+              "rawName": "Kim Min-U",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Aleksandr Bolshunov",
+          "reason": "raw medalist missing"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Aleksandr Bolshunov",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Oleksiy Krasovskyi",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Yevgeny Velichko",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Artyom Maltsev",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Kim Min-U",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (30 kilometres), Men",
+          "name": "Badelihan Hadesi",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
     "2022-cross-country-women-skiathlon.json": {
       "status": "review",
       "fingerprint": "a9c70c26f333dd9a05334c83a744733bd4629979a824fc85b416610563eb9a38",
