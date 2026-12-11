@@ -1,9 +1,180 @@
 {
   "schema": 1,
   "blocked": {
+    "2022-cross-country-women-skiathlon.json": {
+      "status": "review",
+      "fingerprint": "a9c70c26f333dd9a05334c83a744733bd4629979a824fc85b416610563eb9a38",
+      "issues": [
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Natalya Nepryayeva",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": "Silver"
+            },
+            {
+              "id": "143974",
+              "rawName": "Yuliya Stupak",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Krista Pärmäkoski",
+          "reason": "shared alias conflict"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Anastasia Rygalina",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": "Silver"
+            },
+            {
+              "id": "143974",
+              "rawName": "Yuliya Stupak",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Tatiana Sorina",
+          "noc": "ROC",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136582",
+              "rawName": "Nataliya Nepryayeva",
+              "medal": "Silver"
+            },
+            {
+              "id": "143974",
+              "rawName": "Yuliya Stupak",
+              "medal": ""
+            },
+            {
+              "id": "144026",
+              "rawName": "Tatyana Sorina",
+              "medal": ""
+            },
+            {
+              "id": "144053",
+              "rawName": "Anastasiya Rygalina",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Carola Vila Obiols",
+          "noc": "AND",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "144041",
+              "rawName": "Carola Vila",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Darya Rublova",
+          "noc": "UKR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "136621",
+              "rawName": "Maryna Antsybor",
+              "medal": ""
+            },
+            {
+              "id": "144010",
+              "rawName": "Viktoriya Olekh",
+              "medal": ""
+            },
+            {
+              "id": "144059",
+              "rawName": "Yuliya Krol",
+              "medal": ""
+            },
+            {
+              "id": "144060",
+              "rawName": "Daria Rublova",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Nataliya Nepryayeva",
+          "reason": "raw medalist missing"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Nataliya Nepryayeva",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Tatyana Sorina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Carola Vila",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Anastasiya Rygalina",
+          "reason": "raw participant missing from full phase batch"
+        },
+        {
+          "event": "Cross Country Skiing Skiathlon (15 kilometres), Women",
+          "name": "Daria Rublova",
+          "reason": "raw participant missing from full phase batch"
+        }
+      ]
+    },
     "2026-cross-country-men-relay.json": {
       "status": "review",
-      "fingerprint": "f160d6fd8b3df87d22f07cf77b5f8a225105a2fcfbb5be0bf1fb17f85ac0c648",
+      "fingerprint": "1ef1eff46cf4316168ae8179810e68d049374037a0ab998607895f9c8e2e1e0c",
       "issues": [
         {
           "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
@@ -529,7 +700,7 @@
     },
     "2026-cross-country-men-team-sprint.json": {
       "status": "review",
-      "fingerprint": "31afeada2c851201756f46b70f096ed167ebca37e6cf0f0c85568b7609f8287c",
+      "fingerprint": "9c4e9d3146017eb36c2d2189330e35159f23333291b64732a2da9444268e997c",
       "issues": [
         {
           "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
@@ -1237,7 +1408,7 @@
     },
     "2026-cross-country-women-relay.json": {
       "status": "review",
-      "fingerprint": "c238fb0855bbd43871c943c98d71f6a6bc3e653719bd3440629580faa40b2554",
+      "fingerprint": "1f30f518980f47596c6878c079ba64860a677468afd6e52cd64ab484fb728b84",
       "issues": [
         {
           "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Women",
@@ -2231,7 +2402,7 @@
     },
     "2026-cross-country-women-team-sprint.json": {
       "status": "review",
-      "fingerprint": "75af3fccef8c706a2edddb74d37ed4de73a2c26830a5a2c1f3c4d6094c96b0a0",
+      "fingerprint": "b3d549debc687a16c08aeaa3bcea88bb794f3ea756e8c5ed54e053fd8f66aff5",
       "issues": [
         {
           "event": "Cross Country Skiing Team Sprint (Freestyle), Women",
