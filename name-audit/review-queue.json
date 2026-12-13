@@ -1,5 +1,89 @@
 {
   "cases": {
+    "AUT:123366": {
+      "candidates": [
+        {
+          "birthYear": 1980,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "123366",
+          "medalist": false,
+          "name": "Hans-Jörg Unterrainer",
+          "noc": "AUT",
+          "olympediaId": "110470",
+          "original": "Hans Jrg Unterrainer",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q90160020",
+          "sport": "Snowboarding",
+          "year": "2006"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "123366",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "AUT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "AUT:56622": {
+      "candidates": [
+        {
+          "birthYear": 1954,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "56622",
+          "medalist": false,
+          "name": "Karoline Käfer-Steringer",
+          "noc": "AUT",
+          "olympediaId": "64851",
+          "original": "Karoline Kfer (-Steringer)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q434732",
+          "sport": "Athletics",
+          "year": "1972"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "56622",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "AUT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "AUT:83046": {
+      "candidates": [
+        {
+          "birthYear": 1973,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "83046",
+          "medalist": false,
+          "name": "Bettina Müller-Weissina",
+          "noc": "AUT",
+          "olympediaId": "104905",
+          "original": "Bettina Mller (-Weissina)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q11687818",
+          "sport": "Athletics",
+          "year": "2004"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "83046",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "AUT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "CUB:93334": {
       "candidates": [
         {
@@ -601,6 +685,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "ESP:13852": {
+      "candidates": [
+        {
+          "birthYear": 1993,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "13852",
+          "medalist": false,
+          "name": "Diego Botín-Sanz de Sautuola Le Chever",
+          "noc": "ESP",
+          "olympediaId": "133695",
+          "original": "Diego Botn Sanz de Sautuola Le Chever",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q26398188",
+          "sport": "Sailing",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "13852",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "ESP",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "FIN:60783": {
       "candidates": [
         {
@@ -1157,6 +1269,258 @@
       "noc": "ISL",
       "reasons": [
         "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:10931": {
+      "candidates": [
+        {
+          "birthYear": 1966,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "10931",
+          "medalist": false,
+          "name": "Ilga Bērtulsone-Šmeikste",
+          "noc": "LAT",
+          "olympediaId": "73063",
+          "original": "Ilga Brtulsone (-meikste)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q23652647",
+          "sport": "Athletics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "10931",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:116327": {
+      "candidates": [
+        {
+          "birthYear": 1970,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "116327",
+          "medalist": false,
+          "name": "Evija Šulce-Švāne",
+          "noc": "LAT",
+          "olympediaId": "82494",
+          "original": "Evija ulce (vne-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q23652621",
+          "sport": "Luge",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "116327",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:116870": {
+      "candidates": [
+        {
+          "birthYear": 1907,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "116870",
+          "medalist": false,
+          "name": "Hildegarde Švarce-Gešela",
+          "noc": "LAT",
+          "olympediaId": "82318",
+          "original": "Hildegarde varce (-Geela)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q20565420",
+          "sport": "Figure Skating",
+          "year": "1936"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "116870",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:25502": {
+      "candidates": [
+        {
+          "birthYear": 1988,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "25502",
+          "medalist": false,
+          "name": "Kaspars Daugaviņš",
+          "noc": "LAT",
+          "olympediaId": "119256",
+          "original": "Kaspars Daugavi",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q1390251",
+          "sport": "Ice Hockey",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "25502",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:31096": {
+      "candidates": [
+        {
+          "birthYear": 1914,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "31096",
+          "medalist": false,
+          "name": "Alise Dzeguze-Kļaviņa",
+          "noc": "LAT",
+          "olympediaId": "80974",
+          "original": "Alise Dzeguze (-Kavia)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q16527887",
+          "sport": "Figure Skating",
+          "year": "1936"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "31096",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:31099": {
+      "candidates": [
+        {
+          "birthYear": 1966,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "31099",
+          "medalist": false,
+          "name": "Ilona Dzelme-Grīnberga",
+          "noc": "LAT",
+          "olympediaId": "60940",
+          "original": "Ilona Dzelme (Grnberga-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q23011439",
+          "sport": "Sailing",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "31099",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:58698": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "58698",
+          "medalist": false,
+          "name": "Ronalds Ķēniņš",
+          "noc": "LAT",
+          "olympediaId": "128130",
+          "original": "Ronalds ni",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q693938",
+          "sport": "Ice Hockey",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "58698",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:63870": {
+      "candidates": [
+        {
+          "birthYear": 1959,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "63870",
+          "medalist": false,
+          "name": "Ineta Kravale-Vītola",
+          "noc": "LAT",
+          "olympediaId": "81566",
+          "original": "Ineta Kravale (-Vtola)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q23652651",
+          "sport": "Cross Country Skiing",
+          "year": "1994"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "63870",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "LAT:68854": {
+      "candidates": [
+        {
+          "birthYear": 1974,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "68854",
+          "medalist": false,
+          "name": "Alma Lepina-Lāce",
+          "noc": "LAT",
+          "olympediaId": "81660",
+          "original": "Alma Lepina (Lce-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q16731406",
+          "sport": "Figure Skating",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-13T08:47:38.337118+00:00",
+      "id": "68854",
+      "last_seen": "2026-12-13T08:47:38.337118+00:00",
+      "noc": "LAT",
+      "reasons": [
+        "punctuation_or_order_change"
       ],
       "registry_present": false,
       "status": "open"
@@ -3968,5 +4332,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-12T20:09:25.773409+00:00"
+  "updated": "2026-12-13T08:47:38.337118+00:00"
 }
