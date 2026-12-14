@@ -259,12 +259,15 @@
     },
     "GBR": {
       "added": 1,
-      "attempts": 2,
+      "attempts": 3,
       "candidates": 1,
       "complete": true,
       "held": 0,
-      "last_run": "2026-12-08T17:24:37.520422+00:00",
+      "last_error": null,
+      "last_run": "2026-12-14T14:35:41.545838+00:00",
+      "quality_version": 2,
       "raw_ids": 6792,
+      "reference_people": 6452,
       "reference_rows": 11962
     },
     "GDR": {
@@ -384,12 +387,15 @@
     },
     "KOR": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 0,
       "complete": true,
       "held": 0,
-      "last_run": "2026-12-09T02:55:38.515984+00:00",
+      "last_error": null,
+      "last_run": "2026-12-14T14:35:41.545838+00:00",
+      "quality_version": 2,
       "raw_ids": 2753,
+      "reference_people": 2930,
       "reference_rows": 5331
     },
     "LAT": {
@@ -404,6 +410,19 @@
       "raw_ids": 561,
       "reference_people": 708,
       "reference_rows": 1579
+    },
+    "LUX": {
+      "added": 26,
+      "attempts": 1,
+      "candidates": 26,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-14T14:35:41.545838+00:00",
+      "quality_version": 2,
+      "raw_ids": 398,
+      "reference_people": 430,
+      "reference_rows": 572
     },
     "MEX": {
       "added": 128,
@@ -427,6 +446,19 @@
       "last_run": "2026-12-09T02:55:38.515984+00:00",
       "raw_ids": 3263,
       "reference_rows": 0
+    },
+    "NGR": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-14T14:35:41.545838+00:00",
+      "quality_version": 2,
+      "raw_ids": 677,
+      "reference_people": 696,
+      "reference_rows": 1207
     },
     "NOR": {
       "added": 265,
@@ -479,6 +511,19 @@
       "raw_ids": 854,
       "reference_people": 848,
       "reference_rows": 1530
+    },
+    "PUR": {
+      "added": 41,
+      "attempts": 1,
+      "candidates": 41,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-14T14:35:41.545838+00:00",
+      "quality_version": 2,
+      "raw_ids": 636,
+      "reference_people": 349,
+      "reference_rows": 614
     },
     "ROU": {
       "added": 252,
@@ -639,25 +684,25 @@
     }
   },
   "last_batch": {
-    "added": 309,
-    "candidates": 1035,
-    "created": "2026-12-14T00:14:43.120125+00:00",
+    "added": 67,
+    "candidates": 68,
+    "created": "2026-12-14T14:35:41.545838+00:00",
     "errors": [],
-    "held": 28
+    "held": 0
   },
   "metrics": {
-    "coverage_gated_countries": 31,
-    "legacy_provisional_countries": 11,
+    "coverage_gated_countries": 36,
+    "legacy_provisional_countries": 9,
     "legacy_reported_held_not_yet_recovered": 55,
     "open_review_cases": 181,
     "open_review_unique_ids": 181,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 7238,
-    "registered_correction_entries": 7240,
-    "unique_ids_in_coverage_gated_countries": 51653,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 88491,
-    "unique_ids_not_yet_in_coverage_gated_countries": 105724,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 68886
+    "registered_corrected_unique_raw_ids": 7305,
+    "registered_correction_entries": 7307,
+    "unique_ids_in_coverage_gated_countries": 62890,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 90197,
+    "unique_ids_not_yet_in_coverage_gated_countries": 94487,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 67180
   },
   "schema": 1
 }
