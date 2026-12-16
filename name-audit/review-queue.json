@@ -2624,6 +2624,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "MAR:32191": {
+      "candidates": [
+        {
+          "birthYear": 1972,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "32191",
+          "medalist": false,
+          "name": "Mohamed Saïd El Wardi",
+          "noc": "MAR",
+          "olympediaId": "88259",
+          "original": "Mohamed Sad El-Wardi",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q6891495",
+          "sport": "Athletics",
+          "year": "2000"
+        }
+      ],
+      "first_seen": "2026-12-16T23:12:19.417120+00:00",
+      "id": "32191",
+      "last_seen": "2026-12-16T23:12:19.417120+00:00",
+      "noc": "MAR",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "MEX:100227": {
       "candidates": [
         {
@@ -6895,6 +6923,90 @@
       "registry_present": false,
       "status": "open"
     },
+    "USA:130774": {
+      "candidates": [
+        {
+          "birthYear": 1994,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "130774",
+          "medalist": false,
+          "name": "Ajeé Wilson",
+          "noc": "USA",
+          "olympediaId": "132012",
+          "original": "Aje Wilson",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q765485",
+          "sport": "Athletics",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-16T23:12:19.417120+00:00",
+      "id": "130774",
+      "last_seen": "2026-12-16T23:12:19.417120+00:00",
+      "noc": "USA",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "USA:55486": {
+      "candidates": [
+        {
+          "birthYear": 1986,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "55486",
+          "medalist": false,
+          "name": "Alysia Johnson Montaño",
+          "noc": "USA",
+          "olympediaId": "126620",
+          "original": "Alysia Johnson-Montao",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q450349",
+          "sport": "Athletics",
+          "year": "2012"
+        }
+      ],
+      "first_seen": "2026-12-16T23:12:19.417120+00:00",
+      "id": "55486",
+      "last_seen": "2026-12-16T23:12:19.417120+00:00",
+      "noc": "USA",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "USA:93814": {
+      "candidates": [
+        {
+          "birthYear": 1965,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "93814",
+          "medalist": false,
+          "name": "Annette Renée Peters-Hand",
+          "noc": "USA",
+          "olympediaId": "77935",
+          "original": "Annette Rene Peters (-Hand)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q43378689",
+          "sport": "Athletics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-16T23:12:19.417120+00:00",
+      "id": "93814",
+      "last_seen": "2026-12-16T23:12:19.417120+00:00",
+      "noc": "USA",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "YUG:110418": {
       "candidates": [
         {
@@ -7130,5 +7242,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-16T16:09:47.106911+00:00"
+  "updated": "2026-12-16T23:12:19.417120+00:00"
 }
