@@ -84,6 +84,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "BRA:38578": {
+      "candidates": [
+        {
+          "birthYear": 1940,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "38578",
+          "medalist": false,
+          "name": "Hélio Rubens Garcia",
+          "noc": "BRA",
+          "olympediaId": "7000",
+          "original": "Hlio Rubens Garcia",
+          "reason": "age_conflict",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q1767275",
+          "sport": "Basketball",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "38578",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "BRA",
+      "reasons": [
+        "age_conflict"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "CRO:110674": {
       "candidates": [
         {
@@ -5030,6 +5058,620 @@
       "registry_present": false,
       "status": "open"
     },
+    "TCH:100284": {
+      "candidates": [
+        {
+          "birthYear": 1943,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "100284",
+          "medalist": false,
+          "name": "František Řezáč",
+          "noc": "TCH",
+          "olympediaId": "16282",
+          "original": "Frantiek ez",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q9263388",
+          "sport": "Cycling",
+          "year": "1964"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "100284",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:110909": {
+      "candidates": [
+        {
+          "birthYear": 1910,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110909",
+          "medalist": false,
+          "name": "František Šimůnek",
+          "noc": "TCH",
+          "olympediaId": "97559",
+          "original": "Frantiek imnek",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q3083067",
+          "sport": "Nordic Combined",
+          "year": "1932"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "110909",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:110910": {
+      "candidates": [
+        {
+          "birthYear": 1908,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "110910",
+          "medalist": false,
+          "name": "František Šimůnek",
+          "noc": "TCH",
+          "olympediaId": "56797",
+          "original": "Frantiek imnek",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q79263972",
+          "sport": "Weightlifting",
+          "year": "1936"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "110910",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:114480": {
+      "candidates": [
+        {
+          "birthYear": 1932,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "114480",
+          "medalist": false,
+          "name": "Jarmila Šťastná-Königová",
+          "noc": "TCH",
+          "olympediaId": "81604",
+          "original": "Jarmila astn (Knigov-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q17108531",
+          "sport": "Speed Skating",
+          "year": "1964"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "114480",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:117018": {
+      "candidates": [
+        {
+          "birthYear": 1941,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "117018",
+          "medalist": true,
+          "name": "Jiří Svoboda",
+          "noc": "TCH",
+          "olympediaId": "53054",
+          "original": "Ji Svoboda",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q12025541",
+          "sport": "Volleyball",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "117018",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:125029": {
+      "candidates": [
+        {
+          "birthYear": 1939,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "125029",
+          "medalist": false,
+          "name": "Zdeněk Váňa",
+          "noc": "TCH",
+          "olympediaId": "76723",
+          "original": "Zdenk Va",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q34199585",
+          "sport": "Athletics",
+          "year": "1960"
+        },
+        {
+          "birthYear": 1939,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "125029",
+          "medalist": false,
+          "name": "Zdenĕk Váňa",
+          "noc": "TCH",
+          "olympediaId": "76723",
+          "original": "Zdenk Va",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q34199585",
+          "sport": "Athletics",
+          "year": "1960"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "125029",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:131188": {
+      "candidates": [
+        {
+          "birthYear": 1943,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "131188",
+          "medalist": false,
+          "name": "Agnesa Wlachovská-Búřilová",
+          "noc": "TCH",
+          "olympediaId": "83055",
+          "original": "Agnesa Wlachovsk (-Bilov)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q4693151",
+          "sport": "Figure Skating",
+          "year": "1964"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "131188",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:15637": {
+      "candidates": [
+        {
+          "birthYear": 1950,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "15637",
+          "medalist": false,
+          "name": "Jaroslav Brož",
+          "noc": "TCH",
+          "olympediaId": "76589",
+          "original": "Jaroslav Bro",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q12023755",
+          "sport": "Athletics",
+          "year": "1972"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "15637",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:19403": {
+      "candidates": [
+        {
+          "birthYear": 1953,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "19403",
+          "medalist": true,
+          "name": "František Černík",
+          "noc": "TCH",
+          "olympediaId": "84677",
+          "original": "Frantiek ernk",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q382838",
+          "sport": "Ice Hockey",
+          "year": "1984"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "19403",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:19404": {
+      "candidates": [
+        {
+          "birthYear": 1900,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "19404",
+          "medalist": false,
+          "name": "František Černík",
+          "noc": "TCH",
+          "olympediaId": "54760",
+          "original": "Frantiek ernk",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q75620696",
+          "sport": "Water Polo",
+          "year": "1920"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "19404",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:36539": {
+      "candidates": [
+        {
+          "birthYear": 1940,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "36539",
+          "medalist": false,
+          "name": "Vít Fousek Jr.",
+          "noc": "TCH",
+          "olympediaId": "85807",
+          "original": "Vt Fousek, Jr.",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q55015127",
+          "sport": "Cross Country Skiing",
+          "year": "1968"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "36539",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:61253": {
+      "candidates": [
+        {
+          "birthYear": 1953,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "61253",
+          "medalist": false,
+          "name": "Vlastibor Klimeš",
+          "noc": "TCH",
+          "olympediaId": "6411",
+          "original": "Vlastibor Klime",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4015894",
+          "sport": "Basketball",
+          "year": "1980"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "61253",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:64163": {
+      "candidates": [
+        {
+          "birthYear": 1953,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "64163",
+          "medalist": false,
+          "name": "Antonín Kříž",
+          "noc": "TCH",
+          "olympediaId": "88645",
+          "original": "Antonn K",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q64944618",
+          "sport": "Biathlon",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "64163",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:74916": {
+      "candidates": [
+        {
+          "birthYear": 1933,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "74916",
+          "medalist": false,
+          "name": "Anna Marejková-Krausová",
+          "noc": "TCH",
+          "olympediaId": "102449",
+          "original": "Anna Marejkov (-Krausov)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q27589513",
+          "sport": "Gymnastics",
+          "year": "1956"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "74916",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:79703": {
+      "candidates": [
+        {
+          "birthYear": 1949,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "79703",
+          "medalist": false,
+          "name": "Božena Miklošovičová-Štrbáková",
+          "noc": "TCH",
+          "olympediaId": "5378",
+          "original": "Boena Miklooviov (-trbkov)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q3643342",
+          "sport": "Basketball",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "79703",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:82774": {
+      "candidates": [
+        {
+          "birthYear": 1914,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "82774",
+          "medalist": false,
+          "name": "František Mráček",
+          "noc": "TCH",
+          "olympediaId": "60214",
+          "original": "Frantiek Mrek",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q26315999",
+          "sport": "Wrestling",
+          "year": "1936"
+        },
+        {
+          "birthYear": 1914,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "82774",
+          "medalist": false,
+          "name": "František Mrášek",
+          "noc": "TCH",
+          "olympediaId": "60214",
+          "original": "Frantiek Mrek",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q26315999",
+          "sport": "Wrestling",
+          "year": "1936"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "82774",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:87116": {
+      "candidates": [
+        {
+          "birthYear": 1904,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "87116",
+          "medalist": false,
+          "name": "Vladimír Novák",
+          "noc": "TCH",
+          "olympediaId": "95912",
+          "original": "Vladimr Novk",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q3101627",
+          "sport": "Cross Country Skiing",
+          "year": "1928"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "87116",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:87117": {
+      "candidates": [
+        {
+          "birthYear": 1948,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "87117",
+          "medalist": false,
+          "name": "Vladimír Novák",
+          "noc": "TCH",
+          "olympediaId": "34160",
+          "original": "Vladimr Novk",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q17399656",
+          "sport": "Judo",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "87117",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:92572": {
+      "candidates": [
+        {
+          "birthYear": 1940,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "92572",
+          "medalist": false,
+          "name": "Jiří Pecka",
+          "noc": "TCH",
+          "olympediaId": "16044",
+          "original": "Ji Pecka",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q17541464",
+          "sport": "Cycling",
+          "year": "1964"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "92572",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:95764": {
+      "candidates": [
+        {
+          "birthYear": 1953,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "95764",
+          "medalist": false,
+          "name": "Jiří Pokorný",
+          "noc": "TCH",
+          "olympediaId": "96511",
+          "original": "Ji Pokorn",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q6203786",
+          "sport": "Figure Skating",
+          "year": "1976"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "95764",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "TCH:97097": {
+      "candidates": [
+        {
+          "birthYear": 1962,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "97097",
+          "medalist": true,
+          "name": "František Procházka",
+          "noc": "TCH",
+          "olympediaId": "96598",
+          "original": "Frantiek Prochzka",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q1445666",
+          "sport": "Ice Hockey",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-16T05:17:45.113726+00:00",
+      "id": "97097",
+      "last_seen": "2026-12-16T05:17:45.113726+00:00",
+      "noc": "TCH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "URS:100408": {
       "candidates": [
         {
@@ -5321,5 +5963,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-15T11:42:44.049293+00:00"
+  "updated": "2026-12-16T05:17:45.113726+00:00"
 }
