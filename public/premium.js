@@ -1,0 +1,130 @@
+const root=document.createElement('div')
+document.body.prepend(root)
+const ui=root.attachShadow({mode:'open'})
+document.title='OS-kollen'
+const sheet=document.createElement('style')
+sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{background:white}main .archiveHero{display:none}main .panel,main button{border-radius:4px}main #status{font-size:14px}'
+document.head.append(sheet)
+const people=['Charlotte Kalla','Usain Bolt','Sarah Sjöström','Johannes Høsflot Klæbo','Simone Biles']
+const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',stats:'Statistik'}
+const slides=[['Milano<br>Cortina<br>2026','Visa resultat','2026'],['Paris<br>2024','Utforska spelen','2024'],['Stockholm<br>1912','Utforska spelen','1912']]
+const paths=['M3 5h18v16H3z M7 3v4m10-4v4M3 10h18','M2 19h17l3-2M6 17l6-6 4 6M5 10l6-4 5 4h5M16 4a1 1 0 1 0 0 .1','M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0','M12 3a4 4 0 1 0 .01 0M3 21a9 8 0 0 1 18 0']
+ui.innerHTML=`
+<style>
+:host{display:block;color:#090d14;font:17px Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2)}
+*{box-sizing:border-box}button,a,input{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;padding:0;text-decoration:none;font-weight:700;min-height:44px}
+button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}
+header,nav,section,footer{padding:0 var(--pad)}
+header,nav,.row,.arrows{display:flex;align-items:center;justify-content:space-between}
+header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
+#logo,h1{font:clamp(36px,6vw,78px)/.89 OSDisplay,Impact,sans-serif;letter-spacing:-.03em;text-transform:uppercase;-webkit-text-stroke:.025em;transform:skew(-4deg)}
+#menu{background:#004cad;color:white;width:48px;font-size:25px;border-radius:3px}
+nav{gap:3vw;min-height:55px}input{min-width:0;width:33%;margin-left:auto;border:1px solid #bbc1ca;padding:9px;border-radius:5px;font-size:16px}
+#drawer{padding:12px var(--pad);background:#eff5fc}#drawer button{margin-right:24px}
+article{background:#061a30 url(ski.webp) center 32%/cover;color:white;position:relative;padding:0 calc(var(--pad) + 2vw);height:clamp(350px,57vw,740px);display:flex;justify-content:center;flex-direction:column;align-items:start;touch-action:pan-y}
+h1{font-size:clamp(54px,12vw,155px);margin:0 0 3vw;line-height:.84}
+#cta{background:white;color:black;border-radius:60px;padding:12px 22px;font-size:clamp(16px,2vw,24px)}
+.arrows{position:absolute;bottom:1%;left:var(--pad);right:var(--pad);gap:10px}
+.arrows button{font-size:32px;width:42px}.arrows .dot{width:6vw;max-width:70px;background:linear-gradient(currentColor,currentColor) center/100% 5px no-repeat;opacity:.5}.dot[aria-current=true]{opacity:1}
+small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#0006;padding:3px}
+h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
+.row{gap:1.6vw}.row button{flex:1;min-width:0;font-size:clamp(14px,2.4vw,29px)}
+.portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
+img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
+.tools{border-block:1px solid #ddd;padding:24px 0}.tools button+button{border-left:1px solid #ddd}
+footer{background:#fcf5e9;font-family:Georgia,serif;padding-block:36px;border-block:4px double #752535;margin-top:35px}
+footer a,footer button{color:#752535;margin-right:20px;display:inline-block}footer h2{margin-top:0}
+#notice{padding:0 var(--pad)}[hidden]{display:none!important}
+@media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
+</style>
+<header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
+<nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök idrottare eller OS-år" aria-label="Sök idrottare eller OS-år"></nav>
+<div id="drawer" hidden><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<div id="notice" role="status"></div>
+<div id="home">
+<article><h1></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button>${slides.map((s,i)=>'<button aria-label="'+s[2]+'" class="dot" data-slide="'+i+'"></button>').join('')}<small>AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
+<section><h2>Olympiska profiler</h2><div class="row profiles">${people.map((p,i)=>'<button aria-label="'+p+'" data-person="'+i+'"><span class="portrait">'+p[0]+p.split(' ').pop()[0]+'</span>'+p.split(' ').pop()+'</button>').join('')}</div>
+<h2>Hitta i arkivet</h2><div class="row tools">${paths.map((d,i)=>'<button data-go="'+Object.keys(links)[i]+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'+Object.values(links)[i]+'</button>').join('')}</div>
+<button data-go="world">Utforska världskartan →</button></section>
+<footer><h2>Ur det olympiska arkivet</h2><button data-go="1912">Stockholm 1912 →</button><a href="./udda-os-grenar.html">Glömda grenar →</a></footer>
+<section><details><summary>Bildkällor</summary>Skidbilden är en AI-illustration. <div id="credits"></div></details></section>
+</div>`
+const get=s=>ui.querySelector(s), main=document.querySelector('main')
+main.hidden=true
+let index=0, start, request=0
+function slide(n){
+ index=(n+slides.length)%slides.length
+ const [title,label,year]=slides[index]
+ get('h1').innerHTML=title
+ get('#cta').textContent=label+' →'
+ get('#cta').dataset.go=year
+ get('article').style.backgroundImage=['','linear-gradient(115deg,#00164b 40%,#0067ce 40% 55%,#fff 55% 65%,#dc183d 65%)','repeating-linear-gradient(125deg,#571325 0 45%,#7d2537 45% 60%,#e8c99a 60% 61%)'][index]
+ get('small').hidden=index!==0
+ ui.querySelectorAll('.dot').forEach((el,i)=>el.setAttribute('aria-current',String(i===index)))
+}
+slide(0)
+get('article').ontouchstart=e=>start=e.touches[0].clientX
+get('article').ontouchend=e=>{const delta=start-e.changedTouches[0].clientX;if(Math.abs(delta)>50)slide(index+Math.sign(delta))}
+function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
+async function go(key,term=''){
+ const id=++request
+ drawer(false)
+ const notice=get('#notice')
+ notice.textContent='Läser in arkivet…'
+ try{
+ await archiveLoadPromise
+ if(id!==request)return
+ notice.textContent=''
+ if(worldMapActive)closeWorldMap()
+ if(/^\d{4}$/.test(key)){
+ const game=editions.find(r=>String(r.year)===key&&r.season===(key==='2026'?'Winter':'Summer'))||editions.find(r=>String(r.year)===key)
+ if(game)openGame(game)
+ else notice.textContent='Hittade inga spel för det året.'
+ return
+ }
+ if(term){
+ const matches=findSuggestions(term)
+ if(matches.length===1){openPersonById(matches[0].id);return}
+ }
+ get('#home').hidden=true
+ main.hidden=false
+ if(key==='world')openWorldMap()
+ else {
+ document.querySelector('#nav [data-mode="'+key+'"]').click()
+ if(term){$('q').value=term;show()}
+ }
+ window.scrollTo(0,0)
+ }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Prova att ladda om sidan.'}
+}
+ui.onclick=e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ const d=b.dataset
+ if(b.id==='logo'){request++;main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';window.scrollTo(0,0)}
+ else if(b.id==='menu')drawer(get('#drawer').hidden)
+ else if(d.go)go(d.go)
+ else if(d.person)go('people',people[d.person])
+ else if(d.step)slide(index+Number(d.step))
+ else if(d.slide)slide(Number(d.slide))
+}
+get('input').onkeydown=e=>{const t=e.target.value.trim();if(e.key==='Enter'&&t)go(/^\d{4}$/.test(t)?t:'people',t)}
+people.forEach(async(p,i)=>{
+ try{
+ const api='https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages&pilicense=free&pithumbsize=420&redirects=1&titles='
+ const data=await (await fetch(api+encodeURIComponent(p))).json()
+ const page=Object.values(data.query.pages)[0]
+ if(!page.thumbnail)return
+ const img=new Image()
+ img.alt=''
+ img.onload=()=>{
+ ui.querySelectorAll('.portrait')[i].append(img)
+ const a=document.createElement('a')
+ a.textContent=p+' · '+page.pageimage
+ a.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(page.pageimage)
+ a.target='_blank';a.rel='noopener'
+ get('#credits').append(a,document.createElement('br'))
+ }
+ img.src=page.thumbnail.source
+ }catch{}
+})
