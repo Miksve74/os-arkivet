@@ -6867,6 +6867,47 @@
       "registry_present": false,
       "status": "open"
     },
+    "TUN:65604": {
+      "candidates": [
+        {
+          "birthYear": 1979,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "65604",
+          "medalist": false,
+          "name": "Sofiène Labidi",
+          "noc": "TUN",
+          "olympediaId": "89046",
+          "original": "Sofine Labidi",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q7553713",
+          "sport": "Athletics",
+          "year": "2000"
+        },
+        {
+          "birthYear": 1979,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "65604",
+          "medalist": false,
+          "name": "Sofiène Laâbidi",
+          "noc": "TUN",
+          "olympediaId": "89046",
+          "original": "Sofine Labidi",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q7553713",
+          "sport": "Athletics",
+          "year": "2000"
+        }
+      ],
+      "first_seen": "2026-12-17T03:22:08.876876+00:00",
+      "id": "65604",
+      "last_seen": "2026-12-17T03:22:08.876876+00:00",
+      "noc": "TUN",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "URS:100408": {
       "candidates": [
         {
@@ -7242,5 +7283,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-16T23:12:19.417120+00:00"
+  "updated": "2026-12-17T03:22:08.876876+00:00"
 }
