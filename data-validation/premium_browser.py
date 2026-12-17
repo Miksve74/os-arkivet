@@ -51,7 +51,8 @@ with sync_playwright() as pw:
     button('Nästa profiler').click()
     page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft>20")
     button('Föregående profiler').click()
-    page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft<2")
+    page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft<=3")
+    expect(button('Föregående profiler')).to_be_disabled()
     first = page.locator('#top-profiles button').first
     name = first.locator('.profile-name').inner_text()
     first.click()

@@ -55,7 +55,7 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 #notice:not(:empty){padding-block:12px;border-top:2px solid #004cad;background:#edf5ff}
 :focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 @media(max-width:720px){#matches{right:3vw}nav{gap:0}}
-.profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
+.profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
@@ -363,9 +363,10 @@ function queuePortrait(card){
 function profileRail(){return profileTab==='top'?topRail:pickedRail}
 function updateProfileArrows(){
  const rail=profileRail(),children=[...rail.children],max=Math.max(0,rail.scrollWidth-rail.clientWidth)
- get('#profile-prev').disabled=rail.scrollLeft<2
- get('#profile-next').disabled=rail.scrollLeft>=max-2
- const shown=children.filter(el=>el.offsetLeft+el.offsetWidth>rail.scrollLeft+rail.offsetLeft+2&&el.offsetLeft<rail.scrollLeft+rail.offsetLeft+rail.clientWidth-2)
+ get('#profile-prev').disabled=rail.scrollLeft<=3
+ get('#profile-next').disabled=rail.scrollLeft>=max-3
+ const bounds=rail.getBoundingClientRect()
+ const shown=children.filter(el=>{const r=el.getBoundingClientRect();return r.right>bounds.left+2&&r.left<bounds.right-2})
  get('#profile-count').textContent=shown.length?(children.indexOf(shown[0])+1)+'–'+(children.indexOf(shown.at(-1))+1)+' / '+children.length:''
 }
 function selectProfileTab(tab){
@@ -378,8 +379,20 @@ function selectProfileTab(tab){
 }
 get('#profile-top').onclick=()=>selectProfileTab('top')
 get('#profile-picks').onclick=()=>selectProfileTab('picks')
-get('#profile-prev').onclick=()=>profileRail().scrollBy({left:-profileRail().clientWidth,behavior:'smooth'})
-get('#profile-next').onclick=()=>profileRail().scrollBy({left:profileRail().clientWidth,behavior:'smooth'})
+function stepProfiles(direction){
+ const rail=profileRail(),cards=[...rail.children]
+ if(cards.length<2)return
+ const stride=cards[1].getBoundingClientRect().left-cards[0].getBoundingClientRect().left
+ if(stride<=0)return
+ const perPage=Math.max(1,Math.round(rail.clientWidth/stride))
+ const first=Math.round(rail.scrollLeft/stride)
+ const target=Math.max(0,Math.min(rail.scrollWidth-rail.clientWidth,(first+direction*perPage)*stride))
+ // An instant, snap-aligned page change also makes rapid consecutive clicks deterministic.
+ rail.scrollTo({left:target,behavior:'instant'})
+ requestAnimationFrame(updateProfileArrows)
+}
+get('#profile-prev').onclick=()=>stepProfiles(-1)
+get('#profile-next').onclick=()=>stepProfiles(1)
 for(const rail of [topRail,pickedRail])rail.addEventListener('scroll',updateProfileArrows,{passive:true})
 window.addEventListener('resize',updateProfileArrows)
 archiveLoadPromise.then(()=>{
