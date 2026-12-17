@@ -1,3 +1,4 @@
+import {attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
 import {searchIndex} from './discover.mjs'
 const root=document.createElement('div')
@@ -263,3 +264,79 @@ people.forEach(async(p,i)=>{
  img.src=page.thumbnail.source
  }catch{}
 })
+
+attachCountries(document.body)
+document.body.addEventListener('os-medals',({detail:rows})=>{
+ const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value
+ const api={
+  country,season,year,sport,rows,filtered:!!$('q').value.trim(),name:countryName,flag:flagHTML,edition:editionName,translate:t,
+  code:label=>countryCodes.get(label),
+  history:()=>sport?aggregateSportAwards(sportData(sport).awards,{country,season,year}):historyRows(medals,country,season,year),
+  choose:code=>{
+   $('q').value='';$('contextCountryQuery').value=''
+   setCountrySelection(code)
+   limit=60
+   show()
+   topbar.scrollIntoView()
+  },
+  switchView:(target,edition)=>{
+   if(edition){$('season').value=edition.season;syncYears(edition.year)}
+   mode=target
+   $('q').value=''
+   limit=60
+   show()
+   topbar.scrollIntoView()
+  }
+ }
+ document.body.dispatchEvent(new CustomEvent('os-nations',{detail:api}))
+})
+const sportFilters=document.createElement('div')
+sportFilters.className='os-seasons'
+const sportNav=document.createElement('div')
+sportNav.className='os-games'
+$('sportSearch').before(sportFilters)
+$('sportPeriod').after(sportNav)
+let sportSeason=''
+function narrowSports(){
+ const tiles=Array.from($('results').querySelectorAll('[data-sport]'))
+ let count=0
+ for(const tile of tiles){
+  const editions=sportsData().get(tile.dataset.sport)?.editions
+  tile.hidden=!!sportSeason&&![...editions.values()].some(e=>e.season===sportSeason)
+  if(!tile.hidden)count++
+ }
+ $('count').textContent=count===1?'1 sport':count+' sporter'
+ if(!count&&tiles.length)$('count').textContent='Ingen sport matchar säsongen och sökningen.'
+ for(const b of sportFilters.children)b.setAttribute('aria-pressed',String(b.value===sportSeason))
+}
+for(const [value,title] of [['','Alla sporter'],['Summer','Sommar-OS'],['Winter','Vinter-OS']]){
+ const b=document.createElement('button')
+ b.textContent=title
+ b.value=value
+ b.onclick=()=>{sportSeason=value;narrowSports()}
+ sportFilters.append(b)
+}
+document.body.addEventListener('os-directory',narrowSports)
+document.body.addEventListener('os-sport',()=>{
+ const select=$('sportEdition')
+ sportNav.replaceChildren()
+ const options=Array.from(select.options)
+ const ordered=options.slice().reverse()
+ for(const option of ordered){
+  const b=document.createElement('button')
+  b.textContent=option.value.split('|')[0]
+  b.title=option.textContent
+  b.setAttribute('aria-label',option.textContent)
+  b.setAttribute('aria-pressed',String(option.selected))
+  b.onclick=()=>{
+   select.value=option.value
+   select.dispatchEvent(new Event('change'))
+   sportNav.querySelector('[aria-pressed=true]')?.focus({preventScroll:true})
+  }
+  sportNav.append(b)
+ }
+ const active=sportNav.querySelector('[aria-pressed=true]')
+ if(active)sportNav.scrollLeft=active.getBoundingClientRect().left-sportNav.getBoundingClientRect().left-sportNav.clientWidth/2+active.clientWidth/2
+})
+
+window.osCountriesReady=true
