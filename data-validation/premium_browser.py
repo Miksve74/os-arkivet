@@ -27,6 +27,14 @@ with sync_playwright() as pw:
     assert page.evaluate('personList.filter(p=>p.summary.total>0).length') >= 32200
     ids = page.evaluate("""['Klæbo','Klaebo','Kläbo'].map(q => findSuggestions(q).find(p=>p.name.includes('Johannes'))?.id)""")
     assert all(ids) and len(set(ids)) == 1, ids
+    kalla = page.evaluate("""() => personList.filter(p=>/Charlotte Kalla$/i.test(p.name)).map(p=>({
+      name:p.name,id:p.id,summary:p.summary,rows:p.records.map(r=>[r.year,r.sport,r.event,r.medal,r.id,r.noc]),
+      seasons:['2010','2014','2018','2022'].map(y=>summarizePerson(p,p.records.filter(r=>r.year===y)))
+    }))""")
+    print('KALLA',kalla,flush=True)
+    assert len(kalla)==1 and kalla[0]['name']=='Charlotte Kalla'
+    assert [(s['g'],s['s'],s['b'],s['events']) for s in kalla[0]['seasons']] == [(1,1,0,5),(1,2,0,4),(1,3,0,5),(0,0,0,3)]
+    assert page.evaluate("""['Charlotte Kalla','Marina Charlotte Kalla'].every(q=>findSuggestions(q).length===1 && findSuggestions(q)[0].name==='Charlotte Kalla')""")
     for width,height in [(390,844),(820,1180),(1440,900)]:
         page.set_viewport_size(dict(width=width,height=height))
         home()
