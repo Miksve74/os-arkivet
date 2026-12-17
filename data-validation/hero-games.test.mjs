@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import {heroGames,stepHero,lookupHero} from '../public/hero-games.mjs'
-import {existsSync} from 'node:fs'
+import {readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
 assert.equal(heroGames.length,55)
 assert.equal(new Set(heroGames.map(g=>g.id)).size,55)
 assert.equal(heroGames[0].id,'2026-Winter')
@@ -14,3 +15,14 @@ assert.equal(stepHero(54,1),54)
 const games=[{year:'1952',season:'Summer',city:'Helsinki'},{year:'1952',season:'Winter',city:'Oslo'}]
 assert.equal(lookupHero('1952-Winter',games).city,'Oslo')
 assert.equal(lookupHero('1952-Summer',games).city,'Helsinki')
+
+// No silent omissions, duplicate illustrations, or broken files.
+const imageHashes=new Set()
+for(const game of heroGames){
+ const bytes=readFileSync(new URL('../public/'+game.image,import.meta.url))
+ assert.ok(bytes.length>10000,game.id+' illustration is too small')
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF',game.id)
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP',game.id)
+ imageHashes.add(createHash('sha256').update(bytes).digest('hex'))
+}
+assert.equal(imageHashes.size,heroGames.length)

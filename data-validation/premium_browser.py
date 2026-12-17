@@ -64,6 +64,13 @@ with sync_playwright() as pw:
     home()
     picker = page.locator('#hero-select')
     expect(picker.locator('option')).to_have_count(55)
+    assert page.evaluate("async () => { const {heroGames,lookupHero}=await import('./hero-games.mjs');return heroGames.every(g=>lookupHero(g.id,editions)) }")
+    page.set_viewport_size(dict(width=390,height=844))
+    for i in range(55):
+        picker.select_option(index=i)
+        expect(page.locator('article')).to_have_attribute('data-image-ready','true')
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    page.set_viewport_size(dict(width=1440,height=900))
     for index,key,city in [(37,'1952-Summer','Helsingfors'),(38,'1952-Winter','Oslo')]:
         picker.select_option(index=index)
         expect(page.locator('article')).to_have_attribute('data-edition',key)
