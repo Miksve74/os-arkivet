@@ -2,6 +2,7 @@ import {mountInsights} from './insights.mjs'
 import {attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
+import {heroGames,stepHero,lookupHero} from './hero-games.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
@@ -11,7 +12,7 @@ sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{backg
 document.head.append(sheet)
 const people=['Charlotte Kalla','Usain Bolt','Sarah Sjöström','Johannes Høsflot Klæbo','Simone Biles']
 const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',stats:'Statistik'}
-const slides=[['Milano<br>Cortina<br>2026','Visa resultat','2026'],['Paris<br>2024','Utforska spelen','2024'],['Stockholm<br>1912','Utforska spelen','1912']]
+const slides=heroGames
 const paths=['M3 5h18v16H3z M7 3v4m10-4v4M3 10h18','M2 19h17l3-2M6 17l6-6 4 6M5 10l6-4 5 4h5M16 4a1 1 0 1 0 0 .1','M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0','M12 3a4 4 0 1 0 .01 0M3 21a9 8 0 0 1 18 0']
 ui.innerHTML=`
 <style>
@@ -25,12 +26,12 @@ header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
 #menu{background:#004cad;color:white;width:48px;font-size:25px;border-radius:3px}
 nav{gap:3vw;min-height:55px}input{min-width:0;width:33%;margin-left:auto;border:1px solid #bbc1ca;padding:9px;border-radius:5px;font-size:16px}
 #drawer{padding:12px var(--pad);background:#eff5fc}#drawer button{margin-right:24px}
-article{background:#061a30 url(ski.webp) center 32%/cover;color:white;position:relative;padding:0 calc(var(--pad) + 2vw);height:clamp(350px,57vw,740px);display:flex;justify-content:center;flex-direction:column;align-items:start;touch-action:pan-y}
-h1{font-size:clamp(54px,12vw,155px);margin:0 0 3vw;line-height:.84}
+article{background:#061a30 url(ski.webp) center 32%/cover;color:white;position:relative;padding:0 calc(var(--pad) + 2vw) 44px;height:clamp(350px,57vw,740px);display:flex;justify-content:center;flex-direction:column;align-items:start;touch-action:pan-y;isolation:isolate}article:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06162ccc,transparent 76%),linear-gradient(0deg,#06162cb3,transparent 26%);pointer-events:none}
+h1{font-size:clamp(42px,10.5vw,145px);margin:0 0 3vw;line-height:.88;max-width:90%;overflow-wrap:normal;text-shadow:0 2px 12px #0006}h1[data-long=true]{font-size:clamp(34px,7vw,100px)}.hero-year{display:block}
 #cta{background:white;color:black;border-radius:60px;padding:12px 22px;font-size:clamp(16px,2vw,24px)}
 .arrows{position:absolute;bottom:1%;left:var(--pad);right:var(--pad);gap:10px}
-.arrows button{font-size:32px;width:42px}.arrows .dot{width:6vw;max-width:70px;background:linear-gradient(currentColor,currentColor) center/100% 5px no-repeat;opacity:.5}.dot[aria-current=true]{opacity:1}
-small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#0006;padding:3px}
+ .arrows button{font-size:32px;width:46px;flex:none;color:white;background:#09192e88;border:1px solid #ffffff55;border-radius:4px;line-height:1}.arrows button:disabled{opacity:.35;cursor:default}.hero-picker{display:flex;align-items:center;gap:8px;min-width:0;flex:1}.hero-picker select{font:700 14px Arial,sans-serif;max-width:100%;min-width:0;width:min(100%,240px);height:40px;padding:4px 8px;color:white;background:#06172dcc;border:1px solid #ffffff66;border-radius:4px}.hero-picker select option{background:#102641;color:#fff}.hero-picker output{font-size:12px;white-space:nowrap;display:inline-block;color:white;font-variant-numeric:tabular-nums}
+small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#0006;padding:3px;white-space:nowrap}
 h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
 .row{gap:1.6vw}.row button{flex:1;min-width:0;font-size:clamp(14px,2.4vw,29px)}
 .portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
@@ -40,7 +41,7 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 footer{background:#fcf5e9;font-family:Georgia,serif;padding-block:36px;border-block:4px double #752535;margin-top:35px}
 footer a,footer button{color:#752535;margin-right:20px;display:inline-block}footer h2{margin-top:0}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
-@media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
+@media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker output{display:none}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
 nav{position:relative}
 #matches{position:absolute;right:var(--pad);top:100%;width:min(540px,94vw);max-height:55vh;overflow:auto;background:white;z-index:110;box-shadow:0 12px 30px #001c4630;border-top:4px solid #004cad;padding:10px;font-size:16px;line-height:1.45}
 #matches button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%;padding:11px;border-bottom:1px solid #dae2ed}
@@ -59,12 +60,12 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 <div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
 <div id="notice" role="status"></div>
 <div id="home">
-<article><h1></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button>${slides.map((s,i)=>'<button aria-label="'+s[2]+'" class="dot" data-slide="'+i+'"></button>').join('')}<small>AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
+<article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
 <section><h2>Olympiska profiler</h2><div class="row profiles">${people.map((p,i)=>'<button aria-label="'+p+'" data-person="'+i+'"><span class="portrait">'+p[0]+p.split(' ').pop()[0]+'</span>'+p.split(' ').pop()+'</button>').join('')}</div>
 <h2>Hitta i arkivet</h2><div class="row tools">${paths.map((d,i)=>'<button data-go="'+Object.keys(links)[i]+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'+Object.values(links)[i]+'</button>').join('')}</div>
 <button data-go="world">Utforska världskartan →</button></section>
 <footer><h2>Ur det olympiska arkivet</h2><button data-go="1912">Stockholm 1912 →</button><a href="./udda-os-grenar.html">Glömda grenar →</a></footer>
-<section><details><summary>Bildkällor</summary>Skidbilden är en AI-illustration. <div id="credits"></div></details></section>
+<section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
 main.hidden=true
@@ -96,19 +97,77 @@ new MutationObserver(updateSection).observe($('nav'),{attributes:true,subtree:tr
 updateSection()
 
 let index=0, start, request=0
+const picker=get('#hero-select')
+for(const [i,s] of slides.entries()){
+ const option=document.createElement('option')
+ option.value=String(i)
+ option.textContent=s.year+' · '+s.city+' · '+(s.season==='Winter'?'Vinter':'Sommar')
+ picker.append(option)
+}
+picker.onchange=()=>slide(Number(picker.value))
+let imageToken=0
+const preloaded=new Set()
+function warmImage(s){
+ if(!s||preloaded.has(s.image))return
+ preloaded.add(s.image)
+ const img=new Image()
+ img.src=s.image
+}
 function slide(n){
- index=(n+slides.length)%slides.length
- const [title,label,year]=slides[index]
- get('h1').innerHTML=title
- get('#cta').textContent=label+' →'
- get('#cta').dataset.go=year
- get('article').style.backgroundImage=['','linear-gradient(115deg,#00164b 40%,#0067ce 40% 55%,#fff 55% 65%,#dc183d 65%)','repeating-linear-gradient(125deg,#571325 0 45%,#7d2537 45% 60%,#e8c99a 60% 61%)'][index]
- get('small').hidden=index!==0
- ui.querySelectorAll('.dot').forEach((el,i)=>el.setAttribute('aria-current',String(i===index)))
+ index=stepHero(n,0)
+ const s=slides[index],article=get('article'),title=get('h1'),token=++imageToken
+ title.replaceChildren()
+ const city=s.id==='2026-Winter'?'Milano Cortina':s.city
+ for(const [i,word] of city.split(' ').entries()){
+  if(i)title.append(document.createElement('br'))
+  title.append(document.createTextNode(word))
+ }
+ const year=document.createElement('span')
+ year.className='hero-year'
+ year.textContent=s.year
+ title.append(year)
+ title.dataset.long=String(city.split(/[- ]/).some(w=>w.length>12)||city.length>18)
+ get('#cta').textContent=(s.id==='2026-Winter'?'Visa resultat':'Utforska spelen')+' →'
+ get('#cta').dataset.go=s.id
+ picker.value=String(index)
+ get('#hero-count').textContent=(index+1)+' / '+slides.length
+ get('[data-step="-1"]').disabled=index===0
+ get('[data-step="1"]').disabled=index===slides.length-1
+ article.dataset.edition=s.id
+ get('#hero-credit').textContent='Illustration laddas'
+ article.style.backgroundImage='linear-gradient(125deg,#06182e,#163e64)'
+ const img=new Image()
+ img.onload=()=>{
+  if(token!==imageToken)return
+  article.style.backgroundImage='url("'+s.image+'")'
+  get('#hero-credit').textContent='AI-illustration'
+  article.dataset.imageReady='true'
+ }
+ img.onerror=()=>{
+  if(token!==imageToken)return
+  get('#hero-credit').textContent='Bild saknas'
+  article.dataset.imageReady='false'
+ }
+ article.dataset.imageReady='false'
+ img.src=s.image
+ warmImage(slides[index+1])
+ warmImage(slides[index-1])
 }
 slide(0)
-get('article').ontouchstart=e=>start=e.touches[0].clientX
-get('article').ontouchend=e=>{const delta=start-e.changedTouches[0].clientX;if(Math.abs(delta)>50)slide(index+Math.sign(delta))}
+get('article').ontouchstart=e=>{
+ if(e.target.closest('button,select')){start=undefined;return}
+ start=e.touches[0].clientX
+}
+get('article').ontouchend=e=>{
+ if(start===undefined)return
+ const delta=start-e.changedTouches[0].clientX
+ start=undefined
+ if(Math.abs(delta)>50)slide(stepHero(index,Math.sign(delta)))
+}
+get('article').addEventListener('keydown',e=>{
+ if(e.target===picker||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault();slide(stepHero(index,e.key==='ArrowRight'?1:-1))
+})
 function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
 function showArchive(){
  get('#home').hidden=true
@@ -129,6 +188,12 @@ async function go(key,term=''){
  if(id!==request)return
  notice.textContent=''
  if(worldMapActive)closeWorldMap()
+ if(/^\d{4}-(Summer|Winter)$/.test(key)){
+ const game=lookupHero(key,editions)
+ if(game)openGame(game)
+ else notice.textContent='Hittade inga spel för det året.'
+ return
+ }
  if(/^\d{4}$/.test(key)){
  const game=editions.find(r=>String(r.year)===key&&r.season===(key==='2026'?'Winter':'Summer'))||editions.find(r=>String(r.year)===key)
  if(game)openGame(game)
@@ -158,7 +223,7 @@ ui.addEventListener('click',e=>{
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person)go('people',people[d.person])
- else if(d.step)slide(index+Number(d.step))
+ else if(d.step)slide(stepHero(index,Number(d.step)))
  else if(d.slide)slide(Number(d.slide))
 })
 const field=get('input'), list=get('#matches')
