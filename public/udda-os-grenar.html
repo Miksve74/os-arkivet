@@ -254,8 +254,8 @@ const links=document.getElementById('sportLinks');const sportButtons=new Map();
 for(const sport of ['Alla sporter',...categories]){const btn=document.createElement('button');btn.type='button';btn.className='sport-chip';btn.textContent=sport+' ('+(sport==='Alla sporter'?cards.length:cards.filter(c=>c.dataset.sport===sport).length)+')';btn.setAttribute('aria-pressed',String(sport==='Alla sporter'));btn.addEventListener('click',()=>{sportFilter.value=sport==='Alla sporter'?'':sport;chosenCard=null;closeSuggestions();renderCards()});sportButtons.set(sport,btn);links.append(btn)}
 const oddAliases={"Repklättring":"rep klättring klattring rope climbing","Dragkamp":"tug of war","Konstsim – solo":"synkroniserad simning synchronized swimming artistic swimming","Skidbalett":"ski ballet acroski","Speedskiing":"speed skiing speedski hastighetsskidor snabbskidor","Hindersimning":"simning hinder obstacle swimming","Längddykning":"dykning plunge for distance","Tandemsprint":"tandem cykel cycling","Stående längdhopp":"längdhopp long jump","Stående höjdhopp":"höjdhopp high jump","Stående tresteg":"tresteg triple jump","Vattenskidor":"vattenskidåkning water skiing","Militärpatrull":"military patrol skidskytte","Voltige – akrobatik till häst":"hästgymnastik vaulting","Fält­handboll (elvamannahandboll)":"fält handboll elvamanna handboll","Pesäpallo – finsk boboll":"baseball boboll","Singlestick – käppfäktning":"käpp fäktning","Raka höga hopp – herrar":"plain high diving simhopp","Raka höga hopp – damer":"plain high diving simhopp"};
 for(const c of cards){const tag=document.createElement('p');tag.className='sport-tag';tag.textContent=c.dataset.sport;c.querySelector('.meta').after(tag);const title=c.querySelector('h2').textContent;c.oddSearch={title,aliases:oddAliases[title]||'',sport:c.dataset.sport,years:c.querySelector('.years')?.textContent||'',body:c.textContent};}
-let chosenCard=null;
-function matchesFilters(c){return (s.value==='Alla'||s.value===c.dataset.season||c.dataset.season==='Sommar och vinter')&&(t.value==='Alla'||t.value===c.dataset.type)&&(!sportFilter.value||sportFilter.value===c.dataset.sport)&&(!photoFilter.value||photoFilter.value===c.dataset.photo)}
+let chosenCard=null,shelfReady=false;
+function matchesFilters(c){return (!shelfReady||!savedOnly||savedArticles.has(shelfTitle(c)))&&(s.value==='Alla'||s.value===c.dataset.season||c.dataset.season==='Sommar och vinter')&&(t.value==='Alla'||t.value===c.dataset.type)&&(!sportFilter.value||sportFilter.value===c.dataset.sport)&&(!photoFilter.value||photoFilter.value===c.dataset.photo)}
 function searchScore(c){return oddSearchScore(c.oddSearch,q.value)}
 
 function renderCards(){const order=o.value,query=oddSearchNormalize(q.value);const visible=cards.filter(c=>matchesFilters(c)&&(chosenCard?c===chosenCard:(!query||searchScore(c)>=0)));const selected=new Set(visible);for(const c of cards)c.hidden=!selected.has(c);for(const [name,btn] of sportButtons)btn.setAttribute('aria-pressed',String(name===(sportFilter.value||'Alla sporter')));const sorted=[...visible].sort((a,b)=>(query&&!chosenCard?searchScore(b)-searchScore(a):0)||(order==='sport'&&!query?a.dataset.sport.localeCompare(b.dataset.sport,'sv'):order==='first'?Number(a.dataset.first)-Number(b.dataset.first):order==='new'?Number(b.dataset.first)-Number(a.dataset.first):order==='last'?Number(b.dataset.last)-Number(a.dataset.last):0)||alpha(a,b));host.querySelectorAll('.sport-group').forEach(x=>x.remove());const fragment=document.createDocumentFragment(),counts=new Map();for(const c of sorted)counts.set(c.dataset.sport,(counts.get(c.dataset.sport)||0)+1);let previous='';for(const c of sorted){if(order==='sport'&&!query&&c.dataset.sport!==previous){previous=c.dataset.sport;const h=document.createElement('h2');h.className='sport-group';h.textContent=previous;const small=document.createElement('small');small.textContent=counts.get(previous)+' grenar';h.append(small);fragment.append(h)}fragment.append(c)}host.append(fragment);document.getElementById('count').textContent=visible.length+' av '+cards.length+' artiklar'+(visible.length?'':' · Prova att rensa filtren.');}
@@ -429,10 +429,94 @@ function oddRenderViews(){
  else if(oddActiveView==='medals')oddRenderMedals(oddVisibleRecords());
 }
 const oddBookRender=renderCards;
-renderCards=function(){oddBookRender();oddRenderViews();};
+renderCards=function(){oddBookRender();oddRenderViews();if(shelfReady)refreshReadingOrder();};
 for(const [key,btn] of Object.entries(oddViewButtons))btn.addEventListener('click',()=>oddSetView(key));
 for(const control of [oddTimelineYear,oddMedalYear,oddMedalColour,oddMedalKind])control.addEventListener('change',oddRenderViews);
 document.getElementById('resetFilters').addEventListener('click',()=>{oddTimelineYear.value='';oddMedalYear.value='';oddMedalColour.value='';oddMedalKind.value='sport';oddOverviewOrigin=null;},true);
 oddRenderViews();
 
+const shelfKey='os-kollen.history.saved.v1'
+const shelfTitle=c=>c.querySelector('h2').textContent.trim()
+const shelfTitles=new Set(cards.map(shelfTitle))
+let savedArticles=new Set(),savedOnly=false
+try{
+ const raw=JSON.parse(localStorage.getItem(shelfKey)||'[]')
+ if(Array.isArray(raw))savedArticles=new Set(raw.filter(name=>shelfTitles.has(name)))
+}catch{}
+const shelf=document.createElement('div')
+shelf.className='history-shelf'
+shelf.innerHTML='<button type="button" aria-pressed="false"></button><span role="status"></span>'
+document.querySelector('.odd-view-nav').after(shelf)
+const savedToggle=shelf.querySelector('button')
+function refreshShelf(){
+ savedToggle.textContent=(savedOnly?'Visa alla':'Sparade artiklar')+' ('+savedArticles.size+')'
+ savedToggle.setAttribute('aria-pressed',String(savedOnly))
+ shelf.querySelector('span').textContent=savedOnly?'Sökning och filter gäller även här.':'Bokmärken sparas i den här webbläsaren.'
+}
+function markArticle(b,title){
+ const on=savedArticles.has(title)
+ b.textContent=on?'✓ Sparad':'+ Spara'
+ b.setAttribute('aria-pressed',String(on))
+ b.setAttribute('aria-label',(on?'Ta bort bokmärke för ':'Spara ')+title)
+}
+function changeShelf(on){
+ savedOnly=on
+ chosenCard=null
+ closeSuggestions()
+ refreshShelf()
+ renderCards()
+}
+savedToggle.onclick=()=>changeShelf(!savedOnly)
+document.getElementById('resetFilters').addEventListener('click',()=>{savedOnly=false;refreshShelf()},true)
+function advanceArticle(card,step){
+ const visible=[...host.querySelectorAll('article:not([hidden])')]
+ const next=visible[visible.indexOf(card)+step]
+ if(!next)return
+ const heading=next.querySelector('h2')
+ heading.tabIndex=-1
+ heading.focus({preventScroll:true})
+ next.scrollIntoView({block:'start'})
+}
+function refreshReadingOrder(){
+ const visible=[...host.querySelectorAll('article:not([hidden])')]
+ visible.forEach((card,i)=>{
+  const nav=card.querySelector('.history-step')
+  nav.hidden=visible.length<2
+  nav.firstElementChild.disabled=i===0
+  nav.lastElementChild.disabled=i===visible.length-1
+  nav.querySelector('span').textContent=(i+1)+' av '+visible.length
+ })
+}
+for(const card of cards){
+ const title=shelfTitle(card)
+ const save=document.createElement('button')
+ save.type='button'
+ save.className='history-save'
+ markArticle(save,title)
+ save.onclick=()=>{
+  const updated=new Set(savedArticles)
+  if(updated.has(title))updated.delete(title)
+  else updated.add(title)
+  try{localStorage.setItem(shelfKey,JSON.stringify([...updated]))}
+  catch{shelf.querySelector('span').textContent='Bokmärket kunde inte sparas i webbläsaren.';return}
+  savedArticles=updated
+  markArticle(save,title)
+  refreshShelf()
+  if(savedOnly){
+   chosenCard=null
+   renderCards()
+   savedToggle.focus()
+  }
+ }
+ card.querySelector('h2').before(save)
+ const nav=document.createElement('div')
+ nav.className='history-step'
+ nav.innerHTML='<button type="button">← Föregående</button><span></span><button type="button">Nästa →</button>'
+ nav.firstElementChild.onclick=()=>advanceArticle(card,-1)
+ nav.lastElementChild.onclick=()=>advanceArticle(card,1)
+ card.append(nav)
+}
+refreshShelf()
+
+shelfReady=true;refreshReadingOrder();
 </script></body></html>

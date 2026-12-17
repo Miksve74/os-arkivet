@@ -150,3 +150,22 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .os-score{margin-top:auto;padding-top:14px;font-weight:bold;font-size:15px}
 .v2 .rankingTable .rankTotal{color:#004cad;background:#eef5ff}
 @media(max-width:780px){.v2 .os-rail-ranks{grid-auto-columns:min(83%,320px)}.v2 .os-compare :is(th,td){font-size:13px}.v2 #favbox select{width:100%}}
+
+.v2 #worldMapPanel .wm-title{background:#071d3c;color:white;border-bottom:5px solid #0871e8;padding:clamp(17px,3vw,34px);border-radius:0}
+.v2 #worldMapPanel .wm-title h2{color:white;font:clamp(35px,5.6vw,78px)/1 OSDisplay,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.v2 #worldMapPanel .wm-title p,.v2 #worldMapPanel .wm-kicker{color:#d2e7ff}
+.v2 #worldMapPanel .wm-kicker{font:bold 12px Arial;letter-spacing:.14em}
+.v2 #worldMapPanel :is(.wm-controls,.wm-journey,.wm-detail,.wm-list,.wm-discover,.wm-mapframe,.wm-journey-active,.wm-card,.wm-stats>div){border-radius:0;box-shadow:none}
+.v2 #worldMapPanel .wm-controls{background:#f2f6fb;border:0;padding:16px}
+.v2 #worldMapPanel .wm-stats>div{border:0;border-top:3px solid #004cad;background:#edf4fb}
+.v2 #worldMapPanel .wm-stats strong{font:34px/1 OSDisplay,Arial,sans-serif}
+.v2 #worldMapPanel .wm-detail{border:0;border-top:4px solid #071d3c;background:#f4f8fc}
+.v2 #worldMapPanel .wm-cardcredit{font-size:12px}
+.v2 #worldMapPanel .wm-card[aria-pressed=true]{border-color:#004cad;outline:2px solid #004cad;outline-offset:-2px}
+.wm-root .wm-tour{display:flex;align-items:end;gap:8px;margin:18px 0 12px;flex-wrap:wrap}
+.wm-root .wm-tour label{flex:1;min-width:0;font:700 14px Arial}
+.wm-root .wm-tour select{display:block;width:100%;margin-top:5px;font-size:16px;height:46px;padding:8px}
+.wm-root .wm-tour button{background:#004cad;border:0;color:white;font-size:22px;width:46px;height:46px;padding:0}
+.wm-root .wm-tour button:disabled{background:#e2ebf5;color:#64758a;cursor:default}
+.wm-root .wm-tour output{font-size:15px;align-self:end;padding:10px 0;min-width:86px;text-align:right}
+@media(max-width:600px){.wm-root .wm-tour output{width:100%;padding:0;text-align:center}.v2 #worldMapPanel .wm-title{flex-wrap:wrap}.v2 #worldMapPanel .wm-title h2{overflow-wrap:anywhere}}

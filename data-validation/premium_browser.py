@@ -118,6 +118,27 @@ with sync_playwright() as pw:
     page.locator('.os-rail-ranks button').first.click()
     expect(page.locator('#athleteEnrichment')).to_be_visible()
     page.locator('#closeDetails').click()
+    home()
+    button('Utforska världskartan →').click()
+    selector = page.locator('.wm-tour select')
+    expect(selector).to_be_enabled()
+    selector.select_option(index=0)
+    button('Nästa värdort').click()
+    assert selector.evaluate('el => el.selectedIndex') == 1
+    button('Föregående värdort').click()
+    assert selector.evaluate('el => el.selectedIndex') == 0
+    page.goto(url+'udda-os-grenar.html', wait_until='domcontentloaded')
+    shelf = page.locator('.history-shelf button')
+    expect(shelf).to_be_visible()
+    saved = page.locator('.history-save').first
+    saved.click()
+    page.reload(wait_until='domcontentloaded')
+    shelf.click()
+    expect(page.locator('#entries article:not([hidden])')).to_have_count(1)
+    page.locator('#entries article:not([hidden]) .history-save').click()
+    expect(page.locator('#entries article:not([hidden])')).to_have_count(0)
+    page.locator('#resetFilters').click()
+    expect(page.locator('#entries article:not([hidden])')).to_have_count(173)
     page.goto(url+'?classic=1',wait_until='domcontentloaded')
     expect(page.locator('main .archiveHero')).to_be_visible()
     assert not errors, errors

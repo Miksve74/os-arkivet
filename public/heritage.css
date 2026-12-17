@@ -11,3 +11,15 @@ main :is(button,input,select,figcaption,table){font-family:Arial,sans-serif}
 main .odd-view-nav button[aria-pressed=true]{background:#681b30;color:white}
 main .fact{background:#f1e8d9}
 main a{color:#702034}
+
+main .history-shelf,main .history-step{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;font:15px/1.5 Arial,sans-serif}
+main .history-shelf{border-block:1px solid #c9ad9d;padding:12px 0;margin:16px 0}
+main .history-step{grid-column:1/-1;border-top:1px solid #e1d3c4;padding-top:12px}
+main .history-step[hidden]{display:none}
+main .history-step button,main .history-save,main .history-shelf button{font:700 14px Arial;min-height:44px;background:transparent;color:#692237;border:1px solid #ab8f83;padding:8px 11px;cursor:pointer}
+main .history-save{margin:8px 0 12px}
+main .history-step button:disabled{opacity:.42;cursor:default}
+main :is(.history-save,.history-shelf button)[aria-pressed=true]{background:#681b30;color:white}
+main article{scroll-margin-top:12px}
+main :focus-visible{outline:3px solid #965322;outline-offset:3px}
+@media(max-width:640px){main article{display:flex;flex-direction:column}main article[hidden]{display:none}main .history-step{gap:4px;font-size:13px}main .history-step button{padding:7px;font-size:13px}}

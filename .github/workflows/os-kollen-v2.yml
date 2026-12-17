@@ -16,11 +16,14 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        id: checkout
         with:
           fetch-depth: 0
           persist-credentials: false
-      - run: node --check public/premium.js && node data-validation/discover.test.mjs && node data-validation/dossiers.test.mjs && node data-validation/countries.test.mjs && node data-validation/insights.test.mjs
+      - id: units
+        run: node --check public/premium.js && node data-validation/discover.test.mjs && node data-validation/dossiers.test.mjs && node data-validation/countries.test.mjs && node data-validation/insights.test.mjs
       - name: Bundle and verify local national flags
+        id: flags
         run: |
           mkdir -p public/flags/modern
           npm pack flag-icons@7.5.0 --pack-destination /tmp --silent
@@ -37,6 +40,7 @@ jobs:
           print(f"Verified {len(set(iso.values()))} modern flag mappings")
           PY
       - name: Validate JavaScript before deployment
+        id: javascript
         run: |
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
@@ -47,19 +51,23 @@ jobs:
           node --check data-validation/build_world_photos.mjs
           node data-validation/build_world_photos.mjs --selftest
       - name: Test athlete spelling variants and import safety
+        id: names
         run: |
           node name-quality/match.cjs
           node name-quality/release-test.cjs
           node results-pipeline/import.cjs --selftest
       - name: Check all medals against the published baseline
+        id: medals
         run: |
           curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
           python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
           curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
           PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
       - name: Validate result supplements
+        id: results
         run: node data-validation/validate_result_supplements.cjs
       - name: Build result coverage from the live publication baseline
+        id: coverage
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -74,8 +82,10 @@ jobs:
             exit 1
           fi
       - name: Bundle licence-verified Olympic host photographs
+        id: photos
         run: node data-validation/build_world_photos.mjs
       - name: Exercise navigation and results on phone, tablet and desktop
+        id: browser
         run: |
           python3 -m venv /tmp/os-test
           /tmp/os-test/bin/pip install playwright==1.52.0
@@ -88,7 +98,52 @@ jobs:
           channelId: os-kollen-v2
           expires: 30d
           projectId: os-arkivet
-      - name: Print preview address
+      - name: Verify the deployed preview
+        id: livecheck
         env:
           URL: ${{ steps.preview.outputs.details_url }}
-        run: echo "$URL" >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          /tmp/os-test/bin/python - <<'PY'
+          import os, urllib.parse
+          from playwright.sync_api import sync_playwright
+          url = os.environ['URL']
+          u = urllib.parse.urlsplit(url)
+          assert u.scheme == 'https' and u.hostname.startswith('os-arkivet--os-kollen-v2-') and u.hostname.endswith('.web.app')
+          with sync_playwright() as pw:
+              browser = pw.chromium.launch()
+              page = browser.new_page(viewport={'width':820,'height':1180})
+              page.goto(url, wait_until='domcontentloaded', timeout=90000)
+              page.locator('#cta').wait_for(timeout=90000)
+              page.get_by_role('button',name='Meny',exact=True).click(timeout=60000)
+              page.get_by_text('Klassiska arkivet',exact=True).wait_for(timeout=30000)
+              browser.close()
+          PY
+      - name: Summarise preview checks
+        if: always()
+        env:
+          URL: ${{ steps.preview.outputs.details_url }}
+        run: |
+          {
+            echo "## OS-kollen 2.0 · $GITHUB_SHA"
+            echo "- checkout · ${{ steps.checkout.outcome }}"
+            echo "- units · ${{ steps.units.outcome }}"
+            echo "- flags · ${{ steps.flags.outcome }}"
+            echo "- javascript · ${{ steps.javascript.outcome }}"
+            echo "- names · ${{ steps.names.outcome }}"
+            echo "- medals · ${{ steps.medals.outcome }}"
+            echo "- results · ${{ steps.results.outcome }}"
+            echo "- coverage · ${{ steps.coverage.outcome }}"
+            echo "- photos · ${{ steps.photos.outcome }}"
+            echo "- browser · ${{ steps.browser.outcome }}"
+            echo "- preview · ${{ steps.preview.outcome }}"
+            echo "- livecheck · ${{ steps.livecheck.outcome }}"
+            if [ "${{ steps.livecheck.outcome }}" = success ]; then
+              echo "Verified preview $URL"
+            fi
+          } | tee "$RUNNER_TEMP/preview-report.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview-report
+          path: ${{ runner.temp }}/preview-report.md
+          retention-days: 7
