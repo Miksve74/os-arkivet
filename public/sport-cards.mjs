@@ -19,6 +19,7 @@ Object.assign(dedicated,{
   "Jeu de Paume": "jeu-de-paume",
   "Racquets": "racquets",
   "Military Patrol": "military-patrol",
+  "Military Ski Patrol": "military-patrol",
   "Motorboating": "motorboating",
   "Art Competitions": "art-competitions",
   "Polo": "polo",
@@ -86,7 +87,7 @@ Object.assign(dedicated,{
   "Roller Hockey": "roller-hockey",
   "Ice Stock Sport": "ice-stock-sport"
 })
-const historicalSports=new Set(["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Motorboating","Art Competitions","Polo","Alpinism","Rugby","Ice Stock Sport"])
+const historicalSports=new Set(["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Military Ski Patrol","Motorboating","Art Competitions","Polo","Alpinism","Rugby","Ice Stock Sport"])
 export function isHistoricalSport(sport){return historicalSports.has(sport)}
 export function sportPhoto(sport){
  if(dedicated[sport])return './sport-images/'+dedicated[sport]+'.webp'

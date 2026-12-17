@@ -154,6 +154,7 @@ with sync_playwright() as pw:
     sports = page.locator('.sportTile').evaluate_all("(els)=>els.map(e=>({sport:e.dataset.sport,photo:e.querySelector('img.os-sport-image')?.getAttribute('src')}))")
     missing = [s['sport'] for s in sports if not s.get('photo')]
     print(f'SPORT IMAGE COVERAGE {len(sports)-len(missing)}/{len(sports)}, missing: {missing}', flush=True)
+    assert not missing, f'Sport images missing: {missing}'
     page.locator('.sportTile img.os-sport-image').evaluate_all("(imgs)=>imgs.forEach(img=>img.loading='eager')")
     expect(page.locator('.sportTile .os-sport-visual.has-photo')).to_have_count(len(sports)-len(missing), timeout=30000)
     expect(page.locator('.sportTile[data-sport="Alpine Skiing"]')).to_have_attribute('data-premium-card','true')
