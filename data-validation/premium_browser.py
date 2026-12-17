@@ -38,7 +38,7 @@ with sync_playwright() as pw:
         expect(page.locator('article h1')).to_contain_text('2024')
         button('Föregående').click()
         page.locator('#cta').click()
-        expect(page.locator('#details')).to_contain_text('2026')
+        expect(page.locator('#details .os-host h2')).to_contain_text('2026')
         page.locator('#detailBody [data-game-target="nations"]').first.click()
         expect(page.locator('main')).to_be_visible()
         expect(page.locator('#year')).to_have_value('2026')
@@ -65,6 +65,14 @@ with sync_playwright() as pw:
     expect(page.locator('#matches')).to_be_hidden()
     button('Usain Bolt').click()
     expect(page.locator('#details')).to_contain_text('Bolt')
+    rail = page.locator('#details .os-edition')
+    expect(rail.first).to_have_attribute('aria-pressed','true')
+    starts = page.locator('#details .os-scroll').last.locator('tbody tr:visible')
+    total = starts.count()
+    rail.nth(1).click()
+    assert 0 < starts.count() < total
+    rail.first.click()
+    assert starts.count() == total
     page.locator('#closeDetails').click()
     page.goto(url+'?classic=1',wait_until='domcontentloaded')
     expect(page.locator('main .archiveHero')).to_be_visible()

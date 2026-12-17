@@ -1,3 +1,4 @@
+import {attachDossiers} from './dossiers.mjs'
 import {searchIndex} from './discover.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
@@ -66,6 +67,8 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
 main.hidden=true
 document.body.classList.add('v2')
+attachDossiers($('detailBody'))
+window.osDossiersReady=true
 const theme=document.createElement('link')
 theme.rel='stylesheet'
 theme.href='./olympic.css'

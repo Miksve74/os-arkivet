@@ -33,3 +33,41 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 #more{background:var(--blue);color:white;font-weight:bold}
 @media(max-width:600px){.v2 :is(th,td){padding:11px 6px}.v2 #sectionTop{align-items:flex-start;flex-direction:column-reverse;gap:2px;padding:6px 0 12px}.v2 #sectionTop button{padding:0}.v2 #details{width:96vw}.v2 #filters>*{min-width:0}}
 .v2 #sectionTop[hidden],.v2 #favbox[hidden]{display:none!important}
+
+.v2 #details{width:min(96vw,1060px);max-height:92dvh;scroll-padding-top:64px}
+.v2 #detailBody{clear:both;min-width:0}
+.v2 #detailBody :is(h3,.gamePanel,.os-timeline,.gameActions){scroll-margin-top:12px}
+.v2 #detailBody h3{font-size:clamp(21px,3vw,31px);letter-spacing:-.035em;line-height:1.12;margin:26px 0 14px}
+.v2 #details :is(.os-jumps,.os-rail,.gameActions) button{float:none;margin:0;font:700 16px/1.3 Arial,sans-serif}
+.v2 .os-host,.v2 #athleteEnrichment .athleteHero{background:#071b39;color:white;padding:clamp(18px,3vw,36px);border:0;border-bottom:5px solid #0871e8}
+.v2 .os-host{display:grid;grid-template-columns:1fr;align-items:center;gap:16px}
+.v2 #details :is(.os-host,.athleteHero) h2{color:white;line-height:1.03}
+.v2 .os-host-text p,.v2 #athleteEnrichment .athleteHero p{color:#e1efff;line-height:1.4;margin:8px 0 0}
+.v2 .os-host figure{margin:0;min-width:0}
+.v2 .os-host img{width:100%;height:clamp(150px,22vw,260px);object-fit:cover;cursor:zoom-in;display:block}
+.v2 .os-host :is(figcaption,details){font:13px/1.4 Arial,sans-serif;color:white;margin-top:6px;overflow-wrap:anywhere}
+.v2 .os-host summary{cursor:pointer;color:#c4e0ff}
+.v2 .os-jumps,.v2 .gameActions{display:flex;flex-wrap:wrap;gap:6px 12px}
+.v2 #details .os-jumps button{border:0;color:#004cad;padding:9px 3px;background:white}
+.v2 #details .gameActions button{background:#004cad;color:white;border:0;flex:1 1 130px;padding:13px}
+.v2 #details .gamePanel,.v2 #details .gameHistoryIntro{background:white;border:0;border-top:2px solid #132d51;border-radius:0;padding:4px 0 16px;margin-top:26px}
+.v2 .gameHistoryIntro p{max-width:72ch;line-height:1.65}
+.v2 #details .gameFacts{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+.v2 #details .gameFacts>div{padding:14px 10px}
+.v2 #details .profileMetrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.v2 #details .profileMetric{border:0;border-top:5px solid #082651;background:#f1f5fa;border-radius:0;padding:10px 0}
+.v2 #details .profileMetric strong{font:clamp(30px,5vw,52px)/1 OSDisplay,Arial,sans-serif}
+.v2 #details .profileMetric span{display:block;font:bold 14px Arial;margin-top:5px}
+.v2 #details .ring0{border-color:#d29e23}.v2 #details .ring1{border-color:#94a4b8}.v2 #details .ring2{border-color:#bc7140}
+.v2 .athleteHero .athletePortrait{border-radius:50%;aspect-ratio:1;height:auto;flex-basis:clamp(90px,18vw,170px);background:#d9e7f8;color:#516889}
+.v2 .athleteHero .athletePortrait img{object-fit:cover;object-position:center 25%}
+.v2 .athleteBioHead{min-width:0}
+.v2 .os-rail{display:flex;overflow-x:auto;gap:6px;padding:4px 4px 10px;scroll-snap-type:x proximity}
+.v2 #details .os-edition{flex:none;padding:12px 16px;text-align:left;border:1px solid #b5c5d8;background:white;color:#0a2141;scroll-snap-align:start}
+.v2 .os-edition span{display:block;font-size:14px;font-weight:400;margin-top:5px}
+.v2 #details .os-edition[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}
+.v2 .os-selection{margin:4px;font-size:15px}
+.v2 .os-scroll{overflow:auto;max-width:100%}
+.v2 .os-scroll tr[hidden]{display:none}
+@media(min-width:740px){.v2 .os-host:has(figure){grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.v2 #athleteEnrichment .athleteHero{flex-direction:column;align-items:flex-start}.v2 .athleteHero .athletePortrait{width:88px;height:88px;flex:none}.v2 #details{padding:12px}.v2 #details .os-jumps button{font-size:14px}}

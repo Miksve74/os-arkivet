@@ -206,3 +206,11 @@ function mount(root,api){
  return {pause:stop,refresh:render};
 }
 export {buildPlaces,filterPlaces,clusterPlaces,bounds,stats,project,mount,hostPhotoTitles,timelineYears,chronologicalHosts,snapYear,localPhotoInfo,imageCandidates};
+
+export async function hostFigure(city,coordinates){
+ const key=coordinateAlias(city,coordinates)
+ const place=placeInfo[key]
+ if(!place)return null
+ const info=localPhotoInfo((await localPhotos())[place[1]])
+ return info?makePhoto(info,place[0]+' · Wikimedia Commons'):null
+}
