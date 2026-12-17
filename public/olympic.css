@@ -113,3 +113,40 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 @media(max-width:540px){.v2 .os-leaders button{display:grid;align-items:center;grid-template-columns:30px 52px 1fr;padding:9px 12px}.v2 .os-leaders strong{margin:0;font-size:18px}.v2 .os-breakdown{grid-column:2/-1}.v2 .os-nation{padding:15px}.v2 .os-seasons button{font-size:14px;padding:8px}}
 
 .v2 .os-history>.os-link{background:#004cad;color:white;border:0;font-size:16px;font-weight:bold}
+
+.v2 :is(.os-insights,.os-top,.os-fav,.os-compare-slot):empty{display:none}
+.v2 #favbox{border:0;background:#081e40;color:white;padding:clamp(16px,3vw,32px)}
+.v2 #favbox label{font-size:20px}
+.v2 #favbox select{max-width:430px}
+.v2 .os-fav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.v2 .os-fav p{flex-basis:100%;margin:0 0 6px}
+.v2 .os-fav button{font-weight:bold;font-size:15px;background:#17375e;color:white;border:1px solid #5e80ab;padding:10px 12px}
+.v2 .os-fav button:hover{background:#004cad}
+.v2 .os-insights .os-totals{color:#081e40;margin:18px 0}
+.v2 .os-record{display:flex;flex-wrap:wrap;gap:6px 15px;align-items:center;border-left:5px solid #efb735;background:#f1f5fb;padding:12px 16px}
+.v2 .os-record strong{font:29px/1.1 OSDisplay,Arial,sans-serif}
+.v2 #chartbox{background:#fff;border-radius:0;border:0;padding:16px 0}
+.v2 :is(.os-compare,.os-top,#chartbox) h3{margin:12px 0;font-size:clamp(22px,3vw,32px);line-height:1.15;letter-spacing:-.03em}
+.v2 #chartreadout{border-radius:0;border-left:4px solid #004cad;background:#edf4fd;padding:15px}
+.v2 :is(#charttools,#favtools,.rankTabs){gap:5px;flex-wrap:wrap}
+.v2 :is(#charttools,#favtools,.rankTabs) button{font-size:15px;font-weight:bold;padding:10px 14px;border:1px solid #c9d6e4;border-radius:3px}
+.v2 :is(#charttools,#favtools,.rankTabs) button.active{background:#004cad;color:white;border-color:#004cad}
+.v2 .os-compare{margin:14px 0 24px;border-top:2px solid #142b48;overflow-x:auto}
+.v2 .os-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.v2 .os-picks label{font-weight:bold;font-size:14px}
+.v2 .os-picks select{width:100%;margin-top:5px;padding:10px 4px}
+.v2 .os-compare :is(th,td){text-align:right;padding:10px 5px;white-space:normal}
+.v2 .os-compare th:first-child{text-align:left}
+.v2 .os-compare tbody th{background:white}
+.v2 .os-compare tr:last-child td{font-weight:bold}
+.v2 .os-compare .plus{color:#00654b}.v2 .os-compare .minus{color:#a42d26}
+.v2 .os-rail-ranks{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/3);gap:12px;overflow-x:auto;padding:5px 0 14px;scroll-snap-type:x proximity}
+.v2 .os-rail-ranks button{background:#071d3c;color:white;text-align:left;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px;position:relative;border:0;border-radius:0;border-top:5px solid #1877e1}
+.v2 .os-rail-ranks button:hover{background:#10386c}
+.v2 .os-place{font:42px/1 OSDisplay,Arial,sans-serif}
+.v2 .os-emblems{position:absolute;top:20px;right:12px}
+.v2 .os-rail-ranks strong{font-size:clamp(21px,2.4vw,30px);line-height:1.1;overflow-wrap:anywhere}
+.v2 .os-athletics,.v2 .os-sum{font-size:14px;color:#c5dafa}
+.v2 .os-score{margin-top:auto;padding-top:14px;font-weight:bold;font-size:15px}
+.v2 .rankingTable .rankTotal{color:#004cad;background:#eef5ff}
+@media(max-width:780px){.v2 .os-rail-ranks{grid-auto-columns:min(83%,320px)}.v2 .os-compare :is(th,td){font-size:13px}.v2 #favbox select{width:100%}}

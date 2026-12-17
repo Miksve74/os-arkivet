@@ -1,3 +1,4 @@
+import {mountInsights} from './insights.mjs'
 import {attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
 import {searchIndex} from './discover.mjs'
@@ -340,3 +341,24 @@ document.body.addEventListener('os-sport',()=>{
 })
 
 window.osCountriesReady=true
+
+mountInsights({
+ state:()=>({view:mode,favorite,country:$('country').value,sport:$('sport').value,season:$('season').value}),
+ choose:code=>{
+  $('favorite').value=code
+  $('favorite').dispatchEvent(new Event('change'))
+ },
+ rankCountry:code=>{
+  mode='rankings'
+  $('q').value=''
+  $('rankCountryQuery').value=''
+  $('year').value=''
+  $('season').value=''
+  syncCountryOptions()
+  setCountrySelection(code)
+  limit=60
+  show()
+  topbar.scrollIntoView()
+ },
+ flag:code=>flagHTML(code,true),translate:sp=>t(sp),open:id=>openPersonById(id)
+})
