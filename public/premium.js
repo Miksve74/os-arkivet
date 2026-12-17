@@ -3,6 +3,7 @@ import {attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import {heroGames,stepHero,lookupHero} from './hero-games.mjs'
+import {decorateSport,sportVisual} from './sport-cards.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
@@ -376,38 +377,74 @@ document.body.addEventListener('os-medals',({detail:rows})=>{
 })
 const sportFilters=document.createElement('div')
 sportFilters.className='os-seasons'
+sportFilters.setAttribute('role','group')
+sportFilters.setAttribute('aria-label','Filtrera sporter efter OS-säsong')
 const sportNav=document.createElement('div')
 sportNav.className='os-games'
+const sportDetailVisual=document.createElement('div')
+sportDetailVisual.className='os-sport-detail-visual'
 $('sportSearch').before(sportFilters)
+$('sportDirectoryTools').querySelector('.note')?.remove()
+$('sportPeriod').before(sportDetailVisual)
 $('sportPeriod').after(sportNav)
-let sportSeason=''
+let sportSeason='',returnSport=''
 function narrowSports(){
  const tiles=Array.from($('results').querySelectorAll('[data-sport]'))
  let count=0
  for(const tile of tiles){
   const editions=sportsData().get(tile.dataset.sport)?.editions
-  tile.hidden=!!sportSeason&&![...editions.values()].some(e=>e.season===sportSeason)
+  if(!editions)continue
+  const games=[...editions.values()]
+  decorateSport(tile,games,archiveSportIcon)
+  tile.hidden=!!sportSeason&&!games.some(e=>e.season===sportSeason)
   if(!tile.hidden)count++
+  tile.onclick=()=>{
+   returnSport=tile.dataset.sport
+   chooseSport(tile.dataset.sport)
+   window.scrollTo(0,0)
+  }
  }
  $('count').textContent=count===1?'1 sport':count+' sporter'
- if(!count&&tiles.length)$('count').textContent='Ingen sport matchar säsongen och sökningen.'
+ if(!count&&tiles.length)$('count').textContent='Ingen sport matchar urvalet.'
  for(const b of sportFilters.children)b.setAttribute('aria-pressed',String(b.value===sportSeason))
 }
 for(const [value,title] of [['','Alla sporter'],['Summer','Sommar-OS'],['Winter','Vinter-OS']]){
  const b=document.createElement('button')
+ b.type='button'
  b.textContent=title
  b.value=value
  b.onclick=()=>{sportSeason=value;narrowSports()}
  sportFilters.append(b)
 }
-document.body.addEventListener('os-directory',narrowSports)
+document.body.addEventListener('os-reset',()=>{
+ delete main.dataset.sportView
+ if(mode!=='sports')returnSport=''
+})
+document.body.addEventListener('os-directory',()=>{
+ main.dataset.sportView='directory'
+ narrowSports()
+ if(returnSport){
+  const tile=Array.from($('results').querySelectorAll('[data-sport]')).find(el=>el.dataset.sport===returnSport)
+  returnSport=''
+  if(tile&&!tile.hidden)requestAnimationFrame(()=>{
+    tile.scrollIntoView({block:'center'})
+    tile.focus({preventScroll:true})
+  })
+ }
+})
 document.body.addEventListener('os-sport',()=>{
+ main.dataset.sportView='detail'
+ const sp=$('sport').value,d=sportsData().get(sp)
+ $('heading').textContent=t(sp)
+ sportDetailVisual.replaceChildren()
+ if(d)sportDetailVisual.append(sportVisual(sp,[...d.editions.values()],archiveSportIcon,{detail:true}))
  const select=$('sportEdition')
  sportNav.replaceChildren()
  const options=Array.from(select.options)
  const ordered=options.slice().reverse()
  for(const option of ordered){
   const b=document.createElement('button')
+  b.type='button'
   b.textContent=option.value.split('|')[0]
   b.title=option.textContent
   b.setAttribute('aria-label',option.textContent)

@@ -174,3 +174,51 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 #details .os-share button{float:none;margin:0;padding:9px 12px;color:#004cad;border:1px solid #b5c5d8;background:white;font:700 15px/1.3 Arial,sans-serif;min-height:44px}
 .v2 .os-share span{font-size:14px;color:#38536c}
 .v2 .os-share input{flex-basis:100%;width:100%;min-width:0;font:14px Arial,sans-serif;padding:9px}
+
+/* Premium sports catalogue — same design language as Olympic hero. */
+.v2 main[data-sport-view] #sectionTop{border-top:0;border-bottom:1px solid var(--line);margin-bottom:18px;padding:12px 0 18px}
+.v2 main[data-sport-view] #sectionTop button{font:700 14px/1.3 Arial,sans-serif;min-height:44px}
+.v2 main[data-sport-view] .panel{margin-top:0}
+.v2 main[data-sport-view=directory] #sportDirectoryTools{display:grid;gap:12px;margin:0 0 18px}
+.v2 main[data-sport-view=directory] .os-seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border:1px solid #dfe7ef;background:#edf2f7;border-radius:8px;overflow:visible}
+.v2 main[data-sport-view=directory] .os-seasons button{min-width:0;padding:9px 5px;border:0;border-radius:5px;font:700 14px/1.2 Arial,sans-serif;background:transparent;color:#243b5a;white-space:normal}
+.v2 main[data-sport-view=directory] .os-seasons button[aria-pressed=true]{background:#004cad;color:#fff;box-shadow:0 2px 6px #06418430}
+.v2 main[data-sport-view=directory] #sportSearch{margin:0;border-radius:6px;border:1px solid #adbdd0;min-height:46px;padding:12px 14px}
+.v2 main[data-sport-view=directory] #count{margin:12px 0;font:700 14px/1.4 Arial,sans-serif;color:#52647c}
+.v2 main[data-sport-view=directory] .sportDirectory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.v2 main[data-sport-view=directory] .sportTile{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #d6e0ec;border-radius:9px;background:#fff;color:#071733;text-align:left;transition:box-shadow .16s,transform .16s}
+.v2 main[data-sport-view=directory] .sportTile:hover{background:#fff;box-shadow:0 7px 20px #173a5718;transform:translateY(-2px);border-color:#85aedb}
+.v2 main[data-sport-view=directory] .sportTile:focus-visible{outline:3px solid #2382ef;outline-offset:3px}
+.v2 .os-sport-visual{display:block;position:relative;overflow:hidden;isolation:isolate;width:100%;height:auto;aspect-ratio:16/10;background:#173d66;color:#dcecff;flex:none}
+.v2 .os-sport-visual[data-kind=winter]{background:linear-gradient(145deg,#14324f,#315f87)}
+.v2 .os-sport-visual[data-kind=summer]{background:linear-gradient(145deg,#113659,#075b98)}
+.v2 .os-sport-visual[data-kind=both]{background:linear-gradient(145deg,#172e4a,#344b6f)}
+.v2 .os-sport-visual:before{content:'';position:absolute;inset:0;background:linear-gradient(125deg,transparent 58%,#ffffff13 58% 72%,transparent 72%);pointer-events:none}
+.v2 .os-sport-symbol{position:absolute;inset:0;display:grid;place-items:center;opacity:.94}
+.v2 .os-sport-symbol .archiveSportBadge{display:grid!important;place-items:center;background:transparent!important;color:inherit!important;border:0!important;padding:0!important;min-width:0!important;gap:0!important}
+.v2 .os-sport-symbol .archiveSportIcon{width:clamp(54px,8vw,95px)!important;height:clamp(54px,8vw,95px)!important;stroke-width:1.55!important}
+.v2 .os-sport-symbol .archiveSportInitial{font:64px/1 OSDisplay,Arial,sans-serif;width:auto;height:auto;color:inherit;background:transparent;border:0}
+.v2 .os-sport-symbol :is(.archiveSportLabel,.archiveSportLabelCompact){display:none!important}
+.v2 .os-sport-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 38%;opacity:0}
+.v2 .os-sport-visual.has-photo .os-sport-image{opacity:1}
+.v2 .os-sport-visual.has-photo .os-sport-symbol{visibility:hidden}
+.v2 .os-sport-season{position:absolute;top:8px;left:8px;max-width:calc(100% - 16px);background:#071733dc;color:white;border:1px solid #ffffff3b;padding:4px 7px;border-radius:4px;font:700 10px/1.2 Arial,sans-serif;letter-spacing:.025em}
+.v2 .os-sport-ai{display:none;position:absolute;bottom:6px;right:6px;background:#071733a8;color:white;border-radius:3px;padding:3px 4px;font:10px/1 Arial,sans-serif}
+.v2 .os-sport-visual.has-photo .os-sport-ai{display:block}
+.v2 .os-sport-content{display:flex;align-items:center;gap:5px;flex:1;padding:13px 12px 14px;min-width:0}
+.v2 .os-sport-copy{min-width:0;flex:1}
+.v2 .sportTile .os-sport-copy strong{font:700 17px/1.18 Arial,sans-serif;overflow-wrap:anywhere;letter-spacing:-.02em;color:#071733}
+.v2 .sportTile .os-sport-copy small{color:#52647c;font:13px/1.3 Arial,sans-serif;margin:6px 0 0;white-space:normal}
+.v2 .sportTile .os-sport-content .sportArrow{flex:none;color:#004cad;font:700 18px/1 Arial,sans-serif;margin-left:auto}
+.v2 main[data-sport-view=detail] #sportBack{border:0;background:#eaf1fa;color:#004cad;min-height:44px;margin-bottom:12px;letter-spacing:0}
+.v2 .os-sport-detail-visual{border-radius:8px;overflow:hidden}
+.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:3.3/1;min-height:140px;max-height:300px}
+.v2 .os-sport-detail-visual .os-sport-image{object-position:70% 40%}
+.v2 .os-sport-detail-visual .os-sport-symbol .archiveSportIcon{width:110px!important;height:110px!important}
+.v2 main[data-sport-view=detail] #sportPeriod{margin:12px 0 5px;color:#51657f;font-size:15px}
+.v2 main[data-sport-view=detail] .sportActions button{background:#004cad;border-color:#004cad;color:#fff;min-height:46px;font-weight:700}
+.v2 main[data-sport-view=detail] .sportResult{border-color:#d6e0ec;border-radius:8px;padding:16px}
+.v2 main[data-sport-view=detail] .contextFilters{border-radius:8px;padding:12px}
+@media(max-width:950px){.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .sportTile .os-sport-content .sportArrow{font-size:16px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
+@media(prefers-reduced-motion:reduce){.v2 main[data-sport-view=directory] .sportTile{transition:none}}

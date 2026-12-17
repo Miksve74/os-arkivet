@@ -1,0 +1,64 @@
+// Photo selections point only to existing, edition-specific AI artwork for the same sport.
+const photos={
+ 'Alpine Skiing':'2010-Winter','Athletics':'2008-Summer','Biathlon':'2022-Winter',
+ 'Cross Country Skiing':'2018-Winter','Cross-Country Skiing':'2018-Winter',
+ 'Cycling':'2012-Summer','Cycling Track':'2012-Summer','Track Cycling':'2012-Summer',
+ 'Diving':'1992-Summer','Fencing':'1900-Summer','Gymnastics':'1988-Summer','Artistic Gymnastics':'1988-Summer',
+ 'Ice Hockey':'2006-Winter','Ski Jumping':'1972-Winter','Speed Skating':'1988-Winter',
+ 'Swimming':'2024-Summer'
+}
+const dedicated={'Alpinism':'alpinism','Badminton':'badminton','Baseball':'baseball','Baseball/Softball':'baseball','Basketball':'basketball','Football':'football','Curling':'curling','Figure Skating':'figure-skating'}
+export function sportPhoto(sport){
+ if(dedicated[sport])return './sport-images/'+dedicated[sport]+'.webp'
+ const id=photos[sport]
+ return id?'./olympic-heroes/'+id+'.webp':null
+}
+export function seasonInfo(editions){
+ const seasons=new Set(Array.from(editions,e=>e.season))
+ const winter=seasons.has('Winter'),summer=seasons.has('Summer')
+ return {label:winter&&summer?'Sommar & vinter':winter?'Vinter-OS':summer?'Sommar-OS':'',kind:winter&&summer?'both':winter?'winter':summer?'summer':'other'}
+}
+const elt=(tag,cls,txt)=>{
+ const el=document.createElement(tag)
+ if(cls)el.className=cls
+ if(txt!==undefined)el.textContent=txt
+ return el
+}
+export function sportVisual(name,editions,iconHTML,{detail=false}={}){
+ const info=seasonInfo(editions),visual=elt('span','os-sport-visual')
+ visual.dataset.kind=info.kind
+ visual.setAttribute('aria-hidden','true')
+ const icon=elt('span','os-sport-symbol')
+ icon.innerHTML=iconHTML(name)
+ visual.append(icon)
+ const image=sportPhoto(name)
+ if(image){
+  const img=elt('img','os-sport-image')
+  img.alt=''
+  img.loading=detail?'eager':'lazy'
+  img.decoding='async'
+  img.onload=()=>visual.classList.add('has-photo')
+  img.onerror=()=>img.remove()
+  img.src=image
+  visual.append(img)
+  visual.append(elt('span','os-sport-ai','AI-illustration'))
+ }
+ if(info.label)visual.append(elt('span','os-sport-season',info.label))
+ return visual
+}
+export function decorateSport(tile,editions,iconHTML){
+ if(tile.dataset.premiumCard)return
+ const name=tile.dataset.sport,label=tile.querySelector('strong')?.textContent||name
+ const meta=tile.querySelector('small')?.textContent||''
+ const info=seasonInfo(editions)
+ const visual=sportVisual(name,editions,iconHTML)
+ const content=elt('span','os-sport-content')
+ const copy=elt('span','os-sport-copy')
+ copy.append(elt('strong','',label),elt('small','',meta))
+ const arrow=elt('span','sportArrow','↗')
+ arrow.setAttribute('aria-hidden','true')
+ content.append(copy,arrow)
+ tile.replaceChildren(visual,content)
+ tile.dataset.premiumCard='true'
+ tile.setAttribute('aria-label',[label,info.label,meta].filter(Boolean).join(', '))
+}

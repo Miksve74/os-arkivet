@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - id: units
-        run: node --check public/premium.js && node data-validation/hero-games.test.mjs && node data-validation/discover.test.mjs && node data-validation/dossiers.test.mjs && node data-validation/countries.test.mjs && node data-validation/insights.test.mjs
+        run: node --check public/premium.js && node data-validation/hero-games.test.mjs && node data-validation/sport-cards.test.mjs && node data-validation/discover.test.mjs && node data-validation/dossiers.test.mjs && node data-validation/countries.test.mjs && node data-validation/insights.test.mjs
       - name: Bundle and verify local national flags
         id: flags
         run: |
