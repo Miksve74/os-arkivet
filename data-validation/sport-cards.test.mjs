@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import {sportPhoto,seasonInfo} from '../public/sport-cards.mjs'
+import {sportPhoto,seasonInfo,isHistoricalSport} from '../public/sport-cards.mjs'
 import {existsSync} from 'node:fs'
 assert.equal(sportPhoto('Alpine Skiing'),'./olympic-heroes/2010-Winter.webp')
 assert.equal(sportPhoto('Alpinism'),'./sport-images/alpinism.webp')
@@ -12,3 +12,7 @@ for(const sport of ['Alpine Skiing','Athletics','Biathlon','Cross Country Skiing
  const path=sportPhoto(sport)
  assert.ok(existsSync(new URL('../public/'+path.slice(2),import.meta.url)),sport+' art missing')
 }
+
+for(const sport of ["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Bobsleigh","Bobsled","Table Tennis","Breaking","Archery","Cricket","Freestyle Skiing"]){const path=sportPhoto(sport);assert.ok(path&&existsSync(new URL('../public/'+path.slice(2),import.meta.url)),sport+' art missing')}
+assert.equal(isHistoricalSport('Basque Pelota'),true)
+assert.equal(isHistoricalSport('Cricket'),false)

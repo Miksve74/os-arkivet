@@ -8,6 +8,27 @@ const photos={
  'Swimming':'2024-Summer'
 }
 const dedicated={'Alpinism':'alpinism','Badminton':'badminton','Baseball':'baseball','Baseball/Softball':'baseball','Basketball':'basketball','Football':'football','Curling':'curling','Figure Skating':'figure-skating'}
+Object.assign(dedicated,{
+  "Basque Pelota": "basque-pelota",
+  "Tug-Of-War": "tug-of-war",
+  "Tug of War": "tug-of-war",
+  "Aeronautics": "aeronautics",
+  "Roque": "roque",
+  "Croquet": "croquet",
+  "Jeu De Paume": "jeu-de-paume",
+  "Jeu de Paume": "jeu-de-paume",
+  "Racquets": "racquets",
+  "Military Patrol": "military-patrol",
+  "Bobsleigh": "bobsleigh",
+  "Bobsled": "bobsleigh",
+  "Table Tennis": "table-tennis",
+  "Breaking": "breaking",
+  "Archery": "archery",
+  "Cricket": "cricket",
+  "Freestyle Skiing": "freestyle-skiing"
+})
+const historicalSports=new Set(["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Motorboating","Art Competitions","Polo","Alpinism","Rugby","Ice Stock Sport"])
+export function isHistoricalSport(sport){return historicalSports.has(sport)}
 export function sportPhoto(sport){
  if(dedicated[sport])return './sport-images/'+dedicated[sport]+'.webp'
  const id=photos[sport]
@@ -27,6 +48,7 @@ const elt=(tag,cls,txt)=>{
 export function sportVisual(name,editions,iconHTML,{detail=false}={}){
  const info=seasonInfo(editions),visual=elt('span','os-sport-visual')
  visual.dataset.kind=info.kind
+ if(isHistoricalSport(name))visual.dataset.historical='true'
  visual.setAttribute('aria-hidden','true')
  const icon=elt('span','os-sport-symbol')
  icon.innerHTML=iconHTML(name)
@@ -41,7 +63,9 @@ export function sportVisual(name,editions,iconHTML,{detail=false}={}){
   img.onerror=()=>img.remove()
   img.src=image
   visual.append(img)
-  visual.append(elt('span','os-sport-ai','AI-illustration'))
+  const credit=elt('span','os-sport-ai',isHistoricalSport(name)?'Historisk AI-bild':'AI-illustration')
+  credit.title=isHistoricalSport(name)?'AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.':'AI-genererad illustration av sporten.'
+  visual.append(credit)
  }
  if(info.label)visual.append(elt('span','os-sport-season',info.label))
  return visual
