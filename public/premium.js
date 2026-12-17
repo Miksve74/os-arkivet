@@ -1,3 +1,4 @@
+import {searchIndex} from './discover.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
@@ -37,10 +38,22 @@ footer{background:#fcf5e9;font-family:Georgia,serif;padding-block:36px;border-bl
 footer a,footer button{color:#752535;margin-right:20px;display:inline-block}footer h2{margin-top:0}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
 @media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
+nav{position:relative}
+#matches{position:absolute;right:var(--pad);top:100%;width:min(540px,94vw);max-height:55vh;overflow:auto;background:white;z-index:110;box-shadow:0 12px 30px #001c4630;border-top:4px solid #004cad;padding:10px;font-size:16px;line-height:1.45}
+#matches button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%;padding:11px;border-bottom:1px solid #dae2ed}
+#matches button span+span{font-size:13px;color:#425875;text-align:right;font-weight:400}
+#matches button:hover,#matches [aria-selected=true]{background:#e9f3ff;text-decoration:none}
+nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
+#drawer{display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px}
+#drawer a{display:inline-flex;align-items:center}
+#drawer button{margin:0}
+#notice:not(:empty){padding-block:12px;border-top:2px solid #004cad;background:#edf5ff}
+:focus-visible{outline:3px solid #1687ff;outline-offset:2px}
+@media(max-width:720px){#matches{right:3vw}nav{gap:0}}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
-<nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök idrottare eller OS-år" aria-label="Sök idrottare eller OS-år"></nav>
-<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
+<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
 <div id="notice" role="status"></div>
 <div id="home">
 <article><h1></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button>${slides.map((s,i)=>'<button aria-label="'+s[2]+'" class="dot" data-slide="'+i+'"></button>').join('')}<small>AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
@@ -52,6 +65,31 @@ footer a,footer button{color:#752535;margin-right:20px;display:inline-block}foot
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
 main.hidden=true
+document.body.classList.add('v2')
+const theme=document.createElement('link')
+theme.rel='stylesheet'
+theme.href='./olympic.css'
+document.head.append(theme)
+const topbar=document.createElement('div')
+topbar.id='sectionTop'
+const back=document.createElement('button')
+back.textContent='← Startsidan'
+back.onclick=()=>get('#logo').click()
+topbar.append($('heading'),back)
+main.prepend(topbar)
+main.querySelector('footer').before($('coveragePanel'),$('status'))
+function updateSection(){
+ const current=document.querySelector('#nav .active')?.dataset.mode
+ topbar.hidden=worldMapActive
+ $('favbox').hidden=current!=='sweden'
+ ui.querySelectorAll('nav button').forEach(b=>{
+  if(b.dataset.go===current&&get('#home').hidden&&!worldMapActive)b.setAttribute('aria-current','page')
+  else b.removeAttribute('aria-current')
+ })
+}
+new MutationObserver(updateSection).observe($('nav'),{attributes:true,subtree:true,attributeFilter:['class']})
+updateSection()
+
 let index=0, start, request=0
 function slide(n){
  index=(n+slides.length)%slides.length
@@ -70,6 +108,7 @@ function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('ari
 function showArchive(){
  get('#home').hidden=true
  main.hidden=false
+ updateSection()
 }
 document.getElementById('detailBody').addEventListener('click',e=>{
  if(e.target.closest('[data-game-target]'))showArchive()
@@ -77,6 +116,7 @@ document.getElementById('detailBody').addEventListener('click',e=>{
 async function go(key,term=''){
  const id=++request
  drawer(false)
+ closeList()
  const notice=get('#notice')
  notice.textContent='Läser in arkivet…'
  try{
@@ -95,7 +135,7 @@ async function go(key,term=''){
  if(matches.length===1){openPersonById(matches[0].id);return}
  }
  showArchive()
- if(key==='world')openWorldMap()
+ if(key==='world'){openWorldMap();updateSection()}
  else {
  document.querySelector('#nav [data-mode="'+key+'"]').click()
  if(term){$('q').value=term;show()}
@@ -107,14 +147,100 @@ ui.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  const d=b.dataset
- if(b.id==='logo'){request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';window.scrollTo(0,0)}
+ if(b.id==='logo'){closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person)go('people',people[d.person])
  else if(d.step)slide(index+Number(d.step))
  else if(d.slide)slide(Number(d.slide))
 })
-get('input').onkeydown=e=>{const t=e.target.value.trim();if(e.key==='Enter'&&t)go(/^\d{4}$/.test(t)?t:'people',t)}
+const field=get('input'), list=get('#matches')
+let search, rows=[], active=-1
+function closeList(){
+ list.hidden=true
+ active=-1
+ field.setAttribute('aria-expanded','false')
+ field.removeAttribute('aria-activedescendant')
+}
+function refresh(){
+ const value=field.value.trim()
+ if(value.length<2||ui.activeElement!==field)return closeList()
+ active=-1
+ field.removeAttribute('aria-activedescendant')
+ list.replaceChildren()
+ rows=search?search(value,findSuggestions(value).map(p=>({
+   kind:'Idrottare',label:p.name,alias:p.summary.nocs.join(' · '),person:p.id
+ }))):[]
+ if(!rows.length)list.textContent=search?'Inga träffar. Prova ett annat namn eller år.':'Läser in arkivet…'
+ rows.forEach((row,i)=>{
+  const b=document.createElement('button')
+  b.type='button'
+  b.id='hit'+i
+  b.setAttribute('role','option')
+  b.setAttribute('aria-selected','false')
+  b.tabIndex=-1
+  const label=document.createElement('span')
+  label.textContent=row.label
+  const tag=document.createElement('span')
+  tag.textContent=row.kind+(row.person&&row.alias?' · '+row.alias:'')
+  b.append(label,tag)
+  b.onclick=()=>selectRow(row)
+  list.append(b)
+ })
+ list.hidden=false
+ field.setAttribute('aria-expanded','true')
+}
+async function selectRow(row){
+ closeList()
+ field.value=''
+ field.blur()
+ drawer(false)
+ if(worldMapActive)closeWorldMap()
+ if(row.game){openGame(row.game);return}
+ if(row.person!=null){openPersonById(row.person);return}
+ await go(row.sport?'sports':'nations')
+ $('year').value=''
+ $('season').value=''
+ $('sport').value=''
+ $('contextCountryQuery').value=''
+ setCountrySelection(row.country||'')
+ if(row.sport)chooseSport(row.sport)
+ else show()
+}
+field.oninput=refresh
+field.onfocus=refresh
+field.onkeydown=e=>{
+ if(e.key==='Escape'){closeList();return}
+ if(e.key==='Tab'){closeList();return}
+ if(e.key==='Enter'){
+  e.preventDefault()
+  if(!list.hidden&&active>=0)selectRow(rows[active])
+  else if(rows.length===1&&!list.hidden)selectRow(rows[0])
+  else refresh()
+  return
+ }
+ if(!['ArrowDown','ArrowUp'].includes(e.key))return
+ e.preventDefault()
+ if(list.hidden)refresh()
+ if(!rows.length||list.hidden)return
+ active=active<0?(e.key==='ArrowDown'?0:rows.length-1):(active+(e.key==='ArrowDown'?1:-1)+rows.length)%rows.length
+ Array.from(list.children).forEach((el,i)=>el.setAttribute('aria-selected',String(i===active)))
+ field.setAttribute('aria-activedescendant','hit'+active)
+ list.children[active].scrollIntoView({block:'nearest'})
+}
+document.addEventListener('pointerdown',e=>{
+ const path=e.composedPath()
+ if(!path.includes(list)&&!path.includes(field))closeList()
+ if(!path.includes(get('#menu'))&&!path.includes(get('#drawer')))drawer(false)
+})
+archiveLoadPromise.then(()=>{
+ search=searchIndex({
+  games:editions.map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english})),
+  countries:Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
+  sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
+ })
+ refresh()
+}).catch(()=>{get('#notice').textContent='Det gick inte att läsa in sökregistret.'})
 people.forEach(async(p,i)=>{
  try{
  const api='https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages&pilicense=free&pithumbsize=420&redirects=1&titles='

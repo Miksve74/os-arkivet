@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - run: node --check public/premium.js
+      - run: node --check public/premium.js && node data-validation/discover.test.mjs
       - name: Bundle and verify local national flags
         run: |
           mkdir -p public/flags/modern

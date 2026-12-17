@@ -1,0 +1,13 @@
+body{background:#fcf8f0;color:#231f1c;font-family:Georgia,serif}
+main{max-width:1180px}
+main header{background:none;color:#211b17;text-align:center;border-block:4px double #702034;border-radius:0;padding:24px 0}
+main header h1{font:700 clamp(42px,8vw,95px)/1 Georgia,serif;letter-spacing:-.055em}
+main header p{margin:16px auto;max-width:740px}
+main header a,main header small,main .meta,main .years{color:#762039;font:700 14px/1.6 Arial,sans-serif;letter-spacing:.06em}
+main article{border:0;border-top:1px solid #bba899;background:none;border-radius:0;padding:26px 0;gap:clamp(15px,3vw,40px);box-shadow:none}
+main article h2{font:700 clamp(26px,4vw,48px)/1.08 Georgia,serif;letter-spacing:-.03em}
+main article figure img,main .fact,main :is(button,input,select){border-radius:2px}
+main :is(button,input,select,figcaption,table){font-family:Arial,sans-serif}
+main .odd-view-nav button[aria-pressed=true]{background:#681b30;color:white}
+main .fact{background:#f1e8d9}
+main a{color:#702034}
