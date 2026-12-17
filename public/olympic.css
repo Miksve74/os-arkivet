@@ -222,3 +222,104 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 @media(max-width:950px){.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .sportTile .os-sport-content .sportArrow{font-size:16px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
 @media(prefers-reduced-motion:reduce){.v2 main[data-sport-view=directory] .sportTile{transition:none}}
+
+/* Athlete dossier: a compact editorial identity panel, Olympic career and results. */
+.v2 #details:has(.os-athlete-intro){padding:0 0 clamp(16px,3vw,32px);width:min(96vw,1080px);max-width:96vw;max-height:94dvh;border:0;border-radius:12px;background:#fff;scroll-padding-top:62px}
+.v2 #details:has(.os-athlete-intro) #closeDetails{float:none;display:block;margin:0 0 0 auto;top:8px;right:9px;min-height:44px;background:#071b39eb;color:#fff;border:1px solid #ffffff55;border-radius:26px;padding:8px 17px;z-index:10;transform:translate(-9px,8px);font:700 14px/1.2 Arial,sans-serif;box-shadow:0 2px 9px #07173325}
+.v2 #details:has(.os-athlete-intro) #detailBody{margin-top:-44px;padding:0 clamp(14px,3vw,34px);clear:none}
+.v2 #details .os-athlete-intro{margin:0 calc(-1 * clamp(14px,3vw,34px)) 18px}
+.v2 #details .os-athlete-intro .athleteHero{margin:0;border:0;min-height:0;padding:clamp(50px,5vw,66px) clamp(18px,4vw,42px) 25px;align-items:center;gap:clamp(14px,3vw,30px);background:radial-gradient(ellipse at 93% 20%,#174b7d 0%,transparent 62%),#071b39}
+.v2 #details .os-athlete-intro .athletePortrait{flex:0 0 clamp(92px,17vw,160px);width:clamp(92px,17vw,160px);height:auto;aspect-ratio:1;border:3px solid #ffffff33}
+.v2 #details .os-athlete-intro .athleteHero h2{font-size:clamp(30px,5.2vw,60px);letter-spacing:-.02em;overflow-wrap:anywhere;line-height:.98;color:#fff}
+.v2 #details .os-athlete-intro .athleteHero p{font-size:clamp(13px,1.8vw,16px);line-height:1.35;margin:7px 0}
+.v2 #details .os-athlete-intro .athleteHero .profileSport{font-weight:700;color:#e5f1ff}
+.v2 #details .os-athlete-intro .profileFacts{display:flex;flex-wrap:wrap;gap:4px 12px;color:#c5dafa;font-size:13px;margin:12px 0 0}
+.v2 #details .os-athlete-intro .profileFacts b{color:#fff}
+.v2 #details .os-athlete-intro .profileMetrics{grid-template-columns:repeat(4,minmax(0,1fr));border:0;border-radius:0;background:#071b39;gap:0;padding:0 clamp(18px,4vw,42px) 22px;margin:0;clear:none}
+.v2 #details .os-athlete-intro .profileMetric{border:0;border-top:3px solid #489cff;background:#102b4b;gap:4px;padding:15px 3px 12px;border-radius:0;color:white}
+.v2 #details .os-athlete-intro .profileMetric+.profileMetric{border-left:1px solid #ffffff26}
+.v2 #details .os-athlete-intro .profileMetric strong{font:clamp(32px,5.5vw,58px)/.95 OSDisplay,Arial,sans-serif;display:block;width:auto;aspect-ratio:auto;background:none;border:0;border-radius:0;color:#fff}
+.v2 #details .os-athlete-intro .profileMetric span{font:700 13px/1.2 Arial,sans-serif;margin:5px 0 0;color:#e5eef8}
+.v2 #details .os-athlete-intro .profileMetric.ring0{border-top-color:#e4b13b}.v2 #details .os-athlete-intro .ring0 strong{color:#f9d56d}
+.v2 #details .os-athlete-intro .profileMetric.ring1{border-top-color:#b4c6da}.v2 #details .os-athlete-intro .ring1 strong{color:#d8e6f4}
+.v2 #details .os-athlete-intro .profileMetric.ring2{border-top-color:#be8157}.v2 #details .os-athlete-intro .ring2 strong{color:#eab38b}
+.v2 #details .os-athlete-intro .profileMetric.ring3{background:#0053b1}
+.v2 #details .os-profile-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:8px clamp(14px,3vw,34px);border-bottom:1px solid #dce5ef;background:white}
+.v2 #details .os-profile-actions>button{float:none;border:0;color:#004cad;background:none;padding:9px 10px;font:700 14px/1.2 Arial,sans-serif}
+.v2 #details .os-profile-actions>button:hover{text-decoration:underline}
+.v2 #details .os-profile-actions .os-share{flex:1;justify-content:flex-end;margin:0;gap:5px}
+.v2 #details .os-profile-actions .os-share button{font-size:13px;border:0;background:#edf3fa;border-radius:5px;min-height:44px;padding:9px 12px;white-space:nowrap}
+.v2 #details .os-profile-actions .os-share span:empty{display:none}
+.v2 #details .os-athlete-intro .bioDetails{margin:12px clamp(14px,3vw,34px) 4px;padding:0 15px;border:1px solid #dce5ef;border-radius:7px;background:#fff}
+.v2 #details .os-athlete-intro .bioDetails summary{color:#0a2141;font:700 15px/1.35 Arial,sans-serif;justify-content:space-between;gap:10px;padding:10px 0}
+.v2 #details .os-athlete-intro .bioDetails summary:after{content:'+';font-size:23px;font-weight:400;color:#004cad}
+.v2 #details .os-athlete-intro .bioDetails[open] summary:after{content:'−'}
+.v2 #details .os-athlete-intro .bioDetails .bioOpenText{display:inline}
+.v2 #details .os-athlete-intro .bioDetails .bioCloseText{display:none}
+.v2 #details .os-athlete-intro .bioDetails[open]>summary{border-bottom:1px solid #dce5ef}
+.v2 #details .os-athlete-intro .bioDetails [data-bio-body]{max-width:76ch;padding:15px 0 18px}
+.v2 #details .os-athlete-intro .bioArticle h3{margin:5px 0 14px!important;font:700 clamp(22px,3vw,32px)/1.1 Arial,sans-serif}
+.v2 #details .os-athlete-intro .bioArticle p{font:16px/1.75 Arial,sans-serif;color:#203650;margin:0 0 14px}
+.v2 #details .os-athlete-intro .bioArticle h4{font-size:19px;margin:22px 0 6px}
+.v2 #details .os-athlete-intro .bioArticleSource summary{font-size:13px;color:#456280}
+.v2 #details .os-athlete-intro .bioCreditDetails{margin:8px clamp(14px,3vw,34px) 0}
+.v2 #details .os-athlete-intro .bioCreditDetails summary{font:600 12px/1.4 Arial,sans-serif;color:#536981}
+.v2 #details:has(.os-athlete-intro) .os-timeline{border-top:1px solid #dce5ef;margin-top:18px;padding-top:5px}
+.v2 #details:has(.os-athlete-intro) .os-rail{display:flex;align-items:stretch;gap:9px;padding:5px 3px 12px;scroll-snap-type:x proximity}
+.v2 #details:has(.os-athlete-intro) .os-edition{float:none;display:flex;flex-direction:column;justify-content:space-between;flex:0 0 clamp(145px,22vw,200px);padding:0;overflow:hidden;border:1px solid #d1dce9;border-radius:8px;background:#fff;text-align:left;color:#071733;white-space:normal;scroll-snap-align:start}
+.v2 #details:has(.os-athlete-intro) .os-edition[aria-pressed=true]{border:2px solid #0064cd;background:#edf5ff;color:#071733;box-shadow:0 0 0 1px #0064cd}
+.v2 #details:has(.os-athlete-intro) .os-edition-all{flex-basis:clamp(115px,18vw,164px);min-height:154px;background:#eaf1fa;justify-content:center}
+.v2 #details:has(.os-athlete-intro) .os-edition-all[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad;box-shadow:none}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture{display:block;position:relative;width:100%;aspect-ratio:16/8;background:#183c62;overflow:hidden;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture img{width:100%;height:100%;object-fit:cover;display:block}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture.missing{display:none}
+.v2 #details:has(.os-athlete-intro) .os-edition-ai{position:absolute;bottom:3px;right:4px;background:#071733b3;color:white;padding:2px 4px;font:9px/1.2 Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition-content{display:flex;flex-direction:column;gap:6px;padding:11px 10px;margin:0;flex:1;justify-content:flex-end}
+.v2 #details:has(.os-athlete-intro) .os-edition-name{font:700 15px/1.2 Arial;overflow-wrap:anywhere;margin-bottom:auto}
+.v2 #details:has(.os-athlete-intro) .os-edition-total{display:flex;align-items:baseline;gap:5px;margin:3px 0 0;font:34px/.95 OSDisplay,Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition-unit{font:13px/1 Arial,sans-serif;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-track{height:5px;border-radius:3px;background:#dfe6ef;display:flex;overflow:hidden;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-track span{height:100%;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-breakdown{display:flex;gap:10px;margin:0;color:#465c75;font:700 12px/1.2 Arial}
+.v2 #details:has(.os-athlete-intro) .os-medal-token{display:inline-flex;align-items:center;gap:4px;margin:0;font:700 12px/1.2 Arial}
+.v2 .os-medal-token:before,.v2 .os-award-chip:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#c9d4df;border:1px solid #0002}
+.v2 .os-medal-token.g:before,.v2 .os-award-chip.gold:before{background:#e8b033}.v2 .os-medal-token.s:before,.v2 .os-award-chip.silver:before{background:#a5b7cd}.v2 .os-medal-token.b:before,.v2 .os-award-chip.bronze:before{background:#bc7844}
+.v2 #details:has(.os-athlete-intro) .os-selection{background:#f1f5fa;border-left:3px solid #004cad;margin:2px 0 12px;padding:10px 12px;font-size:14px}
+.v2 #details .os-medal-history{border-bottom:1px solid #dce5ef;margin:0 0 22px}
+.v2 #details .os-medal-history summary{font-weight:700;color:#004cad;cursor:pointer;padding:12px 0}
+.v2 #details .os-medal-history .os-scroll{margin-bottom:14px}
+.v2 #details .os-result-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.v2 #details .os-result-filters{display:flex;gap:3px;padding:3px;border-radius:7px;background:#edf2f7}
+.v2 #details .os-result-filters button{float:none;border:0;border-radius:5px;background:none;color:#3b536d;min-height:44px;padding:8px 12px;font:700 13px Arial,sans-serif}
+.v2 #details .os-result-filters button[aria-pressed=true]{background:#004cad;color:white}
+.v2 #details .os-result-count{color:#536981;font-size:13px}
+.v2 #details .os-athlete-results{border-collapse:collapse;font:15px/1.35 Arial,sans-serif}
+.v2 #details .os-athlete-results th{background:#071b39;color:white;border:0;font-size:13px}
+.v2 #details .os-athlete-results td{padding:11px 8px;border-bottom:1px solid #e0e8f0;vertical-align:middle}
+.v2 #details .os-athlete-results tr.os-edition-start td{border-top:2px solid #b9c9dc}
+.v2 #details .os-athlete-results :is(.medalGold,.medalSilver,.medalBronze){background:transparent;color:inherit;border-radius:0}
+.v2 .os-award-chip{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:6px 10px;font:700 13px/1.15 Arial,sans-serif;white-space:nowrap;background:#f1f5fa;color:#233f61}
+.v2 .os-award-chip.gold{background:#fff5d5;color:#714d00}.v2 .os-award-chip.silver{background:#e9eff6;color:#41566d}.v2 .os-award-chip.bronze{background:#f9e9dc;color:#81491f}
+.v2 .os-event-meta{display:none}
+.v2 #details .os-empty-results{color:#4b617a;padding:14px 0}
+.v2 #details:has(.os-athlete-intro) :is(.os-timeline,.os-medal-history,.bioDetails,h3){scroll-margin-top:70px}
+@media(max-width:600px){
+ .v2 #details:has(.os-athlete-intro){width:100vw;max-width:100vw;max-height:96dvh;border-radius:9px}
+ .v2 #details .os-athlete-intro .athleteHero{flex-direction:row;align-items:center;padding:56px 14px 18px;gap:12px}
+ .v2 #details .os-athlete-intro .athletePortrait{width:90px;flex-basis:90px}
+ .v2 #details .os-athlete-intro .athleteHero h2{font-size:clamp(27px,7vw,39px)}
+ .v2 #details .os-athlete-intro .profileFacts{gap:4px 8px;font-size:12px}
+ .v2 #details .os-athlete-intro .profileMetrics{padding:0 12px 16px}
+ .v2 #details .os-athlete-intro .profileMetric span{font-size:12px}
+ .v2 #details .os-profile-actions{padding:6px 9px;gap:1px}
+ .v2 #details .os-profile-actions>button{padding:8px 7px;font-size:13px}
+ .v2 #details .os-profile-actions .os-share button{font-size:12px;padding:7px 8px}
+ .v2 #details .os-athlete-results :is(th,td):nth-child(-n+3){display:none}
+ .v2 #details .os-athlete-results td{padding:10px 5px}
+ .v2 #details .os-athlete-results .os-event-meta{display:block;color:#546a81;font-size:11.5px;line-height:1.4;margin-top:4px}
+ .v2 #details .os-athlete-results .os-event-label{font-size:14px;font-weight:700;overflow-wrap:anywhere}
+ .v2 #details .os-athlete-results th{white-space:normal}
+ .v2 .os-award-chip{font-size:12px;padding:5px 7px}
+}
+
+.v2 #details .os-bio-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:7px;margin:0 0 18px}.v2 #details .os-bio-facts:empty{display:none}.v2 #details .os-bio-facts p{margin:0;padding:12px;background:#eef3f8;border-radius:4px;color:#142c46;font:15px/1.45 Arial,sans-serif}.v2 #details .os-bio-facts p strong{display:block;color:#526b83;font:700 12px/1.3 Arial,sans-serif;margin-bottom:3px}.v2 #details:has(.os-athlete-intro) #detailBody>.back{float:none;position:relative;margin:8px 0;padding:8px 10px;max-width:70%;border:0;color:#004cad;font-weight:700;overflow-wrap:anywhere}

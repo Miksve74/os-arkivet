@@ -594,11 +594,12 @@ function addShare(anchor,target){
   }
  }
  group.append(button,status)
- anchor.after(group)
+ if(anchor.classList.contains('os-profile-actions'))anchor.append(group)
+ else anchor.after(group)
 }
 $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
  const ids=new Set(records.map(athleteKey))
- if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment'),{person:[...ids][0]})
+ if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment').querySelector('.os-profile-actions')||$('athleteEnrichment'),{person:[...ids][0]})
 })
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
  addShare($('detailBody').querySelector('.os-host'),{edition:game.year+'-'+game.season})

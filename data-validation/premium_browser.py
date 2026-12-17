@@ -57,6 +57,16 @@ with sync_playwright() as pw:
     name = first.locator('.profile-name').inner_text()
     first.click()
     expect(page.locator('#athleteEnrichment h2')).to_have_text(name)
+    expect(page.locator('#athleteEnrichment .profileMetrics')).to_be_visible()
+    expect(page.locator('.os-medal-history')).not_to_have_attribute('open','')
+    assert page.locator('.os-edition-picture img').count() >= 1
+    button('Endast medaljer').click()
+    assert page.locator('.os-athlete-results tbody tr:visible').count()>0
+    assert page.locator('.os-athlete-results tbody tr:visible').count() == page.locator('.os-athlete-results tbody tr:visible .os-award-chip').count()
+    button('Alla starter').click()
+    page.locator('.os-medal-history summary').click()
+    expect(page.locator('.os-medal-history table')).to_be_visible()
+    assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
     page.locator('#closeDetails').click()
     for width,height in [(390,844),(820,1180),(1440,900)]:
         page.set_viewport_size(dict(width=width,height=height))
