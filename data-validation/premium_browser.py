@@ -150,6 +150,12 @@ with sync_playwright() as pw:
     # Premium sports gallery preserves the complete archive and real filtering.
     expect(page.locator('main')).to_have_attribute('data-sport-view','directory')
     expect(page.locator('.sportTile')).to_have_count(69)
+    # Check every archive sport, not just the first row.
+    sports = page.locator('.sportTile').evaluate_all("(els)=>els.map(e=>({sport:e.dataset.sport,photo:e.querySelector('img.os-sport-image')?.getAttribute('src')}))")
+    missing = [s['sport'] for s in sports if not s.get('photo')]
+    print(f'SPORT IMAGE COVERAGE {len(sports)-len(missing)}/{len(sports)}, missing: {missing}', flush=True)
+    page.locator('.sportTile img.os-sport-image').evaluate_all("(imgs)=>imgs.forEach(img=>img.loading='eager')")
+    expect(page.locator('.sportTile .os-sport-visual.has-photo')).to_have_count(len(sports)-len(missing), timeout=30000)
     expect(page.locator('.sportTile[data-sport="Alpine Skiing"]')).to_have_attribute('data-premium-card','true')
     page.set_viewport_size(dict(width=390,height=844))
     gallery = page.locator('.sportDirectory')
