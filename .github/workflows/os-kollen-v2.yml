@@ -1,8 +1,5 @@
 name: OS-kollen V2 preview
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/os-kollen-v2.yml']
   workflow_dispatch:
 concurrency:
   group: os-kollen-v2-preview
@@ -13,7 +10,7 @@ permissions:
 jobs:
   preview:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
