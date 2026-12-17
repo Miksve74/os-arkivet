@@ -1,7 +1,7 @@
 import {mountInsights} from './insights.mjs'
 import {attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
-import {searchIndex} from './discover.mjs'
+import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
@@ -136,7 +136,9 @@ async function go(key,term=''){
  return
  }
  if(term){
- const matches=findSuggestions(term)
+ const matches=profileMatches(term)
+ const exact=matches.filter(p=>personNameForms(p).includes(nameQueryTerms(term).join(' ')))
+ if(exact.length===1){openPersonById(exact[0].id);return}
  if(matches.length===1){openPersonById(matches[0].id);return}
  }
  showArchive()
@@ -161,6 +163,10 @@ ui.addEventListener('click',e=>{
 })
 const field=get('input'), list=get('#matches')
 let search, rows=[], active=-1
+function profileMatches(value){
+ const terms=nameQueryTerms(value)
+ return rankPeople(prefixIndex.get(terms[0]?.slice(0,2))||[],terms,personNameForms)
+}
 function closeList(){
  list.hidden=true
  active=-1
@@ -173,8 +179,9 @@ function refresh(){
  active=-1
  field.removeAttribute('aria-activedescendant')
  list.replaceChildren()
- rows=search?search(value,findSuggestions(value).map(p=>({
-   kind:'Idrottare',label:p.name,alias:p.summary.nocs.join(' · '),person:p.id
+ rows=search?search(value,profileMatches(value).map(p=>({
+   kind:'Idrottare',label:p.name,alias:[p.summary.nocs.map(countryName).join('/'),...new Set(p.records.map(r=>t(r.sport)))].filter(Boolean).join(' · '),person:p.id,
+   exact:personNameForms(p).includes(nameQueryTerms(value).join(' '))
  }))):[]
  if(!rows.length)list.textContent=search?'Inga träffar. Prova ett annat namn eller år.':'Läser in arkivet…'
  rows.forEach((row,i)=>{
@@ -220,7 +227,7 @@ field.onkeydown=e=>{
  if(e.key==='Enter'){
   e.preventDefault()
   if(!list.hidden&&active>=0)selectRow(rows[active])
-  else if(rows.length===1&&!list.hidden)selectRow(rows[0])
+  else if(!list.hidden&&(rows.length===1||(rows[0]?.exact&&!rows[1]?.exact)))selectRow(rows[0])
   else refresh()
   return
  }
@@ -240,11 +247,22 @@ document.addEventListener('pointerdown',e=>{
 })
 archiveLoadPromise.then(()=>{
  search=searchIndex({
-  games:editions.map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english})),
+  games:[...editions,...upcomingGames.filter(g=>!editions.some(e=>String(e.year)===String(g.year)&&e.season===g.season))].map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english})),
   countries:Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
  refresh()
+ const target=readShareTarget(location.href)
+ if(target&&request===0){
+  if(target.person){
+   const id=target.person.startsWith('id:')?'id:'+(verifiedProfileIds.get(target.person.slice(3))||target.person.slice(3)):target.person
+   if(personIndex.has(id)){openPersonById(id);return}
+  }else if(target.edition){
+   const game=[...editions,...upcomingGames].find(g=>g.year+'-'+g.season===target.edition)
+   if(game){openGame(game);return}
+  }
+  get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt profil eller spel.'
+ }
 }).catch(()=>{get('#notice').textContent='Det gick inte att läsa in sökregistret.'})
 people.forEach(async(p,i)=>{
  try{
@@ -361,4 +379,42 @@ mountInsights({
   topbar.scrollIntoView()
  },
  flag:code=>flagHTML(code,true),translate:sp=>t(sp),open:id=>openPersonById(id)
+})
+
+function addShare(anchor,target){
+ if(!anchor)return
+ const group=document.createElement('div')
+ group.className='os-share'
+ const button=document.createElement('button')
+ button.type='button'
+ button.textContent='Kopiera länk'
+ const status=document.createElement('span')
+ status.setAttribute('role','status')
+ const link=shareUrl(location.href,target)
+ button.onclick=async()=>{
+  try{
+   await navigator.clipboard.writeText(link)
+   status.textContent='Länken kopierad'
+  }catch{
+   let input=group.querySelector('input')
+   if(!input){
+    input=document.createElement('input')
+    input.readOnly=true
+    input.value=link
+    input.setAttribute('aria-label','Direktlänk att kopiera')
+    group.append(input)
+   }
+   input.focus();input.select()
+   status.textContent='Markera och kopiera länken.'
+  }
+ }
+ group.append(button,status)
+ anchor.after(group)
+}
+$('detailBody').addEventListener('os-profile',({detail:{records}})=>{
+ const ids=new Set(records.map(athleteKey))
+ if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment'),{person:[...ids][0]})
+})
+$('detailBody').addEventListener('os-edition',({detail:{game}})=>{
+ addShare($('detailBody').querySelector('.os-host'),{edition:game.year+'-'+game.season})
 })

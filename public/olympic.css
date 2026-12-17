@@ -169,3 +169,8 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .wm-root .wm-tour button:disabled{background:#e2ebf5;color:#64758a;cursor:default}
 .wm-root .wm-tour output{font-size:15px;align-self:end;padding:10px 0;min-width:86px;text-align:right}
 @media(max-width:600px){.wm-root .wm-tour output{width:100%;padding:0;text-align:center}.v2 #worldMapPanel .wm-title{flex-wrap:wrap}.v2 #worldMapPanel .wm-title h2{overflow-wrap:anywhere}}
+
+.v2 .os-share{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:8px 0}
+.v2 #details .os-share button{float:none;margin:0;padding:9px 12px;color:#004cad;border:1px solid #b5c5d8;background:white;font:700 15px/1.3 Arial,sans-serif;min-height:44px}
+.v2 .os-share span{font-size:14px;color:#38536c}
+.v2 .os-share input{flex-basis:100%;width:100%;min-width:0;font:14px Arial,sans-serif;padding:9px}

@@ -151,6 +151,24 @@ with sync_playwright() as pw:
     expect(page.locator('#entries article:not([hidden])')).to_have_count(0)
     page.locator('#resetFilters').click()
     expect(page.locator('#entries article:not([hidden])')).to_have_count(173)
+    # Direct profile links retain the verified identity (including its legacy source ID).
+    page.goto(url+'?person=id%3A56898',wait_until='domcontentloaded')
+    expect(page.locator('#athleteEnrichment h2')).to_have_text('Charlotte Kalla',timeout=150000)
+    page.context.grant_permissions(['clipboard-read','clipboard-write'])
+    button('Kopiera länk').click()
+    expect(page.locator('.os-share [role="status"]')).to_have_text('Länken kopierad')
+    shared = page.evaluate('navigator.clipboard.readText()')
+    assert shared == url+'?person=id%3A136632', shared
+    page.goto(shared,wait_until='domcontentloaded')
+    expect(page.locator('#athleteEnrichment h2')).to_have_text('Charlotte Kalla',timeout=150000)
+    page.locator('#closeDetails').click()
+    # Games from the same year must not collapse into one link.
+    page.goto(url+'?edition=1952-Winter',wait_until='domcontentloaded')
+    expect(page.locator('#details .os-host h2')).to_contain_text('Oslo 1952',timeout=150000)
+    button('Kopiera länk').click()
+    expect(page.locator('.os-share [role="status"]')).to_have_text('Länken kopierad')
+    assert page.evaluate('navigator.clipboard.readText()') == url+'?edition=1952-Winter'
+    page.locator('#closeDetails').click()
     page.goto(url+'?classic=1',wait_until='domcontentloaded')
     expect(page.locator('main .archiveHero')).to_be_visible()
     assert not errors, errors
