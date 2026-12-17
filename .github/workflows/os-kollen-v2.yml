@@ -1,0 +1,94 @@
+name: OS-kollen V2 preview
+on:
+  push:
+    branches: [os-kollen-v2]
+  workflow_dispatch:
+concurrency:
+  group: os-kollen-v2-preview
+  cancel-in-progress: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/os-kollen-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: node --check public/premium.js
+      - name: Bundle and verify local national flags
+        run: |
+          mkdir -p public/flags/modern
+          npm pack flag-icons@7.5.0 --pack-destination /tmp --silent
+          tar -xzf /tmp/flag-icons-7.5.0.tgz -C /tmp package/flags/4x3 package/LICENSE
+          cp /tmp/package/flags/4x3/*.svg public/flags/modern/
+          cp /tmp/package/LICENSE public/flags/modern/LICENSE.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re
+          html = Path("public/index.html").read_text()
+          iso = json.loads(re.search(r"const iso=(\{.*?\});", html).group(1))
+          missing = [c for c in set(iso.values()) if not Path(f"public/flags/modern/{c.lower()}.svg").is_file()]
+          assert not missing, f"Missing flag SVGs: {missing}"
+          print(f"Verified {len(set(iso.values()))} modern flag mappings")
+          PY
+      - name: Validate JavaScript before deployment
+        run: |
+          python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
+          node --check /tmp/os-arkivet.js
+          node --check public/sw.js
+          node data-validation/test_odd_archive.cjs
+          node --check public/world-map.mjs
+          node data-validation/test_world_map.mjs
+          node --check data-validation/build_world_photos.mjs
+          node data-validation/build_world_photos.mjs --selftest
+      - name: Test athlete spelling variants and import safety
+        run: |
+          node name-quality/match.cjs
+          node name-quality/release-test.cjs
+          node results-pipeline/import.cjs --selftest
+      - name: Check all medals against the published baseline
+        run: |
+          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
+          curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
+          PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
+      - name: Validate result supplements
+        run: node data-validation/validate_result_supplements.cjs
+      - name: Build result coverage from the live publication baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/firebase-hosting.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].head_sha // ""')
+          code=$(curl --silent --show-error --retry 2 -L -H 'Cache-Control: no-cache' -w '%{http_code}' 'https://os-arkivet.web.app/results-coverage.json' -o /tmp/os-prior-coverage.json)
+          if [ "$code" = 200 ]; then
+            node data-validation/build_result_coverage.cjs /tmp/os-prior-coverage.json
+          elif [ "$code" = 404 ] && { [ -z "$previous" ] || ! git cat-file -e "$previous:data-validation/build_result_coverage.cjs"; }; then
+            node data-validation/build_result_coverage.cjs
+          else
+            echo "Could not read the previous publication coverage; refusing to reset history (HTTP $code)"
+            exit 1
+          fi
+      - name: Bundle licence-verified Olympic host photographs
+        run: node data-validation/build_world_photos.mjs
+      - name: Exercise navigation and results on phone, tablet and desktop
+        run: |
+          python3 -m venv /tmp/os-test
+          /tmp/os-test/bin/pip install playwright==1.52.0
+          /tmp/os-test/bin/playwright install --with-deps chromium
+          /tmp/os-test/bin/python data-validation/premium_browser.py
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        id: preview
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_OS_ARKIVET }}
+          channelId: os-kollen-v2
+          expires: 30d
+          projectId: os-arkivet
+      - name: Print preview address
+        env:
+          URL: ${{ steps.preview.outputs.details_url }}
+        run: echo "$URL" >> "$GITHUB_STEP_SUMMARY"
