@@ -80,3 +80,14 @@ let articleLoading=false,articleAttempted=false;
  info=readCache(key);if(info){info.placeRequested=false;render();return;}
  if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo'){info={...klaeboFallback,photo:knownPhoto('Q19376368')};render();writeCache(key,info);return;}
  request=(async()=>{try{const e=await resolve(name,records,signal);if(!e||!alive())return;info={qid:e.id,birth:dateValue(e,'P569'),death:dateValue(e,'P570'),placeId:vals(e,'P19').length===1?vals(e,'P19')[0].id:'',place:'',photo:knownPhoto(e.id),wiki:wikiPages(e),article:null};render();try{if(!info.photo)info.photo=await resolvePortrait(e,info,name,signal);}catch{}if(alive()){writeCache(key,{...info,placeRequested:false});render();}}catch{}finally{request=null;if(alive()&&details.open)renderFacts();}})();}
+
+// Home rail: reuse the same identity and license checks without opening a biography.
+export async function homePortrait(person){
+ const {name,records}=person,key=records[0]?.id+'|'+name,cached=readCache(key);
+ if(cached?.photo)return cached.photo;
+ const signal=new AbortController().signal;
+ if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');
+ const entity=await resolve(name,records,signal);if(!entity)return null;
+ const info={qid:entity.id,birth:dateValue(entity,'P569'),death:dateValue(entity,'P570'),placeId:vals(entity,'P19').length===1?vals(entity,'P19')[0].id:'',place:'',wiki:wikiPages(entity),article:null};
+ info.photo=knownPhoto(entity.id)||await resolvePortrait(entity,info,name,signal);if(info.photo)writeCache(key,{...info,placeRequested:false});return info.photo;
+}

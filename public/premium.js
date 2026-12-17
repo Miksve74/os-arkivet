@@ -55,6 +55,7 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 #notice:not(:empty){padding-block:12px;border-top:2px solid #004cad;background:#edf5ff}
 :focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 @media(max-width:720px){#matches{right:3vw}nav{gap:0}}
+.profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
@@ -62,7 +63,7 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
-<section><h2>Olympiska profiler</h2><div class="row profiles">${people.map((p,i)=>'<button aria-label="'+p+'" data-person="'+i+'"><span class="portrait">'+p[0]+p.split(' ').pop()[0]+'</span>'+p.split(' ').pop()+'</button>').join('')}</div>
+<section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div class="profile-tabs" role="group" aria-label="Profilurval"><button id="profile-top" aria-pressed="true">Flest medaljer</button><button id="profile-picks" aria-pressed="false">Utvalda</button></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div><div class="row profiles" id="picked-profiles" hidden aria-label="Utvalda profiler">${people.map((p,i)=>'<button aria-label="'+p+'" data-person="'+i+'"><span class="portrait">'+p[0]+p.split(' ').pop()[0]+'</span>'+p.split(' ').pop()+'</button>').join('')}</div>
 <h2>Hitta i arkivet</h2><div class="row tools">${paths.map((d,i)=>'<button data-go="'+Object.keys(links)[i]+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'+Object.values(links)[i]+'</button>').join('')}</div>
 <button data-go="world">Utforska världskartan →</button></section>
 <footer><h2>Ur det olympiska arkivet</h2><button data-go="1912">Stockholm 1912 →</button><a href="./udda-os-grenar.html">Glömda grenar →</a></footer>
@@ -223,7 +224,8 @@ ui.addEventListener('click',e=>{
  if(b.id==='logo'){closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
- else if(d.person)go('people',people[d.person])
+ else if(d.person!==undefined)go('people',people[d.person])
+ else if(d.profileId){closeList();drawer(false);if(worldMapActive)closeWorldMap();openPersonById(d.profileId)}
  else if(d.step)slide(stepHero(index,Number(d.step)))
  else if(d.slide)slide(Number(d.slide))
 })
@@ -330,6 +332,74 @@ archiveLoadPromise.then(()=>{
   get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt profil eller spel.'
  }
 }).catch(()=>{get('#notice').textContent='Det gick inte att läsa in sökregistret.'})
+const topRail=get('#top-profiles'),pickedRail=get('#picked-profiles')
+let profileTab='top', profileCards=[], profileObserver
+const portraitTasks=new Map(), portraitQueue=[]
+let portraitsRunning=0
+function pumpPortraits(){
+ while(portraitsRunning<3&&portraitQueue.length){
+  const {p,frame}=portraitQueue.shift();portraitsRunning++
+  ;(async()=>{try{
+   const {homePortrait}=await import('./athlete-profile.js')
+   const photo=await homePortrait(p)
+   if(!photo||!frame.isConnected)return
+   const img=new Image();img.alt='';img.decoding='async'
+   img.onload=()=>{
+    if(!frame.isConnected)return
+    frame.append(img)
+    const credit=document.createElement('a');credit.href=photo.source;credit.target='_blank';credit.rel='noopener'
+    credit.textContent=p.name+' · '+(photo.author||'Wikimedia Commons')+' · '+photo.short
+    get('#credits').append(credit,document.createElement('br'))
+   }
+   img.src=photo.src
+  }catch{}finally{portraitsRunning--;pumpPortraits()}})()
+ }
+}
+function queuePortrait(card){
+ const item=portraitTasks.get(card)
+ if(!item)return
+ portraitTasks.delete(card);portraitQueue.push(item);pumpPortraits()
+}
+function profileRail(){return profileTab==='top'?topRail:pickedRail}
+function updateProfileArrows(){
+ const rail=profileRail(),children=[...rail.children],max=Math.max(0,rail.scrollWidth-rail.clientWidth)
+ get('#profile-prev').disabled=rail.scrollLeft<2
+ get('#profile-next').disabled=rail.scrollLeft>=max-2
+ const shown=children.filter(el=>el.offsetLeft+el.offsetWidth>rail.scrollLeft+rail.offsetLeft+2&&el.offsetLeft<rail.scrollLeft+rail.offsetLeft+rail.clientWidth-2)
+ get('#profile-count').textContent=shown.length?(children.indexOf(shown[0])+1)+'–'+(children.indexOf(shown.at(-1))+1)+' / '+children.length:''
+}
+function selectProfileTab(tab){
+ profileTab=tab
+ topRail.hidden=tab!=='top';pickedRail.hidden=tab!=='picks'
+ get('#profile-top').setAttribute('aria-pressed',String(tab==='top'))
+ get('#profile-picks').setAttribute('aria-pressed',String(tab==='picks'))
+ get('#profile-status').hidden=tab==='picks'||profileCards.length>0
+ requestAnimationFrame(updateProfileArrows)
+}
+get('#profile-top').onclick=()=>selectProfileTab('top')
+get('#profile-picks').onclick=()=>selectProfileTab('picks')
+get('#profile-prev').onclick=()=>profileRail().scrollBy({left:-profileRail().clientWidth,behavior:'smooth'})
+get('#profile-next').onclick=()=>profileRail().scrollBy({left:profileRail().clientWidth,behavior:'smooth'})
+for(const rail of [topRail,pickedRail])rail.addEventListener('scroll',updateProfileArrows,{passive:true})
+window.addEventListener('resize',updateProfileArrows)
+archiveLoadPromise.then(()=>{
+ const ranked=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30)
+ if(!ranked.length){get('#profile-status').textContent='Inga medaljörer kunde läsas in.';return}
+ profileCards=ranked.map((p,i)=>{
+  const card=document.createElement('button');card.type='button';card.dataset.profileId=p.id;card.setAttribute('aria-label',p.name+', '+p.summary.total+' medaljer');card.dataset.medals=p.summary.total
+  const portrait=document.createElement('span');portrait.className='portrait';portrait.textContent=p.name.split(/\s+/).filter(Boolean).map(s=>s[0]).filter(Boolean).slice(0,2).join('')
+  const name=document.createElement('span');name.className='profile-name';name.textContent=p.name
+  const medals=document.createElement('span');medals.className='profile-medals';const total=document.createElement('b');total.textContent=p.summary.total+' medaljer';medals.append(total)
+  card.append(portrait,name,medals);portraitTasks.set(card,{p,frame:portrait});return card
+ })
+ topRail.replaceChildren(...profileCards)
+ if('IntersectionObserver' in window){
+  profileObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){profileObserver.unobserve(entry.target);queuePortrait(entry.target)}}},{root:topRail,rootMargin:'0px 120px',threshold:.05})
+  profileCards.forEach(card=>profileObserver.observe(card))
+ }else profileCards.forEach(queuePortrait)
+ selectProfileTab(profileTab)
+}).catch(()=>{get('#profile-status').textContent='Medaljligan kunde inte läsas in. Välj Utvalda.'})
+selectProfileTab('top')
 people.forEach(async(p,i)=>{
  try{
  const api='https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages&pilicense=free&pithumbsize=420&redirects=1&titles='
@@ -339,7 +409,7 @@ people.forEach(async(p,i)=>{
  const img=new Image()
  img.alt=''
  img.onload=()=>{
- ui.querySelectorAll('.portrait')[i].append(img)
+ pickedRail.querySelectorAll('.portrait')[i].append(img)
  const a=document.createElement('a')
  a.textContent=p+' · '+page.pageimage
  a.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(page.pageimage)

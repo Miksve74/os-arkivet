@@ -39,6 +39,24 @@ with sync_playwright() as pw:
     assert all(r[5]=='SWE' for r in kalla[0]['rows'])
     assert [(s['g'],s['s'],s['b'],s['events']) for s in kalla[0]['seasons']] == [(1,1,0,5),(1,2,0,4),(1,3,0,5),(0,0,0,3)]
     assert page.evaluate("""['Charlotte Kalla','Marina Charlotte Kalla'].every(q=>findSuggestions(q).length===1 && findSuggestions(q)[0].name==='Charlotte Kalla')""")
+    # Homepage ranks unique canonical identities by total, then gold and silver.
+    expect(page.locator('#top-profiles button')).to_have_count(30)
+    assert page.evaluate("""() => {
+      const rail=document.body.firstElementChild.shadowRoot.querySelector('#top-profiles');
+      const cards=[...rail.children];
+      const expected=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30);
+      return cards.every((c,i)=>c.dataset.profileId===expected[i].id&&Number(c.dataset.medals)===expected[i].summary.total)&&new Set(cards.map(c=>c.dataset.profileId)).size===30;
+    }""")
+    page.set_viewport_size(dict(width=390,height=844))
+    button('Nästa profiler').click()
+    page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft>20")
+    button('Föregående profiler').click()
+    page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft<2")
+    first = page.locator('#top-profiles button').first
+    name = first.locator('.profile-name').inner_text()
+    first.click()
+    expect(page.locator('#athleteEnrichment h2')).to_have_text(name)
+    page.locator('#closeDetails').click()
     for width,height in [(390,844),(820,1180),(1440,900)]:
         page.set_viewport_size(dict(width=width,height=height))
         home()
@@ -148,6 +166,7 @@ with sync_playwright() as pw:
     expect(page.locator('#matches')).to_contain_text('Johannes')
     field.press('Escape')
     expect(page.locator('#matches')).to_be_hidden()
+    button('Utvalda').click()
     button('Usain Bolt').click()
     expect(page.locator('#details')).to_contain_text('Bolt')
     rail = page.locator('#details .os-edition')
