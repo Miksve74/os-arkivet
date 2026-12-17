@@ -40,7 +40,7 @@ footer a,footer button{color:#752535;margin-right:20px;display:inline-block}foot
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök idrottare eller OS-år" aria-label="Sök idrottare eller OS-år"></nav>
-<div id="drawer" hidden><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
 <div id="notice" role="status"></div>
 <div id="home">
 <article><h1></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button>${slides.map((s,i)=>'<button aria-label="'+s[2]+'" class="dot" data-slide="'+i+'"></button>').join('')}<small>AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
@@ -67,6 +67,13 @@ slide(0)
 get('article').ontouchstart=e=>start=e.touches[0].clientX
 get('article').ontouchend=e=>{const delta=start-e.changedTouches[0].clientX;if(Math.abs(delta)>50)slide(index+Math.sign(delta))}
 function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
+function showArchive(){
+ get('#home').hidden=true
+ main.hidden=false
+}
+document.getElementById('detailBody').addEventListener('click',e=>{
+ if(e.target.closest('[data-game-target]'))showArchive()
+},true)
 async function go(key,term=''){
  const id=++request
  drawer(false)
@@ -87,27 +94,26 @@ async function go(key,term=''){
  const matches=findSuggestions(term)
  if(matches.length===1){openPersonById(matches[0].id);return}
  }
- get('#home').hidden=true
- main.hidden=false
+ showArchive()
  if(key==='world')openWorldMap()
  else {
  document.querySelector('#nav [data-mode="'+key+'"]').click()
  if(term){$('q').value=term;show()}
  }
  window.scrollTo(0,0)
- }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Prova att ladda om sidan.'}
+ }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Öppna Klassiska arkivet i menyn.'}
 }
-ui.onclick=e=>{
+ui.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  const d=b.dataset
- if(b.id==='logo'){request++;main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';window.scrollTo(0,0)}
+ if(b.id==='logo'){request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person)go('people',people[d.person])
  else if(d.step)slide(index+Number(d.step))
  else if(d.slide)slide(Number(d.slide))
-}
+})
 get('input').onkeydown=e=>{const t=e.target.value.trim();if(e.key==='Enter'&&t)go(/^\d{4}$/.test(t)?t:'people',t)}
 people.forEach(async(p,i)=>{
  try{

@@ -1,4 +1,4 @@
-const C='os-arkivet-premium-1';
+const C='os-arkivet-premium-2';
 const shell=['./','./index.html','./premium.js','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -6,7 +6,7 @@ self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==location.origin)return;
  if(u.pathname.endsWith('/results-coverage.json'))return;
- const fresh=req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||u.pathname==='/medal-corrections.json';
+ const fresh=u.pathname==='/premium.js'||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||u.pathname==='/medal-corrections.json';
  e.respondWith((async()=>{
   try{
    const r=await fetch(req,fresh?{cache:'no-store'}:undefined);
