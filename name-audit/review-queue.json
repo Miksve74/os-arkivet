@@ -7384,6 +7384,159 @@
       "registry_present": false,
       "status": "open"
     },
+    "SWE:129797": {
+      "candidates": [
+        {
+          "birthYear": 1966,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "129797",
+          "medalist": false,
+          "name": "Monica Viola Westén-Rydén",
+          "noc": "SWE",
+          "olympediaId": "76023",
+          "original": "Monica Viola Westn (-Rydn)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4990346",
+          "sport": "Athletics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-17T16:45:00.621863+00:00",
+      "id": "129797",
+      "last_seen": "2026-12-17T16:45:00.621863+00:00",
+      "noc": "SWE",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "SWE:33548": {
+      "candidates": [
+        {
+          "birthYear": 1972,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "33548",
+          "medalist": false,
+          "name": "Malin Ewerlöf Krepp",
+          "noc": "SWE",
+          "olympediaId": "75988",
+          "original": "Malin Ewerlf (-Krepp)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q4947349",
+          "sport": "Athletics",
+          "year": "1996"
+        }
+      ],
+      "first_seen": "2026-12-17T16:45:00.621863+00:00",
+      "id": "33548",
+      "last_seen": "2026-12-17T16:45:00.621863+00:00",
+      "noc": "SWE",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "SWE:46080": {
+      "candidates": [
+        {
+          "birthYear": 1954,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "46080",
+          "medalist": true,
+          "name": "Johan Georg Harmenberg Åkerman",
+          "noc": "SWE",
+          "olympediaId": "23416",
+          "original": "Johan Georg Harmenberg (kerman-)",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q1691979",
+          "sport": "Fencing",
+          "year": "1980"
+        }
+      ],
+      "first_seen": "2026-12-17T16:45:00.621863+00:00",
+      "id": "46080",
+      "last_seen": "2026-12-17T16:45:00.621863+00:00",
+      "noc": "SWE",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "SWE:55150": {
+      "candidates": [
+        {
+          "birthYear": 1910,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "55150",
+          "medalist": false,
+          "name": "Axel Allan Johansson Jungeröd",
+          "noc": "SWE",
+          "olympediaId": "87571",
+          "original": "Axel Allan Johansson (-Jungerd)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q4830300",
+          "sport": "Speed Skating",
+          "year": "1936"
+        }
+      ],
+      "first_seen": "2026-12-17T16:45:00.621863+00:00",
+      "id": "55150",
+      "last_seen": "2026-12-17T16:45:00.621863+00:00",
+      "noc": "SWE",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "SWE:55837": {
+      "candidates": [
+        {
+          "birthYear": 1963,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "55837",
+          "medalist": false,
+          "name": "Pär-Gunnar Jönsson",
+          "noc": "SWE",
+          "olympediaId": "2619",
+          "original": "Pr-Gunnar Jnsson",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2120459",
+          "sport": "Badminton",
+          "year": "1992"
+        },
+        {
+          "birthYear": 1963,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "55837",
+          "medalist": false,
+          "name": "Pär Gunnar Jönsson",
+          "noc": "SWE",
+          "olympediaId": "2619",
+          "original": "Pr-Gunnar Jnsson",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2120459",
+          "sport": "Badminton",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-17T16:45:00.621863+00:00",
+      "id": "55837",
+      "last_seen": "2026-12-17T16:45:00.621863+00:00",
+      "noc": "SWE",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "TCH:100284": {
       "candidates": [
         {
@@ -8414,5 +8567,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-17T10:19:11.029284+00:00"
+  "updated": "2026-12-17T16:45:00.621863+00:00"
 }
