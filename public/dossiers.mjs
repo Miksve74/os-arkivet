@@ -15,20 +15,6 @@ function element(tag,cls,text){
   if(text!==undefined)node.textContent=text
   return node
 }
-function jumpBar(anchor,targets){
-  const bar=element('div','os-jumps')
-  for(const [name,target] of targets){
-    if(!target)continue
-    const button=element('button','',name+' ↓')
-    button.onclick=()=>{
-      target.tabIndex=-1
-      target.focus({preventScroll:true})
-      target.scrollIntoView({block:'start'})
-    }
-    bar.append(button)
-  }
-  anchor.after(bar)
-}
 function wrapTable(table){
   const region=element('div','os-scroll')
   region.tabIndex=0
@@ -181,19 +167,79 @@ function edition(body,{game,city,coordinates}){
   text.append(heading)
   while(hero.nextElementSibling?.tagName==='P'&&!hero.nextElementSibling.classList.contains('note'))text.append(hero.nextElementSibling)
   hero.append(text)
-  const facts=body.querySelector('.gameFacts')
+  const cover=heroGames.find(g=>g.id===game.year+'-'+game.season)
+  const venue=body.querySelector(':scope > h3:last-of-type')
+  if(cover&&!game.future){
+    const img=element('img','edition-cover')
+    img.alt=''
+    img.fetchPriority='high'
+    img.onerror=()=>{img.remove();credit.remove()}
+    const credit=element('span','edition-credit','AI-illustration')
+    hero.prepend(img)
+    hero.append(credit)
+    img.src=cover.image
+    heading.textContent=cover.city+' '+game.year
+  }
   const actions=body.querySelector('.gameActions')
   const history=body.querySelector('.gameHistoryIntro')
-  const venue=body.querySelector(':scope > h3:last-of-type')
+  const medals=body.querySelector('.editionMedalScroll')?.closest('section')
+  const sweden=body.querySelector('.gameSweden')
+  const people=body.querySelector('.gameProfileList')?.closest('section')
+  const sports=body.querySelector('.gameSportList')
   if(actions){
-    const explanation=actions.nextElementSibling
+    const note=actions.nextElementSibling
+    if(note?.classList.contains('note'))note.remove()
     for(const button of actions.querySelectorAll('button'))button.textContent=button.textContent.replace(/^[^\p{L}]+/u,'')
-    ;(facts||hero).after(actions)
-    if(explanation?.classList.contains('note'))actions.after(explanation)
   }
-  jumpBar(hero,[['Resultat',actions],['Historik',history],['Värdplats',venue]])
-  import('./world-map.mjs').then(m=>m.hostFigure(city(game),coordinates)).then(figure=>{
-    if(figure&&hero.isConnected)hero.append(figure)
+  if(history&&venue)venue.before(history)
+  if(medals){
+    medals.querySelector('h3').textContent='Medaljligan'
+    const headers=medals.querySelectorAll('th')
+    ;['Guld','Silver','Brons'].forEach((label,i)=>{
+      const th=headers[i+2]
+      th.textContent=''
+      th.append(element('span','edition-metal m'+i,label))
+      th.setAttribute('aria-label',label)
+    })
+    medals.querySelector('.editionMedalScroll').setAttribute('tabindex','0')
+    if(sweden){
+      sweden.querySelector('h3').textContent='Sverige vid spelen'
+      const pair=element('div','edition-pair')
+      medals.before(pair)
+      pair.append(medals,sweden)
+    }
+  }
+  if(people){
+    people.querySelector('h3').textContent='Främsta medaljörerna'
+    for(const row of people.querySelectorAll('.gameProfileMedals')){
+      const values=row.textContent.match(/\d+/g)
+      if(values?.length!==3)continue
+      row.replaceChildren(...values.map((n,i)=>{
+        const value=element('span','edition-metal m'+i,n)
+        value.setAttribute('aria-label',n+' '+['guld','silver','brons'][i])
+        return value
+      }))
+    }
+  }
+  const nav=element('nav','edition-nav')
+  nav.setAttribute('aria-label','Innehåll för '+heading.textContent)
+  if(actions){nav.append(...actions.children);actions.remove()}
+  for(const [label,target] of [['Sporter',sports],['Historik',history],['Värdplats',venue]]){
+    if(!target)continue
+    const btn=element('button','',label)
+    btn.type='button'
+    btn.onclick=()=>{
+      if(target===sports)target.open=true
+      const focus=target===sports?target.querySelector('summary'):target
+      focus.tabIndex=target===sports?0:-1
+      focus.focus({preventScroll:true})
+      target.scrollIntoView({block:'start'})
+    }
+    nav.append(btn)
+  }
+  if(nav.childElementCount)hero.after(nav)
+  if(venue)import('./world-map.mjs').then(m=>m.hostFigure(city(game),coordinates)).then(figure=>{
+    if(figure&&hero.isConnected){figure.classList.add('edition-city');venue.after(figure)}
   }).catch(()=>{})
 }
 export function attachDossiers(body){

@@ -588,6 +588,7 @@ function addShare(anchor,target){
  }
  group.append(button,status)
  if(anchor.classList.contains('os-profile-actions'))anchor.append(group)
+ else if(anchor.classList.contains('os-host'))anchor.before(group)
  else anchor.after(group)
 }
 $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
