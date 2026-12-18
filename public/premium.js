@@ -35,7 +35,7 @@ h1{font-size:clamp(42px,10.5vw,145px);margin:0 0 3vw;line-height:.88;max-width:9
 small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#0006;padding:3px;white-space:nowrap}
 h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
 .row{gap:1.6vw}.row button{flex:1;min-width:0;font-size:clamp(14px,2.4vw,29px)}
-.portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
+.portrait-caption{position:absolute;bottom:0;left:0;right:0;background:#081d37d9;color:white;font:600 10px/1.6 system-ui;text-align:center;padding:1px 3px;z-index:2}.portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
 img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
 svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 .tools{border-block:1px solid #ddd;padding:24px 0}.tools button+button{border-left:1px solid #ddd}
@@ -346,12 +346,13 @@ function pumpPortraits(){
    const {homePortrait}=await import('./athlete-profile.js')
    const photo=await homePortrait(p)
    if(!photo||!frame.isConnected)return
-   const img=new Image();img.alt='';img.decoding='async'
+   const img=new Image();img.alt=photo.caption||'';img.decoding='async'
    img.onload=()=>{
     if(!frame.isConnected)return
     frame.append(img)
+    if(photo.illustration){const label=document.createElement('span');label.className='portrait-caption';label.textContent='Sportbild';label.title=photo.caption;frame.append(label)}
     const credit=document.createElement('a');credit.href=photo.source;credit.target='_blank';credit.rel='noopener'
-    credit.textContent=p.name+' · '+(photo.author||'Wikimedia Commons')+' · '+photo.short
+    credit.textContent=p.name+' · '+(photo.caption?photo.caption+' · ':'')+(photo.author||'Wikimedia Commons')+' · '+photo.short
     get('#credits').append(credit,document.createElement('br'))
    }
    img.src=photo.src
@@ -416,25 +417,14 @@ archiveLoadPromise.then(()=>{
  selectProfileTab(profileTab)
 }).catch(()=>{get('#profile-status').textContent='Medaljligan kunde inte läsas in. Välj Utvalda.'})
 selectProfileTab('top')
-people.forEach(async(p,i)=>{
- try{
- const api='https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages&pilicense=free&pithumbsize=420&redirects=1&titles='
- const data=await (await fetch(api+encodeURIComponent(p))).json()
- const page=Object.values(data.query.pages)[0]
- if(!page.thumbnail)return
- const img=new Image()
- img.alt=''
- img.onload=()=>{
- pickedRail.querySelectorAll('.portrait')[i].append(img)
- const a=document.createElement('a')
- a.textContent=p+' · '+page.pageimage
- a.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(page.pageimage)
- a.target='_blank';a.rel='noopener'
- get('#credits').append(a,document.createElement('br'))
+archiveLoadPromise.then(()=>{
+ const ids=['id:136632','id:13029','id:140286','id:136452','id:11495']
+ for(const [i,id] of ids.entries()){
+  const p=personIndex.get(id),card=pickedRail.children[i],frame=card?.querySelector('.portrait')
+  if(p&&frame){portraitTasks.set(card,{p,frame});queuePortrait(card)}
  }
- img.src=page.thumbnail.source
- }catch{}
-})
+}).catch(()=>{})
+
 
 attachCountries(document.body)
 document.body.addEventListener('os-medals',({detail:rows})=>{

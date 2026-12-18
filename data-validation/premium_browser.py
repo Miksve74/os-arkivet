@@ -47,6 +47,20 @@ with sync_playwright() as pw:
       const expected=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30);
       return cards.every((c,i)=>c.dataset.profileId===expected[i].id&&Number(c.dataset.medals)===expected[i].summary.total)&&new Set(cards.map(c=>c.dataset.profileId)).size===30;
     }""")
+    # Each current top athlete must have an identity-matched local biography and loadable local picture.
+    missing = page.evaluate("""async () => {
+      const {verifiedTopProfile}=await import('./top-profiles.mjs');
+      const ranked=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30);
+      const results=await Promise.all(ranked.map(async p=>{
+        const profile=verifiedTopProfile(p.records);
+        if(!profile?.curated?.text||!profile.photo?.src)return p.name;
+        const img=new Image();img.src=profile.photo.src;
+        try{await img.decode()}catch{return p.name}
+        return null;
+      }));
+      return results.filter(Boolean)
+    }""")
+    assert missing == [], missing
     page.set_viewport_size(dict(width=390,height=844))
     button('Nästa profiler').click()
     page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft>20")
@@ -58,6 +72,11 @@ with sync_playwright() as pw:
     first.click()
     expect(page.locator('#athleteEnrichment h2')).to_have_text(name)
     expect(page.locator('#athleteEnrichment .profileMetrics')).to_be_visible()
+    expect(page.locator('#athleteEnrichment [data-bio-image]')).to_be_visible()
+    page.locator('#athleteEnrichment [data-bio-details] summary').click()
+    expect(page.locator('#athleteEnrichment .bioArticle')).to_contain_text('Baltimore')
+    expect(page.locator('#athleteEnrichment .bioArticle a').first).to_be_visible()
+    page.locator('#athleteEnrichment [data-bio-details] summary').click()
     expect(page.locator('.os-medal-history')).not_to_have_attribute('open','')
     assert page.locator('.os-edition-picture img').count() >= 1
     button('Endast medaljer').click()

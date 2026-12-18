@@ -1,0 +1,1229 @@
+// Identity-checked profiles. Source IDs, sport and country are verified against the archive.
+export const topProfiles={
+  "94406": {
+    "name": "Michael Fred Phelps, II",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q39562",
+    "birth": {
+      "iso": "1985-06-30",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q39562.webp",
+      "file": "Michael Phelps Rio Olympics 2016.jpg",
+      "author": "Agência Brasil Fotografias",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
+      "credit": "https://www.flickr.com/photos/fotosagenciabrasil/28132561393/",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Michael Phelps växte upp i Baltimore och blev en av simsportens främsta fjärils- och medleysimmare. I Peking 2008 tog han åtta guld under ett och samma OS, en prestation som överträffade Mark Spitz sju guld i München 1972. Hans sista olympiska tävlingar ägde rum i Rio 2016.",
+      "title": "Michael Phelps",
+      "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+      "wikidata": "https://www.wikidata.org/wiki/Q39562"
+    }
+  },
+  "67046": {
+    "name": "Larysa Semenivna Latynina (Diriy-)",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q22102",
+    "birth": {
+      "iso": "1934-12-27",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q22102.webp",
+      "file": "Larisa Latynina, 2010.jpg",
+      "author": "Пресс-служба Президента России",
+      "short": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Larisa_Latynina,_2010.jpg",
+      "credit": "http://kremlin.ru/news/7654",
+      "attribution": "Kremlin.ru",
+      "notice": "",
+      "terms": "Creative Commons Attribution 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Larisa Latynina representerade Sovjetunionen i artistisk gymnastik under tre olympiska spel, från Melbourne 1956 till Tokyo 1964. Hon vann individuell mångkamp i både Melbourne och Rom och blev sedan tränare. Hennes mångsidighet gjorde henne framgångsrik både individuellt och i lag.",
+      "title": "Larisa Latynina",
+      "url": "https://en.wikipedia.org/wiki/Larisa_Latynina",
+      "wikidata": "https://www.wikidata.org/wiki/Q22102"
+    }
+  },
+  "4198": {
+    "name": "Nikolay Yefimovich Andrianov",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q219309",
+    "birth": {
+      "iso": "1952-10-14",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2011-03-21",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q219309.webp",
+      "file": "Nikolai Andrianov c1974.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikolai_Andrianov_c1974.jpg",
+      "credit": "[1]",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Nikolaj Andrianov tillhörde den sovjetiska gymnastikens främsta namn under 1970-talet. I Montréal 1976 vann han individuell mångkamp och utmärkte sig även i flera redskap. Hans olympiska karriär omfattade München, Montréal och Moskva.",
+      "title": "Nikolai Andrianov",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Andrianov",
+      "wikidata": "https://www.wikidata.org/wiki/Q219309"
+    }
+  },
+  "136452": {
+    "name": "Johannes Høsflot Klæbo",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "NOR"
+    ],
+    "qid": "Q19376368",
+    "birth": {
+      "iso": "1996-10-22",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q19376368.webp",
+      "file": "20190301 FIS NWSC Seefeld Medal Ceremony 850 6079 (cropped).jpg",
+      "author": "Granada",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20190301_FIS_NWSC_Seefeld_Medal_Ceremony_850_6079_(cropped).jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Johannes Høsflot Klæbo representerar Byåsen IL och har nått stora framgångar både i sprint och på längre distanser. Han slog igenom internationellt i världscupen som ung åkare, och vann tre guld redan vid sin OS-debut i Pyeongchang 2018. I Trondheim 2025 vann han samtliga sex herrgrenar vid skid-VM.",
+      "title": "Johannes Høsflot Klæbo",
+      "url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+      "wikidata": "https://www.wikidata.org/wiki/Q19376368"
+    }
+  },
+  "11951": {
+    "name": "Ole Einar Bjørndalen",
+    "sport": "Biathlon",
+    "nocs": [
+      "NOR"
+    ],
+    "qid": "Q189408",
+    "birth": {
+      "iso": "1974-01-27",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q189408.webp",
+      "file": "Bjoerndalen cutout.JPG",
+      "author": "Vow , edited by me  Okino",
+      "short": "CC BY-SA 3.0",
+      "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bjoerndalen_cutout.JPG",
+      "credit": "Cut out from Wikimedia Commons  File:Бьёрндален.jpg",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 3.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Ole Einar Bjørndalen från Norge blev en förgrundsfigur inom det moderna skidskyttet. Han förenade hög fart i skidspåret med ett effektivt skytte och vann samtliga fyra skidskyttegrenar vid vinter-OS i Salt Lake City 2002. Efter tävlingskarriären har han även arbetat som tränare.",
+      "title": "Ole Einar Bjørndalen",
+      "url": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
+      "wikidata": "https://www.wikidata.org/wiki/Q189408"
+    }
+  },
+  "109161": {
+    "name": "Borys Anfiyanovych Shakhlin",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q312645",
+    "birth": {
+      "iso": "1932-01-27",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2008-05-30",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q312645.webp",
+      "file": "De Russische Boris Chaklin in aktie aan de ringen, Bestanddeelnr 919-5889.jpg",
+      "author": "Anefo",
+      "short": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:De_Russische_Boris_Chaklin_in_aktie_aan_de_ringen,_Bestanddeelnr_919-5889.jpg",
+      "credit": "https://proxy.handle.net/10648/aafd9c44-d0b4-102d-bcf8-003048976d84",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Zero, Public Domain Dedication",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Boris Shakhlin representerade Sovjetunionen i artistisk gymnastik. Han blev världsmästare i individuell mångkamp 1958 och tog samma titel vid OS i Rom 1960. Hans styrka i flera redskap gjorde honom till en av sin generations främsta gymnaster.",
+      "title": "Boris Shakhlin",
+      "url": "https://en.wikipedia.org/wiki/Boris_Shakhlin",
+      "wikidata": "https://www.wikidata.org/wiki/Q312645"
+    }
+  },
+  "74420": {
+    "name": "Edoardo Mangiarotti",
+    "sport": "Fencing",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q352640",
+    "birth": {
+      "iso": "1919-04-07",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2012-05-25",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q352640.webp",
+      "file": "Edoardo Mangiarotti2.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Edoardo_Mangiarotti2.jpg",
+      "credit": "http://www.leolimpiadiditalia.it/scherma_.html",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Edoardo Mangiarotti var en italiensk fäktare med framgångar i både värja och florett. Hans olympiska karriär sträckte sig från Berlin 1936 till Rom 1960, och omfattade såväl individuella tävlingar som lagtävlingar. Han tillhörde en välkänd italiensk fäktarfamilj.",
+      "title": "Edoardo Mangiarotti",
+      "url": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti",
+      "wikidata": "https://www.wikidata.org/wiki/Q352640"
+    }
+  },
+  "89187": {
+    "name": "Takashi Ono",
+    "sport": "Gymnastics",
+    "nocs": [
+      "JPN"
+    ],
+    "qid": "Q372171",
+    "birth": {
+      "iso": "1931-07-26",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q372171.webp",
+      "file": "Takashi Ono 1964h.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Takashi_Ono_1964h.jpg",
+      "credit": "http://www.ssf.or.jp/history/story_01/photo3.html",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Takashi Ono tävlade för Japan i artistisk gymnastik vid fyra raka OS mellan 1952 och 1964. Han hade särskilda framgångar i räck och hopp och spelade också en central roll i det japanska landslagets utveckling. Vid spelen i Tokyo 1964 tävlade han på hemmaplan.",
+      "title": "Takashi Ono (gymnast)",
+      "url": "https://en.wikipedia.org/wiki/Takashi_Ono_(gymnast)",
+      "wikidata": "https://www.wikidata.org/wiki/Q372171"
+    }
+  },
+  "87390": {
+    "name": "Paavo Johannes Nurmi",
+    "sport": "Athletics",
+    "nocs": [
+      "FIN"
+    ],
+    "qid": "Q101942",
+    "birth": {
+      "iso": "1897-06-13",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1973-10-02",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q101942.webp",
+      "file": "Paavo Nurmi (Antwerp 1920).jpg",
+      "author": "Unknown author Unknown author  (Suomen Urheilumuseo)",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Paavo_Nurmi_(Antwerp_1920).jpg",
+      "credit": "[1]   [2]",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Paavo Nurmi blev känd som en av de flygande finländarna och satte sin prägel på 1920-talets medel- och långdistanslöpning. Han använde ett systematiskt tempoarbete och slog en rad världsrekord på olika distanser. Vid OS i Paris 1924 vann han bland annat både 1 500 och 5 000 meter.",
+      "title": "Paavo Nurmi",
+      "url": "https://en.wikipedia.org/wiki/Paavo_Nurmi",
+      "wikidata": "https://www.wikidata.org/wiki/Q101942"
+    }
+  },
+  "35550": {
+    "name": "Birgit Fischer-Schmidt",
+    "sport": "Canoeing",
+    "nocs": [
+      "GDR",
+      "GER"
+    ],
+    "qid": "Q2151006",
+    "birth": {
+      "iso": "1962-02-25",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q2151006.webp",
+      "file": "Birgit Fischer (2010).jpg",
+      "author": "Birgit_Fischer_und_Freya_Hoffmeister.jpg :  Landesvertretung Schleswig-Holstein  \n derivative work:  César",
+      "short": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birgit_Fischer_(2010).jpg",
+      "credit": "This file was derived from:   Birgit Fischer und Freya Hoffmeister.jpg :",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Birgit Fischer tävlade i kanot under en ovanligt lång olympisk karriär. Hon representerade först Östtyskland och därefter det återförenade Tyskland. Från debuten i Moskva 1980 till Aten 2004 nådde hon framgångar i både individuella lopp och besättningsklasser.",
+      "title": "Birgit Fischer",
+      "url": "https://en.wikipedia.org/wiki/Birgit_Fischer",
+      "wikidata": "https://www.wikidata.org/wiki/Q2151006"
+    }
+  },
+  "local-fis-12150": {
+    "name": "Bjørn Dæhlie",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "NOR"
+    ],
+    "qid": "Q217505",
+    "birth": {
+      "iso": "1967-06-19",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q217505.webp",
+      "file": "Bjørn Dæhlie 2011-01-26 001 (cropped).jpg",
+      "author": "http://www.peakinnovation.se",
+      "short": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bj%C3%B8rn_D%C3%A6hlie_2011-01-26_001_(cropped).jpg",
+      "credit": "mynewsdesk",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution 3.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Bjørn Dæhlie satte sin prägel på norsk längdskidåkning under 1990-talet. Han vann den totala världscupen sex gånger och tävlade vid vinterspelen i Albertville, Lillehammer och Nagano. Han var en mångsidig distansåkare med framgångar både individuellt och i stafett.",
+      "title": "Bjørn Dæhlie",
+      "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie",
+      "wikidata": "https://www.wikidata.org/wiki/Q217505"
+    }
+  },
+  "119922": {
+    "name": "Jennifer Elisabeth \"Jenny\" Thompson (-Cumpelik)",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q231011",
+    "birth": {
+      "iso": "1973-02-26",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q231011.webp",
+      "file": "Swimming Pool lanes and starting blocks.jpg",
+      "author": "KeepActive Australia  from Melbourne, VIC, Australia",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Swimming_Pool_lanes_and_starting_blocks.jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "illustration": true,
+      "caption": "Sportbild – inte ett porträtt av Jenny Thompson",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Jenny Thompson slog igenom som amerikansk simmare och specialiserade sig på frisim och fjärilssim. Hon tävlade vid fyra raka sommar-OS från Barcelona 1992 till Aten 2004 och blev särskilt framgångsrik i stafetter. Hon hade också stora framgångar vid världsmästerskap i både lång- och kortbana.",
+      "title": "Jenny Thompson",
+      "url": "https://en.wikipedia.org/wiki/Jenny_Thompson",
+      "wikidata": "https://www.wikidata.org/wiki/Q231011"
+    }
+  },
+  "57998": {
+    "name": "Sawao Kato",
+    "sport": "Gymnastics",
+    "nocs": [
+      "JPN"
+    ],
+    "qid": "Q312684",
+    "birth": {
+      "iso": "1946-10-11",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q312684.webp",
+      "file": "Sawao Kato 1970.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Sawao_Kato_1970.jpg",
+      "credit": "[1]",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Sawao Katō tillhörde det japanska gymnastiklandslagets storhetstid. Han vann individuell mångkamp vid OS i Mexico City 1968 och München 1972 och nådde åter prispallen i Montréal 1976. Hans framgångar omfattade både individuella redskap och lagtävling.",
+      "title": "Sawao Katō",
+      "url": "https://en.wikipedia.org/wiki/Sawao_Kat%C5%8D",
+      "wikidata": "https://www.wikidata.org/wiki/Q312684"
+    }
+  },
+  "70965": {
+    "name": "Ryan Steven Lochte",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q201517",
+    "birth": {
+      "iso": "1984-08-03",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q201517.webp",
+      "file": "Ryan Lochte before race (42052324064) (cropped) (cropped).jpg",
+      "author": "JD Lasica  from Pleasanton, CA, US",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryan_Lochte_before_race_(42052324064)_(cropped)_(cropped).jpg",
+      "credit": "Ryan Lochte before race",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Ryan Lochte var en amerikansk simmare med framgångar i ryggsim och individuell medley. Han tävlade internationellt under samma period som Michael Phelps och mötte honom i flera stora mästerskapsfinaler. Lochte gjorde olympisk debut i Aten 2004.",
+      "title": "Ryan Lochte",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Lochte",
+      "wikidata": "https://www.wikidata.org/wiki/Q201517"
+    }
+  },
+  "121258": {
+    "name": "Dara Grace Torres (-Hoffman, -Minas)",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q229926",
+    "birth": {
+      "iso": "1967-04-15",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q229926.webp",
+      "file": "Dara Torres 2crop.jpg",
+      "author": "Original image:  Bryan Allison",
+      "short": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dara_Torres_2crop.jpg",
+      "credit": "This file was derived from:   Dara Torres 2.jpg",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Dara Torres representerade USA i fem olympiska spel, med debut i Los Angeles 1984 och sista framträdandet i Peking 2008. Hennes karriär utmärktes av flera återkomster till elitnivån. I Peking tävlade hon vid 41 års ålder, bland annat på 50 meter frisim.",
+      "title": "Dara Torres",
+      "url": "https://en.wikipedia.org/wiki/Dara_Torres",
+      "wikidata": "https://www.wikidata.org/wiki/Q229926"
+    }
+  },
+  "85286": {
+    "name": "Aleksey Yuryevich Nemov",
+    "sport": "Gymnastics",
+    "nocs": [
+      "RUS"
+    ],
+    "qid": "Q375537",
+    "birth": null,
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q375537.webp",
+      "file": "Alexei Nemov (2022-02-03).jpg",
+      "author": "Рустем Кадыров",
+      "short": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexei_Nemov_(2022-02-03).jpg",
+      "credit": "president.tatarstan.ru",
+      "attribution": "Tatarstan.ru",
+      "notice": "",
+      "terms": "Creative Commons Attribution 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Aleksej Nemov var en rysk gymnast som nådde stora framgångar under 1990-talet och början av 2000-talet. I Sydney 2000 vann han den individuella mångkampen, efter att också ha blivit en av de främsta gymnasterna i Atlanta 1996. Han vann dessutom flera världs- och europamästerskapstitlar.",
+      "title": "Alexei Nemov",
+      "url": "https://en.wikipedia.org/wiki/Alexei_Nemov",
+      "wikidata": "https://www.wikidata.org/wiki/Q375537"
+    }
+  },
+  "36154": {
+    "name": "Arianna Fontana",
+    "sport": "Short Track Speed Skating",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q259815",
+    "birth": {
+      "iso": "1990-04-14",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q259815.webp",
+      "file": "Arianna Fontana Sochi ST1500m 09 (cropped).jpg",
+      "author": "Korea.net  / Korean Culture and Information Service (Korean Olympic Committee)",
+      "short": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arianna_Fontana_Sochi_ST1500m_09_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/42438955@N05/12601819425/",
+      "attribution": "Korea.net  / Korean Culture and Information Service (Photographer name)",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Arianna Fontana har specialiserat sig på kortbaneskridsko, framför allt sprintdistansen 500 meter. Hon slog igenom på hemmaplan vid vinter-OS i Turin 2006. I Pyeongchang 2018 och Peking 2022 vann hon den individuella 500-metersgrenen.",
+      "title": "Arianna Fontana",
+      "url": "https://en.wikipedia.org/wiki/Arianna_Fontana",
+      "wikidata": "https://www.wikidata.org/wiki/Q259815"
+    }
+  },
+  "23426": {
+    "name": "Natalie Anne Coughlin (-Hall)",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q229937",
+    "birth": {
+      "iso": "1982-08-23",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q229937.webp",
+      "file": "Natalie Coughlin, 2018 (cropped).jpg",
+      "author": "Fuzheado",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Natalie_Coughlin,_2018_(cropped).jpg",
+      "credit": "This image has been  extracted  from another file",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Natalie Coughlin blev framgångsrik inom amerikansk simning i ryggsim, frisim och medley. Under sina år vid University of California, Berkeley blev hon den första kvinnan som simmade 100 meter ryggsim i långbana på mindre än en minut. Hon tävlade vid OS i Aten, Peking och London.",
+      "title": "Natalie Coughlin",
+      "url": "https://en.wikipedia.org/wiki/Natalie_Coughlin",
+      "wikidata": "https://www.wikidata.org/wiki/Q229937"
+    }
+  },
+  "113912": {
+    "name": "Mark Andrew Spitz",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q180748",
+    "birth": {
+      "iso": "1950-02-10",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q180748.webp",
+      "file": "Mark Spitz.jpg",
+      "author": "Doha Stadium Plus Qatar \n \n   Photograph:   Vinod Divakaran ( www.dohastadiumplusqatar.com )",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg",
+      "credit": "Flickr :  Mark Spitz",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution 2.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Mark Spitz var en amerikansk simmare med framgångar inom frisim och fjärilssim. Hans historiska uppvisning i München 1972 gav sju guld, samtliga med världsrekord. Rekordet för guld under ett enskilt OS stod sig i 36 år, tills Michael Phelps vann åtta i Peking 2008.",
+      "title": "Mark Spitz",
+      "url": "https://en.wikipedia.org/wiki/Mark_Spitz",
+      "wikidata": "https://www.wikidata.org/wiki/Q180748"
+    }
+  },
+  "11642": {
+    "name": "Matthew Nicholas \"Matt\" Biondi",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q177969",
+    "birth": {
+      "iso": "1965-10-08",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q177969.webp",
+      "file": "1984 US Olympic swim team.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:1984_US_Olympic_swim_team.jpg",
+      "credit": "[1]",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Matt Biondi var både vattenpolospelare och tävlingssimmare. Han blev särskilt framgångsrik i frisim och fjärilssim under 1980-talet och tävlade vid spelen i Los Angeles, Seoul och Barcelona. I Seoul 1988 vann han fem guld.",
+      "title": "Matt Biondi",
+      "url": "https://en.wikipedia.org/wiki/Matt_Biondi",
+      "wikidata": "https://www.wikidata.org/wiki/Q177969"
+    }
+  },
+  "18826": {
+    "name": "Vra slavsk (-Odloilov)",
+    "sport": "Gymnastics",
+    "nocs": [
+      "TCH"
+    ],
+    "qid": "Q229503",
+    "birth": {
+      "iso": "1942-05-03",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2016-08-30",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q229503.webp",
+      "file": "Věra Čáslavská 1967e.jpg",
+      "author": "Kroon, Ron / Anefo",
+      "short": "CC BY-SA 3.0 nl",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1_1967e.jpg",
+      "credit": "[1]   Dutch National Archives, The Hague, Fotocollectie Algemeen Nederlands Persbureau (ANeFo), 1945-1989 , Nummer toegang 2.24.01.05 Bestanddeelnummer 920-3541",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 3.0 nl",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Věra Čáslavská var en tjeckoslovakisk gymnast som vann internationella titlar i flera redskap och i mångkamp. Hon blev olympisk mångkampsmästare i Tokyo 1964 och Mexico City 1968. Hon är också ihågkommen för sitt ställningstagande under den politiska krisen i Tjeckoslovakien 1968.",
+      "title": "Věra Čáslavská",
+      "url": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1",
+      "wikidata": "https://www.wikidata.org/wiki/Q229503"
+    }
+  },
+  "21402": {
+    "name": "Viktor Ivanovych Chukarin",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q360658",
+    "birth": {
+      "iso": "1921-11-09",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1984-08-25",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q360658.webp",
+      "file": "Bundesarchiv Bild 183-P0509-0036, Leipzig, Sowjetische Sportdelegation besuchte DdfK.jpg",
+      "author": "Wolfgang Kluge",
+      "short": "CC BY-SA 3.0 de",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-P0509-0036,_Leipzig,_Sowjetische_Sportdelegation_besuchte_DdfK.jpg",
+      "credit": "This image was provided to Wikimedia Commons by the  German Federal Archive  (Deutsches Bundesarchiv) as part of a  cooperation project . The German Federal Archive guarantees an authentic representation only using the originals (negative and/or positive), resp. the digitalization of the originals as provided by the  Digital Image Archive .",
+      "attribution": "Bundesarchiv, Bild 183-P0509-0036 / Kluge, Wolfgang / CC-BY-SA 3.0",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 3.0 de",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Viktor Chukarin var en gymnast som tävlade för Sovjetunionen. Han gjorde stor olympisk framgång vid spelen i Helsingfors 1952 och Melbourne 1956, där han vann individuell mångkamp båda gångerna. Han blev också världsmästare i mångkamp 1954.",
+      "title": "Viktor Chukarin",
+      "url": "https://en.wikipedia.org/wiki/Viktor_Chukarin",
+      "wikidata": "https://www.wikidata.org/wiki/Q360658"
+    }
+  },
+  "89706": {
+    "name": "Carl Townsend Osburn",
+    "sport": "Shooting",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q726114",
+    "birth": {
+      "iso": "1884-11-05",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1966-12-28",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q726114.webp",
+      "file": "Carl Osburn.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_Osburn.jpg",
+      "credit": "http://www.history.navy.mil/browse-by-topic/people/naval-olympians/captain-carl-t-osburn.html",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Carl Osburn var amerikansk sportskytt och officer i den amerikanska flottan. Han tävlade vid OS i Stockholm 1912, Antwerpen 1920 och Paris 1924. Hans olympiska framgångar omfattade såväl individuella grenar som lagtävlingar i gevärsskytte.",
+      "title": "Carl Osburn",
+      "url": "https://en.wikipedia.org/wiki/Carl_Osburn",
+      "wikidata": "https://www.wikidata.org/wiki/Q726114"
+    }
+  },
+  "33557": {
+    "name": "Raymond Clarence \"Ray\" Ewry",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q52674",
+    "birth": {
+      "iso": "1873-10-14",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1937-09-29",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q52674.webp",
+      "file": "Ray Ewry 1908b.jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Ray_Ewry_1908b.jpg",
+      "credit": "http://www.gettyimages.co.uk/detail/news-photo/ray-ewry-of-the-usa-in-practice-at-the-1908-london-olympics-news-photo/3315862",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Ray Ewry var en amerikansk friidrottare som specialiserade sig på stående hopp. Han vann titlar i stående längdhopp, höjdhopp och tresteg under det tidiga 1900-talet. Han tävlade även vid extraspelen i Aten 1906, vars medaljer numera redovisas separat från de officiella olympiska spelen.",
+      "title": "Ray Ewry",
+      "url": "https://en.wikipedia.org/wiki/Ray_Ewry",
+      "wikidata": "https://www.wikidata.org/wiki/Q52674"
+    }
+  },
+  "69210": {
+    "name": "Frederick Carlton \"Carl\" Lewis",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q131237",
+    "birth": {
+      "iso": "1961-07-01",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q131237.webp",
+      "file": "Carl Lewis (cropped).jpg",
+      "author": "Bertolinephotos",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_Lewis_(cropped).jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Carl Lewis hörde till världseliten i sprint och längdhopp under 1980- och 1990-talen. I Los Angeles 1984 vann han fyra guld på samma grenar som Jesse Owens hade gjort 1936. Han vann dessutom OS-längdhopp vid fyra raka spel, med den sista segern i Atlanta 1996.",
+      "title": "Carl Lewis",
+      "url": "https://en.wikipedia.org/wiki/Carl_Lewis",
+      "wikidata": "https://www.wikidata.org/wiki/Q131237"
+    }
+  },
+  "39726": {
+    "name": "Aladr Gerevich (-Gerei)",
+    "sport": "Fencing",
+    "nocs": [
+      "HUN"
+    ],
+    "qid": "Q312971",
+    "birth": {
+      "iso": "1910-03-16",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1991-05-14",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q312971.webp",
+      "file": "Aladár Gerevich (1960).jpg",
+      "author": "Unknown author Unknown author",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Alad%C3%A1r_Gerevich_(1960).jpg",
+      "credit": "This image has been  extracted  from another file",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Aladár Gerevich var en ungersk sabelfäktare med en olympisk karriär som omfattade flera generationer. Han tävlade från Los Angeles 1932 till Rom 1960 och blev särskilt framgångsrik i Ungerns sabellag. Hans karriär är ett ovanligt exempel på långvarig elitprestation.",
+      "title": "Aladár Gerevich",
+      "url": "https://en.wikipedia.org/wiki/Alad%C3%A1r_Gerevich",
+      "wikidata": "https://www.wikidata.org/wiki/Q312971"
+    }
+  },
+  "124694": {
+    "name": "Gerard Theodor Hubert Van Innis",
+    "sport": "Archery",
+    "nocs": [
+      "BEL"
+    ],
+    "qid": "Q467653",
+    "birth": {
+      "iso": "1866-02-24",
+      "precision": 11
+    },
+    "death": {
+      "iso": "1961-11-25",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q467653.webp",
+      "file": "Hubert Van Innis (cropped).jpg",
+      "author": "Hubert_Van_Innis.JPG :  Unknown  \n derivative work:  Edgars2007  (  talk  )",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubert_Van_Innis_(cropped).jpg",
+      "credit": "Hubert_Van_Innis.JPG",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Hubert Van Innis var en belgisk bågskytt som tävlade vid OS i Paris 1900 och Antwerpen 1920. Grenarna i dåtidens bågskytte skilde sig från dagens internationella tävlingsformat. Van Innis blev framgångsrik både individuellt och i lag, även när han återkom till OS efter två decennier.",
+      "title": "Hubert Van Innis",
+      "url": "https://en.wikipedia.org/wiki/Hubert_Van_Innis",
+      "wikidata": "https://www.wikidata.org/wiki/Q467653"
+    }
+  },
+  "129726": {
+    "name": "Isabelle Regina Werth",
+    "sport": "Equestrianism",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q238769",
+    "birth": {
+      "iso": "1969-07-21",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q238769.webp",
+      "file": "Isabell Werth.jpg",
+      "author": "No machine-readable author provided.  FunkyPony  assumed (based on copyright claims).",
+      "short": "Public domain",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Isabell_Werth.jpg",
+      "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "attribution": "",
+      "notice": "",
+      "terms": "Public domain",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Isabell Werth är en tysk dressyrryttare som har tävlat med flera hästar på högsta internationella nivå. Hennes olympiska karriär började i Barcelona 1992 och omfattar sju olympiska spel till och med Paris 2024. Hon har nått stora framgångar i såväl individuell dressyr som lagtävling.",
+      "title": "Isabell Werth",
+      "url": "https://en.wikipedia.org/wiki/Isabell_Werth",
+      "wikidata": "https://www.wikidata.org/wiki/Q238769"
+    }
+  },
+  "11943": {
+    "name": "Marit Bjørgen",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "NOR"
+    ],
+    "qid": "Q216256",
+    "birth": {
+      "iso": "1980-03-21",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q216256.webp",
+      "file": "Marit Bjørgen.jpg",
+      "author": "Frankie Fouganthin",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marit_Bj%C3%B8rgen.jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 3.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Marit Bjørgen dominerade internationell längdskidåkning under stora delar av 2000- och 2010-talen. Hon hade framgångar i både sprint och distans, blev en av de främsta åkarna i världscupens historia och avslutade sin olympiska karriär i Pyeongchang 2018.",
+      "title": "Marit Bjørgen",
+      "url": "https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
+      "wikidata": "https://www.wikidata.org/wiki/Q216256"
+    }
+  },
+  "84381": {
+    "name": "Akinori Nakayama",
+    "sport": "Gymnastics",
+    "nocs": [
+      "JPN"
+    ],
+    "qid": "Q360661",
+    "birth": {
+      "iso": "1943-03-01",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2025-03-09",
+      "precision": 11
+    },
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q360661.webp",
+      "file": "Akinori Nakayama 1966d.jpg",
+      "author": "Kroon, Ron / Anefo",
+      "short": "CC BY-SA 3.0 nl",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Akinori_Nakayama_1966d.jpg",
+      "credit": "[1]   Dutch National Archives, The Hague, Fotocollectie Algemeen Nederlands Persbureau (ANeFo), 1945-1989 , Nummer toegang 2.24.01.05 Bestanddeelnummer 919-5897",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 3.0 nl",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Akinori Nakayama var en japansk gymnast och hade en central roll i Japans framgångar vid OS i Mexico City 1968 och München 1972. Han utmärkte sig särskilt i ringar, där han vann olympisk titel vid båda spelen. Han utbildade sig vid Chukyo University i Nagoya.",
+      "title": "Akinori Nakayama",
+      "url": "https://en.wikipedia.org/wiki/Akinori_Nakayama",
+      "wikidata": "https://www.wikidata.org/wiki/Q360661"
+    }
+  },
+  "13029": {
+    "name": "Usain St. Leo Bolt",
+    "sport": "Athletics",
+    "nocs": [
+      "JAM"
+    ],
+    "qid": "Q1189",
+    "birth": {
+      "iso": "1986-08-21",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q1189.webp",
+      "file": "25th Laureus World Sports Awards - Red Carpet - Usain Bolt - 240422 190142 (cropped).jpg",
+      "author": "Barcex",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_(cropped).jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Usain Bolt från Jamaica satte sin prägel på sprintlöpningen med exceptionell toppfart. Han vann både 100 och 200 meter vid tre raka sommar-OS från Peking 2008 till Rio 2016. I Berlin 2009 satte han världsrekorden på båda distanserna.",
+      "title": "Usain Bolt",
+      "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+      "wikidata": "https://www.wikidata.org/wiki/Q1189"
+    }
+  },
+  "136632": {
+    "name": "Charlotte Kalla",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q233270",
+    "birth": {
+      "iso": "1987-07-22",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q233270.webp",
+      "file": "20190228 FIS NWSC Seefeld Medal Ceremony Team Sweden 850 5868 Charlotte Kalla.jpg",
+      "author": "Granada",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20190228_FIS_NWSC_Seefeld_Medal_Ceremony_Team_Sweden_850_5868_Charlotte_Kalla.jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Charlotte Kalla slog igenom internationellt genom segern i Tour de Ski 2008. Vid OS-debuten i Vancouver 2010 vann hon 10 kilometer fristil och fortsatte sedan att ta medaljer vid flera vinterspel. Hon körde den svenska avslutningssträckan i guldstafetten i Sotji 2014.",
+      "title": "Charlotte Kalla",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Kalla",
+      "wikidata": "https://www.wikidata.org/wiki/Q233270"
+    }
+  },
+  "11495": {
+    "name": "Simone Arianne Biles",
+    "sport": "Gymnastics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q7520267",
+    "birth": {
+      "iso": "1997-03-14",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q7520267.webp",
+      "file": "Simone Biles National Team 2024.jpg",
+      "author": "Ocoudis",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Simone Biles är en amerikansk gymnast med stora framgångar i individuell mångkamp och flera redskap. Hon blev olympisk mångkampsmästare i Rio 2016 och återkom till OS-toppen i Paris 2024. Flera av hennes avancerade gymnastikelement har fått namn efter henne.",
+      "title": "Simone Biles",
+      "url": "https://en.wikipedia.org/wiki/Simone_Biles",
+      "wikidata": "https://www.wikidata.org/wiki/Q7520267"
+    }
+  },
+  "137790": {
+    "name": "Simone Biles",
+    "sport": "Gymnastics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q7520267",
+    "birth": {
+      "iso": "1997-03-14",
+      "precision": 11
+    },
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q7520267.webp",
+      "file": "Simone Biles National Team 2024.jpg",
+      "author": "Ocoudis",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Simone Biles är en amerikansk gymnast med stora framgångar i individuell mångkamp och flera redskap. Hon blev olympisk mångkampsmästare i Rio 2016 och återkom till OS-toppen i Paris 2024. Flera av hennes avancerade gymnastikelement har fått namn efter henne.",
+      "title": "Simone Biles",
+      "url": "https://en.wikipedia.org/wiki/Simone_Biles",
+      "wikidata": "https://www.wikidata.org/wiki/Q7520267"
+    }
+  },
+  "140286": {
+    "name": "Sarah Sjöström",
+    "sport": "Swimming",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q235315",
+    "birth": null,
+    "death": null,
+    "place": "",
+    "placeId": "",
+    "photo": {
+      "src": "./athlete-portraits/Q235315.webp",
+      "file": "Sarah Sjöström 2013 (cropped).jpg",
+      "author": "Larske",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarah_Sj%C3%B6str%C3%B6m_2013_(cropped).jpg",
+      "credit": "Own work",
+      "attribution": "",
+      "notice": "",
+      "terms": "Creative Commons Attribution-Share Alike 4.0",
+      "edit": "Förminskad och konverterad till WebP"
+    },
+    "curated": {
+      "text": "Sarah Sjöström är en svensk simmare som specialiserat sig på sprint i fjärils- och frisim. Hon slog igenom internationellt som tonåring och vann 100 meter fjäril vid OS i Rio 2016. I Paris 2024 vann hon både 50 och 100 meter frisim.",
+      "title": "Sarah Sjöström",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m",
+      "wikidata": "https://www.wikidata.org/wiki/Q235315"
+    }
+  }
+};
+export function verifiedTopProfile(records){
+  const r=records?.[0];if(!r)return null;
+  const p=topProfiles[r.canonicalAthleteId||r.id];
+  if(!p||!records.some(r=>r.sport===p.sport&&p.nocs.includes(r.noc)))return null;
+  return structuredClone(p);
+}
