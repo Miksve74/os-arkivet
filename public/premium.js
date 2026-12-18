@@ -70,7 +70,10 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
-main.hidden=true
+// The classic archive opens world=1 on load; reveal its containing view in V2 too.
+const directWorld=new URLSearchParams(location.search).get('world')==='1'
+main.hidden=!directWorld
+get('#home').hidden=directWorld
 document.body.classList.add('v2')
 attachDossiers($('detailBody'))
 window.osDossiersReady=true

@@ -242,6 +242,16 @@ with sync_playwright() as pw:
     assert selector.evaluate('el => el.selectedIndex') == 1
     button('Föregående värdort').click()
     assert selector.evaluate('el => el.selectedIndex') == 0
+    # Direct map links must reveal the archive rather than mount behind the home screen.
+    page.set_viewport_size(dict(width=390,height=844))
+    page.goto(url+'?world=1',wait_until='domcontentloaded')
+    expect(page.locator('.wm-map')).to_be_visible(timeout=150000)
+    expect(page.locator('#home')).to_be_hidden()
+    expect(page.locator('.wm-map image')).to_have_attribute('href','./olympic-atlas.svg')
+    assert page.locator('.wm-marker').count() > 5
+    assert page.locator('.wm-mapgroup').evaluate("el=>el.getBoundingClientRect().width") > 0
+    assert page.request.get(url+'olympic-atlas.svg').ok
+    page.set_viewport_size(dict(width=1280,height=900))
     page.goto(url+'udda-os-grenar.html', wait_until='domcontentloaded')
     shelf = page.locator('.history-shelf button')
     expect(shelf).to_be_visible()
