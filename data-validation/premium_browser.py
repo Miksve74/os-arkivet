@@ -256,6 +256,25 @@ with sync_playwright() as pw:
             boxes = page.locator('.wm-mapgroup, .wm-detail, .wm-journey').evaluate_all("(els)=>Object.fromEntries(els.map(e=>[e.className,e.getBoundingClientRect().top]))")
             assert boxes['wm-mapgroup'] < boxes['wm-detail'] < boxes['wm-journey'], boxes
     page.set_viewport_size(dict(width=1280,height=900))
+    # Timeline follows the map, rather than stretching with the detail column.
+    gap = page.evaluate("document.querySelector('.wm-journey').getBoundingClientRect().top-document.querySelector('.wm-mapgroup').getBoundingClientRect().bottom")
+    assert 0 <= gap <= 26, gap
+    page.locator('[data-wm="latestyear"]').click()
+    expect(page.locator('[data-wm="yearout"]')).to_have_text('2026')
+    expect(page.locator('.wm-sweden-head')).to_be_visible()
+    expect(page.locator('.wm-medals dt')).to_have_text(['Guld','Silver','Brons'])
+    assert page.locator('.wm-sweden').evaluate("""el=>Number(el.querySelector('.wm-sweden-total strong').textContent.replace(/\\s/g,''))===[...el.querySelectorAll('.wm-medal dd')].reduce((n,x)=>n+Number(x.textContent.replace(/\\s/g,'')),0)""")
+    expect(page.locator('.wm-story h4')).to_be_visible()
+    assert page.locator('.wm-venues li').count() >= 1
+    page.locator('[data-wm="prevyear"]').click()
+    assert int(page.locator('[data-wm="yearout"]').inner_text()) < 2026
+    page.locator('[data-wm="nextyear"]').click()
+    expect(page.locator('[data-wm="yearout"]')).to_have_text('2026')
+    page.locator('[data-wm="play"]').click()
+    expect(page.locator('[data-wm="play"]')).to_have_attribute('aria-pressed','true')
+    page.locator('[data-wm="play"]').click()
+    expect(page.locator('[data-wm="play"]')).to_have_attribute('aria-pressed','false')
+    page.locator('[data-wm="allyears"]').click()
     selector.select_option(index=0)
     button('Nästa värdort').click()
     assert selector.evaluate('el => el.selectedIndex') == 1

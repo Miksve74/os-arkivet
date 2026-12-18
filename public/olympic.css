@@ -479,3 +479,71 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 @media(max-width:500px){.v2 #worldMapPanel .wm-geo-label{display:none}}
 
 .athletePortrait:has(.os-profile-photo-note){position:relative;overflow:hidden}.os-profile-photo-note{position:absolute;bottom:0;left:0;right:0;background:#081d37dc;color:white;font:600 11px/1.5 system-ui;text-align:center;padding:4px;z-index:2}
+
+/* Atlas editorial modules — a single timeline, readable medal ledger and history article. */
+@media(min-width:851px){
+ .v2 #worldMapPanel .wm-main{display:flex;flex-direction:column;gap:14px;grid-column:1;grid-row:1;min-width:0}
+ .v2 #worldMapPanel .wm-detail{grid-column:2;grid-row:1}
+}
+.v2 #worldMapPanel .wm-journey{border:1px solid var(--atlas-border);border-radius:12px;padding:clamp(16px,2.1vw,25px);background:white}
+.v2 #worldMapPanel .wm-journey .wm-subhead{align-items:center;flex-wrap:nowrap;gap:10px;padding-bottom:13px;border-bottom:1px solid #e1e6ed}
+.v2 #worldMapPanel .wm-journey .wm-subhead h3{margin:0;font:700 clamp(19px,2vw,24px)/1.15 Arial,sans-serif;letter-spacing:-.03em}
+.v2 #worldMapPanel .wm-journey .wm-play{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;background:#0b2444;color:white;border:1px solid #0b2444;border-radius:6px;padding:8px 13px;font-size:13px}
+.v2 #worldMapPanel .wm-play:before{content:"";width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor}
+.v2 #worldMapPanel .wm-play[aria-pressed=true]:before{width:9px;height:12px;border:0;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.v2 #worldMapPanel .wm-journey-active{background:none;border-radius:0;padding:14px 0 3px;margin:0;align-items:end;gap:12px}
+.v2 #worldMapPanel .wm-yearreadout{display:flex;flex-direction:column;min-width:0;gap:4px}
+.v2 #worldMapPanel .wm-yearlabel{font:600 12px/1.2 Arial,sans-serif;color:#52677e}
+.v2 #worldMapPanel .wm-journey-active strong{font:clamp(44px,6.3vw,72px)/.95 OSDisplay,Arial,sans-serif;color:#0b2444;letter-spacing:-.025em;margin:0;white-space:nowrap}
+.v2 #worldMapPanel .wm-stepbuttons{gap:0;flex-shrink:0;border:1px solid #ccd7e4;border-radius:6px;overflow:hidden}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn{min-width:44px;min-height:44px;border:0;border-radius:0;background:#fff;color:#0b2444;font-size:24px;padding:0 12px}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn+.wm-btn{border-left:1px solid #ccd7e4}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn:disabled{opacity:.42}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn:not(:disabled):hover{background:#e8f1fc}
+.v2 #worldMapPanel .wm-yeargames{display:flex;flex-wrap:wrap;gap:4px 14px;margin:11px 0 14px;min-height:24px}
+.v2 #worldMapPanel .wm-yeargame{display:inline-flex;align-items:center;gap:6px;padding:4px 0;min-height:32px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#53677e;font:600 13px/1.3 Arial,sans-serif;white-space:normal;text-align:left}
+.v2 #worldMapPanel .wm-yeargame:before{content:"";width:8px;height:8px;background:#f4b64d;border-radius:50%;flex:none}
+.v2 #worldMapPanel .wm-yeargame[data-season=Winter]:before{background:#65aef2}
+.v2 #worldMapPanel .wm-yeargame[aria-pressed=true]{color:#004cad;background:none;border-color:#004cad}
+.v2 #worldMapPanel .wm-range-label{margin:0}
+.v2 #worldMapPanel .wm-range-label input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:34px;min-height:34px;background:transparent;border:0;cursor:pointer;margin:0}
+.v2 #worldMapPanel .wm-range-label input::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(to right,#0054b5 0 var(--progress,0%),#d8e1eb var(--progress,0%) 100%)}
+.v2 #worldMapPanel .wm-range-label input::-moz-range-track{height:5px;border-radius:3px;background:linear-gradient(to right,#0054b5 0 var(--progress,0%),#d8e1eb var(--progress,0%) 100%)}
+.v2 #worldMapPanel .wm-range-label input::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid #0054b5;margin-top:-8px;box-shadow:0 1px 5px #0a24442a}
+.v2 #worldMapPanel .wm-range-label input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #0054b5;box-shadow:0 1px 5px #0a24442a}
+.v2 #worldMapPanel .wm-yearmarks{margin:0 10px;align-items:start}
+.v2 #worldMapPanel .wm-yearmarks i{height:5px;width:1px;border-radius:0;background:#c5d0dc}
+.v2 #worldMapPanel .wm-yearmarks i.past{background:#7f9abd}
+.v2 #worldMapPanel .wm-yearmarks i.active{height:10px;width:2px;background:#004cad}
+.v2 #worldMapPanel .wm-range-ticks{color:#60748a;font:11px/1.2 Arial,sans-serif;margin:5px 10px 0}
+.v2 #worldMapPanel .wm-quickyears{display:flex;flex-wrap:wrap;gap:0;margin:13px 0 0;padding-top:8px;border-top:1px solid #e1e6ed}
+.v2 #worldMapPanel .wm-quickyears .wm-btn{background:none;border:0;border-radius:0;color:#004cad;font:700 12px/1.3 Arial,sans-serif;padding:9px 14px 9px 0;min-height:40px;text-align:left}
+.v2 #worldMapPanel .wm-quickyears .wm-btn:hover{text-decoration:underline}
+.v2 #worldMapPanel .wm-journey .wm-note{margin:4px 0 0;font-size:12px;color:#687b90}
+.v2 #worldMapPanel .wm-sweden{background:#fff;border:0;border-top:1px solid #dce3eb;border-bottom:1px solid #dce3eb;border-radius:0;padding:18px 0;margin:20px 0 0}
+.v2 #worldMapPanel .wm-sweden-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0;margin:0;background:none;border:0;border-radius:0;color:#0b203e}
+.v2 #worldMapPanel .wm-sweden-head h4{display:flex;align-items:center;gap:8px;font:700 17px/1.2 Arial,sans-serif;margin:0}
+.v2 #worldMapPanel .wm-sweden-head img{display:block;width:24px;height:15px;object-fit:cover;border-radius:1px}
+.v2 #worldMapPanel .wm-sweden-source{font:400 11px/1.3 Arial,sans-serif;color:#697a8c;white-space:nowrap}
+.v2 #worldMapPanel .wm-sweden-total{display:flex;align-items:baseline;justify-content:flex-start;gap:10px;margin:14px 0 12px}
+.v2 #worldMapPanel .wm-sweden-total strong{font:clamp(42px,4.6vw,58px)/.9 OSDisplay,Arial,sans-serif;color:#0b2444}
+.v2 #worldMapPanel .wm-sweden-total span{font:500 13px/1.2 Arial,sans-serif;color:#52677e}
+.v2 #worldMapPanel .wm-medals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 15px}
+.v2 #worldMapPanel .wm-medals .wm-medal{display:flex;flex-direction:column;gap:5px;align-items:flex-start;margin:0;padding:9px 9px 2px 0;border-top:3px solid var(--medal-color);font-weight:400}
+.v2 #worldMapPanel .wm-medal+.wm-medal{padding-left:10px;border-left:1px solid #e5e9ef}
+.v2 #worldMapPanel .wm-medal.gold{--medal-color:#c49a38}.v2 #worldMapPanel .wm-medal.silver{--medal-color:#9ca8b6}.v2 #worldMapPanel .wm-medal.bronze{--medal-color:#ae7856}
+.v2 #worldMapPanel .wm-medal dt{display:flex;align-items:center;gap:5px;color:#52677e;font:600 12px/1.2 Arial,sans-serif}
+.v2 #worldMapPanel .wm-medal dt i{display:none}
+.v2 #worldMapPanel .wm-medal dd{color:#0b2444;font:26px/1 OSDisplay,Arial,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+.v2 #worldMapPanel .wm-sweden .wm-link{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;padding:11px 0;border:0;border-top:1px solid #ebeff3;background:none;text-align:left;font:700 13px/1.3 Arial,sans-serif}
+.v2 #worldMapPanel .wm-sweden .wm-link span{font-size:19px}
+.v2 #worldMapPanel .wm-sweden small{font-size:11px;color:#687b90;margin:1px 0 0}
+.v2 #worldMapPanel .wm-story{background:none;border:0;border-radius:0;margin:0;padding:21px 0 5px}
+.v2 #worldMapPanel .wm-story h4{font:700 clamp(19px,2vw,24px)/1.16 Arial,sans-serif;letter-spacing:-.03em;color:#0b203e;margin:0 0 10px}
+.v2 #worldMapPanel .wm-story p{font:400 14px/1.6 Arial,sans-serif;color:#24374d;margin:0;max-width:65ch}
+.v2 #worldMapPanel .wm-venues{margin:17px 0 0;border-top:1px solid #dfe6ee;padding:12px 0 0}
+.v2 #worldMapPanel .wm-venues h5{font:700 12px/1.4 Arial,sans-serif;color:#52677e;margin:0 0 8px}
+.v2 #worldMapPanel .wm-venues ul{display:flex;flex-wrap:wrap;gap:5px 0;list-style:none;padding:0;margin:0;font:400 12px/1.5 Arial,sans-serif;color:#344b63}
+.v2 #worldMapPanel .wm-venues li:not(:last-child):after{content:"·";display:inline-block;padding:0 7px;color:#96a6b8}
+@media(max-width:850px){.v2 #worldMapPanel .wm-main{display:contents}.v2 #worldMapPanel .wm-journey{padding:16px}.v2 #worldMapPanel .wm-journey-active strong{font-size:52px}.v2 #worldMapPanel .wm-sweden-total strong{font-size:50px}}
+@media(max-width:400px){.v2 #worldMapPanel .wm-journey .wm-subhead h3{font-size:18px}.v2 #worldMapPanel .wm-journey .wm-play{font-size:12px;padding:7px 10px}.v2 #worldMapPanel .wm-yeargames{gap:4px 10px}.v2 #worldMapPanel .wm-yeargame{font-size:12px}.v2 #worldMapPanel .wm-quickyears .wm-btn{padding-right:11px}}
