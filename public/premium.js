@@ -1,5 +1,5 @@
 import {mountInsights} from './insights.mjs'
-import {attachCountries,historyRows} from './countries.mjs'
+import {countryStars,attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import {heroGames,stepHero,lookupHero} from './hero-games.mjs'
@@ -323,6 +323,10 @@ archiveLoadPromise.then(()=>{
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
  refresh()
+ const directCountry=new URL(location.href).searchParams.get('country')
+ if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
+  return selectRow({country:directCountry})
+ }
  const target=readShareTarget(location.href)
  if(target&&request===0){
   if(target.person){
@@ -432,6 +436,8 @@ document.body.addEventListener('os-medals',({detail:rows})=>{
  const api={
   country,season,year,sport,rows,filtered:!!$('q').value.trim(),name:countryName,flag:flagHTML,edition:editionName,translate:t,
   code:label=>countryCodes.get(label),
+  stars:()=>countryStars(athletes,{country,season,year,sport},athleteKey,id=>personIndex.get(id),summarizePerson),
+  open:id=>openPersonById(id),
   history:()=>sport?aggregateSportAwards(sportData(sport).awards,{country,season,year}):historyRows(medals,country,season,year),
   choose:code=>{
    $('q').value='';$('contextCountryQuery').value=''

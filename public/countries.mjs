@@ -37,12 +37,49 @@ function action(text,fn){
  b.onclick=fn
  return b
 }
+export function countryStars(records,{country,season,year,sport},key,lookup,summarize){
+ const groups=new Map()
+ for(const r of records){
+  if(r.noc!==country||(year&&year!==r.year)||(season&&season!==r.season)||(sport&&sport!==r.sport)||!['Gold','Silver','Bronze'].includes(r.medal))continue
+  const id=key(r)
+  if(!groups.has(id))groups.set(id,[])
+  groups.get(id).push(r)
+ }
+ const list=[]
+ for(const [id,rows] of groups){
+  const person=lookup(id)
+  if(!person)continue
+  list.push({...summarize(person,rows),sports:[...new Set(rows.map(r=>r.sport))]})
+ }
+ return list.sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,'sv')).slice(0,5)
+}
+function champions(host,api){
+ const stars=api.stars()
+ if(!stars.length)return
+ const panel=node('section','country-stars')
+ panel.append(node('h3','','Främsta olympier'),node('p','note','Flest medaljer i urvalet, inklusive lagmedaljer.'))
+ const head=node('div','star-line star-head')
+ for(const text of ['Idrottare','Guld','Silver','Brons','Totalt'])head.append(node('span','',text))
+ panel.append(head)
+ for(const p of stars){
+  const btn=action('',()=>api.open(p.id))
+  btn.className='star-line'
+  const who=node('span','star-name')
+  who.append(node('strong','',p.name),node('small','',p.sports.map(api.translate).join(' · ')))
+  btn.append(who)
+  for(const key of ['g','s','b','total'])btn.append(node('span','',p[key]))
+  btn.setAttribute('aria-label',p.name+', '+p.g+' guld, '+p.s+' silver, '+p.b+' brons, totalt '+p.total)
+  panel.append(btn)
+ }
+ host.append(panel)
+}
 function nation(host,api){
  const {country,season,year,sport}=api
  const box=node('section','os-nation')
  const name=node('h3','',api.name(country))
  name.prepend(flag(country,api))
- box.append(name,node('p','',[sport&&api.translate(sport),season&&api.translate(season),year].filter(Boolean).join(' · ')||'Alla olympiska spel'))
+ const title=node('div','country-title')
+ title.append(name,node('p','',[sport&&api.translate(sport),season&&api.translate(season),year].filter(Boolean).join(' · ')||'Alla olympiska spel'))
  const data=api.history().sort((a,b)=>a.year-b.year||a.season.localeCompare(b.season))
  const metrics=node('div','os-totals')
  ;['g','s','b','total'].forEach((key,i)=>{
@@ -50,27 +87,47 @@ function nation(host,api){
   cell.append(node('strong','',fmt(data.reduce((n,x)=>n+x[key],0))),node('span','',metals[i]))
   metrics.append(cell)
  })
- box.append(metrics)
+ box.append(title,metrics)
  const links=node('div','os-links')
  links.append(action('Medaljörer →',()=>api.switchView('winners')),action('Deltagare →',()=>api.switchView('people')),action('Hela medaljligan →',()=>api.choose('')))
  box.append(links)
  host.append(box)
+ const content=node('div','country-content')
+ host.append(content)
+ champions(content,api)
  if(!data.length)host.append(node('p','note','Inga medaljuppgifter för urvalet.'))
- if(data.length<2)return
+ if(!data.some(x=>x.total>0))return
  const max=Math.max(1,...data.map(x=>x.total))
  const chart=node('div','os-history')
  const rail=node('div','os-columns')
  const info=node('p','os-tip')
  info.setAttribute('aria-live','polite')
  chart.append(node('h3','','Medaljer per OS'),node('p','note','Välj en stapel för att se fördelningen. Endast spel med registrerade medaljer visas.'),rail,info)
+ const controls=node('div','country-controls')
+ const list=data.filter(x=>x.total>0)
+ const best=list.reduce((a,b)=>b.total>a.total||(b.total===a.total&&b.g>a.g)?b:a)
+ let index=list.length-1
+ function go(i){
+  const btn=rail.children[i]
+  if(!btn)return
+  btn.click()
+  rail.scrollLeft=btn.offsetLeft-(rail.clientWidth-btn.offsetWidth)/2
+ }
+ const prev=action('‹',()=>go(index-1)),next=action('›',()=>go(index+1))
+ prev.setAttribute('aria-label','Föregående spel med medalj')
+ next.setAttribute('aria-label','Nästa spel med medalj')
+ controls.append(action('Flest medaljer',()=>go(list.indexOf(best))),action('Senaste',()=>go(list.length-1)),prev,next)
+ if(list.length>1)rail.before(controls)
  const drill=action('Visa medaljörer för valt OS →',()=>{})
  function select(button,description,edition){
   drill.onclick=()=>api.switchView('winners',edition)
   rail.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false')
   button.setAttribute('aria-pressed','true')
+  index=list.indexOf(edition)
+  prev.disabled=index===0;next.disabled=index===list.length-1
   info.textContent=description
  }
- for(const x of data.filter(x=>x.total>0)){
+ for(const x of list){
   const label=api.edition(x)
   const description=label+' · '+x.g+' guld · '+x.s+' silver · '+x.b+' brons'
   const button=action('',()=>select(button,description,x))
@@ -87,9 +144,8 @@ function nation(host,api){
  }
  if(!rail.children.length)return
  chart.append(drill)
- host.append(chart)
- rail.lastElementChild.click()
- rail.scrollLeft=rail.scrollWidth
+ content.prepend(chart)
+ go(list.length-1)
 }
 function league(host,api){
  const table=document.querySelector('#results table')

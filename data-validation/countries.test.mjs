@@ -14,3 +14,7 @@ const records=[row,{...row,season:'Summer'},{...row,noc:'NOR'},{...row,year:'195
 assert.equal(historyRows(records,'SWE','','1952').length,2)
 assert.equal(historyRows(records,'SWE','Winter','1952')[0].total,4)
 assert.equal(historyRows(records,'SWE','Summer','1956').length,0)
+
+import {countryStars} from '../public/countries.mjs'
+const stars=countryStars([{...relay,id:1},{...relay,id:2},{...individual,id:1},{...relay,id:3,noc:'NOR'},{...relay,id:1,year:'2018'},{...relay,id:2,season:'Summer'},{...relay,id:2,sport:'Curling'}],{country:'SWE',year:'2022',season:'Winter',sport:'Biathlon'},r=>r.id,id=>({id}), (p,rows)=>({...p,total:rows.length}))
+assert.deepEqual(stars.map(x=>[x.id,x.total]),[[1,2],[2,1]])
