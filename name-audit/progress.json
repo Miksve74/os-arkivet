@@ -52,6 +52,19 @@
       "reference_people": 2493,
       "reference_rows": 3387
     },
+    "BAH": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T05:40:10.270065+00:00",
+      "quality_version": 2,
+      "raw_ids": 178,
+      "reference_people": 154,
+      "reference_rows": 222
+    },
     "BEL": {
       "added": 98,
       "attempts": 2,
@@ -206,6 +219,19 @@
       "raw_ids": 2127,
       "reference_people": 1492,
       "reference_rows": 2918
+    },
+    "DOM": {
+      "added": 19,
+      "attempts": 1,
+      "candidates": 19,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T05:40:10.270065+00:00",
+      "quality_version": 2,
+      "raw_ids": 312,
+      "reference_people": 234,
+      "reference_rows": 443
     },
     "EGY": {
       "added": 0,
@@ -415,11 +441,17 @@
       "reference_rows": 584
     },
     "IND": {
-      "attempts": 1,
-      "complete": false,
-      "last_error": "IND: retry shard 1915-1917: The read operation timed out",
-      "last_run": "2026-12-12T04:43:46.340693+00:00",
-      "quality_version": 2
+      "added": 0,
+      "attempts": 2,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T05:40:10.270065+00:00",
+      "quality_version": 2,
+      "raw_ids": 1038,
+      "reference_people": 987,
+      "reference_rows": 1638
     },
     "IRI": {
       "added": 0,
@@ -842,6 +874,19 @@
       "reference_people": 255,
       "reference_rows": 411
     },
+    "SGP": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T05:40:10.270065+00:00",
+      "quality_version": 2,
+      "raw_ids": 203,
+      "reference_people": 183,
+      "reference_rows": 369
+    },
     "SLO": {
       "added": 158,
       "attempts": 1,
@@ -973,11 +1018,17 @@
       "reference_rows": 731
     },
     "TUR": {
-      "attempts": 1,
-      "complete": false,
-      "last_error": "TUR: time budget; resume 2000-2005",
-      "last_run": "2026-12-12T04:43:46.340693+00:00",
-      "quality_version": 2
+      "added": 263,
+      "attempts": 2,
+      "candidates": 269,
+      "complete": true,
+      "held": 5,
+      "last_error": null,
+      "last_run": "2026-12-18T05:40:10.270065+00:00",
+      "quality_version": 2,
+      "raw_ids": 976,
+      "reference_people": 1074,
+      "reference_rows": 2055
     },
     "UKR": {
       "added": 2,
@@ -1072,30 +1123,25 @@
     }
   },
   "last_batch": {
-    "added": 26,
-    "candidates": 26,
-    "created": "2026-12-18T00:09:44.872521+00:00",
-    "errors": [
-      {
-        "error": "JPN: time budget; resume 1960-1965",
-        "noc": "JPN"
-      }
-    ],
-    "held": 0
+    "added": 282,
+    "candidates": 288,
+    "created": "2026-12-18T05:40:10.270065+00:00",
+    "errors": [],
+    "held": 5
   },
   "metrics": {
-    "coverage_gated_countries": 75,
+    "coverage_gated_countries": 80,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
-    "open_review_cases": 282,
-    "open_review_unique_ids": 282,
+    "open_review_cases": 287,
+    "open_review_unique_ids": 287,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8205,
-    "registered_correction_entries": 8207,
-    "unique_ids_in_coverage_gated_countries": 120520,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 120520,
-    "unique_ids_not_yet_in_coverage_gated_countries": 36857,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 36857
+    "registered_corrected_unique_raw_ids": 8487,
+    "registered_correction_entries": 8489,
+    "unique_ids_in_coverage_gated_countries": 123206,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 123206,
+    "unique_ids_not_yet_in_coverage_gated_countries": 34171,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 34171
   },
   "schema": 1
 }
