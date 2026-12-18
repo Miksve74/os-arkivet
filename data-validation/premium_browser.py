@@ -217,6 +217,26 @@ with sync_playwright() as pw:
     button('Utforska världskartan →').click()
     selector = page.locator('.wm-tour select')
     expect(selector).to_be_enabled()
+    expect(page.locator('.wm-map image')).to_have_attribute('href','./olympic-atlas.svg')
+    assert page.locator('.wm-marker').count() > 5
+    assert page.locator('.wm-mapgroup').evaluate("el=>el.getBoundingClientRect().width") > 0
+    page.locator('[data-region="europe"]').click()
+    expect(page.locator('[data-region="europe"]')).to_have_attribute('aria-pressed','true')
+    page.locator('[data-wm="world"]').click()
+    expect(page.locator('[data-wm="map"]')).to_have_attribute('viewBox','0 0 720 360')
+    page.locator('.wm-advanced summary').click()
+    expect(page.locator('[data-wm="status"]')).to_be_visible()
+    page.locator('[data-wm="status"]').select_option('future')
+    assert selector.locator('option').count() == 4
+    page.locator('[data-wm="reset"]').click()
+    page.locator('.wm-advanced summary').click()
+    for width in [390, 768, 1280]:
+        page.set_viewport_size(dict(width=width,height=900))
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+        if width <= 850:
+            boxes = page.locator('.wm-mapgroup, .wm-detail, .wm-journey').evaluate_all("(els)=>Object.fromEntries(els.map(e=>[e.className,e.getBoundingClientRect().top]))")
+            assert boxes['wm-mapgroup'] < boxes['wm-detail'] < boxes['wm-journey'], boxes
+    page.set_viewport_size(dict(width=1280,height=900))
     selector.select_option(index=0)
     button('Nästa värdort').click()
     assert selector.evaluate('el => el.selectedIndex') == 1

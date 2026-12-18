@@ -323,3 +323,157 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 }
 
 .v2 #details .os-bio-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:7px;margin:0 0 18px}.v2 #details .os-bio-facts:empty{display:none}.v2 #details .os-bio-facts p{margin:0;padding:12px;background:#eef3f8;border-radius:4px;color:#142c46;font:15px/1.45 Arial,sans-serif}.v2 #details .os-bio-facts p strong{display:block;color:#526b83;font:700 12px/1.3 Arial,sans-serif;margin-bottom:3px}.v2 #details:has(.os-athlete-intro) #detailBody>.back{float:none;position:relative;margin:8px 0;padding:8px 10px;max-width:70%;border:0;color:#004cad;font-weight:700;overflow-wrap:anywhere}
+
+/* Olympic Atlas · modern layout and cartography, scoped to version 2.0. */
+.v2 main.wm-mode{max-width:1550px;padding-inline:clamp(12px,2.7vw,38px)}
+.v2 #worldMapPanel{--atlas-ink:#0b203e;--atlas-blue:#0054b5;--atlas-muted:#52677e;--atlas-border:#dde6ef;color:var(--atlas-ink);margin:0 auto 30px}
+.v2 #worldMapPanel .wm-title{background:none;color:var(--atlas-ink);padding:clamp(22px,3vw,40px) 0 17px;border:none;border-bottom:1px solid var(--atlas-border);border-radius:0;margin:0 0 18px;align-items:center;gap:14px}
+.v2 #worldMapPanel .wm-title h2{color:var(--atlas-ink);font:clamp(32px,4.7vw,65px)/1.04 OSDisplay,Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px;overflow-wrap:normal}
+.v2 #worldMapPanel .wm-title p{color:var(--atlas-muted);font:15px/1.45 Arial,sans-serif}
+.v2 #worldMapPanel .wm-title .wm-btn{border:1px solid var(--atlas-border);background:#fff;color:var(--atlas-blue);border-radius:10px;font-size:14px;min-height:44px}
+.v2 #worldMapPanel .wm-controls{display:grid;grid-template-columns:minmax(230px,1fr) minmax(135px,190px) auto auto;align-items:end;gap:12px;padding:0;background:white;border:0;margin:0 0 20px}
+.v2 #worldMapPanel .wm-controls label{font-size:12px;color:#3e526a;font-weight:700;gap:5px}
+.v2 #worldMapPanel .wm-controls :is(input,select){border:1px solid #cbd9e7;border-radius:10px;min-height:46px;padding:10px 12px;font-size:15px;background:#f8fafc;color:var(--atlas-ink);margin:0}
+.v2 #worldMapPanel .wm-advanced{position:relative;min-width:0;background:white;border:0;padding:0;margin:0}
+.v2 #worldMapPanel .wm-advanced summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border:1px solid #cbd9e7;border-radius:10px;padding:10px 13px;color:var(--atlas-ink);font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;list-style:none}
+.v2 #worldMapPanel .wm-advanced summary::-webkit-details-marker{display:none}
+.v2 #worldMapPanel .wm-advanced summary:after{content:'⌄';font-size:19px;color:#0054b5;line-height:1}
+.v2 #worldMapPanel .wm-advanced[open] summary:after{content:'⌃'}
+.v2 #worldMapPanel [data-wm=filterstatus]{color:#0054b5}
+.v2 #worldMapPanel .wm-advancedfields{position:absolute;z-index:20;right:0;top:calc(100% + 8px);width:min(310px,80vw);padding:16px;background:#fff;border:1px solid #cbd9e7;border-radius:14px;box-shadow:0 14px 36px #071d3c25;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.v2 #worldMapPanel .wm-advancedfields label:first-child{grid-column:1/-1}
+.v2 #worldMapPanel .wm-clear{border:0;background:#f0f4f9;color:#344a65;border-radius:10px;min-height:46px;font-size:14px}
+.v2 #worldMapPanel .wm-layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(310px,1fr);gap:20px;align-items:start}
+.v2 #worldMapPanel .wm-main{display:contents}
+.v2 #worldMapPanel .wm-mapgroup{grid-column:1;grid-row:1;min-width:0;border:1px solid var(--atlas-border);border-radius:18px;background:#fff;overflow:hidden;padding:0}
+.v2 #worldMapPanel .wm-tour{display:grid;grid-template-columns:44px minmax(0,1fr) 44px auto;align-items:end;gap:8px;margin:0;padding:12px 14px;background:white}
+.v2 #worldMapPanel .wm-tour label{font:700 12px/1.2 Arial,sans-serif;color:var(--atlas-muted)}
+.v2 #worldMapPanel .wm-tour select{border:1px solid #d5e0eb;border-radius:9px;height:44px;min-height:44px;margin:4px 0 0;padding:8px 10px;background:#f7f9fc;font-size:15px;color:var(--atlas-ink)}
+.v2 #worldMapPanel .wm-tour button{background:#e8f1fc;border:0;color:#004cad;border-radius:9px;width:44px;height:44px;min-height:44px;font-size:20px}
+.v2 #worldMapPanel .wm-tour button:disabled{opacity:.42}
+.v2 #worldMapPanel .wm-tour output{font:600 12px/1.2 Arial,sans-serif;min-width:58px;padding:14px 0;text-align:right;color:var(--atlas-muted);white-space:nowrap}
+.v2 #worldMapPanel .wm-mapframe{border:0;border-radius:0;background:#0b213a;overflow:hidden}
+.v2 #worldMapPanel .wm-map-tools{padding:10px 14px 0;background:#0b213a}
+.v2 #worldMapPanel .wm-regions{position:static;max-width:none;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px}
+.v2 #worldMapPanel .wm-regions button{min-height:34px;background:#173654;color:#dcecff;border:1px solid #42627e;border-radius:20px;box-shadow:none;padding:7px 13px;font:700 12px/1 Arial,sans-serif}
+.v2 #worldMapPanel .wm-regions button[aria-pressed=true]{background:#e9f4ff;color:#092640;border-color:#e9f4ff}
+.v2 #worldMapPanel .wm-regions button:hover{background:#335a7d}
+.v2 #worldMapPanel .wm-regions button[aria-pressed=true]:hover{background:#e9f4ff}
+.v2 #worldMapPanel .wm-canvas{position:relative;background:#0c243e}
+.v2 #worldMapPanel .wm-map{width:100%;height:auto;aspect-ratio:2/1;min-height:0;max-height:none;display:block}
+.v2 #worldMapPanel .wm-geo-label{font-family:Arial,sans-serif;opacity:.72}
+.v2 #worldMapPanel .wm-zoom{position:absolute;top:auto;bottom:12px;left:auto;right:12px;display:flex;gap:1px;background:#476784;border:1px solid #476784;border-radius:10px;box-shadow:0 4px 12px #0005;overflow:hidden}
+.v2 #worldMapPanel .wm-zoom button{background:#173654;border:0;color:#fff;min-width:42px;width:42px;min-height:42px;padding:6px;font-size:24px;line-height:1;border-radius:0}
+.v2 #worldMapPanel .wm-zoom button:disabled{opacity:.48}
+.v2 #worldMapPanel .wm-mapcredit{bottom:4px;left:8px;right:auto;color:#bdd1e5;background:#0b213ab8;font-size:10px;border-radius:3px}
+.v2 #worldMapPanel .wm-legend{display:flex;flex-wrap:wrap;gap:8px 14px;background:#0b213a;color:#d1dfed;padding:11px 14px 13px;font-size:12px;border-top:1px solid #2f4d66}
+.v2 #worldMapPanel .wm-legend i{width:9px;height:9px}
+.v2 #worldMapPanel .wm-legend-help{font-size:11px;color:#92acc6;margin-left:auto}
+.v2 #worldMapPanel .wm-stats{border:0;border-radius:0;padding:15px 6px;gap:0;grid-template-columns:repeat(5,minmax(0,1fr));background:white}
+.v2 #worldMapPanel .wm-stats>div{border:0;border-right:1px solid #e3eaf2;background:none;padding:2px 6px}
+.v2 #worldMapPanel .wm-stats>div:last-of-type{border:0}
+.v2 #worldMapPanel .wm-stats strong{font:clamp(25px,3.3vw,37px)/1 OSDisplay,Arial,sans-serif;color:#0b203e}
+.v2 #worldMapPanel .wm-stats span{font-size:11px;color:#536981}
+.v2 #worldMapPanel .wm-detail{grid-column:2;grid-row:1/span 2;align-self:start;border:1px solid var(--atlas-border);border-radius:18px;background:#fff;padding:18px;box-shadow:0 4px 20px #163a5a08;scroll-margin-top:12px}
+.v2 #worldMapPanel .wm-detailhead{align-items:flex-start;margin-bottom:12px;gap:10px}
+.v2 #worldMapPanel .wm-detail h3{font:clamp(29px,3.1vw,43px)/1.02 OSDisplay,Arial,sans-serif;text-transform:uppercase;color:#0b203e;margin:8px 0 5px}
+.v2 #worldMapPanel .wm-detailhead p{font-size:15px;margin:0;color:#52677e}
+.v2 #worldMapPanel .wm-status{border-radius:20px;background:#edf3f9;padding:5px 9px;font-size:11px;color:#304760}
+.v2 #worldMapPanel .wm-heart{width:44px;min-height:44px;padding:0;border:1px solid #dbe4ed;border-radius:50%;font-size:24px;background:white;color:#ae4059}
+.v2 #worldMapPanel .wm-cityphoto{display:block;margin:0 0 12px}
+.v2 #worldMapPanel .wm-photo img{border-radius:11px;aspect-ratio:16/10;max-height:300px;object-fit:cover}
+.v2 #worldMapPanel .wm-photo figcaption,.v2 #worldMapPanel .wm-photo details{font-size:10px;line-height:1.35;color:#60758c}
+.v2 #worldMapPanel .wm-placeholder{min-height:150px;border-radius:12px}
+.v2 #worldMapPanel .wm-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0 16px}
+.v2 #worldMapPanel .wm-actions [data-open]{grid-column:1/-1}
+.v2 #worldMapPanel .wm-actions button{min-height:42px;border-radius:9px;font-size:13px;border:1px solid #d4dfeb;color:#17416c;background:#f5f8fc;white-space:normal}
+.v2 #worldMapPanel .wm-actions .wm-primary,.v2 #worldMapPanel .wm-primary{background:#004cad;border-color:#004cad;color:white}
+.v2 #worldMapPanel .wm-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.v2 #worldMapPanel .wm-facts div{display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:start;padding:10px 9px;border:0;border-radius:9px;background:#f0f5fa;gap:4px}
+.v2 #worldMapPanel .wm-facts dd{font:28px/1 OSDisplay,Arial,sans-serif;text-align:left;color:#102b4b}
+.v2 #worldMapPanel .wm-facts dt{font-size:11px;color:#52677e}
+.v2 #worldMapPanel .wm-sweden{background:#f0f5fc;border:0;border-radius:12px;margin:12px 0 0;padding:14px}
+.v2 #worldMapPanel .wm-sweden strong{font-size:14px}.v2 #worldMapPanel .wm-sweden div{font-size:16px;justify-content:space-between;gap:4px}
+.v2 #worldMapPanel .wm-sweden .wm-link{font-size:13px;color:#004cad;text-decoration:none}
+.v2 #worldMapPanel .wm-archive{border:0;border-top:1px solid #e1e8f0;margin-top:14px;padding:0;background:none}
+.v2 #worldMapPanel .wm-archive summary{cursor:pointer;padding:12px 0;font-size:14px;font-weight:700;color:#17416c}
+.v2 #worldMapPanel .wm-archivephotos>*:first-child{grid-column:auto}
+.v2 #worldMapPanel .wm-archivephotos{margin-bottom:0}
+.v2 #worldMapPanel .wm-story{background:#faf7ef;border:0;border-radius:11px;padding:13px;margin:12px 0 0}
+.v2 #worldMapPanel .wm-other{border-top:1px solid #e4ebf3;padding-top:10px}
+.v2 #worldMapPanel .wm-journey{grid-column:1;grid-row:2;margin:0;border:1px solid var(--atlas-border);border-radius:18px;padding:clamp(14px,2vw,22px);background:#fff}
+.v2 #worldMapPanel .wm-subhead h3{font:700 21px/1.2 Arial,sans-serif;color:#0b203e;margin:0 0 5px;letter-spacing:-.025em}
+.v2 #worldMapPanel .wm-subhead p{font-size:13px;color:#52677e}
+.v2 #worldMapPanel .wm-subhead .wm-btn{min-height:44px;border-radius:9px;font-size:13px}
+.v2 #worldMapPanel .wm-journey-active{background:#f1f5fb;border-radius:12px;padding:13px;margin-top:15px;align-items:center}
+.v2 #worldMapPanel .wm-journey-active strong{font:700 clamp(15px,2vw,22px)/1.2 Arial,sans-serif;color:#112c4a}
+.v2 #worldMapPanel .wm-yeargame{border:1px solid #d5dfeb;border-radius:20px;color:#294a69;padding:5px 10px;min-height:34px;font-size:12px}
+.v2 #worldMapPanel .wm-yeargame[aria-pressed=true]{background:#004cad;color:white}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn{border:1px solid #d2e0ed;color:#004cad;background:white;border-radius:9px;padding:1px;min-width:44px;min-height:44px}
+.v2 #worldMapPanel .wm-range-label input{accent-color:#004cad;height:30px}
+.v2 #worldMapPanel .wm-yearmarks i{background:#d9e3ed;border-radius:2px;width:3px}
+.v2 #worldMapPanel .wm-yearmarks i.past{background:#96b9e2}
+.v2 #worldMapPanel .wm-yearmarks i.active{background:#004cad}
+.v2 #worldMapPanel .wm-quickyears{gap:7px}
+.v2 #worldMapPanel .wm-quickyears .wm-btn{background:#f5f8fc;border:1px solid #d4dfec;border-radius:20px;color:#17416c;font-size:12px;min-height:37px;padding:7px 11px}
+.v2 #worldMapPanel .wm-discover{margin-top:20px;padding:18px 0;border:0;border-top:1px solid var(--atlas-border);border-radius:0}
+.v2 #worldMapPanel .wm-cards{gap:12px;padding:14px 0 8px}
+.v2 #worldMapPanel .wm-card{flex:0 0 clamp(175px,20vw,245px);border:1px solid var(--atlas-border);border-radius:12px;background:white}
+.v2 #worldMapPanel .wm-card:hover{border-color:#0054b5}
+.v2 #worldMapPanel .wm-cardbody{padding:10px}
+.v2 #worldMapPanel .wm-cardbody strong{font-size:15px;color:#0b203e}
+.v2 #worldMapPanel .wm-cardbody small{font-size:12px}
+.v2 #worldMapPanel .wm-cardcredit{font-size:9px!important;line-height:1.3}
+.v2 #worldMapPanel .wm-list{border:1px solid var(--atlas-border);border-radius:12px;padding:13px;margin-top:8px}
+.v2 #worldMapPanel .wm-list summary{font-size:15px}
+.v2 #worldMapPanel .wm-note{font-size:12px;color:#52677e}
+@media(max-width:1050px) and (min-width:851px){.v2 #worldMapPanel .wm-layout{grid-template-columns:minmax(0,1.8fr) minmax(275px,1fr);gap:12px}.v2 #worldMapPanel .wm-detail{padding:13px}.v2 #worldMapPanel .wm-stats span{font-size:10px}.v2 #worldMapPanel .wm-regions button{padding:7px 10px}}
+@media(max-width:850px){
+ .v2 #worldMapPanel .wm-layout{grid-template-columns:minmax(0,1fr);gap:15px}
+ .v2 #worldMapPanel .wm-mapgroup{grid-area:1/1}
+ .v2 #worldMapPanel .wm-detail{grid-area:2/1}
+ .v2 #worldMapPanel .wm-journey{grid-area:3/1}
+ .v2 #worldMapPanel .wm-cityphoto .wm-photo img{aspect-ratio:16/9;max-height:340px}
+ .v2 #worldMapPanel .wm-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}
+ .v2 #worldMapPanel .wm-search{grid-column:1/-1}
+ .v2 #worldMapPanel .wm-controls label{font-size:12px}
+ .v2 #worldMapPanel .wm-advancedfields{right:0}
+ .v2 #worldMapPanel .wm-tour output{width:auto;padding:14px 0}
+}
+@media(max-width:500px){
+ .v2 #worldMapPanel .wm-title{gap:12px;padding:14px 0;margin-bottom:14px;flex-direction:column;align-items:flex-start}
+ .v2 #worldMapPanel .wm-title h2{font-size:clamp(30px,8.5vw,41px);overflow-wrap:normal}
+ .v2 #worldMapPanel .wm-title p{font-size:13px}
+ .v2 #worldMapPanel .wm-title .wm-btn{font-size:12px;min-height:40px;padding:8px 10px}
+ .v2 #worldMapPanel .wm-controls{margin-bottom:12px}
+ .v2 #worldMapPanel .wm-controls :is(input,select){font-size:14px;padding:9px}
+ .v2 #worldMapPanel .wm-advanced summary,.v2 #worldMapPanel .wm-clear{font-size:12px;padding:9px;min-height:46px}
+ .v2 #worldMapPanel .wm-advancedfields{right:-55px;max-width:calc(100vw - 32px)}
+ .v2 #worldMapPanel .wm-mapgroup,.v2 #worldMapPanel .wm-detail,.v2 #worldMapPanel .wm-journey{border-radius:13px}
+ .v2 #worldMapPanel .wm-tour{grid-template-columns:40px minmax(0,1fr) 40px;gap:5px;padding:10px 9px 7px}
+ .v2 #worldMapPanel .wm-tour button{width:40px;min-height:44px;height:44px;font-size:18px}
+ .v2 #worldMapPanel .wm-tour select{font-size:13px;padding:7px 5px}
+ .v2 #worldMapPanel .wm-tour output{grid-column:1/-1;min-width:0;text-align:center;padding:0;font-size:11px}
+ .v2 #worldMapPanel .wm-map-tools{padding:8px}
+ .v2 #worldMapPanel .wm-regions{gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ .v2 #worldMapPanel .wm-regions button{flex:0 0 auto;padding:7px 9px;font-size:11px;min-height:34px}
+ .v2 #worldMapPanel .wm-zoom{right:6px;bottom:6px}
+ .v2 #worldMapPanel .wm-zoom button{min-width:37px;width:37px;min-height:37px;font-size:20px}
+ .v2 #worldMapPanel .wm-mapcredit{font-size:8px}
+ .v2 #worldMapPanel .wm-legend{font-size:10px;padding:8px;gap:6px 9px}
+ .v2 #worldMapPanel .wm-legend-help{margin-left:0;font-size:10px}
+ .v2 #worldMapPanel .wm-stats{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:11px;padding:12px 5px}
+ .v2 #worldMapPanel .wm-stats>div{border:0;padding:1px 3px}
+ .v2 #worldMapPanel .wm-stats strong{font-size:29px}
+ .v2 #worldMapPanel .wm-stats span{font-size:11px}
+ .v2 #worldMapPanel .wm-detail{padding:13px}
+ .v2 #worldMapPanel .wm-subhead h3{font-size:19px}
+ .v2 #worldMapPanel .wm-journey .wm-subhead{align-items:center;flex-wrap:nowrap}
+ .v2 #worldMapPanel .wm-journey .wm-subhead .wm-btn{padding:7px 9px;font-size:12px}
+ .v2 #worldMapPanel .wm-journey-active{padding:10px;gap:5px}
+ .v2 #worldMapPanel .wm-yeargame{font-size:11px}
+ .v2 #worldMapPanel .wm-card{flex-basis:175px}
+}
+@media(prefers-reduced-motion:reduce){.v2 #worldMapPanel *{scroll-behavior:auto!important}}
+
+@media(max-width:500px){.v2 #worldMapPanel .wm-geo-label{display:none}}
