@@ -278,6 +278,90 @@
       "registry_present": false,
       "status": "open"
     },
+    "CAN:30453": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "30453",
+          "medalist": true,
+          "name": "Chloé Dufour-Lapointe",
+          "noc": "CAN",
+          "olympediaId": "118955",
+          "original": "Chlo Dufour-Lapointe",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q454641",
+          "sport": "Freestyle Skiing",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "30453",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "CAN",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "CAN:66089": {
+      "candidates": [
+        {
+          "birthYear": 1989,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "66089",
+          "medalist": false,
+          "name": "Étienne Lalonde Turbide",
+          "noc": "CAN",
+          "olympediaId": "123970",
+          "original": "tienne Lalonde-Turbide",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q1392330",
+          "sport": "Fencing",
+          "year": "2012"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "66089",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "CAN",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "CAN:66607": {
+      "candidates": [
+        {
+          "birthYear": 1925,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "66607",
+          "medalist": true,
+          "name": "Henri-André Laperrière",
+          "noc": "CAN",
+          "olympediaId": "89424",
+          "original": "Henri Andr Laperrire",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q1605651",
+          "sport": "Ice Hockey",
+          "year": "1948"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "66607",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "CAN",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "CRO:110674": {
       "candidates": [
         {
@@ -5789,6 +5873,103 @@
       "noc": "ISL",
       "reasons": [
         "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ITA:105568": {
+      "candidates": [
+        {
+          "birthYear": 1972,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "105568",
+          "medalist": false,
+          "name": "Nathalie Santer-Bjørndalen",
+          "noc": "ITA",
+          "olympediaId": "82266",
+          "original": "Nathalie Santer (-Bjrndalen)",
+          "reason": "punctuation_or_order_change",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q272459",
+          "sport": "Biathlon",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "105568",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "ITA",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ITA:18840": {
+      "candidates": [
+        {
+          "birthYear": 1984,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "18840",
+          "medalist": true,
+          "name": "Andrea Cassarà",
+          "noc": "ITA",
+          "olympediaId": "106027",
+          "original": "Andrea Cassar",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q493618",
+          "sport": "Fencing",
+          "year": "2004"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "18840",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "ITA",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ITA:25003": {
+      "candidates": [
+        {
+          "birthYear": 1986,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "25003",
+          "medalist": true,
+          "name": "Francesca Dallapè",
+          "noc": "ITA",
+          "olympediaId": "116026",
+          "original": "Francesca Dallap",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q459077",
+          "sport": "Diving",
+          "year": "2008"
+        },
+        {
+          "birthYear": 1986,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "25003",
+          "medalist": true,
+          "name": "Francesca Dallapé",
+          "noc": "ITA",
+          "olympediaId": "116026",
+          "original": "Francesca Dallap",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q459077",
+          "sport": "Diving",
+          "year": "2008"
+        }
+      ],
+      "first_seen": "2026-12-18T21:08:29.658049+00:00",
+      "id": "25003",
+      "last_seen": "2026-12-18T21:08:29.658049+00:00",
+      "noc": "ITA",
+      "reasons": [
+        "ambiguous_reference"
       ],
       "registry_present": false,
       "status": "open"
@@ -11710,5 +11891,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-18T17:01:13.181629+00:00"
+  "updated": "2026-12-18T21:08:29.658049+00:00"
 }

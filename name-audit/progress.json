@@ -131,16 +131,17 @@
       "reference_rows": 2272
     },
     "CAN": {
-      "added": 98,
-      "attempts": 3,
-      "candidates": 101,
-      "complete": false,
+      "added": 99,
+      "attempts": 4,
+      "candidates": 100,
+      "complete": true,
       "held": 3,
-      "last_error": "CAN: time budget; resume 1990-1995",
-      "last_run": "2026-12-17T20:56:17.939926+00:00",
+      "last_error": null,
+      "last_run": "2026-12-18T21:08:29.658049+00:00",
       "quality_version": 2,
       "raw_ids": 5562,
-      "reference_rows": 19360
+      "reference_people": 5740,
+      "reference_rows": 29487
     },
     "CHI": {
       "added": 42,
@@ -567,15 +568,16 @@
     },
     "ITA": {
       "added": 55,
-      "attempts": 3,
-      "candidates": 57,
-      "complete": false,
+      "attempts": 4,
+      "candidates": 56,
+      "complete": true,
       "held": 3,
-      "last_error": "ITA: time budget; resume 1970-1975",
-      "last_run": "2026-12-17T20:56:17.939926+00:00",
+      "last_error": null,
+      "last_run": "2026-12-18T21:08:29.658049+00:00",
       "quality_version": 2,
       "raw_ids": 5528,
-      "reference_rows": 22051
+      "reference_people": 5634,
+      "reference_rows": 25830
     },
     "JAM": {
       "added": 0,
@@ -653,6 +655,19 @@
       "raw_ids": 561,
       "reference_people": 708,
       "reference_rows": 1579
+    },
+    "LIB": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_error": "insufficient unique reference persons",
+      "last_run": "2026-12-18T21:08:29.658049+00:00",
+      "quality_version": 2,
+      "raw_ids": 176,
+      "reference_people": 0,
+      "reference_rows": 0
     },
     "LIE": {
       "added": 25,
@@ -940,6 +955,19 @@
       "reference_people": 4138,
       "reference_rows": 10512
     },
+    "SCG": {
+      "added": 32,
+      "attempts": 1,
+      "candidates": 34,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T21:08:29.658049+00:00",
+      "quality_version": 2,
+      "raw_ids": 205,
+      "reference_people": 90,
+      "reference_rows": 130
+    },
     "SEN": {
       "added": 26,
       "attempts": 1,
@@ -1199,33 +1227,41 @@
       "raw_ids": 1270,
       "reference_people": 593,
       "reference_rows": 876
+    },
+    "ZIM": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T21:08:29.658049+00:00",
+      "quality_version": 2,
+      "raw_ids": 208,
+      "reference_people": 177,
+      "reference_rows": 251
     }
   },
   "last_batch": {
-    "added": 41,
-    "candidates": 42,
-    "created": "2026-12-18T17:01:13.181629+00:00",
-    "errors": [
-      {
-        "error": "GEO: time budget; resume 2002-2003",
-        "noc": "GEO"
-      }
-    ],
-    "held": 1
+    "added": 33,
+    "candidates": 190,
+    "created": "2026-12-18T21:08:29.658049+00:00",
+    "errors": [],
+    "held": 5
   },
   "metrics": {
-    "coverage_gated_countries": 87,
+    "coverage_gated_countries": 91,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
-    "open_review_cases": 391,
-    "open_review_unique_ids": 391,
+    "open_review_cases": 397,
+    "open_review_unique_ids": 397,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8570,
-    "registered_correction_entries": 8572,
-    "unique_ids_in_coverage_gated_countries": 127732,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 127732,
-    "unique_ids_not_yet_in_coverage_gated_countries": 29645,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 29645
+    "registered_corrected_unique_raw_ids": 8603,
+    "registered_correction_entries": 8605,
+    "unique_ids_in_coverage_gated_countries": 139122,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 139122,
+    "unique_ids_not_yet_in_coverage_gated_countries": 18255,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 18255
   },
   "schema": 1
 }
