@@ -1547,6 +1547,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "ECU:19587": {
+      "candidates": [
+        {
+          "birthYear": 1966,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "19587",
+          "medalist": false,
+          "name": "Carmen Anita Chalá-Quilumba",
+          "noc": "ECU",
+          "olympediaId": "92280",
+          "original": "Carmen Anita Chal Quilumba",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q5043447",
+          "sport": "Judo",
+          "year": "2000"
+        }
+      ],
+      "first_seen": "2026-12-18T17:01:13.181629+00:00",
+      "id": "19587",
+      "last_seen": "2026-12-18T17:01:13.181629+00:00",
+      "noc": "ECU",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "ESP:13852": {
       "candidates": [
         {
@@ -11682,5 +11710,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-18T11:40:11.479868+00:00"
+  "updated": "2026-12-18T17:01:13.181629+00:00"
 }

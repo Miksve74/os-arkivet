@@ -168,6 +168,19 @@
       "reference_people": 3689,
       "reference_rows": 5688
     },
+    "CMR": {
+      "added": 12,
+      "attempts": 1,
+      "candidates": 12,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T17:01:13.181629+00:00",
+      "quality_version": 2,
+      "raw_ids": 242,
+      "reference_people": 236,
+      "reference_rows": 411
+    },
     "COL": {
       "added": 27,
       "attempts": 1,
@@ -245,6 +258,19 @@
       "raw_ids": 312,
       "reference_people": 234,
       "reference_rows": 443
+    },
+    "ECU": {
+      "added": 22,
+      "attempts": 1,
+      "candidates": 23,
+      "complete": true,
+      "held": 1,
+      "last_error": null,
+      "last_run": "2026-12-18T17:01:13.181629+00:00",
+      "quality_version": 2,
+      "raw_ids": 220,
+      "reference_people": 219,
+      "reference_rows": 398
     },
     "EGY": {
       "added": 0,
@@ -375,6 +401,13 @@
       "raw_ids": 1360,
       "reference_people": 1694,
       "reference_rows": 2488
+    },
+    "GEO": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "GEO: time budget; resume 2002-2003",
+      "last_run": "2026-12-18T17:01:13.181629+00:00",
+      "quality_version": 2
     },
     "GER": {
       "added": 344,
@@ -791,11 +824,17 @@
       "reference_rows": 611
     },
     "PHI": {
-      "attempts": 1,
-      "complete": false,
-      "last_error": "PHI: time budget; resume 2010-2015",
-      "last_run": "2026-12-16T23:12:19.417120+00:00",
-      "quality_version": 2
+      "added": 7,
+      "attempts": 2,
+      "candidates": 7,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-18T17:01:13.181629+00:00",
+      "quality_version": 2,
+      "raw_ids": 424,
+      "reference_people": 350,
+      "reference_rows": 522
     },
     "POL": {
       "added": 584,
@@ -851,12 +890,12 @@
     },
     "ROC": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-16T16:09:47.106911+00:00",
+      "last_run": "2026-12-18T17:01:13.181629+00:00",
       "quality_version": 2,
       "raw_ids": 560,
       "reference_people": 0,
@@ -1163,25 +1202,30 @@
     }
   },
   "last_batch": {
-    "added": 42,
-    "candidates": 1206,
-    "created": "2026-12-18T11:40:11.479868+00:00",
-    "errors": [],
-    "held": 96
+    "added": 41,
+    "candidates": 42,
+    "created": "2026-12-18T17:01:13.181629+00:00",
+    "errors": [
+      {
+        "error": "GEO: time budget; resume 2002-2003",
+        "noc": "GEO"
+      }
+    ],
+    "held": 1
   },
   "metrics": {
-    "coverage_gated_countries": 84,
+    "coverage_gated_countries": 87,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
-    "open_review_cases": 390,
-    "open_review_unique_ids": 390,
+    "open_review_cases": 391,
+    "open_review_unique_ids": 391,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8529,
-    "registered_correction_entries": 8531,
-    "unique_ids_in_coverage_gated_countries": 126851,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 126851,
-    "unique_ids_not_yet_in_coverage_gated_countries": 30526,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 30526
+    "registered_corrected_unique_raw_ids": 8570,
+    "registered_correction_entries": 8572,
+    "unique_ids_in_coverage_gated_countries": 127732,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 127732,
+    "unique_ids_not_yet_in_coverage_gated_countries": 29645,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 29645
   },
   "schema": 1
 }
