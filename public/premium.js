@@ -128,6 +128,7 @@ function hideResults(){
  const url=new URL(location.href)
  if(url.searchParams.get('view')==='results'){
    url.searchParams.delete('view')
+   url.searchParams.delete('lopp')
    history.replaceState(null,'',url)
  }
 }
@@ -243,7 +244,9 @@ async function go(key,term=''){
      startResults=mountResults(resultPage,()=>get('#logo').click())
    }
    main.hidden=true;get('#home').hidden=true;resultPage.hidden=false
-   history.replaceState(null,'','?view=results')
+   const url=new URL(location.href),resultParams=new URLSearchParams({view:'results'})
+   if(url.searchParams.get('view')==='results'&&url.searchParams.get('lopp')==='sprintstafett-damer-2026')resultParams.set('lopp','sprintstafett-damer-2026')
+   history.replaceState(null,'','?'+resultParams)
    updateSection();startResults();window.scrollTo(0,0)
    return
  }

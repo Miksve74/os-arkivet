@@ -1,6 +1,15 @@
 import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
+const sprintReplay={
+ year:2026,season:'Winter',sport:'Cross Country Skiing',
+ event:'Cross Country Skiing Team Sprint (Freestyle), Women',
+ key:'sprintstafett-damer-2026',id:'MyNGujgE2W4',
+ title:'Sundling och Dahlqvist tar OS-guld',
+ description:'Målgången i damernas sprintstafett · Milano Cortina 2026'
+}
+const hasReplay=row=>Number(row.year)===sprintReplay.year&&row.season===sprintReplay.season&&row.sport===sprintReplay.sport&&row.event===sprintReplay.event
+
 const country={NOR:'Norge',SWE:'Sverige',GER:'Tyskland',FIN:'Finland',ROC:'ROC',OAR:'OAR'}
 const css=`
 :host{display:block;color:#091c33;font:16px/1.45 Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2);--blue:#004ead}
@@ -44,6 +53,23 @@ h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.045em;margin:0}
 .open .plus{font-size:24px;color:var(--blue);text-align:center}
 .panel{padding:4px 10px 24px;overflow-wrap:anywhere}
 .panel h3{margin:16px 0 5px}
+.replay{max-width:620px;margin:12px 0 18px;border:1px solid #cad9e8;border-radius:12px;background:#f4f8fd;overflow:hidden}
+.panel .replay-toggle{display:flex;width:100%;align-items:center;gap:12px;padding:13px 15px;color:#0b2949;text-align:left;background:transparent}
+.panel .replay-toggle:hover{background:#e8f1fb;text-decoration:none}
+.panel .replay-toggle:focus-visible{outline-offset:-4px}
+.replay-icon{display:grid;place-items:center;flex:0 0 38px;height:38px;border-radius:50%;background:#004ead;color:white}
+.replay-icon::before{content:'';border-block:6px solid transparent;border-left:9px solid white;margin-left:2px}
+.replay-toggle[aria-expanded=true] .replay-icon::before{content:'×';border:0;margin:0;font:24px/1 Arial,sans-serif}
+.replay-copy{min-width:0;flex:1}
+.replay-kicker,.replay-caption{display:block;color:#4b617a;font-size:12px;font-weight:600;line-height:1.35}
+.replay-kicker{color:#004ead;text-transform:uppercase;letter-spacing:.08em}
+.replay-copy strong{display:block;margin:2px 0;color:#091c33;font-size:16px;line-height:1.25}
+.replay-more{flex:none;color:#004ead;white-space:nowrap;font-size:14px}
+.replay-body{padding:0 12px 11px}
+.replay-body iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:7px;background:#071d38}
+.replay-credit{display:block;margin:6px 1px 0;color:#4b617a;font-size:12px}
+@media(max-width:420px){.panel .replay-toggle{gap:9px;padding:11px 9px}.replay-icon{flex-basis:32px;height:32px}.replay-copy strong{font-size:14px}.replay-body{padding:0 7px 8px}.replay-more{font-size:12px}}
+
 .note{margin:5px 0 12px}
 .fullResultScroll{max-height:62vh;overflow:auto;overscroll-behavior:contain}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
@@ -112,6 +138,37 @@ export function mountResults(host,home){
  const city=id=>heroGames.find(g=>g.id===id)?.city||id.split('-')[1]
  const label=id=>city(id)+' '+id.split('-')[0]
  let all=[],visible=[],highlights=[],pos=0,limit=20,pending
+ let stopVideo=null
+ new MutationObserver(()=>{if(host.hidden)stopVideo?.()}).observe(host,{attributes:true,attributeFilter:['hidden']})
+ function replayCard(panel){
+   const el=text('section','replay',''),toggle=text('button','replay-toggle',''),body=text('div','replay-body','')
+   const glyph=text('span','replay-icon',''),copy=text('span','replay-copy',''),control=text('span','replay-more','Spela klipp')
+   glyph.setAttribute('aria-hidden','true')
+   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',sprintReplay.title),text('span','replay-caption',sprintReplay.description))
+   toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
+   toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
+   toggle.append(glyph,copy,control);el.append(toggle,body)
+   function stop(){
+     body.hidden=true;body.replaceChildren()
+     toggle.setAttribute('aria-expanded','false');control.textContent='Spela klipp'
+     if(stopVideo===stop)stopVideo=null
+   }
+   toggle.onclick=()=>{
+     if(!body.hidden){stop();return}
+     stopVideo?.();stopVideo=stop
+     const frame=document.createElement('iframe')
+     frame.title=sprintReplay.title+' – officiellt OS-klipp'
+     frame.referrerPolicy='strict-origin-when-cross-origin'
+     frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+     frame.allowFullscreen=true
+     frame.src='https://www.youtube-nocookie.com/embed/'+sprintReplay.id+'?playsinline=1&autoplay=1&rel=0'
+     body.replaceChildren(frame,text('small','replay-credit','Olympic Games · YouTube'))
+     body.hidden=false;toggle.setAttribute('aria-expanded','true');control.textContent='Stäng'
+   }
+   panel.addEventListener('os-close-replay',stop)
+   return el
+ }
+
  const sortDate=(a,b)=>b.year-a.year||b.date.localeCompare(a.date)||a.title.localeCompare(b.title,'sv')
  function options(select,values,first,format){
    const old=select.value
@@ -140,6 +197,7 @@ export function mountResults(host,home){
      const credits=document.createElement('details')
      credits.append(text('summary','','Källa och underlag'))
      for(const p of content.querySelectorAll(':scope > .note'))if(p.textContent.trim())credits.append(p);else p.remove()
+     if(hasReplay(row))content.prepend(replayCard(panel))
      content.append(credits)
      bindResultPeople(content)
      panel.replaceChildren(content)
@@ -163,6 +221,7 @@ export function mountResults(host,home){
      b.append(place,event,text('span','champ',r.winner),text('span','time',r.mark),plus)
      b.onclick=()=>{
        panel.hidden=!panel.hidden;b.setAttribute('aria-expanded',String(!panel.hidden));plus.textContent=panel.hidden?'+':'−'
+       if(panel.hidden)panel.dispatchEvent(new Event('os-close-replay'))
        if(!panel.hidden&&!panel.dataset.ready)expand(r,panel)
      }
      box.append(b,panel);list.append(box)
@@ -170,6 +229,7 @@ export function mountResults(host,home){
    q('#more').hidden=limit>=visible.length
  }
  function render(){
+   stopVideo?.()
    const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&(!games.value||x.id===games.value))
    visible=rows.sort((a,b)=>sort.value==='sport'?t(a.sport).localeCompare(t(b.sport),'sv')||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
    q('#total').textContent=rows.length+(rows.length===1?' gren':' grenar')
@@ -206,6 +266,14 @@ export function mountResults(host,home){
      for(const r of all)if(country[r.winner])r.winner=country[r.winner]
      if(!Array.isArray(all)||!all.length)throw Error()
      refresh()
+     if(new URLSearchParams(location.search).get('lopp')===sprintReplay.key){
+       const replay=all.find(hasReplay)
+       if(replay){
+         sport.value=replay.sport;games.value=replay.id;refresh()
+         const ix=visible.indexOf(replay)
+         if(ix>=0){if(ix>=limit){limit=ix+1;more()}list.children[ix]?.querySelector('.open')?.click()}
+       }
+     }
    }catch{
      pending=null;all=[];q('#total').textContent='Resultaten kunde inte hämtas'
      const retry=text('button','','Försök igen')
