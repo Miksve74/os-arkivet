@@ -2,7 +2,7 @@ import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
 const raceReplays=new Map()
-const editionsWithReplay={2022:'Peking 2022',2026:'Milano Cortina 2026'}
+const editionsWithReplay={2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
 const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
 const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
  raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
@@ -35,6 +35,19 @@ beijing('10 kilometres (Classical), Women','10-km-damer','9uc5pBIzMTU','Johaug v
 beijing('Relay (4 × 5 kilometres), Women','stafett-damer','SzWfRQXGIZ0','Damernas stafett 4 × 5 km','Höjdpunkter från damernas stafett','TNT Sports')
 beijing('Team Sprint (Classical), Women','sprintstafett-damer','Mdea60qxyN4','Tyskland och Sverige gör upp om guldet','Den täta spurten i damernas sprintstafett')
 beijing('30 kilometres (Freestyle), Women','30-km-damer','lEyzcgPDF9o','Johaug tar guld på tremilen','Ett klipp från damernas masstart')
+const pyeongchang=(event,key,id,title,description,source='Olympic Games',start,end)=>addReplay('Cross Country Skiing '+event,key,id,title,description,source,start,end,2018)
+pyeongchang("Skiathlon (30 kilometres), Men","skiathlon-herrar","HFUf3O1y9mc","Krüger kör upp sig till guld","Höjdpunkter från herrarnas skiathlon")
+pyeongchang("Sprint (Classical), Men","sprint-herrar","HIkp3LIAqvs","Klæbo vinner den klassiska sprinten","Höjdpunkter från herrarnas sprint","TNT Sports")
+pyeongchang("15 kilometres (Freestyle), Men","15-km-herrar","NSXhixkxAnQ","Cologna tar sitt tredje raka 15 km-guld","Höjdpunkter från herrarnas 15 km fristil","TNT Sports")
+pyeongchang("Relay (4 × 10 kilometres), Men","stafett-herrar","uScq2krDyZc","Norge vinner herrarnas stafett","Höjdpunkter från 4 × 10 km")
+pyeongchang("Team Sprint (Freestyle), Men","sprintstafett-herrar","FPtE7ITSeQQ","Sundby och Klæbo tar guld","Höjdpunkter från herrarnas sprintstafett")
+pyeongchang("50 kilometres (Classical), Men","50-km-herrar","fW5k7_oxdrs","Niskanen vinner den klassiska femmilen","Höjdpunkter från herrarnas masstart")
+pyeongchang("Skiathlon (15 kilometres), Women","skiathlon-damer","MAuOIuRVQn0","Charlotte Kalla tar OS-guld","Höjdpunkter från damernas skiathlon")
+pyeongchang("Sprint (Classical), Women","sprint-damer","9fnQv4M2l90","Stina Nilsson tar OS-guld i sprint","Höjdpunkter från damernas klassiska sprint","TNT Sports")
+pyeongchang("10 kilometres (Freestyle), Women","10-km-damer","fyKNX7pMXFk","Haga tar guld och Kalla silver","Höjdpunkter från damernas 10 km fristil")
+pyeongchang("Relay (4 × 5 kilometres), Women","stafett-damer","EMMa6hOD46Q","Norge tar guld och Sverige silver","Höjdpunkter från damernas stafett","TNT Sports")
+pyeongchang("Team Sprint (Freestyle), Women","sprintstafett-damer","H1ksZmGaRVA","USA tar guld och Sverige silver","Avgörandet i damernas sprintstafett")
+pyeongchang("30 kilometres (Classical), Women","30-km-damer","kt0OtQqlxUU","Bjørgen vinner tremilen","Damernas 30 km klassiskt · hela loppet")
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
@@ -345,7 +358,7 @@ export function mountResults(host,home){
      const key=new URLSearchParams(location.search).get('lopp')
      if(key){
        const replay=all.find(row=>getReplay(row)?.key===key)
-       const edition=/^langdskidor-(2022|2026)$/.exec(key)?.[1]
+       const edition=/^langdskidor-(2018|2022|2026)$/.exec(key)?.[1]
        const target=replay||(edition?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
        if(target){
          sport.value=target.sport;games.value=target.id;refresh()
