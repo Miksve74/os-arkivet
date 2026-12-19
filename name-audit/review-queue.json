@@ -6282,6 +6282,47 @@
       "registry_present": false,
       "status": "open"
     },
+    "MDA:13025": {
+      "candidates": [
+        {
+          "birthYear": 1968,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "13025",
+          "medalist": false,
+          "name": "Olga Bolșova",
+          "noc": "MDA",
+          "olympediaId": "73413",
+          "original": "Olga Bolova",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2811486",
+          "sport": "Athletics",
+          "year": "1996"
+        },
+        {
+          "birthYear": 1968,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "13025",
+          "medalist": false,
+          "name": "Olga Bolşova",
+          "noc": "MDA",
+          "olympediaId": "73413",
+          "original": "Olga Bolova",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2811486",
+          "sport": "Athletics",
+          "year": "1996"
+        }
+      ],
+      "first_seen": "2026-12-19T05:42:34.015561+00:00",
+      "id": "13025",
+      "last_seen": "2026-12-19T05:42:34.015561+00:00",
+      "noc": "MDA",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "MEX:100227": {
       "candidates": [
         {
@@ -11919,5 +11960,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-19T00:29:59.908135+00:00"
+  "updated": "2026-12-19T05:42:34.015561+00:00"
 }
