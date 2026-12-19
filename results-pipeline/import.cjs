@@ -34,6 +34,9 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  if(b.year==="2018"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"&&b.events.some(e=>/^Cross Country Skiing Team Sprint /.test(e.event))){
   raw=require("./pyeongchang-team-sprint-rosters.cjs").applyRosters(raw);
  }
+ if(b.year==="2014"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"&&b.events.some(e=>/Team Sprint$/.test(e.event))){
+  raw=require("./sochi-team-sprint-rosters.cjs").applyRosters(raw);
+ }
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
