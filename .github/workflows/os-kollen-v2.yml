@@ -1,96 +1,37 @@
-name: OS-kollen V2 preview
+name: OS-kollen V2 preview retirement
 on:
   push:
     branches: [os-kollen-v2]
+    paths: ['.github/workflows/os-kollen-v2.yml']
   workflow_dispatch:
-concurrency:
-  group: os-kollen-v2-preview
-  cancel-in-progress: true
 permissions:
   contents: read
-  actions: read
+concurrency:
+  group: os-kollen-v2-preview
+  cancel-in-progress: false
 jobs:
-  preview:
+  retire:
     if: github.ref == 'refs/heads/os-kollen-v2'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        id: checkout
         with:
-          fetch-depth: 0
           persist-credentials: false
-      - id: units
-        run: node --check public/premium.js && node data-validation/hero-games.test.mjs && node data-validation/sport-cards.test.mjs && node data-validation/discover.test.mjs && node data-validation/dossiers.test.mjs && node data-validation/countries.test.mjs && node data-validation/insights.test.mjs
-      - name: Bundle and verify local national flags
-        id: flags
+      - name: Confirm production already serves the new interface
         run: |
-          mkdir -p public/flags/modern
-          npm pack flag-icons@7.5.0 --pack-destination /tmp --silent
-          tar -xzf /tmp/flag-icons-7.5.0.tgz -C /tmp package/flags/4x3 package/LICENSE
-          cp /tmp/package/flags/4x3/*.svg public/flags/modern/
-          cp /tmp/package/LICENSE public/flags/modern/LICENSE.txt
-          python3 - <<'PY'
-          from pathlib import Path
-          import json, re
-          html = Path("public/index.html").read_text()
-          iso = json.loads(re.search(r"const iso=(\{.*?\});", html).group(1))
-          missing = [c for c in set(iso.values()) if not Path(f"public/flags/modern/{c.lower()}.svg").is_file()]
-          assert not missing, f"Missing flag SVGs: {missing}"
-          print(f"Verified {len(set(iso.values()))} modern flag mappings")
-          PY
-      - name: Validate JavaScript before deployment
-        id: javascript
+          curl -fsSL --retry 3 https://os-arkivet.web.app/ -o /tmp/live.html
+          grep -q "import('./premium.js')" /tmp/live.html
+          ! grep -q "get('classic')" /tmp/live.html
+      - name: Route the retired preview to production
         run: |
-          python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
-          node --check /tmp/os-arkivet.js
-          node --check public/sw.js
-          node data-validation/test_odd_archive.cjs
-          node --check public/world-map.mjs
-          node data-validation/test_world_map.mjs
-          node --check data-validation/build_world_photos.mjs
-          node data-validation/build_world_photos.mjs --selftest
-      - name: Test athlete spelling variants and import safety
-        id: names
-        run: |
-          node name-quality/match.cjs
-          node name-quality/release-test.cjs
-          node results-pipeline/import.cjs --selftest
-      - name: Check all medals against the published baseline
-        id: medals
-        run: |
-          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
-          python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
-          curl --fail --retry 2 -L https://os-arkivet.web.app/medal-corrections.json -o /tmp/os-previous-patches.json
-          PREVIOUS_PATCHES=/tmp/os-previous-patches.json node data-validation/test_app_medals.cjs /tmp/os-athletes.csv
-      - name: Validate result supplements
-        id: results
-        run: node data-validation/validate_result_supplements.cjs
-      - name: Build result coverage from the live publication baseline
-        id: coverage
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/firebase-hosting.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].head_sha // ""')
-          code=$(curl --silent --show-error --retry 2 -L -H 'Cache-Control: no-cache' -w '%{http_code}' 'https://os-arkivet.web.app/results-coverage.json' -o /tmp/os-prior-coverage.json)
-          if [ "$code" = 200 ]; then
-            node data-validation/build_result_coverage.cjs /tmp/os-prior-coverage.json
-          elif [ "$code" = 404 ] && { [ -z "$previous" ] || ! git cat-file -e "$previous:data-validation/build_result_coverage.cjs"; }; then
-            node data-validation/build_result_coverage.cjs
-          else
-            echo "Could not read the previous publication coverage; refusing to reset history (HTTP $code)"
-            exit 1
-          fi
-      - name: Bundle licence-verified Olympic host photographs
-        id: photos
-        run: node data-validation/build_world_photos.mjs
-      - name: Exercise navigation and results on phone, tablet and desktop
-        id: browser
-        run: |
-          python3 -m venv /tmp/os-test
-          /tmp/os-test/bin/pip install playwright==1.52.0
-          /tmp/os-test/bin/playwright install --with-deps chromium
-          /tmp/os-test/bin/python data-validation/premium_browser.py
+          mkdir -p retired
+          printf 'User-agent: *\nDisallow: /\n' > retired/robots.txt
+          cat > firebase.json <<'JSON'
+          {"hosting":{"public":"retired","redirects":[
+            {"source":"/udda-os-grenar.html","destination":"https://os-arkivet.web.app/udda-os-grenar.html","type":302},
+            {"source":"**","destination":"https://os-arkivet.web.app/","type":302}
+          ]}}
+          JSON
       - uses: FirebaseExtended/action-hosting-deploy@v0
         id: preview
         with:
@@ -98,58 +39,20 @@ jobs:
           channelId: os-kollen-v2
           expires: 30d
           projectId: os-arkivet
-      - name: Verify the deployed preview
-        id: livecheck
+      - name: Verify the old preview leads to the primary site
         env:
           URL: ${{ steps.preview.outputs.details_url }}
         run: |
-          /tmp/os-test/bin/python - <<'PY'
-          import os, urllib.parse
-          from playwright.sync_api import sync_playwright
-          url = os.environ['URL']
-          u = urllib.parse.urlsplit(url)
-          assert u.scheme == 'https' and u.hostname.startswith('os-arkivet--os-kollen-v2-') and u.hostname.endswith('.web.app')
-          with sync_playwright() as pw:
-              browser = pw.chromium.launch()
-              page = browser.new_page(viewport={'width':820,'height':1180})
-              page.goto(url, wait_until='domcontentloaded', timeout=90000)
-              page.locator('#cta').wait_for(timeout=90000)
-              page.get_by_role('button',name='Meny',exact=True).click(timeout=60000)
-              page.locator('#drawer [data-go="world"]').wait_for(timeout=30000)
-              page.goto(url.rstrip('/')+'/?world=1', wait_until='domcontentloaded', timeout=90000)
-              page.locator('.wm-map').wait_for(state='visible',timeout=150000)
-              assert page.locator('#home').is_hidden()
-              assert page.locator('.wm-marker').count() > 5
-              assert page.locator('.wm-map image').get_attribute('href') == './olympic-atlas.svg'
-              assert page.request.get(url.rstrip('/')+'/olympic-atlas.svg').ok
-              browser.close()
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          from urllib.parse import urlsplit
+          import os
+          base=os.environ['URL'].rstrip('/')
+          assert urlsplit(base).hostname.startswith('os-arkivet--os-kollen-v2-')
+          for path in ['/','/?classic=1','/udda-os-grenar.html']:
+              with urlopen(base+path,timeout=40) as response:
+                  print('FINAL',response.url)
+                  assert urlsplit(response.url).hostname=='os-arkivet.web.app'
+                  assert urlsplit(response.url).path==path.split('?')[0]
+                  if path.startswith('/?') or path=='/': assert b"import('./premium.js')" in response.read()
           PY
-      - name: Summarise preview checks
-        if: always()
-        env:
-          URL: ${{ steps.preview.outputs.details_url }}
-        run: |
-          {
-            echo "## OS-kollen 2.0 · $GITHUB_SHA"
-            echo "- checkout · ${{ steps.checkout.outcome }}"
-            echo "- units · ${{ steps.units.outcome }}"
-            echo "- flags · ${{ steps.flags.outcome }}"
-            echo "- javascript · ${{ steps.javascript.outcome }}"
-            echo "- names · ${{ steps.names.outcome }}"
-            echo "- medals · ${{ steps.medals.outcome }}"
-            echo "- results · ${{ steps.results.outcome }}"
-            echo "- coverage · ${{ steps.coverage.outcome }}"
-            echo "- photos · ${{ steps.photos.outcome }}"
-            echo "- browser · ${{ steps.browser.outcome }}"
-            echo "- preview · ${{ steps.preview.outcome }}"
-            echo "- livecheck · ${{ steps.livecheck.outcome }}"
-            if [ "${{ steps.livecheck.outcome }}" = success ]; then
-              echo "Verified preview $URL"
-            fi
-          } | tee "$RUNNER_TEMP/preview-report.md" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: preview-report
-          path: ${{ runner.temp }}/preview-report.md
-          retention-days: 7
