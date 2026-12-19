@@ -1,0 +1,28 @@
+name: XC rosters
+on:
+  push:
+    branches: [xc-results-review]
+permissions:
+  contents: read
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/events.csv
+          curl -fsSL --retry 3 https://os-arkivet.web.app/medal-corrections.json -o /tmp/patches.json
+          python3 - <<'PY'
+          import csv,json,collections
+          data=collections.defaultdict(list)
+          patches={(p['id'],str(p['year']),p['event']):p for p in json.load(open('/tmp/patches.json')) if p.get('sport')=='Cross Country Skiing'}
+          for row in csv.DictReader(open('/tmp/events.csv',encoding='utf-8-sig')):
+              r={k.lower():v for k,v in row.items()}
+              if r['sport']!='Cross Country Skiing': continue
+              p=patches.get((r['id'],r['year'],r['event']),{})
+              data[r['year'],r['event']].append([r['id'],r['name'],p.get('noc') or r['noc'],p.get('medal') or r['medal']])
+          for (y,e),rows in sorted(data.items()):
+              print("XCJSON",json.dumps([y,e,rows],ensure_ascii=False,separators=(',',':')))
+          PY
