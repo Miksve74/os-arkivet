@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const assert=require('node:assert/strict');
 const keyOf=e=>JSON.stringify(e.slice(0,4));
-function collect(html,read){
+function collect(html,read,index=[]){
  const m=html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/);
  assert(m,'resultFiles JSON registry missing');
  const files=JSON.parse(m[1]),events=[],seen=new Set();
@@ -12,6 +12,10 @@ function collect(html,read){
   assert(d.schema===1&&[d.year,d.season,d.sport].join('|')===key&&Array.isArray(d.events),'result scope mismatch: '+key);
   for(const e of d.events){
    assert(typeof e.event==='string'&&e.event.length&&Array.isArray(e.rows)&&e.rows.length,'invalid result event: '+key);
+   const first=e.rows.find(r=>r.rank===1&&r.status==='OK')
+   const winner=first?.teamSize?first.noc:first?.name||''
+   const mark=first?.time?first.time.replace('.',','):first?.score!=null?String(first.score).replace('.',',')+' p':''
+   index.push({year:d.year,season:d.season,id:d.year+'-'+d.season,sport:d.sport,event:e.event,title:e.title||e.event,date:e.date||'',count:e.rows.length,winner,mark})
    const item=[d.year,d.season,d.sport,e.event,e.rows.length];
    assert(!seen.has(keyOf(item)),'duplicate event: '+e.event);
    seen.add(keyOf(item));events.push(item);
@@ -55,7 +59,9 @@ if(require.main===module){
  selfTest();
  if(process.argv[2]==='--test')process.exit(0);
  const previous=process.argv[2]||'',prior=previous?JSON.parse(fs.readFileSync(previous,'utf8')):null;
- const events=collect(fs.readFileSync('public/index.html','utf8'),url=>fs.readFileSync(path.join('public',url),'utf8'));
+ const index=[]
+ const events=collect(fs.readFileSync('public/index.html','utf8'),url=>fs.readFileSync(path.join('public',url),'utf8'),index);
+ fs.writeFileSync('public/result-index.json',JSON.stringify(index));
  const out=snapshot(events,prior,new Date().toISOString(),process.env.GITHUB_SHA||'local');
  fs.writeFileSync('public/results-coverage.json',JSON.stringify(out));
  console.log('Result coverage:',events.length,'events;',events.reduce((n,e)=>n+e[4],0),'rows');

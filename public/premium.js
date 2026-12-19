@@ -14,7 +14,7 @@ const sheet=document.createElement('style')
 sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{background:white}main .archiveHero{display:none}main .panel,main button{border-radius:4px}main #status{font-size:14px}'
 document.head.append(sheet)
 const people=['Charlotte Kalla','Usain Bolt','Sarah Sjöström','Johannes Høsflot Klæbo','Simone Biles']
-const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',stats:'Statistik'}
+const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat',stats:'Statistik'}
 const slides=heroGames
 ui.innerHTML=`
 <style>
@@ -76,6 +76,9 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 :focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 @media(max-width:720px){#matches{right:3vw}nav{gap:0}}
 .profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles{align-items:stretch}.profiles button{display:flex;flex-direction:column;align-items:stretch}.profiles .portrait{width:100%;flex:none}.profiles .profile-name{flex:1;text-wrap:balance}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
+nav{gap:clamp(8px,2vw,30px)}nav input{width:30%}
+@media(max-width:850px){nav{flex-wrap:wrap;gap:0;padding-bottom:9px;font-size:clamp(12px,3.55vw,16px)}nav input{width:100%}}
+@media(max-width:355px){nav{display:grid;grid-template-columns:repeat(3,1fr);font-size:14px}nav input{grid-column:1/-1}}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
@@ -111,8 +114,20 @@ topbar.append($('heading'),back)
 main.prepend(topbar)
 get('#credits').style.overflowWrap='anywhere'
 main.querySelector('footer').before($('coveragePanel'),$('status'))
+const resultPage=document.createElement('div')
+resultPage.hidden=true;resultPage.id='result-page';resultPage.setAttribute('role','main')
+root.after(resultPage)
+let startResults
+function hideResults(){
+ resultPage.hidden=true
+ const url=new URL(location.href)
+ if(url.searchParams.get('view')==='results'){
+   url.searchParams.delete('view')
+   history.replaceState(null,'',url)
+ }
+}
 function updateSection(){
- const current=document.querySelector('#nav .active')?.dataset.mode
+ const current=!resultPage.hidden?'results':document.querySelector('#nav .active')?.dataset.mode
  topbar.hidden=worldMapActive
  $('favbox').hidden=current!=='sweden'
  ui.querySelectorAll('nav button').forEach(b=>{
@@ -197,6 +212,7 @@ get('article').addEventListener('keydown',e=>{
 })
 function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
 function showArchive(){
+ hideResults()
  get('#home').hidden=true
  main.hidden=false
  updateSection()
@@ -215,6 +231,17 @@ async function go(key,term=''){
  if(id!==request)return
  notice.textContent=''
  if(worldMapActive)closeWorldMap()
+ if(key==='results'){
+   if(!startResults){
+     const {mountResults}=await import('./result-page.mjs')
+     if(id!==request)return
+     startResults=mountResults(resultPage,()=>get('#logo').click())
+   }
+   main.hidden=true;get('#home').hidden=true;resultPage.hidden=false
+   history.replaceState(null,'','?view=results')
+   updateSection();startResults();window.scrollTo(0,0)
+   return
+ }
  if(/^\d{4}-(Summer|Winter)$/.test(key)){
  const game=lookupHero(key,editions)
  if(game)openGame(game)
@@ -246,7 +273,7 @@ ui.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  const d=b.dataset
- if(b.id==='logo'){closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
+ if(b.id==='logo'){hideResults();closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person!==undefined)go('people',people[d.person])
@@ -399,6 +426,7 @@ archiveLoadPromise.then(()=>{
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
  refresh()
+ if(request===0&&new URL(location.href).searchParams.get('view')==='results')return go('results')
  if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('stats')
  const params=new URL(location.href).searchParams
  const directCountry=params.get('country')?.trim().toUpperCase()

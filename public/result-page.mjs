@@ -1,0 +1,217 @@
+import {heroGames} from './hero-games.mjs'
+import {sportPhoto} from './sport-cards.mjs'
+
+const country={NOR:'Norge',SWE:'Sverige',GER:'Tyskland',FIN:'Finland',ROC:'ROC',OAR:'OAR'}
+const css=`
+:host{display:block;color:#091c33;font:16px/1.45 Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2);--blue:#004ead}
+:host([hidden]),[hidden]{display:none!important}
+*{box-sizing:border-box}
+button,select{cursor:pointer;color:inherit;font:inherit;background:none;padding:0;border:0;min-height:44px}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #1485ef;outline-offset:3px}
+.hero{background:#071d38;color:white;position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,3vw,48px) var(--pad) 24px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 37%;z-index:-3}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#03152dfc 0%,#051931c9 32%,#06172e0a 85%),linear-gradient(0deg,#001126c9,transparent 65%);z-index:-2}
+h1,.mark{font:clamp(60px,8.5vw,120px)/.95 OSDisplay,Impact,sans-serif;transform:skew(-4deg);letter-spacing:-.02em;margin:0;text-transform:uppercase;width:fit-content}
+.mark{font-size:clamp(35px,4.4vw,63px);color:#ffda67;font-variant-numeric:tabular-nums;display:block;margin:6px 0}
+#feature{text-align:left;display:block;margin-top:clamp(22px,3vw,48px);max-width:68%}
+#feature:hover .winner{text-decoration:underline;text-underline-offset:4px}
+.winner{font-size:clamp(16px,1.8vw,23px);font-weight:bold;display:block}
+.caption{font-size:clamp(13px,1.3vw,16px);color:#eef5ff}
+.tools{position:absolute;right:var(--pad);bottom:24px;display:grid;grid-template-columns:44px 44px;gap:8px}
+.tools small{grid-column:span 2;text-align:center;font-size:11px;text-shadow:0 1px 3px #000}
+.tools button{font-size:26px;border:1px solid #ffffffac;border-radius:50%;background:#04172e9c}
+.tools button:hover{background:#004ead}
+.wrap{padding:24px var(--pad) 65px}
+.filters{display:grid;grid-template-columns:1fr 1fr .75fr auto;gap:14px;align-items:end}
+label{font-weight:bold;font-size:14px}
+select{margin-top:5px;width:100%;font-size:16px;font-weight:500;display:block;background:white;padding:0 10px;border:1px solid #b9c9d9;border-radius:5px;min-width:0;height:48px}
+label{min-width:0}
+#reset,#back,#more{color:var(--blue);font-weight:700}
+#reset{padding:0 12px}
+#reset:disabled{color:#697a8c;cursor:default}
+.totals{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:25px 0 14px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.045em;margin:0}
+#counts,.meta,.note{color:#50637a;font-size:14px}
+#list{border-top:2px solid #0a233e}
+.entry{border-bottom:1px solid #d5dee7}
+.open{display:grid;grid-template-columns:1fr 1.65fr 1.2fr .65fr 24px;align-items:center;width:100%;text-align:left;gap:16px;padding:17px 6px}
+.open:hover,.open[aria-expanded=true]{background:#f1f6fc}
+.open strong{font-size:clamp(16px,1.5vw,20px);line-height:1.25;display:block;letter-spacing:-.02em}
+.open .meta{display:block;margin-top:3px}
+.open .time{text-align:right;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.open .champ{font-size:15px;overflow-wrap:anywhere}
+.open .champ:before{content:'';display:inline-block;background:#d9a328;border-radius:100%;width:9px;height:9px;margin-right:8px}
+.open .plus{font-size:24px;color:var(--blue);text-align:center}
+.panel{padding:4px 10px 24px;overflow-wrap:anywhere}
+.panel h3{margin:16px 0 5px}
+.note{margin:5px 0 12px}
+.fullResultScroll{max-height:62vh;overflow:auto;overscroll-behavior:contain}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;border-bottom:1px solid #dae3ec;padding:7px 10px}
+th{position:sticky;top:0;background:#0b2949;color:white;font-size:14px;z-index:1}
+td:last-child:not(:nth-child(3)),th:last-child:not(:nth-child(3)){text-align:right}
+td img,td svg{width:22px;height:15px;object-fit:contain;vertical-align:middle;margin-right:5px}
+td button,.panel button{color:var(--blue);text-align:left;font-weight:bold}
+td button:hover,#back:hover,#more:hover{text-decoration:underline}
+td:nth-child(3){min-width:84px}
+td:has(button){text-align:left!important}
+.hero img{opacity:.94}
+#feature .caption{display:block}
+#feature{min-height:110px}
+.panel .note{overflow-wrap:anywhere}
+.panel td{overflow-wrap:normal}
+.panel th{white-space:nowrap}
+td{font-size:15px}
+summary{cursor:pointer;font-weight:600;color:#435b74;padding:12px 0}
+#more{margin:18px auto;display:block;border:1px solid #b4c6da;border-radius:5px;padding:0 24px}
+#back{margin-top:18px}
+@media(max-width:820px){
+.filters{grid-template-columns:1fr 1fr;gap:12px}
+.open{grid-template-columns:1fr 1.3fr auto 24px;gap:6px 12px}
+.open .champ{grid-column:2;grid-row:2}
+.open .place{grid-row:1/3}
+.open .time,.open .plus{grid-row:1/3}
+.open .time{grid-column:3}.open .plus{grid-column:4}
+}
+@media(max-width:600px){
+.hero{padding-block:24px 18px}.hero img{object-position:68% center}
+.hero:before{background:linear-gradient(90deg,#04172fdb,transparent),linear-gradient(0deg,#001227ed,transparent 90%)}
+.tools{bottom:18px}.wrap{padding-top:16px}
+#feature{max-width:calc(100% - 102px)}
+.open{grid-template-columns:1fr auto 21px;gap:5px 7px;padding:14px 0}
+.open .place{grid-column:1/4;grid-row:1;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.place strong,.place .meta{font-size:13px;margin:0;color:#44617e}
+.place .meta:before{content:'·  '}
+.open .champ{grid-row:3;grid-column:1/3;font-size:14px}
+.open .time{grid-row:2;grid-column:2;font-size:15px}
+.open .plus{grid-row:2;grid-column:3}
+.open .event .meta{display:none}
+.panel{padding-inline:0}td,th{padding:6px 4px;font-size:13px}
+td:nth-child(3){min-width:55px}
+td img,td svg{width:16px;margin-right:3px}
+select{font-size:15px;padding-inline:5px}
+.totals{gap:4px 10px;margin-top:16px}
+}
+`
+
+export function mountResults(host,home){
+ const root=host.attachShadow({mode:'open'})
+ root.innerHTML=`<style>${css}</style>
+ <div class="hero"><img alt="" hidden><h1>Resultat</h1>
+ <button id="feature" hidden></button>
+ <div class="tools" hidden><small>AI-illustration</small><button aria-label="Föregående prestation">‹</button><button aria-label="Nästa prestation">›</button></div></div>
+ <div class="wrap"><div class="filters">
+ <label>Sport<select id="discipline"></select></label>
+ <label>Olympiska spel<select id="games"></select></label>
+ <label>Sortera efter<select id="sort"><option value="recent">Nyaste OS</option><option value="old">Äldsta OS</option><option value="sport">Sport A–Ö</option></select></label>
+ <button id="reset">Återställ</button></div>
+ <div class="totals" aria-live="polite"><h2 id="total">Hämtar resultat…</h2><span id="counts"></span></div>
+ <div id="list"></div><button id="more" hidden>Visa fler grenar</button><button id="back">← Startsidan</button></div>`
+ const q=s=>root.querySelector(s),sport=q('#discipline'),games=q('#games'),sort=q('#sort'),list=q('#list'),feature=q('#feature')
+ const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
+ const city=id=>heroGames.find(g=>g.id===id)?.city||id.split('-')[1]
+ const label=id=>city(id)+' '+id.split('-')[0]
+ let all=[],visible=[],highlights=[],pos=0,limit=20,pending
+ const sortDate=(a,b)=>b.year-a.year||b.date.localeCompare(a.date)||a.title.localeCompare(b.title,'sv')
+ function options(select,values,first,format){
+   const old=select.value
+   select.replaceChildren(new Option(first,''),...values.map(v=>new Option(format(v),v)))
+   select.value=values.includes(old)?old:''
+ }
+ function banner(){
+   const row=highlights[pos]
+   feature.hidden=!row;q('.tools').hidden=!row;q('.hero img').hidden=!row
+   if(!row)return
+   q('.hero img').src=sportPhoto(row.sport)
+   feature.replaceChildren(text('span','caption',label(row.id)+' · '+t(row.sport)),text('span','mark',row.mark),text('span','winner',row.winner+' →'),text('span','caption',row.title))
+   q('.tools').querySelectorAll('button').forEach((btn,i)=>{
+     btn.hidden=highlights.length<2
+     btn.onclick=()=>{pos=(pos+(i?1:-1)+highlights.length)%highlights.length;banner()}
+   })
+ }
+ async function expand(row,panel){
+   panel.textContent='Hämtar resultat…'
+   try{
+     const data=await loadResults(row.year,row.season,row.sport)
+     const e=data.events.find(x=>x.event===row.event)
+     if(!e)throw Error('Gren saknas')
+     const content=document.createElement('div')
+     content.innerHTML=fullResultsHTML({...data,events:[e],source:e.source||data.source})
+     const credits=document.createElement('details')
+     credits.append(text('summary','','Källa och underlag'))
+     for(const p of content.querySelectorAll(':scope > .note'))if(p.textContent.trim())credits.append(p);else p.remove()
+     content.append(credits)
+     bindResultPeople(content)
+     panel.replaceChildren(content)
+     panel.dataset.ready='1'
+   }catch{
+     const retry=text('button','','Försök igen')
+     retry.onclick=()=>expand(row,panel)
+     panel.replaceChildren('Kunde inte hämta resultatet. ',retry)
+   }
+ }
+ function more(){
+   const start=list.children.length
+   for(const [i,r] of visible.slice(start,limit).entries()){
+     const box=document.createElement('div'),b=document.createElement('button'),panel=document.createElement('div')
+     box.className='entry';b.className='open';panel.className='panel';panel.hidden=true;panel.id='race-'+(i+start)
+     b.setAttribute('aria-controls',panel.id);b.setAttribute('aria-expanded','false')
+     const place=text('span','place',''),event=text('span','event','')
+     place.append(text('strong','',label(r.id)),text('span','meta',t(r.sport)))
+     event.append(text('strong','',r.title),text('span','meta',r.date))
+     const plus=text('span','plus','+');plus.setAttribute('aria-hidden','true')
+     b.append(place,event,text('span','champ',r.winner),text('span','time',r.mark),plus)
+     b.onclick=()=>{
+       panel.hidden=!panel.hidden;b.setAttribute('aria-expanded',String(!panel.hidden));plus.textContent=panel.hidden?'+':'−'
+       if(!panel.hidden&&!panel.dataset.ready)expand(r,panel)
+     }
+     box.append(b,panel);list.append(box)
+   }
+   q('#more').hidden=limit>=visible.length
+ }
+ function render(){
+   const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&(!games.value||x.id===games.value))
+   visible=rows.sort((a,b)=>sort.value==='sport'?t(a.sport).localeCompare(t(b.sport),'sv')||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
+   q('#total').textContent=rows.length+(rows.length===1?' gren':' grenar')
+   const n=new Set(rows.map(r=>r.sport)).size
+   q('#counts').textContent=n+(n===1?' sport':' sporter')+' · '+new Set(rows.map(r=>r.id)).size+' OS · '+rows.reduce((sum,r)=>sum+r.count,0).toLocaleString('sv-SE')+' resultatrader'
+   q('#reset').disabled=!sport.value&&!games.value&&sort.value==='recent'
+   limit=20;list.replaceChildren();more()
+   highlights=visible.filter(x=>x.mark&&x.winner&&sportPhoto(x.sport))
+   pos=Math.floor(Math.random()*highlights.length)||0;banner()
+ }
+ function refresh(){
+   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>t(a).localeCompare(t(b),'sv'))
+   options(sport,sports,'Alla sporter',t)
+   const ids=[...new Set(all.filter(r=>!sport.value||sport.value===r.sport).sort(sortDate).map(r=>r.id))]
+   options(games,ids,'Alla OS',label)
+   render()
+ }
+ sport.onchange=games.onchange=refresh;sort.onchange=render
+ q('#reset').onclick=()=>{games.value=sport.value='';sort.value='recent';refresh()}
+ q('#back').onclick=home
+ q('#more').onclick=()=>{limit+=20;more()}
+ feature.onclick=()=>{
+   const i=visible.indexOf(highlights[pos]);if(i<0)return
+   if(i>=limit){limit=i+1;more()}
+   const b=list.children[i].querySelector('button')
+   if(b.getAttribute('aria-expanded')==='false')b.click()
+   b.focus({preventScroll:true});b.scrollIntoView({block:'start'})
+ }
+ async function init(){
+   try{
+     const response=await fetch('./result-index.json',{cache:'no-store'})
+     if(!response.ok)throw Error()
+     all=await response.json()
+     for(const r of all)if(country[r.winner])r.winner=country[r.winner]
+     if(!Array.isArray(all)||!all.length)throw Error()
+     refresh()
+   }catch{
+     pending=null;all=[];q('#total').textContent='Resultaten kunde inte hämtas'
+     const retry=text('button','','Försök igen')
+     retry.onclick=()=>{list.replaceChildren();pending=init()}
+     list.replaceChildren(retry)
+   }
+ }
+ return ()=>{if(!pending)pending=init();else if(highlights.length){pos=(pos+1)%highlights.length;banner()}}
+}
