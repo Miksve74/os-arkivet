@@ -1,4 +1,4 @@
-const C='os-arkivet-premium-35';
+const C='os-arkivet-premium-36';
 const shell=['./','./index.html','./premium.js','./result-page.mjs','./result-index.json','./results-view.mjs','./athlete-profile.js','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./discover.mjs','./dossiers.mjs','./countries.mjs','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -13,7 +13,9 @@ self.addEventListener('fetch',e=>{
    if(r.ok){try{const c=await caches.open(C);await c.put(req,r.clone());}catch{}}
    return r;
   }catch(err){
-   const c=await caches.open(C);const cached=await c.match(req);
+   const c=await caches.open(C);const cached=await c.match(req)||(
+    u.searchParams.has('v')&&['/premium.js','/result-page.mjs'].includes(u.pathname)
+      ?await c.match(new URL(u.pathname,u.origin)):null);
    if(cached)return cached;
    if(req.mode==='navigate'){const page=await c.match('./index.html');if(page)return page;}
    throw err;
