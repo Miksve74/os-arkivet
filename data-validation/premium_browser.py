@@ -80,13 +80,32 @@ with sync_playwright() as pw:
     assert [(s['g'],s['s'],s['b'],s['events']) for s in kalla[0]['seasons']] == [(1,1,0,5),(1,2,0,4),(1,3,0,5),(0,0,0,3)]
     assert page.evaluate("""['Charlotte Kalla','Marina Charlotte Kalla'].every(q=>findSuggestions(q).length===1 && findSuggestions(q)[0].name==='Charlotte Kalla')""")
     # Homepage ranks unique canonical identities by total, then gold and silver.
-    expect(page.locator('#top-profiles button')).to_have_count(30)
+    expect(page.locator('#top-profiles button')).to_have_count(60)
     assert page.evaluate("""() => {
       const rail=document.body.firstElementChild.shadowRoot.querySelector('#top-profiles');
       const cards=[...rail.children];
-      const expected=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30);
-      return cards.every((c,i)=>c.dataset.profileId===expected[i].id&&Number(c.dataset.medals)===expected[i].summary.total)&&new Set(cards.map(c=>c.dataset.profileId)).size===30;
+      const expected=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,60);
+      return cards.every((c,i)=>c.dataset.profileId===expected[i].id&&Number(c.dataset.medals)===expected[i].summary.total)&&new Set(cards.map(c=>c.dataset.profileId)).size===60;
     }""")
+    for title, season in [('Sommar-OS', 'Summer'), ('Vinter-OS', 'Winter')]:
+        button(title).click()
+        expect(button(title)).to_have_attribute('aria-pressed', 'true')
+        expect(page.locator('#top-profiles button')).to_have_count(60)
+        assert page.evaluate("""season => {
+            const rail=document.body.firstElementChild.shadowRoot.querySelector('#top-profiles');
+            const scope=personList.filter(p=>p.summary.total)
+              .map(p=>summarizePerson(p,p.records.filter(r=>r.season===season))).filter(v=>v.total)
+              .sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,'sv')).slice(0,60);
+            return [...rail.children].every((c,i)=>c.dataset.profileId===scope[i].id&&Number(c.dataset.medals)===scope[i].total)
+              && rail.scrollLeft<=3;
+        }""", season)
+    expect(page.locator('#top-profiles .profile-name').first).to_have_text('Johannes Klæbo')
+    button('Utvalda').click()
+    expect(page.locator('#profile-seasons')).to_be_hidden()
+    button('Flest medaljer').click()
+    expect(button('Vinter-OS')).to_have_attribute('aria-pressed', 'true')
+    button('Totalt').click()
+    expect(page.locator('#top-profiles .profile-name').first).to_have_text('Michael Phelps')
     # Each current top athlete must have an identity-matched local biography and loadable local picture.
     missing = page.evaluate("""async () => {
       const {verifiedTopProfile}=await import('./top-profiles.mjs');
