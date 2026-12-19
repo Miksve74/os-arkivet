@@ -245,7 +245,8 @@ async function go(key,term=''){
    }
    main.hidden=true;get('#home').hidden=true;resultPage.hidden=false
    const url=new URL(location.href),resultParams=new URLSearchParams({view:'results'})
-   if(url.searchParams.get('view')==='results'&&url.searchParams.get('lopp')==='sprintstafett-damer-2026')resultParams.set('lopp','sprintstafett-damer-2026')
+   const race=url.searchParams.get('lopp')
+   if(url.searchParams.get('view')==='results'&&/^(?:langdskidor|(?:[a-z0-9-]+)-(?:damer|herrar))-2026$/.test(race||''))resultParams.set('lopp',race)
    history.replaceState(null,'','?'+resultParams)
    updateSection();startResults();window.scrollTo(0,0)
    return

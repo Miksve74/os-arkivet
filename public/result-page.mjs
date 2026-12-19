@@ -1,14 +1,28 @@
 import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
-const sprintReplay={
- year:2026,season:'Winter',sport:'Cross Country Skiing',
- event:'Cross Country Skiing Team Sprint (Freestyle), Women',
- key:'sprintstafett-damer-2026',id:'MyNGujgE2W4',
- title:'Sundling och Dahlqvist tar OS-guld',
- description:'Målgången i damernas sprintstafett · Milano Cortina 2026'
+const raceReplays=new Map()
+const replayScope={year:2026,season:'Winter',sport:'Cross Country Skiing',edition:'Milano Cortina 2026'}
+const addReplay=(event,key,id,title,description,source,start,end)=>{
+ raceReplays.set(event,{key:key+'-2026',id,title,description,source,start,end})
 }
-const hasReplay=row=>Number(row.year)===sprintReplay.year&&row.season===sprintReplay.season&&row.sport===sprintReplay.sport&&row.event===sprintReplay.event
+const klaeboBestOf='po56zWBC0As'
+const men=(event,key,title,start,end)=>addReplay('Cross Country Skiing '+event+', Men',key+'-herrar',klaeboBestOf,title,'Ur sammandraget av Klæbos sex OS-guld','Eurosport France',start,end)
+men('Skiathlon (20 kilometres)','skiathlon','Klæbo inleder med guld i skiathlon',0,95)
+men('Sprint (Classical)','sprint','Klæbo vinner den klassiska sprinten',95,177)
+men('10 kilometres (Freestyle)','10-km','Klæbo tar guld på 10 km fristil',177,310)
+men('Relay (4 × 7.5 kilometres)','stafett','Norge vinner herrarnas stafett',310,373)
+men('Team Sprint (Freestyle)','sprintstafett','Norge tar guld i sprintstafetten',373,443)
+men('50 kilometres (Classical)','50-km','Klæbo avslutar med guld på femmilen',443)
+const women=(event,key,id,title,description,source,start,end)=>addReplay('Cross Country Skiing '+event+', Women',key+'-damer',id,title,description,source,start,end)
+women('Skiathlon (20 kilometres)','skiathlon','8FziuunMtFc','Karlsson och Andersson tar guld och silver','Damernas skiathlon','Eurosport France')
+women('10 kilometres (Freestyle)','10-km','I3FYYswg6Y0','Frida Karlsson vinner 10 km fristil','Damernas 10 km fristil','Olympic Games')
+women('Relay (4 × 7.5 kilometres)','stafett','as099ifKXXE','Ebba Anderssons dramatiska stafettsträcka','Ett ögonblick ur damernas stafett','Olympic Games')
+women('Sprint (Classical)','sprint','Sj2iofEkSog','Linn Svahn leder en svensk trippel','Damernas sprintfinal · ur OS-kanalens sammandrag','Olympic Games',283,319)
+women('50 kilometres (Classical)','50-km','Sj2iofEkSog','Ebba Andersson tar guld på femmilen','Damernas 50 km · ur OS-kanalens sammandrag','Olympic Games',192,282)
+women('Team Sprint (Freestyle)','sprintstafett','MyNGujgE2W4','Sundling och Dahlqvist tar OS-guld','Målgången i damernas sprintstafett','Olympic Games')
+const isReplayEdition=row=>Number(row.year)===replayScope.year&&row.season===replayScope.season&&row.sport===replayScope.sport
+const getReplay=row=>isReplayEdition(row)?raceReplays.get(row.event):undefined
 
 let playerAPI
 function loadPlayerAPI(){
@@ -158,14 +172,14 @@ export function mountResults(host,home){
  let all=[],visible=[],highlights=[],pos=0,limit=20,pending
  let stopVideo=null
  new MutationObserver(()=>{if(host.hidden)stopVideo?.()}).observe(host,{attributes:true,attributeFilter:['hidden']})
- function replayCard(panel){
+ function replayCard(panel,clip){
    const el=text('section','replay',''),toggle=text('button','replay-toggle',''),body=text('div','replay-body','')
    const glyph=text('span','replay-icon',''),copy=text('span','replay-copy','')
    glyph.setAttribute('aria-hidden','true')
-   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',sprintReplay.title),text('span','replay-caption',sprintReplay.description))
+   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',clip.title),text('span','replay-caption',clip.description+' · '+replayScope.edition))
    toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
    toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
-   const playLabel='Spela OS-klipp: '+sprintReplay.title
+   const playLabel='Spela OS-klipp: '+clip.title
    toggle.setAttribute('aria-label',playLabel)
    toggle.append(glyph,copy);el.append(toggle,body)
    let player=null,generation=0
@@ -190,13 +204,15 @@ export function mountResults(host,home){
      }
      try{
        const frame=document.createElement('iframe')
-       frame.title=sprintReplay.title+' – officiellt OS-klipp'
+       frame.title=clip.title+' – officiellt OS-klipp'
        frame.referrerPolicy='strict-origin-when-cross-origin'
        frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
        frame.allowFullscreen=true
-       const origin=encodeURIComponent(location.origin)
-       frame.src='https://www.youtube-nocookie.com/embed/'+sprintReplay.id+'?playsinline=1&autoplay=1&rel=0&enablejsapi=1&origin='+origin
-       body.replaceChildren(frame,text('small','replay-credit','Olympic Games · YouTube'))
+       const playback=new URLSearchParams({playsinline:'1',autoplay:'1',rel:'0',enablejsapi:'1',origin:location.origin})
+       if(clip.start>0)playback.set('start',String(clip.start))
+       if(clip.end>0)playback.set('end',String(clip.end))
+       frame.src='https://www.youtube-nocookie.com/embed/'+clip.id+'?'+playback
+       body.replaceChildren(frame,text('small','replay-credit',clip.source+' · YouTube'))
        // Insert the inline player on the tap itself; only then load its controller.
        const yt=await loadPlayerAPI()
        if(ticket!==generation)return
@@ -243,7 +259,8 @@ export function mountResults(host,home){
      const credits=document.createElement('details')
      credits.append(text('summary','','Källa och underlag'))
      for(const p of content.querySelectorAll(':scope > .note'))if(p.textContent.trim())credits.append(p);else p.remove()
-     if(hasReplay(row))content.prepend(replayCard(panel))
+     const clip=getReplay(row)
+     if(clip)content.prepend(replayCard(panel,clip))
      content.append(credits)
      bindResultPeople(content)
      panel.replaceChildren(content)
@@ -312,11 +329,13 @@ export function mountResults(host,home){
      for(const r of all)if(country[r.winner])r.winner=country[r.winner]
      if(!Array.isArray(all)||!all.length)throw Error()
      refresh()
-     if(new URLSearchParams(location.search).get('lopp')===sprintReplay.key){
-       const replay=all.find(hasReplay)
-       if(replay){
-         sport.value=replay.sport;games.value=replay.id;refresh()
-         const ix=visible.indexOf(replay)
+     const key=new URLSearchParams(location.search).get('lopp')
+     if(key){
+       const replay=all.find(row=>getReplay(row)?.key===key)
+       const target=replay||(key==='langdskidor-2026'?all.find(isReplayEdition):null)
+       if(target){
+         sport.value=target.sport;games.value=target.id;refresh()
+         const ix=replay?visible.indexOf(replay):-1
          if(ix>=0){if(ix>=limit){limit=ix+1;more()}list.children[ix]?.querySelector('.open')?.click()}
        }
      }
