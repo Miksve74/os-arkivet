@@ -10,6 +10,24 @@ const sprintReplay={
 }
 const hasReplay=row=>Number(row.year)===sprintReplay.year&&row.season===sprintReplay.season&&row.sport===sprintReplay.sport&&row.event===sprintReplay.event
 
+let playerAPI
+function loadPlayerAPI(){
+ if(globalThis.YT?.Player)return Promise.resolve(globalThis.YT)
+ if(!playerAPI)playerAPI=new Promise((resolve,reject)=>{
+   const script=document.createElement('script')
+   script.src='https://www.youtube.com/iframe_api'
+   const finish=err=>{
+     clearInterval(interval);clearTimeout(timeout)
+     if(err){script.remove();playerAPI=null;reject(err)}else resolve(globalThis.YT)
+   }
+   const interval=setInterval(()=>{if(globalThis.YT?.Player)finish()},80)
+   const timeout=setTimeout(()=>finish(Error('Spelaren svarar inte')),9000)
+   script.addEventListener('error',()=>finish(Error('Spelaren kunde inte laddas')),{once:true})
+   document.head.append(script)
+ })
+ return playerAPI
+}
+
 const country={NOR:'Norge',SWE:'Sverige',GER:'Tyskland',FIN:'Finland',ROC:'ROC',OAR:'OAR'}
 const css=`
 :host{display:block;color:#091c33;font:16px/1.45 Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2);--blue:#004ead}
@@ -67,6 +85,7 @@ h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.045em;margin:0}
 .replay-more{flex:none;color:#004ead;white-space:nowrap;font-size:14px}
 .replay-body{padding:0 12px 11px}
 .replay-body iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:7px;background:#071d38}
+.replay-status{margin:0;padding:12px;color:#4b617a;font-size:14px}
 .replay-credit{display:block;margin:6px 1px 0;color:#4b617a;font-size:12px}
 @media(max-width:420px){.panel .replay-toggle{gap:9px;padding:11px 9px}.replay-icon{flex-basis:32px;height:32px}.replay-copy strong{font-size:14px}.replay-body{padding:0 7px 8px}.replay-more{font-size:12px}}
 
@@ -148,22 +167,39 @@ export function mountResults(host,home){
    toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
    toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
    toggle.append(glyph,copy,control);el.append(toggle,body)
+   let player=null,generation=0
    function stop(){
+     generation++;player?.destroy();player=null
      body.hidden=true;body.replaceChildren()
      toggle.setAttribute('aria-expanded','false');control.textContent='Spela klipp'
      if(stopVideo===stop)stopVideo=null
    }
-   toggle.onclick=()=>{
+   toggle.onclick=async()=>{
      if(!body.hidden){stop();return}
      stopVideo?.();stopVideo=stop
-     const frame=document.createElement('iframe')
-     frame.title=sprintReplay.title+' – officiellt OS-klipp'
-     frame.referrerPolicy='strict-origin-when-cross-origin'
-     frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
-     frame.allowFullscreen=true
-     frame.src='https://www.youtube-nocookie.com/embed/'+sprintReplay.id+'?playsinline=1&autoplay=1&rel=0'
-     body.replaceChildren(frame,text('small','replay-credit','Olympic Games · YouTube'))
-     body.hidden=false;toggle.setAttribute('aria-expanded','true');control.textContent='Stäng'
+     const ticket=++generation
+     const status=text('p','replay-status','Laddar OS-klippet…')
+     status.setAttribute('role','status')
+     body.replaceChildren(status);body.hidden=false;toggle.setAttribute('aria-expanded','true');control.textContent='Stäng'
+     function unavailable(){
+       if(ticket!==generation)return
+       generation++;player?.destroy();player=null
+       status.textContent='Klippet går inte att spela här just nu. Resultatet finns kvar nedanför.'
+       body.replaceChildren(status)
+     }
+     try{
+       const yt=await loadPlayerAPI()
+       if(ticket!==generation)return
+       const frame=document.createElement('iframe')
+       frame.title=sprintReplay.title+' – officiellt OS-klipp'
+       frame.referrerPolicy='strict-origin-when-cross-origin'
+       frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+       frame.allowFullscreen=true
+       const origin=encodeURIComponent(location.origin)
+       frame.src='https://www.youtube-nocookie.com/embed/'+sprintReplay.id+'?playsinline=1&autoplay=1&rel=0&enablejsapi=1&origin='+origin
+       body.replaceChildren(frame,text('small','replay-credit','Olympic Games · YouTube'))
+       player=new yt.Player(frame,{events:{onError:unavailable}})
+     }catch{unavailable()}
    }
    panel.addEventListener('os-close-replay',stop)
    return el
