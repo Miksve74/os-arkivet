@@ -4,7 +4,7 @@ const time=v=>typeof v==="string"&&/^\d+(?::[0-5]\d){1,2}\.\d{1,2}$/.test(v);
 function validateTeam(scope,e){
  if(e.resultProfile!=="cross-country-team"){assert(!e.rows.some(r=>r.teamOrder!=null||r.teamSize!=null||r.teamQualification!=null||r.teamStage!=null),"team metadata outside team profile");return;}
  assert(scope.season==="Winter"&&scope.sport==="Cross Country Skiing"&&e.resultType==="time"&&!e.phaseFormat&&!e.detailLevel,"unsupported team scope");
- if(["2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
+ if(["2002","2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
  const sprint=/^Cross Country Skiing Team Sprint \(Freestyle\), (Men|Women)$/.test(e.event);
  assert(sprint||/^Cross Country Skiing Relay \(4 × 7\.5 kilometres\), (Men|Women)$/.test(e.event),"unsupported team event");
  const size=sprint?2:4,groups=new Map(),names=new Set();
@@ -29,7 +29,10 @@ function validateTeam(scope,e){
 }
 // historical relay or sprint used two semifinals and ten final teams; the 2026 format is unchanged.
 function validateHistoricalTeam(e,year){
- const formats=year==="2006"?{
+ const formats=year==="2002"?{
+  "Cross Country Skiing Women's 4 x 5 kilometres Relay":{size:4,teams:15,ok:13,lap:0,special:{RUS:["DNS","final"],UKR:["DNS","final"]}},
+  "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:15,ok:15,lap:0}
+ }:year==="2006"?{
   "Cross Country Skiing Women's 4 x 5 kilometres Relay":{size:4,teams:17,ok:17,lap:0},
   "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:16,ok:15,lap:0,other:"DSQ",disqualified:["AUT"]},
   "Cross Country Skiing Women's Team Sprint":{size:2,teams:16,ok:16,lap:0},
