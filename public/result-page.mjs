@@ -47,7 +47,7 @@ pyeongchang("Sprint (Classical), Women","sprint-damer","9fnQv4M2l90","Stina Nils
 pyeongchang("10 kilometres (Freestyle), Women","10-km-damer","fyKNX7pMXFk","Haga tar guld och Kalla silver","Höjdpunkter från damernas 10 km fristil")
 pyeongchang("Relay (4 × 5 kilometres), Women","stafett-damer","EMMa6hOD46Q","Norge tar guld och Sverige silver","Höjdpunkter från damernas stafett","TNT Sports")
 pyeongchang("Team Sprint (Freestyle), Women","sprintstafett-damer","H1ksZmGaRVA","USA tar guld och Sverige silver","Avgörandet i damernas sprintstafett")
-pyeongchang("30 kilometres (Classical), Women","30-km-damer","kt0OtQqlxUU","Bjørgen vinner tremilen","Damernas 30 km klassiskt · hela loppet")
+pyeongchang("30 kilometres (Classical), Women","30-km-damer","BRmu6VWyg98","Bjørgen vinner tremilen","Ett minutklipp om Bjørgens historiska tremilsguld")
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
