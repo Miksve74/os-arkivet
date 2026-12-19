@@ -736,7 +736,9 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 
 /* Athlete career */
 .v2 #details .os-athlete-intro .career-lead{font:clamp(16px,1.8vw,19px)/1.55 Arial,sans-serif;max-width:72ch;margin:19px clamp(14px,3vw,34px) 12px;color:#192f4b;text-wrap:pretty}
-.v2 #details .os-athlete-intro:has([data-bio-details][open]) .curated-lead{display:none}
+.v2 #details .os-athlete-intro .bioDetails[open] .bioOpenText{display:none}
+.v2 #details .os-athlete-intro .bioDetails[open] .bioCloseText{display:inline}
+.v2 #details .os-athlete-intro .bioCreditDetails{overflow-wrap:anywhere}
 .v2 #details .os-athlete-intro .bioDetails{padding:0;margin-top:8px;border:0;border-bottom:1px solid #dce5ef;border-radius:0;background:white}
 .v2 #details .os-athlete-intro .bioDetails>summary{padding:10px 0;color:#004eaa}
 .v2 #details .os-athlete-intro .bioDetails [data-bio-body]{max-width:none;display:flex;flex-direction:column;gap:14px}

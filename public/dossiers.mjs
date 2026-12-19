@@ -145,15 +145,11 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
   const local=verifiedTopProfile(records)
   const first=groups[0],last=groups.at(-1),medal=groups.find(g=>g.result.total)
   const peak=groups.filter(g=>g.result.total).sort((a,b)=>b.result.total-a.result.total||b.result.g-a.result.g||b.result.s-a.result.s)[0]
-  const lead=element('p','career-lead')
   if(local?.curated?.text){
-    lead.textContent=local.curated.text
-    lead.classList.add('curated-lead')
-  }else if(first){
-    const period=groups.length===1?'Ett OS i arkivet, '+first.label:groups.length+' OS från '+first.label+' till '+last.label
-    lead.textContent=period+'. '+(peak?'Flest medaljer i '+peak.label+', '+peak.result.total+' varav '+peak.result.g+' guld.':'Inga registrerade OS-medaljer.')
+    bio.before(element('p','career-lead',local.curated.text))
+    bio.querySelector('.bioOpenText').textContent='Läs mer'
+    bio.querySelector('.bioCloseText').textContent='Visa mindre'
   }
-  bio.before(lead)
   const milestones=element('div','career-milestones')
   const steps=element('div','career-steps')
   const prev=element('button','','‹'),next=element('button','','›')

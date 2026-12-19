@@ -109,6 +109,10 @@ back.textContent='← Startsidan'
 back.onclick=()=>get('#logo').click()
 topbar.append($('heading'),back)
 main.prepend(topbar)
+for(const link of main.querySelectorAll('footer a[href]')){
+  if(link.origin!==location.origin)link.replaceWith(link.textContent+' ('+link.href+')')
+}
+get('#credits').style.overflowWrap='anywhere'
 main.querySelector('footer').before($('coveragePanel'),$('status'))
 function updateSection(){
  const current=document.querySelector('#nav .active')?.dataset.mode
@@ -436,8 +440,8 @@ function pumpPortraits(){
     if(!frame.isConnected)return
     frame.append(img)
     if(photo.illustration){const label=document.createElement('span');label.className='portrait-caption';label.textContent='Sportbild';label.title=photo.caption;frame.append(label)}
-    const credit=document.createElement('a');credit.href=photo.source;credit.target='_blank';credit.rel='noopener'
-    credit.textContent=p.name+' · '+(photo.caption?photo.caption+' · ':'')+(photo.author||'Wikimedia Commons')+' · '+photo.short
+    const credit=document.createElement('span')
+    credit.textContent=p.name+' · '+(photo.caption?photo.caption+' · ':'')+(photo.author||'Wikimedia Commons')+' · '+[photo.short,photo.source,photo.url].filter(Boolean).join(' · ')
     get('#credits').append(credit,document.createElement('br'))
    }
    img.src=photo.src

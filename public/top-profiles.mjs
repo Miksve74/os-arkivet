@@ -28,6 +28,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "En hundradel i Peking",
+        "paragraphs": [
+          "På väg in mot mål i finalen på 100 meter fjäril började Milorad Čavić glida mot väggen. Michael Phelps valde att ta ett sista, kort armtag. När de slog händerna i plattan skilde det en hundradels sekund till Phelps fördel.",
+          "Serbien protesterade. Först efter att domarna granskat målgången bild för bild stod resultatet fast. Morgonen därpå simmade Phelps fjärilssträckan i medleylagkappen och lämnade över till Jason Lezak för de sista hundra meterna."
+        ]
+      },
       "text": "Michael Phelps växte upp i Baltimore och blev en av simsportens främsta fjärils- och medleysimmare. I Peking 2008 tog han åtta guld under ett och samma OS, en prestation som överträffade Mark Spitz sju guld i München 1972. Hans sista olympiska tävlingar ägde rum i Rio 2016.",
       "title": "Michael Phelps",
       "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
@@ -62,6 +69,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Guldet som kom tillbaka",
+        "paragraphs": [
+          "Larisa Latynina gav sin första olympiska guldmedalj till sin förste tränare, Michail Sotnitjenko. Han behöll den livet ut. Efter hans död lämnade hans hustru tillbaka medaljen till Latynina.",
+          "I fristående hade Latynina en bakgrund som skilde henne från många av konkurrenterna. Hon hade börjat med balett som barn. Från Melbourne till Tokyo vann hon varje olympisk final i fristående."
+        ]
+      },
       "text": "Larisa Latynina representerade Sovjetunionen i artistisk gymnastik under tre olympiska spel, från Melbourne 1956 till Tokyo 1964. Hon vann individuell mångkamp i både Melbourne och Rom och blev sedan tränare. Hennes mångsidighet gjorde henne framgångsrik både individuellt och i lag.",
       "title": "Larisa Latynina",
       "url": "https://en.wikipedia.org/wiki/Larisa_Latynina",
@@ -99,6 +113,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Rivalen som blev arbetsgivare",
+        "paragraphs": [
+          "Nikolaj Andrianov berättade senare hur tränaren Nikolaj Tolkatjov fick honom att sluta skolka och lägga sin tid på gymnastiken. Som vuxen fick han själv en tränarroll i en av de nationer han oftast hade tävlat mot.",
+          "Det var den japanske rivalen Mitsuo Tsukahara som bjöd in honom. Från 1994 till 2002 tränade Andrianov japanska gymnaster. En av dem var Tsukaharas egen son Naoya."
+        ]
+      },
       "text": "Nikolaj Andrianov tillhörde den sovjetiska gymnastikens främsta namn under 1970-talet. I Montréal 1976 vann han individuell mångkamp och utmärkte sig även i flera redskap. Hans olympiska karriär omfattade München, Montréal och Moskva.",
       "title": "Nikolai Andrianov",
       "url": "https://en.wikipedia.org/wiki/Nikolai_Andrianov",
@@ -133,6 +154,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Skidorna under granen",
+        "paragraphs": [
+          "Johannes Høsflot Klæbo fick sina första skidor i julklapp av morfar Kåre Høsflot. Familjen flyttade från Oslo till Trondheim när Johannes var fem år. Där fortsatte morfar att följa honom i spåret och blev så småningom hans tränare.",
+          "I de branta uppförsbackarna utvecklade Klæbo ett sätt att närmast springa på skidorna. Med korta, snabba steg kunde han rycka ifrån konkurrenterna i klassiska sprintlopp. Tekniken fick namnet Klæbo-klivet."
+        ]
+      },
       "text": "Johannes Høsflot Klæbo representerar Byåsen IL och har nått stora framgångar både i sprint och på längre distanser. Han slog igenom internationellt i världscupen som ung åkare, och vann tre guld redan vid sin OS-debut i Pyeongchang 2018. I Trondheim 2025 vann han samtliga sex herrgrenar vid skid-VM.",
       "title": "Johannes Høsflot Klæbo",
       "url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
@@ -167,6 +195,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Utan gevär i Gällivare",
+        "paragraphs": [
+          "I november 2006 ställde sig Ole Einar Bjørndalen på startlinjen i Gällivare tillsammans med världens främsta längdåkare. På programmet stod 15 kilometer i fri stil med individuell start.",
+          "Här fanns inga skjutpauser och inga straffrundor. Bjørndalen vann världscuploppet på 33 minuter och 5,6 sekunder."
+        ]
+      },
       "text": "Ole Einar Bjørndalen från Norge blev en förgrundsfigur inom det moderna skidskyttet. Han förenade hög fart i skidspåret med ett effektivt skytte och vann samtliga fyra skidskyttegrenar vid vinter-OS i Salt Lake City 2002. Efter tävlingskarriären har han även arbetat som tränare.",
       "title": "Ole Einar Bjørndalen",
       "url": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
@@ -204,6 +239,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Delad seger i bygelhäst",
+        "paragraphs": [
+          "Boris Shakhlin kom till Rom som regerande olympisk mästare i bygelhäst. I finalen fick han exakt samma slutpoäng som finländaren Eugen Ekman. Båda fick kliva högst upp på prispallen.",
+          "Fyra år senare i Tokyo kom Shakhlins individuella seger i ett annat redskap. I räck tog han över titeln som japanen Takashi Ono hade vunnit vid de två föregående spelen."
+        ]
+      },
       "text": "Boris Shakhlin representerade Sovjetunionen i artistisk gymnastik. Han blev världsmästare i individuell mångkamp 1958 och tog samma titel vid OS i Rom 1960. Hans styrka i flera redskap gjorde honom till en av sin generations främsta gymnaster.",
       "title": "Boris Shakhlin",
       "url": "https://en.wikipedia.org/wiki/Boris_Shakhlin",
@@ -241,6 +283,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Värjan i vänster hand",
+        "paragraphs": [
+          "Edoardo Mangiarotti var högerhänt. Hans far Giuseppe, själv italiensk mästare i värja, lärde honom ändå att fäkta med vänster hand. Tanken var att ge motståndarna en ovan vinkel att försvara sig mot.",
+          "En av dem som kände hans fäktning bäst var storebror Dario. I Helsingfors 1952 blev Edoardo etta och Dario tvåa i individuell värja. I lagtävlingen vann de tillsammans för Italien."
+        ]
+      },
       "text": "Edoardo Mangiarotti var en italiensk fäktare med framgångar i både värja och florett. Hans olympiska karriär sträckte sig från Berlin 1936 till Rom 1960, och omfattade såväl individuella tävlingar som lagtävlingar. Han tillhörde en välkänd italiensk fäktarfamilj.",
       "title": "Edoardo Mangiarotti",
       "url": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti",
@@ -275,6 +324,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Från räcket till invigningen",
+        "paragraphs": [
+          "När Takashi Ono vann räckfinalen i Melbourne 1956 blev han den första japanska gymnasten att vinna ett individuellt OS-guld. Fyra år senare försvarade han titeln i Rom. Där lyckades Japan också slå Sovjetunionen i lagtävlingen.",
+          "Vid invigningen i Rom hade Ono burit den japanska flaggan. När spelen kom till Tokyo fick han ett annat uppdrag. Inför publiken på nationalstadion avlade han den olympiska eden för alla tävlandes räkning."
+        ]
+      },
       "text": "Takashi Ono tävlade för Japan i artistisk gymnastik vid fyra raka OS mellan 1952 och 1964. Han hade särskilda framgångar i räck och hopp och spelade också en central roll i det japanska landslagets utveckling. Vid spelen i Tokyo 1964 tävlade han på hemmaplan.",
       "title": "Takashi Ono (gymnast)",
       "url": "https://en.wikipedia.org/wiki/Takashi_Ono_(gymnast)",
@@ -312,6 +368,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Genrepet i Helsingfors",
+        "paragraphs": [
+          "Inför Paris låg finalerna på 1 500 och 5 000 meter så tätt att Paavo Nurmi bestämde sig för att prova upplägget hemma. Den 19 juni 1924 sprang han båda distanserna inom en timme på Djurgårdens idrottsplan i Helsingfors.",
+          "Han satte världsrekord på båda. När det var dags för den längre OS-finalen några veckor senare fick han möta landsmannen Ville Ritola, som redan hade vunnit 10 000 meter i Paris. Nurmi höll undan på upploppet."
+        ]
+      },
       "text": "Paavo Nurmi blev känd som en av de flygande finländarna och satte sin prägel på 1920-talets medel- och långdistanslöpning. Han använde ett systematiskt tempoarbete och slog en rad världsrekord på olika distanser. Vid OS i Paris 1924 vann han bland annat både 1 500 och 5 000 meter.",
       "title": "Paavo Nurmi",
       "url": "https://en.wikipedia.org/wiki/Paavo_Nurmi",
@@ -347,6 +410,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "En plats i fyran",
+        "paragraphs": [
+          "I Moskva 1980 satt den 18-åriga Birgit Fischer ensam i kajaken när hon vann 500 meter. I Aten 24 år senare var distansen densamma men uppgiften en annan. Nu skulle hon hålla samma rytm som tre andra paddlare.",
+          "Tillsammans med Maike Nollen, Katrin Wagner och Carolin Leonhardt vann hon finalen i fyrkajak före Ungern. I tvåkajaken bildade Fischer och Leonhardt ett eget par och slutade tvåa."
+        ]
+      },
       "text": "Birgit Fischer tävlade i kanot under en ovanligt lång olympisk karriär. Hon representerade först Östtyskland och därefter det återförenade Tyskland. Från debuten i Moskva 1980 till Aten 2004 nådde hon framgångar i både individuella lopp och besättningsklasser.",
       "title": "Birgit Fischer",
       "url": "https://en.wikipedia.org/wiki/Birgit_Fischer",
@@ -381,6 +451,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Spurten som ändrade laget",
+        "paragraphs": [
+          "På hemmaplan i Lillehammer 1994 kom Bjørn Dæhlie in på stadion tillsammans med italienaren Silvio Fauner. Efter nästan fyra mil skulle herrstafetten avgöras på upploppet. Fauner hann först över linjen.",
+          "När Norge senare lade om laget fick Thomas Alsgaard ta hand om avslutningen. I Nagano 1998 körde Dæhlie tredje sträckan och lämnade över till Alsgaard, som besegrade Italien i spurten."
+        ]
+      },
       "text": "Bjørn Dæhlie satte sin prägel på norsk längdskidåkning under 1990-talet. Han vann den totala världscupen sex gånger och tävlade vid vinterspelen i Albertville, Lillehammer och Nagano. Han var en mångsidig distansåkare med framgångar både individuellt och i stafett.",
       "title": "Bjørn Dæhlie",
       "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie",
@@ -417,6 +494,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Rekordet som stod i 18 år",
+        "paragraphs": [
+          "När Jenny Thompson ställde sig på startpallen i Sydney i augusti 1999 hade landsmaninnan Mary T. Meagher haft världsrekordet på 100 meter fjäril sedan 1981. Thompson var åtta år när Meagher satte det.",
+          "Vid Pan Pacific-mästerskapen simmade Thompson på 57,88 sekunder och slog rekordet med fem hundradelar. Året därpå var hon tillbaka i Sydney och simmade fjärilssträckan när USA vann den olympiska medleylagkappen."
+        ]
+      },
       "text": "Jenny Thompson slog igenom som amerikansk simmare och specialiserade sig på frisim och fjärilssim. Hon tävlade vid fyra raka sommar-OS från Barcelona 1992 till Aten 2004 och blev särskilt framgångsrik i stafetter. Hon hade också stora framgångar vid världsmästerskap i både lång- och kortbana.",
       "title": "Jenny Thompson",
       "url": "https://en.wikipedia.org/wiki/Jenny_Thompson",
@@ -451,6 +535,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Två bröder i samma lag",
+        "paragraphs": [
+          "När Sawao Katō kom till Mexico City för sin OS-debut fanns hans äldre bror Takeshi i samma japanska lag. Bröderna fick dela förstaplatsen i lagtävlingen. I fristående stod de åter på samma prispall, den här gången som etta och trea.",
+          "Åtta år senare var Sawao kvar i laget som i Montréal höll undan för Sovjetunionen. I den individuella mångkampen blev ordningen den omvända när Nikolaj Andrianov vann före Katō."
+        ]
+      },
       "text": "Sawao Katō tillhörde det japanska gymnastiklandslagets storhetstid. Han vann individuell mångkamp vid OS i Mexico City 1968 och München 1972 och nådde åter prispallen i Montréal 1976. Hans framgångar omfattade både individuella redskap och lagtävling.",
       "title": "Sawao Katō",
       "url": "https://en.wikipedia.org/wiki/Sawao_Kat%C5%8D",
@@ -485,6 +576,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Fyra simsätt på fyra minuter",
+        "paragraphs": [
+          "I London öppnade Ryan Lochte finalen på 400 meter medley med att simma fjärilssträckan på 55,02 sekunder. Han var först vid hundrametersvändningen och behöll ledningen genom ryggsimmet och bröstsimmet.",
+          "När han slog i väggen efter frisimmet stannade klockan på 4.05,18. Thiago Pereira från Brasilien var 3,68 sekunder efter. Michael Phelps, som vunnit distansen i de två föregående spelen, slutade fyra."
+        ]
+      },
       "text": "Ryan Lochte var en amerikansk simmare med framgångar i ryggsim och individuell medley. Han tävlade internationellt under samma period som Michael Phelps och mötte honom i flera stora mästerskapsfinaler. Lochte gjorde olympisk debut i Aten 2004.",
       "title": "Ryan Lochte",
       "url": "https://en.wikipedia.org/wiki/Ryan_Lochte",
@@ -519,6 +617,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "En hundradel från förstaplatsen",
+        "paragraphs": [
+          "I finalen på 50 meter frisim i Peking satte Dara Torres amerikanskt rekord med 24,07 sekunder. På resultattavlan stod en enda simmare före henne. Tyskan Britta Steffen hade simmat på 24,06.",
+          "Drygt en halvtimme senare var Torres tillbaka på startpallen. Nu väntade hon på att fjärilssimmaren Christine Magnuson skulle nå väggen så att hon kunde ta över på USA:s sista sträcka i medleylagkappen."
+        ]
+      },
       "text": "Dara Torres representerade USA i fem olympiska spel, med debut i Los Angeles 1984 och sista framträdandet i Peking 2008. Hennes karriär utmärktes av flera återkomster till elitnivån. I Peking tävlade hon vid 41 års ålder, bland annat på 50 meter frisim.",
       "title": "Dara Torres",
       "url": "https://en.wikipedia.org/wiki/Dara_Torres",
@@ -550,6 +655,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "När publiken stoppade finalen",
+        "paragraphs": [
+          "I räckfinalen i Aten 2004 släppte Aleksej Nemov stången sex gånger under sin serie. Fyra av flygmomenten kom i följd. När poängen 9,725 visades protesterade publiken så högljutt att tävlingen fick avbrytas.",
+          "Domarna höjde poängen till 9,762. Protesterna fortsatte och amerikanen Paul Hamm fick vänta på sin tur. Till slut klev Nemov själv upp på podiet och bad med en gest publiken att låta finalen fortsätta."
+        ]
+      },
       "text": "Aleksej Nemov var en rysk gymnast som nådde stora framgångar under 1990-talet och början av 2000-talet. I Sydney 2000 vann han den individuella mångkampen, efter att också ha blivit en av de främsta gymnasterna i Atlanta 1996. Han vann dessutom flera världs- och europamästerskapstitlar.",
       "title": "Alexei Nemov",
       "url": "https://en.wikipedia.org/wiki/Alexei_Nemov",
@@ -584,6 +696,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Från damstafett till mixedstafett",
+        "paragraphs": [
+          "Arianna Fontana var 15 år när hon körde damernas stafett över 3 000 meter i Turin. Italien kom trea. På 500 meter, som senare skulle bli hennes paradgren, slutade hon elva.",
+          "När mixedstafetten kom med på OS-programmet i Peking 2022 åkte hon i det italienska laget tillsammans med Martina Valcepina, Andrea Cassinelli och Pietro Sighel. De tog sig i mål som tvåa efter Kina."
+        ]
+      },
       "text": "Arianna Fontana har specialiserat sig på kortbaneskridsko, framför allt sprintdistansen 500 meter. Hon slog igenom på hemmaplan vid vinter-OS i Turin 2006. I Pyeongchang 2018 och Peking 2022 vann hon den individuella 500-metersgrenen.",
       "title": "Arianna Fontana",
       "url": "https://en.wikipedia.org/wiki/Arianna_Fontana",
@@ -618,6 +737,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "En titel att försvara",
+        "paragraphs": [
+          "På 100 meter ryggsim i Aten 2004 vann Natalie Coughlin före Kirsty Coventry. I Peking fyra år senare möttes Coughlin och Coventry på nytt.",
+          "Coventry, som tävlade för Zimbabwe, hade satt världsrekord i semifinalen. I finalen var Coughlin först i mål på 58,96. Hon blev den första kvinnan som försvarade en olympisk titel på distansen."
+        ]
+      },
       "text": "Natalie Coughlin blev framgångsrik inom amerikansk simning i ryggsim, frisim och medley. Under sina år vid University of California, Berkeley blev hon den första kvinnan som simmade 100 meter ryggsim i långbana på mindre än en minut. Hon tävlade vid OS i Aten, Peking och London.",
       "title": "Natalie Coughlin",
       "url": "https://en.wikipedia.org/wiki/Natalie_Coughlin",
@@ -652,6 +778,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Fyra finaler på egen hand",
+        "paragraphs": [
+          "I München simmade Mark Spitz både 100 och 200 meter i två simsätt. På 200 meter frisim var han först i mål på 1.52,78. På samma distans i fjärilssim behövde han knappt åtta sekunder till.",
+          "I lagkapperna ändrades hans uppgift. Han simmade frisim i de båda frisimslagen, men när USA ställde upp i medleylagkappen var det Spitz som tog över efter bröstsimmaren och simmade fjäril."
+        ]
+      },
       "text": "Mark Spitz var en amerikansk simmare med framgångar inom frisim och fjärilssim. Hans historiska uppvisning i München 1972 gav sju guld, samtliga med världsrekord. Rekordet för guld under ett enskilt OS stod sig i 36 år, tills Michael Phelps vann åtta i Peking 2008.",
       "title": "Mark Spitz",
       "url": "https://en.wikipedia.org/wiki/Mark_Spitz",
@@ -686,6 +819,13 @@ export const topProfiles={
       "edit": "Beskuren, förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Det sista armtaget",
+        "paragraphs": [
+          "I fjärilsfinalen på 100 meter i Seoul kom Matt Biondi ur rytmen precis före målet. Han valde att glida den sista biten. I stället nådde Anthony Nesty från Surinam väggen en hundradel före honom.",
+          "På den kortaste frisimsdistansen fanns ingen vändning att ta hjälp av. Biondi simmade bassänglängden på 22,14 sekunder och satte världsrekord i den första olympiska herrfinalen i modern tid på 50 meter frisim."
+        ]
+      },
       "text": "Matt Biondi var både vattenpolospelare och tävlingssimmare. Han blev särskilt framgångsrik i frisim och fjärilssim under 1980-talet och tävlade vid spelen i Los Angeles, Seoul och Barcelona. I Seoul 1988 vann han fem guld.",
       "title": "Matt Biondi",
       "url": "https://en.wikipedia.org/wiki/Matt_Biondi",
@@ -723,6 +863,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Protesten på prispallen",
+        "paragraphs": [
+          "I augusti 1968 gick sovjetledda trupper in i Tjeckoslovakien. Två månader senare stod Věra Čáslavská på prispallen i Mexico City efter bomfinalen. När den sovjetiska nationalsången spelades sänkte hon blicken och vände bort huvudet.",
+          "Hon gjorde samma sak efter friståendet. Där delade hon förstaplatsen med den sovjetiska gymnasten Larisa Petrik, och båda ländernas nationalsånger spelades."
+        ]
+      },
       "text": "Věra Čáslavská var en tjeckoslovakisk gymnast som vann internationella titlar i flera redskap och i mångkamp. Hon blev olympisk mångkampsmästare i Tokyo 1964 och Mexico City 1968. Hon är också ihågkommen för sitt ställningstagande under den politiska krisen i Tjeckoslovakien 1968.",
       "title": "Věra Čáslavská",
       "url": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1",
@@ -760,6 +907,13 @@ export const topProfiles={
       "edit": "Beskuren, förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Tillbaka i gymnastiksalen",
+        "paragraphs": [
+          "År 1940 vann Viktor Chukarin det ukrainska mästerskapet i gymnastik i Charkiv. Året därpå tog han värvning i Röda armén. Han sårades vid Poltava och tillbringade resten av kriget i fångenskap.",
+          "Efter kriget återupptog han träningen i Lviv. När Sovjetunionen skickade sin första trupp till ett sommar-OS var Chukarin redan 30 år. I Helsingfors vann han både hopp och bygelhäst."
+        ]
+      },
       "text": "Viktor Chukarin var en gymnast som tävlade för Sovjetunionen. Han gjorde stor olympisk framgång vid spelen i Helsingfors 1952 och Melbourne 1956, där han vann individuell mångkamp båda gångerna. Han blev också världsmästare i mångkamp 1954.",
       "title": "Viktor Chukarin",
       "url": "https://en.wikipedia.org/wiki/Viktor_Chukarin",
@@ -797,6 +951,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Tre skjutställningar på 300 meter",
+        "paragraphs": [
+          "I Stockholm tävlade Carl Osburn med militärgevär på 300 meter. Skyttarna skulle behärska tre ställningar, liggande, knästående och stående. När poängen räknats ihop slutade Osburn tvåa.",
+          "I Antwerpen var programmet uppdelat på ett annat sätt. Där kunde han tävla om en egen titel enbart i stående skytte på samma avstånd. Osburn vann den tävlingen och ingick också i USA:s segrande lag i liggande skytte."
+        ]
+      },
       "text": "Carl Osburn var amerikansk sportskytt och officer i den amerikanska flottan. Han tävlade vid OS i Stockholm 1912, Antwerpen 1920 och Paris 1924. Hans olympiska framgångar omfattade såväl individuella grenar som lagtävlingar i gevärsskytte.",
       "title": "Carl Osburn",
       "url": "https://en.wikipedia.org/wiki/Carl_Osburn",
@@ -834,6 +995,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Hopp utan ansats",
+        "paragraphs": [
+          "Ray Ewry fick polio som barn och använde under en period rullstol. Under studierna vid Purdue University blev han kapten för universitetets friidrottslag och spelade också amerikansk fotboll.",
+          "I hans specialgren stod båda fötterna stilla före upphoppet. I Paris 1900 klarade han 1,65 meter i stående höjdhopp. Samma dag tävlade han också i längdhopp och tresteg, båda utan ansats."
+        ]
+      },
       "text": "Ray Ewry var en amerikansk friidrottare som specialiserade sig på stående hopp. Han vann titlar i stående längdhopp, höjdhopp och tresteg under det tidiga 1900-talet. Han tävlade även vid extraspelen i Aten 1906, vars medaljer numera redovisas separat från de officiella olympiska spelen.",
       "title": "Ray Ewry",
       "url": "https://en.wikipedia.org/wiki/Ray_Ewry",
@@ -868,6 +1036,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Kvällen då 8,87 inte räckte",
+        "paragraphs": [
+          "I VM-finalen i Tokyo 1991 flög Carl Lewis 8,91 meter. Det var längre än Bob Beamons världsrekord från Mexico City, men medvinden var för stark för att hoppet skulle godkännas som rekord.",
+          "Mike Powell svarade med 8,95 i godkänd vind. Lewis hade två försök kvar och hoppade 8,87 och 8,84. Efter tio år utan förlust i längdhopp fick han lämna tävlingen som tvåa."
+        ]
+      },
       "text": "Carl Lewis hörde till världseliten i sprint och längdhopp under 1980- och 1990-talen. I Los Angeles 1984 vann han fyra guld på samma grenar som Jesse Owens hade gjort 1936. Han vann dessutom OS-längdhopp vid fyra raka spel, med den sista segern i Atlanta 1996.",
       "title": "Carl Lewis",
       "url": "https://en.wikipedia.org/wiki/Carl_Lewis",
@@ -905,6 +1080,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Uttagningen inför Rom",
+        "paragraphs": [
+          "Inför spelen i Rom ansåg de ungerska uttagarna att Aladár Gerevich hade blivit för gammal för landslaget. Han svarade med att utmana de andra sabelfäktarna en i taget. Han vann varje match.",
+          "I Rom missade han den individuella finalen men behöll sin plats i laget. När Ungern vann lagtävlingen var Gerevich 50 år. Han hade varit med vid varje ungersk OS-seger i lagsabel sedan 1932."
+        ]
+      },
       "text": "Aladár Gerevich var en ungersk sabelfäktare med en olympisk karriär som omfattade flera generationer. Han tävlade från Los Angeles 1932 till Rom 1960 och blev särskilt framgångsrik i Ungerns sabellag. Hans karriär är ett ovanligt exempel på långvarig elitprestation.",
       "title": "Aladár Gerevich",
       "url": "https://en.wikipedia.org/wiki/Alad%C3%A1r_Gerevich",
@@ -942,6 +1124,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "En enda motståndare",
+        "paragraphs": [
+          "I Antwerpen 1920 sköt bågskyttarna bland annat mot ett rörligt mål i form av en fågel. I den individuella tävlingen på 28 meter hade Hubert Van Innis bara en motståndare, fransmannen Léonce Quentin.",
+          "Van Innis vann både på 28 och 33 meter. När avståndet ökade till 50 meter blev det i stället fransmannen Julien Brulé som vann. I lagtävlingen på samma avstånd vann Van Innis med Belgien."
+        ]
+      },
       "text": "Hubert Van Innis var en belgisk bågskytt som tävlade vid OS i Paris 1900 och Antwerpen 1920. Grenarna i dåtidens bågskytte skilde sig från dagens internationella tävlingsformat. Van Innis blev framgångsrik både individuellt och i lag, även när han återkom till OS efter två decennier.",
       "title": "Hubert Van Innis",
       "url": "https://en.wikipedia.org/wiki/Hubert_Van_Innis",
@@ -976,6 +1165,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Från Gigolo till Wendy",
+        "paragraphs": [
+          "Under sina tre första olympiska spel red Isabell Werth samma häst. Med valacken Gigolo vann hon den individuella dressyren i Atlanta 1996. I Sydney fyra år senare kom de tvåa bakom nederländska Anky van Grunsven och Bonfire.",
+          "När Werth kom till Paris var samarbetet med stoet Wendy bara några månader gammalt. Deras kür, det fria programmet till musik, räckte till andraplatsen bakom lagkamraten Jessica von Bredow-Werndl på Dalera."
+        ]
+      },
       "text": "Isabell Werth är en tysk dressyrryttare som har tävlat med flera hästar på högsta internationella nivå. Hennes olympiska karriär började i Barcelona 1992 och omfattar sju olympiska spel till och med Paris 2024. Hon har nått stora framgångar i såväl individuell dressyr som lagtävling.",
       "title": "Isabell Werth",
       "url": "https://en.wikipedia.org/wiki/Isabell_Werth",
@@ -1010,6 +1206,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Två mil på egen hand",
+        "paragraphs": [
+          "I Pyeongchang avslutade Marit Bjørgen sin OS-karriär med en tremil i klassisk stil. Efter ungefär en mil lämnade hon tätgruppen. Där bakom fick de andra åkarna göra upp om andraplatsen.",
+          "När Bjørgen kom in på stadion kunde hon ta emot en norsk flagga på väg mot mål. Finländskan Krista Pärmäkoski var närmast bakom, nästan två minuter senare."
+        ]
+      },
       "text": "Marit Bjørgen dominerade internationell längdskidåkning under stora delar av 2000- och 2010-talen. Hon hade framgångar i både sprint och distans, blev en av de främsta åkarna i världscupens historia och avslutade sin olympiska karriär i Pyeongchang 2018.",
       "title": "Marit Bjørgen",
       "url": "https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
@@ -1047,6 +1250,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Från golvet till räcket",
+        "paragraphs": [
+          "Två år före sin OS-debut vann Akinori Nakayama VM i både fristående och räck. I den ena grenen byggde han sin serie på ett golv, i den andra runt en enda stång högt över mattan.",
+          "I Mexico City 1968 vann han barrfinalen före den sovjetiske gymnasten Michail Voronin. I räck fick de båda samma poäng och delade segern. Vid nästa VM, i Ljubljana 1970, vann han barrfinalen på egen hand."
+        ]
+      },
       "text": "Akinori Nakayama var en japansk gymnast och hade en central roll i Japans framgångar vid OS i Mexico City 1968 och München 1972. Han utmärkte sig särskilt i ringar, där han vann olympisk titel vid båda spelen. Han utbildade sig vid Chukyo University i Nagoya.",
       "title": "Akinori Nakayama",
       "url": "https://en.wikipedia.org/wiki/Akinori_Nakayama",
@@ -1081,6 +1291,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Från cricketplanen till löparbanan",
+        "paragraphs": [
+          "På William Knibb Memorial High School i Jamaica spelade Usain Bolt cricket. Det var hans crickettränare som lade märke till hur snabbt han sprang och uppmanade honom att prova friidrott.",
+          "En av tränarna som tog sig an honom var den tidigare OS-sprintern Pablo McNeil. Bolts första stora internationella seger kom på 200 meter vid junior-VM i Kingston 2002. Hemmapubliken fick se en 15-åring vinna finalen."
+        ]
+      },
       "text": "Usain Bolt från Jamaica satte sin prägel på sprintlöpningen med exceptionell toppfart. Han vann både 100 och 200 meter vid tre raka sommar-OS från Peking 2008 till Rio 2016. I Berlin 2009 satte han världsrekorden på båda distanserna.",
       "title": "Usain Bolt",
       "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
@@ -1115,6 +1332,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Jakten på Finland och Tyskland",
+        "paragraphs": [
+          "När Anna Haag skickade ut Charlotte Kalla på de sista fem kilometerna i Sotji var Sverige 25 sekunder efter täten. Framför sig hade Kalla finländskan Krista Lähteenmäki och tyskan Denise Herrmann.",
+          "Vid ingången till stadion var Kalla ikapp. På upploppet tog hon en egen linje vid sidan av de båda andra och spurtade förbi. I mål var Sverige en halv sekund före Finland."
+        ]
+      },
       "text": "Charlotte Kalla slog igenom internationellt genom segern i Tour de Ski 2008. Vid OS-debuten i Vancouver 2010 vann hon 10 kilometer fristil och fortsatte sedan att ta medaljer vid flera vinterspel. Hon körde den svenska avslutningssträckan i guldstafetten i Sotji 2014.",
       "title": "Charlotte Kalla",
       "url": "https://en.wikipedia.org/wiki/Charlotte_Kalla",
@@ -1149,6 +1373,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Två varv med raka ben",
+        "paragraphs": [
+          "Vid en tävling i Indianapolis 2021 tog Simone Biles sats mot hoppbordet, gjorde en rondat på satsbrädan och satte händerna i bordet baklänges. Efter frånskjutet roterade hon två varv med raka ben och kroppen vikt i höften.",
+          "Ingen kvinna hade tidigare klarat hoppet i tävling. När Biles utförde det på VM i Antwerpen 2023 fick det namnet Biles II i gymnastikens poängreglemente."
+        ]
+      },
       "text": "Simone Biles är en amerikansk gymnast med stora framgångar i individuell mångkamp och flera redskap. Hon blev olympisk mångkampsmästare i Rio 2016 och återkom till OS-toppen i Paris 2024. Flera av hennes avancerade gymnastikelement har fått namn efter henne.",
       "title": "Simone Biles",
       "url": "https://en.wikipedia.org/wiki/Simone_Biles",
@@ -1183,6 +1414,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Två varv med raka ben",
+        "paragraphs": [
+          "Vid en tävling i Indianapolis 2021 tog Simone Biles sats mot hoppbordet, gjorde en rondat på satsbrädan och satte händerna i bordet baklänges. Efter frånskjutet roterade hon två varv med raka ben och kroppen vikt i höften.",
+          "Ingen kvinna hade tidigare klarat hoppet i tävling. När Biles utförde det på VM i Antwerpen 2023 fick det namnet Biles II i gymnastikens poängreglemente."
+        ]
+      },
       "text": "Simone Biles är en amerikansk gymnast med stora framgångar i individuell mångkamp och flera redskap. Hon blev olympisk mångkampsmästare i Rio 2016 och återkom till OS-toppen i Paris 2024. Flera av hennes avancerade gymnastikelement har fått namn efter henne.",
       "title": "Simone Biles",
       "url": "https://en.wikipedia.org/wiki/Simone_Biles",
@@ -1214,6 +1452,13 @@ export const topProfiles={
       "edit": "Förminskad och konverterad till WebP"
     },
     "curated": {
+      "story": {
+        "heading": "Två världsrekord på två dagar",
+        "paragraphs": [
+          "I semifinalen på 100 meter fjäril vid VM i Rom 2009 simmade Sarah Sjöström på 56,44 sekunder. Därmed slog hon nederländskan Inge de Bruijns nio år gamla världsrekord.",
+          "Redan dagen därpå försvann den tiden ur rekordlistan. I finalen kapade Sjöström ytterligare 38 hundradelar och vann på 56,06. Hon hade ännu inte fyllt 16 år."
+        ]
+      },
       "text": "Sarah Sjöström är en svensk simmare som specialiserat sig på sprint i fjärils- och frisim. Hon slog igenom internationellt som tonåring och vann 100 meter fjäril vid OS i Rio 2016. I Paris 2024 vann hon både 50 och 100 meter frisim.",
       "title": "Sarah Sjöström",
       "url": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m",

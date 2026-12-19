@@ -98,6 +98,8 @@ with sync_playwright() as pw:
       const {topProfiles}=await import('./top-profiles.mjs')
       return (await Promise.all(Object.values(topProfiles).map(async p=>{
         if(!p.curated?.text||!p.photo?.source||!p.photo.short||!p.photo.src.startsWith('./athlete-portraits/'))return false
+        const story=p.curated.story
+        if(!story?.heading||story.paragraphs.length<2||story.paragraphs.some(t=>t.length<70||t.includes(p.curated.text)||/https?:|Född |medaljrikaste OS/i.test(t)))return false
         const img=new Image();img.src=p.photo.src;await img.decode()
         return img.naturalWidth>0&&(!p.photo.illustration||!!p.photo.caption)
       }))).every(Boolean)
@@ -132,8 +134,13 @@ with sync_playwright() as pw:
         assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
     expect(page.locator('#athleteEnrichment [data-bio-image]')).to_be_visible()
     page.locator('#athleteEnrichment [data-bio-details] summary').click()
-    expect(page.locator('#athleteEnrichment .bioArticle')).to_contain_text('Baltimore')
-    expect(page.locator('#athleteEnrichment .bioArticle a').first).to_be_visible()
+    expect(page.locator('.career-lead')).to_be_visible()
+    article = page.locator('#athleteEnrichment .bioArticle')
+    expect(article).to_contain_text('Čavić')
+    expect(article).not_to_contain_text('Baltimore')
+    expect(page.locator('#athleteEnrichment [data-bio-body]')).not_to_contain_text('30 juni 1985')
+    expect(page.locator('#athleteEnrichment a[href^="http"]')).to_have_count(0)
+    assert page.evaluate("Array.from(document.links).every(a=>a.origin===location.origin)")
     page.locator('#athleteEnrichment [data-bio-details] summary').click()
     expect(page.locator('.os-medal-history')).not_to_have_attribute('open','')
     assert page.locator('.os-edition-picture img').count() >= 1
@@ -144,6 +151,13 @@ with sync_playwright() as pw:
     page.locator('.os-medal-history summary').click()
     expect(page.locator('.os-medal-history table')).to_be_visible()
     assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
+    page.locator('#closeDetails').click()
+    page.locator('#top-profiles button').filter(has_text='Takashi Ono').click()
+    button('Biografi').click()
+    expect(page.locator('.career-lead')).to_be_visible()
+    expect(article).to_contain_text('olympiska eden')
+    expect(article).not_to_contain_text('fyra raka OS')
+    expect(page.locator('[data-bio-body]')).not_to_contain_text('26 juli 1931')
     page.locator('#closeDetails').click()
     for width,height in [(390,844),(820,1180),(1440,900)]:
         page.set_viewport_size(dict(width=width,height=height))
