@@ -37,6 +37,16 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  if(b.year==="2014"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"&&b.events.some(e=>/Team Sprint$/.test(e.event))){
   raw=require("./sochi-team-sprint-rosters.cjs").applyRosters(raw);
  }
+ // In the pinned CSV the US men's relay lists an extra fifth athlete.
+ // Official LOOC results p.167 and the published exchange list both confirm John Aalberg,
+ // Ben Husaby, Todd Boonstra and Luke Bodensteiner; Per Aaland's individual starts remain.
+ if(b.year==="1994"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"&&b.events.some(e=>e.event==="Cross Country Skiing Men's 4 x 10 kilometres Relay")){
+  const scope=r=>r.year==="1994"&&r.season==="Winter"&&r.sport==="Cross Country Skiing"&&r.noc==="USA"&&r.event==="Cross Country Skiing Men's 4 x 10 kilometres Relay";
+  const roster=raw.filter(scope);
+  const extra=roster.filter(r=>r.id==="6"&&r.name==="Per Knut Aaland"&&!r.medal);
+  need(roster.length===5&&extra.length===1&&roster.some(r=>r.id==="7"&&r.name==="John Aalberg"),"Unresolved 1994 US men's relay roster");
+  raw=raw.filter(r=>r!==extra[0]);
+ }
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
