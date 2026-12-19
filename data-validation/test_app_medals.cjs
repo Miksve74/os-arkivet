@@ -37,8 +37,14 @@ const official=JSON.parse(fs.readFileSync('data-validation/official_relay_2026.j
 const beforeMissing=data.length;
 const missingAudit=missingAPI.applyVerifiedMissingAthletes(data);
 assert.deepEqual(missingAudit.unresolved,[]);
-assert.equal(missingAudit.added,15);
-assert.equal(data.length,beforeMissing+15);
+const lakePlacid=missingAPI.verifiedMissingAthletes.some(x=>x.id==='local-olympedia-99332');
+assert.equal(missingAudit.added,lakePlacid?17:15);
+assert.equal(data.length,beforeMissing+(lakePlacid?17:15));
+if(lakePlacid){
+ const norway1980=data.filter(r=>r.id==='local-olympedia-99332');
+ assert.deepEqual(norway1980.map(r=>[r.year,r.noc,r.rank,r.medal]),[['1980','NOR',16,''],['1980','NOR',2,'Silver']]);
+ assert.equal(data.filter(r=>r.year==='1980'&&r.noc==='NOR'&&r.event==="Cross Country Skiing Men's 4 x 10 kilometres Relay"&&r.medal==='Silver').length,4);
+}
 const daehlie=data.filter(r=>r.id==='local-fis-12150');
 assert.equal(daehlie.length,15);
 assert.deepEqual([1992,1994,1998].map(y=>{const s=api.summarizePerson({id:'local-fis-12150',name:'Bjørn Dæhlie'},daehlie.filter(r=>r.year===String(y)));return [s.g,s.s,s.b,s.events]}),[[3,1,0,5],[2,2,0,5],[3,1,0,5]]);

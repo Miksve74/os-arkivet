@@ -207,7 +207,7 @@ if(require.main===module){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
-  const file="public/index.html",html=fs.readFileSync(file,"utf8"),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const file="public/index.html",html=require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
   const beijingStart=html.indexOf("const verifiedBeijingTeamRows="),beijingEnd=html.indexOf("const verifiedMissingAthletes=");
   if(beijingStart<0||beijingEnd<=beijingStart)throw Error("Missing verified Beijing team registry");
   const beijingAudit=new Function(html.slice(beijingStart,beijingEnd)+"return applyVerifiedBeijingTeamRows")()(raw);
