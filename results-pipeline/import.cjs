@@ -47,6 +47,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(roster.length===5&&extra.length===1&&roster.some(r=>r.id==="7"&&r.name==="John Aalberg"),"Unresolved "+b.year+" US men's relay roster");
   raw=raw.filter(r=>r!==extra[0]);
  }
+ raw=require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b);
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
