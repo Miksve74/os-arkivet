@@ -1,3 +1,4 @@
+import {attachResults} from './results-view.mjs'
 import {mountInsights} from './insights.mjs'
 import {countryStars,attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs'
@@ -432,6 +433,11 @@ archiveLoadPromise.then(()=>{
 
 
 attachCountries(document.body)
+attachResults({
+ scope:()=>JSON.stringify([mode,$('year').value,$('season').value,$('country').value,$('sport').value,favorite]),
+ history:()=>mode==='stats'||(mode==='sweden'&&favoriteView==='medals'),
+ limit:()=>limit,code:name=>countryCodes.get(name),flag:code=>flagHTML(code),drills:attachDrills
+})
 document.body.addEventListener('os-medals',({detail:rows})=>{
  const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value
  const api={
