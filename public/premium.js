@@ -282,7 +282,7 @@ ui.addEventListener('click',e=>{
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person!==undefined)go('people',people[d.person])
- else if(d.profileId){closeList();drawer(false);if(worldMapActive)closeWorldMap();openPersonById(d.profileId)}
+ else if(d.profileId)openRankedProfile(d.profileId)
  else if(d.step)slide(stepHero(index,Number(d.step)))
  else if(d.slide)slide(Number(d.slide))
 })
@@ -455,7 +455,7 @@ archiveLoadPromise.then(()=>{
  }
 }).catch(()=>{get('#notice').textContent='Det gick inte att läsa in sökregistret.'})
 const topRail=get('#top-profiles'),pickedRail=get('#picked-profiles')
-let profileTab='top', profileSeason='all', profileCards=[], profileObserver, profilesReady=false
+let profileTab='top', profileSeason='all', profileCards=[], profileObserver, profilesReady=false, quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
 const profileLabels={all:'Flest OS-medaljer totalt',Summer:'Flest medaljer i sommar-OS',Winter:'Flest medaljer i vinter-OS'}
 const PROFILE_LIMIT=60
@@ -466,7 +466,8 @@ function pumpPortraits(){
   const {p,frame}=portraitQueue.shift();if(!frame.isConnected)continue;portraitsRunning++
   ;(async()=>{try{
    const {homePortrait}=await import('./athlete-profile.js')
-   const photo=await homePortrait(p)
+   let photo=verifiedTopProfile(p.records)?.photo
+   if(!photo){if(!profilesReady)await archiveLoadPromise;if(!frame.isConnected)return;photo=await homePortrait(personIndex.get(p.id)||p)}
    if(!photo||!frame.isConnected)return
    const img=new Image();img.alt=photo.caption||'';img.decoding='async'
    img.onload=()=>{
@@ -485,6 +486,18 @@ function queuePortrait(card){
  const item=portraitTasks.get(card)
  if(!item)return
  portraitTasks.delete(card);portraitQueue.push(item);pumpPortraits()
+}
+async function openRankedProfile(id){
+ closeList();drawer(false);if(worldMapActive)closeWorldMap()
+ if(profilesReady&&personIndex.has(id)){openPersonById(id);return}
+ const pending=++request,notice=get('#notice')
+ notice.textContent='Läser in idrottarens resultat…'
+ try{
+  await archiveLoadPromise
+  if(pending!==request)return
+  if(personIndex.has(id)){notice.textContent='';openPersonById(id)}
+  else notice.textContent='Profilen kunde inte öppnas. Försök igen efter en omladdning.'
+ }catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in. Försök igen efter en omladdning.'}
 }
 function profileRail(){return profileTab==='top'?topRail:pickedRail}
 function updateProfileArrows(){
@@ -523,7 +536,7 @@ get('#profile-next').onclick=()=>stepProfiles(1)
 for(const rail of [topRail,pickedRail])rail.addEventListener('scroll',updateProfileArrows,{passive:true})
 window.addEventListener('resize',updateProfileArrows)
 function renderRankedProfiles(){
- if(!profilesReady)return
+ if(!profilesReady&&!quickProfilesReady)return
  if(!profileRankings.has(profileSeason)){
   const ranked=personList.filter(p=>p.summary.total>0)
    .map(p=>({p,summary:profileSeason==='all'?p.summary:summarizePerson(p,p.records.filter(r=>r.season===profileSeason))}))
@@ -563,10 +576,21 @@ for(const button of get('#profile-seasons').querySelectorAll('button')){
   renderRankedProfiles()
  }
 }
+fetch('./home-profiles.json',{priority:'high'}).then(response=>{
+ if(!response.ok)throw Error('Profile snapshot unavailable')
+ return response.json()
+}).then(data=>{
+ if((profilesReady&&profileCards.length)||data?.schema!==1)return
+ const lists=Object.keys(profileLabels)
+ if(!lists.every(k=>Array.isArray(data.lists?.[k])&&data.lists[k].length===PROFILE_LIMIT&&data.lists[k].every(p=>typeof p?.id==='string'&&typeof p.name==='string'&&Number.isSafeInteger(p.total)&&p.total>0&&Array.isArray(p.records))))return
+ for(const k of lists)profileRankings.set(k,data.lists[k].map(p=>({p,summary:{total:p.total}})))
+ quickProfilesReady=true
+ renderRankedProfiles()
+}).catch(()=>{}) // Full archive is the fallback when the snapshot cannot be read.
 archiveLoadPromise.then(()=>{
  profilesReady=true
- renderRankedProfiles()
-}).catch(()=>{get('#profile-status').textContent='Medaljligan kunde inte läsas in. Välj Utvalda.'})
+ if(!quickProfilesReady)renderRankedProfiles()
+}).catch(()=>{if(!quickProfilesReady)get('#profile-status').textContent='Medaljligan kunde inte läsas in. Välj Utvalda.'})
 selectProfileTab('top')
 archiveLoadPromise.then(()=>{
  const ids=['id:136632','id:13029','id:140286','id:136452','id:11495']

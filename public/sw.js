@@ -1,4 +1,4 @@
-const C='os-arkivet-premium-34';
+const C='os-arkivet-premium-35';
 const shell=['./','./index.html','./premium.js','./result-page.mjs','./result-index.json','./results-view.mjs','./athlete-profile.js','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./discover.mjs','./dossiers.mjs','./countries.mjs','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -6,7 +6,7 @@ self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==location.origin)return;
  if(u.pathname.endsWith('/results-coverage.json'))return;
- const fresh=shell.some(path=>u.pathname===path.slice(1))||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||u.pathname==='/medal-corrections.json';
+ const fresh=shell.some(path=>u.pathname===path.slice(1))||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||['/medal-corrections.json','/home-profiles.json','/athlete-name-patches.json'].includes(u.pathname);
  e.respondWith((async()=>{
   try{
    const r=await fetch(req,fresh?{cache:'no-store'}:undefined);

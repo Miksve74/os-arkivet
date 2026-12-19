@@ -108,6 +108,14 @@ jobs:
         with:
           name: released-medal-corrections
           path: public/medal-corrections.json
+      - name: Build lightweight homepage and medal rankings
+        run: |
+          if [ ! -s /tmp/os-athletes.csv ]; then
+            curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          fi
+          node data-validation/build_home_payload.cjs /tmp/os-athletes.csv
+          python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet-fast.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
+          node --check /tmp/os-arkivet-fast.js
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_OS_ARKIVET }}

@@ -1,0 +1,71 @@
+"use strict";
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const html=fs.readFileSync('public/index.html','utf8');
+function slice(start,end){
+ const a=html.indexOf(start),b=html.indexOf(end,a+start.length);
+ assert(a>=0&&b>a,`Missing archive source marker: ${start} / ${end}`);
+ return html.slice(a,b);
+}
+const names=slice('const verifiedResultNames=','\nfunction applyResultNameCorrections(');
+const rawNames=names.slice('const verifiedResultNames='.length).trim().replace(/;$/,'');
+const nameData=JSON.parse(rawNames);
+assert(Array.isArray(nameData)&&nameData.length>1000);
+const src=[
+ slice('function csv(','async function load('),
+ slice('function athleteKey(','const verifiedCorrections='),
+ slice('const verifiedCorrections=','const verifiedBeijingTeamRows='),
+ slice('const verifiedBeijingTeamRows=','const verifiedMissingAthletes='),
+ slice('const verifiedMissingAthletes=','const verifiedNonAthleteRows='),
+ slice('const verifiedNonAthleteRows=','const verifiedResultNames='),
+ slice('const verifiedResultNames=','function buildPersonIndex('),
+ slice('function correctParisGymnastNames(','function eventName('),
+ slice('const verifiedProfileIds=','const archiveLoadPromise='),
+].join('\n');
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,linkKallaRecords};')();
+const records=api.csv(fs.readFileSync(process.argv[2],'utf8'));
+assert(records.length>300000);
+const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
+for(const [fn,args] of [
+ ['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...corrections]]],
+ ['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
+ ['applyResultNameCorrections',[]],
+]){
+ const result=api[fn](records,...args);
+ // Name patches can describe names in other source editions; match the browser's behaviour.
+ if(fn!=='applyResultNameCorrections')assert.equal(result.unresolved.length,0,`Failed ${fn}`);
+}
+api.linkKallaRecords(records);
+const index=new Map(),output={schema:1,lists:{}};
+for(const r of records){
+ if(!r.name)continue;
+ const id=api.athleteKey(r);
+ if(!index.has(id))index.set(id,{id,name:r.name,records:[]});
+ index.get(id).records.push(r);
+}
+const medalists=[...index.values()].filter(p=>p.records.some(r=>['Gold','Silver','Bronze'].includes(r.medal)));
+for(const season of ['all','Summer','Winter']){
+ output.lists[season]=medalists.map(p=>({p,summary:api.summarizePerson(p,season==='all'?p.records:p.records.filter(r=>r.season===season))}))
+  .filter(x=>x.summary.total>0)
+  .sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.p.name.localeCompare(b.p.name,'sv'))
+  .slice(0,60).map(({p,summary})=>{
+   const preferred=r=>({id:r.id,...(r.canonicalAthleteId?{canonicalAthleteId:r.canonicalAthleteId}:{}),sport:r.sport,noc:r.noc});
+   const types=[...new Map(p.records.map(r=>[`${r.sport}|${r.noc}`,r])).values()];
+   return {id:p.id,name:p.name,total:summary.total,records:[preferred(p.records[0]),...types.slice(0,12).map(preferred)]};
+  });
+ assert.equal(output.lists[season].length,60);
+ assert.equal(new Set(output.lists[season].map(r=>r.id)).size,60);
+}
+assert.deepEqual(['all','Summer','Winter'].map(k=>[output.lists[k][0].id,output.lists[k][0].total]),[['id:94406',28],['id:94406',28],['id:136452',13]]);
+const patchLoad="fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()})";
+const noInline=html.replace(names,'let verifiedResultNames=[];')
+ .replace('<meta charset="utf-8">','<meta charset="utf-8"><link rel="preload" href="./home-profiles.json" as="fetch" crossorigin fetchpriority="high">')
+ .replace("return x})]).then(r=>","return x}),"+patchLoad+"]).then(r=>")
+ .replace('const resultNameAudit=applyResultNameCorrections(athletes);',"if(r[4]?.status==='fulfilled'&&Array.isArray(r[4].value))verifiedResultNames=r[4].value;else console.warn('Verified name patches unavailable');const resultNameAudit=applyResultNameCorrections(athletes);");
+assert.notEqual(noInline,html);
+assert(noInline.includes(patchLoad));
+assert(noInline.includes('verifiedResultNames=r[4].value'));
+assert(Buffer.byteLength(noInline)<500000);
+fs.writeFileSync('public/athlete-name-patches.json',rawNames+'\n');
+fs.writeFileSync('public/home-profiles.json',JSON.stringify(output)+'\n');
+fs.writeFileSync('public/index.html',noInline);
+console.log('HOME_PAYLOAD',JSON.stringify({namePatches:nameData.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));

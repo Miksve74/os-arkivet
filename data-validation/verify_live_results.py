@@ -12,6 +12,9 @@ registry = json.loads(re.search(r"const resultFiles\s*=\s*(\{[^\n]*\})\s*;", (ro
 paths = ["index.html", "sw.js", "results-coverage.json", *[p.removeprefix("./") for p in registry.values()]]
 # Verify the map module and every bundled photograph, not just the HTML.
 paths.extend(["result-page.mjs","result-index.json","world-map.mjs","premium.js","olympic.css","top-profiles.mjs","dossiers.mjs","athlete-profile.js","olympic-atlas.svg","ski.webp"])
+for name in ("home-profiles.json", "athlete-name-patches.json"):
+    if (root / name).is_file():
+        paths.append(name)
 photo_manifest = root / "world-photos/manifest.json"
 if photo_manifest.exists():
     manifest = json.loads(photo_manifest.read_text())
