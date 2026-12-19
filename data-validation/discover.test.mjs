@@ -36,3 +36,5 @@ assert.equal(hits.length,12)
 assert.equal(new Set(hits.map(x=>x.kind)).size,4)
 assert.equal(find('Längdskidor')[0].exact,true)
 assert.equal(find('Cross Country Skiing')[0].label,'Längdskidor')
+
+assert.equal(find('東京',[{label:'東京',kind:'Idrottare',exact:true}])[0].label,'東京')

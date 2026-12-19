@@ -1,6 +1,6 @@
 export function fold(value) {
   return String(value).toLowerCase().replaceAll('æ','ae').replaceAll('ø','o')
-    .normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim()
+    .normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
 }
 
 export function searchIndex({games,sports,countries}) {

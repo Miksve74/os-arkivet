@@ -25,6 +25,39 @@ with sync_playwright() as pw:
         expect(page.locator('#cta')).to_be_visible()
     page.wait_for_function("typeof personList !== 'undefined' && personList.length >= 157374 && athletes.length >= 315169 && editions.length > 30", timeout=150000)
     assert page.evaluate('personList.filter(p=>p.summary.total>0).length') >= 32199
+    # Release audit: exercise the application's own file loader and compare every event with the coverage manifest.
+    audit=page.evaluate("""async()=>{
+      const {heroGames,lookupHero}=await import('./hero-games.mjs')
+      const {readShareTarget,shareUrl}=await import('./discover.mjs')
+      const {verifiedTopProfile}=await import('./top-profiles.mjs')
+      const expected=expectedCoverage(), manifest=await (await fetch('./results-coverage.json')).json()
+      const counts=new Map(manifest.events.map(e=>[coverageKey(...e.slice(0,4)),e[4]]))
+      const loaded=new Map(), failures=[]
+      for(const key of Object.keys(resultFiles)){
+        const [year,season,sport]=key.split('|')
+        const data=await loadResults(year,season,sport)
+        for(const e of data.events){
+          const id=coverageKey(year,season,sport,e.event)
+          if(!e.rows.length||loaded.has(id)||counts.get(id)!==e.rows.length)failures.push(key+' '+e.event)
+          loaded.set(id,e.rows.length)
+        }
+      }
+      const top=personList.filter(p=>p.summary.total).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30)
+      for(const p of top){
+        const id=readShareTarget(shareUrl(location.href,{person:p.id}))?.person
+        if(personIndex.get(id)!==p||!verifiedTopProfile(p.records)?.curated?.text)failures.push(p.name)
+      }
+      for(const g of heroGames){
+        const target=readShareTarget(shareUrl(location.href,{edition:g.id}))
+        const edition=lookupHero(target.edition,editions)
+        if(!edition||!gameHistory[g.year+'|'+g.season]?.[1])failures.push(g.id)
+      }
+      const paths=[...new Set([...document.links,...document.body.firstElementChild.shadowRoot.querySelectorAll('a[href]')].map(a=>a.href).filter(h=>h.startsWith(location.origin+'/')).map(h=>new URL(h).pathname))]
+      for(const path of paths)if(!(await fetch(path,{method:'HEAD'})).ok)failures.push(path)
+      return {events:loaded.size,manifest:counts.size,files:Object.keys(resultFiles).length,matched:[...loaded.keys()].filter(k=>expected.has(k)).length,expected:expected.size,rows:[...loaded.values()].reduce((a,b)=>a+b,0),links:paths.length,editions:heroGames.length,profiles:top.length,failures}
+    }""")
+    print('QA_ARCHIVE',audit,flush=True)
+    assert audit['events']==audit['manifest'] and not audit['failures'],audit
     # One verified merge across two source IDs, both medal winners.
     assert page.evaluate("personList.filter(p=>new Set(p.records.map(r=>r.id)).size>1).map(p=>p.id)") == ['id:136632']
     ids = page.evaluate("""['Klæbo','Klaebo','Kläbo'].map(q => findSuggestions(q).find(p=>p.name.includes('Johannes'))?.id)""")
@@ -416,7 +449,9 @@ with sync_playwright() as pw:
     # Games from the same year must not collapse into one link.
     page.goto(url+'?view=stats',wait_until='domcontentloaded')
     expect(page.locator('.stat-menu')).to_be_visible(timeout=150000)
-    page.goto(url+'?country=NOR',wait_until='domcontentloaded')
+    page.goto(url+'?country=ZZZZ',wait_until='domcontentloaded')
+    expect(page.locator('#notice')).to_contain_text('Länken kunde inte öppnas',timeout=150000)
+    page.goto(url+'?country=nor',wait_until='domcontentloaded')
     expect(page.locator('.os-nation h3')).to_contain_text('Norge',timeout=150000)
     page.goto(url+'?edition=1952-Winter',wait_until='domcontentloaded')
     expect(page.locator('#details .os-host h2')).to_contain_text('Oslo 1952',timeout=150000)

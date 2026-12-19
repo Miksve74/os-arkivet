@@ -270,7 +270,7 @@ function searchArt(row){
   const person=personIndex.get(row.person)
   const photo=person&&verifiedTopProfile(person.records)?.photo
   if(photo&&!photo.illustration)src=photo.src
-  const parts=row.label.replace(/\([^)]*\)/g,'').trim().split(/\s+/)
+  const parts=(row.label.replace(/\([^)]*\)/g,'').trim()||row.label||'–').split(/\s+/)
   box.textContent=(parts[0][0]+(parts.length>1?parts.at(-1)[0]:'')).toUpperCase()
  }else if(row.country){
   box.classList.add('hit-flag')
@@ -394,11 +394,16 @@ archiveLoadPromise.then(()=>{
  })
  refresh()
  if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('stats')
- const directCountry=new URL(location.href).searchParams.get('country')
+ const params=new URL(location.href).searchParams
+ const directCountry=params.get('country')?.trim().toUpperCase()
  if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
   return selectRow({country:directCountry})
  }
  const target=readShareTarget(location.href)
+ if(!target&&request===0&&['country','person','edition'].some(k=>params.has(k))){
+  get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt land, profil eller spel.'
+  return
+ }
  if(target&&request===0){
   if(target.person){
    const id=target.person.startsWith('id:')?'id:'+(verifiedProfileIds.get(target.person.slice(3))||target.person.slice(3)):target.person
