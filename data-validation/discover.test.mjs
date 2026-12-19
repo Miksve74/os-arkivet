@@ -29,3 +29,10 @@ assert.deepEqual(readShareTarget(shareUrl(base,{person:'name:Åke Öberg|M|SWE'}
 assert.equal(readShareTarget(base),null)
 assert.equal(readShareTarget('https://example.com/?person=invalid'),null)
 assert.equal(readShareTarget('https://example.com/?edition=1952-Spring'),null)
+
+const mixed=searchIndex({games:Array.from({length:15},(_,i)=>({label:'Paris '+i,kind:'Spel'})),sports:[{label:'Paris sport',kind:'Sport'}],countries:[{label:'Parisland',kind:'Land'}]})
+const hits=mixed('Paris',[{kind:'Idrottare',label:'Paris Example'}])
+assert.equal(hits.length,12)
+assert.equal(new Set(hits.map(x=>x.kind)).size,4)
+assert.equal(find('Längdskidor')[0].exact,true)
+assert.equal(find('Cross Country Skiing')[0].label,'Längdskidor')

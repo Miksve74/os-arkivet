@@ -4,20 +4,38 @@ export function fold(value) {
 }
 
 export function searchIndex({games,sports,countries}) {
-  const index = [...games,...sports,...countries].map(item => ({
-    ...item, words:fold(item.label+' '+(item.alias||''))
-  }))
-  return (value,people=[])=>{
-    const term=fold(value)
-    if(term.length<2)return []
-    const tokens=term.split(' ')
-    const found=index.filter(item=>tokens.every(t=>item.words.includes(t)))
-      .sort((a,b)=>Number(b.words.startsWith(term))-Number(a.words.startsWith(term)))
-    const exactPeople=people.filter(p=>p.exact)
-    const exactItems=found.filter(p=>fold(p.label)===term||fold(p.alias||'')===term)
-    const rest=[...found.slice(0,5),...people,...found.slice(5,10)]
-    return [...new Set([...exactPeople,...exactItems,...rest])].slice(0,10)
+ const index=[...games,...sports,...countries].map(item=>({
+  ...item,terms:[item.label,item.alias,...(item.extra||[])].filter(Boolean).map(fold)
+ }))
+ return (value,people=[])=>{
+  const term=fold(value)
+  if(term.length<2)return []
+  const tokens=term.split(' ')
+  const hits=[]
+  for(const item of index){
+   const words=item.terms.join(' ')
+   if(!tokens.every(t=>words.includes(t)))continue
+   const exact=item.terms.includes(term)
+   const score=exact?0:item.terms.some(x=>x.startsWith(term))?1:tokens.every(t=>words.split(' ').some(w=>w.startsWith(t)))?2:3
+   hits.push({...item,exact,score})
   }
+  hits.push(...people.map(p=>({...p,score:p.exact?0:2})))
+  hits.sort((a,b)=>a.score-b.score)
+  const groups=new Map()
+  for(const hit of hits){
+   if(!groups.has(hit.kind))groups.set(hit.kind,[])
+   groups.get(hit.kind).push(hit)
+  }
+  // Reserve space for each category before filling the remaining places.
+  const buckets=[...groups.values()]
+  const counts=buckets.map(g=>Math.min(g.length,2))
+  let left=12-counts.reduce((a,b)=>a+b,0)
+  for(const [i,g] of buckets.entries()){
+   const more=Math.min(left,g.length-counts[i])
+   counts[i]+=more;left-=more
+  }
+  return buckets.flatMap((g,i)=>g.slice(0,counts[i]))
+ }
 }
 
 /** Preserve the archive's existing medal-ranked order among equally good matches. */
