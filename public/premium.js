@@ -16,13 +16,12 @@ document.head.append(sheet)
 const people=['Charlotte Kalla','Usain Bolt','Sarah Sjöström','Johannes Høsflot Klæbo','Simone Biles']
 const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',stats:'Statistik'}
 const slides=heroGames
-const paths=['M3 5h18v16H3z M7 3v4m10-4v4M3 10h18','M2 19h17l3-2M6 17l6-6 4 6M5 10l6-4 5 4h5M16 4a1 1 0 1 0 0 .1','M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0','M12 3a4 4 0 1 0 .01 0M3 21a9 8 0 0 1 18 0']
 ui.innerHTML=`
 <style>
 :host{display:block;color:#090d14;font:17px Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2)}
 *{box-sizing:border-box}button,a,input{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;padding:0;text-decoration:none;font-weight:700;min-height:44px}
 button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}
-header,nav,section,footer{padding:0 var(--pad)}
+header,nav,section{padding:0 var(--pad)}
 header,nav,.row,.arrows{display:flex;align-items:center;justify-content:space-between}
 header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
 #logo,h1{font:clamp(36px,6vw,78px)/.89 OSDisplay,Impact,sans-serif;letter-spacing:-.03em;text-transform:uppercase;-webkit-text-stroke:.025em;transform:skew(-4deg)}
@@ -40,9 +39,14 @@ h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
 .portrait-caption{position:absolute;bottom:0;left:0;right:0;background:#081d37d9;color:white;font:600 10px/1.6 system-ui;text-align:center;padding:1px 3px;z-index:2}.portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
 img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
 svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
-.tools{border-block:1px solid #ddd;padding:24px 0}.tools button+button{border-left:1px solid #ddd}
-footer{background:#fcf5e9;font-family:Georgia,serif;padding-block:36px;border-block:4px double #752535;margin-top:35px}
-footer a,footer button{color:#752535;margin-right:20px;display:inline-block}footer h2{margin-top:0}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin:clamp(18px,3vw,40px) 0}
+.features>*{position:relative;isolation:isolate;overflow:hidden;background:#081d37;color:white;text-align:left;display:flex;align-items:end;justify-content:space-between;padding:clamp(18px,2.4vw,36px);min-height:clamp(180px,23vw,320px);font:clamp(30px,3.8vw,54px)/1 OSDisplay,Impact,sans-serif;text-transform:uppercase}
+.features img{inset:0;object-position:center 37%;z-index:-2}
+.features>*:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 25%,#031329ed);z-index:-1}
+.features>*:after{content:'→';font:normal .85em/1 Arial}
+.features>*:focus-visible{outline:3px solid #004cad;outline-offset:3px}
+.features small{position:absolute;top:12px;right:12px;font:11px Arial;text-transform:none}
+@media(max-width:680px){.features{grid-template-columns:1fr}}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
 @media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker output{display:none}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
 nav{position:relative}
@@ -71,18 +75,19 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 #notice:not(:empty){padding-block:12px;border-top:2px solid #004cad;background:#edf5ff}
 :focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 @media(max-width:720px){#matches{right:3vw}nav{gap:0}}
-.profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
+.profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profile-tabs{display:flex;gap:6px;margin:0 0 12px}.profile-tabs button{font-size:14px;padding:0 14px;border:1px solid #d5deeb;border-radius:25px;min-height:40px;color:#334660}.profile-tabs button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles{align-items:stretch}.profiles button{display:flex;flex-direction:column;align-items:stretch}.profiles .portrait{width:100%;flex:none}.profiles .profile-name{flex:1;text-wrap:balance}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
-<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="1912">Stockholm 1912</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
 <section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div class="profile-tabs" role="group" aria-label="Profilurval"><button id="profile-top" aria-pressed="true">Flest medaljer</button><button id="profile-picks" aria-pressed="false">Utvalda</button></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div><div class="row profiles" id="picked-profiles" hidden aria-label="Utvalda profiler">${people.map((p,i)=>'<button aria-label="'+p+'" data-person="'+i+'"><span class="portrait">'+p[0]+p.split(' ').pop()[0]+'</span>'+p.split(' ').pop()+'</button>').join('')}</div>
-<h2>Hitta i arkivet</h2><div class="row tools">${paths.map((d,i)=>'<button data-go="'+Object.keys(links)[i]+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'+Object.values(links)[i]+'</button>').join('')}</div>
-<button data-go="world">Utforska världskartan →</button></section>
-<footer><h2>Ur det olympiska arkivet</h2><button data-go="1912">Stockholm 1912 →</button><a href="./udda-os-grenar.html">Glömda grenar →</a></footer>
+<div class="features">
+<button data-go="world" aria-label="Utforska världskartan →"><img src="./olympic-atlas.svg" alt="" loading="lazy">Utforska världskartan</button>
+<a href="./udda-os-grenar.html" aria-label="Glömda OS-grenar"><img src="./sport-images/tug-of-war.webp" alt="" loading="lazy">Glömda OS-grenar<small>AI-illustration</small></a>
+</div></section>
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
@@ -483,9 +488,11 @@ archiveLoadPromise.then(()=>{
  const ranked=personList.filter(p=>p.summary.total>0).sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.name.localeCompare(b.name,'sv')).slice(0,30)
  if(!ranked.length){get('#profile-status').textContent='Inga medaljörer kunde läsas in.';return}
  profileCards=ranked.map((p,i)=>{
-  const card=document.createElement('button');card.type='button';card.dataset.profileId=p.id;card.setAttribute('aria-label',p.name+', '+p.summary.total+' medaljer');card.dataset.medals=p.summary.total
+  const card=document.createElement('button');card.type='button';card.dataset.profileId=p.id;card.dataset.medals=p.summary.total
   const portrait=document.createElement('span');portrait.className='portrait';portrait.textContent=p.name.split(/\s+/).filter(Boolean).map(s=>s[0]).filter(Boolean).slice(0,2).join('')
-  const name=document.createElement('span');name.className='profile-name';name.textContent=p.name
+  const name=document.createElement('span');name.className='profile-name';const title=verifiedTopProfile(p.records)?.curated?.title
+   name.textContent=title?.replace(/ \(gymnast\)$/,'').replace('Alexei Nemov','Aleksej Nemov').replace('Johannes Høsflot Klæbo','Johannes Klæbo')||p.name
+   card.setAttribute('aria-label',name.textContent+', '+p.summary.total+' medaljer')
   const medals=document.createElement('span');medals.className='profile-medals';const total=document.createElement('b');total.textContent=p.summary.total+' medaljer';medals.append(total)
   card.append(portrait,name,medals);portraitTasks.set(card,{p,frame:portrait});return card
  })

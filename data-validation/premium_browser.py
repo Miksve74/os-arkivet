@@ -109,7 +109,13 @@ with sync_playwright() as pw:
     page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft<=3")
     expect(button('Föregående profiler')).to_be_disabled()
     first = page.locator('#top-profiles button').first
-    name = first.locator('.profile-name').inner_text()
+    expect(first.locator('.profile-name')).to_have_text('Michael Phelps')
+    expect(page.locator('#top-profiles .profile-name')).to_contain_text(['Jenny Thompson'])
+    name = first.evaluate('el=>personIndex.get(el.dataset.profileId).name')
+    assert page.locator('#home .tools').count()==0
+    expect(page.locator('.features a')).to_have_attribute('href','./udda-os-grenar.html')
+    page.locator('.features').scroll_into_view_if_needed()
+    page.locator('.features img').evaluate_all('imgs=>Promise.all(imgs.map(img=>img.decode()))')
     first.click()
     expect(page.locator('#athleteEnrichment h2')).to_have_text(name)
     expect(page.locator('#athleteEnrichment .profileMetrics')).to_be_visible()
@@ -142,6 +148,7 @@ with sync_playwright() as pw:
     for width,height in [(390,844),(820,1180),(1440,900)]:
         page.set_viewport_size(dict(width=width,height=height))
         home()
+        assert page.locator('#top-profiles .profile-medals').evaluate_all('els=>new Set(els.map(e=>Math.round(e.getBoundingClientRect().top))).size===1')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
         button('Meny').click()
         expect(page.get_by_text('Klassiska arkivet',exact=True)).to_be_visible()
