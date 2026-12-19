@@ -2,9 +2,10 @@ import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
 const raceReplays=new Map()
-const replayScope={year:2026,season:'Winter',sport:'Cross Country Skiing',edition:'Milano Cortina 2026'}
-const addReplay=(event,key,id,title,description,source,start,end)=>{
- raceReplays.set(event,{key:key+'-2026',id,title,description,source,start,end})
+const editionsWithReplay={2022:'Peking 2022',2026:'Milano Cortina 2026'}
+const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
+const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
+ raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
 }
 const klaeboBestOf='po56zWBC0As'
 const men=(event,key,title,start,end)=>addReplay('Cross Country Skiing '+event+', Men',key+'-herrar',klaeboBestOf,title,'Ur sammandraget av Klæbos sex OS-guld','Eurosport France',start,end)
@@ -21,8 +22,20 @@ women('Relay (4 × 7.5 kilometres)','stafett','as099ifKXXE','Ebba Anderssons dra
 women('Sprint (Classical)','sprint','Sj2iofEkSog','Linn Svahn leder en svensk trippel','Damernas sprintfinal · ur OS-kanalens sammandrag','Olympic Games',283,319)
 women('50 kilometres (Classical)','50-km','Sj2iofEkSog','Ebba Andersson tar guld på femmilen','Damernas 50 km · ur OS-kanalens sammandrag','Olympic Games',192,282)
 women('Team Sprint (Freestyle)','sprintstafett','MyNGujgE2W4','Sundling och Dahlqvist tar OS-guld','Målgången i damernas sprintstafett','Olympic Games')
-const isReplayEdition=row=>Number(row.year)===replayScope.year&&row.season===replayScope.season&&row.sport===replayScope.sport
-const getReplay=row=>isReplayEdition(row)?raceReplays.get(row.event):undefined
+const beijing=(event,key,id,title,description,source='Olympic Games')=>addReplay('Cross Country Skiing '+event,key,id,title,description,source,undefined,undefined,2022)
+beijing('Skiathlon (30 kilometres), Men','skiathlon-herrar','Isr97rqDKZk','Bolsjunov vinner herrarnas skiathlon','Höjdpunkter från herrarnas skiathlon','TNT Sports')
+beijing('Sprint (Freestyle), Men','sprint-herrar','UoQNZqaWj7k','Klæbo vinner sprinten i fristil','Herrarnas sprintfinal','TNT Sports')
+beijing('15 kilometres (Classical), Men','15-km-herrar','LG4Jyc4eaDk','Niskanen tar guld på 15 km','Ett klipp från herrarnas 15 km klassiskt','TNT Sports')
+beijing('Relay (4 × 10 kilometres), Men','stafett-herrar','U5dWBeqvqZk','Ryska olympiska kommittén vinner stafetten','Höjdpunkter från herrarnas stafett')
+beijing('Team Sprint (Classical), Men','sprintstafett-herrar','6hx9WauCg-U','Valnes och Klæbo vinner sprintstafetten','Ett klipp från herrarnas sprintstafett','TNT Sports')
+beijing('50 kilometres (Freestyle), Men','50-km-herrar','44sG4MPVsQU','Bolsjunov vinner den förkortade femmilen','Höjdpunkter från herrarnas masstart')
+beijing('Skiathlon (15 kilometres), Women','skiathlon-damer','cIWUz2tSmI0','Johaug tar spelens första guld','Höjdpunkter från damernas skiathlon','TNT Sports')
+beijing('Sprint (Freestyle), Women','sprint-damer','ws25_0_Soqw','Sundling vinner sprintfinalen','Damernas sprintfinal i fristil','TNT Sports')
+beijing('10 kilometres (Classical), Women','10-km-damer','9uc5pBIzMTU','Johaug vinner 10 km klassiskt','Höjdpunkter från damernas 10 km')
+beijing('Relay (4 × 5 kilometres), Women','stafett-damer','SzWfRQXGIZ0','Damernas stafett 4 × 5 km','Höjdpunkter från damernas stafett','TNT Sports')
+beijing('Team Sprint (Classical), Women','sprintstafett-damer','Mdea60qxyN4','Tyskland och Sverige gör upp om guldet','Den täta spurten i damernas sprintstafett')
+beijing('30 kilometres (Freestyle), Women','30-km-damer','lEyzcgPDF9o','Johaug tar guld på tremilen','Ett klipp från damernas masstart')
+const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
 function loadPlayerAPI(){
@@ -176,7 +189,7 @@ export function mountResults(host,home){
    const el=text('section','replay',''),toggle=text('button','replay-toggle',''),body=text('div','replay-body','')
    const glyph=text('span','replay-icon',''),copy=text('span','replay-copy','')
    glyph.setAttribute('aria-hidden','true')
-   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',clip.title),text('span','replay-caption',clip.description+' · '+replayScope.edition))
+   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',clip.title),text('span','replay-caption',clip.description+' · '+clip.edition))
    toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
    toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
    const playLabel='Spela OS-klipp: '+clip.title
@@ -332,7 +345,8 @@ export function mountResults(host,home){
      const key=new URLSearchParams(location.search).get('lopp')
      if(key){
        const replay=all.find(row=>getReplay(row)?.key===key)
-       const target=replay||(key==='langdskidor-2026'?all.find(isReplayEdition):null)
+       const edition=/^langdskidor-(2022|2026)$/.exec(key)?.[1]
+       const target=replay||(edition?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
        if(target){
          sport.value=target.sport;games.value=target.id;refresh()
          const ix=replay?visible.indexOf(replay):-1
