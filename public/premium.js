@@ -79,7 +79,7 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 </style>
 <header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
-<div id="drawer" hidden><a href="./?classic=1" style="margin-right:24px">Klassiska arkivet</a><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="1912">Stockholm 1912</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<div id="drawer" hidden><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="1912">Stockholm 1912</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
@@ -240,7 +240,7 @@ async function go(key,term=''){
  if(term){$('q').value=term;show()}
  }
  window.scrollTo(0,0)
- }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Öppna Klassiska arkivet i menyn.'}
+ }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Ladda om sidan och försök igen.'}
 }
 ui.addEventListener('click',e=>{
  const b=e.target.closest('button')

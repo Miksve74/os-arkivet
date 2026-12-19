@@ -165,7 +165,8 @@ with sync_playwright() as pw:
         assert page.locator('#top-profiles .profile-medals').evaluate_all('els=>new Set(els.map(e=>Math.round(e.getBoundingClientRect().top))).size===1')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
         button('Meny').click()
-        expect(page.get_by_text('Klassiska arkivet',exact=True)).to_be_visible()
+        expect(page.locator('#drawer [data-go="world"]')).to_be_visible()
+        expect(page.locator('a[href*="classic="]')).to_have_count(0)
         button('Meny').click()
         expect(page.locator('article')).to_have_attribute('data-edition','2026-Winter')
         expect(page.locator('article')).to_have_attribute('data-image-ready','true')
@@ -481,7 +482,8 @@ with sync_playwright() as pw:
     assert page.evaluate('navigator.clipboard.readText()') == url+'?edition=1952-Winter'
     page.locator('#closeDetails').click()
     page.goto(url+'?classic=1',wait_until='domcontentloaded')
-    expect(page.locator('main .archiveHero')).to_be_visible()
+    expect(page.locator('#cta')).to_be_visible(timeout=90000)
+    expect(page.locator('main .archiveHero')).to_be_hidden()
     assert page.evaluate("Array.from(document.links).every(a=>a.origin===location.origin)")
     assert not errors, errors
     browser.close()
