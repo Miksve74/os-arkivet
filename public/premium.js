@@ -246,7 +246,7 @@ async function go(key,term=''){
    main.hidden=true;get('#home').hidden=true;resultPage.hidden=false
    const url=new URL(location.href),resultParams=new URLSearchParams({view:'results'})
    const race=url.searchParams.get('lopp')
-   if(url.searchParams.get('view')==='results'&&/^(?:langdskidor|(?:[a-z0-9-]+)-(?:damer|herrar))-(?:2018|2022|2026)$/.test(race||''))resultParams.set('lopp',race)
+   if(url.searchParams.get('view')==='results'&&/^(?:langdskidor|(?:[a-z0-9-]+)-(?:damer|herrar))-(?:2014|2018|2022|2026)$/.test(race||''))resultParams.set('lopp',race)
    history.replaceState(null,'','?'+resultParams)
    updateSection();startResults();window.scrollTo(0,0)
    return

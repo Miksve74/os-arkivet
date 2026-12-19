@@ -2,7 +2,7 @@ import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
 const raceReplays=new Map()
-const editionsWithReplay={2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
+const editionsWithReplay={2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
 const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
 const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
  raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
@@ -48,6 +48,19 @@ pyeongchang("10 kilometres (Freestyle), Women","10-km-damer","fyKNX7pMXFk","Haga
 pyeongchang("Relay (4 × 5 kilometres), Women","stafett-damer","EMMa6hOD46Q","Norge tar guld och Sverige silver","Höjdpunkter från damernas stafett","TNT Sports")
 pyeongchang("Team Sprint (Freestyle), Women","sprintstafett-damer","H1ksZmGaRVA","USA tar guld och Sverige silver","Avgörandet i damernas sprintstafett")
 pyeongchang("30 kilometres (Classical), Women","30-km-damer","BRmu6VWyg98","Bjørgen vinner tremilen","Ett minutklipp om Bjørgens historiska tremilsguld")
+const sochi=(event,key,id,title,description,source='Olympic Games',start,end)=>addReplay('Cross Country Skiing '+event,key,id,title,description,source,start,end,2014)
+sochi("Men's 30 km Skiathlon","skiathlon-herrar","1UMKx6bqj3k","Cologna tar guld och Hellner silver","Höjdpunkter från herrarnas skiathlon")
+sochi("Men's Sprint","sprint-herrar","156xthDE5zY","Hattestad vinner sprinten i fristil","Höjdpunkter från herrarnas sprintfinal")
+sochi("Men's 15 kilometres","15-km-herrar","83McKylI5uk","Cologna tar sitt andra guld i Sotji","Höjdpunkter från herrarnas 15 km klassiskt")
+sochi("Men's 4 x 10 kilometres Relay","stafett-herrar","fXMDH349t-U","Sverige tar guld i herrstafetten","Höjdpunkter från herrarnas stafett")
+sochi("Men's Team Sprint","sprintstafett-herrar","yMUqndbMRdA","Finland vinner herrarnas sprintstafett","Avgörandet ur OS-kanalens sammandrag","Olympic Games",148,177)
+sochi("Men's 50 kilometres","50-km-herrar","fredVDoCUAU","Höjdpunkter från herrarnas femmil","Herrarnas 50 km i fristil")
+sochi("Women's 15 km Skiathlon","skiathlon-damer","LVVKxWZoEVk","Bjørgen tar guld och Kalla silver","Höjdpunkter från damernas skiathlon")
+sochi("Women's Sprint","sprint-damer","bJA2x6fZwzQ","Falla vinner sprinten i fristil","Höjdpunkter från damernas sprintfinal")
+sochi("Women's 10 kilometres","10-km-damer","fQxtvRfmtzI","Kowalczyk tar guld och Kalla silver","Höjdpunkter från damernas 10 km klassiskt")
+sochi("Women's 4 x 5 kilometres Relay","stafett-damer","q8ciTTSr5Rc","Kallas upphämtning ger Sverige guld","Höjdpunkter från damernas stafett")
+sochi("Women's Team Sprint","sprintstafett-damer","5tTmtH_DBPU","Norge tar guld i damernas sprintstafett","Höjdpunkter från den klassiska sprintstafetten")
+sochi("Women's 30 kilometres","30-km-damer","UUfXbuKfjsI","Bjørgen vinner damernas tremil","Höjdpunkter från damernas 30 km fristil")
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
@@ -358,7 +371,7 @@ export function mountResults(host,home){
      const key=new URLSearchParams(location.search).get('lopp')
      if(key){
        const replay=all.find(row=>getReplay(row)?.key===key)
-       const edition=/^langdskidor-(2018|2022|2026)$/.exec(key)?.[1]
+       const edition=/^langdskidor-(2014|2018|2022|2026)$/.exec(key)?.[1]
        const target=replay||(edition?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
        if(target){
          sport.value=target.sport;games.value=target.id;refresh()
