@@ -208,6 +208,13 @@
       "reference_people": 719,
       "reference_rows": 1365
     },
+    "CRC": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "CRC: retry shard 1900-1902: The read operation timed out",
+      "last_run": "2026-12-19T11:08:34.459457+00:00",
+      "quality_version": 2
+    },
     "CRO": {
       "added": 220,
       "attempts": 1,
@@ -233,6 +240,13 @@
       "raw_ids": 1374,
       "reference_people": 1261,
       "reference_rows": 2296
+    },
+    "CYP": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "CYP: retry shard 1970-1972: The read operation timed out",
+      "last_run": "2026-12-19T11:08:34.459457+00:00",
+      "quality_version": 2
     },
     "CZE": {
       "added": 346,
@@ -340,12 +354,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 3,
+      "attempts": 4,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-19T00:29:59.908135+00:00",
+      "last_run": "2026-12-19T11:08:34.459457+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -689,6 +703,13 @@
       "reference_people": 2930,
       "reference_rows": 5331
     },
+    "KSA": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "KSA: rate limited; resume 1940-1950",
+      "last_run": "2026-12-19T11:08:34.459457+00:00",
+      "quality_version": 2
+    },
     "KUW": {
       "added": 0,
       "attempts": 1,
@@ -717,12 +738,12 @@
     },
     "LIB": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-18T21:08:29.658049+00:00",
+      "last_run": "2026-12-19T11:08:34.459457+00:00",
       "quality_version": 2,
       "raw_ids": 176,
       "reference_people": 0,
@@ -1328,10 +1349,23 @@
     }
   },
   "last_batch": {
-    "added": 6,
-    "candidates": 7,
-    "created": "2026-12-19T05:42:34.015561+00:00",
-    "errors": [],
+    "added": 0,
+    "candidates": 0,
+    "created": "2026-12-19T11:08:34.459457+00:00",
+    "errors": [
+      {
+        "error": "CRC: retry shard 1900-1902: The read operation timed out",
+        "noc": "CRC"
+      },
+      {
+        "error": "KSA: rate limited; resume 1940-1950",
+        "noc": "KSA"
+      },
+      {
+        "error": "CYP: retry shard 1970-1972: The read operation timed out",
+        "noc": "CYP"
+      }
+    ],
     "held": 0
   },
   "metrics": {
