@@ -1,0 +1,7461 @@
+{
+  "schema": 1,
+  "year": "1998",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+  "note": "Officiella slutställningar från Nagano 1998, inklusive resultatstatus för anmälda som inte startade, bröt eller diskvalificerades.",
+  "events": [
+    {
+      "event": "Cross Country Skiing Men's 10 kilometres",
+      "title": "10 km klassiskt, herrar",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 46–48; FIS race 1279.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "local-fis-12150",
+          "name": "Bjørn Dæhlie",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "27:24.5"
+        },
+        {
+          "id": "38284",
+          "name": "Markus Gandler",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "27:32.5"
+        },
+        {
+          "id": "83902",
+          "name": "Mika Kristian Myllyl",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "27:40.1"
+        },
+        {
+          "id": "112152",
+          "name": "Vladimir Mikhaylovich Smirnov",
+          "noc": "KAZ",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "27:45.1"
+        },
+        {
+          "id": "3069",
+          "name": "Thomas Alsgaard (Alsgrd-)",
+          "noc": "NOR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "27:48.1"
+        },
+        {
+          "id": "73295",
+          "name": "Jaak Mae",
+          "noc": "EST",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "27:56.0"
+        },
+        {
+          "id": "54700",
+          "name": "Erling Jevne",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "27:58.7"
+        },
+        {
+          "id": "125641",
+          "name": "Andrus Veerpalu",
+          "noc": "EST",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "28:00.7"
+        },
+        {
+          "id": "111472",
+          "name": "Sture Sivertsen",
+          "noc": "NOR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "28:10.6"
+        },
+        {
+          "id": "34270",
+          "name": "Silvio Fauner",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "28:15.5"
+        },
+        {
+          "id": "123861",
+          "name": "Fulvio Valbusa",
+          "noc": "ITA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "28:17.0"
+        },
+        {
+          "id": "114155",
+          "name": "Alois Stadlober",
+          "noc": "AUT",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "28:21.2"
+        },
+        {
+          "id": "60782",
+          "name": "Harri Tapani Kirvesniemi",
+          "noc": "FIN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "28:22.5"
+        },
+        {
+          "id": "123400",
+          "name": "Gerhard Urain",
+          "noc": "AUT",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "28:25.2"
+        },
+        {
+          "id": "52617",
+          "name": "Jari Olavi Isomets",
+          "noc": "FIN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "28:36.7"
+        },
+        {
+          "id": "107003",
+          "name": "Andreas Schltter",
+          "noc": "GER",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "28:48.0"
+        },
+        {
+          "id": "61745",
+          "name": "Beat Koch",
+          "noc": "SUI",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "28:49.6"
+        },
+        {
+          "id": "100055",
+          "name": "Sami Matti Repo",
+          "noc": "FIN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "28:51.3"
+        },
+        {
+          "id": "51990",
+          "name": "Hiroyuki Imai",
+          "noc": "JPN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "28:51.5"
+        },
+        {
+          "id": "99912",
+          "name": "Patrick Remy",
+          "noc": "FRA",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "28:55.2"
+        },
+        {
+          "id": "46458",
+          "name": "Markus Hasler",
+          "noc": "LIE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "28:55.2"
+        },
+        {
+          "id": "20410",
+          "name": "Sergey Vladimirovich Chepikov",
+          "noc": "RUS",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "28:55.9"
+        },
+        {
+          "id": "128029",
+          "name": "Achim Walcher",
+          "noc": "AUT",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "28:58.6"
+        },
+        {
+          "id": "126908",
+          "name": "Vincent Vittoz",
+          "noc": "FRA",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "29:03.5"
+        },
+        {
+          "id": "55833",
+          "name": "Karl Niklas Jonsson",
+          "noc": "SWE",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "29:04.9"
+        },
+        {
+          "id": "2296",
+          "name": "Marco Albarello",
+          "noc": "ITA",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "29:10.1"
+        },
+        {
+          "id": "82918",
+          "name": "Johann Mhlegg",
+          "noc": "GER",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "29:12.3"
+        },
+        {
+          "id": "73729",
+          "name": "Fabio Maj",
+          "noc": "ITA",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "29:13.8"
+        },
+        {
+          "id": "63614",
+          "name": "Masaaki Kozu",
+          "noc": "JPN",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "29:23.1"
+        },
+        {
+          "id": "90971",
+          "name": "Riardas Panavas",
+          "noc": "LTU",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "29:24.1"
+        },
+        {
+          "id": "97179",
+          "name": "Aleksey Alekseyevich Prokurorov",
+          "noc": "RUS",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "29:27.3"
+        },
+        {
+          "id": "79441",
+          "name": "Petr Michl",
+          "noc": "CZE",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "29:28.5"
+        },
+        {
+          "id": "44178",
+          "name": "Juan Jess Gutirrez Cuevas",
+          "noc": "ESP",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "29:29.0"
+        },
+        {
+          "id": "31272",
+          "name": "Katsuhito Ebisawa",
+          "noc": "JPN",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "29:30.0"
+        },
+        {
+          "id": "63276",
+          "name": "Martin Koukal",
+          "noc": "CZE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "29:41.8"
+        },
+        {
+          "id": "49922",
+          "name": "Mitsuo Horigome",
+          "noc": "JPN",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "29:44.8"
+        },
+        {
+          "id": "88810",
+          "name": "Raul Olle",
+          "noc": "EST",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "29:52.3"
+        },
+        {
+          "id": "113048",
+          "name": "Ren Sommerfeldt",
+          "noc": "GER",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "29:52.5"
+        },
+        {
+          "id": "105493",
+          "name": "Aleksandr Yuryevich Sannikov",
+          "noc": "BLR",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "29:54.7"
+        },
+        {
+          "id": "9398",
+          "name": "Jochen Friedrich Behle",
+          "noc": "GER",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "29:55.9"
+        },
+        {
+          "id": "8705",
+          "name": "John William Bauer",
+          "noc": "USA",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "29:58.4"
+        },
+        {
+          "id": "64419",
+          "name": "Sergey Mikhaylovich Kryanin",
+          "noc": "RUS",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "30:03.2"
+        },
+        {
+          "id": "129077",
+          "name": "Patrick N. Weaver",
+          "noc": "USA",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "30:04.4"
+        },
+        {
+          "id": "135551",
+          "name": "Vladislavas Zybaila",
+          "noc": "LTU",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "30:09.9"
+        },
+        {
+          "id": "8712",
+          "name": "Luk Bauer",
+          "noc": "CZE",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "30:11.1"
+        },
+        {
+          "id": "11638",
+          "name": "Michael Binzer",
+          "noc": "DEN",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "30:14.2"
+        },
+        {
+          "id": "127842",
+          "name": "Justin Wadsworth",
+          "noc": "USA",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "30:26.3"
+        },
+        {
+          "id": "77675",
+          "name": "Robin McKeever",
+          "noc": "CAN",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "30:32.2"
+        },
+        {
+          "id": "130305",
+          "name": "Jeremias Wigger",
+          "noc": "SUI",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "30:33.4"
+        },
+        {
+          "id": "103757",
+          "name": "Pavel Nikolayevich Ryabinin",
+          "noc": "KAZ",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "30:37.0"
+        },
+        {
+          "id": "12104",
+          "name": "Chris Blanchard",
+          "noc": "CAN",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "30:37.1"
+        },
+        {
+          "id": "16065",
+          "name": "Lubomr Buchta",
+          "noc": "CZE",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "30:38.4"
+        },
+        {
+          "id": "91451",
+          "name": "Park Byung-Chul",
+          "noc": "KOR",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "30:42.1"
+        },
+        {
+          "id": "100419",
+          "name": "Jordi Rib Font",
+          "noc": "ESP",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "30:45.0"
+        },
+        {
+          "id": "96223",
+          "name": "Mykola Popovych",
+          "noc": "UKR",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "30:51.2"
+        },
+        {
+          "id": "36316",
+          "name": "Hans Henrik Forsberg",
+          "noc": "SWE",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "30:55.7"
+        },
+        {
+          "id": "65018",
+          "name": "Stephan Kunz",
+          "noc": "LIE",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "30:56.8"
+        },
+        {
+          "id": "57914",
+          "name": "Elmo Kassin",
+          "noc": "EST",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "30:57.8"
+        },
+        {
+          "id": "105236",
+          "name": "Philippe Sanchez",
+          "noc": "FRA",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "31:03.5"
+        },
+        {
+          "id": "87530",
+          "name": "Hennadiy Nykon",
+          "noc": "UKR",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "31:07.6"
+        },
+        {
+          "id": "8601",
+          "name": "Ivan Btory",
+          "noc": "SVK",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "31:07.6"
+        },
+        {
+          "id": "68327",
+          "name": "Vladimir Engelsovich Legotin",
+          "noc": "RUS",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "31:10.3"
+        },
+        {
+          "id": "5501",
+          "name": "Wilhelm Aschwanden",
+          "noc": "SUI",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "31:10.5"
+        },
+        {
+          "id": "54728",
+          "name": "Stanislav Jek",
+          "noc": "SVK",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "31:11.2"
+        },
+        {
+          "id": "47930",
+          "name": "Jnis Hermanis",
+          "noc": "LAT",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "31:12.1"
+        },
+        {
+          "id": "33427",
+          "name": "Anthony Evans",
+          "noc": "AUS",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "31:12.7"
+        },
+        {
+          "id": "6966",
+          "name": "Martin Bajik",
+          "noc": "SVK",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "31:29.0"
+        },
+        {
+          "id": "85544",
+          "name": "Andrey Igorevich Nevzorov",
+          "noc": "KAZ",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "31:30.4"
+        },
+        {
+          "id": "4486",
+          "name": "Zsolt Antal",
+          "noc": "ROU",
+          "rank": 69,
+          "status": "OK",
+          "medal": "",
+          "time": "31:41.0"
+        },
+        {
+          "id": "121776",
+          "name": "Aleksey Gennadyevich Tregubov",
+          "noc": "BLR",
+          "rank": 70,
+          "status": "OK",
+          "medal": "",
+          "time": "31:43.9"
+        },
+        {
+          "id": "126845",
+          "name": "Guido Visser",
+          "noc": "CAN",
+          "rank": 71,
+          "status": "OK",
+          "medal": "",
+          "time": "31:50.8"
+        },
+        {
+          "id": "5387",
+          "name": "Mykhailo Vasylovych Artiukhov",
+          "noc": "UKR",
+          "rank": 72,
+          "status": "OK",
+          "medal": "",
+          "time": "31:52.8"
+        },
+        {
+          "id": "108533",
+          "name": "Nikolay Grigoryevich Semenyako",
+          "noc": "BLR",
+          "rank": 73,
+          "status": "OK",
+          "medal": "",
+          "time": "31:54.5"
+        },
+        {
+          "id": "1422",
+          "name": "Ahn Jin-Soo",
+          "noc": "KOR",
+          "rank": 74,
+          "status": "OK",
+          "medal": "",
+          "time": "31:55.5"
+        },
+        {
+          "id": "11539",
+          "name": "Yves Bilodeau",
+          "noc": "CAN",
+          "rank": 75,
+          "status": "OK",
+          "medal": "",
+          "time": "31:56.9"
+        },
+        {
+          "id": "64020",
+          "name": "Janusz Adam Krelok",
+          "noc": "POL",
+          "rank": 76,
+          "status": "OK",
+          "medal": "",
+          "time": "32:02.8"
+        },
+        {
+          "id": "39773",
+          "name": "Juris rmanis",
+          "noc": "LAT",
+          "rank": 77,
+          "status": "OK",
+          "medal": "",
+          "time": "32:05.8"
+        },
+        {
+          "id": "84601",
+          "name": "Marcus Nash",
+          "noc": "USA",
+          "rank": 78,
+          "status": "OK",
+          "medal": "",
+          "time": "32:11.9"
+        },
+        {
+          "id": "91450",
+          "name": "Park Byeong-Ju",
+          "noc": "KOR",
+          "rank": 79,
+          "status": "OK",
+          "medal": "",
+          "time": "32:46.1"
+        },
+        {
+          "id": "69857",
+          "name": "Vitaly Dmitryevich Lilichenko",
+          "noc": "KAZ",
+          "rank": 80,
+          "status": "OK",
+          "medal": "",
+          "time": "32:54.5"
+        },
+        {
+          "id": "131796",
+          "name": "Wu Jintao",
+          "noc": "CHN",
+          "rank": 81,
+          "status": "OK",
+          "medal": "",
+          "time": "32:57.7"
+        },
+        {
+          "id": "40233",
+          "name": "lvaro Gijn de la Granja",
+          "noc": "ESP",
+          "rank": 82,
+          "status": "OK",
+          "medal": "",
+          "time": "33:02.7"
+        },
+        {
+          "id": "98415",
+          "name": "Roberts Raimo",
+          "noc": "LAT",
+          "rank": 83,
+          "status": "OK",
+          "medal": "",
+          "time": "33:09.9"
+        },
+        {
+          "id": "8570",
+          "name": "Slavcho Todorov Batinkov",
+          "noc": "BUL",
+          "rank": 84,
+          "status": "OK",
+          "medal": "",
+          "time": "33:23.2"
+        },
+        {
+          "id": "50772",
+          "name": "Ivan Huda",
+          "noc": "SVK",
+          "rank": 85,
+          "status": "OK",
+          "medal": "",
+          "time": "33:41.9"
+        },
+        {
+          "id": "33712",
+          "name": "Eleftherios \"Lefteris\" Fafalis",
+          "noc": "GRE",
+          "rank": 86,
+          "status": "OK",
+          "medal": "",
+          "time": "34:13.7"
+        },
+        {
+          "id": "103388",
+          "name": "Diego Ruiz Asn",
+          "noc": "ESP",
+          "rank": 87,
+          "status": "OK",
+          "medal": "",
+          "time": "34:17.3"
+        },
+        {
+          "id": "42539",
+          "name": "Paul Gray",
+          "noc": "AUS",
+          "rank": 88,
+          "status": "OK",
+          "medal": "",
+          "time": "34:45.1"
+        },
+        {
+          "id": "67027",
+          "name": "Balzs Latrompette Yann",
+          "noc": "HUN",
+          "rank": 89,
+          "status": "OK",
+          "medal": "",
+          "time": "35:30.9"
+        },
+        {
+          "id": "25454",
+          "name": "Dashzevegiin Ochirskh",
+          "noc": "MGL",
+          "rank": 90,
+          "status": "OK",
+          "medal": "",
+          "time": "39:38.6"
+        },
+        {
+          "id": "28652",
+          "name": "Gjoko Dineski",
+          "noc": "MKD",
+          "rank": 91,
+          "status": "OK",
+          "medal": "",
+          "time": "39:39.3"
+        },
+        {
+          "id": "12883",
+          "name": "Philip Kimely Boit",
+          "noc": "KEN",
+          "rank": 92,
+          "status": "OK",
+          "medal": "",
+          "time": "47:25.5"
+        },
+        {
+          "id": null,
+          "name": "Torgny MOGREN",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "98088",
+          "name": "Antonio Raki",
+          "noc": "CRO",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "97793",
+          "name": "Qu Donghai",
+          "noc": "CHN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "29183",
+          "name": "Sergey Nikolayevich Dolidovich",
+          "noc": "BLR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "134045",
+          "name": "Oleksandr Zarovniy",
+          "noc": "UKR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "72967",
+          "name": "Patrick Mchler",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-12"
+    },
+    {
+      "event": "Cross Country Skiing Men's 10/15 kilometres Pursuit",
+      "title": "Jaktstart 10 + 15 km, herrar",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 50–52; FIS race 1280.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "3069",
+          "name": "Thomas Alsgaard (Alsgrd-)",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:07:01.7"
+        },
+        {
+          "id": "local-fis-12150",
+          "name": "Bjørn Dæhlie",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:07:02.8"
+        },
+        {
+          "id": "112152",
+          "name": "Vladimir Mikhaylovich Smirnov",
+          "noc": "KAZ",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:07:31.5"
+        },
+        {
+          "id": "34270",
+          "name": "Silvio Fauner",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:07:48.9"
+        },
+        {
+          "id": "123861",
+          "name": "Fulvio Valbusa",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:07:49.1"
+        },
+        {
+          "id": "83902",
+          "name": "Mika Kristian Myllyl",
+          "noc": "FIN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:07:50.6"
+        },
+        {
+          "id": "38284",
+          "name": "Markus Gandler",
+          "noc": "AUT",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:14.2"
+        },
+        {
+          "id": "52617",
+          "name": "Jari Olavi Isomets",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:19.4"
+        },
+        {
+          "id": "20410",
+          "name": "Sergey Vladimirovich Chepikov",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:24.3"
+        },
+        {
+          "id": "55833",
+          "name": "Karl Niklas Jonsson",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:25.7"
+        },
+        {
+          "id": "128029",
+          "name": "Achim Walcher",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:26.9"
+        },
+        {
+          "id": "107003",
+          "name": "Andreas Schltter",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:32.3"
+        },
+        {
+          "id": "73729",
+          "name": "Fabio Maj",
+          "noc": "ITA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:55.4"
+        },
+        {
+          "id": "114155",
+          "name": "Alois Stadlober",
+          "noc": "AUT",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:57.1"
+        },
+        {
+          "id": "73295",
+          "name": "Jaak Mae",
+          "noc": "EST",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:02.7"
+        },
+        {
+          "id": "123400",
+          "name": "Gerhard Urain",
+          "noc": "AUT",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:04.8"
+        },
+        {
+          "id": "82918",
+          "name": "Johann Mhlegg",
+          "noc": "GER",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:12.3"
+        },
+        {
+          "id": "97179",
+          "name": "Aleksey Alekseyevich Prokurorov",
+          "noc": "RUS",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:48.1"
+        },
+        {
+          "id": "126908",
+          "name": "Vincent Vittoz",
+          "noc": "FRA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:55.9"
+        },
+        {
+          "id": "100055",
+          "name": "Sami Matti Repo",
+          "noc": "FIN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:02.9"
+        },
+        {
+          "id": "31272",
+          "name": "Katsuhito Ebisawa",
+          "noc": "JPN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:10.0"
+        },
+        {
+          "id": "49922",
+          "name": "Mitsuo Horigome",
+          "noc": "JPN",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:11.1"
+        },
+        {
+          "id": "79441",
+          "name": "Petr Michl",
+          "noc": "CZE",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:11.5"
+        },
+        {
+          "id": "63614",
+          "name": "Masaaki Kozu",
+          "noc": "JPN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:23.9"
+        },
+        {
+          "id": "64419",
+          "name": "Sergey Mikhaylovich Kryanin",
+          "noc": "RUS",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:33.4"
+        },
+        {
+          "id": "105493",
+          "name": "Aleksandr Yuryevich Sannikov",
+          "noc": "BLR",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:40.9"
+        },
+        {
+          "id": "111472",
+          "name": "Sture Sivertsen",
+          "noc": "NOR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:53.3"
+        },
+        {
+          "id": "51990",
+          "name": "Hiroyuki Imai",
+          "noc": "JPN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "1:10:55.0"
+        },
+        {
+          "id": "113048",
+          "name": "Ren Sommerfeldt",
+          "noc": "GER",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:13.5"
+        },
+        {
+          "id": "99912",
+          "name": "Patrick Remy",
+          "noc": "FRA",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:20.8"
+        },
+        {
+          "id": "36316",
+          "name": "Hans Henrik Forsberg",
+          "noc": "SWE",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:28.9"
+        },
+        {
+          "id": "8712",
+          "name": "Luk Bauer",
+          "noc": "CZE",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:40.3"
+        },
+        {
+          "id": "8601",
+          "name": "Ivan Btory",
+          "noc": "SVK",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:42.2"
+        },
+        {
+          "id": "65018",
+          "name": "Stephan Kunz",
+          "noc": "LIE",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:42.9"
+        },
+        {
+          "id": "46458",
+          "name": "Markus Hasler",
+          "noc": "LIE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:55.9"
+        },
+        {
+          "id": "103757",
+          "name": "Pavel Nikolayevich Ryabinin",
+          "noc": "KAZ",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.7"
+        },
+        {
+          "id": "63276",
+          "name": "Martin Koukal",
+          "noc": "CZE",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.8"
+        },
+        {
+          "id": "6966",
+          "name": "Martin Bajik",
+          "noc": "SVK",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:18.6"
+        },
+        {
+          "id": "68327",
+          "name": "Vladimir Engelsovich Legotin",
+          "noc": "RUS",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:19.5"
+        },
+        {
+          "id": "129077",
+          "name": "Patrick N. Weaver",
+          "noc": "USA",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:31.1"
+        },
+        {
+          "id": "11638",
+          "name": "Michael Binzer",
+          "noc": "DEN",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:36.0"
+        },
+        {
+          "id": "90971",
+          "name": "Riardas Panavas",
+          "noc": "LTU",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:36.3"
+        },
+        {
+          "id": "57914",
+          "name": "Elmo Kassin",
+          "noc": "EST",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:37.2"
+        },
+        {
+          "id": "127842",
+          "name": "Justin Wadsworth",
+          "noc": "USA",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:42.0"
+        },
+        {
+          "id": "4486",
+          "name": "Zsolt Antal",
+          "noc": "ROU",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:43.9"
+        },
+        {
+          "id": "87530",
+          "name": "Hennadiy Nykon",
+          "noc": "UKR",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:44.1"
+        },
+        {
+          "id": "8705",
+          "name": "John William Bauer",
+          "noc": "USA",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:48.6"
+        },
+        {
+          "id": "85544",
+          "name": "Andrey Igorevich Nevzorov",
+          "noc": "KAZ",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:54.7"
+        },
+        {
+          "id": "5501",
+          "name": "Wilhelm Aschwanden",
+          "noc": "SUI",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:56.8"
+        },
+        {
+          "id": "16065",
+          "name": "Lubomr Buchta",
+          "noc": "CZE",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:00.6"
+        },
+        {
+          "id": "135551",
+          "name": "Vladislavas Zybaila",
+          "noc": "LTU",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:36.9"
+        },
+        {
+          "id": "5387",
+          "name": "Mykhailo Vasylovych Artiukhov",
+          "noc": "UKR",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:52.5"
+        },
+        {
+          "id": "64020",
+          "name": "Janusz Adam Krelok",
+          "noc": "POL",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:37.3"
+        },
+        {
+          "id": "100419",
+          "name": "Jordi Rib Font",
+          "noc": "ESP",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:51.3"
+        },
+        {
+          "id": "33427",
+          "name": "Anthony Evans",
+          "noc": "AUS",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:07.4"
+        },
+        {
+          "id": "12104",
+          "name": "Chris Blanchard",
+          "noc": "CAN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:08.3"
+        },
+        {
+          "id": "54728",
+          "name": "Stanislav Jek",
+          "noc": "SVK",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:54.3"
+        },
+        {
+          "id": "126845",
+          "name": "Guido Visser",
+          "noc": "CAN",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:07.5"
+        },
+        {
+          "id": "69857",
+          "name": "Vitaly Dmitryevich Lilichenko",
+          "noc": "KAZ",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:22.1"
+        },
+        {
+          "id": "108533",
+          "name": "Nikolay Grigoryevich Semenyako",
+          "noc": "BLR",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:55.3"
+        },
+        {
+          "id": "8570",
+          "name": "Slavcho Todorov Batinkov",
+          "noc": "BUL",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:05.5"
+        },
+        {
+          "id": "40233",
+          "name": "lvaro Gijn de la Granja",
+          "noc": "ESP",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:13.2"
+        },
+        {
+          "id": "47930",
+          "name": "Jnis Hermanis",
+          "noc": "LAT",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:19.1"
+        },
+        {
+          "id": "50772",
+          "name": "Ivan Huda",
+          "noc": "SVK",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:38.7"
+        },
+        {
+          "id": "103388",
+          "name": "Diego Ruiz Asn",
+          "noc": "ESP",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "1:18:33.2"
+        },
+        {
+          "id": "1422",
+          "name": "Ahn Jin-Soo",
+          "noc": "KOR",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "1:18:51.4"
+        },
+        {
+          "id": "91450",
+          "name": "Park Byeong-Ju",
+          "noc": "KOR",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "1:19:19.8"
+        },
+        {
+          "id": "131796",
+          "name": "Wu Jintao",
+          "noc": "CHN",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "1:19:52.1"
+        },
+        {
+          "id": null,
+          "name": "Erling JEVNE",
+          "noc": "NOR",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Andrus VEERPALU",
+          "noc": "EST",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Harri KIRVESNIEMI",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Beat KOCH",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Marco ALBARELLO",
+          "noc": "ITA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Raul OLLE",
+          "noc": "EST",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jochen BEHLE",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Robin MCKEEVER",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jeremias WIGGER",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Philippe SANCHEZ",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Yves BILODEAU",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Marcus NASH",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Roberts RAIMO",
+          "noc": "LAT",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "44178",
+          "name": "Juan Jess Gutirrez Cuevas",
+          "noc": "ESP",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "91451",
+          "name": "Park Byung-Chul",
+          "noc": "KOR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "96223",
+          "name": "Mykola Popovych",
+          "noc": "UKR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "121776",
+          "name": "Aleksey Gennadyevich Tregubov",
+          "noc": "BLR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "39773",
+          "name": "Juris rmanis",
+          "noc": "LAT",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "42539",
+          "name": "Paul Gray",
+          "noc": "AUS",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-14",
+      "note": "Officiell slutställning med sammanlagd tid från det klassiska loppet och jaktstarten i fristil."
+    },
+    {
+      "event": "Cross Country Skiing Men's 30 kilometres",
+      "title": "30 km klassiskt, herrar",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 54–56; FIS race 1276.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "83902",
+          "name": "Mika Kristian Myllyl",
+          "noc": "FIN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:33:55.8"
+        },
+        {
+          "id": "54700",
+          "name": "Erling Jevne",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:35:27.1"
+        },
+        {
+          "id": "34270",
+          "name": "Silvio Fauner",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:36:08.5"
+        },
+        {
+          "id": "52617",
+          "name": "Jari Olavi Isomets",
+          "noc": "FIN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:36:51.4"
+        },
+        {
+          "id": "123861",
+          "name": "Fulvio Valbusa",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:37:31.1"
+        },
+        {
+          "id": "60782",
+          "name": "Harri Tapani Kirvesniemi",
+          "noc": "FIN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:37:45.9"
+        },
+        {
+          "id": "2296",
+          "name": "Marco Albarello",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:07.1"
+        },
+        {
+          "id": "28062",
+          "name": "Giorgio Di Centa",
+          "noc": "ITA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:14.9"
+        },
+        {
+          "id": "68327",
+          "name": "Vladimir Engelsovich Legotin",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:23.7"
+        },
+        {
+          "id": "32418",
+          "name": "Per Eilert Elofsson",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:47.0"
+        },
+        {
+          "id": "73295",
+          "name": "Jaak Mae",
+          "noc": "EST",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:52.3"
+        },
+        {
+          "id": "112152",
+          "name": "Vladimir Mikhaylovich Smirnov",
+          "noc": "KAZ",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:38:59.1"
+        },
+        {
+          "id": "103757",
+          "name": "Pavel Nikolayevich Ryabinin",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39:31.6"
+        },
+        {
+          "id": "65018",
+          "name": "Stephan Kunz",
+          "noc": "LIE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39:33.3"
+        },
+        {
+          "id": "111472",
+          "name": "Sture Sivertsen",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39:44.9"
+        },
+        {
+          "id": "130305",
+          "name": "Jeremias Wigger",
+          "noc": "SUI",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39:46.4"
+        },
+        {
+          "id": "88810",
+          "name": "Raul Olle",
+          "noc": "EST",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:03.5"
+        },
+        {
+          "id": "121776",
+          "name": "Aleksey Gennadyevich Tregubov",
+          "noc": "BLR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:05.9"
+        },
+        {
+          "id": "125641",
+          "name": "Andrus Veerpalu",
+          "noc": "EST",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:09.9"
+        },
+        {
+          "id": "local-fis-12150",
+          "name": "Bjørn Dæhlie",
+          "noc": "NOR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:18.5"
+        },
+        {
+          "id": "107003",
+          "name": "Andreas Schltter",
+          "noc": "GER",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:27.1"
+        },
+        {
+          "id": "73357",
+          "name": "Ji Magl",
+          "noc": "CZE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:29.6"
+        },
+        {
+          "id": "10558",
+          "name": "Lars Anders Bergstrm",
+          "noc": "SWE",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:30.8"
+        },
+        {
+          "id": "51990",
+          "name": "Hiroyuki Imai",
+          "noc": "JPN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:40.9"
+        },
+        {
+          "id": "36316",
+          "name": "Hans Henrik Forsberg",
+          "noc": "SWE",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:44.1"
+        },
+        {
+          "id": "8601",
+          "name": "Ivan Btory",
+          "noc": "SVK",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:47.8"
+        },
+        {
+          "id": "31272",
+          "name": "Katsuhito Ebisawa",
+          "noc": "JPN",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:48.0"
+        },
+        {
+          "id": "6966",
+          "name": "Martin Bajik",
+          "noc": "SVK",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:52.5"
+        },
+        {
+          "id": "5387",
+          "name": "Mykhailo Vasylovych Artiukhov",
+          "noc": "UKR",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:13.0"
+        },
+        {
+          "id": "90971",
+          "name": "Riardas Panavas",
+          "noc": "LTU",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:15.6"
+        },
+        {
+          "id": "63874",
+          "name": "Aleksandr Aleksandrovich Kravchenko",
+          "noc": "RUS",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:22.3"
+        },
+        {
+          "id": "20410",
+          "name": "Sergey Vladimirovich Chepikov",
+          "noc": "RUS",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:59.9"
+        },
+        {
+          "id": "8712",
+          "name": "Luk Bauer",
+          "noc": "CZE",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:08.8"
+        },
+        {
+          "id": "100055",
+          "name": "Sami Matti Repo",
+          "noc": "FIN",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:16.8"
+        },
+        {
+          "id": "46458",
+          "name": "Markus Hasler",
+          "noc": "LIE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:17.4"
+        },
+        {
+          "id": "29183",
+          "name": "Sergey Nikolayevich Dolidovich",
+          "noc": "BLR",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:18.7"
+        },
+        {
+          "id": "127842",
+          "name": "Justin Wadsworth",
+          "noc": "USA",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:21.1"
+        },
+        {
+          "id": "87530",
+          "name": "Hennadiy Nykon",
+          "noc": "UKR",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:32.7"
+        },
+        {
+          "id": "94612",
+          "name": "Maksim Pichugin",
+          "noc": "RUS",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:41.7"
+        },
+        {
+          "id": "105493",
+          "name": "Aleksandr Yuryevich Sannikov",
+          "noc": "BLR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:48.0"
+        },
+        {
+          "id": "85544",
+          "name": "Andrey Igorevich Nevzorov",
+          "noc": "KAZ",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:48.8"
+        },
+        {
+          "id": "84057",
+          "name": "Kazutoshi Nagahama",
+          "noc": "JPN",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:58.7"
+        },
+        {
+          "id": "123400",
+          "name": "Gerhard Urain",
+          "noc": "AUT",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:22.9"
+        },
+        {
+          "id": "134045",
+          "name": "Oleksandr Zarovniy",
+          "noc": "UKR",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:26.2"
+        },
+        {
+          "id": "4486",
+          "name": "Zsolt Antal",
+          "noc": "ROU",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:56.6"
+        },
+        {
+          "id": "54728",
+          "name": "Stanislav Jek",
+          "noc": "SVK",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:01.0"
+        },
+        {
+          "id": "8705",
+          "name": "John William Bauer",
+          "noc": "USA",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:15.3"
+        },
+        {
+          "id": "123564",
+          "name": "Oleksandr Ushkalenko",
+          "noc": "UKR",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:15.7"
+        },
+        {
+          "id": "84601",
+          "name": "Marcus Nash",
+          "noc": "USA",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:37.7"
+        },
+        {
+          "id": "13673",
+          "name": "Vladimir Bortsov",
+          "noc": "KAZ",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:12.8"
+        },
+        {
+          "id": "33427",
+          "name": "Anthony Evans",
+          "noc": "AUS",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:26.3"
+        },
+        {
+          "id": "44",
+          "name": "Meelis Aasme",
+          "noc": "EST",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:08.8"
+        },
+        {
+          "id": "61745",
+          "name": "Beat Koch",
+          "noc": "SUI",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:38.3"
+        },
+        {
+          "id": "108533",
+          "name": "Nikolay Grigoryevich Semenyako",
+          "noc": "BLR",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "1:47:32.5"
+        },
+        {
+          "id": "91451",
+          "name": "Park Byung-Chul",
+          "noc": "KOR",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "1:47:41.5"
+        },
+        {
+          "id": "63614",
+          "name": "Masaaki Kozu",
+          "noc": "JPN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:15.3"
+        },
+        {
+          "id": "99765",
+          "name": "Torald Rein",
+          "noc": "GER",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "1:49:06.7"
+        },
+        {
+          "id": "11638",
+          "name": "Michael Binzer",
+          "noc": "DEN",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "1:49:42.2"
+        },
+        {
+          "id": "50772",
+          "name": "Ivan Huda",
+          "noc": "SVK",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "1:50:11.6"
+        },
+        {
+          "id": "8570",
+          "name": "Slavcho Todorov Batinkov",
+          "noc": "BUL",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "1:50:35.0"
+        },
+        {
+          "id": "34094",
+          "name": "Donald Farley",
+          "noc": "CAN",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "1:50:47.8"
+        },
+        {
+          "id": "77675",
+          "name": "Robin McKeever",
+          "noc": "CAN",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "1:51:23.5"
+        },
+        {
+          "id": "1422",
+          "name": "Ahn Jin-Soo",
+          "noc": "KOR",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "1:54:12.2"
+        },
+        {
+          "id": "126845",
+          "name": "Guido Visser",
+          "noc": "CAN",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "1:55:04.1"
+        },
+        {
+          "id": null,
+          "name": "Rene SOMMERFELDT",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Lars HALAND",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Antonijo RACKI",
+          "noc": "CRO",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "129077",
+          "name": "Patrick N. Weaver",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "47930",
+          "name": "Jnis Hermanis",
+          "noc": "LAT",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "135551",
+          "name": "Vladislavas Zybaila",
+          "noc": "LTU",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "131796",
+          "name": "Wu Jintao",
+          "noc": "CHN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "9398",
+          "name": "Jochen Friedrich Behle",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "99912",
+          "name": "Patrick Remy",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "3069",
+          "name": "Thomas Alsgaard (Alsgrd-)",
+          "noc": "NOR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "16065",
+          "name": "Lubomr Buchta",
+          "noc": "CZE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-09"
+    },
+    {
+      "event": "Cross Country Skiing Men's 50 kilometres",
+      "title": "50 km fristil, herrar",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 58–60; FIS race 1282.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "local-fis-12150",
+          "name": "Bjørn Dæhlie",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:05:08.2"
+        },
+        {
+          "id": "55833",
+          "name": "Karl Niklas Jonsson",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "2:05:16.3"
+        },
+        {
+          "id": "49130",
+          "name": "Christian Hoffmann",
+          "noc": "AUT",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:06:01.8"
+        },
+        {
+          "id": "97179",
+          "name": "Aleksey Alekseyevich Prokurorov",
+          "noc": "RUS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "2:06:41.5"
+        },
+        {
+          "id": "123861",
+          "name": "Fulvio Valbusa",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "2:06:44.3"
+        },
+        {
+          "id": "3069",
+          "name": "Thomas Alsgaard (Alsgrd-)",
+          "noc": "NOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "2:07:21.5"
+        },
+        {
+          "id": "82918",
+          "name": "Johann Mhlegg",
+          "noc": "GER",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "2:07:25.3"
+        },
+        {
+          "id": "112152",
+          "name": "Vladimir Mikhaylovich Smirnov",
+          "noc": "KAZ",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "2:07:26.4"
+        },
+        {
+          "id": "96687",
+          "name": "Maurizio Pozzi",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "2:08:13.2"
+        },
+        {
+          "id": "34270",
+          "name": "Silvio Fauner",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "2:08:44.3"
+        },
+        {
+          "id": "31706",
+          "name": "Anders Eide",
+          "noc": "NOR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "2:11:06.9"
+        },
+        {
+          "id": "114155",
+          "name": "Alois Stadlober",
+          "noc": "AUT",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "2:11:22.4"
+        },
+        {
+          "id": "16065",
+          "name": "Lubomr Buchta",
+          "noc": "CZE",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "2:11:34.8"
+        },
+        {
+          "id": "7302",
+          "name": "Herv Balland",
+          "noc": "FRA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "2:11:55.9"
+        },
+        {
+          "id": "87419",
+          "name": "Andrey Vladimirovich Nutrikhin",
+          "noc": "RUS",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "2:12:21.9"
+        },
+        {
+          "id": "94886",
+          "name": "Pietro Piller Cottrer",
+          "noc": "ITA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "2:12:37.9"
+        },
+        {
+          "id": "79441",
+          "name": "Petr Michl",
+          "noc": "CZE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "2:13:08.3"
+        },
+        {
+          "id": "130305",
+          "name": "Jeremias Wigger",
+          "noc": "SUI",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "2:13:50.5"
+        },
+        {
+          "id": "8601",
+          "name": "Ivan Btory",
+          "noc": "SVK",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "2:13:54.5"
+        },
+        {
+          "id": "36965",
+          "name": "Johan Fredrik Mathias Fredriksson",
+          "noc": "SWE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "2:14:05.9"
+        },
+        {
+          "id": "126908",
+          "name": "Vincent Vittoz",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "2:14:16.2"
+        },
+        {
+          "id": "5501",
+          "name": "Wilhelm Aschwanden",
+          "noc": "SUI",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "2:14:18.0"
+        },
+        {
+          "id": "85544",
+          "name": "Andrey Igorevich Nevzorov",
+          "noc": "KAZ",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "2:15:14.7"
+        },
+        {
+          "id": "48293",
+          "name": "Tor-Arne Hetland",
+          "noc": "NOR",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "2:15:21.7"
+        },
+        {
+          "id": "100419",
+          "name": "Jordi Rib Font",
+          "noc": "ESP",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:04.8"
+        },
+        {
+          "id": "113048",
+          "name": "Ren Sommerfeldt",
+          "noc": "GER",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:19.9"
+        },
+        {
+          "id": "105493",
+          "name": "Aleksandr Yuryevich Sannikov",
+          "noc": "BLR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:34.4"
+        },
+        {
+          "id": "65018",
+          "name": "Stephan Kunz",
+          "noc": "LIE",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:36.2"
+        },
+        {
+          "id": "97793",
+          "name": "Qu Donghai",
+          "noc": "CHN",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:42.3"
+        },
+        {
+          "id": "51990",
+          "name": "Hiroyuki Imai",
+          "noc": "JPN",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16:49.5"
+        },
+        {
+          "id": "29183",
+          "name": "Sergey Nikolayevich Dolidovich",
+          "noc": "BLR",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:07.5"
+        },
+        {
+          "id": "49922",
+          "name": "Mitsuo Horigome",
+          "noc": "JPN",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:09.2"
+        },
+        {
+          "id": "84057",
+          "name": "Kazutoshi Nagahama",
+          "noc": "JPN",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:24.4"
+        },
+        {
+          "id": "80866",
+          "name": "Nils Arne Torgny Mogren",
+          "noc": "SWE",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:28.8"
+        },
+        {
+          "id": "84601",
+          "name": "Marcus Nash",
+          "noc": "USA",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:37.8"
+        },
+        {
+          "id": "107003",
+          "name": "Andreas Schltter",
+          "noc": "GER",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17:52.1"
+        },
+        {
+          "id": "94612",
+          "name": "Maksim Pichugin",
+          "noc": "RUS",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "2:18:19.1"
+        },
+        {
+          "id": "128029",
+          "name": "Achim Walcher",
+          "noc": "AUT",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "2:18:31.7"
+        },
+        {
+          "id": "31272",
+          "name": "Katsuhito Ebisawa",
+          "noc": "JPN",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "2:18:52.5"
+        },
+        {
+          "id": "64020",
+          "name": "Janusz Adam Krelok",
+          "noc": "POL",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "2:19:04.4"
+        },
+        {
+          "id": "11638",
+          "name": "Michael Binzer",
+          "noc": "DEN",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "2:19:20.7"
+        },
+        {
+          "id": "40233",
+          "name": "lvaro Gijn de la Granja",
+          "noc": "ESP",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "2:20:24.7"
+        },
+        {
+          "id": "134045",
+          "name": "Oleksandr Zarovniy",
+          "noc": "UKR",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "2:20:31.0"
+        },
+        {
+          "id": "129077",
+          "name": "Patrick N. Weaver",
+          "noc": "USA",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "2:20:37.7"
+        },
+        {
+          "id": "13673",
+          "name": "Vladimir Bortsov",
+          "noc": "KAZ",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "2:20:39.3"
+        },
+        {
+          "id": "5387",
+          "name": "Mykhailo Vasylovych Artiukhov",
+          "noc": "UKR",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "2:20:59.2"
+        },
+        {
+          "id": "73357",
+          "name": "Ji Magl",
+          "noc": "CZE",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "2:21:30.5"
+        },
+        {
+          "id": "33427",
+          "name": "Anthony Evans",
+          "noc": "AUS",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "2:21:44.4"
+        },
+        {
+          "id": "16534",
+          "name": "Reto Burgermeister",
+          "noc": "SUI",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "2:22:28.3"
+        },
+        {
+          "id": "96223",
+          "name": "Mykola Popovych",
+          "noc": "UKR",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "2:22:48.0"
+        },
+        {
+          "id": "135551",
+          "name": "Vladislavas Zybaila",
+          "noc": "LTU",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "2:23:34.6"
+        },
+        {
+          "id": "40273",
+          "name": "Marc Gilbertson",
+          "noc": "USA",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "2:24:37.5"
+        },
+        {
+          "id": "8705",
+          "name": "John William Bauer",
+          "noc": "USA",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "2:24:45.4"
+        },
+        {
+          "id": "2941",
+          "name": "Juha Henri Alm",
+          "noc": "FIN",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "2:25:00.2"
+        },
+        {
+          "id": "69857",
+          "name": "Vitaly Dmitryevich Lilichenko",
+          "noc": "KAZ",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "2:25:58.0"
+        },
+        {
+          "id": "12104",
+          "name": "Chris Blanchard",
+          "noc": "CAN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "2:26:58.9"
+        },
+        {
+          "id": "123564",
+          "name": "Oleksandr Ushkalenko",
+          "noc": "UKR",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "2:27:09.1"
+        },
+        {
+          "id": "77675",
+          "name": "Robin McKeever",
+          "noc": "CAN",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "2:28:19.0"
+        },
+        {
+          "id": "42539",
+          "name": "Paul Gray",
+          "noc": "AUS",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "2:29:08.2"
+        },
+        {
+          "id": "98415",
+          "name": "Roberts Raimo",
+          "noc": "LAT",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "2:30:49.9"
+        },
+        {
+          "id": "109811",
+          "name": "Shin Doo-Sun",
+          "noc": "KOR",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:27.3"
+        },
+        {
+          "id": "126845",
+          "name": "Guido Visser",
+          "noc": "CAN",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:49.7"
+        },
+        {
+          "id": null,
+          "name": "Patrick REMY",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Lukas BAUER",
+          "noc": "CZE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Beat KOCH",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Philippe SANCHEZ",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "36316",
+          "name": "Hans Henrik Forsberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "44",
+          "name": "Meelis Aasme",
+          "noc": "EST",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "90971",
+          "name": "Riardas Panavas",
+          "noc": "LTU",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "44178",
+          "name": "Juan Jess Gutirrez Cuevas",
+          "noc": "ESP",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "34094",
+          "name": "Donald Farley",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "4486",
+          "name": "Zsolt Antal",
+          "noc": "ROU",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "95339",
+          "name": "Vyacheslav Anatolyevich Plaksunov",
+          "noc": "BLR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "123400",
+          "name": "Gerhard Urain",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "6966",
+          "name": "Martin Bajik",
+          "noc": "SVK",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "78770",
+          "name": "Grigory Valentinovich Menshenin",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "108533",
+          "name": "Nikolay Grigoryevich Semenyako",
+          "noc": "BLR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "50772",
+          "name": "Ivan Huda",
+          "noc": "SVK",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "135443",
+          "name": "Haritz Zunzunegui Echevarra",
+          "noc": "ESP",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-22"
+    },
+    {
+      "event": "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+      "title": "Stafett 4 × 10 km, herrar",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 62–64; FIS race 8595.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "111472",
+          "name": "Sture Sivertsen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.7"
+        },
+        {
+          "id": "54700",
+          "name": "Erling Jevne",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.7"
+        },
+        {
+          "id": "local-fis-12150",
+          "name": "Bjørn Dæhlie",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.7"
+        },
+        {
+          "id": "3069",
+          "name": "Thomas Alsgaard (Alsgrd-)",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.7"
+        },
+        {
+          "id": "2296",
+          "name": "Marco Albarello",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.9"
+        },
+        {
+          "id": "123861",
+          "name": "Fulvio Valbusa",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.9"
+        },
+        {
+          "id": "73729",
+          "name": "Fabio Maj",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.9"
+        },
+        {
+          "id": "34270",
+          "name": "Silvio Fauner",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:40:55.9"
+        },
+        {
+          "id": "60782",
+          "name": "Harri Tapani Kirvesniemi",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:15.5"
+        },
+        {
+          "id": "83902",
+          "name": "Mika Kristian Myllyl",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:15.5"
+        },
+        {
+          "id": "100055",
+          "name": "Sami Matti Repo",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:15.5"
+        },
+        {
+          "id": "52617",
+          "name": "Jari Olavi Isomets",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:15.5"
+        },
+        {
+          "id": "36965",
+          "name": "Johan Fredrik Mathias Fredriksson",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:25.2"
+        },
+        {
+          "id": "55833",
+          "name": "Karl Niklas Jonsson",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:25.2"
+        },
+        {
+          "id": "32418",
+          "name": "Per Eilert Elofsson",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:25.2"
+        },
+        {
+          "id": "36316",
+          "name": "Hans Henrik Forsberg",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:25.2"
+        },
+        {
+          "id": "68327",
+          "name": "Vladimir Engelsovich Legotin",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:39.5"
+        },
+        {
+          "id": "97179",
+          "name": "Aleksey Alekseyevich Prokurorov",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:39.5"
+        },
+        {
+          "id": "64419",
+          "name": "Sergey Mikhaylovich Kryanin",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:39.5"
+        },
+        {
+          "id": "20410",
+          "name": "Sergey Vladimirovich Chepikov",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:39.5"
+        },
+        {
+          "id": "130305",
+          "name": "Jeremias Wigger",
+          "noc": "SUI",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:49.2"
+        },
+        {
+          "id": "61745",
+          "name": "Beat Koch",
+          "noc": "SUI",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:49.2"
+        },
+        {
+          "id": "16534",
+          "name": "Reto Burgermeister",
+          "noc": "SUI",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:49.2"
+        },
+        {
+          "id": "5501",
+          "name": "Wilhelm Aschwanden",
+          "noc": "SUI",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:42:49.2"
+        },
+        {
+          "id": "31272",
+          "name": "Katsuhito Ebisawa",
+          "noc": "JPN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:06.7"
+        },
+        {
+          "id": "51990",
+          "name": "Hiroyuki Imai",
+          "noc": "JPN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:06.7"
+        },
+        {
+          "id": "49922",
+          "name": "Mitsuo Horigome",
+          "noc": "JPN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:06.7"
+        },
+        {
+          "id": "84057",
+          "name": "Kazutoshi Nagahama",
+          "noc": "JPN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:06.7"
+        },
+        {
+          "id": "107003",
+          "name": "Andreas Schltter",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.1"
+        },
+        {
+          "id": "9398",
+          "name": "Jochen Friedrich Behle",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.1"
+        },
+        {
+          "id": "113048",
+          "name": "Ren Sommerfeldt",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.1"
+        },
+        {
+          "id": "82918",
+          "name": "Johann Mhlegg",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.1"
+        },
+        {
+          "id": "38284",
+          "name": "Markus Gandler",
+          "noc": "AUT",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.5"
+        },
+        {
+          "id": "114155",
+          "name": "Alois Stadlober",
+          "noc": "AUT",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.5"
+        },
+        {
+          "id": "128029",
+          "name": "Achim Walcher",
+          "noc": "AUT",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.5"
+        },
+        {
+          "id": "49130",
+          "name": "Christian Hoffmann",
+          "noc": "AUT",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:43:16.5"
+        },
+        {
+          "id": "125641",
+          "name": "Andrus Veerpalu",
+          "noc": "EST",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:20.9"
+        },
+        {
+          "id": "88810",
+          "name": "Raul Olle",
+          "noc": "EST",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:20.9"
+        },
+        {
+          "id": "57914",
+          "name": "Elmo Kassin",
+          "noc": "EST",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:20.9"
+        },
+        {
+          "id": "73295",
+          "name": "Jaak Mae",
+          "noc": "EST",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:20.9"
+        },
+        {
+          "id": "8601",
+          "name": "Ivan Btory",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:31.6"
+        },
+        {
+          "id": "6966",
+          "name": "Martin Bajik",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:31.6"
+        },
+        {
+          "id": "91412",
+          "name": "Andrej Pricka",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:31.6"
+        },
+        {
+          "id": "54728",
+          "name": "Stanislav Jek",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:31.6"
+        },
+        {
+          "id": "87530",
+          "name": "Hennadiy Nykon",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:33.9"
+        },
+        {
+          "id": "134045",
+          "name": "Oleksandr Zarovniy",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:33.9"
+        },
+        {
+          "id": "5387",
+          "name": "Mykhailo Vasylovych Artiukhov",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:33.9"
+        },
+        {
+          "id": "96223",
+          "name": "Mykola Popovych",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:44:33.9"
+        },
+        {
+          "id": "126908",
+          "name": "Vincent Vittoz",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:00.2"
+        },
+        {
+          "id": "99912",
+          "name": "Patrick Remy",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:00.2"
+        },
+        {
+          "id": "7302",
+          "name": "Herv Balland",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:00.2"
+        },
+        {
+          "id": "105236",
+          "name": "Philippe Sanchez",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:00.2"
+        },
+        {
+          "id": "29183",
+          "name": "Sergey Nikolayevich Dolidovich",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:15.3"
+        },
+        {
+          "id": "121776",
+          "name": "Aleksey Gennadyevich Tregubov",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:15.3"
+        },
+        {
+          "id": "105493",
+          "name": "Aleksandr Yuryevich Sannikov",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:15.3"
+        },
+        {
+          "id": "95339",
+          "name": "Vyacheslav Anatolyevich Plaksunov",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:15.3"
+        },
+        {
+          "id": "8712",
+          "name": "Luk Bauer",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:35.4"
+        },
+        {
+          "id": "63276",
+          "name": "Martin Koukal",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:35.4"
+        },
+        {
+          "id": "79441",
+          "name": "Petr Michl",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:35.4"
+        },
+        {
+          "id": "73357",
+          "name": "Ji Magl",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:45:35.4"
+        },
+        {
+          "id": "103757",
+          "name": "Pavel Nikolayevich Ryabinin",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:46:12.9"
+        },
+        {
+          "id": "13673",
+          "name": "Vladimir Bortsov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:46:12.9"
+        },
+        {
+          "id": "85544",
+          "name": "Andrey Igorevich Nevzorov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:46:12.9"
+        },
+        {
+          "id": "69857",
+          "name": "Vitaly Dmitryevich Lilichenko",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:46:12.9"
+        },
+        {
+          "id": "84601",
+          "name": "Marcus Nash",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:48:16.4"
+        },
+        {
+          "id": "8705",
+          "name": "John William Bauer",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:48:16.4"
+        },
+        {
+          "id": "129077",
+          "name": "Patrick N. Weaver",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:48:16.4"
+        },
+        {
+          "id": "127842",
+          "name": "Justin Wadsworth",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:48:16.4"
+        },
+        {
+          "id": "34094",
+          "name": "Donald Farley",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.4"
+        },
+        {
+          "id": "77675",
+          "name": "Robin McKeever",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.4"
+        },
+        {
+          "id": "12104",
+          "name": "Chris Blanchard",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.4"
+        },
+        {
+          "id": "126845",
+          "name": "Guido Visser",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.4"
+        },
+        {
+          "id": "100419",
+          "name": "Jordi Rib Font",
+          "noc": "ESP",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.9"
+        },
+        {
+          "id": "103388",
+          "name": "Diego Ruiz Asn",
+          "noc": "ESP",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.9"
+        },
+        {
+          "id": "44178",
+          "name": "Juan Jess Gutirrez Cuevas",
+          "noc": "ESP",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.9"
+        },
+        {
+          "id": "40233",
+          "name": "lvaro Gijn de la Granja",
+          "noc": "ESP",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:49:27.9"
+        },
+        {
+          "id": "91451",
+          "name": "Park Byung-Chul",
+          "noc": "KOR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:55:17.1"
+        },
+        {
+          "id": "1422",
+          "name": "Ahn Jin-Soo",
+          "noc": "KOR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:55:17.1"
+        },
+        {
+          "id": "109811",
+          "name": "Shin Doo-Sun",
+          "noc": "KOR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:55:17.1"
+        },
+        {
+          "id": "91450",
+          "name": "Park Byeong-Ju",
+          "noc": "KOR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:55:17.1"
+        }
+      ],
+      "resultProfile": "cross-country-team",
+      "date": "1998-02-18"
+    },
+    {
+      "event": "Cross Country Skiing Women's 5 kilometres",
+      "title": "5 km klassiskt, damer",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 66–68; FIS race 1277.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "67447",
+          "name": "Larisa Yevgenyevna Lazutina (Ptitsyna-)",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "17:37.9"
+        },
+        {
+          "id": "85479",
+          "name": "Kateina Neumannov",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "17:42.7"
+        },
+        {
+          "id": "111599",
+          "name": "Bente Skari-Martinsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "17:49.4"
+        },
+        {
+          "id": "39171",
+          "name": "Nina Vasilyevna Gavrylyuk",
+          "noc": "RUS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "17:50.3"
+        },
+        {
+          "id": "25262",
+          "name": "Olga Valeryevna Danilova",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "17:51.3"
+        },
+        {
+          "id": "131280",
+          "name": "Marit Elisabeth Wold-Mikkelsplass",
+          "noc": "NOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "17:53.5"
+        },
+        {
+          "id": "80827",
+          "name": "Anita Moen-Guidon (-Moen Bonden)",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "18:04.4"
+        },
+        {
+          "id": "31033",
+          "name": "Trude Dybendahl-Hartz",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "18:08.0"
+        },
+        {
+          "id": "91845",
+          "name": "Gabriella Paruzzi",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "18:14.7"
+        },
+        {
+          "id": "2379",
+          "name": "Brigitte Albrecht-Loretan",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "18:16.5"
+        },
+        {
+          "id": "118575",
+          "name": "Iryna Leonidivna Taranenko-Terelia",
+          "noc": "UKR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "18:17.2"
+        },
+        {
+          "id": "9747",
+          "name": "Stefania Belmondo",
+          "noc": "ITA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "18:19.8"
+        },
+        {
+          "id": "20403",
+          "name": "Yuliya Anatolyevna Chepalova",
+          "noc": "RUS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "18:20.0"
+        },
+        {
+          "id": "49702",
+          "name": "Sylvia Honegger (-Wigger)",
+          "noc": "SUI",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "18:29.6"
+        },
+        {
+          "id": "119619",
+          "name": "Maria Elisabeth Theurl (-Walcher)",
+          "noc": "AUT",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "18:36.8"
+        },
+        {
+          "id": "16316",
+          "name": "Jaroslava Bukvajov",
+          "noc": "SVK",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "18:39.7"
+        },
+        {
+          "id": "97727",
+          "name": "Sisko Tuulikki Pyykknen (-Kemppainen, -Tolonen)",
+          "noc": "FIN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "18:42.8"
+        },
+        {
+          "id": "104854",
+          "name": "Satu Maarit Anneli Salonen",
+          "noc": "FIN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "18:43.4"
+        },
+        {
+          "id": "109653",
+          "name": "Valentyna Yevhenivna Shevchenko",
+          "noc": "UKR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "18:47.5"
+        },
+        {
+          "id": "112130",
+          "name": "Katrin migun",
+          "noc": "EST",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "18:48.7"
+        },
+        {
+          "id": "28063",
+          "name": "Manuela Di Centa",
+          "noc": "ITA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "18:48.9"
+        },
+        {
+          "id": "45867",
+          "name": "Kateina Hanuov-Nash",
+          "noc": "CZE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "18:49.1"
+        },
+        {
+          "id": "111297",
+          "name": "Yelena Alekseyevna Sinkevich",
+          "noc": "BLR",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "18:50.2"
+        },
+        {
+          "id": "89379",
+          "name": "Antonina Ordina",
+          "noc": "SWE",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "18:50.7"
+        },
+        {
+          "id": "133047",
+          "name": "Sumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "18:55.1"
+        },
+        {
+          "id": "130430",
+          "name": "Katarina \"Kati\" Wilhelm",
+          "noc": "GER",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "18:56.9"
+        },
+        {
+          "id": "132709",
+          "name": "Oksana Aleksandrovna Yatskaya",
+          "noc": "KAZ",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "18:57.3"
+        },
+        {
+          "id": "104686",
+          "name": "Jana aldov",
+          "noc": "CZE",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "19:00.4"
+        },
+        {
+          "id": "123862",
+          "name": "Sabina Valbusa",
+          "noc": "ITA",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "19:00.6"
+        },
+        {
+          "id": "12386",
+          "name": "Constanze Blum",
+          "noc": "GER",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "19:02.4"
+        },
+        {
+          "id": "4647",
+          "name": "Fumiko Aoki",
+          "noc": "JPN",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "19:04.8"
+        },
+        {
+          "id": "126666",
+          "name": "Sophie Villeneuve",
+          "noc": "FRA",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "19:05.5"
+        },
+        {
+          "id": "103221",
+          "name": "Magorzata Ruchaa (Jasica-)",
+          "noc": "POL",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "19:06.4"
+        },
+        {
+          "id": "65714",
+          "name": "Nataa Laen",
+          "noc": "SLO",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "19:09.3"
+        },
+        {
+          "id": "109902",
+          "name": "Svetlana Anatolyevna Shishkina-Malakhova",
+          "noc": "KAZ",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "19:10.7"
+        },
+        {
+          "id": "105975",
+          "name": "Karin Sterkvist (-Hvittfeldt)",
+          "noc": "SWE",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "19:12.9"
+        },
+        {
+          "id": "100082",
+          "name": "Anke Reschwamm-Schulze",
+          "noc": "GER",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "19:14.7"
+        },
+        {
+          "id": "130510",
+          "name": "Sigrid Wille",
+          "noc": "GER",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "19:15.6"
+        },
+        {
+          "id": "12520",
+          "name": "Bernadetta Maria Bocek-Piotrowska",
+          "noc": "POL",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "19:17.3"
+        },
+        {
+          "id": "93760",
+          "name": "Maryna Pestriakova",
+          "noc": "UKR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "19:17.6"
+        },
+        {
+          "id": "44796",
+          "name": "Olena Mykhailivna Haiasova",
+          "noc": "UKR",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "19:18.2"
+        },
+        {
+          "id": "102054",
+          "name": "Renate Roider",
+          "noc": "AUT",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "19:18.3"
+        },
+        {
+          "id": "31798",
+          "name": "Elin Maria Ek",
+          "noc": "SWE",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "19:19.2"
+        },
+        {
+          "id": "27791",
+          "name": "Svetlana Deshevykh",
+          "noc": "KAZ",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "19:25.3"
+        },
+        {
+          "id": "50694",
+          "name": "Andrea Huber",
+          "noc": "SUI",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "19:27.6"
+        },
+        {
+          "id": "89938",
+          "name": "Tomomi Otaka",
+          "noc": "JPN",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "19:28.8"
+        },
+        {
+          "id": "107976",
+          "name": "Rebecca \"Beckie\" Scott (-Wadsworth)",
+          "noc": "CAN",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "19:32.6"
+        },
+        {
+          "id": "57106",
+          "name": "Svetlana Vladimirovna Kamotskaya",
+          "noc": "BLR",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "19:32.7"
+        },
+        {
+          "id": "125553",
+          "name": "Annick Vaxelaire-Pierrel",
+          "noc": "FRA",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "19:33.4"
+        },
+        {
+          "id": "133044",
+          "name": "Kumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "19:34.5"
+        },
+        {
+          "id": "94271",
+          "name": "Kerrin Ruland \"Karen\" Petty (-Nilsson)",
+          "noc": "USA",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "19:36.6"
+        },
+        {
+          "id": "94441",
+          "name": "Karine Laurent Philippot (-Laurent)",
+          "noc": "FRA",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "19:38.6"
+        },
+        {
+          "id": "123779",
+          "name": "Cristel Vahtra",
+          "noc": "EST",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "19:41.4"
+        },
+        {
+          "id": "119600",
+          "name": "Milaine Thriault",
+          "noc": "CAN",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "19:41.8"
+        },
+        {
+          "id": "111803",
+          "name": "Irina Skripnik",
+          "noc": "BLR",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "19:44.2"
+        },
+        {
+          "id": "87541",
+          "name": "Anita Birgitta Nyman",
+          "noc": "FIN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "19:45.0"
+        },
+        {
+          "id": "97504",
+          "name": "Kati Maaria Kristiina Pulkkinen (-Lehtonen)",
+          "noc": "FIN",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "19:48.0"
+        },
+        {
+          "id": "46744",
+          "name": "Albeta Havrankov",
+          "noc": "SVK",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "19:48.5"
+        },
+        {
+          "id": "61833",
+          "name": "Zuzana Kocumov",
+          "noc": "CZE",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "19:58.3"
+        },
+        {
+          "id": "39268",
+          "name": "Katarzyna Gbala (-Roszkowska)",
+          "noc": "POL",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "19:58.8"
+        },
+        {
+          "id": "65485",
+          "name": "Dorota Ewa Kwany (-Lejawa)",
+          "noc": "POL",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "20:03.1"
+        },
+        {
+          "id": "108665",
+          "name": "Andrea Barbara Senteler",
+          "noc": "SUI",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "20:07.5"
+        },
+        {
+          "id": "62855",
+          "name": "Lyudmila Petrovna Korolik (-Shablovskaya)",
+          "noc": "BLR",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "20:17.9"
+        },
+        {
+          "id": "22635",
+          "name": "Anne-Laure Condevaux",
+          "noc": "FRA",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "20:21.2"
+        },
+        {
+          "id": "130858",
+          "name": "Laura M. Wilson",
+          "noc": "USA",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "20:24.6"
+        },
+        {
+          "id": "108445",
+          "name": "Olga Seleznyova",
+          "noc": "KAZ",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "20:27.7"
+        },
+        {
+          "id": "58664",
+          "name": "Nina M. Kemppel",
+          "noc": "USA",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "20:29.7"
+        },
+        {
+          "id": "71940",
+          "name": "Luan Zhengrong",
+          "noc": "CHN",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "20:30.0"
+        },
+        {
+          "id": "67427",
+          "name": "Monica Elena Lzru",
+          "noc": "ROU",
+          "rank": 69,
+          "status": "OK",
+          "medal": "",
+          "time": "20:49.5"
+        },
+        {
+          "id": "86318",
+          "name": "Irina Kostadinova Nikulchina",
+          "noc": "BUL",
+          "rank": 70,
+          "status": "OK",
+          "medal": "",
+          "time": "20:52.6"
+        },
+        {
+          "id": "103275",
+          "name": "Inra Rudko",
+          "noc": "LAT",
+          "rank": 71,
+          "status": "OK",
+          "medal": "",
+          "time": "20:56.1"
+        },
+        {
+          "id": "43958",
+          "name": "Guo Dongling",
+          "noc": "CHN",
+          "rank": 72,
+          "status": "OK",
+          "medal": "",
+          "time": "20:58.0"
+        },
+        {
+          "id": "65122",
+          "name": "nne Kurg",
+          "noc": "EST",
+          "rank": 73,
+          "status": "OK",
+          "medal": "",
+          "time": "20:58.7"
+        },
+        {
+          "id": "99996",
+          "name": "Sara Renner",
+          "noc": "CAN",
+          "rank": 74,
+          "status": "OK",
+          "medal": "",
+          "time": "21:02.4"
+        },
+        {
+          "id": "77256",
+          "name": "Laura McCabe",
+          "noc": "USA",
+          "rank": 75,
+          "status": "OK",
+          "medal": "",
+          "time": "21:06.9"
+        },
+        {
+          "id": "115822",
+          "name": "Kazimiera Strolien",
+          "noc": "LTU",
+          "rank": 76,
+          "status": "OK",
+          "medal": "",
+          "time": "21:17.5"
+        },
+        {
+          "id": "36375",
+          "name": "Jaime Fortier",
+          "noc": "CAN",
+          "rank": 77,
+          "status": "OK",
+          "medal": "",
+          "time": "21:20.8"
+        },
+        {
+          "id": "15038",
+          "name": "Andela Brice (Mosina-)",
+          "noc": "LAT",
+          "rank": 78,
+          "status": "OK",
+          "medal": "",
+          "time": "21:39.2"
+        },
+        {
+          "id": "3646",
+          "name": "Katerina Anastasiou",
+          "noc": "GRE",
+          "rank": 79,
+          "status": "OK",
+          "medal": "",
+          "time": "23:15.8"
+        }
+      ],
+      "date": "1998-02-10"
+    },
+    {
+      "event": "Cross Country Skiing Women's 5/10 kilometres Pursuit",
+      "title": "Jaktstart 5 + 10 km, damer",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 70–72; FIS race 1278.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "67447",
+          "name": "Larisa Yevgenyevna Lazutina (Ptitsyna-)",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "46:06.9"
+        },
+        {
+          "id": "25262",
+          "name": "Olga Valeryevna Danilova",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "46:13.4"
+        },
+        {
+          "id": "85479",
+          "name": "Kateina Neumannov",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "46:14.2"
+        },
+        {
+          "id": "118575",
+          "name": "Iryna Leonidivna Taranenko-Terelia",
+          "noc": "UKR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "46:17.1"
+        },
+        {
+          "id": "9747",
+          "name": "Stefania Belmondo",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "46:19.6"
+        },
+        {
+          "id": "20403",
+          "name": "Yuliya Anatolyevna Chepalova",
+          "noc": "RUS",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "46:28.4"
+        },
+        {
+          "id": "39171",
+          "name": "Nina Vasilyevna Gavrylyuk",
+          "noc": "RUS",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "46:49.3"
+        },
+        {
+          "id": "80827",
+          "name": "Anita Moen-Guidon (-Moen Bonden)",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "47:04.6"
+        },
+        {
+          "id": "111599",
+          "name": "Bente Skari-Martinsen",
+          "noc": "NOR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "47:11.1"
+        },
+        {
+          "id": "2379",
+          "name": "Brigitte Albrecht-Loretan",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "47:11.8"
+        },
+        {
+          "id": "31033",
+          "name": "Trude Dybendahl-Hartz",
+          "noc": "NOR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "47:13.0"
+        },
+        {
+          "id": "91845",
+          "name": "Gabriella Paruzzi",
+          "noc": "ITA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "47:13.8"
+        },
+        {
+          "id": "119619",
+          "name": "Maria Elisabeth Theurl (-Walcher)",
+          "noc": "AUT",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "47:35.8"
+        },
+        {
+          "id": "131280",
+          "name": "Marit Elisabeth Wold-Mikkelsplass",
+          "noc": "NOR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "47:52.3"
+        },
+        {
+          "id": "112130",
+          "name": "Katrin migun",
+          "noc": "EST",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "47:53.3"
+        },
+        {
+          "id": "104854",
+          "name": "Satu Maarit Anneli Salonen",
+          "noc": "FIN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "48:09.0"
+        },
+        {
+          "id": "123862",
+          "name": "Sabina Valbusa",
+          "noc": "ITA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "48:11.0"
+        },
+        {
+          "id": "16316",
+          "name": "Jaroslava Bukvajov",
+          "noc": "SVK",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "48:11.5"
+        },
+        {
+          "id": "89379",
+          "name": "Antonina Ordina",
+          "noc": "SWE",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "48:12.6"
+        },
+        {
+          "id": "109653",
+          "name": "Valentyna Yevhenivna Shevchenko",
+          "noc": "UKR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "48:15.8"
+        },
+        {
+          "id": "111297",
+          "name": "Yelena Alekseyevna Sinkevich",
+          "noc": "BLR",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "48:19.5"
+        },
+        {
+          "id": "49702",
+          "name": "Sylvia Honegger (-Wigger)",
+          "noc": "SUI",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "48:21.3"
+        },
+        {
+          "id": "28063",
+          "name": "Manuela Di Centa",
+          "noc": "ITA",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "48:24.1"
+        },
+        {
+          "id": "45867",
+          "name": "Kateina Hanuov-Nash",
+          "noc": "CZE",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "48:35.8"
+        },
+        {
+          "id": "133047",
+          "name": "Sumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "48:41.2"
+        },
+        {
+          "id": "12386",
+          "name": "Constanze Blum",
+          "noc": "GER",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "49:05.5"
+        },
+        {
+          "id": "126666",
+          "name": "Sophie Villeneuve",
+          "noc": "FRA",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "49:08.5"
+        },
+        {
+          "id": "105975",
+          "name": "Karin Sterkvist (-Hvittfeldt)",
+          "noc": "SWE",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "49:26.4"
+        },
+        {
+          "id": "4647",
+          "name": "Fumiko Aoki",
+          "noc": "JPN",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "49:27.1"
+        },
+        {
+          "id": "44796",
+          "name": "Olena Mykhailivna Haiasova",
+          "noc": "UKR",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "49:28.9"
+        },
+        {
+          "id": "100082",
+          "name": "Anke Reschwamm-Schulze",
+          "noc": "GER",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "49:30.4"
+        },
+        {
+          "id": "130430",
+          "name": "Katarina \"Kati\" Wilhelm",
+          "noc": "GER",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "49:31.0"
+        },
+        {
+          "id": "94441",
+          "name": "Karine Laurent Philippot (-Laurent)",
+          "noc": "FRA",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "49:37.3"
+        },
+        {
+          "id": "65714",
+          "name": "Nataa Laen",
+          "noc": "SLO",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "49:40.6"
+        },
+        {
+          "id": "103221",
+          "name": "Magorzata Ruchaa (Jasica-)",
+          "noc": "POL",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "49:52.2"
+        },
+        {
+          "id": "93760",
+          "name": "Maryna Pestriakova",
+          "noc": "UKR",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "49:55.7"
+        },
+        {
+          "id": "125553",
+          "name": "Annick Vaxelaire-Pierrel",
+          "noc": "FRA",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "49:57.0"
+        },
+        {
+          "id": "27791",
+          "name": "Svetlana Deshevykh",
+          "noc": "KAZ",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "49:57.2"
+        },
+        {
+          "id": "132709",
+          "name": "Oksana Aleksandrovna Yatskaya",
+          "noc": "KAZ",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "49:57.5"
+        },
+        {
+          "id": "46744",
+          "name": "Albeta Havrankov",
+          "noc": "SVK",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "49:58.3"
+        },
+        {
+          "id": "61833",
+          "name": "Zuzana Kocumov",
+          "noc": "CZE",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "50:11.9"
+        },
+        {
+          "id": "109902",
+          "name": "Svetlana Anatolyevna Shishkina-Malakhova",
+          "noc": "KAZ",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "50:16.4"
+        },
+        {
+          "id": "12520",
+          "name": "Bernadetta Maria Bocek-Piotrowska",
+          "noc": "POL",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "50:27.9"
+        },
+        {
+          "id": "87541",
+          "name": "Anita Birgitta Nyman",
+          "noc": "FIN",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "50:30.7"
+        },
+        {
+          "id": "107976",
+          "name": "Rebecca \"Beckie\" Scott (-Wadsworth)",
+          "noc": "CAN",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "50:41.8"
+        },
+        {
+          "id": "133044",
+          "name": "Kumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "50:44.0"
+        },
+        {
+          "id": "57106",
+          "name": "Svetlana Vladimirovna Kamotskaya",
+          "noc": "BLR",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "50:48.2"
+        },
+        {
+          "id": "89938",
+          "name": "Tomomi Otaka",
+          "noc": "JPN",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "50:58.9"
+        },
+        {
+          "id": "65485",
+          "name": "Dorota Ewa Kwany (-Lejawa)",
+          "noc": "POL",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "51:15.6"
+        },
+        {
+          "id": "123779",
+          "name": "Cristel Vahtra",
+          "noc": "EST",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "51:17.4"
+        },
+        {
+          "id": "97504",
+          "name": "Kati Maaria Kristiina Pulkkinen (-Lehtonen)",
+          "noc": "FIN",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "51:20.5"
+        },
+        {
+          "id": "94271",
+          "name": "Kerrin Ruland \"Karen\" Petty (-Nilsson)",
+          "noc": "USA",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "51:49.2"
+        },
+        {
+          "id": "86318",
+          "name": "Irina Kostadinova Nikulchina",
+          "noc": "BUL",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "51:50.5"
+        },
+        {
+          "id": "130510",
+          "name": "Sigrid Wille",
+          "noc": "GER",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "51:52.1"
+        },
+        {
+          "id": "111803",
+          "name": "Irina Skripnik",
+          "noc": "BLR",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "51:52.8"
+        },
+        {
+          "id": "119600",
+          "name": "Milaine Thriault",
+          "noc": "CAN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "52:06.8"
+        },
+        {
+          "id": "130858",
+          "name": "Laura M. Wilson",
+          "noc": "USA",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "52:19.4"
+        },
+        {
+          "id": "62855",
+          "name": "Lyudmila Petrovna Korolik (-Shablovskaya)",
+          "noc": "BLR",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "52:32.4"
+        },
+        {
+          "id": "39268",
+          "name": "Katarzyna Gbala (-Roszkowska)",
+          "noc": "POL",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "52:41.3"
+        },
+        {
+          "id": "67427",
+          "name": "Monica Elena Lzru",
+          "noc": "ROU",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "53:04.9"
+        },
+        {
+          "id": "65122",
+          "name": "nne Kurg",
+          "noc": "EST",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "53:22.5"
+        },
+        {
+          "id": "71940",
+          "name": "Luan Zhengrong",
+          "noc": "CHN",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "53:24.3"
+        },
+        {
+          "id": "108445",
+          "name": "Olga Seleznyova",
+          "noc": "KAZ",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "53:37.6"
+        },
+        {
+          "id": "99996",
+          "name": "Sara Renner",
+          "noc": "CAN",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "54:13.7"
+        },
+        {
+          "id": "43958",
+          "name": "Guo Dongling",
+          "noc": "CHN",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "54:35.2"
+        },
+        {
+          "id": "15038",
+          "name": "Andela Brice (Mosina-)",
+          "noc": "LAT",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "54:44.5"
+        },
+        {
+          "id": "103275",
+          "name": "Inra Rudko",
+          "noc": "LAT",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "54:57.3"
+        },
+        {
+          "id": "115822",
+          "name": "Kazimiera Strolien",
+          "noc": "LTU",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "56:21.3"
+        },
+        {
+          "id": null,
+          "name": "Tuulikki PYYKKONEN",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jana SALDOVA",
+          "noc": "CZE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Renate ROIDER",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Elin EK",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Andrea HUBER",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Andrea SENTELER",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Anne Laure CONDEVAUX",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Nina KEMPPEL",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jaime FORTIER",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "77256",
+          "name": "Laura McCabe",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-12",
+      "note": "Officiell slutställning med sammanlagd tid från det klassiska loppet och jaktstarten i fristil."
+    },
+    {
+      "event": "Cross Country Skiing Women's 15 kilometres",
+      "title": "15 km klassiskt, damer",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 74–76; FIS race 1275.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "25262",
+          "name": "Olga Valeryevna Danilova",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "46:55.4"
+        },
+        {
+          "id": "67447",
+          "name": "Larisa Yevgenyevna Lazutina (Ptitsyna-)",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "47:01.0"
+        },
+        {
+          "id": "80827",
+          "name": "Anita Moen-Guidon (-Moen Bonden)",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "47:52.6"
+        },
+        {
+          "id": "118575",
+          "name": "Iryna Leonidivna Taranenko-Terelia",
+          "noc": "UKR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "48:10.2"
+        },
+        {
+          "id": "131280",
+          "name": "Marit Elisabeth Wold-Mikkelsplass",
+          "noc": "NOR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "48:12.5"
+        },
+        {
+          "id": "31033",
+          "name": "Trude Dybendahl-Hartz",
+          "noc": "NOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "48:19.0"
+        },
+        {
+          "id": "111599",
+          "name": "Bente Skari-Martinsen",
+          "noc": "NOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "48:19.0"
+        },
+        {
+          "id": "9747",
+          "name": "Stefania Belmondo",
+          "noc": "ITA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "48:57.7"
+        },
+        {
+          "id": "85479",
+          "name": "Kateina Neumannov",
+          "noc": "CZE",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "49:01.9"
+        },
+        {
+          "id": "16316",
+          "name": "Jaroslava Bukvajov",
+          "noc": "SVK",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "49:02.0"
+        },
+        {
+          "id": "109653",
+          "name": "Valentyna Yevhenivna Shevchenko",
+          "noc": "UKR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "49:12.9"
+        },
+        {
+          "id": "97727",
+          "name": "Sisko Tuulikki Pyykknen (-Kemppainen, -Tolonen)",
+          "noc": "FIN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "49:13.5"
+        },
+        {
+          "id": "112130",
+          "name": "Katrin migun",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "49:18.9"
+        },
+        {
+          "id": "91845",
+          "name": "Gabriella Paruzzi",
+          "noc": "ITA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "49:20.7"
+        },
+        {
+          "id": "111297",
+          "name": "Yelena Alekseyevna Sinkevich",
+          "noc": "BLR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "49:20.8"
+        },
+        {
+          "id": "84125",
+          "name": "Svetlana Vyacheslavovna Nageykina",
+          "noc": "RUS",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "49:22.5"
+        },
+        {
+          "id": "123857",
+          "name": "Yelena Valeryevna Vlbe (Trubitsyna-)",
+          "noc": "RUS",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "49:25.9"
+        },
+        {
+          "id": "104854",
+          "name": "Satu Maarit Anneli Salonen",
+          "noc": "FIN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "49:27.6"
+        },
+        {
+          "id": "89379",
+          "name": "Antonina Ordina",
+          "noc": "SWE",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "50:12.6"
+        },
+        {
+          "id": "27791",
+          "name": "Svetlana Deshevykh",
+          "noc": "KAZ",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "50:28.0"
+        },
+        {
+          "id": "12386",
+          "name": "Constanze Blum",
+          "noc": "GER",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "50:30.3"
+        },
+        {
+          "id": "49702",
+          "name": "Sylvia Honegger (-Wigger)",
+          "noc": "SUI",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "50:31.9"
+        },
+        {
+          "id": "93760",
+          "name": "Maryna Pestriakova",
+          "noc": "UKR",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "50:45.6"
+        },
+        {
+          "id": "133047",
+          "name": "Sumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "50:55.3"
+        },
+        {
+          "id": "105975",
+          "name": "Karin Sterkvist (-Hvittfeldt)",
+          "noc": "SWE",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "51:02.6"
+        },
+        {
+          "id": "102054",
+          "name": "Renate Roider",
+          "noc": "AUT",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "51:07.0"
+        },
+        {
+          "id": "22657",
+          "name": "Antonella Confortola-Wyatt",
+          "noc": "ITA",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "51:07.6"
+        },
+        {
+          "id": "130510",
+          "name": "Sigrid Wille",
+          "noc": "GER",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "51:19.3"
+        },
+        {
+          "id": "104686",
+          "name": "Jana aldov",
+          "noc": "CZE",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "51:33.8"
+        },
+        {
+          "id": "82196",
+          "name": "Karin Moroder",
+          "noc": "ITA",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "51:36.1"
+        },
+        {
+          "id": "54040",
+          "name": "Milla Marika Jauho",
+          "noc": "FIN",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "51:38.6"
+        },
+        {
+          "id": "132709",
+          "name": "Oksana Aleksandrovna Yatskaya",
+          "noc": "KAZ",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "51:39.7"
+        },
+        {
+          "id": "12520",
+          "name": "Bernadetta Maria Bocek-Piotrowska",
+          "noc": "POL",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "51:40.7"
+        },
+        {
+          "id": "133044",
+          "name": "Kumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "51:48.7"
+        },
+        {
+          "id": "31798",
+          "name": "Elin Maria Ek",
+          "noc": "SWE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "51:51.0"
+        },
+        {
+          "id": "47629",
+          "name": "Manuela Henkel",
+          "noc": "GER",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "51:53.4"
+        },
+        {
+          "id": "4647",
+          "name": "Fumiko Aoki",
+          "noc": "JPN",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "51:53.7"
+        },
+        {
+          "id": "100082",
+          "name": "Anke Reschwamm-Schulze",
+          "noc": "GER",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "51:54.0"
+        },
+        {
+          "id": "57106",
+          "name": "Svetlana Vladimirovna Kamotskaya",
+          "noc": "BLR",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "51:59.0"
+        },
+        {
+          "id": "65122",
+          "name": "nne Kurg",
+          "noc": "EST",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "52:08.3"
+        },
+        {
+          "id": "116574",
+          "name": "Kati Susanna Sundqvist-Venlinen",
+          "noc": "FIN",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "52:14.1"
+        },
+        {
+          "id": "4593",
+          "name": "Yekaterina Anatolyevna Antonyuk",
+          "noc": "BLR",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "52:24.5"
+        },
+        {
+          "id": "111803",
+          "name": "Irina Skripnik",
+          "noc": "BLR",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "52:26.2"
+        },
+        {
+          "id": "134283",
+          "name": "Iveta Zelingerov-Fortov",
+          "noc": "CZE",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "52:26.3"
+        },
+        {
+          "id": "125553",
+          "name": "Annick Vaxelaire-Pierrel",
+          "noc": "FRA",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "52:30.1"
+        },
+        {
+          "id": "123779",
+          "name": "Cristel Vahtra",
+          "noc": "EST",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "52:32.7"
+        },
+        {
+          "id": "94271",
+          "name": "Kerrin Ruland \"Karen\" Petty (-Nilsson)",
+          "noc": "USA",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "52:45.3"
+        },
+        {
+          "id": "60505",
+          "name": "Suzanne King",
+          "noc": "USA",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "52:58.9"
+        },
+        {
+          "id": "109902",
+          "name": "Svetlana Anatolyevna Shishkina-Malakhova",
+          "noc": "KAZ",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "53:13.7"
+        },
+        {
+          "id": "65485",
+          "name": "Dorota Ewa Kwany (-Lejawa)",
+          "noc": "POL",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "53:42.6"
+        },
+        {
+          "id": "71940",
+          "name": "Luan Zhengrong",
+          "noc": "CHN",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "53:48.4"
+        },
+        {
+          "id": "58664",
+          "name": "Nina M. Kemppel",
+          "noc": "USA",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "53:57.2"
+        },
+        {
+          "id": "130858",
+          "name": "Laura M. Wilson",
+          "noc": "USA",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "54:10.4"
+        },
+        {
+          "id": "105987",
+          "name": "Emiko Sato",
+          "noc": "JPN",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "54:11.1"
+        },
+        {
+          "id": "43958",
+          "name": "Guo Dongling",
+          "noc": "CHN",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "54:50.6"
+        },
+        {
+          "id": "67427",
+          "name": "Monica Elena Lzru",
+          "noc": "ROU",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "55:18.2"
+        },
+        {
+          "id": "127227",
+          "name": "Yelena Vyacheslavovna Volodina-Antonova",
+          "noc": "KAZ",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "55:34.0"
+        },
+        {
+          "id": "116632",
+          "name": "Eliza Beata Surdyka",
+          "noc": "POL",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "55:37.5"
+        },
+        {
+          "id": "119600",
+          "name": "Milaine Thriault",
+          "noc": "CAN",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "55:38.2"
+        },
+        {
+          "id": "107976",
+          "name": "Rebecca \"Beckie\" Scott (-Wadsworth)",
+          "noc": "CAN",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "55:43.7"
+        },
+        {
+          "id": "103275",
+          "name": "Inra Rudko",
+          "noc": "LAT",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "56:07.8"
+        },
+        {
+          "id": "99276",
+          "name": "Marie-Odile Raymond",
+          "noc": "CAN",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "56:53.3"
+        },
+        {
+          "id": "86318",
+          "name": "Irina Kostadinova Nikulchina",
+          "noc": "BUL",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "57:07.2"
+        },
+        {
+          "id": "115822",
+          "name": "Kazimiera Strolien",
+          "noc": "LTU",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "59:48.3"
+        },
+        {
+          "id": null,
+          "name": "Maria THEURL",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Natascia LEONARDI",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jaime FORTIER",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Anette FANQVIST",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "44796",
+          "name": "Olena Mykhailivna Haiasova",
+          "noc": "UKR",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-08"
+    },
+    {
+      "event": "Cross Country Skiing Women's 30 kilometres",
+      "title": "30 km fristil, damer",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 78–80; FIS race 1281.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "20403",
+          "name": "Yuliya Anatolyevna Chepalova",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:22:01.5"
+        },
+        {
+          "id": "9747",
+          "name": "Stefania Belmondo",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:22:11.7"
+        },
+        {
+          "id": "67447",
+          "name": "Larisa Yevgenyevna Lazutina (Ptitsyna-)",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:23:15.7"
+        },
+        {
+          "id": "86341",
+          "name": "Elin Nilsen",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:24.5"
+        },
+        {
+          "id": "123857",
+          "name": "Yelena Valeryevna Vlbe (Trubitsyna-)",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:52.8"
+        },
+        {
+          "id": "119619",
+          "name": "Maria Elisabeth Theurl (-Walcher)",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:54.3"
+        },
+        {
+          "id": "2379",
+          "name": "Brigitte Albrecht-Loretan",
+          "noc": "SUI",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:15.0"
+        },
+        {
+          "id": "118575",
+          "name": "Iryna Leonidivna Taranenko-Terelia",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:22.3"
+        },
+        {
+          "id": "131280",
+          "name": "Marit Elisabeth Wold-Mikkelsplass",
+          "noc": "NOR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:36.9"
+        },
+        {
+          "id": "91845",
+          "name": "Gabriella Paruzzi",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:06.0"
+        },
+        {
+          "id": "89379",
+          "name": "Antonina Ordina",
+          "noc": "SWE",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:13.8"
+        },
+        {
+          "id": "111297",
+          "name": "Yelena Alekseyevna Sinkevich",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:15.3"
+        },
+        {
+          "id": "25262",
+          "name": "Olga Valeryevna Danilova",
+          "noc": "RUS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:08.1"
+        },
+        {
+          "id": "109653",
+          "name": "Valentyna Yevhenivna Shevchenko",
+          "noc": "UKR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:20.0"
+        },
+        {
+          "id": "16316",
+          "name": "Jaroslava Bukvajov",
+          "noc": "SVK",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:21.0"
+        },
+        {
+          "id": "130430",
+          "name": "Katarina \"Kati\" Wilhelm",
+          "noc": "GER",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:27.7"
+        },
+        {
+          "id": "126666",
+          "name": "Sophie Villeneuve",
+          "noc": "FRA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:57.8"
+        },
+        {
+          "id": "65714",
+          "name": "Nataa Laen",
+          "noc": "SLO",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:10.4"
+        },
+        {
+          "id": "113257",
+          "name": "Maj Helen Sorkmo (Nymoen-)",
+          "noc": "NOR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:16.9"
+        },
+        {
+          "id": "22657",
+          "name": "Antonella Confortola-Wyatt",
+          "noc": "ITA",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:31.6"
+        },
+        {
+          "id": "27791",
+          "name": "Svetlana Deshevykh",
+          "noc": "KAZ",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:48.1"
+        },
+        {
+          "id": "94441",
+          "name": "Karine Laurent Philippot (-Laurent)",
+          "noc": "FRA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:51.6"
+        },
+        {
+          "id": "45867",
+          "name": "Kateina Hanuov-Nash",
+          "noc": "CZE",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "1:29:59.9"
+        },
+        {
+          "id": "68791",
+          "name": "Natascia Leonardi Cortesi",
+          "noc": "SUI",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "1:30:31.8"
+        },
+        {
+          "id": "46744",
+          "name": "Albeta Havrankov",
+          "noc": "SVK",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "1:30:38.6"
+        },
+        {
+          "id": "100082",
+          "name": "Anke Reschwamm-Schulze",
+          "noc": "GER",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "1:30:54.6"
+        },
+        {
+          "id": "44796",
+          "name": "Olena Mykhailivna Haiasova",
+          "noc": "UKR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "1:31:01.0"
+        },
+        {
+          "id": "86318",
+          "name": "Irina Kostadinova Nikulchina",
+          "noc": "BUL",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "1:31:04.7"
+        },
+        {
+          "id": "123779",
+          "name": "Cristel Vahtra",
+          "noc": "EST",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "1:31:09.3"
+        },
+        {
+          "id": "109902",
+          "name": "Svetlana Anatolyevna Shishkina-Malakhova",
+          "noc": "KAZ",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:31:39.7"
+        },
+        {
+          "id": "12386",
+          "name": "Constanze Blum",
+          "noc": "GER",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:31:52.9"
+        },
+        {
+          "id": "133047",
+          "name": "Sumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "1:32:04.3"
+        },
+        {
+          "id": "12520",
+          "name": "Bernadetta Maria Bocek-Piotrowska",
+          "noc": "POL",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "1:32:37.6"
+        },
+        {
+          "id": "67427",
+          "name": "Monica Elena Lzru",
+          "noc": "ROU",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "1:32:41.7"
+        },
+        {
+          "id": "61833",
+          "name": "Zuzana Kocumov",
+          "noc": "CZE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "1:32:52.1"
+        },
+        {
+          "id": "130858",
+          "name": "Laura M. Wilson",
+          "noc": "USA",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:10.6"
+        },
+        {
+          "id": "33985",
+          "name": "Karin Anette Fanqvist (-Poromaa)",
+          "noc": "SWE",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:10.7"
+        },
+        {
+          "id": "37709",
+          "name": "Midori Furusawa",
+          "noc": "JPN",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:16.2"
+        },
+        {
+          "id": "133044",
+          "name": "Kumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:19.7"
+        },
+        {
+          "id": "132709",
+          "name": "Oksana Aleksandrovna Yatskaya",
+          "noc": "KAZ",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:23.4"
+        },
+        {
+          "id": "94271",
+          "name": "Kerrin Ruland \"Karen\" Petty (-Nilsson)",
+          "noc": "USA",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:47.3"
+        },
+        {
+          "id": "57106",
+          "name": "Svetlana Vladimirovna Kamotskaya",
+          "noc": "BLR",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:33:51.6"
+        },
+        {
+          "id": "60505",
+          "name": "Suzanne King",
+          "noc": "USA",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:01.8"
+        },
+        {
+          "id": "62855",
+          "name": "Lyudmila Petrovna Korolik (-Shablovskaya)",
+          "noc": "BLR",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:07.5"
+        },
+        {
+          "id": "105975",
+          "name": "Karin Sterkvist (-Hvittfeldt)",
+          "noc": "SWE",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:15.1"
+        },
+        {
+          "id": "112131",
+          "name": "Kristina migun-Vhi",
+          "noc": "EST",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:18.1"
+        },
+        {
+          "id": "111803",
+          "name": "Irina Skripnik",
+          "noc": "BLR",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:38.4"
+        },
+        {
+          "id": "65122",
+          "name": "nne Kurg",
+          "noc": "EST",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "1:34:59.9"
+        },
+        {
+          "id": "77256",
+          "name": "Laura McCabe",
+          "noc": "USA",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:35:09.9"
+        },
+        {
+          "id": "54040",
+          "name": "Milla Marika Jauho",
+          "noc": "FIN",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:35:39.2"
+        },
+        {
+          "id": "107976",
+          "name": "Rebecca \"Beckie\" Scott (-Wadsworth)",
+          "noc": "CAN",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:35:47.4"
+        },
+        {
+          "id": "108445",
+          "name": "Olga Seleznyova",
+          "noc": "KAZ",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:36:30.6"
+        },
+        {
+          "id": "15038",
+          "name": "Andela Brice (Mosina-)",
+          "noc": "LAT",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "1:37:08.4"
+        },
+        {
+          "id": "99996",
+          "name": "Sara Renner",
+          "noc": "CAN",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:14.6"
+        },
+        {
+          "id": "115822",
+          "name": "Kazimiera Strolien",
+          "noc": "LTU",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40:57.9"
+        },
+        {
+          "id": "99276",
+          "name": "Marie-Odile Raymond",
+          "noc": "CAN",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:07.2"
+        },
+        {
+          "id": "103275",
+          "name": "Inra Rudko",
+          "noc": "LAT",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:22.8"
+        },
+        {
+          "id": "79601",
+          "name": "Alla Mikayelyan",
+          "noc": "ARM",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:03.6"
+        },
+        {
+          "id": null,
+          "name": "Anita NYMAN",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Annick PIERREL",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Kati SUNDQVIST",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Jaime FORTIER",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": null,
+          "name": "Tomomi OTAKA",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "31033",
+          "name": "Trude Dybendahl-Hartz",
+          "noc": "NOR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "82196",
+          "name": "Karin Moroder",
+          "noc": "ITA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "65485",
+          "name": "Dorota Ewa Kwany (-Lejawa)",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "111958",
+          "name": "Hanna Slipenko",
+          "noc": "UKR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "47629",
+          "name": "Manuela Henkel",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "date": "1998-02-20"
+    },
+    {
+      "event": "Cross Country Skiing Women's 4 x 5 kilometres Relay",
+      "title": "Stafett 4 × 5 km, damer",
+      "sourcePage": "Official Nagano 1998 competition results, PDF pp. 82–84; FIS race 8594.",
+      "source": "Official Nagano 1998 Olympic competition results (NAOC), checked against the FIS Olympic calendar and result lists (https://curlit.ch/PDF/OWG1998_ResultsBook.pdf)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "39171",
+          "name": "Nina Vasilyevna Gavrylyuk",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:13.5"
+        },
+        {
+          "id": "25262",
+          "name": "Olga Valeryevna Danilova",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:13.5"
+        },
+        {
+          "id": "123857",
+          "name": "Yelena Valeryevna Vlbe (Trubitsyna-)",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:13.5"
+        },
+        {
+          "id": "67447",
+          "name": "Larisa Yevgenyevna Lazutina (Ptitsyna-)",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:13.5"
+        },
+        {
+          "id": "111599",
+          "name": "Bente Skari-Martinsen",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:38.0"
+        },
+        {
+          "id": "131280",
+          "name": "Marit Elisabeth Wold-Mikkelsplass",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:38.0"
+        },
+        {
+          "id": "86341",
+          "name": "Elin Nilsen",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:38.0"
+        },
+        {
+          "id": "80827",
+          "name": "Anita Moen-Guidon (-Moen Bonden)",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "55:38.0"
+        },
+        {
+          "id": "82196",
+          "name": "Karin Moroder",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:53.3"
+        },
+        {
+          "id": "91845",
+          "name": "Gabriella Paruzzi",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:53.3"
+        },
+        {
+          "id": "28063",
+          "name": "Manuela Di Centa",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:53.3"
+        },
+        {
+          "id": "9747",
+          "name": "Stefania Belmondo",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:53.3"
+        },
+        {
+          "id": "49702",
+          "name": "Sylvia Honegger (-Wigger)",
+          "noc": "SUI",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.2"
+        },
+        {
+          "id": "50694",
+          "name": "Andrea Huber",
+          "noc": "SUI",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.2"
+        },
+        {
+          "id": "2379",
+          "name": "Brigitte Albrecht-Loretan",
+          "noc": "SUI",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.2"
+        },
+        {
+          "id": "68791",
+          "name": "Natascia Leonardi Cortesi",
+          "noc": "SUI",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.2"
+        },
+        {
+          "id": "130430",
+          "name": "Katarina \"Kati\" Wilhelm",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.4"
+        },
+        {
+          "id": "47629",
+          "name": "Manuela Henkel",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.4"
+        },
+        {
+          "id": "12386",
+          "name": "Constanze Blum",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.4"
+        },
+        {
+          "id": "100082",
+          "name": "Anke Reschwamm-Schulze",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:55.4"
+        },
+        {
+          "id": "104686",
+          "name": "Jana aldov",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:58.7"
+        },
+        {
+          "id": "85479",
+          "name": "Kateina Neumannov",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:58.7"
+        },
+        {
+          "id": "45867",
+          "name": "Kateina Hanuov-Nash",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:58.7"
+        },
+        {
+          "id": "61833",
+          "name": "Zuzana Kocumov",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "56:58.7"
+        },
+        {
+          "id": "97727",
+          "name": "Sisko Tuulikki Pyykknen (-Kemppainen, -Tolonen)",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:34.3"
+        },
+        {
+          "id": "54040",
+          "name": "Milla Marika Jauho",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:34.3"
+        },
+        {
+          "id": "104854",
+          "name": "Satu Maarit Anneli Salonen",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:34.3"
+        },
+        {
+          "id": "87541",
+          "name": "Anita Birgitta Nyman",
+          "noc": "FIN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:34.3"
+        },
+        {
+          "id": "89379",
+          "name": "Antonina Ordina",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:53.7"
+        },
+        {
+          "id": "33985",
+          "name": "Karin Anette Fanqvist (-Poromaa)",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:53.7"
+        },
+        {
+          "id": "128223",
+          "name": "Maria Magdalena Wallin-Forsberg",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:53.7"
+        },
+        {
+          "id": "105975",
+          "name": "Karin Sterkvist (-Hvittfeldt)",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:53.7"
+        },
+        {
+          "id": "109653",
+          "name": "Valentyna Yevhenivna Shevchenko",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:54.8"
+        },
+        {
+          "id": "118575",
+          "name": "Iryna Leonidivna Taranenko-Terelia",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:54.8"
+        },
+        {
+          "id": "44796",
+          "name": "Olena Mykhailivna Haiasova",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:54.8"
+        },
+        {
+          "id": "93760",
+          "name": "Maryna Pestriakova",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "57:54.8"
+        },
+        {
+          "id": "89938",
+          "name": "Tomomi Otaka",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:22.8"
+        },
+        {
+          "id": "133047",
+          "name": "Sumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:22.8"
+        },
+        {
+          "id": "4647",
+          "name": "Fumiko Aoki",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:22.8"
+        },
+        {
+          "id": "133044",
+          "name": "Kumiko Yokoyama",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:22.8"
+        },
+        {
+          "id": "126666",
+          "name": "Sophie Villeneuve",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:27.7"
+        },
+        {
+          "id": "125553",
+          "name": "Annick Vaxelaire-Pierrel",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:27.7"
+        },
+        {
+          "id": "22635",
+          "name": "Anne-Laure Condevaux",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:27.7"
+        },
+        {
+          "id": "94441",
+          "name": "Karine Laurent Philippot (-Laurent)",
+          "noc": "FRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "58:27.7"
+        },
+        {
+          "id": "27791",
+          "name": "Svetlana Deshevykh",
+          "noc": "KAZ",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:11.3"
+        },
+        {
+          "id": "132709",
+          "name": "Oksana Aleksandrovna Yatskaya",
+          "noc": "KAZ",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:11.3"
+        },
+        {
+          "id": "109902",
+          "name": "Svetlana Anatolyevna Shishkina-Malakhova",
+          "noc": "KAZ",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:11.3"
+        },
+        {
+          "id": "108445",
+          "name": "Olga Seleznyova",
+          "noc": "KAZ",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:11.3"
+        },
+        {
+          "id": "39268",
+          "name": "Katarzyna Gbala (-Roszkowska)",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.7"
+        },
+        {
+          "id": "103221",
+          "name": "Magorzata Ruchaa (Jasica-)",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.7"
+        },
+        {
+          "id": "65485",
+          "name": "Dorota Ewa Kwany (-Lejawa)",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.7"
+        },
+        {
+          "id": "12520",
+          "name": "Bernadetta Maria Bocek-Piotrowska",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.7"
+        },
+        {
+          "id": "57106",
+          "name": "Svetlana Vladimirovna Kamotskaya",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.9"
+        },
+        {
+          "id": "4593",
+          "name": "Yekaterina Anatolyevna Antonyuk",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.9"
+        },
+        {
+          "id": "111297",
+          "name": "Yelena Alekseyevna Sinkevich",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.9"
+        },
+        {
+          "id": "62855",
+          "name": "Lyudmila Petrovna Korolik (-Shablovskaya)",
+          "noc": "BLR",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "59:56.9"
+        },
+        {
+          "id": "94271",
+          "name": "Kerrin Ruland \"Karen\" Petty (-Nilsson)",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:00:51.2"
+        },
+        {
+          "id": "60505",
+          "name": "Suzanne King",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:00:51.2"
+        },
+        {
+          "id": "77256",
+          "name": "Laura McCabe",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:00:51.2"
+        },
+        {
+          "id": "130858",
+          "name": "Laura M. Wilson",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:00:51.2"
+        },
+        {
+          "id": "107976",
+          "name": "Rebecca \"Beckie\" Scott (-Wadsworth)",
+          "noc": "CAN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 1,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:01:09.9"
+        },
+        {
+          "id": "119600",
+          "name": "Milaine Thriault",
+          "noc": "CAN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 2,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:01:09.9"
+        },
+        {
+          "id": "99996",
+          "name": "Sara Renner",
+          "noc": "CAN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 3,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:01:09.9"
+        },
+        {
+          "id": "36375",
+          "name": "Jaime Fortier",
+          "noc": "CAN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "teamOrder": 4,
+          "teamSize": 4,
+          "teamStage": "final",
+          "time": "1:01:09.9"
+        }
+      ],
+      "resultProfile": "cross-country-team",
+      "date": "1998-02-16"
+    }
+  ]
+}
