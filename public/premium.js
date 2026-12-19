@@ -323,6 +323,7 @@ archiveLoadPromise.then(()=>{
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
  refresh()
+ if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('stats')
  const directCountry=new URL(location.href).searchParams.get('country')
  if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
   return selectRow({country:directCountry})
@@ -545,6 +546,23 @@ document.body.addEventListener('os-sport',()=>{
 window.osCountriesReady=true
 
 mountInsights({
+ countryName,year:()=>$('year').value,
+ countryRows:()=>{
+  const season=$('season').value,year=$('year').value,sport=$('sport').value
+  if(sport)return aggregateSportAwards(sportData(sport)?.awards||[],{season,year,byNation:true})
+  const map=new Map()
+  for(const r of medals){
+   if(!r.noc||(season&&season!==r.season)||(year&&year!==r.year))continue
+   const x=map.get(r.noc)||{noc:r.noc,g:0,s:0,b:0,total:0}
+   x.g+=Number(r.gold)||0;x.s+=Number(r.silver)||0;x.b+=Number(r.bronze)||0;x.total+=Number(r.total)||0
+   map.set(r.noc,x)
+  }
+  return [...map.values()]
+ },
+ olympians:order=>rankOlympians(personList,{year:$('year').value,season:$('season').value,sport:$('sport').value,country:$('country').value},order),
+ openCountry:code=>{
+  mode='nations';$('q').value='';setCountrySelection(code);limit=60;show();topbar.scrollIntoView()
+ },
  state:()=>({view:mode,favorite,country:$('country').value,sport:$('sport').value,season:$('season').value}),
  choose:code=>{
   $('favorite').value=code

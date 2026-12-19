@@ -14,3 +14,8 @@ const a=['1952 Sommar',2,1,1,4],b=['1952 Vinter',1,3,0,4]
 assert.deepEqual(highlights([a,b]),{totals:[3,4,1,8],best:[a[0],b[0]],max:4})
 assert.deepEqual(delta(a,b),[-1,2,-1,0])
 assert.deepEqual(highlights([]).best,[])
+
+import {countryRanking} from '../public/insights.mjs'
+const teams=[{noc:'A',g:2,s:0,b:0,total:2},{noc:'B',g:1,s:2,b:0,total:3},{noc:'C',g:2,s:0,b:0,total:2}]
+assert.deepEqual(countryRanking(teams,'total').map(x=>[x.noc,x.rank]),[['B',1],['A',2],['C',2]])
+assert.deepEqual(countryRanking(teams,'gold').map(x=>x.rank),[1,1,3])

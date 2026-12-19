@@ -23,6 +23,143 @@ function action(text,click){
  b.onclick=click
  return b
 }
+export function countryRanking(rows,order){
+ const compare=(a,b)=>(order==='total'?b.total-a.total:0)||b.g-a.g||b.s-a.s||b.b-a.b
+ const sorted=rows.filter(x=>x.total>0).sort((a,b)=>compare(a,b)||a.noc.localeCompare(b.noc))
+ let rank=0
+ return sorted.map((x,i)=>{
+  if(!i||compare(sorted[i-1],x))rank=i+1
+  return {...x,rank}
+ })
+}
+function bars(a,b){
+ const region=el('div','stat-bars')
+ region.setAttribute('aria-hidden','true')
+ const max=Math.max(1,a[4],b[4])
+ for(const i of [4,1,2,3]){
+  const row=el('div','stat-pair')
+  const left=el('div','stat-left'),right=el('div','stat-right')
+  for(const [side,data] of [[left,a],[right,b]]){
+   const fill=el('i','')
+   fill.style.width=100*data[i]/max+'%'
+   side.append(fill)
+  }
+  row.append(el('strong','',fmt(a[i])),left,el('span','',labels[i-1]),right,el('strong','',fmt(b[i])))
+  region.append(row)
+ }
+ return region
+}
+function countryDuel(panel,rows,api,prefs){
+ const options=[...rows].sort((a,b)=>api.countryName(a.noc).localeCompare(api.countryName(b.noc),'sv'))
+ if(options.length<2){panel.append(el('p','note','Färre än två nationer i urvalet.'));return}
+ const fields=el('div','os-picks'),result=el('div','stat-duel')
+ result.setAttribute('aria-live','polite')
+ const inputs=['Land 1','Land 2'].map((title,i)=>{
+  const label=el('label','',title),select=el('select','')
+  for(const r of options)select.add(new Option(api.countryName(r.noc)+' · '+r.noc,r.noc))
+  const id=prefs[i]||['SWE','NOR'][i]
+  select.value=options.some(x=>x.noc===id)?id:rows[i].noc
+  fields.append(label);label.append(select)
+  return select
+ })
+ function draw(changed){
+  if(inputs[0].value===inputs[1].value){
+   const other=inputs[1-changed]
+   other.selectedIndex=(other.selectedIndex+1)%options.length
+  }
+  const [a,b]=inputs.map((input,i)=>{
+   prefs[i]=input.value
+   const r=options[input.selectedIndex]
+   return [api.countryName(r.noc),r.g,r.s,r.b,r.total]
+  })
+  const names=el('div','stat-names')
+  for(const [i,row] of [a,b].entries()){
+   const name=el('strong','')
+   name.innerHTML=api.flag(inputs[i].value)
+   name.append(document.createTextNode(row[0]))
+   names.append(name)
+  }
+  const diff=Math.abs(a[4]-b[4])
+  const text=diff?(a[4]>b[4]?a[0]:b[0])+' har '+fmt(diff)+(diff===1?' medalj mer.':' fler medaljer.'):'Länderna har lika många medaljer.'
+  const chart=bars(a,b)
+  chart.removeAttribute('aria-hidden')
+  for(const [i,r] of [...chart.children].entries()){
+   const k=[4,1,2,3][i]
+   r.setAttribute('role','img')
+   r.setAttribute('aria-label',labels[k-1]+', '+a[0]+' '+a[k]+', '+b[0]+' '+b[k])
+  }
+  result.replaceChildren(names,chart,el('p','stat-diff',text))
+ }
+ inputs.forEach((s,i)=>s.onchange=()=>draw(i))
+ panel.append(fields,result)
+ draw(1)
+}
+function board(panel,rows,api,state,prefs){
+ const controls=el('div','stat-controls'),body=el('div','stat-board')
+ const buttons=[]
+ for(const pairs of [[['countries','Länder'],['people','Idrottare']],[['total','Flest medaljer'],['gold','Flest guld']]]){
+  const group=el('div','stat-choice')
+  for(const [value,title] of pairs){
+   const key=['countries','people'].includes(value)?'kind':'order'
+   const btn=action(title,()=>{prefs[key]=value;draw()})
+   group.append(btn);buttons.push([btn,key,value])
+  }
+  controls.append(group)
+ }
+ function draw(){
+  for(const [b,key,v] of buttons)b.setAttribute('aria-pressed',String(prefs[key]===v))
+  const people=prefs.kind==='people'
+  const list=people?api.olympians(prefs.order):countryRanking(rows,prefs.order)
+  const desc=people?(state.country?api.countryName(state.country):'Alla länder')+' · Lagmedaljer räknas för varje medaljör.':'Alla länder · Lagmedaljer räknas en gång per lag.'
+  body.replaceChildren(el('p','note',desc))
+  if(!list.length){body.append(el('p','','Inga registrerade medaljer i urvalet.'));return}
+  const head=el('div','stat-entry stat-head')
+  for(const l of ['#',people?'Idrottare':'Land',...labels])head.append(el('span','',l))
+  body.append(head)
+  const key=prefs.order==='total'?'total':'g'
+  for(const r of list.slice(0,10)){
+   const btn=action('',()=>people?api.open(r.id):api.openCountry(r.noc))
+   btn.className='stat-entry'
+   const name=el('span','stat-name')
+   const flags=el('span','')
+   flags.innerHTML=(people?r.nocs:[r.noc]).map(code=>api.flag(code)).join('')
+   name.append(flags,el('strong','',people?r.name:api.countryName(r.noc)))
+   if(people)name.append(el('small','',r.sports.map(api.translate).join(' · ')))
+   btn.append(el('span','',r.rank),name)
+   for(const k of ['g','s','b','total'])btn.append(el('span',k===key?'stat-key':'',fmt(r[k])))
+   body.append(btn)
+  }
+  if(list[10]?.rank===list[9]?.rank&&list.length>10)body.append(el('p','note','Fler delar sista placeringen. De tio första visas.'))
+ }
+ panel.append(controls,body)
+ draw()
+}
+function explore(stats,slot,api,state,prefs,byId){
+ const menu=el('div','stat-menu'),panel=el('section','stat-panel')
+ const chart=byId('chartbox')
+ const buttons=[]
+ const scope=[state.sport&&api.translate(state.sport),state.season&&api.translate(state.season),api.year()].filter(Boolean).join(' · ')||'Alla OS'
+ function change(mode){
+  prefs.mode=mode
+  stats.classList.toggle('stat-alt',mode!=='overview')
+  for(const [btn,id] of buttons)btn.setAttribute('aria-pressed',String(id===mode))
+  chart.classList.toggle('stat-away',mode!=='overview')
+  slot.hidden=mode!=='overview'
+  panel.replaceChildren()
+  if(mode==='overview')return
+  panel.append(el('h3','',mode==='duel'?'Jämför två länder':'Topp 10'),el('p','stat-scope',scope))
+  const rows=api.countryRows()
+  if(mode==='duel')countryDuel(panel,rows,api,prefs.pair)
+  else board(panel,rows,api,state,prefs)
+ }
+ for(const [key,label] of [['overview','OS-historik'],['duel','Jämför länder'],['board','Topplistor']]){
+  const btn=action(label,()=>change(key))
+  menu.append(btn);buttons.push([btn,key])
+ }
+ stats.prepend(menu)
+ stats.append(panel)
+ change(prefs.mode)
+}
 function compare(rows,selection){
  const panel=el('section','os-compare')
  const fields=el('div','os-picks'),table=el('table','')
@@ -45,6 +182,7 @@ function compare(rows,selection){
    selection[i]=input.value
    return rows[input.selectedIndex]
   })
+  graphic.replaceChildren(bars(a,b))
   table.replaceChildren()
   const header=table.createTHead().insertRow()
   for(const title of ['Valör',a[0],b[0],'Skillnad'])header.append(el('th','',title))
@@ -56,17 +194,18 @@ function compare(rows,selection){
    row.append(name,el('td','',fmt(a[i+1])),el('td','',fmt(b[i+1])),el('td',d>0?'plus':d<0?'minus':'',(d>0?'+':'')+fmt(d)))
   })
  }
+ const graphic=el('div','stat-graphic')
  inputs.forEach((input,i)=>input.onchange=()=>draw(i))
  draw(1)
  table.setAttribute('aria-live','polite')
  table.setAttribute('aria-label','Medaljer vid två spel och förändring från det första till det andra')
- panel.append(el('h3','','Jämför två OS'),fields,table)
+ panel.append(el('h3','','Jämför två OS'),fields,graphic,table)
  return panel
 }
 export function mountInsights(api){
  const byId=id=>document.getElementById(id)
  const stats=el('section','os-insights'),top=el('section','os-top'),fav=el('div','os-fav')
- const selections=new Map()
+ const selections=new Map(),prefs={mode:'overview',kind:'countries',order:'total',pair:[]}
  byId('chartbox').before(stats)
  byId('rankingTools').after(top)
  byId('favbox').append(fav)
@@ -75,6 +214,10 @@ export function mountInsights(api){
  document.body.addEventListener('os-reset',()=>{
   for(const n of [stats,top,fav,compareSlot])n.replaceChildren()
   const {view,favorite}=api.state()
+  stats.classList.remove('stat-alt')
+  byId('chartbox').classList.remove('stat-away')
+  compareSlot.hidden=false
+  if(view!=='stats')prefs.mode='overview'
   if(view!=='sweden')return
   if(!favorite){
    fav.append(el('p','','Välj ett favoritland för att se medaljer, aktiva och topplistor. Valet sparas i den här webbläsaren.'))
@@ -88,10 +231,11 @@ export function mountInsights(api){
  document.body.addEventListener('os-history',({detail:rows})=>{
   stats.replaceChildren()
   compareSlot.replaceChildren()
-  if(!rows.length)return
+  if(!rows.length){byId('chartbox').classList.remove('stat-away');return}
   const {view,favorite,country,sport,season}=api.state()
   if(!['stats','sweden'].includes(view))return
   const {totals,best,max}=highlights(rows)
+  if(view==='stats'&&prefs.country!==country){prefs.country=country;prefs.pair=[country||'SWE',country==='NOR'?'SWE':'NOR'];prefs.kind=country?'people':'countries'}
   if(view==='stats'&&!sport){
    const numbers=el('div','os-totals')
    totals.forEach((n,i)=>{
@@ -111,6 +255,7 @@ export function mountInsights(api){
    if(!selections.has(key))selections.set(key,[])
    compareSlot.append(compare(rows,selections.get(key)))
   }
+  if(view==='stats')explore(stats,compareSlot,api,api.state(),prefs,byId)
  })
  document.body.addEventListener('os-ranking',({detail:list})=>{
   top.replaceChildren()
