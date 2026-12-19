@@ -2,7 +2,7 @@ import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
 const raceReplays=new Map()
-const editionsWithReplay={2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
+const editionsWithReplay={1988:'Calgary 1988',1994:'Lillehammer 1994',1998:'Nagano 1998',2002:'Salt Lake City 2002',2006:'Turin 2006',2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
 const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
 const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
  raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
@@ -61,6 +61,18 @@ sochi("Women's 10 kilometres","10-km-damer","fQxtvRfmtzI","Kowalczyk tar guld oc
 sochi("Women's 4 x 5 kilometres Relay","stafett-damer","q8ciTTSr5Rc","Kallas upphämtning ger Sverige guld","Höjdpunkter från damernas stafett")
 sochi("Women's Team Sprint","sprintstafett-damer","5tTmtH_DBPU","Norge tar guld i damernas sprintstafett","Höjdpunkter från den klassiska sprintstafetten")
 sochi("Women's 30 kilometres","30-km-damer","UUfXbuKfjsI","Bjørgen vinner damernas tremil","Höjdpunkter från damernas 30 km fristil")
+const historical=(year,event,key,id,title,description,source='Olympic Games',start,end)=>addReplay('Cross Country Skiing '+event,key,id,title,description,source,start,end,year)
+historical(2006,"Men's 50 kilometres",'50-km-herrar','3Cya0OT4Ug8','Giorgio Di Centa vinner femmilen','Höjdpunkter från herrarnas 50 km fristil','Eurosport Italia')
+historical(2006,"Men's 4 x 10 kilometres Relay",'stafett-herrar','nUs1NMiO_sU','Italien tar guld i herrstafetten','Avgörandet ur den officiella OS-filmen','Olympic Games',4319,4583)
+historical(2002,"Women's 15 kilometres",'15-km-damer','lSD44ULCjB0','Belmondos upphämtning efter stavbrottet','Avgörandet på 15 km ur den officiella OS-filmen','Olympic Games',451,663)
+historical(1998,"Women's 30 kilometres",'30-km-damer','K5y0att1C28','Damernas tremil i Nagano','Höjdpunkter från damernas 30 km')
+historical(1998,"Men's 50 kilometres",'50-km-herrar','aTPPc2ZS4Jc','Dæhlie vinner sitt sista OS-lopp','Höjdpunkter från herrarnas femmil')
+historical(1998,"Men's 10 kilometres",'10-km-herrar','tVTnavf3QI4','Philip Boits historiska målgång','Ett ögonblick från herrarnas 10 km klassiskt')
+historical(1994,"Men's 4 x 10 kilometres Relay",'stafett-herrar','v2GVe4yB0BM','Italien och Norge gör upp om stafettguldet','Spurten ur den officiella OS-filmen','Olympic Games',902,1251)
+historical(1988,"Men's 30 kilometres",'30-km-herrar','6oZCTYLK0xI','Herrarnas 30 km i Calgary','Loppbilder ur den officiella OS-filmen','Olympic Games',385,475)
+historical(1988,"Men's 15 kilometres",'15-km-herrar','6oZCTYLK0xI','Herrarnas 15 km i Calgary','Loppbilder ur den officiella OS-filmen','Olympic Games',510,575)
+historical(1988,"Men's 4 x 10 kilometres Relay",'stafett-herrar','6oZCTYLK0xI','Starten på herrarnas stafett','Starten och de tidiga sträckorna ur den officiella OS-filmen','Olympic Games',705,805)
+historical(1988,"Men's 50 kilometres",'50-km-herrar','6oZCTYLK0xI','Herrarnas femmil i Calgary','Loppbilder ur den officiella OS-filmen','Olympic Games',1370,1490)
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
@@ -371,8 +383,8 @@ export function mountResults(host,home){
      const key=new URLSearchParams(location.search).get('lopp')
      if(key){
        const replay=all.find(row=>getReplay(row)?.key===key)
-       const edition=/^langdskidor-(2014|2018|2022|2026)$/.exec(key)?.[1]
-       const target=replay||(edition?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
+       const edition=/^langdskidor-(\d{4})$/.exec(key)?.[1]
+       const target=replay||(editionsWithReplay[edition]?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
        if(target){
          sport.value=target.sport;games.value=target.id;refresh()
          const ix=replay?visible.indexOf(replay):-1
