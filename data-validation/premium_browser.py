@@ -482,6 +482,7 @@ with sync_playwright() as pw:
     page.locator('#closeDetails').click()
     page.goto(url+'?classic=1',wait_until='domcontentloaded')
     expect(page.locator('main .archiveHero')).to_be_visible()
+    assert page.evaluate("Array.from(document.links).every(a=>a.origin===location.origin)")
     assert not errors, errors
     browser.close()
 server.shutdown()

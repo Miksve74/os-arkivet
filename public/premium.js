@@ -109,9 +109,6 @@ back.textContent='← Startsidan'
 back.onclick=()=>get('#logo').click()
 topbar.append($('heading'),back)
 main.prepend(topbar)
-for(const link of main.querySelectorAll('footer a[href]')){
-  if(link.origin!==location.origin)link.replaceWith(link.textContent+' ('+link.href+')')
-}
 get('#credits').style.overflowWrap='anywhere'
 main.querySelector('footer').before($('coveragePanel'),$('status'))
 function updateSection(){
