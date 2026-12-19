@@ -1,0 +1,825 @@
+@font-face{font-family:OSDisplay;src:url(./os.ttf);font-display:swap}
+body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(--ink);font:17px/1.45 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.v2 main{max-width:1230px;padding:0 clamp(14px,3vw,42px) 40px}
+.v2 #nav,.v2 .archiveHero{display:none}
+.v2 #sectionTop{border-top:5px solid var(--blue);padding:18px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.v2 #heading,.v2 #details h2{color:var(--ink);font:clamp(34px,5vw,68px)/1 OSDisplay,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:0;overflow-wrap:anywhere}
+.v2 #sectionTop button{white-space:nowrap;color:var(--blue);border:none;font-weight:bold}
+.v2 :is(input,button,select){border-radius:4px;min-height:44px}
+.v2 :is(input,select){border:1px solid #aebdd1;background:#fff;color:var(--ink);font-size:16px;padding:12px}
+.v2 :focus-visible{outline:3px solid #2382ef;outline-offset:2px}
+.v2 main .panel{border:0;box-shadow:none;padding:0;margin:16px 0;background:white}
+.v2 main #favbox{border-block:1px solid var(--line);padding:14px 0}
+.v2 #favbox[hidden]{display:none}
+.v2 #q{margin:0 0 12px}
+.v2 #status,.v2 main footer{font:14px/1.6 Arial;color:#506078;border-top:1px solid var(--line);padding-top:16px}
+.v2 #coveragePanel{border-radius:0;background:#f4f8fc;box-shadow:none}
+.v2 :is(.gameSection,.contextFilters,.metric,.gameFacts>div,.sportCard,.sportHistoryCard){border-radius:0;box-shadow:none;background:#f2f6fb;border:0;border-top:2px solid #cfdeee}
+.v2 .gameSection summary{font-weight:bold;color:var(--blue)}
+.v2 :is(.metrics,.gameFacts){gap:4px}
+.v2 .metric strong,.v2 .gameFacts strong{font:clamp(23px,3vw,38px)/1.2 OSDisplay,Arial,sans-serif}
+.v2 .metric:nth-child(1){border-color:#d1a02d}
+.v2 .metric:nth-child(2){border-color:#8498ad}
+.v2 .metric:nth-child(3){border-color:#bc764e}
+.v2 table{font-variant-numeric:tabular-nums;color:var(--ink)}
+.v2 th{background:#eaf1fa;color:#193e67;font:bold 14px/1.4 Arial,sans-serif;border-bottom:2px solid #a4b9d1}
+.v2 :is(th,td){padding:13px 10px}
+.v2 td{border-bottom:1px solid #e1e8f0}
+.v2 tbody tr:hover{background:#eef6ff}
+.v2 #details{border:0;border-radius:4px;color:var(--ink);padding:clamp(14px,3vw,34px);border-top:6px solid var(--blue);max-width:min(96vw,1080px)}
+.v2 #details::backdrop{background:#061633aa}
+.v2 #closeDetails{position:sticky;top:0;z-index:5;background:var(--ink);color:white;padding:8px 15px}
+.v2 .athleteHero{padding:18px 0;border-block:1px solid var(--line)}
+.v2 #more{background:var(--blue);color:white;font-weight:bold}
+@media(max-width:600px){.v2 :is(th,td){padding:11px 6px}.v2 #sectionTop{align-items:flex-start;flex-direction:column-reverse;gap:2px;padding:6px 0 12px}.v2 #sectionTop button{padding:0}.v2 #details{width:96vw}.v2 #filters>*{min-width:0}}
+.v2 #sectionTop[hidden],.v2 #favbox[hidden]{display:none!important}
+
+.v2 #details{width:min(96vw,1060px);max-height:92dvh;scroll-padding-top:64px}
+.v2 #detailBody{clear:both;min-width:0}
+.v2 #detailBody :is(h3,.gamePanel,.os-timeline,.gameActions){scroll-margin-top:12px}
+.v2 #detailBody h3{font-size:clamp(21px,3vw,31px);letter-spacing:-.035em;line-height:1.12;margin:26px 0 14px}
+.v2 #details :is(.os-jumps,.os-rail,.gameActions) button{float:none;margin:0;font:700 16px/1.3 Arial,sans-serif}
+.v2 .os-host,.v2 #athleteEnrichment .athleteHero{background:#071b39;color:white;padding:clamp(18px,3vw,36px);border:0;border-bottom:5px solid #0871e8}
+.v2 .os-host{display:grid;grid-template-columns:1fr;align-items:center;gap:16px}
+.v2 #details :is(.os-host,.athleteHero) h2{color:white;line-height:1.03}
+.v2 .os-host-text p,.v2 #athleteEnrichment .athleteHero p{color:#e1efff;line-height:1.4;margin:8px 0 0}
+.v2 .os-host figure{margin:0;min-width:0}
+.v2 .os-host img{width:100%;height:clamp(150px,22vw,260px);object-fit:cover;cursor:zoom-in;display:block}
+.v2 .os-host :is(figcaption,details){font:13px/1.4 Arial,sans-serif;color:white;margin-top:6px;overflow-wrap:anywhere}
+.v2 .os-host summary{cursor:pointer;color:#c4e0ff}
+.v2 .os-jumps,.v2 .gameActions{display:flex;flex-wrap:wrap;gap:6px 12px}
+.v2 #details .os-jumps button{border:0;color:#004cad;padding:9px 3px;background:white}
+.v2 #details .gameActions button{background:#004cad;color:white;border:0;flex:1 1 130px;padding:13px}
+.v2 #details .gamePanel,.v2 #details .gameHistoryIntro{background:white;border:0;border-top:2px solid #132d51;border-radius:0;padding:4px 0 16px;margin-top:26px}
+.v2 .gameHistoryIntro p{max-width:72ch;line-height:1.65}
+.v2 #details .gameFacts{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+.v2 #details .gameFacts>div{padding:14px 10px}
+.v2 #details .profileMetrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.v2 #details .profileMetric{border:0;border-top:5px solid #082651;background:#f1f5fa;border-radius:0;padding:10px 0}
+.v2 #details .profileMetric strong{font:clamp(30px,5vw,52px)/1 OSDisplay,Arial,sans-serif}
+.v2 #details .profileMetric span{display:block;font:bold 14px Arial;margin-top:5px}
+.v2 #details .ring0{border-color:#d29e23}.v2 #details .ring1{border-color:#94a4b8}.v2 #details .ring2{border-color:#bc7140}
+.v2 .athleteHero .athletePortrait{border-radius:50%;aspect-ratio:1;height:auto;flex-basis:clamp(90px,18vw,170px);background:#d9e7f8;color:#516889}
+.v2 .athleteHero .athletePortrait img{object-fit:cover;object-position:center 25%}
+.v2 .athleteBioHead{min-width:0}
+.v2 .os-rail{display:flex;overflow-x:auto;gap:6px;padding:4px 4px 10px;scroll-snap-type:x proximity}
+.v2 #details .os-edition{flex:none;padding:12px 16px;text-align:left;border:1px solid #b5c5d8;background:white;color:#0a2141;scroll-snap-align:start}
+.v2 .os-edition span{display:block;font-size:14px;font-weight:400;margin-top:5px}
+.v2 #details .os-edition[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}
+.v2 .os-selection{margin:4px;font-size:15px}
+.v2 .os-scroll{overflow:auto;max-width:100%}
+.v2 .os-scroll tr[hidden]{display:none}
+@media(min-width:740px){.v2 .os-host:has(figure){grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.v2 #athleteEnrichment .athleteHero{flex-direction:column;align-items:flex-start}.v2 .athleteHero .athletePortrait{width:88px;height:88px;flex:none}.v2 #details{padding:12px}.v2 #details .os-jumps button{font-size:14px}}
+
+.v2 .os-nation{padding:clamp(18px,4vw,36px);background:#071b39;color:white;border-bottom:5px solid #0871e8}
+.v2 .os-nation h3{display:flex;align-items:center;gap:15px;margin:0;font:clamp(37px,5vw,68px)/1 OSDisplay,Arial,sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.v2 .os-nation p{color:#dbe9ff;margin:8px 0 18px;font-size:16px}
+.v2 .os-noc{display:inline-flex;align-items:center}
+.v2 .os-noc .flag.large{width:44px;height:31px;margin:0}
+.v2 .os-totals{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.v2 .os-totals div{border-top:4px solid #4487ed;padding:9px 0}
+.v2 .os-totals div:first-child,.v2 .os-leaders button:first-child{border-color:#e8bc50}
+.v2 .os-totals div:nth-child(2){border-color:#b9c9dc}
+.v2 .os-totals div:nth-child(3){border-color:#db9261}
+.v2 .os-totals strong{display:block;font:clamp(27px,4vw,50px)/1 OSDisplay,Arial,sans-serif}
+.v2 .os-totals span,.v2 .os-breakdown{font-size:14px}
+.v2 .os-links,.v2 .os-seasons,.v2 .os-games,.v2 .os-columns{display:flex;align-items:stretch;gap:6px;max-width:100%;overflow-x:auto}
+.v2 .os-links{flex-wrap:wrap;gap:4px 18px}
+.v2 .os-links button,.v2 #results td button.os-link{border:0;background:none;color:inherit;padding:0;text-align:left;font-size:16px;font-weight:bold}
+.v2 .os-link:hover{text-decoration:underline;text-underline-offset:3px}
+.v2 .os-history h3,.v2 .os-kicker{font-size:clamp(23px,3vw,32px);letter-spacing:-.03em;margin:23px 0 6px}
+.v2 .os-columns{padding:6px 2px;gap:3px}
+.v2 .os-columns button{border:0;padding:7px;min-width:66px;background:#f0f5fb;color:#142d46;font-size:15px;display:flex;flex-direction:column;align-items:center}
+.v2 .os-columns button[aria-pressed=true]{color:white;background:#071b39}
+.v2 .os-season{font-size:12px}
+.v2 .os-stack{height:110px;width:25px;display:flex;flex-direction:column;justify-content:end;margin:5px 0}
+.v2 .os-g{background:#e8b033}.v2 .os-s{background:#a5b7cd}.v2 .os-b{background:#bc7844}
+.v2 .os-tip{font-weight:bold;font-size:16px}
+.v2 .os-leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:7px}
+.v2 .os-leaders button{background:#eff4fa;color:#071b39;border:0;border-top:4px solid #abc0da;padding:15px;text-align:left;border-radius:0}
+.v2 .os-rank{font:36px OSDisplay;margin-right:15px;vertical-align:middle}
+.v2 .os-leaders strong{display:block;font-size:22px;margin-top:8px}
+.v2 :is(.os-games,.os-seasons){padding:5px 2px 10px}
+.v2 :is(.os-games,.os-seasons) button{font:bold 15px Arial;padding:9px 12px;white-space:nowrap;border:1px solid #cedae9}
+.v2 :is(.os-games,.os-seasons) button[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad}
+.v2 .sportTile[hidden]{display:none!important}
+.v2 .sportDirectory{gap:0 24px}
+.v2 .sportDirectory .sportTile{border:0;border-radius:0;border-bottom:1px solid #ccdaeb;padding:15px 6px}
+.v2 .sportTile strong{font-size:19px}
+.v2 .sportTile small{font-size:14px}
+.v2 .sportTile .sportArrow{color:#004cad;font-size:27px}
+.v2 #sportPeriod{font-weight:bold;letter-spacing:.02em}
+@media(max-width:540px){.v2 .os-leaders button{display:grid;align-items:center;grid-template-columns:30px 52px 1fr;padding:9px 12px}.v2 .os-leaders strong{margin:0;font-size:18px}.v2 .os-breakdown{grid-column:2/-1}.v2 .os-nation{padding:15px}.v2 .os-seasons button{font-size:14px;padding:8px}}
+
+.v2 .os-history>.os-link{background:#004cad;color:white;border:0;font-size:16px;font-weight:bold}
+
+.v2 :is(.os-insights,.os-top,.os-fav,.os-compare-slot):empty{display:none}
+.v2 #favbox{border:0;background:#081e40;color:white;padding:clamp(16px,3vw,32px)}
+.v2 #favbox label{font-size:20px}
+.v2 #favbox select{max-width:430px}
+.v2 .os-fav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.v2 .os-fav p{flex-basis:100%;margin:0 0 6px}
+.v2 .os-fav button{font-weight:bold;font-size:15px;background:#17375e;color:white;border:1px solid #5e80ab;padding:10px 12px}
+.v2 .os-fav button:hover{background:#004cad}
+.v2 .os-insights .os-totals{color:#081e40;margin:18px 0}
+.v2 .os-record{display:flex;flex-wrap:wrap;gap:6px 15px;align-items:center;border-left:5px solid #efb735;background:#f1f5fb;padding:12px 16px}
+.v2 .os-record strong{font:29px/1.1 OSDisplay,Arial,sans-serif}
+.v2 #chartbox{background:#fff;border-radius:0;border:0;padding:16px 0}
+.v2 :is(.os-compare,.os-top,#chartbox) h3{margin:12px 0;font-size:clamp(22px,3vw,32px);line-height:1.15;letter-spacing:-.03em}
+.v2 #chartreadout{border-radius:0;border-left:4px solid #004cad;background:#edf4fd;padding:15px}
+.v2 :is(#charttools,#favtools,.rankTabs){gap:5px;flex-wrap:wrap}
+.v2 :is(#charttools,#favtools,.rankTabs) button{font-size:15px;font-weight:bold;padding:10px 14px;border:1px solid #c9d6e4;border-radius:3px}
+.v2 :is(#charttools,#favtools,.rankTabs) button.active{background:#004cad;color:white;border-color:#004cad}
+.v2 .os-compare{margin:14px 0 24px;border-top:2px solid #142b48;overflow-x:auto}
+.v2 .os-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.v2 .os-picks label{font-weight:bold;font-size:14px}
+.v2 .os-picks select{width:100%;margin-top:5px;padding:10px 4px}
+.v2 .os-compare :is(th,td){text-align:right;padding:10px 5px;white-space:normal}
+.v2 .os-compare th:first-child{text-align:left}
+.v2 .os-compare tbody th{background:white}
+.v2 .os-compare tr:last-child td{font-weight:bold}
+.v2 .os-compare .plus{color:#00654b}.v2 .os-compare .minus{color:#a42d26}
+.v2 .os-rail-ranks{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/3);gap:12px;overflow-x:auto;padding:5px 0 14px;scroll-snap-type:x proximity}
+.v2 .os-rail-ranks button{background:#071d3c;color:white;text-align:left;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px;position:relative;border:0;border-radius:0;border-top:5px solid #1877e1}
+.v2 .os-rail-ranks button:hover{background:#10386c}
+.v2 .os-place{font:42px/1 OSDisplay,Arial,sans-serif}
+.v2 .os-emblems{position:absolute;top:20px;right:12px}
+.v2 .os-rail-ranks strong{font-size:clamp(21px,2.4vw,30px);line-height:1.1;overflow-wrap:anywhere}
+.v2 .os-athletics,.v2 .os-sum{font-size:14px;color:#c5dafa}
+.v2 .os-score{margin-top:auto;padding-top:14px;font-weight:bold;font-size:15px}
+.v2 .rankingTable .rankTotal{color:#004cad;background:#eef5ff}
+@media(max-width:780px){.v2 .os-rail-ranks{grid-auto-columns:min(83%,320px)}.v2 .os-compare :is(th,td){font-size:13px}.v2 #favbox select{width:100%}}
+
+.v2 #worldMapPanel .wm-title{background:#071d3c;color:white;border-bottom:5px solid #0871e8;padding:clamp(17px,3vw,34px);border-radius:0}
+.v2 #worldMapPanel .wm-title h2{color:white;font:clamp(35px,5.6vw,78px)/1 OSDisplay,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.v2 #worldMapPanel .wm-title p,.v2 #worldMapPanel .wm-kicker{color:#d2e7ff}
+.v2 #worldMapPanel .wm-kicker{font:bold 12px Arial;letter-spacing:.14em}
+.v2 #worldMapPanel :is(.wm-controls,.wm-journey,.wm-detail,.wm-list,.wm-discover,.wm-mapframe,.wm-journey-active,.wm-card,.wm-stats>div){border-radius:0;box-shadow:none}
+.v2 #worldMapPanel .wm-controls{background:#f2f6fb;border:0;padding:16px}
+.v2 #worldMapPanel .wm-stats>div{border:0;border-top:3px solid #004cad;background:#edf4fb}
+.v2 #worldMapPanel .wm-stats strong{font:34px/1 OSDisplay,Arial,sans-serif}
+.v2 #worldMapPanel .wm-detail{border:0;border-top:4px solid #071d3c;background:#f4f8fc}
+.v2 #worldMapPanel .wm-cardcredit{font-size:12px}
+.v2 #worldMapPanel .wm-card[aria-pressed=true]{border-color:#004cad;outline:2px solid #004cad;outline-offset:-2px}
+.wm-root .wm-tour{display:flex;align-items:end;gap:8px;margin:18px 0 12px;flex-wrap:wrap}
+.wm-root .wm-tour label{flex:1;min-width:0;font:700 14px Arial}
+.wm-root .wm-tour select{display:block;width:100%;margin-top:5px;font-size:16px;height:46px;padding:8px}
+.wm-root .wm-tour button{background:#004cad;border:0;color:white;font-size:22px;width:46px;height:46px;padding:0}
+.wm-root .wm-tour button:disabled{background:#e2ebf5;color:#64758a;cursor:default}
+.wm-root .wm-tour output{font-size:15px;align-self:end;padding:10px 0;min-width:86px;text-align:right}
+@media(max-width:600px){.wm-root .wm-tour output{width:100%;padding:0;text-align:center}.v2 #worldMapPanel .wm-title{flex-wrap:wrap}.v2 #worldMapPanel .wm-title h2{overflow-wrap:anywhere}}
+
+.v2 .os-share{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:8px 0}
+.v2 #details .os-share button{float:none;margin:0;padding:9px 12px;color:#004cad;border:1px solid #b5c5d8;background:white;font:700 15px/1.3 Arial,sans-serif;min-height:44px}
+.v2 .os-share span{font-size:14px;color:#38536c}
+.v2 .os-share input{flex-basis:100%;width:100%;min-width:0;font:14px Arial,sans-serif;padding:9px}
+
+/* Premium sports catalogue — same design language as Olympic hero. */
+.v2 main[data-sport-view] #sectionTop{border-top:0;border-bottom:1px solid var(--line);margin-bottom:18px;padding:12px 0 18px}
+.v2 main[data-sport-view] #sectionTop button{font:700 14px/1.3 Arial,sans-serif;min-height:44px}
+.v2 main[data-sport-view] .panel{margin-top:0}
+.v2 main[data-sport-view=directory] #sportDirectoryTools{display:grid;gap:12px;margin:0 0 18px}
+.v2 main[data-sport-view=directory] .os-seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border:1px solid #dfe7ef;background:#edf2f7;border-radius:8px;overflow:visible}
+.v2 main[data-sport-view=directory] .os-seasons button{min-width:0;padding:9px 5px;border:0;border-radius:5px;font:700 14px/1.2 Arial,sans-serif;background:transparent;color:#243b5a;white-space:normal}
+.v2 main[data-sport-view=directory] .os-seasons button[aria-pressed=true]{background:#004cad;color:#fff;box-shadow:0 2px 6px #06418430}
+.v2 main[data-sport-view=directory] #sportSearch{margin:0;border-radius:6px;border:1px solid #adbdd0;min-height:46px;padding:12px 14px}
+.v2 main[data-sport-view=directory] #count{margin:12px 0;font:700 14px/1.4 Arial,sans-serif;color:#52647c}
+.v2 main[data-sport-view=directory] .sportDirectory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.v2 main[data-sport-view=directory] .sportTile{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #d6e0ec;border-radius:9px;background:#fff;color:#071733;text-align:left;transition:box-shadow .16s,transform .16s}
+.v2 main[data-sport-view=directory] .sportTile:hover{background:#fff;box-shadow:0 7px 20px #173a5718;transform:translateY(-2px);border-color:#85aedb}
+.v2 main[data-sport-view=directory] .sportTile:focus-visible{outline:3px solid #2382ef;outline-offset:3px}
+.v2 .os-sport-visual{display:block;position:relative;overflow:hidden;isolation:isolate;width:100%;height:auto;aspect-ratio:16/10;background:#173d66;color:#dcecff;flex:none}
+.v2 .os-sport-visual[data-kind=winter]{background:linear-gradient(145deg,#14324f,#315f87)}
+.v2 .os-sport-visual[data-kind=summer]{background:linear-gradient(145deg,#113659,#075b98)}
+.v2 .os-sport-visual[data-kind=both]{background:linear-gradient(145deg,#172e4a,#344b6f)}
+.v2 .os-sport-visual:before{content:'';position:absolute;inset:0;background:linear-gradient(125deg,transparent 58%,#ffffff13 58% 72%,transparent 72%);pointer-events:none}
+.v2 .os-sport-symbol{position:absolute;inset:0;display:grid;place-items:center;opacity:.94}
+.v2 .os-sport-symbol .archiveSportBadge{display:grid!important;place-items:center;background:transparent!important;color:inherit!important;border:0!important;padding:0!important;min-width:0!important;gap:0!important}
+.v2 .os-sport-symbol .archiveSportIcon{width:clamp(54px,8vw,95px)!important;height:clamp(54px,8vw,95px)!important;stroke-width:1.55!important}
+.v2 .os-sport-symbol .archiveSportInitial{font:64px/1 OSDisplay,Arial,sans-serif;width:auto;height:auto;color:inherit;background:transparent;border:0}
+.v2 .os-sport-symbol :is(.archiveSportLabel,.archiveSportLabelCompact){display:none!important}
+.v2 .os-sport-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 38%;opacity:0}
+.v2 .os-sport-visual.has-photo .os-sport-image{opacity:1}
+.v2 .os-sport-visual.has-photo .os-sport-symbol{visibility:hidden}
+.v2 .os-sport-season{position:absolute;top:8px;left:8px;max-width:calc(100% - 16px);background:#071733dc;color:white;border:1px solid #ffffff3b;padding:4px 7px;border-radius:4px;font:700 10px/1.2 Arial,sans-serif;letter-spacing:.025em}
+.v2 .os-sport-ai{display:none;position:absolute;bottom:6px;right:6px;background:#071733a8;color:white;border-radius:3px;padding:3px 4px;font:10px/1 Arial,sans-serif}
+.v2 .os-sport-visual.has-photo .os-sport-ai{display:block}
+.v2 .os-sport-content{display:flex;align-items:center;gap:5px;flex:1;padding:13px 12px 14px;min-width:0}
+.v2 .os-sport-copy{min-width:0;flex:1}
+.v2 .sportTile .os-sport-copy strong{font:700 17px/1.18 Arial,sans-serif;overflow-wrap:anywhere;letter-spacing:-.02em;color:#071733}
+.v2 .sportTile .os-sport-copy small{color:#52647c;font:13px/1.3 Arial,sans-serif;margin:6px 0 0;white-space:normal}
+.v2 .sportTile .os-sport-content .sportArrow{flex:none;color:#004cad;font:700 18px/1 Arial,sans-serif;margin-left:auto}
+.v2 main[data-sport-view=detail] #sportBack{border:0;background:#eaf1fa;color:#004cad;min-height:44px;margin-bottom:12px;letter-spacing:0}
+.v2 .os-sport-detail-visual{border-radius:8px;overflow:hidden}
+.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:3.3/1;min-height:140px;max-height:300px}
+.v2 .os-sport-detail-visual .os-sport-image{object-position:70% 40%}
+.v2 .os-sport-detail-visual .os-sport-symbol .archiveSportIcon{width:110px!important;height:110px!important}
+.v2 main[data-sport-view=detail] #sportPeriod{margin:12px 0 5px;color:#51657f;font-size:15px}
+.v2 main[data-sport-view=detail] .sportActions button{background:#004cad;border-color:#004cad;color:#fff;min-height:46px;font-weight:700}
+.v2 main[data-sport-view=detail] .sportResult{border-color:#d6e0ec;border-radius:8px;padding:16px}
+.v2 main[data-sport-view=detail] .contextFilters{border-radius:8px;padding:12px}
+@media(max-width:950px){.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .sportTile .os-sport-content .sportArrow{font-size:16px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
+@media(prefers-reduced-motion:reduce){.v2 main[data-sport-view=directory] .sportTile{transition:none}}
+
+/* Athlete dossier: a compact editorial identity panel, Olympic career and results. */
+.v2 #details:has(.os-athlete-intro){padding:0 0 clamp(16px,3vw,32px);width:min(96vw,1080px);max-width:96vw;max-height:94dvh;border:0;border-radius:12px;background:#fff;scroll-padding-top:62px}
+.v2 #details:has(.os-athlete-intro) #closeDetails{float:none;display:block;margin:0 0 0 auto;top:8px;right:9px;min-height:44px;background:#071b39eb;color:#fff;border:1px solid #ffffff55;border-radius:26px;padding:8px 17px;z-index:10;transform:translate(-9px,8px);font:700 14px/1.2 Arial,sans-serif;box-shadow:0 2px 9px #07173325}
+.v2 #details:has(.os-athlete-intro) #detailBody{margin-top:-44px;padding:0 clamp(14px,3vw,34px);clear:none}
+.v2 #details .os-athlete-intro{margin:0 calc(-1 * clamp(14px,3vw,34px)) 18px}
+.v2 #details .os-athlete-intro .athleteHero{margin:0;border:0;min-height:0;padding:clamp(50px,5vw,66px) clamp(18px,4vw,42px) 25px;align-items:center;gap:clamp(14px,3vw,30px);background:radial-gradient(ellipse at 93% 20%,#174b7d 0%,transparent 62%),#071b39}
+.v2 #details .os-athlete-intro .athletePortrait{flex:0 0 clamp(92px,17vw,160px);width:clamp(92px,17vw,160px);height:auto;aspect-ratio:1;border:3px solid #ffffff33}
+.v2 #details .os-athlete-intro .athleteHero h2{font-size:clamp(30px,5.2vw,60px);letter-spacing:-.02em;overflow-wrap:anywhere;line-height:.98;color:#fff}
+.v2 #details .os-athlete-intro .athleteHero p{font-size:clamp(13px,1.8vw,16px);line-height:1.35;margin:7px 0}
+.v2 #details .os-athlete-intro .athleteHero .profileSport{font-weight:700;color:#e5f1ff}
+.v2 #details .os-athlete-intro .profileFacts{display:flex;flex-wrap:wrap;gap:4px 12px;color:#c5dafa;font-size:13px;margin:12px 0 0}
+.v2 #details .os-athlete-intro .profileFacts b{color:#fff}
+.v2 #details .os-athlete-intro .profileMetrics{grid-template-columns:repeat(4,minmax(0,1fr));border:0;border-radius:0;background:#071b39;gap:0;padding:0 clamp(18px,4vw,42px) 22px;margin:0;clear:none}
+.v2 #details .os-athlete-intro .profileMetric{border:0;border-top:3px solid #489cff;background:#102b4b;gap:4px;padding:15px 3px 12px;border-radius:0;color:white}
+.v2 #details .os-athlete-intro .profileMetric+.profileMetric{border-left:1px solid #ffffff26}
+.v2 #details .os-athlete-intro .profileMetric strong{font:clamp(32px,5.5vw,58px)/.95 OSDisplay,Arial,sans-serif;display:block;width:auto;aspect-ratio:auto;background:none;border:0;border-radius:0;color:#fff}
+.v2 #details .os-athlete-intro .profileMetric span{font:700 13px/1.2 Arial,sans-serif;margin:5px 0 0;color:#e5eef8}
+.v2 #details .os-athlete-intro .profileMetric.ring0{border-top-color:#e4b13b}.v2 #details .os-athlete-intro .ring0 strong{color:#f9d56d}
+.v2 #details .os-athlete-intro .profileMetric.ring1{border-top-color:#b4c6da}.v2 #details .os-athlete-intro .ring1 strong{color:#d8e6f4}
+.v2 #details .os-athlete-intro .profileMetric.ring2{border-top-color:#be8157}.v2 #details .os-athlete-intro .ring2 strong{color:#eab38b}
+.v2 #details .os-athlete-intro .profileMetric.ring3{background:#0053b1}
+.v2 #details .os-profile-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:8px clamp(14px,3vw,34px);border-bottom:1px solid #dce5ef;background:white}
+.v2 #details .os-profile-actions>button{float:none;border:0;color:#004cad;background:none;padding:9px 10px;font:700 14px/1.2 Arial,sans-serif}
+.v2 #details .os-profile-actions>button:hover{text-decoration:underline}
+.v2 #details .os-profile-actions .os-share{flex:1;justify-content:flex-end;margin:0;gap:5px}
+.v2 #details .os-profile-actions .os-share button{font-size:13px;border:0;background:#edf3fa;border-radius:5px;min-height:44px;padding:9px 12px;white-space:nowrap}
+.v2 #details .os-profile-actions .os-share span:empty{display:none}
+.v2 #details .os-athlete-intro .bioDetails{margin:12px clamp(14px,3vw,34px) 4px;padding:0 15px;border:1px solid #dce5ef;border-radius:7px;background:#fff}
+.v2 #details .os-athlete-intro .bioDetails summary{color:#0a2141;font:700 15px/1.35 Arial,sans-serif;justify-content:space-between;gap:10px;padding:10px 0}
+.v2 #details .os-athlete-intro .bioDetails summary:after{content:'+';font-size:23px;font-weight:400;color:#004cad}
+.v2 #details .os-athlete-intro .bioDetails[open] summary:after{content:'−'}
+.v2 #details .os-athlete-intro .bioDetails .bioOpenText{display:inline}
+.v2 #details .os-athlete-intro .bioDetails .bioCloseText{display:none}
+.v2 #details .os-athlete-intro .bioDetails[open]>summary{border-bottom:1px solid #dce5ef}
+.v2 #details .os-athlete-intro .bioDetails [data-bio-body]{max-width:76ch;padding:15px 0 18px}
+.v2 #details .os-athlete-intro .bioArticle h3{margin:5px 0 14px!important;font:700 clamp(22px,3vw,32px)/1.1 Arial,sans-serif}
+.v2 #details .os-athlete-intro .bioArticle p{font:16px/1.75 Arial,sans-serif;color:#203650;margin:0 0 14px}
+.v2 #details .os-athlete-intro .bioArticle h4{font-size:19px;margin:22px 0 6px}
+.v2 #details .os-athlete-intro .bioArticleSource summary{font-size:13px;color:#456280}
+.v2 #details .os-athlete-intro .bioCreditDetails{margin:8px clamp(14px,3vw,34px) 0}
+.v2 #details .os-athlete-intro .bioCreditDetails summary{font:600 12px/1.4 Arial,sans-serif;color:#536981}
+.v2 #details:has(.os-athlete-intro) .os-timeline{border-top:1px solid #dce5ef;margin-top:18px;padding-top:5px}
+.v2 #details:has(.os-athlete-intro) .os-rail{display:flex;align-items:stretch;gap:9px;padding:5px 3px 12px;scroll-snap-type:x proximity}
+.v2 #details:has(.os-athlete-intro) .os-edition{float:none;display:flex;flex-direction:column;justify-content:space-between;flex:0 0 clamp(145px,22vw,200px);padding:0;overflow:hidden;border:1px solid #d1dce9;border-radius:8px;background:#fff;text-align:left;color:#071733;white-space:normal;scroll-snap-align:start}
+.v2 #details:has(.os-athlete-intro) .os-edition[aria-pressed=true]{border:2px solid #0064cd;background:#edf5ff;color:#071733;box-shadow:0 0 0 1px #0064cd}
+.v2 #details:has(.os-athlete-intro) .os-edition-all{flex-basis:clamp(115px,18vw,164px);min-height:154px;background:#eaf1fa;justify-content:center}
+.v2 #details:has(.os-athlete-intro) .os-edition-all[aria-pressed=true]{background:#004cad;color:white;border-color:#004cad;box-shadow:none}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture{display:block;position:relative;width:100%;aspect-ratio:16/8;background:#183c62;overflow:hidden;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture img{width:100%;height:100%;object-fit:cover;display:block}
+.v2 #details:has(.os-athlete-intro) .os-edition-picture.missing{display:none}
+.v2 #details:has(.os-athlete-intro) .os-edition-ai{position:absolute;bottom:3px;right:4px;background:#071733b3;color:white;padding:2px 4px;font:9px/1.2 Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition-content{display:flex;flex-direction:column;gap:6px;padding:11px 10px;margin:0;flex:1;justify-content:flex-end}
+.v2 #details:has(.os-athlete-intro) .os-edition-name{font:700 15px/1.2 Arial;overflow-wrap:anywhere;margin-bottom:auto}
+.v2 #details:has(.os-athlete-intro) .os-edition-total{display:flex;align-items:baseline;gap:5px;margin:3px 0 0;font:34px/.95 OSDisplay,Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition-unit{font:13px/1 Arial,sans-serif;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-track{height:5px;border-radius:3px;background:#dfe6ef;display:flex;overflow:hidden;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-track span{height:100%;margin:0}
+.v2 #details:has(.os-athlete-intro) .os-edition-breakdown{display:flex;gap:10px;margin:0;color:#465c75;font:700 12px/1.2 Arial}
+.v2 #details:has(.os-athlete-intro) .os-medal-token{display:inline-flex;align-items:center;gap:4px;margin:0;font:700 12px/1.2 Arial}
+.v2 .os-medal-token:before,.v2 .os-award-chip:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#c9d4df;border:1px solid #0002}
+.v2 .os-medal-token.g:before,.v2 .os-award-chip.gold:before{background:#e8b033}.v2 .os-medal-token.s:before,.v2 .os-award-chip.silver:before{background:#a5b7cd}.v2 .os-medal-token.b:before,.v2 .os-award-chip.bronze:before{background:#bc7844}
+.v2 #details:has(.os-athlete-intro) .os-selection{background:#f1f5fa;border-left:3px solid #004cad;margin:2px 0 12px;padding:10px 12px;font-size:14px}
+.v2 #details .os-medal-history{border-bottom:1px solid #dce5ef;margin:0 0 22px}
+.v2 #details .os-medal-history summary{font-weight:700;color:#004cad;cursor:pointer;padding:12px 0}
+.v2 #details .os-medal-history .os-scroll{margin-bottom:14px}
+.v2 #details .os-result-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.v2 #details .os-result-filters{display:flex;gap:3px;padding:3px;border-radius:7px;background:#edf2f7}
+.v2 #details .os-result-filters button{float:none;border:0;border-radius:5px;background:none;color:#3b536d;min-height:44px;padding:8px 12px;font:700 13px Arial,sans-serif}
+.v2 #details .os-result-filters button[aria-pressed=true]{background:#004cad;color:white}
+.v2 #details .os-result-count{color:#536981;font-size:13px}
+.v2 #details .os-athlete-results{border-collapse:collapse;font:15px/1.35 Arial,sans-serif}
+.v2 #details .os-athlete-results th{background:#071b39;color:white;border:0;font-size:13px}
+.v2 #details .os-athlete-results td{padding:11px 8px;border-bottom:1px solid #e0e8f0;vertical-align:middle}
+.v2 #details .os-athlete-results tr.os-edition-start td{border-top:2px solid #b9c9dc}
+.v2 #details .os-athlete-results :is(.medalGold,.medalSilver,.medalBronze){background:transparent;color:inherit;border-radius:0}
+.v2 .os-award-chip{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:6px 10px;font:700 13px/1.15 Arial,sans-serif;white-space:nowrap;background:#f1f5fa;color:#233f61}
+.v2 .os-award-chip.gold{background:#fff5d5;color:#714d00}.v2 .os-award-chip.silver{background:#e9eff6;color:#41566d}.v2 .os-award-chip.bronze{background:#f9e9dc;color:#81491f}
+.v2 .os-event-meta{display:none}
+.v2 #details .os-empty-results{color:#4b617a;padding:14px 0}
+.v2 #details:has(.os-athlete-intro) :is(.os-timeline,.os-medal-history,.bioDetails,h3){scroll-margin-top:70px}
+@media(max-width:600px){
+ .v2 #details:has(.os-athlete-intro){width:100vw;max-width:100vw;max-height:96dvh;border-radius:9px}
+ .v2 #details .os-athlete-intro .athleteHero{flex-direction:row;align-items:center;padding:56px 14px 18px;gap:12px}
+ .v2 #details .os-athlete-intro .athletePortrait{width:90px;flex-basis:90px}
+ .v2 #details .os-athlete-intro .athleteHero h2{font-size:clamp(27px,7vw,39px)}
+ .v2 #details .os-athlete-intro .profileFacts{gap:4px 8px;font-size:12px}
+ .v2 #details .os-athlete-intro .profileMetrics{padding:0 12px 16px}
+ .v2 #details .os-athlete-intro .profileMetric span{font-size:12px}
+ .v2 #details .os-profile-actions{padding:6px 9px;gap:1px}
+ .v2 #details .os-profile-actions>button{padding:8px 7px;font-size:13px}
+ .v2 #details .os-profile-actions .os-share button{font-size:12px;padding:7px 8px}
+ .v2 #details .os-athlete-results :is(th,td):nth-child(-n+3){display:none}
+ .v2 #details .os-athlete-results td{padding:10px 5px}
+ .v2 #details .os-athlete-results .os-event-meta{display:block;color:#546a81;font-size:11.5px;line-height:1.4;margin-top:4px}
+ .v2 #details .os-athlete-results .os-event-label{font-size:14px;font-weight:700;overflow-wrap:anywhere}
+ .v2 #details .os-athlete-results th{white-space:normal}
+ .v2 .os-award-chip{font-size:12px;padding:5px 7px}
+}
+
+.v2 #details .os-bio-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:7px;margin:0 0 18px}.v2 #details .os-bio-facts:empty{display:none}.v2 #details .os-bio-facts p{margin:0;padding:12px;background:#eef3f8;border-radius:4px;color:#142c46;font:15px/1.45 Arial,sans-serif}.v2 #details .os-bio-facts p strong{display:block;color:#526b83;font:700 12px/1.3 Arial,sans-serif;margin-bottom:3px}.v2 #details:has(.os-athlete-intro) #detailBody>.back{float:none;position:relative;margin:8px 0;padding:8px 10px;max-width:70%;border:0;color:#004cad;font-weight:700;overflow-wrap:anywhere}
+
+/* Olympic Atlas · modern layout and cartography, scoped to version 2.0. */
+.v2 main.wm-mode{max-width:1550px;padding-inline:clamp(12px,2.7vw,38px)}
+.v2 #worldMapPanel{--atlas-ink:#0b203e;--atlas-blue:#0054b5;--atlas-muted:#52677e;--atlas-border:#dde6ef;color:var(--atlas-ink);margin:0 auto 30px}
+.v2 #worldMapPanel .wm-title{background:none;color:var(--atlas-ink);padding:clamp(22px,3vw,40px) 0 17px;border:none;border-bottom:1px solid var(--atlas-border);border-radius:0;margin:0 0 18px;align-items:center;gap:14px}
+.v2 #worldMapPanel .wm-title h2{color:var(--atlas-ink);font:clamp(32px,4.7vw,65px)/1.04 OSDisplay,Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px;overflow-wrap:normal}
+.v2 #worldMapPanel .wm-title p{color:var(--atlas-muted);font:15px/1.45 Arial,sans-serif}
+.v2 #worldMapPanel .wm-title .wm-btn{border:1px solid var(--atlas-border);background:#fff;color:var(--atlas-blue);border-radius:10px;font-size:14px;min-height:44px}
+.v2 #worldMapPanel .wm-controls{display:grid;grid-template-columns:minmax(230px,1fr) minmax(135px,190px) auto auto;align-items:end;gap:12px;padding:0;background:white;border:0;margin:0 0 20px}
+.v2 #worldMapPanel .wm-controls label{font-size:12px;color:#3e526a;font-weight:700;gap:5px}
+.v2 #worldMapPanel .wm-controls :is(input,select){border:1px solid #cbd9e7;border-radius:10px;min-height:46px;padding:10px 12px;font-size:15px;background:#f8fafc;color:var(--atlas-ink);margin:0}
+.v2 #worldMapPanel .wm-advanced{position:relative;min-width:0;background:white;border:0;padding:0;margin:0}
+.v2 #worldMapPanel .wm-advanced summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border:1px solid #cbd9e7;border-radius:10px;padding:10px 13px;color:var(--atlas-ink);font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;list-style:none}
+.v2 #worldMapPanel .wm-advanced summary::-webkit-details-marker{display:none}
+.v2 #worldMapPanel .wm-advanced summary:after{content:'⌄';font-size:19px;color:#0054b5;line-height:1}
+.v2 #worldMapPanel .wm-advanced[open] summary:after{content:'⌃'}
+.v2 #worldMapPanel [data-wm=filterstatus]{color:#0054b5}
+.v2 #worldMapPanel .wm-advancedfields{position:absolute;z-index:20;right:0;top:calc(100% + 8px);width:min(310px,80vw);padding:16px;background:#fff;border:1px solid #cbd9e7;border-radius:14px;box-shadow:0 14px 36px #071d3c25;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.v2 #worldMapPanel .wm-advancedfields label:first-child{grid-column:1/-1}
+.v2 #worldMapPanel .wm-clear{border:0;background:#f0f4f9;color:#344a65;border-radius:10px;min-height:46px;font-size:14px}
+.v2 #worldMapPanel .wm-layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(310px,1fr);gap:20px;align-items:start}
+.v2 #worldMapPanel .wm-main{display:contents}
+.v2 #worldMapPanel .wm-mapgroup{grid-column:1;grid-row:1;min-width:0;border:1px solid var(--atlas-border);border-radius:18px;background:#fff;overflow:hidden;padding:0}
+.v2 #worldMapPanel .wm-tour{display:grid;grid-template-columns:44px minmax(0,1fr) 44px auto;align-items:end;gap:8px;margin:0;padding:12px 14px;background:white}
+.v2 #worldMapPanel .wm-tour label{font:700 12px/1.2 Arial,sans-serif;color:var(--atlas-muted)}
+.v2 #worldMapPanel .wm-tour select{border:1px solid #d5e0eb;border-radius:9px;height:44px;min-height:44px;margin:4px 0 0;padding:8px 10px;background:#f7f9fc;font-size:15px;color:var(--atlas-ink)}
+.v2 #worldMapPanel .wm-tour button{background:#e8f1fc;border:0;color:#004cad;border-radius:9px;width:44px;height:44px;min-height:44px;font-size:20px}
+.v2 #worldMapPanel .wm-tour button:disabled{opacity:.42}
+.v2 #worldMapPanel .wm-tour output{font:600 12px/1.2 Arial,sans-serif;min-width:58px;padding:14px 0;text-align:right;color:var(--atlas-muted);white-space:nowrap}
+.v2 #worldMapPanel .wm-mapframe{border:0;border-radius:0;background:#0b213a;overflow:hidden}
+.v2 #worldMapPanel .wm-map-tools{padding:10px 14px 0;background:#0b213a}
+.v2 #worldMapPanel .wm-regions{position:static;max-width:none;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px}
+.v2 #worldMapPanel .wm-regions button{min-height:34px;background:#173654;color:#dcecff;border:1px solid #42627e;border-radius:20px;box-shadow:none;padding:7px 13px;font:700 12px/1 Arial,sans-serif}
+.v2 #worldMapPanel .wm-regions button[aria-pressed=true]{background:#e9f4ff;color:#092640;border-color:#e9f4ff}
+.v2 #worldMapPanel .wm-regions button:hover{background:#335a7d}
+.v2 #worldMapPanel .wm-regions button[aria-pressed=true]:hover{background:#e9f4ff}
+.v2 #worldMapPanel .wm-canvas{position:relative;background:#0c243e}
+.v2 #worldMapPanel .wm-map{width:100%;height:auto;aspect-ratio:2/1;min-height:0;max-height:none;display:block}
+.v2 #worldMapPanel .wm-geo-label{font-family:Arial,sans-serif;opacity:.72}
+.v2 #worldMapPanel .wm-zoom{position:absolute;top:auto;bottom:12px;left:auto;right:12px;display:flex;gap:1px;background:#476784;border:1px solid #476784;border-radius:10px;box-shadow:0 4px 12px #0005;overflow:hidden}
+.v2 #worldMapPanel .wm-zoom button{background:#173654;border:0;color:#fff;min-width:42px;width:42px;min-height:42px;padding:6px;font-size:24px;line-height:1;border-radius:0}
+.v2 #worldMapPanel .wm-zoom button:disabled{opacity:.48}
+.v2 #worldMapPanel .wm-mapcredit{bottom:4px;left:8px;right:auto;color:#bdd1e5;background:#0b213ab8;font-size:10px;border-radius:3px}
+.v2 #worldMapPanel .wm-legend{display:flex;flex-wrap:wrap;gap:8px 14px;background:#0b213a;color:#d1dfed;padding:11px 14px 13px;font-size:12px;border-top:1px solid #2f4d66}
+.v2 #worldMapPanel .wm-legend i{width:9px;height:9px}
+.v2 #worldMapPanel .wm-legend-help{font-size:11px;color:#92acc6;margin-left:auto}
+.v2 #worldMapPanel .wm-stats{border:0;border-radius:0;padding:15px 6px;gap:0;grid-template-columns:repeat(5,minmax(0,1fr));background:white}
+.v2 #worldMapPanel .wm-stats>div{border:0;border-right:1px solid #e3eaf2;background:none;padding:2px 6px}
+.v2 #worldMapPanel .wm-stats>div:last-of-type{border:0}
+.v2 #worldMapPanel .wm-stats strong{font:clamp(25px,3.3vw,37px)/1 OSDisplay,Arial,sans-serif;color:#0b203e}
+.v2 #worldMapPanel .wm-stats span{font-size:11px;color:#536981}
+.v2 #worldMapPanel .wm-detail{grid-column:2;grid-row:1/span 2;align-self:start;border:1px solid var(--atlas-border);border-radius:18px;background:#fff;padding:18px;box-shadow:0 4px 20px #163a5a08;scroll-margin-top:12px}
+.v2 #worldMapPanel .wm-detailhead{align-items:flex-start;margin-bottom:12px;gap:10px}
+.v2 #worldMapPanel .wm-detail h3{font:clamp(29px,3.1vw,43px)/1.02 OSDisplay,Arial,sans-serif;text-transform:uppercase;color:#0b203e;margin:8px 0 5px}
+.v2 #worldMapPanel .wm-detailhead p{font-size:15px;margin:0;color:#52677e}
+.v2 #worldMapPanel .wm-status{border-radius:20px;background:#edf3f9;padding:5px 9px;font-size:11px;color:#304760}
+.v2 #worldMapPanel .wm-heart{width:44px;min-height:44px;padding:0;border:1px solid #dbe4ed;border-radius:50%;font-size:24px;background:white;color:#ae4059}
+.v2 #worldMapPanel .wm-cityphoto{display:block;margin:0 0 12px}
+.v2 #worldMapPanel .wm-photo img{border-radius:11px;aspect-ratio:16/10;max-height:300px;object-fit:cover}
+.v2 #worldMapPanel .wm-photo figcaption,.v2 #worldMapPanel .wm-photo details{font-size:10px;line-height:1.35;color:#60758c}
+.v2 #worldMapPanel .wm-placeholder{min-height:150px;border-radius:12px}
+.v2 #worldMapPanel .wm-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0 16px}
+.v2 #worldMapPanel .wm-actions [data-open]{grid-column:1/-1}
+.v2 #worldMapPanel .wm-actions button{min-height:42px;border-radius:9px;font-size:13px;border:1px solid #d4dfeb;color:#17416c;background:#f5f8fc;white-space:normal}
+.v2 #worldMapPanel .wm-actions .wm-primary,.v2 #worldMapPanel .wm-primary{background:#004cad;border-color:#004cad;color:white}
+.v2 #worldMapPanel .wm-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.v2 #worldMapPanel .wm-facts div{display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:start;padding:10px 9px;border:0;border-radius:9px;background:#f0f5fa;gap:4px}
+.v2 #worldMapPanel .wm-facts dd{font:28px/1 OSDisplay,Arial,sans-serif;text-align:left;color:#102b4b}
+.v2 #worldMapPanel .wm-facts dt{font-size:11px;color:#52677e}
+.v2 #worldMapPanel .wm-sweden{background:#f0f5fc;border:0;border-radius:12px;margin:12px 0 0;padding:14px}
+.v2 #worldMapPanel .wm-sweden strong{font-size:14px}.v2 #worldMapPanel .wm-sweden div{font-size:16px;justify-content:space-between;gap:4px}
+.v2 #worldMapPanel .wm-sweden .wm-link{font-size:13px;color:#004cad;text-decoration:none}
+.v2 #worldMapPanel .wm-archive{border:0;border-top:1px solid #e1e8f0;margin-top:14px;padding:0;background:none}
+.v2 #worldMapPanel .wm-archive summary{cursor:pointer;padding:12px 0;font-size:14px;font-weight:700;color:#17416c}
+.v2 #worldMapPanel .wm-archivephotos>*:first-child{grid-column:auto}
+.v2 #worldMapPanel .wm-archivephotos{margin-bottom:0}
+.v2 #worldMapPanel .wm-story{background:#faf7ef;border:0;border-radius:11px;padding:13px;margin:12px 0 0}
+.v2 #worldMapPanel .wm-other{border-top:1px solid #e4ebf3;padding-top:10px}
+.v2 #worldMapPanel .wm-journey{grid-column:1;grid-row:2;margin:0;border:1px solid var(--atlas-border);border-radius:18px;padding:clamp(14px,2vw,22px);background:#fff}
+.v2 #worldMapPanel .wm-subhead h3{font:700 21px/1.2 Arial,sans-serif;color:#0b203e;margin:0 0 5px;letter-spacing:-.025em}
+.v2 #worldMapPanel .wm-subhead p{font-size:13px;color:#52677e}
+.v2 #worldMapPanel .wm-subhead .wm-btn{min-height:44px;border-radius:9px;font-size:13px}
+.v2 #worldMapPanel .wm-journey-active{background:#f1f5fb;border-radius:12px;padding:13px;margin-top:15px;align-items:center}
+.v2 #worldMapPanel .wm-journey-active strong{font:700 clamp(15px,2vw,22px)/1.2 Arial,sans-serif;color:#112c4a}
+.v2 #worldMapPanel .wm-yeargame{border:1px solid #d5dfeb;border-radius:20px;color:#294a69;padding:5px 10px;min-height:34px;font-size:12px}
+.v2 #worldMapPanel .wm-yeargame[aria-pressed=true]{background:#004cad;color:white}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn{border:1px solid #d2e0ed;color:#004cad;background:white;border-radius:9px;padding:1px;min-width:44px;min-height:44px}
+.v2 #worldMapPanel .wm-range-label input{accent-color:#004cad;height:30px}
+.v2 #worldMapPanel .wm-yearmarks i{background:#d9e3ed;border-radius:2px;width:3px}
+.v2 #worldMapPanel .wm-yearmarks i.past{background:#96b9e2}
+.v2 #worldMapPanel .wm-yearmarks i.active{background:#004cad}
+.v2 #worldMapPanel .wm-quickyears{gap:7px}
+.v2 #worldMapPanel .wm-quickyears .wm-btn{background:#f5f8fc;border:1px solid #d4dfec;border-radius:20px;color:#17416c;font-size:12px;min-height:37px;padding:7px 11px}
+.v2 #worldMapPanel .wm-discover{margin-top:20px;padding:18px 0;border:0;border-top:1px solid var(--atlas-border);border-radius:0}
+.v2 #worldMapPanel .wm-cards{gap:12px;padding:14px 0 8px}
+.v2 #worldMapPanel .wm-card{flex:0 0 clamp(175px,20vw,245px);border:1px solid var(--atlas-border);border-radius:12px;background:white}
+.v2 #worldMapPanel .wm-card:hover{border-color:#0054b5}
+.v2 #worldMapPanel .wm-cardbody{padding:10px}
+.v2 #worldMapPanel .wm-cardbody strong{font-size:15px;color:#0b203e}
+.v2 #worldMapPanel .wm-cardbody small{font-size:12px}
+.v2 #worldMapPanel .wm-cardcredit{font-size:9px!important;line-height:1.3}
+.v2 #worldMapPanel .wm-list{border:1px solid var(--atlas-border);border-radius:12px;padding:13px;margin-top:8px}
+.v2 #worldMapPanel .wm-list summary{font-size:15px}
+.v2 #worldMapPanel .wm-note{font-size:12px;color:#52677e}
+@media(max-width:1050px) and (min-width:851px){.v2 #worldMapPanel .wm-layout{grid-template-columns:minmax(0,1.8fr) minmax(275px,1fr);gap:12px}.v2 #worldMapPanel .wm-detail{padding:13px}.v2 #worldMapPanel .wm-stats span{font-size:10px}.v2 #worldMapPanel .wm-regions button{padding:7px 10px}}
+@media(max-width:850px){
+ .v2 #worldMapPanel .wm-layout{grid-template-columns:minmax(0,1fr);gap:15px}
+ .v2 #worldMapPanel .wm-mapgroup{grid-area:1/1}
+ .v2 #worldMapPanel .wm-detail{grid-area:2/1}
+ .v2 #worldMapPanel .wm-journey{grid-area:3/1}
+ .v2 #worldMapPanel .wm-cityphoto .wm-photo img{aspect-ratio:16/9;max-height:340px}
+ .v2 #worldMapPanel .wm-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}
+ .v2 #worldMapPanel .wm-search{grid-column:1/-1}
+ .v2 #worldMapPanel .wm-controls label{font-size:12px}
+ .v2 #worldMapPanel .wm-advancedfields{right:0}
+ .v2 #worldMapPanel .wm-tour output{width:auto;padding:14px 0}
+}
+@media(max-width:500px){
+ .v2 #worldMapPanel .wm-title{gap:12px;padding:14px 0;margin-bottom:14px;flex-direction:column;align-items:flex-start}
+ .v2 #worldMapPanel .wm-title h2{font-size:clamp(30px,8.5vw,41px);overflow-wrap:normal}
+ .v2 #worldMapPanel .wm-title p{font-size:13px}
+ .v2 #worldMapPanel .wm-title .wm-btn{font-size:12px;min-height:40px;padding:8px 10px}
+ .v2 #worldMapPanel .wm-controls{margin-bottom:12px}
+ .v2 #worldMapPanel .wm-controls :is(input,select){font-size:14px;padding:9px}
+ .v2 #worldMapPanel .wm-advanced summary,.v2 #worldMapPanel .wm-clear{font-size:12px;padding:9px;min-height:46px}
+ .v2 #worldMapPanel .wm-advancedfields{right:-55px;max-width:calc(100vw - 32px)}
+ .v2 #worldMapPanel .wm-mapgroup,.v2 #worldMapPanel .wm-detail,.v2 #worldMapPanel .wm-journey{border-radius:13px}
+ .v2 #worldMapPanel .wm-tour{grid-template-columns:40px minmax(0,1fr) 40px;gap:5px;padding:10px 9px 7px}
+ .v2 #worldMapPanel .wm-tour button{width:40px;min-height:44px;height:44px;font-size:18px}
+ .v2 #worldMapPanel .wm-tour select{font-size:13px;padding:7px 5px}
+ .v2 #worldMapPanel .wm-tour output{grid-column:1/-1;min-width:0;text-align:center;padding:0;font-size:11px}
+ .v2 #worldMapPanel .wm-map-tools{padding:8px}
+ .v2 #worldMapPanel .wm-regions{gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ .v2 #worldMapPanel .wm-regions button{flex:0 0 auto;padding:7px 9px;font-size:11px;min-height:34px}
+ .v2 #worldMapPanel .wm-zoom{right:6px;bottom:6px}
+ .v2 #worldMapPanel .wm-zoom button{min-width:37px;width:37px;min-height:37px;font-size:20px}
+ .v2 #worldMapPanel .wm-mapcredit{font-size:8px}
+ .v2 #worldMapPanel .wm-legend{font-size:10px;padding:8px;gap:6px 9px}
+ .v2 #worldMapPanel .wm-legend-help{margin-left:0;font-size:10px}
+ .v2 #worldMapPanel .wm-stats{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:11px;padding:12px 5px}
+ .v2 #worldMapPanel .wm-stats>div{border:0;padding:1px 3px}
+ .v2 #worldMapPanel .wm-stats strong{font-size:29px}
+ .v2 #worldMapPanel .wm-stats span{font-size:11px}
+ .v2 #worldMapPanel .wm-detail{padding:13px}
+ .v2 #worldMapPanel .wm-subhead h3{font-size:19px}
+ .v2 #worldMapPanel .wm-journey .wm-subhead{align-items:center;flex-wrap:nowrap}
+ .v2 #worldMapPanel .wm-journey .wm-subhead .wm-btn{padding:7px 9px;font-size:12px}
+ .v2 #worldMapPanel .wm-journey-active{padding:10px;gap:5px}
+ .v2 #worldMapPanel .wm-yeargame{font-size:11px}
+ .v2 #worldMapPanel .wm-card{flex-basis:175px}
+}
+@media(prefers-reduced-motion:reduce){.v2 #worldMapPanel *{scroll-behavior:auto!important}}
+
+@media(max-width:500px){.v2 #worldMapPanel .wm-geo-label{display:none}}
+
+.athletePortrait:has(.os-profile-photo-note){position:relative;overflow:hidden}.os-profile-photo-note{position:absolute;bottom:0;left:0;right:0;background:#081d37dc;color:white;font:600 11px/1.5 system-ui;text-align:center;padding:4px;z-index:2}
+
+/* Atlas editorial modules — a single timeline, readable medal ledger and history article. */
+@media(min-width:851px){
+ .v2 #worldMapPanel .wm-main{display:flex;flex-direction:column;gap:14px;grid-column:1;grid-row:1;min-width:0}
+ .v2 #worldMapPanel .wm-detail{grid-column:2;grid-row:1}
+}
+.v2 #worldMapPanel .wm-journey{border:1px solid var(--atlas-border);border-radius:12px;padding:clamp(16px,2.1vw,25px);background:white}
+.v2 #worldMapPanel .wm-journey .wm-subhead{align-items:center;flex-wrap:nowrap;gap:10px;padding-bottom:13px;border-bottom:1px solid #e1e6ed}
+.v2 #worldMapPanel .wm-journey .wm-subhead h3{margin:0;font:700 clamp(19px,2vw,24px)/1.15 Arial,sans-serif;letter-spacing:-.03em}
+.v2 #worldMapPanel .wm-journey .wm-play{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;background:#0b2444;color:white;border:1px solid #0b2444;border-radius:6px;padding:8px 13px;font-size:13px}
+.v2 #worldMapPanel .wm-play:before{content:"";width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor}
+.v2 #worldMapPanel .wm-play[aria-pressed=true]:before{width:9px;height:12px;border:0;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.v2 #worldMapPanel .wm-journey-active{background:none;border-radius:0;padding:14px 0 3px;margin:0;align-items:end;gap:12px}
+.v2 #worldMapPanel .wm-yearreadout{display:flex;flex-direction:column;min-width:0;gap:4px}
+.v2 #worldMapPanel .wm-yearlabel{font:600 12px/1.2 Arial,sans-serif;color:#52677e}
+.v2 #worldMapPanel .wm-journey-active strong{font:clamp(44px,6.3vw,72px)/.95 OSDisplay,Arial,sans-serif;color:#0b2444;letter-spacing:-.025em;margin:0;white-space:nowrap}
+.v2 #worldMapPanel .wm-stepbuttons{gap:0;flex-shrink:0;border:1px solid #ccd7e4;border-radius:6px;overflow:hidden}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn{min-width:44px;min-height:44px;border:0;border-radius:0;background:#fff;color:#0b2444;font-size:24px;padding:0 12px}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn+.wm-btn{border-left:1px solid #ccd7e4}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn:disabled{opacity:.42}
+.v2 #worldMapPanel .wm-stepbuttons .wm-btn:not(:disabled):hover{background:#e8f1fc}
+.v2 #worldMapPanel .wm-yeargames{display:flex;flex-wrap:wrap;gap:4px 14px;margin:11px 0 14px;min-height:24px}
+.v2 #worldMapPanel .wm-yeargame{display:inline-flex;align-items:center;gap:6px;padding:4px 0;min-height:32px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#53677e;font:600 13px/1.3 Arial,sans-serif;white-space:normal;text-align:left}
+.v2 #worldMapPanel .wm-yeargame:before{content:"";width:8px;height:8px;background:#f4b64d;border-radius:50%;flex:none}
+.v2 #worldMapPanel .wm-yeargame[data-season=Winter]:before{background:#65aef2}
+.v2 #worldMapPanel .wm-yeargame[aria-pressed=true]{color:#004cad;background:none;border-color:#004cad}
+.v2 #worldMapPanel .wm-range-label{margin:0}
+.v2 #worldMapPanel .wm-range-label input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:34px;min-height:34px;background:transparent;border:0;cursor:pointer;margin:0}
+.v2 #worldMapPanel .wm-range-label input::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(to right,#0054b5 0 var(--progress,0%),#d8e1eb var(--progress,0%) 100%)}
+.v2 #worldMapPanel .wm-range-label input::-moz-range-track{height:5px;border-radius:3px;background:linear-gradient(to right,#0054b5 0 var(--progress,0%),#d8e1eb var(--progress,0%) 100%)}
+.v2 #worldMapPanel .wm-range-label input::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid #0054b5;margin-top:-8px;box-shadow:0 1px 5px #0a24442a}
+.v2 #worldMapPanel .wm-range-label input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #0054b5;box-shadow:0 1px 5px #0a24442a}
+.v2 #worldMapPanel .wm-yearmarks{margin:0 10px;align-items:start}
+.v2 #worldMapPanel .wm-yearmarks i{height:5px;width:1px;border-radius:0;background:#c5d0dc}
+.v2 #worldMapPanel .wm-yearmarks i.past{background:#7f9abd}
+.v2 #worldMapPanel .wm-yearmarks i.active{height:10px;width:2px;background:#004cad}
+.v2 #worldMapPanel .wm-range-ticks{color:#60748a;font:11px/1.2 Arial,sans-serif;margin:5px 10px 0}
+.v2 #worldMapPanel .wm-quickyears{display:flex;flex-wrap:wrap;gap:0;margin:13px 0 0;padding-top:8px;border-top:1px solid #e1e6ed}
+.v2 #worldMapPanel .wm-quickyears .wm-btn{background:none;border:0;border-radius:0;color:#004cad;font:700 12px/1.3 Arial,sans-serif;padding:9px 14px 9px 0;min-height:40px;text-align:left}
+.v2 #worldMapPanel .wm-quickyears .wm-btn:hover{text-decoration:underline}
+.v2 #worldMapPanel .wm-journey .wm-note{margin:4px 0 0;font-size:12px;color:#687b90}
+.v2 #worldMapPanel .wm-sweden{background:#fff;border:0;border-top:1px solid #dce3eb;border-bottom:1px solid #dce3eb;border-radius:0;padding:18px 0;margin:20px 0 0}
+.v2 #worldMapPanel .wm-sweden-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0;margin:0;background:none;border:0;border-radius:0;color:#0b203e}
+.v2 #worldMapPanel .wm-sweden-head h4{display:flex;align-items:center;gap:8px;font:700 17px/1.2 Arial,sans-serif;margin:0}
+.v2 #worldMapPanel .wm-sweden-head img{display:block;width:24px;height:15px;object-fit:cover;border-radius:1px}
+.v2 #worldMapPanel .wm-sweden-source{font:400 11px/1.3 Arial,sans-serif;color:#697a8c;white-space:nowrap}
+.v2 #worldMapPanel .wm-sweden-total{display:flex;align-items:baseline;justify-content:flex-start;gap:10px;margin:14px 0 12px}
+.v2 #worldMapPanel .wm-sweden-total strong{font:clamp(42px,4.6vw,58px)/.9 OSDisplay,Arial,sans-serif;color:#0b2444}
+.v2 #worldMapPanel .wm-sweden-total span{font:500 13px/1.2 Arial,sans-serif;color:#52677e}
+.v2 #worldMapPanel .wm-medals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 15px}
+.v2 #worldMapPanel .wm-medals .wm-medal{display:flex;flex-direction:column;gap:5px;align-items:flex-start;margin:0;padding:9px 9px 2px 0;border-top:3px solid var(--medal-color);font-weight:400}
+.v2 #worldMapPanel .wm-medal+.wm-medal{padding-left:10px;border-left:1px solid #e5e9ef}
+.v2 #worldMapPanel .wm-medal.gold{--medal-color:#c49a38}.v2 #worldMapPanel .wm-medal.silver{--medal-color:#9ca8b6}.v2 #worldMapPanel .wm-medal.bronze{--medal-color:#ae7856}
+.v2 #worldMapPanel .wm-medal dt{display:flex;align-items:center;gap:5px;color:#52677e;font:600 12px/1.2 Arial,sans-serif}
+.v2 #worldMapPanel .wm-medal dt i{display:none}
+.v2 #worldMapPanel .wm-medal dd{color:#0b2444;font:26px/1 OSDisplay,Arial,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+.v2 #worldMapPanel .wm-sweden .wm-link{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;padding:11px 0;border:0;border-top:1px solid #ebeff3;background:none;text-align:left;font:700 13px/1.3 Arial,sans-serif}
+.v2 #worldMapPanel .wm-sweden .wm-link span{font-size:19px}
+.v2 #worldMapPanel .wm-sweden small{font-size:11px;color:#687b90;margin:1px 0 0}
+.v2 #worldMapPanel .wm-story{background:none;border:0;border-radius:0;margin:0;padding:21px 0 5px}
+.v2 #worldMapPanel .wm-story h4{font:700 clamp(19px,2vw,24px)/1.16 Arial,sans-serif;letter-spacing:-.03em;color:#0b203e;margin:0 0 10px}
+.v2 #worldMapPanel .wm-story p{font:400 14px/1.6 Arial,sans-serif;color:#24374d;margin:0;max-width:65ch}
+.v2 #worldMapPanel .wm-venues{margin:17px 0 0;border-top:1px solid #dfe6ee;padding:12px 0 0}
+.v2 #worldMapPanel .wm-venues h5{font:700 12px/1.4 Arial,sans-serif;color:#52677e;margin:0 0 8px}
+.v2 #worldMapPanel .wm-venues ul{display:flex;flex-wrap:wrap;gap:5px 0;list-style:none;padding:0;margin:0;font:400 12px/1.5 Arial,sans-serif;color:#344b63}
+.v2 #worldMapPanel .wm-venues li:not(:last-child):after{content:"·";display:inline-block;padding:0 7px;color:#96a6b8}
+@media(max-width:850px){.v2 #worldMapPanel .wm-main{display:contents}.v2 #worldMapPanel .wm-journey{padding:16px}.v2 #worldMapPanel .wm-journey-active strong{font-size:52px}.v2 #worldMapPanel .wm-sweden-total strong{font-size:50px}}
+@media(max-width:400px){.v2 #worldMapPanel .wm-journey .wm-subhead h3{font-size:18px}.v2 #worldMapPanel .wm-journey .wm-play{font-size:12px;padding:7px 10px}.v2 #worldMapPanel .wm-yeargames{gap:4px 10px}.v2 #worldMapPanel .wm-yeargame{font-size:12px}.v2 #worldMapPanel .wm-quickyears .wm-btn{padding-right:11px}}
+
+/* Edition masthead and results */
+.v2 #details:has(.os-host){--rule:#d8e1eb;--navy:#081e3a;--action:#004daa}
+.v2 #detailBody .os-host{isolation:isolate;position:relative;display:flex;align-items:end;overflow:hidden;padding:clamp(20px,4vw,48px);border:0;background:var(--navy);min-height:180px}
+.v2 #detailBody .os-host:has(.edition-cover){min-height:clamp(290px,35vw,410px)}
+.v2 #detailBody .edition-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 40%;cursor:default;z-index:-2}
+.v2 #detailBody .os-host:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#03152cef,transparent 86%),linear-gradient(0deg,#031225a8,transparent 68%);z-index:-1}
+.v2 #detailBody .os-host-text{display:flex;flex-direction:column;align-items:start;max-width:79%;text-shadow:0 1px 5px #03122555}
+.v2 #detailBody .os-host h2{margin:0;color:white;font:clamp(48px,7vw,86px)/.99 OSDisplay,Arial,sans-serif;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere;text-transform:uppercase}
+.v2 #detailBody .os-host p:first-of-type{order:-1;letter-spacing:.08em;text-transform:uppercase;font:bold 13px/1.4 Arial,sans-serif;margin:0 0 11px;color:white}
+.v2 #detailBody .os-host p+p{font:16px/1.45 Arial,sans-serif;color:white}
+.v2 .edition-credit{position:absolute;bottom:8px;right:10px;font:11px/1.4 Arial,sans-serif;color:#fff;text-shadow:0 1px 4px #000;background:#06182b80;padding:2px 5px}
+.v2 #detailBody .os-host+.os-share{margin:0;justify-content:end;border-bottom:1px solid var(--rule)}
+.v2 #detailBody .os-host+.os-share button{padding:0 4px;border:0;font-size:13px}
+.v2 #detailBody .edition-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;border-bottom:1px solid var(--rule);background:white;padding:2px 0}
+.v2 #detailBody .edition-nav button{float:none;margin:0;padding:0 2px;background:none;color:var(--action);border:0;border-bottom:3px solid transparent;border-radius:0;font:700 15px/1.3 Arial,sans-serif;min-height:48px}
+.v2 #detailBody .edition-nav button:is(:hover,:focus-visible){border-color:currentColor}
+.v2 #detailBody:has(.os-host) .gameFacts{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:20px 0}
+.v2 #detailBody:has(.os-host) .gameFacts>div{background:white;border:0;padding:0 8px;text-align:center}
+.v2 #detailBody:has(.os-host) .gameFacts>div+div{border-left:1px solid var(--rule)}
+.v2 #detailBody .gameFacts strong{font:clamp(34px,4.5vw,54px)/1.12 OSDisplay,Arial,sans-serif;color:var(--navy)}
+.v2 #detailBody .edition-pair{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(240px,1fr);gap:26px}
+.v2 #detailBody:has(.os-host) :is(.gamePanel,.gameHistoryIntro){min-width:0;border-top:2px solid var(--navy);margin:18px 0 0;padding:17px 0 6px;scroll-margin-top:65px}
+.v2 #detailBody:has(.os-host) h3{margin:0 0 14px;font:700 clamp(21px,2.6vw,29px)/1.18 Arial,sans-serif;letter-spacing:-.035em;color:var(--navy)}
+.v2 #detailBody .editionMedalScroll{overflow:auto}
+.v2 #detailBody .editionMedalScroll table{min-width:0;width:100%;margin:0;font-variant-numeric:tabular-nums}
+.v2 #detailBody .editionMedalScroll :is(td,th){background:white;color:var(--navy);padding:11px 5px;border:0;border-bottom:1px solid var(--rule);font-size:14px;white-space:normal}
+.v2 #detailBody .editionMedalScroll :is(td,th):nth-child(n+3){text-align:center;white-space:nowrap}
+.v2 #detailBody .editionMedalScroll tr>*:last-child{font-weight:bold}
+.v2 #detailBody .edition-metal{display:inline-flex;align-items:center;gap:5px;font:600 13px/1.3 Arial,sans-serif;color:var(--navy)}
+.v2 .edition-metal:before{content:"";width:10px;height:10px;border-radius:50%;background:#c99624}
+.v2 .edition-metal.m1:before{background:#9eacbc}
+.v2 .edition-metal.m2:before{background:#af6f43}
+.v2 #detailBody .gameSweden .historyFacts{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.v2 #detailBody .gameSweden .historyFacts>div{display:flex;flex-direction:column;background:#f1f5fa;border:0;border-radius:0;padding:12px}
+.v2 #detailBody .gameSweden .historyFacts strong{font:36px/1.1 OSDisplay,Arial,sans-serif;color:var(--navy)}
+.v2 #detailBody .gameSweden .historyFacts>div:last-child{background:var(--navy);color:white}
+.v2 #detailBody .gameSweden .historyFacts>div:last-child>*{color:white}
+.v2 #detailBody .gamePanel .gameExplore{display:block;background:none;border:0;color:var(--action);font:700 15px/1.3 Arial,sans-serif;text-align:left;padding:10px 0;min-height:44px;white-space:normal}
+.v2 #detailBody .gameProfileMedals{display:flex;gap:13px;margin-left:auto}
+.v2 #detailBody .gameHistoryIntro>p:not(.note){max-width:67ch;font:17px/1.6 Arial,sans-serif}
+.v2 #detailBody .edition-city{margin:0 0 18px;font:13px/1.45 Arial,sans-serif;color:#506178}
+.v2 #detailBody .edition-city img{width:100%;max-height:380px;object-fit:cover;cursor:zoom-in}
+@media(max-width:850px){
+.v2 #detailBody .edition-pair{grid-template-columns:1fr;gap:0}
+.v2 #detailBody .gameSweden .historyFacts{grid-template-columns:repeat(4,1fr)}
+.v2 #detailBody .edition-nav{justify-content:start;column-gap:18px}
+}
+@media(max-width:560px){
+.v2 #detailBody .os-host:has(.edition-cover){min-height:320px;padding:20px 16px 31px}
+.v2 #detailBody .edition-cover{object-position:69% 35%}
+.v2 #detailBody .os-host:after{background:linear-gradient(0deg,#03152cf7,#03152c85 48%,transparent 90%)}
+.v2 #detailBody .os-host-text{max-width:100%}
+.v2 #detailBody .os-host h2{font-size:clamp(38px,11vw,56px)}
+.v2 #detailBody .os-host p+p{font-size:14px}
+.v2 #detailBody .edition-nav{column-gap:13px}
+.v2 #detailBody .edition-nav button{font-size:14px;min-height:44px}
+.v2 #detailBody:has(.os-host) .gameFacts{grid-template-columns:repeat(2,1fr);row-gap:16px}
+.v2 #detailBody:has(.os-host) .gameFacts>div:nth-child(3){border:0}
+.v2 #detailBody .editionMedalScroll :is(th,td){font-size:13px;padding:11px 3px}
+.v2 #detailBody .editionMedalScroll .edition-metal{font-size:0;gap:0}
+.v2 #detailBody .gameSweden .historyFacts>div{padding:9px 5px}
+.v2 #detailBody .gameSweden .historyFacts span{font-size:12px}
+}
+
+.v2 #details:has(.os-host) #closeDetails{float:none;display:block;margin:0 0 0 auto;min-height:44px;top:6px;border-radius:6px}
+.v2 #details:has(.os-host) #detailBody{clear:none;margin-top:-44px}
+.v2 #details:has(.os-host) #detailBody>.os-share{min-height:44px;justify-content:start;padding-right:98px;border:0;margin:0 0 9px}
+.v2 #details:has(.os-host) #detailBody>.os-share button{border:0;padding:0 3px}
+.v2 #details:has(.os-host) #detailBody>.os-share span:empty{display:none}
+.v2 #details:has(.os-host) #detailBody>.os-share input{min-width:0}
+
+/* National team pages */
+.v2 .os-country-view{min-width:0;--rule:#d8e2ed;--inkblue:#081f3e}
+.v2 .os-country-view .os-nation{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:24px;padding:clamp(20px,3vw,38px);border:0;background:#081f3e}
+.v2 .country-title h3{font-size:clamp(40px,5vw,68px);line-height:1.04}
+.v2 .country-title .flag.large{width:clamp(54px,6vw,84px);height:auto;flex:none}
+.v2 .country-title .flag.large img{width:100%;height:auto;max-height:68px;object-fit:contain}
+.v2 .country-title p{margin:12px 0 0;font:15px/1.45 Arial,sans-serif}
+.v2 .os-nation .os-totals{gap:10px}
+.v2 .os-nation .os-totals div{border-top-width:3px;padding:10px 0 0}
+.v2 .os-nation .os-totals strong{margin-bottom:5px;font-size:clamp(34px,4vw,54px)}
+.v2 .os-nation .os-links{grid-column:1/-1;flex-wrap:wrap;gap:0 24px;border-top:1px solid #ffffff40;padding-top:6px;overflow:visible}
+.v2 .os-nation .os-links button{min-height:44px;color:white;font-size:15px;margin:0}
+.v2 .country-content{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(375px,1fr);gap:clamp(20px,3vw,42px);margin:26px 0;color:var(--inkblue)}
+.v2 .country-content>*{min-width:0;border-top:2px solid var(--inkblue);padding-top:15px}
+.v2 .country-content>:only-child{grid-column:1/-1}
+.v2 .country-content h3{font:700 clamp(23px,2.4vw,30px)/1.15 Arial,sans-serif;letter-spacing:-.035em;margin:0}
+.v2 .country-content .note{font:14px/1.45 Arial,sans-serif;color:#506178;margin:7px 0 14px}
+.v2 .country-controls{display:flex;align-items:center;gap:6px}
+.v2 .country-controls button,.v2 .country-content .os-history>.os-link{margin:0;border:0;border-radius:0;background:none;color:#004eaa;font:700 14px/1.3 Arial,sans-serif;text-align:left;padding:0 6px 0 0;min-height:44px}
+.v2 .country-controls button:nth-child(3){margin-left:auto}
+.v2 .country-controls button:nth-last-child(-n+2){border:1px solid var(--rule);min-width:40px;padding:0;font-size:24px;text-align:center;border-radius:5px}
+.v2 .country-controls button:disabled{opacity:.35}
+.v2 .country-content .os-columns{position:relative;gap:0;padding:8px 0;scrollbar-color:#adbed1 #edf2f7;scrollbar-width:thin}
+.v2 .country-content .os-columns button{flex:1 0 56px;min-width:56px;padding:7px 2px;margin:0;border-radius:0;border-bottom:3px solid transparent;background:white;color:#183558;font-size:14px;min-height:0}
+.v2 .country-content .os-columns button:is(:hover,[aria-pressed=true]){color:#003f91;background:#edf5ff;border-color:#0052b4;text-decoration:none}
+.v2 .country-content .os-stack{height:130px;width:26px}
+.v2 .country-content .os-tip{margin:12px 0 0;line-height:1.5;font-size:15px}
+.v2 .country-stars .star-line{display:grid;grid-template-columns:minmax(0,1fr) repeat(4,clamp(39px,3.8vw,60px));gap:1px;align-items:center;margin:0;width:100%;text-align:center;font:16px/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums;background:white;color:var(--inkblue);border:0;border-radius:0;border-bottom:1px solid var(--rule);padding:11px 0;white-space:normal}
+.v2 .country-stars .star-line:first-of-type{font:bold 12px Arial,sans-serif;color:#4d627c;padding:10px 0}
+.v2 .star-line>span:first-child{text-align:left;overflow-wrap:anywhere;padding-right:6px}
+.v2 .star-line>span:last-child{font-weight:bold}
+.v2 .star-name strong,.v2 .star-name small{display:block}
+.v2 .star-name strong{color:#004eaa}
+.v2 .star-name small{font-size:13px;color:#51667f;margin-top:3px}
+.v2 .country-stars button.star-line:hover{background:#f3f7fc}
+.v2 .star-head span:nth-child(2){border-top:3px solid #d5a333}
+.v2 .star-head span:nth-child(3){border-top:3px solid #a6b5c5}
+.v2 .star-head span:nth-child(4){border-top:3px solid #b67546}
+.v2 .star-head span{padding-top:7px;border-top:3px solid transparent}
+@media(max-width:900px){
+.v2 .country-content,.v2 .os-country-view .os-nation{grid-template-columns:minmax(0,1fr);gap:18px}
+.v2 .country-stars .star-line{grid-template-columns:minmax(0,1fr) repeat(4,clamp(38px,11vw,75px))}
+}
+@media(max-width:480px){
+.v2 .os-country-view .os-nation{padding:18px 13px 10px}
+.v2 .os-nation .os-links{column-gap:14px}
+.v2 .os-nation .os-links button{font-size:14px}
+.v2 .country-stars .star-line{font-size:14px}
+.v2 .country-stars .star-line:first-of-type{font-size:11px}
+.v2 .country-controls button{font-size:13px}
+}
+
+/* Statistics */
+.v2 #chartbox.stat-away,.v2 .stat-alt :is(.os-totals,.os-record),.v2 .stat-panel:empty,.v2 .os-compare-slot[hidden],.v2 #chartbox.stat-away~:is(#count,#more,#results),.v2 #summary:has(~.stat-alt){display:none}
+.v2 .stat-menu,.v2 .stat-choice,.v2 .stat-controls{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.v2 .stat-menu{border-bottom:1px solid #cdd8e4;margin:8px 0 20px;gap:clamp(10px,3vw,34px)}
+.v2 .stat-menu button,.v2 .stat-choice button,.v2 #charttools button{background:white;color:#425870;font:700 16px/1.3 Arial,sans-serif;padding:12px 0;border:0;border-bottom:3px solid transparent;border-radius:0;margin:0;min-height:44px}
+.v2 .stat-menu button[aria-pressed=true],.v2 .stat-choice button[aria-pressed=true],.v2 #charttools button[aria-pressed=true]{color:#004fae;border-color:currentColor}
+.v2 .stat-menu button:hover,.v2 .stat-choice button:hover{color:#004fae}
+.v2 .os-insights .os-totals{background:#081f3e;color:white;gap:clamp(8px,2vw,24px);padding:clamp(14px,2.4vw,27px);margin:0}
+.v2 .os-insights .os-totals div{padding:10px 0 0;border-top-width:3px}
+.v2 .os-insights .os-totals strong{margin-bottom:5px;font-size:clamp(26px,5vw,54px)}
+.v2 .os-insights .os-record{border:0;border-bottom:1px solid #d6e0ea;padding:14px 0;background:white;line-height:1.4}
+.v2 .os-insights .os-record strong{color:#004fae}
+.v2 #charttools{display:flex;gap:20px}
+.v2 .stat-panel{max-width:1000px;margin:0 auto 32px}
+.v2 .stat-panel h3{margin:0;font:700 clamp(25px,3vw,36px)/1.15 Arial,sans-serif;letter-spacing:-.04em}
+.v2 .stat-scope{margin:6px 0 18px;font:15px/1.4 Arial,sans-serif;color:#506178}
+.v2 .stat-controls{justify-content:space-between;gap:8px}
+.v2 .stat-choice{gap:16px}
+.v2 .stat-choice button{font-size:14px}
+.v2 .stat-board .note{font:14px/1.4 Arial,sans-serif;margin:12px 0}
+.v2 .stat-entry{box-sizing:border-box;display:grid;grid-template-columns:38px minmax(0,1fr) repeat(4,clamp(54px,9vw,100px));align-items:center;width:100%;margin:0;border:0;border-bottom:1px solid #dce4ed;border-radius:0;background:white;color:#0b223e;text-align:right;font:16px/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;padding:14px 6px;white-space:normal}
+.v2 .stat-entry>:nth-child(-n+2){text-align:left}
+.v2 .stat-head{font:bold 13px/1.3 Arial,sans-serif;border-top:2px solid #082343;color:#435874}
+.v2 .stat-key{color:#004fae;font-weight:bold}
+.v2 .stat-name{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 8px;overflow-wrap:anywhere}
+.v2 .stat-name>span{grid-row:1/span 2;display:flex;flex-wrap:wrap;max-width:38px}
+.v2 .stat-name .flag.large{width:32px;height:23px;margin:0}
+.v2 .stat-name .flag.large img{width:100%;height:100%;object-fit:contain}
+.v2 .stat-name small{grid-column:2;color:#506178;font-size:13px}
+.v2 button.stat-entry:hover{background:#f1f6fc}
+.v2 button.stat-entry:hover strong{text-decoration:underline}
+.v2 .stat-names{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;margin:22px 0 12px}
+.v2 .stat-names strong{display:flex;gap:9px;align-items:center;font-size:clamp(17px,2.3vw,26px);overflow-wrap:anywhere}
+.v2 .stat-names strong+strong{flex-direction:row-reverse;text-align:right}
+.v2 .stat-names .flag{flex:none;margin:0}
+.v2 .stat-bars{padding:14px 0;border-top:1px solid #d8e2ed;border-bottom:1px solid #d8e2ed;margin:14px 0}
+.v2 .stat-pair{display:grid;grid-template-columns:clamp(48px,7vw,80px) 1fr clamp(56px,8vw,95px) 1fr clamp(48px,7vw,80px);align-items:center;min-height:42px;font-variant-numeric:tabular-nums}
+.v2 .stat-pair span{text-align:center;font-size:14px;color:#425870}
+.v2 .stat-pair strong:last-child{text-align:right}
+.v2 .stat-pair:first-child strong{font:clamp(23px,3vw,36px)/1.2 OSDisplay,Arial,sans-serif}
+.v2 .stat-pair div{display:flex;background:#eef3f8;height:14px}
+.v2 .stat-pair:first-child div{height:23px}
+.v2 .stat-left{justify-content:flex-end}
+.v2 .stat-pair i{background:#0053b4}
+.v2 .stat-pair .stat-right i{background:#102944}
+.v2 .stat-diff{text-align:center;font-weight:bold}
+.v2 .os-picks select{min-width:0;background:#fff;color:#0b223e;border:1px solid #b9c9da;border-radius:5px;min-height:46px;font-size:16px}
+@media(max-width:600px){
+.v2 .stat-menu{justify-content:space-between;gap:4px}
+.v2 .stat-menu button{font-size:clamp(12px,3.55vw,15px)}
+.v2 .stat-entry{grid-template-columns:22px minmax(0,1fr) repeat(4,clamp(35px,10.5vw,55px));font-size:13px;padding:12px 0}
+.v2 .stat-head{font-size:11px}
+.v2 .stat-name{display:block}
+.v2 .stat-name .flag.large{width:24px;height:18px;margin:0 0 4px}
+.v2 .stat-name small{display:block;font-size:12px}
+.v2 .stat-names strong{display:block}
+.v2 .stat-names .flag{display:block;margin-bottom:8px}
+.v2 .stat-names strong+strong .flag{margin-left:auto}
+.v2 .stat-pair strong{font-size:13px}
+.v2 .stat-pair span{font-size:12px}
+.v2 .os-compare table{min-width:0;width:100%;table-layout:fixed;overflow-wrap:anywhere}
+}
+
+/* Athlete career */
+.v2 #details .os-athlete-intro .career-lead{font:clamp(16px,1.8vw,19px)/1.55 Arial,sans-serif;max-width:72ch;margin:19px clamp(14px,3vw,34px) 12px;color:#192f4b;text-wrap:pretty}
+.v2 #details .os-athlete-intro .bioDetails[open] .bioOpenText{display:none}
+.v2 #details .os-athlete-intro .bioDetails[open] .bioCloseText{display:inline}
+.v2 #details .os-athlete-intro .bioCreditDetails{overflow-wrap:anywhere}
+.v2 #details .os-athlete-intro .bioDetails{padding:0;margin-top:8px;border:0;border-bottom:1px solid #dce5ef;border-radius:0;background:white}
+.v2 #details .os-athlete-intro .bioDetails>summary{padding:10px 0;color:#004eaa}
+.v2 #details .os-athlete-intro .bioDetails [data-bio-body]{max-width:none;display:flex;flex-direction:column;gap:14px}
+.v2 #details .os-athlete-intro .bioArticle{order:-1;max-width:68ch}
+.v2 #details .os-athlete-intro .bioArticle p{line-height:1.55}
+.v2 #details .os-athlete-intro .os-bio-facts p{margin:0;padding:12px 6px 6px 0;background:none;border:0;border-top:1px solid #dce5ef;border-radius:0}
+.v2 #details .career-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 16px}
+.v2 #details .career-heading h3{margin:0;font:700 clamp(23px,3vw,32px)/1.15 Arial,sans-serif;letter-spacing:-.04em}
+.v2 #details .career-steps{display:flex;gap:6px}
+.v2 #details .career-steps button{float:none;margin:0;padding:0;width:44px;height:44px;color:#004eaa;background:white;border:1px solid #c4cfdf;border-radius:6px;font:24px/1 Arial,sans-serif}
+.v2 #details .career-steps button:disabled{opacity:.35}
+.v2 #details .career-milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:0 12px;margin:0 0 16px}
+.v2 #details .career-milestones:empty{display:none}
+.v2 #details .career-stop{float:none;margin:0;display:flex;flex-direction:column;align-items:start;gap:4px;padding:12px 4px 12px 0;border:0;border-radius:0;border-top:3px solid #ccdaeb;background:white;color:#081f3e;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.v2 #details .career-stop[aria-pressed=true],.v2 #details .career-stop:hover{border-color:#0052b5;color:#0052b5}
+.v2 #details .career-stop span{font:700 13px/1.35 Arial,sans-serif;color:#45617e}
+.v2 #details .career-stop strong{font:clamp(24px,3vw,32px)/1.1 OSDisplay,Arial,sans-serif;text-transform:uppercase}
+.v2 #details .career-stop small{font:14px/1.4 Arial,sans-serif;color:#445974}
+.v2 #details:has(.os-athlete-intro) .os-selection{background:white;border:0;border-bottom:1px solid #dbe4ed;margin:3px 0 8px;padding:10px 0;font:700 15px/1.45 Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition{border-radius:6px}
+.v2 #details .os-athlete-intro .athletePortrait:has(.os-profile-photo-note){border-radius:6px}
+@media(max-width:620px){
+.v2 #details .career-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.v2 #details .career-stop span{font-size:12px}
+.v2 #details .career-stop small{font-size:13px}
+}
+
+/* Archive results */
+.v2 :is(#results,#detailBody) .result-grid{width:100%;border:0;border-collapse:collapse;min-width:0;background:#fff;color:#0b223e;font:16px/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.v2 :is(#results,#detailBody) .result-grid :is(th,td){padding:11px 9px;border:0;border-bottom:1px solid #dfe6ee;vertical-align:middle;background:white}
+.v2 :is(#results,#detailBody) .result-grid th{font:700 14px/1.25 Arial,sans-serif;color:white;background:#0b2444;padding-block:4px;height:46px;white-space:normal}
+.v2 #results .result-grid :is(.sorthead,.drill,.result-country){border:0;border-radius:0;background:none;color:#004eaa;padding:0;margin:0;font:inherit;min-height:42px}
+.v2 #results .result-grid .sorthead{color:white;white-space:nowrap;min-width:32px}
+.v2 #results .result-grid th[aria-sort=ascending] .sorthead:after{content:" ↑"}
+.v2 #results .result-grid th[aria-sort=descending] .sorthead:after{content:" ↓"}
+.v2 #results .result-grid th:is([aria-sort=ascending],[aria-sort=descending]){background:#004eaa}
+.v2 #results .result-grid .result-country{display:flex;align-items:center;text-align:left;gap:8px;font-weight:bold;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.v2 #results .result-grid .flag{margin:0;flex-shrink:0}
+.v2 #results .result-grid .result-country:hover,.v2 #results .result-grid .drill:hover{text-decoration:underline}
+.v2 #results .result-grid tbody tr:is(:hover,:focus-within) td{background:#edf5ff}
+.v2 #results .result-grid .result-zero,.v2 #results .result-grid .rank{color:#617489}
+.v2 #results .result-grid td.rank{width:46px}
+.v2 #results .result-medals .medalnum,.v2 #results .result-people tr>:nth-last-child(-n+5){text-align:center;width:9%;white-space:nowrap}
+.v2 #results .result-grid .medalnum .drill{min-width:32px;font-weight:600}
+.v2 #results :is(.result-medals,.result-people) tbody td:last-child{font-weight:bold;background:#f1f6fc}
+.v2 #results .result-person{display:block;color:#004da8;overflow-wrap:anywhere;font-weight:700}
+.v2 #results .result-meta{display:block;color:#526579;font-size:13px;margin-top:5px;line-height:1.45;overflow-wrap:anywhere;white-space:normal}
+.v2 #results .result-meta .flag{margin-right:5px}
+.v2 #results .result-people tbody tr{cursor:pointer}
+.v2 #results .result-people td{white-space:normal;text-align:left}
+.v2 #results .rankingTable.result-grid tr>:first-child{width:44px;text-align:center}
+.v2 :is(#results,#detailBody) .result-metal:before{content:"";display:inline-block;width:10px;height:10px;vertical-align:middle;margin:0 6px 2px 0;border-radius:50%;background:#e8bc50}
+.v2 :is(#results,#detailBody) .metal-1:before{background:#bfccdb}
+.v2 :is(#results,#detailBody) .metal-2:before{background:#d6905b}
+.v2 #results .sportResult{padding:16px 0;border:0;border-top:2px solid #102944;border-radius:0;background:white;box-shadow:none}
+.v2 #results .sportMedalLine{grid-template-columns:68px minmax(0,1fr);padding:13px 0;gap:10px;align-items:start}
+.v2 #results .sportMedalLine>span:first-child{font:700 13px/1.7 Arial,sans-serif}
+.v2 :is(#results,#detailBody) .result-award{font:700 13px/1.5 Arial,sans-serif;color:#142d46;white-space:nowrap}
+.v2 #detailBody .award{padding:14px 0;border:0;border-bottom:1px solid #d9e3ed;border-radius:0;background:white}
+.v2 #detailBody .award h3{margin:0 0 7px;font:700 17px/1.35 Arial,sans-serif}
+.v2 #detailBody .award h3 .result-award{display:inline-block;min-width:70px}
+.v2 :is(#results,#detailBody) .fullResultScroll{overflow:auto}
+.v2 :is(#results,#detailBody) .fullResultTable.result-grid{min-width:540px;font-size:14px}
+.v2 :is(#results,#detailBody) .fullResultTable .fullResultPlace{position:sticky;left:0;background:white;text-align:center}
+.v2 #more{display:block;margin:20px auto;background:#fff;border:1px solid #aebfd1;color:#004da8;padding:12px 25px;font-weight:700}
+.v2 #more[hidden]{display:none}
+@media(max-width:760px){
+.v2 #results :is(.result-medals,.result-people){table-layout:fixed;font-size:14px}
+.v2 #results .result-grid :is(th,td){padding:8px 3px;font-size:13px;overflow-wrap:anywhere}
+.v2 #results .result-grid th{padding:1px 2px;font-size:12px}
+.v2 #results .result-grid .result-metal{font-size:0}
+.v2 #results .result-grid .result-metal:before{width:12px;height:12px;margin:0}
+.v2 #results .result-grid .result-metal:after{font-size:12px}
+.v2 #results .result-medals .medalnum,.v2 #results .result-people tr>:nth-last-child(-n+5){width:clamp(32px,9vw,54px);padding-inline:1px}
+.v2 #results :is(.result-people,.result-medals) tr>:last-child{width:clamp(47px,12vw,65px)}
+.v2 #results .result-grid .result-country{display:block;font-size:13px}
+.v2 #results .result-grid .result-country .flag{display:block;margin:0 0 4px}
+.v2 #results .rankingTable.result-grid tr>:first-child,.v2 #results .result-medals:has(.rank) tr>:first-child{width:29px}
+.v2 #results .result-grid .result-meta{font-size:12px}
+.v2 #results .result-grid .rankAthlete{display:block;white-space:normal}
+.v2 #results .result-grid .sorthead{min-width:0;width:100%;white-space:normal}
+.v2 #results .result-grid .medalnum .drill{min-width:0;width:100%}
+.v2 #results .result-games{font-size:13px}
+}

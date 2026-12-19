@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { chronologicalHosts, filterPlaces, timelineYears } from '../public/world-map.mjs';
+import { chronologicalHosts, filterPlaces, timelineYears, clusterPlaces } from '../public/world-map.mjs';
 
 const host = (id, year, season = 'Summer', city = id, secondary = false, status = 'held') =>
   ({ id, raw: { year: String(year), season }, city, secondary, status });
@@ -22,3 +22,7 @@ assert.deepEqual(timelineYears(hosts, { ...base, to: 2034 }), [1896, 1900, 1904,
 assert.deepEqual(at({ query: 'no matches' }), []);
 assert.equal(hosts[0].id, 'Stockholm 1912', 'Sorting leaves the source array intact');
 console.log('World map: verified host chronology, repeated hosts, same-year ties and filters');
+
+const nearby=[{coord:[59.33,18.07]},{coord:[59.91,10.75]}];
+assert.equal(clusterPlaces(nearby,1).length,1,'nearby places cluster on globe');
+assert.equal(clusterPlaces(nearby,5).length,2,'regional zoom separates hosts');
