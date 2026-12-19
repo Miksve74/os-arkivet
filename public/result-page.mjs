@@ -2,7 +2,7 @@ import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
 const raceReplays=new Map()
-const editionsWithReplay={1988:'Calgary 1988',1994:'Lillehammer 1994',1998:'Nagano 1998',2002:'Salt Lake City 2002',2006:'Turin 2006',2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
+const editionsWithReplay={1960:'Squaw Valley 1960',1988:'Calgary 1988',1994:'Lillehammer 1994',1998:'Nagano 1998',2002:'Salt Lake City 2002',2006:'Turin 2006',2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
 const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
 const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
  raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
@@ -73,6 +73,7 @@ historical(1988,"Men's 30 kilometres",'30-km-herrar','6oZCTYLK0xI','Herrarnas 30
 historical(1988,"Men's 15 kilometres",'15-km-herrar','6oZCTYLK0xI','Herrarnas 15 km i Calgary','Loppbilder ur den officiella OS-filmen','Olympic Games',510,575)
 historical(1988,"Men's 4 x 10 kilometres Relay",'stafett-herrar','6oZCTYLK0xI','Starten på herrarnas stafett','Starten och de tidiga sträckorna ur den officiella OS-filmen','Olympic Games',705,805)
 historical(1988,"Men's 50 kilometres",'50-km-herrar','6oZCTYLK0xI','Herrarnas femmil i Calgary','Loppbilder ur den officiella OS-filmen','Olympic Games',1370,1490)
+historical(1960,"Men's 50 kilometres",'50-km-herrar','E7LHqLowjIU','Herrarnas femmil i Squaw Valley','Loppbilder ur den officiella OS-filmen','History San José',86,236)
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
