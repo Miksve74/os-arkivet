@@ -93,9 +93,13 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
     need(str(alias.rawName)&&str(alias.evidence)&&str(alias.id),"incomplete reviewed alias "+label);
     need(!candidates.length,"unnecessary alias "+label);
     const rawNoc=alias.rawNoc??r.noc;
-    // The pinned athlete file labels some 2018 OAR athletes as ROC. Resolve only the
-    // explicitly reviewed raw row in this event, never rewrite the published delegation.
-    need(rawNoc===r.noc||(b.year==="2018"&&b.season==="Winter"&&r.noc==="OAR"&&rawNoc==="ROC"),"unsupported reviewed raw NOC "+label);
+    // Explicit, reviewed archive mismatches only. Keep the actual delegation in
+    // published results; never infer or rewrite an NOC from a name alone.
+    const olympicAthleteFromRussia=b.year==="2018"&&b.season==="Winter"&&r.noc==="OAR"&&rawNoc==="ROC";
+    const borghiSwiss1948=b.year==="1948"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"
+      &&e.event==="Cross Country Skiing Men's 50 kilometres"&&r.noc==="SUI"&&rawNoc==="ITA"
+      &&r.status==="DNF"&&r.rank===null&&!r.medal&&alias.id==="13478"&&norm(alias.rawName)==="victor borghi"&&norm(r.name)==="victor borghi";
+    need(rawNoc===r.noc||olympicAthleteFromRussia||borghiSwiss1948,"unsupported reviewed raw NOC "+label);
     candidates=(idx.get(JSON.stringify([e.event,rawNoc,norm(alias.rawName)]))||[]).filter(x=>x.id===alias.id);
     need(candidates.length>0,"reviewed alias does not identify a raw row "+label);
    }
