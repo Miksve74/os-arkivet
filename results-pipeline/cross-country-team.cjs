@@ -31,6 +31,8 @@ function validateTeam(scope,e){
 function validateHistoricalTeam(e,year){
  const formats=year==="2018"?{
   "Cross Country Skiing Relay (4 × 5 kilometres), Women":{size:4,teams:14,ok:14,lap:0},
+  "Cross Country Skiing Team Sprint (Freestyle), Women":{size:2,teams:21,ok:21,lap:0},
+  "Cross Country Skiing Team Sprint (Freestyle), Men":{size:2,teams:28,ok:25,lap:0,other:"DSQ",disqualified:["AUT","EST","KAZ"]},
   "Cross Country Skiing Relay (4 × 10 kilometres), Men":{size:4,teams:14,ok:11,lap:0,other:"DSQ",disqualified:["AUT","EST","KAZ"]}
  }:{
   "Cross Country Skiing Relay (4 × 5 kilometres), Women":{size:4,teams:18,ok:17,lap:0,other:"DSQ"},

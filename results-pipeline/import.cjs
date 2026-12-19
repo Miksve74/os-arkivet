@@ -31,6 +31,9 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  need(/^\.\/results\/[a-z0-9-]+\.json$/.test(path)&&!Object.entries(reg).some(([k,v])=>k!==scope&&v===path),"unsafe/colliding path");
  if(reg[scope])need(old&&[old.year,old.season,old.sport].join("|")===scope&&Array.isArray(old.events),"existing scope missing");
  const data=old?JSON.parse(JSON.stringify(old)):{schema:1,year:b.year,season:b.season,sport:b.sport,source:b.source+" ("+b.sourceUrl+")",note:b.note||"",events:[]};
+ if(b.year==="2018"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"&&b.events.some(e=>/^Cross Country Skiing Team Sprint /.test(e.event))){
+  raw=require("./pyeongchang-team-sprint-rosters.cjs").applyRosters(raw);
+ }
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();

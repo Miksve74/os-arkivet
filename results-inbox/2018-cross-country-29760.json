@@ -1,0 +1,588 @@
+{
+  "schema": 1,
+  "year": "2018",
+  "season": "Winter",
+  "sport": "Cross Country Skiing",
+  "source": "PyeongChang 2018 official Olympic competition results, hosted by FIS, race 29760",
+  "sourceUrl": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c22b8f92-64da-11f1-b635-1866da7ef77e.pdf",
+  "sourceVerified": true,
+  "rights": "Individual factual results and athlete identities from the official competition report. No report layout, imagery or proprietary feed is reproduced.",
+  "events": [
+    {
+      "event": "Cross Country Skiing Sprint (Classical), Women",
+      "title": "Sprint klassiskt, damer",
+      "date": "2018-02-13",
+      "sourcePage": "FIS 29760, official Olympic result report",
+      "complete": true,
+      "expectedRows": 68,
+      "resultType": "rank",
+      "rows": [
+        {
+          "name": "Stina Nilsson",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "id": "136580"
+        },
+        {
+          "name": "Maiken Caspersen Falla",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "id": "33918"
+        },
+        {
+          "name": "Yuliya Belorukova",
+          "noc": "OAR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "id": "136581",
+          "reviewedAlias": {
+            "rawName": "Yuliya Belorukova",
+            "rawNoc": "ROC",
+            "id": "136581",
+            "evidence": "Official PyeongChang 2018 competition report for FIS race 29760 identifies this athlete as OAR at these Games; pinned archive row uses ROC."
+          }
+        },
+        {
+          "name": "Nataliya Nepryayeva",
+          "noc": "OAR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "id": "136582",
+          "reviewedAlias": {
+            "rawName": "Nataliya Nepryayeva",
+            "rawNoc": "ROC",
+            "id": "136582",
+            "evidence": "Official PyeongChang 2018 competition report for FIS race 29760 identifies this athlete as OAR at these Games; pinned archive row uses ROC."
+          }
+        },
+        {
+          "name": "Hanna Falk",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "id": "136583"
+        },
+        {
+          "name": "Jessie Diggins",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "id": "136584"
+        },
+        {
+          "name": "Anamarija Lampič",
+          "noc": "SLO",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "id": "136585"
+        },
+        {
+          "name": "Sophie Caldwell-Hamilton",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "id": "136586"
+        },
+        {
+          "name": "Krista Pärmäkoski",
+          "noc": "FIN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "id": "136587"
+        },
+        {
+          "name": "Laurien van der Graaff",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "id": "124364"
+        },
+        {
+          "name": "Heidi Weng",
+          "noc": "NOR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "id": "129619"
+        },
+        {
+          "name": "Anna Dyvik",
+          "noc": "SWE",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "id": "136588"
+        },
+        {
+          "name": "Ida Ingemarsdotter",
+          "noc": "SWE",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "id": "136589"
+        },
+        {
+          "name": "Sadie Bjornsen",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "id": "11930"
+        },
+        {
+          "name": "Sandra Ringwald",
+          "noc": "GER",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "id": "136590"
+        },
+        {
+          "name": "Katja Višnar",
+          "noc": "SLO",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "id": "136591"
+        },
+        {
+          "name": "Ingvild Flugstad Østberg",
+          "noc": "NOR",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "id": "136592"
+        },
+        {
+          "name": "Kathrine Harsem",
+          "noc": "NOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "id": "136593"
+        },
+        {
+          "name": "Johanna Matintalo",
+          "noc": "FIN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "id": "136594"
+        },
+        {
+          "name": "Nadine Fähndrich",
+          "noc": "SUI",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "id": "136595"
+        },
+        {
+          "name": "Gaia Vuerich",
+          "noc": "ITA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "id": "127674"
+        },
+        {
+          "name": "Justyna Kowalczyk",
+          "noc": "POL",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "id": "63507"
+        },
+        {
+          "name": "Kerttu Niskanen",
+          "noc": "FIN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "id": "136596"
+        },
+        {
+          "name": "Lucia Scardoni",
+          "noc": "ITA",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "id": "136597"
+        },
+        {
+          "name": "Aino-Kaisa Saarinen",
+          "noc": "FIN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "id": "103975"
+        },
+        {
+          "name": "Kateřina Beroušková",
+          "noc": "CZE",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "id": "136598"
+        },
+        {
+          "name": "Katharina Hennig",
+          "noc": "GER",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "id": "136599"
+        },
+        {
+          "name": "Elisabeth Schicho",
+          "noc": "GER",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "id": "136600"
+        },
+        {
+          "name": "Anna Shevchenko",
+          "noc": "KAZ",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "id": "136601"
+        },
+        {
+          "name": "Alenka Čebašek",
+          "noc": "SLO",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "id": "136602"
+        },
+        {
+          "name": "Alena Procházková",
+          "noc": "SVK",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "id": "136603"
+        },
+        {
+          "name": "Greta Laurent",
+          "noc": "ITA",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "id": "67124"
+        },
+        {
+          "name": "Ida Sargent",
+          "noc": "USA",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "id": "105774"
+        },
+        {
+          "name": "Emily Nishikawa",
+          "noc": "CAN",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "id": "86502"
+        },
+        {
+          "name": "Yuliya Tsikhanava",
+          "noc": "BLR",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "id": "136604"
+        },
+        {
+          "name": "Hanna Kolb",
+          "noc": "GER",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "id": "62136"
+        },
+        {
+          "name": "Sylwia Jaśkowiec",
+          "noc": "POL",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "id": "136605"
+        },
+        {
+          "name": "Ewelina Marcisz",
+          "noc": "POL",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "id": "136606"
+        },
+        {
+          "name": "Tatjana Mannima",
+          "noc": "EST",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "id": "74508"
+        },
+        {
+          "name": "Anastasiya Kirylava",
+          "noc": "BLR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "id": "136607"
+        },
+        {
+          "name": "Palina Seranosava",
+          "noc": "BLR",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "id": "136608"
+        },
+        {
+          "name": "Dahria Beatty",
+          "noc": "CAN",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "id": "136609"
+        },
+        {
+          "name": "Karolína Grohová",
+          "noc": "CZE",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "id": "136610"
+        },
+        {
+          "name": "Alisa Zhambalova",
+          "noc": "OAR",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "id": "136611",
+          "reviewedAlias": {
+            "rawName": "Alisa Zhambalova",
+            "rawNoc": "ROC",
+            "id": "136611",
+            "evidence": "Official PyeongChang 2018 competition report for FIS race 29760 identifies this athlete as OAR at these Games; pinned archive row uses ROC."
+          }
+        },
+        {
+          "name": "Petra Hynčicová",
+          "noc": "CZE",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "id": "136612"
+        },
+        {
+          "name": "Aurore Jean",
+          "noc": "FRA",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "id": "136613"
+        },
+        {
+          "name": "Valiantsina Kaminskaya",
+          "noc": "BLR",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "id": "136614"
+        },
+        {
+          "name": "Jessica Yeaton",
+          "noc": "AUS",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "id": "136615"
+        },
+        {
+          "name": "Li Xin",
+          "noc": "CHN",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "id": "69533"
+        },
+        {
+          "name": "Lisa Unterweger",
+          "noc": "AUT",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "id": "136616"
+        },
+        {
+          "name": "Cendrine Browne",
+          "noc": "CAN",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "id": "136617"
+        },
+        {
+          "name": "Nika Razinger",
+          "noc": "SLO",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "id": "99314"
+        },
+        {
+          "name": "Barbora Klementová",
+          "noc": "SVK",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "id": "136618"
+        },
+        {
+          "name": "Tetyana Antypenko",
+          "noc": "UKR",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "id": "136619"
+        },
+        {
+          "name": "Yelena Kolomina",
+          "noc": "KAZ",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "id": "136620"
+        },
+        {
+          "name": "Maryna Antsybor",
+          "noc": "UKR",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "id": "136621"
+        },
+        {
+          "name": "Chi Chunxue",
+          "noc": "CHN",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "id": "136622"
+        },
+        {
+          "name": "Aimee Watson",
+          "noc": "AUS",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "id": "128947"
+        },
+        {
+          "name": "Mathilde Amivi Petitjean",
+          "noc": "TOG",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "id": "3464"
+        },
+        {
+          "name": "Valeriya Tyuleneva",
+          "noc": "KAZ",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "id": "136623"
+        },
+        {
+          "name": "Timea Lorincz",
+          "noc": "ROU",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "id": "136624"
+        },
+        {
+          "name": "Patrīcija Eiduka",
+          "noc": "LAT",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "id": "136625"
+        },
+        {
+          "name": "Casey Wright",
+          "noc": "AUS",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "id": "136626"
+        },
+        {
+          "name": "Vedrana Malec",
+          "noc": "CRO",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "id": "74007"
+        },
+        {
+          "name": "Gabrijela Skender",
+          "noc": "CRO",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "id": "136627"
+        },
+        {
+          "name": "Antoniya Grigorova",
+          "noc": "BUL",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "id": "136628"
+        },
+        {
+          "name": "Ju Hye-Ri",
+          "noc": "KOR",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "id": "136629"
+        },
+        {
+          "name": "Samaneh Beyrami Baher",
+          "noc": "IRI",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "id": "136630"
+        }
+      ],
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutställning. Tider från kval och utslagsheat är inte jämförbara och visas inte i denna lista."
+    }
+  ]
+}
