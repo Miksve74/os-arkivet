@@ -4,7 +4,7 @@ const time=v=>typeof v==="string"&&/^\d+(?::[0-5]\d){1,2}\.\d{1,2}$/.test(v);
 function validateTeam(scope,e){
  if(e.resultProfile!=="cross-country-team"){assert(!e.rows.some(r=>r.teamOrder!=null||r.teamSize!=null||r.teamQualification!=null||r.teamStage!=null),"team metadata outside team profile");return;}
  assert(scope.season==="Winter"&&scope.sport==="Cross Country Skiing"&&e.resultType==="time"&&!e.phaseFormat&&!e.detailLevel,"unsupported team scope");
- if(String(scope.year)==="2022"){validateBeijingTeam(e);return;}
+ if(["2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
  const sprint=/^Cross Country Skiing Team Sprint \(Freestyle\), (Men|Women)$/.test(e.event);
  assert(sprint||/^Cross Country Skiing Relay \(4 × 7\.5 kilometres\), (Men|Women)$/.test(e.event),"unsupported team event");
  const size=sprint?2:4,groups=new Map(),names=new Set();
@@ -27,42 +27,46 @@ function validateTeam(scope,e){
   }else{assert(r.teamStage==="final"&&r.teamQualification==null,"invalid relay phase");if(r.status==="LAP"){lapped=true;assert(rank>3&&r.time==null,"invalid lapped team");}else assert(!lapped&&r.status==="OK"&&time(r.time),"invalid relay finish");}
  }
 }
-// Beijing used two semifinals and ten final teams; the 2026 format is unchanged.
-function validateBeijingTeam(e){
- const formats={
+// historical relay or sprint used two semifinals and ten final teams; the 2026 format is unchanged.
+function validateHistoricalTeam(e,year){
+ const formats=year==="2018"?{
+  "Cross Country Skiing Relay (4 × 5 kilometres), Women":{size:4,teams:14,ok:14,lap:0},
+  "Cross Country Skiing Relay (4 × 10 kilometres), Men":{size:4,teams:14,ok:11,lap:0,other:"DSQ",disqualified:["AUT","EST","KAZ"]}
+ }:{
   "Cross Country Skiing Relay (4 × 5 kilometres), Women":{size:4,teams:18,ok:17,lap:0,other:"DSQ"},
   "Cross Country Skiing Relay (4 × 10 kilometres), Men":{size:4,teams:15,ok:12,lap:3},
   "Cross Country Skiing Team Sprint (Classical), Women":{size:2,teams:27,ok:22,lap:4,other:"DNS",tie:true},
   "Cross Country Skiing Team Sprint (Classical), Men":{size:2,teams:25,ok:25,lap:0}
  };
- const f=formats[e.event];assert(f,"unsupported Beijing team event");
+ const f=formats[e.event];assert(f,"unsupported historical relay or sprint team event");
  const groups=new Map(),names=new Set();
  for(const r of e.rows){
-  assert(/^[A-Z]{3}$/.test(r.noc)&&typeof r.name==="string"&&r.name.trim()&&r.teamSize===f.size&&Number.isInteger(r.teamOrder)&&r.teamOrder>=1&&r.teamOrder<=f.size,"invalid Beijing member");
-  const key=r.noc+"|"+r.name;assert(!names.has(key),"duplicate Beijing member");names.add(key);
+  assert(/^[A-Z]{3}$/.test(r.noc)&&typeof r.name==="string"&&r.name.trim()&&r.teamSize===f.size&&Number.isInteger(r.teamOrder)&&r.teamOrder>=1&&r.teamOrder<=f.size,"invalid historical relay or sprint member");
+  const key=r.noc+"|"+r.name;assert(!names.has(key),"duplicate historical relay or sprint member");names.add(key);
   if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r);
  }
- assert.equal(groups.size,f.teams,"Beijing team count");
+ assert.equal(groups.size,f.teams,"historical relay or sprint team count");
  const teams=[...groups.values()];
  for(const g of teams){
-  const r=g[0];assert(g.length===f.size&&new Set(g.map(x=>x.teamOrder)).size===f.size,"incomplete Beijing team");
-  for(const x of g)for(const k of ["rank","status","medal","time","teamStage","teamQualification"])assert.deepEqual(x[k],r[k],"inconsistent Beijing "+k);
-  assert(r.teamQualification==null,"Beijing semifinal format differs from 2026");
-  assert.equal(r.medal,({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]||"","Beijing medal");
+  const r=g[0];assert(g.length===f.size&&new Set(g.map(x=>x.teamOrder)).size===f.size,"incomplete historical relay or sprint team");
+  for(const x of g)for(const k of ["rank","status","medal","time","teamStage","teamQualification"])assert.deepEqual(x[k],r[k],"inconsistent historical relay or sprint "+k);
+  assert(r.teamQualification==null,"historical relay or sprint semifinal format differs from 2026");
+  assert.equal(r.medal,({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]||"","historical relay or sprint medal");
   const final=f.size===4||(r.status==="OK"&&r.rank<=10);
-  assert.equal(r.teamStage,final?"final":"qualification","Beijing stage");
-  if(r.status==="OK")assert(final?time(r.time):r.time==null,"Beijing finish time");
-  else assert(r.time==null&&!r.medal,"Beijing non-finisher time");
+  assert.equal(r.teamStage,final?"final":"qualification","historical relay or sprint stage");
+  if(r.status==="OK")assert(final?time(r.time):r.time==null,"historical relay or sprint finish time");
+  else assert(r.time==null&&!r.medal,"historical relay or sprint non-finisher time");
  }
  const top=teams.map(g=>g[0]).filter(r=>r.status==="OK").sort((a,b)=>a.rank-b.rank);
- assert.equal(top.length,f.ok,"Beijing classified teams");
- top.forEach((r,i)=>assert.equal(r.rank,i+1,"Beijing classification rank"));
+ assert.equal(top.length,f.ok,"historical relay or sprint classified teams");
+ top.forEach((r,i)=>assert.equal(r.rank,i+1,"historical relay or sprint classification rank"));
  const lapped=teams.map(g=>g[0]).filter(r=>r.status==="LAP").sort((a,b)=>a.rank-b.rank);
- assert.equal(lapped.length,f.lap,"Beijing lapped count");
- lapped.forEach((r,i)=>assert.equal(r.rank,f.ok+1+(f.tie?0:i),"Beijing lapped rank"));
+ assert.equal(lapped.length,f.lap,"historical relay or sprint lapped count");
+ lapped.forEach((r,i)=>assert.equal(r.rank,f.ok+1+(f.tie?0:i),"historical relay or sprint lapped rank"));
  const other=teams.map(g=>g[0]).filter(r=>!["OK","LAP"].includes(r.status));
- assert.equal(other.length,f.other?1:0,"Beijing unclassified count");
- for(const r of other)assert(r.status===f.other&&r.rank===null,"Beijing unclassified team");
+ if(f.disqualified)assert.deepEqual(other.map(r=>r.noc).sort(),f.disqualified,"incorrect 2018 disqualifications");
+ assert.equal(other.length,f.disqualified?.length??(f.other?1:0),"historical relay or sprint unclassified count");
+ for(const r of other)assert(r.status===f.other&&r.rank===null,"historical relay or sprint unclassified team");
 }
 function selftest(){
  const scope={season:"Winter",sport:"Cross Country Skiing"};

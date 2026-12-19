@@ -39,6 +39,13 @@ with sync_playwright() as pw:
         for(const e of data.events){
           const id=coverageKey(year,season,sport,e.event)
           if(!e.rows.length||loaded.has(id)||counts.get(id)!==e.rows.length)failures.push(key+' '+e.event)
+          if(year==='2018'&&sport==='Cross Country Skiing'&&e.event.includes('Relay')){
+            if(e.rows.length!==56||teamResultsHTML(e).indexOf('🥇')<0)failures.push(e.event)
+            if(e.rows.some(r=>r.status==='DSQ')&&teamResultsHTML(e).indexOf('Diskvalificerad')<teamResultsHTML(e).indexOf('🥇'))failures.push('DSQ order')
+            for(const r of e.rows){
+              if(!personList.some(p=>p.records.some(x=>x.year===year&&x.event===e.event&&x.id===r.id)))failures.push(r.name)
+            }
+          }
           loaded.set(id,e.rows.length)
         }
       }
