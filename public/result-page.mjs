@@ -82,12 +82,11 @@ h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.045em;margin:0}
 .replay-kicker,.replay-caption{display:block;color:#4b617a;font-size:12px;font-weight:600;line-height:1.35}
 .replay-kicker{color:#004ead;text-transform:uppercase;letter-spacing:.08em}
 .replay-copy strong{display:block;margin:2px 0;color:#091c33;font-size:16px;line-height:1.25}
-.replay-more{flex:none;color:#004ead;white-space:nowrap;font-size:14px}
 .replay-body{padding:0 12px 11px}
 .replay-body iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:7px;background:#071d38}
 .replay-status{margin:0;padding:12px;color:#4b617a;font-size:14px}
 .replay-credit{display:block;margin:6px 1px 0;color:#4b617a;font-size:12px}
-@media(max-width:420px){.panel .replay-toggle{gap:9px;padding:11px 9px}.replay-icon{flex-basis:32px;height:32px}.replay-copy strong{font-size:14px}.replay-body{padding:0 7px 8px}.replay-more{font-size:12px}}
+@media(max-width:420px){.panel .replay-toggle{gap:9px;padding:11px 9px}.replay-icon{flex-basis:32px;height:32px}.replay-copy strong{font-size:14px}.replay-body{padding:0 7px 8px}}
 
 .note{margin:5px 0 12px}
 .fullResultScroll{max-height:62vh;overflow:auto;overscroll-behavior:contain}
@@ -161,17 +160,19 @@ export function mountResults(host,home){
  new MutationObserver(()=>{if(host.hidden)stopVideo?.()}).observe(host,{attributes:true,attributeFilter:['hidden']})
  function replayCard(panel){
    const el=text('section','replay',''),toggle=text('button','replay-toggle',''),body=text('div','replay-body','')
-   const glyph=text('span','replay-icon',''),copy=text('span','replay-copy',''),control=text('span','replay-more','Spela klipp')
+   const glyph=text('span','replay-icon',''),copy=text('span','replay-copy','')
    glyph.setAttribute('aria-hidden','true')
    copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',sprintReplay.title),text('span','replay-caption',sprintReplay.description))
    toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
    toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
-   toggle.append(glyph,copy,control);el.append(toggle,body)
+   const playLabel='Spela OS-klipp: '+sprintReplay.title
+   toggle.setAttribute('aria-label',playLabel)
+   toggle.append(glyph,copy);el.append(toggle,body)
    let player=null,generation=0
    function stop(){
      generation++;player?.destroy();player=null
      body.hidden=true;body.replaceChildren()
-     toggle.setAttribute('aria-expanded','false');control.textContent='Spela klipp'
+     toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label',playLabel)
      if(stopVideo===stop)stopVideo=null
    }
    toggle.onclick=async()=>{
@@ -180,7 +181,7 @@ export function mountResults(host,home){
      const ticket=++generation
      const status=text('p','replay-status','Laddar OS-klippet…')
      status.setAttribute('role','status')
-     body.replaceChildren(status);body.hidden=false;toggle.setAttribute('aria-expanded','true');control.textContent='Stäng'
+     body.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','Stäng OS-klippet')
      function unavailable(){
        if(ticket!==generation)return
        generation++;player?.destroy();player=null
@@ -188,8 +189,6 @@ export function mountResults(host,home){
        body.replaceChildren(status)
      }
      try{
-       const yt=await loadPlayerAPI()
-       if(ticket!==generation)return
        const frame=document.createElement('iframe')
        frame.title=sprintReplay.title+' – officiellt OS-klipp'
        frame.referrerPolicy='strict-origin-when-cross-origin'
@@ -198,7 +197,18 @@ export function mountResults(host,home){
        const origin=encodeURIComponent(location.origin)
        frame.src='https://www.youtube-nocookie.com/embed/'+sprintReplay.id+'?playsinline=1&autoplay=1&rel=0&enablejsapi=1&origin='+origin
        body.replaceChildren(frame,text('small','replay-credit','Olympic Games · YouTube'))
-       player=new yt.Player(frame,{events:{onError:unavailable}})
+       // Insert the inline player on the tap itself; only then load its controller.
+       const yt=await loadPlayerAPI()
+       if(ticket!==generation)return
+       let retriedMuted=false
+       player=new yt.Player(frame,{events:{
+         onReady:({target})=>{if(ticket===generation)target.playVideo()},
+         onAutoplayBlocked:({target})=>{
+           if(ticket!==generation||retriedMuted)return
+           retriedMuted=true;target.mute();target.playVideo()
+         },
+         onError:unavailable
+       }})
      }catch{unavailable()}
    }
    panel.addEventListener('os-close-replay',stop)
