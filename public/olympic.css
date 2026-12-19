@@ -733,3 +733,33 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .stat-pair span{font-size:12px}
 .v2 .os-compare table{min-width:0;width:100%;table-layout:fixed;overflow-wrap:anywhere}
 }
+
+/* Athlete career */
+.v2 #details .os-athlete-intro .career-lead{font:clamp(16px,1.8vw,19px)/1.55 Arial,sans-serif;max-width:72ch;margin:19px clamp(14px,3vw,34px) 12px;color:#192f4b;text-wrap:pretty}
+.v2 #details .os-athlete-intro:has([data-bio-details][open]) .curated-lead{display:none}
+.v2 #details .os-athlete-intro .bioDetails{padding:0;margin-top:8px;border:0;border-bottom:1px solid #dce5ef;border-radius:0;background:white}
+.v2 #details .os-athlete-intro .bioDetails>summary{padding:10px 0;color:#004eaa}
+.v2 #details .os-athlete-intro .bioDetails [data-bio-body]{max-width:none;display:flex;flex-direction:column;gap:14px}
+.v2 #details .os-athlete-intro .bioArticle{order:-1;max-width:68ch}
+.v2 #details .os-athlete-intro .bioArticle p{line-height:1.55}
+.v2 #details .os-athlete-intro .os-bio-facts p{margin:0;padding:12px 6px 6px 0;background:none;border:0;border-top:1px solid #dce5ef;border-radius:0}
+.v2 #details .career-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 16px}
+.v2 #details .career-heading h3{margin:0;font:700 clamp(23px,3vw,32px)/1.15 Arial,sans-serif;letter-spacing:-.04em}
+.v2 #details .career-steps{display:flex;gap:6px}
+.v2 #details .career-steps button{float:none;margin:0;padding:0;width:44px;height:44px;color:#004eaa;background:white;border:1px solid #c4cfdf;border-radius:6px;font:24px/1 Arial,sans-serif}
+.v2 #details .career-steps button:disabled{opacity:.35}
+.v2 #details .career-milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:0 12px;margin:0 0 16px}
+.v2 #details .career-milestones:empty{display:none}
+.v2 #details .career-stop{float:none;margin:0;display:flex;flex-direction:column;align-items:start;gap:4px;padding:12px 4px 12px 0;border:0;border-radius:0;border-top:3px solid #ccdaeb;background:white;color:#081f3e;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.v2 #details .career-stop[aria-pressed=true],.v2 #details .career-stop:hover{border-color:#0052b5;color:#0052b5}
+.v2 #details .career-stop span{font:700 13px/1.35 Arial,sans-serif;color:#45617e}
+.v2 #details .career-stop strong{font:clamp(24px,3vw,32px)/1.1 OSDisplay,Arial,sans-serif;text-transform:uppercase}
+.v2 #details .career-stop small{font:14px/1.4 Arial,sans-serif;color:#445974}
+.v2 #details:has(.os-athlete-intro) .os-selection{background:white;border:0;border-bottom:1px solid #dbe4ed;margin:3px 0 8px;padding:10px 0;font:700 15px/1.45 Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition{border-radius:6px}
+.v2 #details .os-athlete-intro .athletePortrait:has(.os-profile-photo-note){border-radius:6px}
+@media(max-width:620px){
+.v2 #details .career-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.v2 #details .career-stop span{font-size:12px}
+.v2 #details .career-stop small{font-size:13px}
+}

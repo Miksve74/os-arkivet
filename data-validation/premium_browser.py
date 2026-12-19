@@ -61,6 +61,14 @@ with sync_playwright() as pw:
       return results.filter(Boolean)
     }""")
     assert missing == [], missing
+    assert page.evaluate("""async()=>{
+      const {topProfiles}=await import('./top-profiles.mjs')
+      return (await Promise.all(Object.values(topProfiles).map(async p=>{
+        if(!p.curated?.text||!p.photo?.source||!p.photo.short||!p.photo.src.startsWith('./athlete-portraits/'))return false
+        const img=new Image();img.src=p.photo.src;await img.decode()
+        return img.naturalWidth>0&&(!p.photo.illustration||!!p.photo.caption)
+      }))).every(Boolean)
+    }""")
     page.set_viewport_size(dict(width=390,height=844))
     button('Nästa profiler').click()
     page.wait_for_function("document.body.firstElementChild.shadowRoot.querySelector('#top-profiles').scrollLeft>20")
@@ -72,6 +80,17 @@ with sync_playwright() as pw:
     first.click()
     expect(page.locator('#athleteEnrichment h2')).to_have_text(name)
     expect(page.locator('#athleteEnrichment .profileMetrics')).to_be_visible()
+    expect(page.locator('.career-lead')).to_contain_text('Baltimore')
+    page.locator('.career-stop').filter(has_text='Flest medaljer').click()
+    expect(page.locator('.os-selection')).to_contain_text('2008')
+    page.locator('.career-steps button').last.click()
+    expect(page.locator('.os-selection')).to_contain_text('2012')
+    page.locator('.career-steps button').first.click()
+    expect(page.locator('.os-selection')).to_contain_text('2008')
+    page.locator('.os-edition-all').click()
+    for width in [820,1440,390]:
+        page.set_viewport_size(dict(width=width,height=844))
+        assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
     expect(page.locator('#athleteEnrichment [data-bio-image]')).to_be_visible()
     page.locator('#athleteEnrichment [data-bio-details] summary').click()
     expect(page.locator('#athleteEnrichment .bioArticle')).to_contain_text('Baltimore')

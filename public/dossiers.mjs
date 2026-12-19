@@ -1,3 +1,4 @@
+import {verifiedTopProfile} from './top-profiles.mjs'
 import {heroGames} from './hero-games.mjs'
 export function editionsFor(records, games){
   const groups=new Map()
@@ -127,6 +128,9 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
     button.onclick=()=>{
       cards.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
       selected=group||null
+      prev.disabled=!selected
+      next.disabled=selected===last||!groups.length
+      for(const m of milestones.children)m.setAttribute('aria-pressed',String(m.dataset.index===String(groups.indexOf(selected))))
       info.textContent=label+' · '+result.g+' guld · '+result.s+' silver · '+result.b+' brons'
       updateResults()
     }
@@ -138,7 +142,54 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
     const host=heroGames.find(x=>x.id===g.year+'-'+g.season)?.city||g.game&&city(g.game)
     add((host||seasonName(g.season)+'-OS')+' '+g.year,g)
   }
-  timeline.append(title,rail,info)
+  const local=verifiedTopProfile(records)
+  const first=groups[0],last=groups.at(-1),medal=groups.find(g=>g.result.total)
+  const peak=groups.filter(g=>g.result.total).sort((a,b)=>b.result.total-a.result.total||b.result.g-a.result.g||b.result.s-a.result.s)[0]
+  const lead=element('p','career-lead')
+  if(local?.curated?.text){
+    lead.textContent=local.curated.text
+    lead.classList.add('curated-lead')
+  }else if(first){
+    const period=groups.length===1?'Ett OS i arkivet, '+first.label:groups.length+' OS från '+first.label+' till '+last.label
+    lead.textContent=period+'. '+(peak?'Flest medaljer i '+peak.label+', '+peak.result.total+' varav '+peak.result.g+' guld.':'Inga registrerade OS-medaljer.')
+  }
+  bio.before(lead)
+  const milestones=element('div','career-milestones')
+  const steps=element('div','career-steps')
+  const prev=element('button','','‹'),next=element('button','','›')
+  prev.type=next.type='button'
+  prev.setAttribute('aria-label','Föregående OS i karriären')
+  next.setAttribute('aria-label','Nästa OS i karriären')
+  steps.append(prev,next)
+  const heading=element('div','career-heading')
+  heading.append(title,steps)
+  function navigate(i){
+    const button=cards[i]
+    if(!button)return
+    button.click()
+    const box=button.getBoundingClientRect(),frame=rail.getBoundingClientRect()
+    rail.scrollLeft+=box.left-frame.left-(frame.width-box.width)/2
+  }
+  prev.onclick=()=>navigate(groups.indexOf(selected))
+  next.onclick=()=>navigate(groups.indexOf(selected)+2)
+  if(groups.length>1){
+    const items=new Map()
+    for(const [text,g] of [['OS-debut',first],['Första medalj',medal],['Flest medaljer',peak],['Senaste OS',last]]){
+      if(!g)continue
+      if(!items.has(g))items.set(g,[])
+      items.get(g).push(text)
+    }
+    for(const g of groups){
+      if(!items.has(g))continue
+      const btn=element('button','career-stop')
+      btn.type='button';btn.dataset.index=String(groups.indexOf(g))
+      btn.append(element('span','',items.get(g).join(' · ')),element('strong','',g.label),
+        element('small','',g.result.total+' '+(g.result.total===1?'medalj':'medaljer')+(g.result.g?' · '+g.result.g+' guld':'')))
+      btn.onclick=()=>navigate(groups.indexOf(g)+1)
+      milestones.append(btn)
+    }
+  }
+  timeline.append(heading,milestones,rail,info)
   // The graph and game selector replace the duplicate default table; accessible
   // exact figures are still available in the expandable medal table.
   const historyDetails=element('details','os-medal-history')
@@ -156,7 +207,7 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
   }
   jump('OS-karriär',timeline)
   jump('Resultat',eventsTitle)
-  jump('Biografi',bio,true)
+  jump(local?.curated?'Biografi':'Fakta',bio,true)
 }
 function edition(body,{game,city,coordinates}){
   const heading=body.querySelector(':scope > h2')
