@@ -1,5 +1,33 @@
 {
   "cases": {
+    "ANG:76452": {
+      "candidates": [
+        {
+          "birthYear": 1989,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "76452",
+          "medalist": false,
+          "name": "André Matias",
+          "noc": "ANG",
+          "olympediaId": "132320",
+          "original": "Andr Matias",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q20047920",
+          "sport": "Rowing",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-19T00:29:59.908135+00:00",
+      "id": "76452",
+      "last_seen": "2026-12-19T00:29:59.908135+00:00",
+      "noc": "ANG",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "AUT:123366": {
       "candidates": [
         {
@@ -11891,5 +11919,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-18T21:08:29.658049+00:00"
+  "updated": "2026-12-19T00:29:59.908135+00:00"
 }
