@@ -37,11 +37,17 @@ const official=JSON.parse(fs.readFileSync('data-validation/official_relay_2026.j
 const beforeMissing=data.length;
 const missingAudit=missingAPI.applyVerifiedMissingAthletes(data);
 assert.deepEqual(missingAudit.unresolved,[]);
-const lakePlacid=missingAPI.verifiedMissingAthletes.some(x=>x.id==='local-olympedia-99332');
-assert.equal(missingAudit.added,lakePlacid?17:15);
-assert.equal(data.length,beforeMissing+(lakePlacid?17:15));
-if(lakePlacid){
- const norway1980=data.filter(r=>r.id==='local-olympedia-99332');
+const aaland=missingAPI.verifiedMissingAthletes.find(x=>x.id==='local-olympedia-99332');
+const restoredAaland=aaland?.editions.reduce((n,e)=>n+(e.events??aaland.events).length,0)??0;
+assert.equal(missingAudit.added,15+restoredAaland);
+assert.equal(data.length,beforeMissing+15+restoredAaland);
+const innsbruck=aaland?.editions.some(e=>e.year==='1976');
+if(innsbruck){
+ const starts=data.filter(r=>r.id===aaland.id&&r.year==='1976');
+ assert.deepEqual(starts.map(r=>[r.event,r.noc,r.rank,r.medal]),[["Cross Country Skiing Men's 50 kilometres",'NOR',6,'']]);
+}
+if(aaland){
+ const norway1980=data.filter(r=>r.id===aaland.id&&r.year==='1980');
  assert.deepEqual(norway1980.map(r=>[r.year,r.noc,r.rank,r.medal]),[['1980','NOR',16,''],['1980','NOR',2,'Silver']]);
  assert.equal(data.filter(r=>r.year==='1980'&&r.noc==='NOR'&&r.event==="Cross Country Skiing Men's 4 x 10 kilometres Relay"&&r.medal==='Silver').length,4);
 }

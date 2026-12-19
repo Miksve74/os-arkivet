@@ -4,7 +4,7 @@ const time=v=>typeof v==="string"&&/^\d+(?::[0-5]\d){1,2}\.\d{1,2}$/.test(v);
 function validateTeam(scope,e){
  if(e.resultProfile!=="cross-country-team"){assert(!e.rows.some(r=>r.teamOrder!=null||r.teamSize!=null||r.teamQualification!=null||r.teamStage!=null),"team metadata outside team profile");return;}
  assert(scope.season==="Winter"&&scope.sport==="Cross Country Skiing"&&e.resultType==="time"&&!e.phaseFormat&&!e.detailLevel,"unsupported team scope");
- if(["1980","1984","1988","1992","1994","1998","2002","2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
+ if(["1976","1980","1984","1988","1992","1994","1998","2002","2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
  const sprint=/^Cross Country Skiing Team Sprint \(Freestyle\), (Men|Women)$/.test(e.event);
  assert(sprint||/^Cross Country Skiing Relay \(4 × 7\.5 kilometres\), (Men|Women)$/.test(e.event),"unsupported team event");
  const size=sprint?2:4,groups=new Map(),names=new Set();
@@ -29,7 +29,10 @@ function validateTeam(scope,e){
 }
 // historical relay or sprint used two semifinals and ten final teams; the 2026 format is unchanged.
 function validateHistoricalTeam(e,year){
- const formats=year==="1980"?{
+ const formats=year==="1976"?{
+  "Cross Country Skiing Women's 4 x 5 kilometres Relay":{size:4,teams:9,ok:9,lap:0},
+  "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:16,ok:14,lap:0,special:{GDR:["DNF","final"],TUR:["DNF","final"]}}
+ }:year==="1980"?{
   "Cross Country Skiing Women's 4 x 5 kilometres Relay":{size:4,teams:8,ok:8,lap:0},
   "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:10,ok:10,lap:0}
  }:year==="1984"?{
@@ -104,8 +107,8 @@ function validateHistoricalTeam(e,year){
  const other=teams.map(g=>g[0]).filter(r=>!["OK","LAP"].includes(r.status));
  if(f.disqualified)assert.deepEqual(other.map(r=>r.noc).sort(),f.disqualified,"incorrect 2018 disqualifications");
  if(f.special){
-  assert.deepEqual(other.map(r=>r.noc).sort(),Object.keys(f.special).sort(),"incorrect special sprint classifications");
-  for(const r of other)assert(r.status===f.special[r.noc][0]&&r.rank===null,"incorrect special sprint status");
+  assert.deepEqual(other.map(r=>r.noc).sort(),Object.keys(f.special).sort(),"incorrect exceptional team classifications");
+  for(const r of other)assert(r.status===f.special[r.noc][0]&&r.rank===null,"incorrect exceptional team status");
   return;
  }
  assert.equal(other.length,f.disqualified?.length??(f.other?1:0),"historical relay or sprint unclassified count");
