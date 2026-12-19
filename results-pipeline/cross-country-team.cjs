@@ -4,7 +4,7 @@ const time=v=>typeof v==="string"&&/^\d+(?::[0-5]\d){1,2}\.\d{1,2}$/.test(v);
 function validateTeam(scope,e){
  if(e.resultProfile!=="cross-country-team"){assert(!e.rows.some(r=>r.teamOrder!=null||r.teamSize!=null||r.teamQualification!=null||r.teamStage!=null),"team metadata outside team profile");return;}
  assert(scope.season==="Winter"&&scope.sport==="Cross Country Skiing"&&e.resultType==="time"&&!e.phaseFormat&&!e.detailLevel,"unsupported team scope");
- if(["1976","1980","1984","1988","1992","1994","1998","2002","2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
+ if(["1964","1968","1972","1976","1980","1984","1988","1992","1994","1998","2002","2006","2010","2014","2018","2022"].includes(String(scope.year))){validateHistoricalTeam(e,String(scope.year));return;}
  const sprint=/^Cross Country Skiing Team Sprint \(Freestyle\), (Men|Women)$/.test(e.event);
  assert(sprint||/^Cross Country Skiing Relay \(4 × 7\.5 kilometres\), (Men|Women)$/.test(e.event),"unsupported team event");
  const size=sprint?2:4,groups=new Map(),names=new Set();
@@ -29,7 +29,16 @@ function validateTeam(scope,e){
 }
 // historical relay or sprint used two semifinals and ten final teams; the 2026 format is unchanged.
 function validateHistoricalTeam(e,year){
- const formats=year==="1976"?{
+ const formats=year==="1964"?{
+  "Cross Country Skiing Women's 3 x 5 kilometres Relay":{size:3,teams:8,ok:8,lap:0},
+  "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:15,ok:15,lap:0}
+ }:year==="1968"?{
+  "Cross Country Skiing Women's 3 x 5 kilometres Relay":{size:3,teams:8,ok:8,lap:0},
+  "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:15,ok:15,lap:0}
+ }:year==="1972"?{
+  "Cross Country Skiing Women's 3 x 5 kilometres Relay":{size:3,teams:11,ok:11,lap:0},
+  "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:14,ok:13,lap:0,special:{AUT:["DNF","final"]}}
+ }:year==="1976"?{
   "Cross Country Skiing Women's 4 x 5 kilometres Relay":{size:4,teams:9,ok:9,lap:0},
   "Cross Country Skiing Men's 4 x 10 kilometres Relay":{size:4,teams:16,ok:14,lap:0,special:{GDR:["DNF","final"],TUR:["DNF","final"]}}
  }:year==="1980"?{
@@ -93,7 +102,7 @@ function validateHistoricalTeam(e,year){
   for(const x of g)for(const k of ["rank","status","medal","time","teamStage","teamQualification"])assert.deepEqual(x[k],r[k],"inconsistent historical relay or sprint "+k);
   assert(r.teamQualification==null,"historical relay or sprint semifinal format differs from 2026");
   assert.equal(r.medal,({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]||"","historical relay or sprint medal");
-  const final=f.size===4||(r.status==="OK"&&r.rank<=(f.finalCount??10))||f.special?.[r.noc]?.[1]==="final";
+  const final=f.size>2||(r.status==="OK"&&r.rank<=(f.finalCount??10))||f.special?.[r.noc]?.[1]==="final";
   assert.equal(r.teamStage,final?"final":"qualification","historical relay or sprint stage");
   if(r.status==="OK")assert(final?time(r.time):r.time==null,"historical relay or sprint finish time");
   else assert(r.time==null&&!r.medal,"historical relay or sprint non-finisher time");
@@ -124,7 +133,12 @@ function selftest(){
  const beijing={...scope,year:"2022"};
  const relay={event:"Cross Country Skiing Relay (4 × 10 kilometres), Men",resultType:"time",resultProfile:"cross-country-team",rows:Array.from({length:15},(_,i)=>Array.from({length:4},(_,j)=>({noc:"AA"+String.fromCharCode(65+i),name:"Fixture "+i+" "+j,rank:i+1,status:i<12?"OK":"LAP",time:i<12?"1:00:00.0":null,medal:["Gold","Silver","Bronze"][i]||"",teamStage:"final",teamSize:4,teamOrder:j+1}))).flat()};
  validateTeam(beijing,relay);assert.throws(()=>validateTeam(beijing,{...relay,rows:relay.rows.slice(1)}));assert.throws(()=>validateTeam({...beijing,year:"2018"},relay));
- return 9;
+ const early={...scope,year:"1972"};
+ const womensRelay={...e,event:"Cross Country Skiing Women's 3 x 5 kilometres Relay",rows:Array.from({length:11},(_,i)=>Array.from({length:3},(_,j)=>({noc:"AA"+String.fromCharCode(65+i),name:"Fixture "+i+" "+j,rank:i+1,status:"OK",time:"53:00.0",medal:["Gold","Silver","Bronze"][i]||"",teamStage:"final",teamSize:3,teamOrder:j+1}))).flat()};
+ validateTeam(early,womensRelay);
+ assert.throws(()=>validateTeam(early,{...womensRelay,rows:womensRelay.rows.slice(1)}));
+ assert.throws(()=>validateTeam({...early,year:"1976"},womensRelay));
+ return 12;
 }
 if(require.main===module)console.log("CROSS COUNTRY TEAM TESTS",selftest());
 module.exports={validateTeam,selftest};
