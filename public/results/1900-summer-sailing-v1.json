@@ -3,7 +3,7 @@
   "year": "1900",
   "season": "Summer",
   "sport": "Sailing",
-  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result); Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
   "note": "Namngivna deltagare och kända slutplaceringar. Ett streck betyder att noteringen inte är känd. Resultat i uppvisningsgrenar ingår inte.",
   "events": [
     {
@@ -789,6 +789,1242 @@
       "resultLabel": "Korrigerad tid",
       "date": "1900-05-27",
       "note": "Det här är ett separat medaljlopp. Tabellen visar korrigerad tid; seglad tid finns i lagets noteringar när den är känd. Olympedia redovisar vinnarbåten Ollé som fransk; den brittiske William Exshaw står med sin arkivnationalitet."
+    },
+    {
+      "event": "Sailing Mixed 1-2 Ton, Race 1",
+      "title": "1–2 ton, lopp 1",
+      "sourcePage": "https://www.olympedia.org/results/9204",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "26560",
+          "name": "Hermann, Comte de Pourtalès",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Seglad tid 1:47:10",
+          "time": "2:15:32"
+        },
+        {
+          "id": "26559",
+          "name": "Hélène, Comtesse de Pourtalès",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "time": "2:15:32"
+        },
+        {
+          "id": "26557",
+          "name": "Bernard, Comte de Pourtalès",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "time": "2:15:32"
+        },
+        {
+          "id": "126533",
+          "name": "François Vilamitjana",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:50:50",
+          "time": "2:17:29"
+        },
+        {
+          "id": "50894",
+          "name": "Charles Hugo",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Olympedias laglista anger förnamnet Georges; arkivet anger Charles.",
+          "time": "2:17:29"
+        },
+        {
+          "id": "2317",
+          "name": "Auguste Albert",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "time": "2:17:29"
+        },
+        {
+          "id": "30927",
+          "name": "Albert Duval",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "time": "2:17:29"
+        },
+        {
+          "id": "8683",
+          "name": "Jacques Baudrier",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:00:42",
+          "time": "2:26:28"
+        },
+        {
+          "id": "8684",
+          "name": "Lucien Baudrier",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "time": "2:26:28"
+        },
+        {
+          "id": "30299",
+          "name": "Albert Dubosq",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "time": "2:26:28"
+        },
+        {
+          "id": "67210",
+          "name": "Eugène Laverne",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Amulet",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:59:23",
+          "time": "2:26:56"
+        },
+        {
+          "id": "67212",
+          "name": "Henri Laverne",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Amulet",
+            "noc": "FRA"
+          },
+          "time": "2:26:56"
+        },
+        {
+          "id": "81023",
+          "name": "Marcel Moisand",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Ducky",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:02:52",
+          "time": "2:31:14"
+        },
+        {
+          "id": "128752",
+          "name": "Georges Warenhorst",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Freia",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:08:08",
+          "time": "2:31:54"
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Mamie",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:32:43",
+          "time": "2:52:30"
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Mamie",
+            "noc": "FRA"
+          },
+          "time": "2:52:30"
+        },
+        {
+          "id": "67718",
+          "name": "Lecointre",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-8",
+            "name": "Alcyon",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:36:44",
+          "time": "3:05:06"
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-22",
+      "note": "Två separata medaljlopp i klassen. Korrigerad tid visas där den är känd, inte en uppskattad tid. Besättningslistan följer grenkällan. Édouard Mantois finns i grundarkivet men inte i källans båtbesättning för detta lopp."
+    },
+    {
+      "event": "Sailing Mixed 1-2 Ton, Race 2",
+      "title": "1–2 ton, lopp 2",
+      "sourcePage": "https://www.olympedia.org/results/9205",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "130293",
+          "name": "Paul Wiesner",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Aschenbrödel",
+            "noc": "GER"
+          },
+          "historicalDetail": "Seglad tid 2:54:36",
+          "time": "3:09:19"
+        },
+        {
+          "id": "129432",
+          "name": "Ottokar Weise",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Aschenbrödel",
+            "noc": "GER"
+          },
+          "time": "3:09:19"
+        },
+        {
+          "id": "84716",
+          "name": "Georg Naue",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Aschenbrödel",
+            "noc": "GER"
+          },
+          "time": "3:09:19"
+        },
+        {
+          "id": "93826",
+          "name": "Heinrich Peters",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Aschenbrödel",
+            "noc": "GER"
+          },
+          "time": "3:09:19"
+        },
+        {
+          "id": "26560",
+          "name": "Hermann, Comte de Pourtalès",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Seglad tid 3:12:49",
+          "time": "3:35:14"
+        },
+        {
+          "id": "26559",
+          "name": "Hélène, Comtesse de Pourtalès",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "time": "3:35:14"
+        },
+        {
+          "id": "26557",
+          "name": "Bernard, Comte de Pourtalès",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Lérina",
+            "noc": "SUI"
+          },
+          "time": "3:35:14"
+        },
+        {
+          "id": "126533",
+          "name": "François Vilamitjana",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:16:45",
+          "time": "3:37:49"
+        },
+        {
+          "id": "50894",
+          "name": "Charles Hugo",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Olympedias laglista anger förnamnet Georges; arkivet anger Charles.",
+          "time": "3:37:49"
+        },
+        {
+          "id": "2317",
+          "name": "Auguste Albert",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "time": "3:37:49"
+        },
+        {
+          "id": "30927",
+          "name": "Albert Duval",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Marthe",
+            "noc": "FRA"
+          },
+          "time": "3:37:49"
+        },
+        {
+          "id": "8683",
+          "name": "Jacques Baudrier",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:49:56",
+          "time": "4:10:17"
+        },
+        {
+          "id": "8684",
+          "name": "Lucien Baudrier",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "time": "4:10:17"
+        },
+        {
+          "id": "30299",
+          "name": "Albert Dubosq",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Nina Claire",
+            "noc": "FRA"
+          },
+          "time": "4:10:17"
+        },
+        {
+          "id": "128752",
+          "name": "Georges Warenhorst",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Freia",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:52:45",
+          "time": "4:11:22"
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Mamie",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:14:26",
+          "time": "4:30:08"
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Mamie",
+            "noc": "FRA"
+          },
+          "time": "4:30:08"
+        },
+        {
+          "id": "81023",
+          "name": "Marcel Moisand",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Ducky",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:25:42",
+          "time": "4:48:07"
+        },
+        {
+          "id": "67210",
+          "name": "Eugène Laverne",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-8",
+            "name": "Amulet",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "67212",
+          "name": "Henri Laverne",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-8",
+            "name": "Amulet",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "67718",
+          "name": "Lecointre",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-9",
+            "name": "Alcyon",
+            "noc": "FRA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-27",
+      "note": "Två separata medaljlopp i klassen. Korrigerad tid visas där den är känd, inte en uppskattad tid. Besättningslistan följer grenkällan. Édouard Mantois finns i grundarkivet men inte i källans båtbesättning för detta lopp."
+    },
+    {
+      "event": "Sailing Mixed 3-10 Ton, Race 1",
+      "title": "3–10 ton, lopp 1",
+      "sourcePage": "https://www.olympedia.org/results/9208",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "40255",
+          "name": "Henri Gilardoni",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Fémur",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:05:39",
+          "time": "3:45:02"
+        },
+        {
+          "id": "112502",
+          "name": "Henri Smulders",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "historicalDetail": "Seglad tid 3:09:45",
+          "time": "3:46:52"
+        },
+        {
+          "id": "49802",
+          "name": "Chris Hooijkaas",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "time": "3:46:52"
+        },
+        {
+          "id": "124464",
+          "name": "Arie van der Velden",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "time": "3:46:52"
+        },
+        {
+          "id": "43650",
+          "name": "Maurice Gufflet",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:17:53",
+          "time": "3:52:03"
+        },
+        {
+          "id": "43651",
+          "name": "Robert Gufflet",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "3:52:03"
+        },
+        {
+          "id": "43765",
+          "name": "Charley Guiraist",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "3:52:03"
+        },
+        {
+          "id": "30274",
+          "name": "Alfred Dubois",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "3:52:03"
+        },
+        {
+          "id": "30285",
+          "name": "Jules Dubois",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "3:52:03"
+        },
+        {
+          "id": "79412",
+          "name": "Émile Michelet",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Turquoise",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:10:56",
+          "time": "3:55:16"
+        },
+        {
+          "id": "68922",
+          "name": "Leroy",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Mascaret",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:27:25",
+          "time": "4:01:35"
+        },
+        {
+          "id": "75648",
+          "name": "William Martin",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Pirouette",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:37:16",
+          "time": "4:18:18"
+        },
+        {
+          "id": "72957",
+          "name": "H. MacHenry",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Frimousse",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "73676",
+          "name": "Henry Maingot",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-8",
+            "name": "Gyp",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-9",
+            "name": "Singy",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-9",
+            "name": "Singy",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "local-olympedia-138432",
+          "name": "Daniel Ridgway Knight",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-10",
+            "name": "Sans-Gêne",
+            "noc": "USA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-24",
+      "note": "Två separata medaljlopp i klassen. Korrigerad tid visas där den är känd, inte en uppskattad tid."
+    },
+    {
+      "event": "Sailing Mixed 3-10 Ton, Race 2",
+      "title": "3–10 ton, lopp 2",
+      "sourcePage": "https://www.olympedia.org/results/9209",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "118894",
+          "name": "Howard Taylor",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Bona Fide",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Seglad tid 3:35:12",
+          "time": "4:14:58"
+        },
+        {
+          "id": "54161",
+          "name": "Harry Jefferson",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Bona Fide",
+            "noc": "GBR"
+          },
+          "time": "4:14:58"
+        },
+        {
+          "id": "49907",
+          "name": "Edward Hore",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Bona Fide",
+            "noc": "GBR"
+          },
+          "time": "4:14:58"
+        },
+        {
+          "id": "43650",
+          "name": "Maurice Gufflet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:01:34",
+          "time": "4:35:44"
+        },
+        {
+          "id": "43651",
+          "name": "Robert Gufflet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "4:35:44"
+        },
+        {
+          "id": "43765",
+          "name": "Charley Guiraist",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "4:35:44"
+        },
+        {
+          "id": "30274",
+          "name": "Alfred Dubois",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "4:35:44"
+        },
+        {
+          "id": "30285",
+          "name": "Jules Dubois",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Gitana",
+            "noc": "FRA"
+          },
+          "time": "4:35:44"
+        },
+        {
+          "id": "72957",
+          "name": "H. MacHenry",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Frimousse",
+            "noc": "USA"
+          },
+          "historicalDetail": "Seglad tid 4:04:39",
+          "time": "4:38:49"
+        },
+        {
+          "id": "112502",
+          "name": "Henri Smulders",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "historicalDetail": "Seglad tid 4:09:29",
+          "time": "4:46:36"
+        },
+        {
+          "id": "49802",
+          "name": "Chris Hooijkaas",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "time": "4:46:36"
+        },
+        {
+          "id": "124464",
+          "name": "Arie van der Velden",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Mascotte",
+            "noc": "NED"
+          },
+          "time": "4:46:36"
+        },
+        {
+          "id": "68922",
+          "name": "Leroy",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Mascaret",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:34:41",
+          "time": "5:08:51"
+        },
+        {
+          "id": "82655",
+          "name": "Pierre Moussette",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Marsouin",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:42:17",
+          "time": "5:16:50"
+        },
+        {
+          "id": "75648",
+          "name": "William Martin",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Pirouette",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:49:05",
+          "time": "5:30:07"
+        },
+        {
+          "id": "79412",
+          "name": "Émile Michelet",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-8",
+            "name": "Turquoise",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "40255",
+          "name": "Henri Gilardoni",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-9",
+            "name": "Fémur",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-10",
+            "name": "Singy",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-10",
+            "name": "Singy",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "73676",
+          "name": "Henry Maingot",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-11",
+            "name": "Gyp",
+            "noc": "FRA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-27",
+      "note": "Två separata medaljlopp i klassen. Korrigerad tid visas där den är känd, inte en uppskattad tid."
+    },
+    {
+      "event": "Sailing Mixed 10-20 Ton",
+      "title": "10–20 ton, sammanlagt",
+      "sourcePage": "https://www.olympedia.org/results/9210",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "11514",
+          "name": "Émile Billard",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Estérel",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Delpoäng: 10, 9, 10",
+          "score": 29
+        },
+        {
+          "id": "93521",
+          "name": "Paul Perquer",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Estérel",
+            "noc": "FRA"
+          },
+          "score": 29
+        },
+        {
+          "id": "26903",
+          "name": "Jean, Duc Decazes",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Delpoäng: 9, 8, 8",
+          "score": 25
+        },
+        {
+          "id": "49907",
+          "name": "Edward Hore",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Laurea",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Delpoäng: 8, 10, 5",
+          "score": 23
+        },
+        {
+          "id": "23897",
+          "name": "Georges Cronier",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Rozenn",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Delpoäng: 4, 7, 9",
+          "score": 20
+        },
+        {
+          "id": "78487",
+          "name": "Salusbury Mellor",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Nan",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Delpoäng: 6, 6, 7",
+          "score": 19
+        },
+        {
+          "id": "124115",
+          "name": "Jules Valton",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Luna",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Källan namnger också en besättningsmedlem som Rousselet; förnamn ej belagt. · Delpoäng: 7, 5, 6",
+          "score": 18
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Poäng",
+      "date": "1900-08-06",
+      "note": "Slutställning efter tre lopp. Både totalen och noterade delpoäng visas. En besättningsmedlem på Luna anges endast med efternamn i källan."
     }
   ]
 }
