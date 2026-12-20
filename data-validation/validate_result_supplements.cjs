@@ -24,7 +24,7 @@ for(const [scope,url] of Object.entries(files)){
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
    if(!['OK','LAP'].includes(r.status))assert(r.rank==null,'non-finisher has rank');
-   if(r.medal)assert.equal(r.medal,({1:'Gold',2:'Silver',3:'Bronze'})[r.rank],'medal/rank mismatch');
+   if(r.medal)assert(r.medal===({1:'Gold',2:'Silver',3:'Bronze'})[r.rank]||require('../results-pipeline/stockholm-1912-rosters.cjs').stockholmMedalAllowed(d,e,r),'medal/rank mismatch');
    count++;
   }
  }

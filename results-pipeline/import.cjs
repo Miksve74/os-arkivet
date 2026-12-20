@@ -91,7 +91,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    if(r.status==="OK"&&(!athens||r.time!=null)&&e.resultType==="time"&&!(e.resultProfile==="cross-country-team"&&r.teamStage==="qualification"))need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
    if(r.status==="OK"&&(!athens||r.score!=null)&&e.resultType==="score")need(typeof r.score==="number"&&Number.isFinite(r.score),"bad score "+label);
    need(["","Gold","Silver","Bronze"].includes(r.medal),"bad medal "+label);
-   if(r.medal)need(r.status==="OK"&&({1:"Gold",2:"Silver",3:"Bronze"})[r.rank]===r.medal,"medal/rank mismatch "+label);
+   if(r.medal)need(r.status==="OK"&&(( {1:"Gold",2:"Silver",3:"Bronze"} )[r.rank]===r.medal||require("./stockholm-1912-rosters.cjs").stockholmMedalAllowed(b,e,r)),"medal/rank mismatch "+label);
    const name=JSON.stringify([r.noc,norm(r.name)]);need(!names.has(name),"duplicate name/NOC "+label);names.add(name);
    let candidates=(idx.get(JSON.stringify([e.event,r.noc,norm(r.name)]))||[]).filter(x=>x.id);
    if(r.reviewedAlias){

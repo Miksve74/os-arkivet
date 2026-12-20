@@ -5,11 +5,13 @@ const scope=new Set(["Athletics","Archery","Basque Pelota","Cricket","Croquet","
 function validateParis(d,e){
  const stlouis=e.resultProfile==="stlouis-1904-results";
  const london=e.resultProfile==="london-1908-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london)return false;
+ const stockholm=e.resultProfile==="stockholm-1912-results";
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
- assert(d.year===(london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
+ assert(d.year===(stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
@@ -30,9 +32,16 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1912"&&d.events.some(e=>e.resultProfile==="stockholm-1912-results")){
+  const before="const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results'||e.resultProfile==='london-1908-results';";
+  const after="const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results'||e.resultProfile==='london-1908-results'||e.resultProfile==='stockholm-1912-results';";
+  assert(html.includes(after)||html.includes(before),"Stockholm historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1908"&&d.events.some(e=>e.resultProfile==="london-1908-results")){
   const before="const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results';";
   const after="const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results'||e.resultProfile==='london-1908-results';";
+  if(html.includes("e.resultProfile==='london-1908-results'||e.resultProfile==='stockholm-1912-results'"))return html;
   assert(html.includes(after)||html.includes(before),"London historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }
