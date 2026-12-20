@@ -12,6 +12,7 @@ function applyParisRosters(raw,b){
  if(b.year==="1976")return require("./montreal-1976-rosters.cjs").applyMontreal1976Rosters(raw,b);
  if(b.year==="1980")return require("./moscow-1980-rosters.cjs").applyMoscow1980Rosters(raw,b);
  if(b.year==="1984")return require("./los-angeles-1984-rosters.cjs").applyLosAngeles1984Rosters(raw,b);
+ if(b.year==="1988")return require("./seoul-1988-rosters.cjs").applySeoul1988Rosters(raw,b);
  if(b.year==="1972")return require("./munich-1972-rosters.cjs").applyMunich1972Rosters(raw,b);
  if(b.year==="1968")return require("./mexico-1968-rosters.cjs").applyMexico1968Rosters(raw,b);
  if(b.year==="1964")return require("./tokyo-1964-rosters.cjs").applyTokyo1964Rosters(raw,b);
