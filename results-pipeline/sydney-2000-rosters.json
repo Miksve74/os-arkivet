@@ -1,0 +1,35 @@
+{
+  "Athletics Women's 4 x 400 metres Relay": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/65810",
+    "reason": "The IOC stripped Marion Jones individually. CAS 2008/A/1545 upheld the remaining team members' medal awards; the pinned personal Gold is superseded.",
+    "remove": [
+      [
+        "55703",
+        "Marion Lois Jones (-Hunter, -Montgomery, -Thompson)",
+        "USA",
+        "Gold"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "55703",
+          "Marion Lois Jones (-Hunter, -Montgomery, -Thompson)",
+          "USA",
+          ""
+        ],
+        "anchor": {
+          "event": "Athletics Women's 4 x 400 metres Relay",
+          "row": [
+            "55703",
+            "Marion Lois Jones (-Hunter, -Montgomery, -Thompson)",
+            "USA",
+            "Gold"
+          ]
+        },
+        "evidence": "https://www.olympics.com/ioc/news/marion-jones-disqualified"
+      }
+    ]
+  }
+}

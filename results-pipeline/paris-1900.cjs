@@ -17,6 +17,7 @@ function validateParis(d,e){
  const losangeles84=e.resultProfile==="los-angeles-1984-results";
  const seoul=e.resultProfile==="seoul-1988-results";
  const barcelona=e.resultProfile==="barcelona-1992-results";
+ const sydney=e.resultProfile==="sydney-2000-results";
  const atlanta=e.resultProfile==="atlanta-1996-results";
  const munich=e.resultProfile==="munich-1972-results";
  const mexico=e.resultProfile==="mexico-1968-results";
@@ -24,7 +25,7 @@ function validateParis(d,e){
  const rome=e.resultProfile==="rome-1960-results";
  const melbourne=e.resultProfile==="melbourne-1956-results";
  const helsinki=e.resultProfile==="helsinki-1952-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal&&!moscow&&!losangeles84&&!seoul&&!barcelona&&!atlanta)return false;
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal&&!moscow&&!losangeles84&&!seoul&&!barcelona&&!atlanta&&!sydney)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
@@ -45,8 +46,9 @@ function validateParis(d,e){
  const seoulScope=new Set([...losangeles84Scope,"Tennis","Table Tennis"]);
  const barcelonaScope=new Set([...seoulScope,"Baseball","Badminton"]);
  const atlantaScope=new Set([...barcelonaScope,"Softball"]);
- assert(d.year===(atlanta?"1996":barcelona?"1992":seoul?"1988":losangeles84?"1984":moscow?"1980":montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(atlanta?atlantaScope:barcelona?barcelonaScope:seoul?seoulScope:losangeles84?losangeles84Scope:(moscow||montreal)?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&(e.event.startsWith(d.sport+" ")||((losangeles84||seoul||barcelona||atlanta)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Individual")||(atlanta&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Group")||(atlanta&&d.sport==="Volleyball"&&/^Beach Volleyball (?:Men|Women)'s Beach Volleyball$/.test(e.event))),"historical summer scope");
- assert((atlanta?/^1996-(?:07-(?:19|2[0-9]|3[01])|08-0[1-4])$/:barcelona?/^1992-(?:07-(?:2[4-9]|3[01])|08-0[1-9])$/:seoul?/^1988-(?:09-(?:1[7-9]|2[0-9]|30)|10-0[1-2])$/:losangeles84?/^1984-(?:07-(?:2[89]|3[01])|08-(?:0[1-9]|1[0-2]))$/:moscow?/^1980-(?:07-(?:19|2[0-9]|3[01])|08-0[1-3])$/:montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const sydneyScope=new Set([...atlantaScope,"Taekwondo","Triathlon"]);
+ assert(d.year===(sydney?"2000":atlanta?"1996":barcelona?"1992":seoul?"1988":losangeles84?"1984":moscow?"1980":montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(sydney?sydneyScope:atlanta?atlantaScope:barcelona?barcelonaScope:seoul?seoulScope:losangeles84?losangeles84Scope:(moscow||montreal)?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&(e.event.startsWith(d.sport+" ")||((losangeles84||seoul||barcelona||atlanta||sydney)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Individual")||((atlanta||sydney)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Group")||((atlanta||sydney)&&d.sport==="Volleyball"&&/^Beach Volleyball (?:Men|Women)'s Beach Volleyball$/.test(e.event))||(sydney&&d.sport==="Gymnastics"&&/^Trampolining (?:Men|Women)'s Individual$/.test(e.event))),"historical summer scope");
+ assert((sydney?/^2000-(?:09-(?:1[3-9]|2[0-9]|30)|10-01)$/:atlanta?/^1996-(?:07-(?:19|2[0-9]|3[01])|08-0[1-4])$/:barcelona?/^1992-(?:07-(?:2[4-9]|3[01])|08-0[1-9])$/:seoul?/^1988-(?:09-(?:1[7-9]|2[0-9]|30)|10-0[1-2])$/:losangeles84?/^1984-(?:07-(?:2[89]|3[01])|08-(?:0[1-9]|1[0-2]))$/:moscow?/^1980-(?:07-(?:19|2[0-9]|3[01])|08-0[1-3])$/:montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  const officialHelsinkiRunningTarget=helsinki&&d.sport==="Shooting"&&e.event==="Shooting Men's Running Target, Single And Double Shot"&&e.sourcePage==="https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1952/ENG/1952-RO-S-Helsinki_IV.pdf#page=45";
  const verifiedMelbourneDiscus=melbourne&&d.sport==="Athletics"&&e.event==="Athletics Men's Discus Throw"&&e.sourcePage==="https://www.olympedia.org/results/59439?id=63539";
  const officialMexicoMenHighJump=mexico&&d.sport==="Athletics"&&e.event==="Athletics Men's High Jump"&&e.sourcePage==="https://digital.la84.org/digital/collection/p17103coll8/id/23544/";
@@ -55,7 +57,15 @@ function validateParis(d,e){
    "Athletics Men's Triple Jump":"https://worldathletics.org/competition/calendar-results/results/6961749?eventId=10229618",
    "Athletics Men's 20 kilometres Walk":"https://digital.la84.org/digital/collection/p17103coll8/id/36226/"
  })[e.event]===e.sourcePage;
- assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage)||officialHelsinkiRunningTarget||verifiedMelbourneDiscus||officialMexicoMenHighJump||(montreal&&d.sport==="Athletics"&&e.event==="Athletics Women's 4 x 100 metres Relay"&&e.sourcePage==="https://digital.la84.org/digital/api/collection/p17103coll8/id/29569/download#page=1")||verifiedAtlantaAthletics,"Paris exact sourced event");
+ const officialSydneySport=sydney&&({
+   Shooting:52267,Tennis:52538,Volleyball:49883,Softball:52369,Taekwondo:52937,Triathlon:53226
+ })[d.sport]!=null&&e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${({Shooting:52267,Tennis:52538,Volleyball:49883,Softball:52369,Taekwondo:52937,Triathlon:53226})[d.sport]}/download`&&(d.sport!=="Volleyball"||e.event.startsWith("Beach Volleyball "));
+ const verifiedSydneyAthletics=sydney&&d.sport==="Athletics"&&({
+   "Athletics Men's 100 metres":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/100-metres/heats/result",
+   "Athletics Men's Long Jump":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/long-jump/qualification/summary",
+   "Athletics Men's Pole Vault":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/pole-vault/qualification/result"
+ })[e.event]===e.sourcePage;
+ assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage)||officialHelsinkiRunningTarget||verifiedMelbourneDiscus||officialMexicoMenHighJump||(montreal&&d.sport==="Athletics"&&e.event==="Athletics Women's 4 x 100 metres Relay"&&e.sourcePage==="https://digital.la84.org/digital/api/collection/p17103coll8/id/29569/download#page=1")||verifiedAtlantaAthletics||officialSydneySport||verifiedSydneyAthletics,"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
   assert(["OK","AC","DNF","DNS","DSQ"].includes(r.status),"Paris historical status");
@@ -79,7 +89,17 @@ function validateParis(d,e){
     const expected={1:"Gold",2:"Silver",3:"Bronze"}[r.rank];
     if(expected&&review?.source===e.sourcePage&&review.remove.some(x=>x[0]===r.id&&x[2]===r.noc&&x[3]===expected)&&review.add.some(x=>x.row[0]===r.id&&x.row[2]===r.noc&&x.row[3]===""&&x.anchor?.event===e.event))groupMedal=expected;
    }
-   const result=[t.noc,t.name,r.rank,r.status,groupMedal,r.time,r.score];
+   let result=[t.noc,t.name,r.rank,r.status,groupMedal,r.time,r.score];
+   // CAS retained the US team awards; the IOC disqualified Jones individually.
+   const sydneyRelay=sydney&&d.sport==="Athletics"&&({
+     "Athletics Women's 4 x 100 metres Relay":["https://www.olympedia.org/results/65800",3,"Bronze"],
+     "Athletics Women's 4 x 400 metres Relay":["https://www.olympedia.org/results/65810",1,"Gold"]
+   })[e.event];
+   if(sydneyRelay&&e.sourcePage===sydneyRelay[0]&&r.id==="55703"&&r.noc==="USA"&&t.noc==="USA"&&t.key==="usa"){
+    const primary=teams.get(t.key);
+    assert(r.status==="DSQ"&&r.rank===null&&!r.medal&&r.time==null&&r.score==null&&primary&&primary[2]===sydneyRelay[1]&&primary[3]==="OK"&&primary[4]===sydneyRelay[2],"Sydney individual relay disqualification");
+    result=primary;
+   }
    if(teams.has(t.key))assert.deepEqual(teams.get(t.key),result,"Paris consistent team result");
    else teams.set(t.key,result);
   }
@@ -88,9 +108,33 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="2000"&&d.events.some(e=>e.resultProfile==="sydney-2000-results")){
+  const before="e.resultProfile==='atlanta-1996-results';";
+  const after="e.resultProfile==='atlanta-1996-results'||e.resultProfile==='sydney-2000-results';";
+  assert(html.includes(after)||html.includes(before),"Sydney 2000 historical renderer anchor");
+  if(!html.includes(after))html=html.replace(before,after);
+  if(html.includes("function resultPlace(row,sydneyMedals=false)"))return html;
+  const oldPlace="function resultPlace(row){";
+  const oldAward="const medal=row.stage?";
+  const mark="function historicAthensTeams(e,country){";
+  const end="function bindResultPeople(";
+  const from=html.indexOf(mark),to=html.indexOf(end,from);
+  assert(html.includes(oldPlace)&&html.includes(oldAward)&&from!==-1&&to>from,"Sydney 2000 medal display anchors");
+  let scope=html.slice(from,to);
+  assert.equal(scope.split("resultPlace(r)").length,3,"Sydney result table medal display");
+  scope=scope.replaceAll("resultPlace(r)","resultPlace(r,e.resultProfile==='sydney-2000-results')");
+  html=html.slice(0,from)+scope+html.slice(to);
+  const oldProfile="esc(r.title)+'</td><td>'+esc(resultPlace(r))";
+  assert(html.includes(oldProfile),"Sydney athlete result medal display");
+  return html.replace(oldPlace,"function resultPlace(row,sydneyMedals=false){")
+   .replace(oldAward,"const medal=sydneyMedals?({Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[row.medal]&&(({1:'Gold',2:'Silver',3:'Bronze'}[row.rank]===row.medal?'':row.rank+' · ')+({Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[row.medal]))):row.stage?")
+   .replace(oldProfile,"esc(r.title)+'</td><td>'+esc(resultPlace(r,r.year==='2000'))");
+
+ }
  if(d.year==="1996"&&d.events.some(e=>e.resultProfile==="atlanta-1996-results")){
   const before="e.resultProfile==='barcelona-1992-results';";
   const after="e.resultProfile==='barcelona-1992-results'||e.resultProfile==='atlanta-1996-results';";
+  if(html.includes("e.resultProfile==='atlanta-1996-results'||e.resultProfile==='sydney-2000-results'"))return html;
   assert(html.includes(after)||html.includes(before),"Atlanta 1996 historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }
@@ -249,4 +293,8 @@ function withParisRendering(html,d){
  for(const [a,b] of patch){assert(view.includes(a)&&view.indexOf(a)===view.lastIndexOf(a),"Paris historical renderer anchor "+a);view=view.replace(a,()=>b)}
  return html.slice(0,start)+view+html.slice(end);
 }
-module.exports={validateParis,withParisRendering};
+function sydneyMedalAllowed(b,e,r){
+ // No gold was awarded after the winner's disqualification. Finish order and medal differ.
+ return b.year==="2000"&&b.season==="Summer"&&b.sport==="Athletics"&&e.resultProfile==="sydney-2000-results"&&e.event==="Athletics Women's 100 metres"&&e.sourcePage==="https://www.olympedia.org/results/65683"&&r.id==="119503"&&r.noc==="GRE"&&r.rank===1&&r.status==="OK"&&r.medal==="Silver";
+}
+module.exports={validateParis,withParisRendering,sydneyMedalAllowed};
