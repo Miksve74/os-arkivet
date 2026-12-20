@@ -5,6 +5,7 @@ const {validateMassStart}=require("./cross-country-mass-start.cjs");
 const {validateTeam}=require("./cross-country-team.cjs");
 const {validateAthens,withAthensResultsRendering}=require("./athens-athletics.cjs");
 const {validateTokyo,applyTokyoRosters}=require("./tokyo-2020.cjs");
+const {validateParis2024,applyParis2024Rosters}=require("./paris-2024.cjs");
 const {validateParis,withParisRendering,sydneyMedalAllowed,historicMedalAllowed}=require("./paris-1900.cjs");
 const {validateAthensRemaining,addAthensRoster,withAthensRemainingRendering}=require("./athens-remaining.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
@@ -53,7 +54,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  }
  raw=addAthensRoster(require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b),b);
  raw=require("./paris-1900-rosters.cjs").applyParisRosters(raw,b);
- raw=applyTokyoRosters(require("./stlouis-1904-rosters.cjs").applyStLouisRosters(raw,b),b);
+ raw=applyParis2024Rosters(applyTokyoRosters(require("./stlouis-1904-rosters.cjs").applyStLouisRosters(raw,b),b),b);
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
@@ -81,14 +82,14 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(!existing||upgrade,"already registered event "+e.event);
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
   validatePhases(e);
-  if(!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile))validateMassStart(b,e);
+  if(!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(b.sport)))validateMassStart(b,e);
   validateTeam(b,e);
-  const historical=validateTokyo(b,e)||validateParis(b,e)||validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
+  const historical=validateParis2024(b,e)||validateTokyo(b,e)||validateParis(b,e)||validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
    need(str(r.name)&&/^[A-Z]{3}$/.test(r.noc)&&(["OK","DNF","DNS","DSQ","LAP"].includes(r.status)||(athens&&r.status==="AC")),"bad row "+label);
-   need((r.status==="OK"||r.status==="LAP"&&e.resultProfile!=="tokyo-2020-triathlon")?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
+   need((r.status==="OK"||r.status==="LAP"&&e.resultProfile!=="tokyo-2020-triathlon"&&(e.resultProfile!=="paris-2024-verified"||r.rank!=null))?Number.isSafeInteger(r.rank)&&r.rank>0:r.rank===null,"bad rank/status "+label);
    if(r.status==="OK"&&(!athens||r.time!=null)&&e.resultType==="time"&&!(e.resultProfile==="cross-country-team"&&r.teamStage==="qualification"))need(str(r.time)&&/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/.test(r.time),"bad time "+label);
    if(r.status==="OK"&&(!athens||r.score!=null)&&e.resultType==="score")need(typeof r.score==="number"&&Number.isFinite(r.score),"bad score "+label);
    need(["","Gold","Silver","Bronze"].includes(r.medal),"bad medal "+label);

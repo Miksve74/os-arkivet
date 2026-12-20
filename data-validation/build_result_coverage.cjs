@@ -14,7 +14,7 @@ function collect(html,read,index=[]){
    assert(typeof e.event==='string'&&e.event.length&&Array.isArray(e.rows)&&e.rows.length,'invalid result event: '+key);
    const first=e.rows.find(r=>r.rank===1&&r.status==='OK')
    const winner=first?.historicalTeam?.name||(first?.teamSize?first.noc:first?.name||'')
-   const mark=first?.time?first.time.replace('.',','):first?.score!=null?String(first.score).replace('.',',')+(e.resultProfile==='athens-1896-athletics'||e.resultLabel==='Höjd (m)'?' m':e.resultLabel==='Vikt (kg)'?' kg':e.resultLabel==='Distans (km)'?' km':e.resultProfile==='tokyo-2020-golf'&&e.resultLabel==='Slag'?' slag':e.resultProfile==='tokyo-2020-equestrian'&&e.resultLabel==='Poäng (%)'?' %':' p'):''
+   const mark=first?.time?first.time.replace('.',','):first?.score!=null?String(first.score).replace('.',',')+(e.resultProfile==='athens-1896-athletics'||e.resultLabel==='Höjd (m)'?' m':e.resultLabel==='Vikt (kg)'?' kg':e.resultLabel==='Distans (km)'?' km':e.resultProfile==='tokyo-2020-golf'&&e.resultLabel==='Slag'?' slag':e.resultProfile==='tokyo-2020-equestrian'&&e.resultLabel==='Poäng (%)'?' %':e.resultProfile==='paris-2024-verified'?({'Slag':' slag','Poäng (%)':' %','Meter':' m','Kilo':' kg'}[e.resultLabel]||' p'):' p'):''
    index.push({year:d.year,season:d.season,id:d.year+'-'+d.season,sport:d.sport,event:e.event,title:e.title||e.event,date:e.date||'',count:e.rows.length,winner,mark})
    const item=[d.year,d.season,d.sport,e.event,e.rows.length];
    assert(!seen.has(keyOf(item)),'duplicate event: '+e.event);
