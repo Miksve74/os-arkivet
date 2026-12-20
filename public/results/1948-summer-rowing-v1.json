@@ -1,0 +1,4476 @@
+{
+  "schema": 1,
+  "year": "1948",
+  "season": "Summer",
+  "sport": "Rowing",
+  "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+  "note": "",
+  "events": [
+    {
+      "event": "Rowing Men's Single Sculls",
+      "title": "Singelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157995",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "131487",
+          "name": "Merv Wood",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "7:24.4"
+        },
+        {
+          "id": "101024",
+          "name": "Eduardo Risso",
+          "noc": "URU",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "7:38.2"
+        },
+        {
+          "id": "19043",
+          "name": "Romolo Catasta",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "7:51.4"
+        },
+        {
+          "id": "18063",
+          "name": "Tranquilo Capozzo",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "58596",
+          "name": "Jack Kelly, Jr.",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "108740",
+          "name": "Jean Séphériadès",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "114975",
+          "name": "Ian Stephen",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "103036",
+          "name": "Tony Rowe",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 2: plats 3"
+        },
+        {
+          "id": "89061",
+          "name": "Juan Omedes",
+          "noc": "ESP",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "58512",
+          "name": "Hansjakob Keller",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "32148",
+          "name": "Hamza Amera",
+          "noc": "EGY",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "76657",
+          "name": "Faidon Matthaiou",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "15821",
+          "name": "Curt Brunnqvist",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 2: plats 3"
+        },
+        {
+          "id": "94154",
+          "name": "Dragutin Petrovečki",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 3: plats 3"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Double Sculls",
+      "title": "Dubbelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158011",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "16669",
+          "name": "Dickie Burnell",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:51.3"
+        },
+        {
+          "id": "16829",
+          "name": "Bert Bushnell",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:51.3"
+        },
+        {
+          "id": "91796",
+          "name": "Ebbe Parsner",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "den",
+            "noc": "DEN",
+            "name": "DEN"
+          },
+          "time": "6:55.3"
+        },
+        {
+          "id": "66768",
+          "name": "Aage Larsen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "den",
+            "noc": "DEN",
+            "name": "DEN"
+          },
+          "time": "6:55.3"
+        },
+        {
+          "id": "55755",
+          "name": "William Jones",
+          "noc": "URU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "uru",
+            "noc": "URU",
+            "name": "URU"
+          },
+          "time": "7:12.4"
+        },
+        {
+          "id": "101800",
+          "name": "Juan Antonio Rodríguez",
+          "noc": "URU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "uru",
+            "noc": "URU",
+            "name": "URU"
+          },
+          "time": "7:12.4"
+        },
+        {
+          "id": "4361",
+          "name": "Joe Angyal",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "38096",
+          "name": "Arthur Gallagher",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "123603",
+          "name": "Mario Ustolin",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "25331",
+          "name": "Francesco Dapiran",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "73664",
+          "name": "Jacques Maillet",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "43707",
+          "name": "Christian Guilbert",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "94737",
+          "name": "Ben Piessens",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bel",
+            "noc": "BEL",
+            "name": "BEL"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "22415",
+          "name": "Willy Collet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bel",
+            "noc": "BEL",
+            "name": "BEL"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "85482",
+          "name": "Tom Neumeier",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "124418",
+          "name": "Henk van der Meer",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "43536",
+          "name": "Maurice Gueissaz",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "76688",
+          "name": "Maurice Matthey",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "9070",
+          "name": "Gabriel Beaudry",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "42504",
+          "name": "Fred Graves",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "74216",
+          "name": "Ángel Malvicino",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "86797",
+          "name": "Teodoro Nölting",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "89475",
+          "name": "Sándor Ormándi",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 3"
+        },
+        {
+          "id": "110742",
+          "name": "József Simó",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 3"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxless Pairs",
+      "title": "Tvåa utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158026",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "130834",
+          "name": "Jack Wilson",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "7:21.1"
+        },
+        {
+          "id": "67141",
+          "name": "Ran Laurie",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "7:21.1"
+        },
+        {
+          "id": "56969",
+          "name": "Hans Kalt",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "7:23.9"
+        },
+        {
+          "id": "56970",
+          "name": "Josef Kalt",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "7:23.9"
+        },
+        {
+          "id": "33968",
+          "name": "Felice Fanetti",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:31.5"
+        },
+        {
+          "id": "13202",
+          "name": "Bruno Boni",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:31.5"
+        },
+        {
+          "id": "42196",
+          "name": "Spencer Grace",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "15331",
+          "name": "Ted Bromley",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "112573",
+          "name": "Jørn Snogdahl",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "den",
+            "noc": "DEN",
+            "name": "DEN"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "54448",
+          "name": "Søren Jensen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "den",
+            "noc": "DEN",
+            "name": "DEN"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "133904",
+          "name": "Pércio Zancani",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "28403",
+          "name": "Paulo Diebold",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "129026",
+          "name": "Gert Watzke",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "aut",
+            "noc": "AUT",
+            "name": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "129027",
+          "name": "Kurt Watzke",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "aut",
+            "noc": "AUT",
+            "name": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "127825",
+          "name": "John Wade",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "114969",
+          "name": "Ralph Stephan",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "124152",
+          "name": "Charles Van Antwerpen",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bel",
+            "noc": "BEL",
+            "name": "BEL"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "102499",
+          "name": "Jos Rosa",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bel",
+            "noc": "BEL",
+            "name": "BEL"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "43914",
+          "name": "Evert Gunnarsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "swe",
+            "noc": "SWE",
+            "name": "SWE"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "121131",
+          "name": "Bernt Torberntsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "swe",
+            "noc": "SWE",
+            "name": "SWE"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "102873",
+          "name": "Paul Rothley",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "47343",
+          "name": "Paul Heitz",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "81971",
+          "name": "Óscar Moreno",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 3"
+        },
+        {
+          "id": "104967",
+          "name": "Carlos Sambuceti",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 3"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Pairs",
+      "title": "Tvåa med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158041",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "92627",
+          "name": "Finn Pedersen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "8:00.5"
+        },
+        {
+          "id": "47705",
+          "name": "Tage Henriksen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "8:00.5"
+        },
+        {
+          "id": "3706",
+          "name": "Carl-Ebbe Andersen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "8:00.5"
+        },
+        {
+          "id": "114699",
+          "name": "Giovanni Steffè",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "8:12.2"
+        },
+        {
+          "id": "118630",
+          "name": "Aldo Tarlao",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "8:12.2"
+        },
+        {
+          "id": "98146",
+          "name": "Alberto Radi",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "8:12.2"
+        },
+        {
+          "id": "117482",
+          "name": "Antal Szendey",
+          "noc": "HUN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "time": "8:25.2"
+        },
+        {
+          "id": "135308",
+          "name": "Béla Zsitnik, Sr.",
+          "noc": "HUN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "time": "8:25.2"
+        },
+        {
+          "id": "135045",
+          "name": "Róbert Zimonyi",
+          "noc": "HUN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "time": "8:25.2"
+        },
+        {
+          "id": "105868",
+          "name": "Ampélio Sartor",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "105869",
+          "name": "Aristide Sartor",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "23796",
+          "name": "Roger Crézen",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "121538",
+          "name": "Pedro Towers",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "96245",
+          "name": "Ramón Porcel de Peralta",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "91669",
+          "name": "Juan Parker",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "101034",
+          "name": "Vladeta Ristić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "50108",
+          "name": "Marko Horvatin",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "29838",
+          "name": "Duško Ðorđević",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "105792",
+          "name": "Predrag Sarić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "26973",
+          "name": "Vincent Deeney",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "120785",
+          "name": "Joseph Toland",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "77644",
+          "name": "John McIntyre",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "108016",
+          "name": "Mark Scott",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "53482",
+          "name": "Howard James",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "128094",
+          "name": "David Walker",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "28149",
+          "name": "Iakovidis Diakoumakos",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "125852",
+          "name": "Georgios Venieris",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "32504",
+          "name": "Grigorios Emmanouil",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxless Fours",
+      "title": "Fyra utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158055",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "81013",
+          "name": "Giuseppe Moioli",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "6:39.0"
+        },
+        {
+          "id": "82105",
+          "name": "Elio Morille",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "6:39.0"
+        },
+        {
+          "id": "52236",
+          "name": "Giovanni Invernizzi",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "6:39.0"
+        },
+        {
+          "id": "33733",
+          "name": "Franco Faggi",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "6:39.0"
+        },
+        {
+          "id": "44990",
+          "name": "Helge Halkjær",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:43.5"
+        },
+        {
+          "id": "13144",
+          "name": "Aksel Bonde",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:43.5"
+        },
+        {
+          "id": "107537",
+          "name": "Helge Muxoll Schrøder",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:43.5"
+        },
+        {
+          "id": "66803",
+          "name": "Ib Storm Larsen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:43.5"
+        },
+        {
+          "id": "60521",
+          "name": "Fred Kingsbury",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:47.7"
+        },
+        {
+          "id": "42860",
+          "name": "Stu Griffing",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:47.7"
+        },
+        {
+          "id": "39023",
+          "name": "Greg Gates",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:47.7"
+        },
+        {
+          "id": "93250",
+          "name": "Bob Perew",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:47.7"
+        },
+        {
+          "id": "124938",
+          "name": "Hein van Suylekom",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "44457",
+          "name": "Sietze Haarsma",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "27080",
+          "name": "Han Dekker",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "124293",
+          "name": "Han van den Berg",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "60744",
+          "name": "Peter Kirkpatrick",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "103566",
+          "name": "Hank Rushmere",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "21316",
+          "name": "Tom Christie",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "16890",
+          "name": "Tony Butcher",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "98764",
+          "name": "Edgar Ramsay",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "south-africa",
+            "noc": "RSA",
+            "name": "South Africa"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "51794",
+          "name": "Austin Ikin",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "south-africa",
+            "noc": "RSA",
+            "name": "South Africa"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "76961",
+          "name": "Des Maybery",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "south-africa",
+            "noc": "RSA",
+            "name": "South Africa"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "59646",
+          "name": "Claude Kietzman",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "south-africa",
+            "noc": "RSA",
+            "name": "South Africa"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "24359",
+          "name": "Julio Curatella",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "73205",
+          "name": "Alberto Madero",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "135208",
+          "name": "Óscar Zolezzi",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "2995",
+          "name": "Óscar Almirón",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "102920",
+          "name": "Václav Roubík",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "56802",
+          "name": "Josef Kalaš",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "106695",
+          "name": "Josef Schejbal",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "local-olympedia-40090",
+          "name": "Karel Vaněk",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "90346",
+          "name": "Petar Ozretić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "70388",
+          "name": "Ivo Lipanović",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "81041",
+          "name": "Mate Mojtić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "3121",
+          "name": "Klement Alujević",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "133672",
+          "name": "Miklós Zágon",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "84176",
+          "name": "Lajos Nagy",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "84012",
+          "name": "Tibor Nádas",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "106061",
+          "name": "József Sátori",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Fours",
+      "title": "Fyra med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158069",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "129848",
+          "name": "Warren Westlund",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:50.3"
+        },
+        {
+          "id": "75537",
+          "name": "Bob Martin",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:50.3"
+        },
+        {
+          "id": "130494",
+          "name": "Bob Will",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:50.3"
+        },
+        {
+          "id": "40496",
+          "name": "Gordy Giovanelli",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:50.3"
+        },
+        {
+          "id": "82010",
+          "name": "Allen Morgan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:50.3"
+        },
+        {
+          "id": "99678",
+          "name": "Rudolf Reichling",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:53.3"
+        },
+        {
+          "id": "107525",
+          "name": "Erich Schriever",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:53.3"
+        },
+        {
+          "id": "61461",
+          "name": "Emil Knecht",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:53.3"
+        },
+        {
+          "id": "114568",
+          "name": "Peter Stebler",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:53.3"
+        },
+        {
+          "id": "80751",
+          "name": "André Moccand",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:53.3"
+        },
+        {
+          "id": "71166",
+          "name": "Veikko Lommi",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "finland",
+            "noc": "FIN",
+            "name": "Finland"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "36315",
+          "name": "Helge Forsberg",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "finland",
+            "noc": "FIN",
+            "name": "Finland"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "71165",
+          "name": "Oiva Lommi",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "finland",
+            "noc": "FIN",
+            "name": "Finland"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "36319",
+          "name": "Osrik Forsberg",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "finland",
+            "noc": "FIN",
+            "name": "Finland"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "6043",
+          "name": "Veli Autio",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "finland",
+            "noc": "FIN",
+            "name": "Finland"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "121252",
+          "name": "António Torres",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 4: plats 2"
+        },
+        {
+          "id": "24691",
+          "name": "Delfim José da Silva",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 4: plats 2"
+        },
+        {
+          "id": "17856",
+          "name": "José Joaquim Cancela",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 4: plats 2"
+        },
+        {
+          "id": "28942",
+          "name": "José do Seixo",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 4: plats 2"
+        },
+        {
+          "id": "99595",
+          "name": "Leonel Rêgo",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 4: plats 2"
+        },
+        {
+          "id": "23006",
+          "name": "Ramón Cora",
+          "noc": "CUB",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cuba",
+            "noc": "CUB",
+            "name": "Cuba"
+          },
+          "historicalDetail": "Omgång 3, heat 5: plats 2"
+        },
+        {
+          "id": "40978",
+          "name": "Joaquín Godoy",
+          "noc": "CUB",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cuba",
+            "noc": "CUB",
+            "name": "Cuba"
+          },
+          "historicalDetail": "Omgång 3, heat 5: plats 2"
+        },
+        {
+          "id": "97448",
+          "name": "Manuel Puig",
+          "noc": "CUB",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cuba",
+            "noc": "CUB",
+            "name": "Cuba"
+          },
+          "historicalDetail": "Omgång 3, heat 5: plats 2"
+        },
+        {
+          "id": "97450",
+          "name": "Ramón Puig",
+          "noc": "CUB",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cuba",
+            "noc": "CUB",
+            "name": "Cuba"
+          },
+          "historicalDetail": "Omgång 3, heat 5: plats 2"
+        },
+        {
+          "id": "27122",
+          "name": "Tirso del Junco",
+          "noc": "CUB",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cuba",
+            "noc": "CUB",
+            "name": "Cuba"
+          },
+          "historicalDetail": "Omgång 3, heat 5: plats 2"
+        },
+        {
+          "id": "97601",
+          "name": "Tony Purssell",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 6: plats 2"
+        },
+        {
+          "id": "22475",
+          "name": "Robert Collins",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 6: plats 2"
+        },
+        {
+          "id": "131568",
+          "name": "William Woodward",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 6: plats 2"
+        },
+        {
+          "id": "67697",
+          "name": "William Leckie",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 6: plats 2"
+        },
+        {
+          "id": "46965",
+          "name": "John Healey",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "historicalDetail": "Omgång 3, heat 6: plats 2"
+        },
+        {
+          "id": "66164",
+          "name": "Wal Lambert",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "66171",
+          "name": "Hugh Lambie",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "29714",
+          "name": "Colin Douglas-Smith",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "129180",
+          "name": "Jack Webster",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "25359",
+          "name": "Tom Darcey",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "australia",
+            "noc": "AUS",
+            "name": "Australia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "16274",
+          "name": "Šime Bujas",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "64193",
+          "name": "Stipe Krnčević",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "65691",
+          "name": "Jakov Labura",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "64192",
+          "name": "Daniel Krnčević",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "29838",
+          "name": "Duško Ðorđević",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "91351",
+          "name": "Filas Paraskevaidis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "35340",
+          "name": "Nikos Filippidis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "61041",
+          "name": "Iraklis Klagkas",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "86253",
+          "name": "Nikos Nikolaou",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "32504",
+          "name": "Grigorios Emmanouil",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "greece",
+            "noc": "GRE",
+            "name": "Greece"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "108548",
+          "name": "Carlos Semino",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 4: plats 2"
+        },
+        {
+          "id": "23960",
+          "name": "Carlos Crosta",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 4: plats 2"
+        },
+        {
+          "id": "132753",
+          "name": "Adolfo Yedro",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 4: plats 2"
+        },
+        {
+          "id": "105878",
+          "name": "Ítalo Sartori",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 4: plats 2"
+        },
+        {
+          "id": "13164",
+          "name": "Ricardo Boneo",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 4: plats 2"
+        },
+        {
+          "id": "66788",
+          "name": "Erik Larsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:58.6"
+        },
+        {
+          "id": "85959",
+          "name": "Børge Raahauge Nielsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:58.6"
+        },
+        {
+          "id": "66799",
+          "name": "Henry Larsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:58.6"
+        },
+        {
+          "id": "61596",
+          "name": "Harry Knudsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:58.6"
+        },
+        {
+          "id": "88879",
+          "name": "Ib Olsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "time": "6:58.6"
+        },
+        {
+          "id": "94663",
+          "name": "Jean-Paul Pieddeloup",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 4, heat 1: plats 2"
+        },
+        {
+          "id": "71634",
+          "name": "Réno Lotti",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 4, heat 1: plats 2"
+        },
+        {
+          "id": "local-olympedia-37031",
+          "name": "Gérald Maquat",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 4, heat 1: plats 2"
+        },
+        {
+          "id": "113405",
+          "name": "Jean-Pierre Souche",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 4, heat 1: plats 2"
+        },
+        {
+          "id": "12853",
+          "name": "Marcel Boigegrain",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 4, heat 1: plats 2"
+        },
+        {
+          "id": "133672",
+          "name": "Miklós Zágon",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 4, heat 2: plats 2"
+        },
+        {
+          "id": "84176",
+          "name": "Lajos Nagy",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 4, heat 2: plats 2"
+        },
+        {
+          "id": "106061",
+          "name": "József Sátori",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 4, heat 2: plats 2"
+        },
+        {
+          "id": "84012",
+          "name": "Tibor Nádas",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 4, heat 2: plats 2"
+        },
+        {
+          "id": "135045",
+          "name": "Róbert Zimonyi",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Omgång 4, heat 2: plats 2"
+        },
+        {
+          "id": "95911",
+          "name": "Reginaldo Polloni",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 4, heat 3: plats 2"
+        },
+        {
+          "id": "42008",
+          "name": "Francesco Gotti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 4, heat 3: plats 2"
+        },
+        {
+          "id": "72834",
+          "name": "Renato Macario",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 4, heat 3: plats 2"
+        },
+        {
+          "id": "19436",
+          "name": "Riccardo Cerutti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 4, heat 3: plats 2"
+        },
+        {
+          "id": "17598",
+          "name": "Domenico Cambieri",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 4, heat 3: plats 2"
+        },
+        {
+          "id": "108777",
+          "name": "Arne Serck-Hanssen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "105291",
+          "name": "Gunnar Sandborg",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "43394",
+          "name": "Sigurd Grønli",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "33496",
+          "name": "Willy Evensen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "105273",
+          "name": "Thoralf Sandaker",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "11851",
+          "name": "Erwin Bittmann",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "austria",
+            "noc": "AUT",
+            "name": "Austria"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "111452",
+          "name": "Karl Sitter",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "austria",
+            "noc": "AUT",
+            "name": "Austria"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "36896",
+          "name": "Franz Frauneder",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "austria",
+            "noc": "AUT",
+            "name": "Austria"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "87830",
+          "name": "Theodor Obrietan",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "austria",
+            "noc": "AUT",
+            "name": "Austria"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "100681",
+          "name": "Karl Riedel",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "austria",
+            "noc": "AUT",
+            "name": "Austria"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Eights",
+      "title": "Åtta med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/158096",
+      "source": "Olympedia (https://www.olympedia.org/editions/12/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "122781",
+          "name": "Ian Turner",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "122767",
+          "name": "Dave Turner",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "46016",
+          "name": "Jim Hardy",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "1350",
+          "name": "George Ahlgren",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "16928",
+          "name": "Lloyd Butler",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "15503",
+          "name": "Dave Brown",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "112317",
+          "name": "Justus Smith",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "114132",
+          "name": "John Stack",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "97571",
+          "name": "Ralph Purchase",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "5:56.7"
+        },
+        {
+          "id": "8325",
+          "name": "Chris Barton",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "66599",
+          "name": "Michael Lapage",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "100532",
+          "name": "Guy Richardson",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "11664",
+          "name": "Paul Bircher",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "76228",
+          "name": "Paul Massey",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "70845",
+          "name": "Brian Lloyd",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "79262",
+          "name": "John Meyrick",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "78492",
+          "name": "Paul Mellows",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "26858",
+          "name": "Jack Dearlove",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:06.9"
+        },
+        {
+          "id": "68885",
+          "name": "Kristoffer Lepsøe",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "63689",
+          "name": "Torstein Kråkenes",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "45719",
+          "name": "Hans Egill Hansen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "42338",
+          "name": "Halfdan Gran-Olsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "63687",
+          "name": "Harald Kråkenes",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "84876",
+          "name": "Leif Næss",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "92678",
+          "name": "Thor Pedersen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "81425",
+          "name": "Carl Monssen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "81426",
+          "name": "Sigurd Monssen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:10.3"
+        },
+        {
+          "id": "35461",
+          "name": "Angelo Fioretti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "632",
+          "name": "Mario Acchini",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "74464",
+          "name": "Fortunato Maninetti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "25956",
+          "name": "Bonifacio De Bortoli",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "103184",
+          "name": "Enrico Ruberti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "108934",
+          "name": "Piero Sessa",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "631",
+          "name": "Ezio Acchini",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "38283",
+          "name": "Luigi Gandini",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "7813",
+          "name": "Alessandro Bardelli",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 2"
+        },
+        {
+          "id": "42644",
+          "name": "Peter Green",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "21320",
+          "name": "Robert Christmas",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "42874",
+          "name": "Art Griffiths",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "114651",
+          "name": "Alfred Stefani",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "45361",
+          "name": "Marvin Hammond",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "135534",
+          "name": "Jack Zwirewich",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "77357",
+          "name": "Bill McConnell",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "17633",
+          "name": "Ron Cameron",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "101387",
+          "name": "Walt Robertson",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Omgång 3, heat 2: plats 2"
+        },
+        {
+          "id": "36371",
+          "name": "Felisberto Fortes",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "110750",
+          "name": "Albino Simões Neto",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "102478",
+          "name": "Carlos do Roque",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "26675",
+          "name": "João de Sousa",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "68666",
+          "name": "João Alberto Lemos",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "24630",
+          "name": "Carlos da Benta",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "72933",
+          "name": "José Machado",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "24631",
+          "name": "Ricardo da Benta",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "72937",
+          "name": "Luís Machado",
+          "noc": "POR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "portugal",
+            "noc": "POR",
+            "name": "Portugal"
+          },
+          "historicalDetail": "Omgång 3, heat 3: plats 2"
+        },
+        {
+          "id": "16725",
+          "name": "Otto Burri",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "107653",
+          "name": "Fredy Schultheiss",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "114432",
+          "name": "Franz Starkl",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "107654",
+          "name": "Hans Schultheiss",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "3547",
+          "name": "Arnold Amstutz",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "42356",
+          "name": "Moritz Grand",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "43486",
+          "name": "Peter Gübeli",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "127214",
+          "name": "Eugen Vollmar",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "127465",
+          "name": "Otto Vonlaufen",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Omgång 3, heat 1: plats 3"
+        },
+        {
+          "id": "92541",
+          "name": "Luis Pecchenino",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "1471",
+          "name": "Juan Ángel Aichino",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "17166",
+          "name": "Rubén Cabral",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "14225",
+          "name": "Cristian Bove",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "70311",
+          "name": "Enrique Lingenfelder",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "3266",
+          "name": "Carlos Amado Köhli",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "8579",
+          "name": "Pascual Batista",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "43556",
+          "name": "Mario Güerci",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "34857",
+          "name": "Manuel Fernández",
+          "noc": "ARG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argentina",
+            "noc": "ARG",
+            "name": "Argentina"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 2"
+        },
+        {
+          "id": "130761",
+          "name": "Charles Willumsen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "85990",
+          "name": "Ib Nielsen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "99028",
+          "name": "Niels Rasmussen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "113567",
+          "name": "Gerhardt Sørensen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "32481",
+          "name": "Jarl Emcken",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "62921",
+          "name": "Poul Korup",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "93858",
+          "name": "Børge Hougaard Petersen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "66801",
+          "name": "Holger Larsen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "128364",
+          "name": "Niels Wamberg",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "noc": "DEN",
+            "name": "Denmark"
+          },
+          "historicalDetail": "Omgång 2, heat 2: plats 2"
+        },
+        {
+          "id": "29445",
+          "name": "Paddy Dooley",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "118237",
+          "name": "Robin Tamplin",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "46108",
+          "name": "Paddy Harrold",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "77478",
+          "name": "Barry McDonnell",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "118872",
+          "name": "Danny Taylor",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "45608",
+          "name": "Joe Hanly",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "77501",
+          "name": "Morgan McElligott",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "29771",
+          "name": "Tom Dowdall",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "116243",
+          "name": "Denis Sugrue",
+          "noc": "IRL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ireland",
+            "noc": "IRL",
+            "name": "Ireland"
+          },
+          "historicalDetail": "Omgång 2, heat 3: plats 2"
+        },
+        {
+          "id": "94163",
+          "name": "Mile Petrović",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "87137",
+          "name": "Dane Novičić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "29977",
+          "name": "Sveto Drenovac",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "9158",
+          "name": "Branko Becić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "119081",
+          "name": "Ivan Telesmanić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "92291",
+          "name": "Karlo Pavlenč",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "56049",
+          "name": "Slobodan Jovanović",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "111401",
+          "name": "Bogdan Sirotanović",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "105792",
+          "name": "Predrag Sarić",
+          "noc": "YUG",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yugoslavia",
+            "noc": "YUG",
+            "name": "Yugoslavia"
+          },
+          "historicalDetail": "Omgång 2, heat 1: plats 3"
+        },
+        {
+          "id": "local-olympedia-36947",
+          "name": "Philippe Fauveau",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "106167",
+          "name": "Pierre Sauvestre",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "14184",
+          "name": "Alphonse Bouton",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "5495",
+          "name": "Erik Aschehoug",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "12505",
+          "name": "Jean Bocahut",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "13940",
+          "name": "René Boucher",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "22016",
+          "name": "Pierre Clergerie",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "67660",
+          "name": "Roger Lebranchu",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        },
+        {
+          "id": "68779",
+          "name": "Robert Léon",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Omgång 2, heat 2"
+        }
+      ],
+      "resultProfile": "london-1948-results",
+      "date": "1948-08-09",
+      "note": "Tiderna avser finalen. Placeringar i enskilda heat är inte totalplaceringar."
+    }
+  ]
+}
