@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Roque",
+  "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+  "note": "Kända placeringar och belagda mätvärden.",
+  "events": [
+    {
+      "event": "Roque Men's Singles",
+      "title": "Roque, singel",
+      "sourcePage": "https://www.olympedia.org/results/30600",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "53238",
+          "name": "Charles Jacobus",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 5
+        },
+        {
+          "id": "115733",
+          "name": "Smith Streeter",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 4
+        },
+        {
+          "id": "15484",
+          "name": "Charles Brown",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 2
+        },
+        {
+          "id": "19593",
+          "name": "William Chalfant",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 1
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Vinster",
+      "date": "1904-08-08",
+      "note": "Dubbel serie. Samtliga spelare spelade sex matcher."
+    }
+  ]
+}

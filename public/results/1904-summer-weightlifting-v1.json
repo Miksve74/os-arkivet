@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Weightlifting",
+  "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+  "note": "Kända placeringar och belagda mätvärden.",
+  "events": [
+    {
+      "event": "Weightlifting Men's All-Around Dumbbell Contest",
+      "title": "Mångkamp med hantlar",
+      "sourcePage": "https://www.olympedia.org/results/28513",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "89847",
+          "name": "Oscar Osthoff",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 48
+        },
+        {
+          "id": "131064",
+          "name": "Fred Winters",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 45
+        },
+        {
+          "id": "64683",
+          "name": "Franz Kugler",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 10
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Poäng",
+      "date": "1904-09-03",
+      "note": "Olympedia redovisar Kugler för USA; arkivet behåller hans dåvarande tyska nationalitet."
+    },
+    {
+      "event": "Weightlifting Men's Unlimited, Two Hands",
+      "title": "Tvåhandslyft, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/28512",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "56781",
+          "name": "Periklis Kakousis",
+          "noc": "GRE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 111.7
+        },
+        {
+          "id": "89847",
+          "name": "Oscar Osthoff",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 84.37
+        },
+        {
+          "id": "64683",
+          "name": "Franz Kugler",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 79.61
+        },
+        {
+          "id": "88943",
+          "name": "Oscar Olsen",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 67.81
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Vikt (kg)",
+      "date": "1904-08-31",
+      "note": "Olympedia redovisar Kugler för USA; arkivet behåller hans dåvarande tyska nationalitet."
+    }
+  ]
+}

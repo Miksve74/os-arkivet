@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Swimming",
+  "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+  "note": "Kända placeringar och belagda mätvärden.",
+  "events": [
+    {
+      "event": "Swimming Men's Plunge For Distance",
+      "title": "Längddykning, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4469",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "28347",
+          "name": "Billy Dickey",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 19.05
+        },
+        {
+          "id": "813",
+          "name": "Edgar Adams",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 17.52
+        },
+        {
+          "id": "41713",
+          "name": "Budd Goodwin",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 17.37
+        },
+        {
+          "id": "105058",
+          "name": "Newman Samuel",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 16.76
+        },
+        {
+          "id": "97708",
+          "name": "Charles Pyrah",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 14.02
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Distans (m)",
+      "date": "1904-09-05",
+      "note": "Olympedia klassar längddykning som simhopp; i arkivets grunddata ligger grenen under simning."
+    }
+  ]
+}

@@ -1,0 +1,2090 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Athletics",
+  "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+  "note": "Namngivna startande och kända slutplaceringar. Försöksplaceringar är inte slutplaceringar. Ett streck betyder att noteringen inte är känd. Landskoder följer arkivets grunddata; kända källskillnader anges i noteringarna.",
+  "events": [
+    {
+      "event": "Athletics Men's 60 metres",
+      "title": "60 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56109",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "44773",
+          "name": "Archie Hahn",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Försök 3: 7,2 s",
+          "time": "7.0"
+        },
+        {
+          "id": "49229",
+          "name": "Bill Hogenson",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Försök 2: 7,0 s",
+          "time": "7.2"
+        },
+        {
+          "id": "82594",
+          "name": "Fay Moulton",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Försök 4: 7,2 s",
+          "time": "7.2"
+        },
+        {
+          "id": "12055",
+          "name": "Clyde Blair",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 1: 7,0 s",
+          "time": "7.2"
+        },
+        {
+          "id": "97040",
+          "name": "Meyer Prinstein",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 1: plats 2 · Återkval: 7,2 s"
+        },
+        {
+          "id": "18975",
+          "name": "Frank Castleman",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 2 · Återkval: 7,2 s"
+        },
+        {
+          "id": "58839",
+          "name": "Bobby Kerr",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 2"
+        },
+        {
+          "id": "18665",
+          "name": "Nate Cartmell",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 4: plats 2"
+        },
+        {
+          "id": "101364",
+          "name": "Lawson Robertson",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 3"
+        },
+        {
+          "id": "26456",
+          "name": "Béla Mező",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 4"
+        },
+        {
+          "id": "51096",
+          "name": "Will Hunter",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "95556",
+          "name": "George Poage",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's 100 metres",
+      "title": "100 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56117",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "44773",
+          "name": "Archie Hahn",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Försök 1: 11,4 s",
+          "time": "11.0"
+        },
+        {
+          "id": "18665",
+          "name": "Nate Cartmell",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Försök 3: 11,4 s",
+          "time": "11.2"
+        },
+        {
+          "id": "49229",
+          "name": "Bill Hogenson",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Försök 2: 11,6 s",
+          "time": "11.2"
+        },
+        {
+          "id": "82594",
+          "name": "Fay Moulton",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 2"
+        },
+        {
+          "id": "47061",
+          "name": "Fred Heckwolf",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 2"
+        },
+        {
+          "id": "101364",
+          "name": "Lawson Robertson",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 1: plats 2"
+        },
+        {
+          "id": "26456",
+          "name": "Béla Mező",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 1: plats 3"
+        },
+        {
+          "id": "58839",
+          "name": "Bobby Kerr",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 3"
+        },
+        {
+          "id": "12055",
+          "name": "Clyde Blair",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 3"
+        },
+        {
+          "id": "97040",
+          "name": "Meyer Prinstein",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 4"
+        },
+        {
+          "id": "18975",
+          "name": "Frank Castleman",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 3: plats 4"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-03"
+    },
+    {
+      "event": "Athletics Men's 200 metres",
+      "title": "200 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56123",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "44773",
+          "name": "Archie Hahn",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Försök 1: plats 1",
+          "time": "21.6"
+        },
+        {
+          "id": "18665",
+          "name": "Nate Cartmell",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Försök 1: plats 2",
+          "time": "21.9"
+        },
+        {
+          "id": "49229",
+          "name": "Bill Hogenson",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Försök 2: 22,8 s"
+        },
+        {
+          "id": "82594",
+          "name": "Fay Moulton",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 2"
+        },
+        {
+          "id": "58839",
+          "name": "Bobby Kerr",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 2: plats 3"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-31"
+    },
+    {
+      "event": "Athletics Men's 400 metres",
+      "title": "400 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56128",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "48631",
+          "name": "Harry Hillman",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "49.2"
+        },
+        {
+          "id": "128201",
+          "name": "Frank Waller",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "49.9"
+        },
+        {
+          "id": "43098",
+          "name": "Herman Groman",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "50.0"
+        },
+        {
+          "id": "35782",
+          "name": "Joseph Fleming",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "97040",
+          "name": "Meyer Prinstein",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "95556",
+          "name": "George Poage",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "12055",
+          "name": "Clyde Blair",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "81265",
+          "name": "Percy Molson",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "94865",
+          "name": "Paul Pilgrim",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "103493",
+          "name": "Johannes Runge",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "123330",
+          "name": "George Underwood",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "123959",
+          "name": "Howard Valentine",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's 800 metres",
+      "title": "800 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56129",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "69800",
+          "name": "Jim Lightbody",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:56.0"
+        },
+        {
+          "id": "123959",
+          "name": "Howard Valentine",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:56.3"
+        },
+        {
+          "id": "14897",
+          "name": "Emil Breitkreutz",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:56.4"
+        },
+        {
+          "id": "123330",
+          "name": "George Underwood",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "103493",
+          "name": "Johannes Runge",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "126085",
+          "name": "Bill Verner",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "13197",
+          "name": "George Bonhag",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "22275",
+          "name": "Harvey Cohn",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "26974",
+          "name": "Peter Deer",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "46989",
+          "name": "Lacey Hearn",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "56074",
+          "name": "Johnny Joyce",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "92570",
+          "name": "James Peck",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "94865",
+          "name": "Paul Pilgrim",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-01"
+    },
+    {
+      "event": "Athletics Men's 1,500 metres",
+      "title": "1 500 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56130",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "69800",
+          "name": "Jim Lightbody",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "4:05.4"
+        },
+        {
+          "id": "126085",
+          "name": "Bill Verner",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "4:06.8"
+        },
+        {
+          "id": "46989",
+          "name": "Lacey Hearn",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "83360",
+          "name": "David Munson",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "103493",
+          "name": "Johannes Runge",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "26974",
+          "name": "Peter Deer",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "123959",
+          "name": "Howard Valentine",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "22275",
+          "name": "Harvey Cohn",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "6617",
+          "name": "Charles Bacon",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-03"
+    },
+    {
+      "event": "Athletics Men's Marathon",
+      "title": "Maraton, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56131",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "48426",
+          "name": "Tom Hicks",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:28:53"
+        },
+        {
+          "id": "23066",
+          "name": "Albert Corey",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: FRA",
+          "time": "3:34:52"
+        },
+        {
+          "id": "85594",
+          "name": "Arthur Newton",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:47:33"
+        },
+        {
+          "id": "18685",
+          "name": "Félix Carvajal",
+          "noc": "CUB",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "125814",
+          "name": "Dimitrios Veloulis",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "61462",
+          "name": "David Kneeland",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "14799",
+          "name": "Henry Brawley",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "46564",
+          "name": "Sidney Hatch",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "118774",
+          "name": "Len Taunyane",
+          "noc": "RSA",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "134263",
+          "name": "Christos Zechouritis",
+          "noc": "GRE",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "27962",
+          "name": "Frank Devlin",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "76099",
+          "name": "Jan Mashiani",
+          "noc": "RSA",
+          "rank": 12,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "37658",
+          "name": "John Furla",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "88329",
+          "name": "Andrew Oikonomou",
+          "noc": "GRE",
+          "rank": 14,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "94695",
+          "name": "Frank Pierce",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "78488",
+          "name": "Sammy Mellor",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "18476",
+          "name": "Edward Carr",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "113976",
+          "name": "Mike Spring",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "71500",
+          "name": "John Lordan",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "38709",
+          "name": "William Garcia",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "36547",
+          "name": "Bob Fowler",
+          "noc": "NFL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: NFL"
+        },
+        {
+          "id": "58732",
+          "name": "Thomas Kennedy",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "96310",
+          "name": "Guy Porter",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "36583",
+          "name": "John Foy",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "46151",
+          "name": "Bertie Harris",
+          "noc": "RSA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "124123",
+          "name": "Georgios Vamkaitis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "40096",
+          "name": "Charilaos Giannakas",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "30087",
+          "name": "Georgios Drosos",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "71702",
+          "name": "Georgios Louridas",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "71692",
+          "name": "Ioannis Lougkitsas",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "95100",
+          "name": "Petros Pipilis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "71583",
+          "name": "Fred Lorz",
+          "noc": "USA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-30",
+      "note": "Placeringar och tider är enligt grenkällan. Fred Lorz diskvalificerades och räknas inte som fullföljande."
+    },
+    {
+      "event": "Athletics Men's 110 metres Hurdles",
+      "title": "110 m häck, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56132",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "107619",
+          "name": "Fred Schule",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Försök 1: 16,2 s",
+          "time": "16.0"
+        },
+        {
+          "id": "109719",
+          "name": "Thad Shideler",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Försök 2: plats 2",
+          "time": "16.3"
+        },
+        {
+          "id": "5527",
+          "name": "Lesley Ashburner",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Försök 1: plats 2",
+          "time": "16.4"
+        },
+        {
+          "id": "18975",
+          "name": "Frank Castleman",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Försök 2: 16,2 s"
+        },
+        {
+          "id": "77768",
+          "name": "Ward McLanahan",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 1: plats 3"
+        },
+        {
+          "id": "38759",
+          "name": "Corrie Gardner",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Försök 1: plats 4"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-03"
+    },
+    {
+      "event": "Athletics Men's 200 metres Hurdles",
+      "title": "200 m häck, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56137",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "48631",
+          "name": "Harry Hillman",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "24.6"
+        },
+        {
+          "id": "18975",
+          "name": "Frank Castleman",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "24.9"
+        },
+        {
+          "id": "95556",
+          "name": "George Poage",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "125336",
+          "name": "George Varnell",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "107619",
+          "name": "Fred Schule",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-01"
+    },
+    {
+      "event": "Athletics Men's 400 metres Hurdles",
+      "title": "400 m häck, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56138",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "48631",
+          "name": "Harry Hillman",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "53.0"
+        },
+        {
+          "id": "128201",
+          "name": "Frank Waller",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "53.2"
+        },
+        {
+          "id": "95556",
+          "name": "George Poage",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "avstånd: 30 yards"
+        },
+        {
+          "id": "125336",
+          "name": "George Varnell",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-31"
+    },
+    {
+      "event": "Athletics Men's 2,590 metres Steeplechase",
+      "title": "2 590 m hinder, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56139",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "69800",
+          "name": "Jim Lightbody",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "7:39.6"
+        },
+        {
+          "id": "25055",
+          "name": "John Daly",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "avstånd: 100 yards"
+        },
+        {
+          "id": "85594",
+          "name": "Arthur Newton",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "avstånd: 30 yards"
+        },
+        {
+          "id": "126085",
+          "name": "Bill Verner",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "22275",
+          "name": "Harvey Cohn",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "83360",
+          "name": "David Munson",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "105431",
+          "name": "Richard Sanford",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's 4 mile, Team",
+      "title": "Fyra engelska mil, lag, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56140",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "85594",
+          "name": "Arthur Newton",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nyac",
+            "noc": "USA",
+            "name": "New York Athletic Club"
+          },
+          "historicalDetail": "1 individuella lagpoäng · Individuell tid 21:17,8",
+          "score": 27
+        },
+        {
+          "id": "123330",
+          "name": "George Underwood",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nyac",
+            "noc": "USA",
+            "name": "New York Athletic Club"
+          },
+          "historicalDetail": "5 individuella lagpoäng",
+          "score": 27
+        },
+        {
+          "id": "94865",
+          "name": "Paul Pilgrim",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nyac",
+            "noc": "USA",
+            "name": "New York Athletic Club"
+          },
+          "historicalDetail": "6 individuella lagpoäng",
+          "score": 27
+        },
+        {
+          "id": "123959",
+          "name": "Howard Valentine",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nyac",
+            "noc": "USA",
+            "name": "New York Athletic Club"
+          },
+          "historicalDetail": "7 individuella lagpoäng",
+          "score": 27
+        },
+        {
+          "id": "83360",
+          "name": "David Munson",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nyac",
+            "noc": "USA",
+            "name": "New York Athletic Club"
+          },
+          "historicalDetail": "8 individuella lagpoäng",
+          "score": 27
+        },
+        {
+          "id": "69800",
+          "name": "Jim Lightbody",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "caa",
+            "noc": "MIX",
+            "name": "Chicago Athletic Association"
+          },
+          "historicalDetail": "2 individuella lagpoäng",
+          "score": 28
+        },
+        {
+          "id": "126085",
+          "name": "Bill Verner",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "caa",
+            "noc": "MIX",
+            "name": "Chicago Athletic Association"
+          },
+          "historicalDetail": "3 individuella lagpoäng",
+          "score": 28
+        },
+        {
+          "id": "46989",
+          "name": "Lacey Hearn",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "caa",
+            "noc": "MIX",
+            "name": "Chicago Athletic Association"
+          },
+          "historicalDetail": "4 individuella lagpoäng",
+          "score": 28
+        },
+        {
+          "id": "23066",
+          "name": "Albert Corey",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "caa",
+            "noc": "MIX",
+            "name": "Chicago Athletic Association"
+          },
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: FRA · 9 individuella lagpoäng",
+          "score": 28
+        },
+        {
+          "id": "46564",
+          "name": "Sidney Hatch",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "caa",
+            "noc": "MIX",
+            "name": "Chicago Athletic Association"
+          },
+          "historicalDetail": "10 individuella lagpoäng",
+          "score": 28
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Lagpoäng",
+      "date": "1904-09-03",
+      "note": "Fyra engelska mil som laglopp. Lägre sammanlagd placeringspoäng var bättre."
+    },
+    {
+      "event": "Athletics Men's High Jump",
+      "title": "Höjdhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56141",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "55729",
+          "name": "Sam Jones",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 1.8
+        },
+        {
+          "id": "108919",
+          "name": "Garrett Serviss",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 1.77
+        },
+        {
+          "id": "129393",
+          "name": "Paul Weinstein",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 1.77
+        },
+        {
+          "id": "41402",
+          "name": "Lajos Gönczy",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 1.75
+        },
+        {
+          "id": "37137",
+          "name": "Emil Freymark",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "7886",
+          "name": "Ervin Barker",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 1.7
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's Standing High Jump",
+      "title": "Stående höjdhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56142",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "33557",
+          "name": "Ray Ewry",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 1.6
+        },
+        {
+          "id": "114151",
+          "name": "Joseph Stadler",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 1.44
+        },
+        {
+          "id": "101364",
+          "name": "Lawson Robertson",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 1.44
+        },
+        {
+          "id": "11518",
+          "name": "John Biller",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 1.42
+        },
+        {
+          "id": "41402",
+          "name": "Lajos Gönczy",
+          "noc": "HUN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 1.35
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-08-31"
+    },
+    {
+      "event": "Athletics Men's Long Jump",
+      "title": "Längdhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56144",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "97040",
+          "name": "Meyer Prinstein",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 7.34
+        },
+        {
+          "id": "36750",
+          "name": "Dan Frank",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 6.89
+        },
+        {
+          "id": "114320",
+          "name": "Robert Stangland",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 6.88
+        },
+        {
+          "id": "32637",
+          "name": "Fred Engelhardt",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 6.63
+        },
+        {
+          "id": "124228",
+          "name": "Gilbert Van Cleve",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "44725",
+          "name": "Percy Hagerman",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: CAN"
+        },
+        {
+          "id": "90253",
+          "name": "John Oxley",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "26456",
+          "name": "Béla Mező",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "38759",
+          "name": "Corrie Gardner",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-01"
+    },
+    {
+      "event": "Athletics Men's Pole Vault",
+      "title": "Stavhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56143",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "30987",
+          "name": "Charles Dvorak",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 3.5
+        },
+        {
+          "id": "105038",
+          "name": "LeRoy Samse",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 3.35
+        },
+        {
+          "id": "130470",
+          "name": "Lou Wilkins",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 3.35
+        },
+        {
+          "id": "77768",
+          "name": "Ward McLanahan",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 3.35
+        },
+        {
+          "id": "2836",
+          "name": "Claude Allen",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 3.35
+        },
+        {
+          "id": "29945",
+          "name": "Walter Dray",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "129393",
+          "name": "Paul Weinstein",
+          "noc": "GER",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-03"
+    },
+    {
+      "event": "Athletics Men's Standing Long Jump",
+      "title": "Stående längdhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56145",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "33557",
+          "name": "Ray Ewry",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 3.47
+        },
+        {
+          "id": "60473",
+          "name": "Con King",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 3.27
+        },
+        {
+          "id": "11518",
+          "name": "John Biller",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 3.25
+        },
+        {
+          "id": "35186",
+          "name": "Henry Field",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 3.18
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's Triple Jump",
+      "title": "Tresteg, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56146",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "97040",
+          "name": "Meyer Prinstein",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 14.32
+        },
+        {
+          "id": "32637",
+          "name": "Fred Engelhardt",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 13.9
+        },
+        {
+          "id": "114320",
+          "name": "Robert Stangland",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 13.36
+        },
+        {
+          "id": "37465",
+          "name": "John Fuhrer",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 12.91
+        },
+        {
+          "id": "124228",
+          "name": "Gilbert Van Cleve",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "44725",
+          "name": "Percy Hagerman",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: CAN"
+        },
+        {
+          "id": "55729",
+          "name": "Sam Jones",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-01"
+    },
+    {
+      "event": "Athletics Men's Standing Triple Jump",
+      "title": "Stående tresteg, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56147",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "33557",
+          "name": "Ray Ewry",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 10.54
+        },
+        {
+          "id": "60473",
+          "name": "Con King",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 10.16
+        },
+        {
+          "id": "114151",
+          "name": "Joseph Stadler",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 9.6
+        },
+        {
+          "id": "108919",
+          "name": "Garrett Serviss",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 9.53
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-03"
+    },
+    {
+      "event": "Athletics Men's Shot Put",
+      "title": "Kulstötning, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56148",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "102565",
+          "name": "Ralph Rose",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 14.81
+        },
+        {
+          "id": "22209",
+          "name": "Wesley Coe",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 14.4
+        },
+        {
+          "id": "35106",
+          "name": "Lawrence Feuerbach",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 13.37
+        },
+        {
+          "id": "109597",
+          "name": "Martin Sheridan",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 12.39
+        },
+        {
+          "id": "19538",
+          "name": "Charles Chadwick",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "55321",
+          "name": "Albert Johnson",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "43759",
+          "name": "Jack Guiney",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "39535",
+          "name": "Nikolaos Georgantas",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-08-31"
+    },
+    {
+      "event": "Athletics Men's 56-pound Weight Throw",
+      "title": "Viktkastning, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56151",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "27812",
+          "name": "Étienne Desmarteau",
+          "noc": "CAN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 10.46
+        },
+        {
+          "id": "35717",
+          "name": "John Flanagan",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 10.16
+        },
+        {
+          "id": "80389",
+          "name": "Jim Mitchel",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 10.13
+        },
+        {
+          "id": "47649",
+          "name": "Charles Hennemann",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 9.18
+        },
+        {
+          "id": "19538",
+          "name": "Charles Chadwick",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "102565",
+          "name": "Ralph Rose",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Källan anger uppskattad längd; ej verifierat som mätresultat."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-01"
+    },
+    {
+      "event": "Athletics Men's Discus Throw",
+      "title": "Diskuskastning, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56149",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "109597",
+          "name": "Martin Sheridan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 39.28
+        },
+        {
+          "id": "102565",
+          "name": "Ralph Rose",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 39.28
+        },
+        {
+          "id": "39535",
+          "name": "Nikolaos Georgantas",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 37.68
+        },
+        {
+          "id": "35717",
+          "name": "John Flanagan",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 36.15
+        },
+        {
+          "id": "11518",
+          "name": "John Biller",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "80389",
+          "name": "Jim Mitchel",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-09-03",
+      "note": "Sheridan och Rose hade samma bästa längd, 39,28 m. I skiljekastningen vann Sheridan, 38,97 m mot 36,74 m."
+    },
+    {
+      "event": "Athletics Men's Hammer Throw",
+      "title": "Släggkastning, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56150",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "35717",
+          "name": "John Flanagan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 51.23
+        },
+        {
+          "id": "27992",
+          "name": "John DeWitt",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 50.26
+        },
+        {
+          "id": "102565",
+          "name": "Ralph Rose",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 45.73
+        },
+        {
+          "id": "19538",
+          "name": "Charles Chadwick",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 42.78
+        },
+        {
+          "id": "80389",
+          "name": "Jim Mitchel",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "55321",
+          "name": "Albert Johnson",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Resultat (m)",
+      "date": "1904-08-29"
+    },
+    {
+      "event": "Athletics Men's All-Around Championship",
+      "title": "Mångkamp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/56152",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/sports/ATH)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "59615",
+          "name": "Tom Kiely",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 6036
+        },
+        {
+          "id": "43907",
+          "name": "Adam Gunn",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 5907
+        },
+        {
+          "id": "46029",
+          "name": "Truxtun Hare",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 5813
+        },
+        {
+          "id": "49417",
+          "name": "Jack Holloway",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Källans landskod: USA; arkivets landskod: GBR",
+          "score": 5273
+        },
+        {
+          "id": "21795",
+          "name": "Ellery Clark",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 2778
+        },
+        {
+          "id": "42822",
+          "name": "John Grieb",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 2199
+        },
+        {
+          "id": "32512",
+          "name": "Max Emmerich",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Poäng",
+      "date": "1904-07-04"
+    }
+  ]
+}

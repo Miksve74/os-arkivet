@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Rowing",
+  "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+  "note": "Namngivna deltagare och kända tider och placeringar. En saknad notering har inte uppskattats.",
+  "events": [
+    {
+      "event": "Rowing Men's Single Sculls",
+      "title": "Enkelrodd, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157528",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "42696",
+          "name": "Frank Greer",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "10:08.5"
+        },
+        {
+          "id": "56463",
+          "name": "Jim Juvenal",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "120557",
+          "name": "Constance Titus",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "30434",
+          "name": "Divie Duffield",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Tid",
+      "date": "1904-07-30",
+      "note": "Den samtida Spaldingrapporten anger vinnartiden 10:08,5; Olympedia anger 10:08,6. Tabellen återger samtida tid."
+    },
+    {
+      "event": "Rowing Men's Double Sculls",
+      "title": "Dubbelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157529",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "82985",
+          "name": "John Mulcahy",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Atalanta Boat Club",
+            "noc": "USA"
+          },
+          "time": "10:03.25"
+        },
+        {
+          "id": "125332",
+          "name": "Bill Varley",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Atalanta Boat Club",
+            "noc": "USA"
+          },
+          "time": "10:03.25"
+        },
+        {
+          "id": "77831",
+          "name": "Joseph McLoughlin",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Ravenswood Boat Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "48981",
+          "name": "John Hoben",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Ravenswood Boat Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "99201",
+          "name": "Joe Ravannack",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Independent Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "129534",
+          "name": "John Wells",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Independent Rowing Club",
+            "noc": "USA"
+          }
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Tid",
+      "date": "1904-07-30",
+      "note": "Vinnartiden kommer från Spaldings samtida rapport; tid saknas för övriga båtar."
+    },
+    {
+      "event": "Rowing Men's Coxless Pairs",
+      "title": "Tvåa utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157530",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "34110",
+          "name": "Robert Farnan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Seawanhaka Boat Club",
+            "noc": "USA"
+          },
+          "time": "10:37.0"
+        },
+        {
+          "id": "103779",
+          "name": "Joseph Ryan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Seawanhaka Boat Club",
+            "noc": "USA"
+          },
+          "time": "10:37.0"
+        },
+        {
+          "id": "82985",
+          "name": "John Mulcahy",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Atalanta Boat Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "125332",
+          "name": "Bill Varley",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Atalanta Boat Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "55019",
+          "name": "John Joachim",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "16185",
+          "name": "Joe Buerger",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Tid",
+      "date": "1904-07-29",
+      "note": "Vinnartiden kommer från Spaldings samtida rapport; tid saknas för övriga båtar."
+    },
+    {
+      "event": "Rowing Men's Coxless Fours",
+      "title": "Fyra utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157531",
+      "source": "St. Louis 1904: Olympedias grentabeller och samtida Spaldings almanacka (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "115311",
+          "name": "Arthur Stockhoff",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Century Boat Club",
+            "noc": "USA"
+          },
+          "time": "9:05.75"
+        },
+        {
+          "id": "33015",
+          "name": "Gus Erker",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Century Boat Club",
+            "noc": "USA"
+          },
+          "time": "9:05.75"
+        },
+        {
+          "id": "28476",
+          "name": "George Dietz",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Century Boat Club",
+            "noc": "USA"
+          },
+          "time": "9:05.75"
+        },
+        {
+          "id": "84637",
+          "name": "Al Nasse",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "Century Boat Club",
+            "noc": "USA"
+          },
+          "time": "9:05.75"
+        },
+        {
+          "id": "116187",
+          "name": "Fred Suerig",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Mound City Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "36281",
+          "name": "Martin Formanack",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Mound City Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "3277",
+          "name": "Charles Aman",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Mound City Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "9382",
+          "name": "Mike Begley",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-2",
+            "name": "Mound City Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "127030",
+          "name": "Gus Voerg",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "37046",
+          "name": "John Freitag",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "47241",
+          "name": "Lou Heim",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "30586",
+          "name": "Frank Dummerth",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Western Rowing Club",
+            "noc": "USA"
+          }
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "resultLabel": "Tid",
+      "date": "1904-07-29",
+      "note": "Spaldings samtida tid 9:05,75 visas; Olympedia avrundar till 9:05,8."
+    }
+  ]
+}
