@@ -9,6 +9,7 @@ const match=(r,key)=>["id","name","noc","medal"].every(k=>r[k]===key[k]);
 // This is an event-local validation overlay. It never writes to the pinned
 // DB, the application medal tables, or another event's participation record.
 function applyParisRosters(raw,b){
+ if(b.year==="1972")return require("./munich-1972-rosters.cjs").applyMunich1972Rosters(raw,b);
  if(b.year==="1968")return require("./mexico-1968-rosters.cjs").applyMexico1968Rosters(raw,b);
  if(b.year==="1964")return require("./tokyo-1964-rosters.cjs").applyTokyo1964Rosters(raw,b);
  if(b.year==="1960")return require("./rome-1960-rosters.cjs").applyRome1960Rosters(raw,b);
