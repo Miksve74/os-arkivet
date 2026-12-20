@@ -1,0 +1,1597 @@
+{
+  "schema": 1,
+  "year": "1980",
+  "season": "Summer",
+  "sport": "Equestrianism",
+  "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+  "note": "",
+  "events": [
+    {
+      "event": "Equestrianism Mixed Dressage, Individual",
+      "title": "Dressyr, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185311",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "76900",
+          "name": "Sissy Theurer",
+          "noc": "AUT",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Mon Cherie",
+          "score": 1370
+        },
+        {
+          "id": "63491",
+          "name": "Yury Kovshov",
+          "noc": "URS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Igrok",
+          "score": 1300
+        },
+        {
+          "id": "123167",
+          "name": "Viktor Ugryumov",
+          "noc": "URS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Shkval",
+          "score": 1234
+        },
+        {
+          "id": "80329",
+          "name": "Vera Misevich",
+          "noc": "URS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Plot",
+          "score": 1231
+        },
+        {
+          "id": "65561",
+          "name": "Kyra Kyrklund",
+          "noc": "FIN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Piccolo",
+          "score": 1121
+        },
+        {
+          "id": "29361",
+          "name": "Anghel Donescu",
+          "noc": "ROU",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Dor",
+          "score": 960
+        },
+        {
+          "id": "37860",
+          "name": "Georgi Gadzhev",
+          "noc": "BUL",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Vnimatelen",
+          "score": 881
+        },
+        {
+          "id": "52837",
+          "name": "Svetoslav Ivanov",
+          "noc": "BUL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Aleko",
+          "score": 850
+        },
+        {
+          "id": "74322",
+          "name": "Petar Mandadzhiev",
+          "noc": "BUL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Schibor",
+          "score": 846
+        },
+        {
+          "id": "133673",
+          "name": "Józef Zagor",
+          "noc": "POL",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Helios",
+          "score": 804
+        },
+        {
+          "id": "102537",
+          "name": "Petre Roșca",
+          "noc": "ROU",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Derbist",
+          "score": 741
+        },
+        {
+          "id": "125777",
+          "name": "Dumitru Velicu",
+          "noc": "ROU",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Decebal",
+          "score": 720
+        },
+        {
+          "id": "81864",
+          "name": "Elżbieta Morciniec",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Häst: Sum"
+        },
+        {
+          "id": "128855",
+          "name": "Wanda Wąsowska",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Häst: Damask"
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Poäng",
+      "date": "1980-08-01"
+    },
+    {
+      "event": "Equestrianism Mixed Dressage, Team",
+      "title": "Dressyr, lag",
+      "sourcePage": "https://www.olympedia.org/results/185324",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "63491",
+          "name": "Yury Kovshov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Igrok",
+          "score": 4383
+        },
+        {
+          "id": "123167",
+          "name": "Viktor Ugryumov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Shkval",
+          "score": 4383
+        },
+        {
+          "id": "80329",
+          "name": "Vera Misevich",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Plot",
+          "score": 4383
+        },
+        {
+          "id": "74322",
+          "name": "Petar Mandadzhiev",
+          "noc": "BUL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Schibor",
+          "score": 3580
+        },
+        {
+          "id": "52837",
+          "name": "Svetoslav Ivanov",
+          "noc": "BUL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Aleko",
+          "score": 3580
+        },
+        {
+          "id": "37860",
+          "name": "Georgi Gadzhev",
+          "noc": "BUL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Vnimatelen",
+          "score": 3580
+        },
+        {
+          "id": "29361",
+          "name": "Anghel Donescu",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Dor",
+          "score": 3346
+        },
+        {
+          "id": "125777",
+          "name": "Dumitru Velicu",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Decebal",
+          "score": 3346
+        },
+        {
+          "id": "102537",
+          "name": "Petre Roșca",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Derbist",
+          "score": 3346
+        },
+        {
+          "id": "133673",
+          "name": "Józef Zagor",
+          "noc": "POL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Helios",
+          "score": 2945
+        },
+        {
+          "id": "81864",
+          "name": "Elżbieta Morciniec",
+          "noc": "POL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Sum",
+          "score": 2945
+        },
+        {
+          "id": "128855",
+          "name": "Wanda Wąsowska",
+          "noc": "POL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Damask",
+          "score": 2945
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Poäng",
+      "date": "1980-07-31"
+    },
+    {
+      "event": "Equestrianism Mixed Three-Day Event, Individual",
+      "title": "Fälttävlan, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185301",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "102206",
+          "name": "Federico Roman",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Rossinan",
+          "score": 108.6
+        },
+        {
+          "id": "12280",
+          "name": "Aleksandr Blinov",
+          "noc": "URS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Galzun",
+          "score": 120.8
+        },
+        {
+          "id": "104828",
+          "name": "Yury Salnikov",
+          "noc": "URS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Pintset",
+          "score": 151.6
+        },
+        {
+          "id": "127195",
+          "name": "Valery Volkov",
+          "noc": "URS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Tskheti",
+          "score": 184.6
+        },
+        {
+          "id": "29346",
+          "name": "Tsvetan Donchev",
+          "noc": "BUL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Medisson",
+          "score": 185.8
+        },
+        {
+          "id": "117670",
+          "name": "Mirosław Szłapka",
+          "noc": "POL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Erywan",
+          "score": 241.8
+        },
+        {
+          "id": "18722",
+          "name": "Anna Casagrande",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Daleye",
+          "score": 266.2
+        },
+        {
+          "id": "102214",
+          "name": "Mauro Roman",
+          "noc": "ITA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Dourakine 4",
+          "score": 281.4
+        },
+        {
+          "id": "107945",
+          "name": "Marina Sciocchetti",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Rohan de Lechereo",
+          "score": 308.4
+        },
+        {
+          "id": "78626",
+          "name": "Manuel Mendívil",
+          "noc": "MEX",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Remember",
+          "score": 319.75
+        },
+        {
+          "id": "102002",
+          "name": "Sergey Rogozhin",
+          "noc": "URS",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Gelespont",
+          "score": 338.8
+        },
+        {
+          "id": "7789",
+          "name": "David Bárcena",
+          "noc": "MEX",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Bombona",
+          "score": 362.5
+        },
+        {
+          "id": "130265",
+          "name": "Jacek Wierzchowiecki",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Bastion",
+          "score": 411.8
+        },
+        {
+          "id": "24105",
+          "name": "László Cseresnyés",
+          "noc": "HUN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Fapipa",
+          "score": 436.2
+        },
+        {
+          "id": "93418",
+          "name": "José Luis Pérez Soto",
+          "noc": "MEX",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Quelite",
+          "score": 490.6
+        },
+        {
+          "id": "43256",
+          "name": "István Grózner",
+          "noc": "HUN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Biboros",
+          "score": 498.6
+        },
+        {
+          "id": "50104",
+          "name": "Zoltán Horváth",
+          "noc": "HUN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Lamour",
+          "score": 668.6
+        },
+        {
+          "id": "59436",
+          "name": "Dimo Hristov",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Bogez"
+        },
+        {
+          "id": "54003",
+          "name": "Stanisław Jasiński",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Hangar"
+        },
+        {
+          "id": "104034",
+          "name": "Dzhenko Sabev",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Normativ"
+        },
+        {
+          "id": "125576",
+          "name": "Fabián Vázquez",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Cocaleco"
+        },
+        {
+          "id": "88578",
+          "name": "Mihály Oláh",
+          "noc": "HUN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Ados"
+        },
+        {
+          "id": "25483",
+          "name": "Trifon Datsinski",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Mentor-2"
+        },
+        {
+          "id": "59167",
+          "name": "Gulam Mohammad Khan",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: I-Am-It"
+        },
+        {
+          "id": "111033",
+          "name": "Darya Singh",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Bobby"
+        },
+        {
+          "id": "1366",
+          "name": "Jitendarjit Singh Ahluwalia",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Shiwalik"
+        },
+        {
+          "id": "25267",
+          "name": "Jacek Daniluk",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Len"
+        },
+        {
+          "id": "59153",
+          "name": "Hussain Khan",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Rajdoot"
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Felpoäng",
+      "date": "1980-07-27",
+      "note": "De ursprungliga, teckenförsedda poängen redovisas per resultat."
+    },
+    {
+      "event": "Equestrianism Mixed Three-Day Event, Team",
+      "title": "Fälttävlan, lag",
+      "sourcePage": "https://www.olympedia.org/results/185306",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "12280",
+          "name": "Aleksandr Blinov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Galzun",
+          "score": 457
+        },
+        {
+          "id": "104828",
+          "name": "Yury Salnikov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Pintset",
+          "score": 457
+        },
+        {
+          "id": "127195",
+          "name": "Valery Volkov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Tskheti",
+          "score": 457
+        },
+        {
+          "id": "102002",
+          "name": "Sergey Rogozhin",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Gelespont · räknades inte i lagresultatet",
+          "score": 457
+        },
+        {
+          "id": "102206",
+          "name": "Federico Roman",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Häst: Rossinan",
+          "score": 656.2
+        },
+        {
+          "id": "18722",
+          "name": "Anna Casagrande",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Häst: Daleye",
+          "score": 656.2
+        },
+        {
+          "id": "102214",
+          "name": "Mauro Roman",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Häst: Dourakine 4",
+          "score": 656.2
+        },
+        {
+          "id": "107945",
+          "name": "Marina Sciocchetti",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "historicalDetail": "Häst: Rohan de Lechereo · räknades inte i lagresultatet",
+          "score": 656.2
+        },
+        {
+          "id": "78626",
+          "name": "Manuel Mendívil",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Remember",
+          "score": 1172.85
+        },
+        {
+          "id": "7789",
+          "name": "David Bárcena",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Bombona",
+          "score": 1172.85
+        },
+        {
+          "id": "93418",
+          "name": "José Luis Pérez Soto",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Quelite",
+          "score": 1172.85
+        },
+        {
+          "id": "125576",
+          "name": "Fabián Vázquez",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Cocaleco · räknades inte i lagresultatet · bröt individuellt",
+          "score": 1172.85
+        },
+        {
+          "id": "24105",
+          "name": "László Cseresnyés",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Fapipa",
+          "score": 1603.4
+        },
+        {
+          "id": "43256",
+          "name": "István Grózner",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Biboros",
+          "score": 1603.4
+        },
+        {
+          "id": "50104",
+          "name": "Zoltán Horváth",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Lamour",
+          "score": 1603.4
+        },
+        {
+          "id": "88578",
+          "name": "Mihály Oláh",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Ados · bröt individuellt",
+          "score": 1603.4
+        },
+        {
+          "id": "117670",
+          "name": "Mirosław Szłapka",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Erywan"
+        },
+        {
+          "id": "130265",
+          "name": "Jacek Wierzchowiecki",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Bastion"
+        },
+        {
+          "id": "25267",
+          "name": "Jacek Daniluk",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Len · bröt individuellt"
+        },
+        {
+          "id": "54003",
+          "name": "Stanisław Jasiński",
+          "noc": "POL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Hangar"
+        },
+        {
+          "id": "29346",
+          "name": "Tsvetan Donchev",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Medisson"
+        },
+        {
+          "id": "59436",
+          "name": "Dimo Hristov",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Bogez · bröt individuellt"
+        },
+        {
+          "id": "104034",
+          "name": "Dzhenko Sabev",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Normativ"
+        },
+        {
+          "id": "25483",
+          "name": "Trifon Datsinski",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Mentor-2"
+        },
+        {
+          "id": "59167",
+          "name": "Gulam Mohammad Khan",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "india",
+            "noc": "IND",
+            "name": "India"
+          },
+          "historicalDetail": "Häst: I-Am-It"
+        },
+        {
+          "id": "59153",
+          "name": "Hussain Khan",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "india",
+            "noc": "IND",
+            "name": "India"
+          },
+          "historicalDetail": "Häst: Rajdoot"
+        },
+        {
+          "id": "1366",
+          "name": "Jitendarjit Singh Ahluwalia",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "india",
+            "noc": "IND",
+            "name": "India"
+          },
+          "historicalDetail": "Häst: Shiwalik"
+        },
+        {
+          "id": "111033",
+          "name": "Darya Singh",
+          "noc": "IND",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "india",
+            "noc": "IND",
+            "name": "India"
+          },
+          "historicalDetail": "Häst: Bobby"
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Felpoäng",
+      "date": "1980-07-27",
+      "note": "De ursprungliga, teckenförsedda poängen redovisas per resultat."
+    },
+    {
+      "event": "Equestrianism Mixed Jumping, Individual",
+      "title": "Banhoppning, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185325",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "63506",
+          "name": "Jan Kowalczyk",
+          "noc": "POL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Artemor",
+          "score": 8
+        },
+        {
+          "id": "62857",
+          "name": "Nikolay Korolkov",
+          "noc": "URS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Espadron",
+          "score": 9.5
+        },
+        {
+          "id": "93333",
+          "name": "Joaquín Pérez",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Alymony",
+          "score": 12
+        },
+        {
+          "id": "78614",
+          "name": "Oswaldo Méndez",
+          "noc": "GUA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Pampa",
+          "score": 12
+        },
+        {
+          "id": "95674",
+          "name": "Viktor Poganovsky",
+          "noc": "URS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Topky",
+          "score": 15.5
+        },
+        {
+          "id": "46293",
+          "name": "Wiesław Hartman",
+          "noc": "POL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Norton",
+          "score": 16
+        },
+        {
+          "id": "48332",
+          "name": "Barnabás Hevesy",
+          "noc": "HUN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Bohem",
+          "score": 24
+        },
+        {
+          "id": "63575",
+          "name": "Marian Kozicki",
+          "noc": "POL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Bremen",
+          "score": 24.5
+        },
+        {
+          "id": "21400",
+          "name": "Vyacheslav Chukanov",
+          "noc": "URS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Gepatit",
+          "score": 24.75
+        },
+        {
+          "id": "92314",
+          "name": "Boris Pavlov",
+          "noc": "BUL",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Montblanc",
+          "score": 26.5
+        },
+        {
+          "id": "123897",
+          "name": "Alberto Valdés Lacarra",
+          "noc": "MEX",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Lady Mirka",
+          "score": 28
+        },
+        {
+          "id": "129246",
+          "name": "Christopher Wegelius",
+          "noc": "FIN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Monday Morning",
+          "score": 30.25
+        },
+        {
+          "id": "28595",
+          "name": "Nikola Dimitrov",
+          "noc": "BUL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Vals",
+          "score": 36.25
+        },
+        {
+          "id": "64305",
+          "name": "Ferenc Krucsó",
+          "noc": "HUN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Vadrozsa",
+          "score": 40.25
+        },
+        {
+          "id": "39491",
+          "name": "Dimitar Genov",
+          "noc": "BUL",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Makbet"
+        },
+        {
+          "id": "41307",
+          "name": "Jesús Gómez",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalDetail": "Diskvalificerad."
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Felpoäng",
+      "date": "1980-08-03"
+    },
+    {
+      "event": "Equestrianism Mixed Jumping, Team",
+      "title": "Banhoppning, lag",
+      "sourcePage": "https://www.olympedia.org/results/185328",
+      "source": "Moskva 1980: officiella historiska tävlingsprotokoll (https://www.olympedia.org/editions/20/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "21400",
+          "name": "Vyacheslav Chukanov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Gepatit",
+          "score": 20.25
+        },
+        {
+          "id": "95674",
+          "name": "Viktor Poganovsky",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Topky",
+          "score": 20.25
+        },
+        {
+          "id": "5637",
+          "name": "Viktor Asmayev",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Reis",
+          "score": 20.25
+        },
+        {
+          "id": "62857",
+          "name": "Nikolay Korolkov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "soviet-union",
+            "noc": "URS",
+            "name": "Soviet Union"
+          },
+          "historicalDetail": "Häst: Espadron",
+          "score": 20.25
+        },
+        {
+          "id": "63506",
+          "name": "Jan Kowalczyk",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Artemor",
+          "score": 56
+        },
+        {
+          "id": "46293",
+          "name": "Wiesław Hartman",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Norton",
+          "score": 56
+        },
+        {
+          "id": "63575",
+          "name": "Marian Kozicki",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Bremen",
+          "score": 56
+        },
+        {
+          "id": "12474",
+          "name": "Janusz Bobik",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "poland",
+            "noc": "POL",
+            "name": "Poland"
+          },
+          "historicalDetail": "Häst: Szampan",
+          "score": 56
+        },
+        {
+          "id": "93333",
+          "name": "Joaquín Pérez",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Alymony",
+          "score": 59.75
+        },
+        {
+          "id": "123897",
+          "name": "Alberto Valdés Lacarra",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Lady Mirka",
+          "score": 59.75
+        },
+        {
+          "id": "118964",
+          "name": "Gerardo Tazzer",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Caribe",
+          "score": 59.75
+        },
+        {
+          "id": "41307",
+          "name": "Jesús Gómez",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Massacre",
+          "score": 59.75
+        },
+        {
+          "id": "48332",
+          "name": "Barnabás Hevesy",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Bohem",
+          "score": 124
+        },
+        {
+          "id": "64305",
+          "name": "Ferenc Krucsó",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Vadrozsa",
+          "score": 124
+        },
+        {
+          "id": "125345",
+          "name": "József Varró",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Gambrinus",
+          "score": 124
+        },
+        {
+          "id": "7367",
+          "name": "András Balogi",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungary",
+            "noc": "HUN",
+            "name": "Hungary"
+          },
+          "historicalDetail": "Häst: Artemis",
+          "score": 124
+        },
+        {
+          "id": "14389",
+          "name": "Alexandru Bozan",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Prejmer",
+          "score": 150.5
+        },
+        {
+          "id": "125751",
+          "name": "Dumitru Velea",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Fudul",
+          "score": 150.5
+        },
+        {
+          "id": "96137",
+          "name": "Dania Popescu",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Sonor",
+          "score": 150.5
+        },
+        {
+          "id": "96121",
+          "name": "Ioan Popa",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "romania",
+            "noc": "ROU",
+            "name": "Romania"
+          },
+          "historicalDetail": "Häst: Licurici",
+          "score": 150.5
+        },
+        {
+          "id": "28595",
+          "name": "Nikola Dimitrov",
+          "noc": "BUL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Vals",
+          "score": 159.5
+        },
+        {
+          "id": "39491",
+          "name": "Dimitar Genov",
+          "noc": "BUL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Makbet",
+          "score": 159.5
+        },
+        {
+          "id": "92314",
+          "name": "Boris Pavlov",
+          "noc": "BUL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Montblanc",
+          "score": 159.5
+        },
+        {
+          "id": "56530",
+          "name": "Hristo Kachev",
+          "noc": "BUL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bulgaria",
+            "noc": "BUL",
+            "name": "Bulgaria"
+          },
+          "historicalDetail": "Häst: Povod",
+          "score": 159.5
+        }
+      ],
+      "resultProfile": "moscow-1980-results",
+      "resultLabel": "Felpoäng",
+      "date": "1980-07-29"
+    }
+  ]
+}
