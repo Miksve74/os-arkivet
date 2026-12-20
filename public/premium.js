@@ -469,9 +469,8 @@ function pumpPortraits(){
  while(portraitsRunning<3&&portraitQueue.length){
   const {p,frame}=portraitQueue.shift();if(!frame.isConnected)continue;portraitsRunning++
   ;(async()=>{try{
-   const {homePortrait}=await import('./athlete-profile.js')
    let photo=verifiedTopProfile(p.records)?.photo
-   if(!photo){if(!profilesReady)await archiveLoadPromise;if(!frame.isConnected)return;photo=await homePortrait(personIndex.get(p.id)||p)}
+   if(!photo){const {homePortrait}=await import('./athlete-profile.js');if(!profilesReady)await archiveLoadPromise;if(!frame.isConnected)return;photo=await homePortrait(personIndex.get(p.id)||p)}
    if(!photo||!frame.isConnected)return
    const img=new Image();img.alt=photo.caption||'';img.decoding='async'
    img.onload=()=>{
@@ -479,7 +478,7 @@ function pumpPortraits(){
     frame.append(img)
     if(photo.illustration){const label=document.createElement('span');label.className='portrait-caption';label.textContent='Sportbild';label.title=photo.caption;frame.append(label)}
     const credit=document.createElement('span')
-    credit.textContent=p.name+' · '+(photo.caption?photo.caption+' · ':'')+(photo.author||'Wikimedia Commons')+' · '+[photo.short,photo.source,photo.url].filter(Boolean).join(' · ')
+    credit.textContent=p.name+' · '+(photo.caption?photo.caption+' · ':'')+(photo.author||'Wikimedia Commons')+' · '+[photo.short,photo.source,photo.url,photo.edit].filter(Boolean).join(' · ')
     if(!portraitCredits.has(credit.textContent)){portraitCredits.add(credit.textContent);get('#credits').append(credit,document.createElement('br'))}
    }
    img.src=photo.src

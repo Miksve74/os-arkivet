@@ -39,7 +39,8 @@ export const topProfiles={
       "title": "Michael Phelps",
       "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
       "wikidata": "https://www.wikidata.org/wiki/Q39562"
-    }
+    },
+    "frontPage": true
   },
   "67046": {
     "name": "Larysa Semenivna Latynina (Diriy-)",
@@ -80,7 +81,8 @@ export const topProfiles={
       "title": "Larisa Latynina",
       "url": "https://en.wikipedia.org/wiki/Larisa_Latynina",
       "wikidata": "https://www.wikidata.org/wiki/Q22102"
-    }
+    },
+    "frontPage": true
   },
   "4198": {
     "name": "Nikolay Yefimovich Andrianov",
@@ -124,7 +126,8 @@ export const topProfiles={
       "title": "Nikolai Andrianov",
       "url": "https://en.wikipedia.org/wiki/Nikolai_Andrianov",
       "wikidata": "https://www.wikidata.org/wiki/Q219309"
-    }
+    },
+    "frontPage": true
   },
   "136452": {
     "name": "Johannes Høsflot Klæbo",
@@ -162,10 +165,14 @@ export const topProfiles={
         ]
       },
       "text": "Johannes Høsflot Klæbo representerar Byåsen IL och har nått stora framgångar både i sprint och på längre distanser. Han slog igenom internationellt i världscupen som ung åkare, och vann tre guld redan vid sin OS-debut i Pyeongchang 2018. I Trondheim 2025 vann han samtliga sex herrgrenar vid skid-VM.",
-      "title": "Johannes Høsflot Klæbo",
+      "title": "Johannes Klæbo",
       "url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
       "wikidata": "https://www.wikidata.org/wiki/Q19376368"
-    }
+    },
+    "frontPage": true,
+    "aliases": [
+      "Johannes Høsflot Klæbo"
+    ]
   },
   "11951": {
     "name": "Ole Einar Bjørndalen",
@@ -206,7 +213,8 @@ export const topProfiles={
       "title": "Ole Einar Bjørndalen",
       "url": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
       "wikidata": "https://www.wikidata.org/wiki/Q189408"
-    }
+    },
+    "frontPage": true
   },
   "109161": {
     "name": "Borys Anfiyanovych Shakhlin",
@@ -250,7 +258,8 @@ export const topProfiles={
       "title": "Boris Shakhlin",
       "url": "https://en.wikipedia.org/wiki/Boris_Shakhlin",
       "wikidata": "https://www.wikidata.org/wiki/Q312645"
-    }
+    },
+    "frontPage": true
   },
   "74420": {
     "name": "Edoardo Mangiarotti",
@@ -294,7 +303,8 @@ export const topProfiles={
       "title": "Edoardo Mangiarotti",
       "url": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti",
       "wikidata": "https://www.wikidata.org/wiki/Q352640"
-    }
+    },
+    "frontPage": true
   },
   "89187": {
     "name": "Takashi Ono",
@@ -332,10 +342,14 @@ export const topProfiles={
         ]
       },
       "text": "Takashi Ono tävlade för Japan i artistisk gymnastik vid fyra raka OS mellan 1952 och 1964. Han hade särskilda framgångar i räck och hopp och spelade också en central roll i det japanska landslagets utveckling. Vid spelen i Tokyo 1964 tävlade han på hemmaplan.",
-      "title": "Takashi Ono (gymnast)",
+      "title": "Takashi Ono",
       "url": "https://en.wikipedia.org/wiki/Takashi_Ono_(gymnast)",
       "wikidata": "https://www.wikidata.org/wiki/Q372171"
-    }
+    },
+    "frontPage": true,
+    "aliases": [
+      "Takashi Ono"
+    ]
   },
   "87390": {
     "name": "Paavo Johannes Nurmi",
@@ -379,7 +393,8 @@ export const topProfiles={
       "title": "Paavo Nurmi",
       "url": "https://en.wikipedia.org/wiki/Paavo_Nurmi",
       "wikidata": "https://www.wikidata.org/wiki/Q101942"
-    }
+    },
+    "frontPage": true
   },
   "35550": {
     "name": "Birgit Fischer-Schmidt",
@@ -421,7 +436,8 @@ export const topProfiles={
       "title": "Birgit Fischer",
       "url": "https://en.wikipedia.org/wiki/Birgit_Fischer",
       "wikidata": "https://www.wikidata.org/wiki/Q2151006"
-    }
+    },
+    "frontPage": true
   },
   "local-fis-12150": {
     "name": "Bjørn Dæhlie",
@@ -462,7 +478,8 @@ export const topProfiles={
       "title": "Bjørn Dæhlie",
       "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie",
       "wikidata": "https://www.wikidata.org/wiki/Q217505"
-    }
+    },
+    "frontPage": true
   },
   "119922": {
     "name": "Jennifer Elisabeth \"Jenny\" Thompson (-Cumpelik)",
@@ -505,7 +522,8 @@ export const topProfiles={
       "title": "Jenny Thompson",
       "url": "https://en.wikipedia.org/wiki/Jenny_Thompson",
       "wikidata": "https://www.wikidata.org/wiki/Q231011"
-    }
+    },
+    "frontPage": true
   },
   "57998": {
     "name": "Sawao Kato",
@@ -546,7 +564,8 @@ export const topProfiles={
       "title": "Sawao Katō",
       "url": "https://en.wikipedia.org/wiki/Sawao_Kat%C5%8D",
       "wikidata": "https://www.wikidata.org/wiki/Q312684"
-    }
+    },
+    "frontPage": true
   },
   "70965": {
     "name": "Ryan Steven Lochte",
@@ -587,7 +606,8 @@ export const topProfiles={
       "title": "Ryan Lochte",
       "url": "https://en.wikipedia.org/wiki/Ryan_Lochte",
       "wikidata": "https://www.wikidata.org/wiki/Q201517"
-    }
+    },
+    "frontPage": true
   },
   "121258": {
     "name": "Dara Grace Torres (-Hoffman, -Minas)",
@@ -628,7 +648,8 @@ export const topProfiles={
       "title": "Dara Torres",
       "url": "https://en.wikipedia.org/wiki/Dara_Torres",
       "wikidata": "https://www.wikidata.org/wiki/Q229926"
-    }
+    },
+    "frontPage": true
   },
   "85286": {
     "name": "Aleksey Yuryevich Nemov",
@@ -663,10 +684,14 @@ export const topProfiles={
         ]
       },
       "text": "Aleksej Nemov var en rysk gymnast som nådde stora framgångar under 1990-talet och början av 2000-talet. I Sydney 2000 vann han den individuella mångkampen, efter att också ha blivit en av de främsta gymnasterna i Atlanta 1996. Han vann dessutom flera världs- och europamästerskapstitlar.",
-      "title": "Alexei Nemov",
+      "title": "Aleksej Nemov",
       "url": "https://en.wikipedia.org/wiki/Alexei_Nemov",
       "wikidata": "https://www.wikidata.org/wiki/Q375537"
-    }
+    },
+    "frontPage": true,
+    "aliases": [
+      "Alexei Nemov"
+    ]
   },
   "36154": {
     "name": "Arianna Fontana",
@@ -707,7 +732,8 @@ export const topProfiles={
       "title": "Arianna Fontana",
       "url": "https://en.wikipedia.org/wiki/Arianna_Fontana",
       "wikidata": "https://www.wikidata.org/wiki/Q259815"
-    }
+    },
+    "frontPage": true
   },
   "23426": {
     "name": "Natalie Anne Coughlin (-Hall)",
@@ -748,7 +774,8 @@ export const topProfiles={
       "title": "Natalie Coughlin",
       "url": "https://en.wikipedia.org/wiki/Natalie_Coughlin",
       "wikidata": "https://www.wikidata.org/wiki/Q229937"
-    }
+    },
+    "frontPage": true
   },
   "113912": {
     "name": "Mark Andrew Spitz",
@@ -789,7 +816,8 @@ export const topProfiles={
       "title": "Mark Spitz",
       "url": "https://en.wikipedia.org/wiki/Mark_Spitz",
       "wikidata": "https://www.wikidata.org/wiki/Q180748"
-    }
+    },
+    "frontPage": true
   },
   "11642": {
     "name": "Matthew Nicholas \"Matt\" Biondi",
@@ -830,7 +858,8 @@ export const topProfiles={
       "title": "Matt Biondi",
       "url": "https://en.wikipedia.org/wiki/Matt_Biondi",
       "wikidata": "https://www.wikidata.org/wiki/Q177969"
-    }
+    },
+    "frontPage": true
   },
   "18826": {
     "name": "Vra slavsk (-Odloilov)",
@@ -874,7 +903,8 @@ export const topProfiles={
       "title": "Věra Čáslavská",
       "url": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1",
       "wikidata": "https://www.wikidata.org/wiki/Q229503"
-    }
+    },
+    "frontPage": true
   },
   "21402": {
     "name": "Viktor Ivanovych Chukarin",
@@ -918,7 +948,8 @@ export const topProfiles={
       "title": "Viktor Chukarin",
       "url": "https://en.wikipedia.org/wiki/Viktor_Chukarin",
       "wikidata": "https://www.wikidata.org/wiki/Q360658"
-    }
+    },
+    "frontPage": true
   },
   "89706": {
     "name": "Carl Townsend Osburn",
@@ -962,7 +993,8 @@ export const topProfiles={
       "title": "Carl Osburn",
       "url": "https://en.wikipedia.org/wiki/Carl_Osburn",
       "wikidata": "https://www.wikidata.org/wiki/Q726114"
-    }
+    },
+    "frontPage": true
   },
   "33557": {
     "name": "Raymond Clarence \"Ray\" Ewry",
@@ -1006,7 +1038,8 @@ export const topProfiles={
       "title": "Ray Ewry",
       "url": "https://en.wikipedia.org/wiki/Ray_Ewry",
       "wikidata": "https://www.wikidata.org/wiki/Q52674"
-    }
+    },
+    "frontPage": true
   },
   "69210": {
     "name": "Frederick Carlton \"Carl\" Lewis",
@@ -1047,7 +1080,8 @@ export const topProfiles={
       "title": "Carl Lewis",
       "url": "https://en.wikipedia.org/wiki/Carl_Lewis",
       "wikidata": "https://www.wikidata.org/wiki/Q131237"
-    }
+    },
+    "frontPage": true
   },
   "39726": {
     "name": "Aladr Gerevich (-Gerei)",
@@ -1091,7 +1125,8 @@ export const topProfiles={
       "title": "Aladár Gerevich",
       "url": "https://en.wikipedia.org/wiki/Alad%C3%A1r_Gerevich",
       "wikidata": "https://www.wikidata.org/wiki/Q312971"
-    }
+    },
+    "frontPage": true
   },
   "124694": {
     "name": "Gerard Theodor Hubert Van Innis",
@@ -1135,7 +1170,8 @@ export const topProfiles={
       "title": "Hubert Van Innis",
       "url": "https://en.wikipedia.org/wiki/Hubert_Van_Innis",
       "wikidata": "https://www.wikidata.org/wiki/Q467653"
-    }
+    },
+    "frontPage": true
   },
   "129726": {
     "name": "Isabelle Regina Werth",
@@ -1176,7 +1212,8 @@ export const topProfiles={
       "title": "Isabell Werth",
       "url": "https://en.wikipedia.org/wiki/Isabell_Werth",
       "wikidata": "https://www.wikidata.org/wiki/Q238769"
-    }
+    },
+    "frontPage": true
   },
   "11943": {
     "name": "Marit Bjørgen",
@@ -1217,7 +1254,8 @@ export const topProfiles={
       "title": "Marit Bjørgen",
       "url": "https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
       "wikidata": "https://www.wikidata.org/wiki/Q216256"
-    }
+    },
+    "frontPage": true
   },
   "84381": {
     "name": "Akinori Nakayama",
@@ -1261,7 +1299,8 @@ export const topProfiles={
       "title": "Akinori Nakayama",
       "url": "https://en.wikipedia.org/wiki/Akinori_Nakayama",
       "wikidata": "https://www.wikidata.org/wiki/Q360661"
-    }
+    },
+    "frontPage": true
   },
   "13029": {
     "name": "Usain St. Leo Bolt",
@@ -1343,7 +1382,8 @@ export const topProfiles={
       "title": "Charlotte Kalla",
       "url": "https://en.wikipedia.org/wiki/Charlotte_Kalla",
       "wikidata": "https://www.wikidata.org/wiki/Q233270"
-    }
+    },
+    "frontPage": true
   },
   "11495": {
     "name": "Simone Arianne Biles",
@@ -1463,6 +1503,982 @@ export const topProfiles={
       "title": "Sarah Sjöström",
       "url": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m",
       "wikidata": "https://www.wikidata.org/wiki/Q235315"
+    }
+  },
+  "109416": {
+    "name": "Vitaly Scherbo",
+    "sport": "Gymnastics",
+    "nocs": [
+      "EUN",
+      "BLR"
+    ],
+    "qid": "Q299095",
+    "birth": {
+      "iso": "1972-01-13",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Vitaly Shcherbo",
+      "Vitali Shcherba",
+      "Vitaly Shcherba"
+    ],
+    "curated": {
+      "title": "Vitaly Scherbo",
+      "text": "",
+      "story": {
+        "heading": "Sex guld i Barcelona",
+        "paragraphs": [
+          "I Barcelona 1992 tog han sex guld, ett med laget och fem individuellt. Fyra år senare tog han OS-medaljer för Belarus."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/29462"
+    },
+    "photo": null
+  },
+  "45039": {
+    "name": "Gary Hall Jr.",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q353966",
+    "birth": {
+      "iso": "1974-09-26",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Gary Hall, Jr."
+    ],
+    "curated": {
+      "title": "Gary Hall Jr.",
+      "text": "",
+      "story": {
+        "heading": "Två raka sprintguld",
+        "paragraphs": [
+          "Han delade guldet på 50 meter frisim med landsmannen Anthony Ervin i Sydney 2000. I Aten 2004 försvarade han titeln på egen hand."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/51378"
+    },
+    "photo": null
+  },
+  "58489": {
+    "name": "Ágnes Keleti",
+    "sport": "Gymnastics",
+    "nocs": [
+      "HUN"
+    ],
+    "qid": "Q233572",
+    "birth": {
+      "iso": "1921-01-09",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Ágnes Keleti-Sárkány",
+      "Keleti Ágnes"
+    ],
+    "curated": {
+      "title": "Ágnes Keleti",
+      "text": "",
+      "story": {
+        "heading": "Fyra guld i Melbourne",
+        "paragraphs": [
+          "I Melbourne 1956 vann hon bom, barr, fristående och lagtävlingen med handredskap. Hon var 35 år när hon tog de fyra gulden."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/28630"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-58489.webp",
+      "file": "Keleti Ágnes 2021 RTG 2950.jpg",
+      "author": "Róth Tamás",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2021_RTG_2950.jpg",
+      "attribution": "Róth Tamás",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "5700": {
+    "name": "Polina Astakhova",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q241995",
+    "birth": {
+      "iso": "1936-10-30",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Polina Astachova"
+    ],
+    "curated": {
+      "title": "Polina Astakhova",
+      "text": "",
+      "story": {
+        "heading": "Två raka barrguld",
+        "paragraphs": [
+          "Hon vann det individuella barrguldet i Rom 1960 och försvarade titeln i Tokyo 1964. Vid båda spelen ingick hon även i Sovjetunionens guldlag."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/29175"
+    },
+    "photo": null
+  },
+  "112111": {
+    "name": "Raisa Smetanina",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "URS",
+      "EUN"
+    ],
+    "qid": "Q464868",
+    "birth": {
+      "iso": "1952-02-29",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Raisa Smetanina"
+    ],
+    "curated": {
+      "title": "Raisa Smetanina",
+      "text": "",
+      "story": {
+        "heading": "Från Innsbruck till Albertville",
+        "paragraphs": [
+          "Hon vann två guld i Innsbruck 1976. Sexton år senare, strax före sin 40-årsdag, tog hon sitt sista OS-guld i stafetten i Albertville."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/82399"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-112111.webp",
+      "file": "Trip to Komi 6 April 2006 07.jpg",
+      "author": "kremlin.ru",
+      "short": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Trip_to_Komi_6_April_2006_07.jpg",
+      "attribution": "kremlin.ru",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    }
+  },
+  "77716": {
+    "name": "Emma McKeon",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS",
+      ""
+    ],
+    "qid": "Q14638241",
+    "birth": {
+      "iso": "1994-05-24",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Emma McKeon",
+      "text": "",
+      "story": {
+        "heading": "Sju medaljer i Tokyo",
+        "paragraphs": [
+          "Hon vann 50 och 100 meter frisim i Tokyo och tog dessutom brons på 100 meter fjäril och fyra medaljer i lagkapper. Vid OS i Paris ingick hon i det australiska guldlaget på 4 × 100 meter frisim."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/129061"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-77716.webp",
+      "file": "Emma McKeon.jpg",
+      "author": "JD Lasica / Cruiseable.com",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_McKeon.jpg",
+      "attribution": "JD Lasica / Cruiseable.com",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "28790": {
+    "name": "Aleksandr Dityatin",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q342345",
+    "birth": {
+      "iso": "1957-08-07",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Alexander Dityatin"
+    ],
+    "curated": {
+      "title": "Aleksandr Dityatin",
+      "text": "",
+      "story": {
+        "heading": "Medalj i varje gren",
+        "paragraphs": [
+          "I Moskva 1980 tog han medalj i alla åtta gymnastikgrenar för herrar. Det blev guld i mångkamp, ringar och lagtävlingen."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/31244"
+    },
+    "photo": null
+  },
+  "9747": {
+    "name": "Stefania Belmondo",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q239966",
+    "birth": {
+      "iso": "1969-01-13",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Stefania Belmondo",
+      "text": "",
+      "story": {
+        "heading": "Från OS-guld till OS-eld",
+        "paragraphs": [
+          "Hon vann tremilen i Albertville 1992 och tog sitt andra OS-guld på 15 kilometer i Salt Lake City 2002. Fyra år senare tände hon OS-elden i Turin."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/80627"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-9747.webp",
+      "file": "Stefania Belmondo.jpg",
+      "author": "Quirinale.it – Presidenza della Repubblica",
+      "short": "Quirinale.it: fri användning med kreditering",
+      "url": "https://commons.wikimedia.org/wiki/Template:Attribution-Quirinale",
+      "source": "https://commons.wikimedia.org/wiki/File:Stefania_Belmondo.jpg",
+      "attribution": "Quirinale.it – Presidenza della Repubblica",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "124146": {
+    "name": "Franziska van Almsick",
+    "sport": "Swimming",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q57582",
+    "birth": {
+      "iso": "1978-04-05",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Franziska van Almsick",
+      "text": "",
+      "story": {
+        "heading": "Fyra medaljer som 14-åring",
+        "paragraphs": [
+          "Vid OS-debuten i Barcelona 1992 tog hon fyra medaljer som 14-åring. Hon nådde spelens prispall även i Aten tolv år senare, då i två lagkapper."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/47755"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-124146.webp",
+      "file": "AV0A1620 Franziska van Almsick.jpg",
+      "author": "9EkieraM1",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:AV0A1620_Franziska_van_Almsick.jpg",
+      "attribution": "9EkieraM1",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "34551": {
+    "name": "Allyson Felix",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q5799",
+    "birth": {
+      "iso": "1985-11-18",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Allyson Felix",
+      "text": "",
+      "story": {
+        "heading": "En olympisk karriär över fem spel",
+        "paragraphs": [
+          "Hon tog sin första OS-medalj på 200 meter i Aten 2004 och vann distansen i London 2012. I Tokyo tog hon brons på 400 meter och guld på 4 × 400 meter."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/105293"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-34551.webp",
+      "file": "Osaka07 D5M Allyson Felix.jpg",
+      "author": "Eckhard Pecher (Arcimboldo)",
+      "short": "CC BY 2.5",
+      "url": "https://creativecommons.org/licenses/by/2.5/",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka07_D5M_Allyson_Felix.jpg",
+      "attribution": "Eckhard Pecher (Arcimboldo)",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    }
+  },
+  "132791": {
+    "name": "Lyubov Yegorova",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "EUN",
+      "RUS"
+    ],
+    "qid": "Q239998",
+    "birth": {
+      "iso": "1966-05-05",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Lyubov Egorova"
+    ],
+    "curated": {
+      "title": "Lyubov Yegorova",
+      "text": "",
+      "story": {
+        "heading": "Guld på hemmaplan",
+        "paragraphs": [
+          "I Albertville 1992 vann hon tre guld för det förenade laget. Två år senare i Lillehammer vann hon ytterligare tre guld, nu för Ryssland."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/83087"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-132791.webp",
+      "file": "Егорова Любовь Ивановна.jpg",
+      "author": "Mil.ru (Ministry of Defence of the Russian Federation)",
+      "short": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0.jpg",
+      "attribution": "Mil.ru (Ministry of Defence of the Russian Federation)",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "126257": {
+    "name": "Valentina Vezzali",
+    "sport": "Fencing",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q229967",
+    "birth": {
+      "iso": "1974-02-14",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Valentina Vezzali",
+      "text": "",
+      "story": {
+        "heading": "Tre raka individuella guld",
+        "paragraphs": [
+          "Hon vann den individuella floretten i Sydney 2000, Aten 2004 och Peking 2008. I London 2012 tog hon individuellt brons och ett nytt lagguld."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/20803"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-126257.webp",
+      "file": "Valentina Vezzali 2014 ECh.jpg",
+      "author": "Marie-Lan Nguyen",
+      "short": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Valentina_Vezzali_2014_ECh.jpg",
+      "attribution": "Marie-Lan Nguyen",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "120087": {
+    "name": "Ian Thorpe",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q185044",
+    "birth": {
+      "iso": "1982-10-13",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Ian Thorpe",
+      "text": "",
+      "story": {
+        "heading": "Tre guld i Sydney",
+        "paragraphs": [
+          "I Sydney 2000 vann han 400 meter frisim samt Australienlagens båda frisimslagkapper. Fyra år senare vann han både 200 och 400 meter frisim i Aten."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/93280"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-120087.webp",
+      "file": "Ian Thorpe 2012.jpg",
+      "author": "Doha Stadium Plus Qatar",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ian_Thorpe_2012.jpg",
+      "attribution": "Doha Stadium Plus Qatar",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "109597": {
+    "name": "Martin Sheridan",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q347267",
+    "birth": {
+      "iso": "1881-03-28",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Martin Sheridan",
+      "text": "",
+      "story": {
+        "heading": "Diskusguld i London",
+        "paragraphs": [
+          "Han vann diskuskastningen i Saint Louis 1904. I London 1908 vann han både den ordinarie diskustävlingen och tävlingen i diskus med antik stil."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/79031"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-109597.webp",
+      "file": "Martin Sheridan.jpg",
+      "author": "Unknown photographer / British Olympic Association 1908 official report (1909)",
+      "short": "Public domain (1909 published report)",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_Sheridan.jpg",
+      "attribution": "Unknown photographer / British Olympic Association 1908 official report (1909)",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    }
+  },
+  "22570": {
+    "name": "Nadia Comăneci",
+    "sport": "Gymnastics",
+    "nocs": [
+      "ROU"
+    ],
+    "qid": "Q33228",
+    "birth": {
+      "iso": "1961-11-12",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Nadia Comaneci"
+    ],
+    "curated": {
+      "title": "Nadia Comăneci",
+      "text": "",
+      "story": {
+        "heading": "När resultattavlan visade 1.00",
+        "paragraphs": [
+          "Vid OS i Montréal 1976 fick hon 10,0 i barr. Resultattavlan var inte byggd för en tia och visade därför 1.00."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/28995"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-22570.webp",
+      "file": "Nadia Comăneci from acrofan.jpg",
+      "author": "acrofan.com",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_from_acrofan.jpg",
+      "attribution": "acrofan.com",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "92566": {
+    "name": "Claudia Pechstein",
+    "sport": "Speed Skating",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q57415",
+    "birth": {
+      "iso": "1972-02-22",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Claudia Pechstein",
+      "text": "",
+      "story": {
+        "heading": "Tre raka guld på 5 000 meter",
+        "paragraphs": [
+          "Hon vann distansen i Nagano 1998, Salt Lake City 2002 och Turin 2006. I Salt Lake City vann hon också 3 000 meter."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/82053"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-92566.webp",
+      "file": "Claudia Pechstein (GER) 2018.jpg",
+      "author": "Sandro Halank",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Claudia_Pechstein_(GER)_2018.jpg",
+      "attribution": "Sandro Halank",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "122392": {
+    "name": "Mitsuo Tsukahara",
+    "sport": "Gymnastics",
+    "nocs": [
+      "JPN"
+    ],
+    "qid": "Q439417",
+    "birth": {
+      "iso": "1947-12-22",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Mitsuo Tsukahara",
+      "text": "",
+      "story": {
+        "heading": "Två raka guld i räck",
+        "paragraphs": [
+          "Han vann individuellt guld i räck i München 1972 och Montréal 1976. Vid båda spelen vann han även lagtävlingen med Japan."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/30620"
+    },
+    "photo": null
+  },
+  "96173": {
+    "name": "Aleksandr Popov",
+    "sport": "Swimming",
+    "nocs": [
+      "EUN",
+      "RUS"
+    ],
+    "qid": "Q294676",
+    "birth": {
+      "iso": "1971-11-16",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Alexander Popov",
+      "Alexandr Popov",
+      "Alex Popov"
+    ],
+    "curated": {
+      "title": "Aleksandr Popov",
+      "text": "",
+      "story": {
+        "heading": "Dubbla sprintguld vid två OS",
+        "paragraphs": [
+          "Han vann både 50 och 100 meter frisim i Barcelona 1992 och upprepade båda segrarna i Atlanta 1996."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/50058"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-96173.webp",
+      "file": "Alex Popov (swimmer) 2016.jpg",
+      "author": "Fernando Frazão / Agência Brasil",
+      "short": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alex_Popov_(swimmer)_2016.jpg",
+      "attribution": "Fernando Frazão / Agência Brasil",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "54647": {
+    "name": "Sixten Jernberg",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q314683",
+    "birth": {
+      "iso": "1929-02-06",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Sixten Jernberg",
+      "text": "",
+      "story": {
+        "heading": "Två olympiska femmilsguld",
+        "paragraphs": [
+          "Han vann 50 kilometer i Cortina d’Ampezzo 1956 och gjorde om det i Innsbruck 1964. Vid de senare spelen vann han också stafetten med Sverige."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/87535"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-54647.webp",
+      "file": "Sixten Jernberg WC Lahti 1958 002.jpg",
+      "author": "Jonny Graan",
+      "short": "PD-Finland / PD-Sweden photo (1958)",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Sixten_Jernberg_WC_Lahti_1958_002.jpg",
+      "attribution": "Jonny Graan",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "122726": {
+    "name": "Lyudmila Turishcheva",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q231516",
+    "birth": {
+      "iso": "1952-10-07",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Ludmilla Tourischeva",
+      "Ludmila Turischeva"
+    ],
+    "curated": {
+      "title": "Lyudmila Turishcheva",
+      "text": "",
+      "story": {
+        "heading": "Mångkampsguld i München",
+        "paragraphs": [
+          "Hon vann den individuella mångkampen i München 1972. Fyra år senare i Montréal tog hon brons i mångkampen och ännu ett lagguld med Sovjetunionen."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/29216"
+    },
+    "photo": null
+  },
+  "6430": {
+    "name": "Shirley Babashoff",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q253529",
+    "birth": {
+      "iso": "1957-01-31",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Shirley Babashoff",
+      "text": "",
+      "story": {
+        "heading": "Lagkappsguld i Montréal",
+        "paragraphs": [
+          "I Montréal 1976 ingick hon i det amerikanska laget som vann 4 × 100 meter frisim. Hon tog också tre individuella silver i frisim vid samma OS."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/50955"
+    },
+    "photo": null
+  },
+  "55692": {
+    "name": "Leisel Jones",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q270686",
+    "birth": {
+      "iso": "1985-08-30",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Leisel Jones",
+      "text": "",
+      "story": {
+        "heading": "Guld på 100 meter bröstsim",
+        "paragraphs": [
+          "I Peking 2008 vann hon 100 meter bröstsim och tog silver på den dubbla distansen. Hon simmade bröstsimsetappen i Australiens guldlag på 4 × 100 meter medley."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/93269"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-55692.webp",
+      "file": "2008 Australian Olympic team Leisel Jones - Sarah Ewart.jpg",
+      "author": "Sarah Ewart",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2008_Australian_Olympic_team_Leisel_Jones_-_Sarah_Ewart.jpg",
+      "attribution": "Sarah Ewart",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "124626": {
+    "name": "Anky van Grunsven",
+    "sport": "Equestrianism",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q235022",
+    "birth": {
+      "iso": "1968-01-02",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Anky van Grunsven",
+      "text": "",
+      "story": {
+        "heading": "Tre raka individuella dressyrguld",
+        "paragraphs": [
+          "Hon vann dressyren individuellt i Sydney, Aten och Peking. I Sydney red hon Bonfire, i Aten och Peking Salinero."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/11490"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-124626.webp",
+      "file": "Anky van Grunsven (NED) 2008.jpg",
+      "author": "McSmit; crop by Leonprimer",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Anky_van_Grunsven_(NED)_2008.jpg",
+      "attribution": "McSmit; crop by Leonprimer",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "127339": {
+    "name": "Zoltán Halmay",
+    "sport": "Swimming",
+    "nocs": [
+      "HUN"
+    ],
+    "qid": "Q219088",
+    "birth": {
+      "iso": "1881-06-18",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Halmay Zoltán"
+    ],
+    "curated": {
+      "title": "Zoltán Halmay",
+      "text": "",
+      "story": {
+        "heading": "Två simguld i Saint Louis",
+        "paragraphs": [
+          "Vid OS 1904 vann han de korta frisimsloppen över 50 och 100 yards. Det var alltså yards, inte meter, i de olympiska resultatlistorna det året."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/48187"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-127339.webp",
+      "file": "Halmay Zoltán 1905-34.jpg",
+      "author": "Unknown photographer",
+      "short": "Public domain (Hungary and U.S.)",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Halmay_Zolt%C3%A1n_1905-34.jpg",
+      "attribution": "Unknown photographer",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "39077": {
+    "name": "Giulio Gaudini",
+    "sport": "Fencing",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q719593",
+    "birth": {
+      "iso": "1904-09-28",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [],
+    "curated": {
+      "title": "Giulio Gaudini",
+      "text": "",
+      "story": {
+        "heading": "Florettguld i Berlin",
+        "paragraphs": [
+          "Han tog guld i både individuell florett och lagflorett i Berlin 1936. Han hade redan vunnit lagfloretten i Amsterdam 1928."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/22668"
+    },
+    "photo": null
+  },
+  "117045": {
+    "name": "Alfred Swahn",
+    "sport": "Shooting",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q2500064",
+    "birth": {
+      "iso": "1879-08-20",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Alf Swahn",
+      "Alfred Gomer Albert Swahn"
+    ],
+    "curated": {
+      "title": "Alfred Swahn",
+      "text": "",
+      "story": {
+        "heading": "Dubbla guld på hemmaplan",
+        "paragraphs": [
+          "Han tog sitt första OS-guld med det svenska laget i London 1908. I Stockholm 1912 vann han både individuellt och i lag, och i Antwerpen 1920 tog han individuellt silver."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/44287"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-117045.webp",
+      "file": "Alfred Swahn 1912.jpg",
+      "author": "Unknown; Stockholm 1912 official report, plate 41",
+      "short": "PD-Sweden-photo and PD-1923 (U.S.)",
+      "url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Alfred_Swahn_1912.jpg",
+      "attribution": "Unknown; Stockholm 1912 official report, plate 41",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    }
+  },
+  "58702": {
+    "name": "Eizo Kenmotsu",
+    "sport": "Gymnastics",
+    "nocs": [
+      "JPN"
+    ],
+    "qid": "Q517687",
+    "birth": {
+      "iso": "1948-02-13",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Eizō Kenmotsu"
+    ],
+    "curated": {
+      "title": "Eizo Kenmotsu",
+      "text": "",
+      "story": {
+        "heading": "Japans guldlag vid tre spel",
+        "paragraphs": [
+          "Han ingick i Japans guldlag i Mexico City 1968, München 1972 och Montréal 1976. I München tog han dessutom silver i den individuella mångkampen."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/30595"
+    },
+    "photo": null
+  },
+  "127501": {
+    "name": "Mikhail Voronin",
+    "sport": "Gymnastics",
+    "nocs": [
+      "URS"
+    ],
+    "qid": "Q1362856",
+    "birth": {
+      "iso": "1945-03-26",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Mikhail Voronine"
+    ],
+    "curated": {
+      "title": "Mikhail Voronin",
+      "text": "",
+      "story": {
+        "heading": "Två individuella guld i Mexico City",
+        "paragraphs": [
+          "Han vann guld i hopp och räck vid OS 1968. Där tog han också silver i mångkampen bakom Japans Sawao Katō."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/31275"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-127501.webp",
+      "file": "Mikhail Voronin 1966.jpg",
+      "author": "Ron Kroon / Anefo; Dutch National Archives",
+      "short": "CC BY-SA 3.0 Netherlands",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Mikhail_Voronin_1966.jpg",
+      "attribution": "Ron Kroon / Anefo; Dutch National Archives",
+      "edit": "Förminskad och konverterad till WebP"
+    }
+  },
+  "28751": {
+    "name": "Uschi Disl",
+    "sport": "Biathlon",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q58842",
+    "birth": {
+      "iso": "1970-11-15",
+      "precision": 11
+    },
+    "frontPage": true,
+    "aliases": [
+      "Ursula Disl"
+    ],
+    "curated": {
+      "title": "Uschi Disl",
+      "text": "",
+      "story": {
+        "heading": "Stafettguld i två raka OS",
+        "paragraphs": [
+          "Hon vann stafetten med Tyskland i Nagano 1998 och Salt Lake City 2002. I Turin 2006 tog hon individuellt brons i masstarten."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/80953"
+    },
+    "photo": {
+      "src": "./athlete-portraits/front-28751.webp",
+      "file": "Uschi Disl.JPG",
+      "author": "9EkieraM1",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Uschi_Disl.JPG",
+      "attribution": "9EkieraM1",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
     }
   }
 };

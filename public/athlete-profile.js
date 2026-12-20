@@ -80,6 +80,7 @@ let articleLoading=false,articleAttempted=false;
      paragraph.textContent=text
      section.append(paragraph)
    }
+   if(info.curated.source)addLine(section,'Källa','Olympedia · '+info.curated.source)
    return
  }
  if(info.qid==='Q19376368'&&!info.article){for(const txt of [klaeboBiography.intro,klaeboBiography.career]){const p=document.createElement('p');p.textContent=txt;section.append(p);}const src=document.createElement('p');src.className='note';src.textContent='Källor: '+klaeboBiography.source;section.append(src);return;}
@@ -91,7 +92,14 @@ let articleLoading=false,articleAttempted=false;
  biography(info,signal).then(a=>{if(!alive())return;if(a){info.article=a;writeCache(key,{...info,placeRequested:false});}}).catch(()=>{}).finally(()=>{articleLoading=false;if(alive()&&details.open)renderFacts();});}
  function renderFacts(){if(!alive())return;body.replaceChildren();const premium=root.classList.contains('os-athlete-intro');const factsRoot=premium?document.createElement('div'):body;if(premium){factsRoot.className='os-bio-facts';body.append(factsRoot);}addLine(factsRoot,'Födelseort',info?.place);addLine(factsRoot,'Längd',height);if(info){renderArticle();}else{const p=document.createElement('p');p.className='note';p.textContent=request?'Fler personuppgifter hämtas om identiteten kan bekräftas.':'Inga ytterligare verifierade personuppgifter tillgängliga.';body.append(p);}if(info?.placeId&&!info.place&&!info.placeRequested){info.placeRequested=true;entities([info.placeId],signal,'labels').then(([e])=>{if(!alive())return;info.place=label(e);writeCache(key,{...info,placeRequested:false});renderFacts();}).catch(()=>{});}}
  details.addEventListener('toggle',()=>{if(details.open)renderFacts();});root.closest('dialog')?.addEventListener('close',()=>controller.abort(),{once:true});
- info=verifiedTopProfile(records);if(info){render();return;}
+ info=verifiedTopProfile(records);if(info){
+  render();
+  if(!info.photo){
+   const curated=info;
+   homePortrait({name,records},signal).then(photo=>{if(alive()&&photo){curated.photo=photo;render();}}).catch(()=>{});
+  }
+  return;
+ }
  info=readCache(key);if(info){
  info.placeRequested=false;render();
  if(!info.photo&&info.qid){
@@ -108,11 +116,10 @@ let articleLoading=false,articleAttempted=false;
  request=(async()=>{try{const e=await resolve(name,records,signal);if(!e||!alive())return;info={qid:e.id,birth:dateValue(e,'P569'),death:dateValue(e,'P570'),placeId:vals(e,'P19').length===1?vals(e,'P19')[0].id:'',place:'',photo:knownPhoto(e.id),wiki:wikiPages(e),article:null};render();try{if(!info.photo)info.photo=await resolvePortrait(e,info,name,signal);}catch{}if(alive()){writeCache(key,{...info,placeRequested:false});render();}}catch{}finally{request=null;if(alive()&&details.open)renderFacts();}})();}
 
 // Home rail: reuse the same identity and license checks without opening a biography.
-export async function homePortrait(person){
+export async function homePortrait(person,signal=new AbortController().signal){
  const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;
  const key=records[0]?.id+'|'+name,cached=readCache(key);
  if(cached?.photo)return cached.photo;
- const signal=new AbortController().signal;
  if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');
  const entity=await resolve(name,records,signal);if(!entity)return null;
  const info={qid:entity.id,birth:dateValue(entity,'P569'),death:dateValue(entity,'P570'),placeId:vals(entity,'P19').length===1?vals(entity,'P19')[0].id:'',place:'',wiki:wikiPages(entity),article:null};

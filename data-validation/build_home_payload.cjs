@@ -21,18 +21,28 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,linkKallaRecords};')();
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords};')();
 const records=api.csv(fs.readFileSync(process.argv[2],'utf8'));
 assert(records.length>300000);
 const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
 for(const [fn,args] of [
  ['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...corrections]]],
  ['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
- ['applyResultNameCorrections',[]],
 ]){
  const result=api[fn](records,...args);
  // Name patches can describe names in other source editions; match the browser's behaviour.
  if(fn!=='applyResultNameCorrections')assert.equal(result.unresolved.length,0,`Failed ${fn}`);
+}
+const profilesSource=fs.readFileSync('public/top-profiles.mjs','utf8');
+const profiles=new Function(profilesSource.replaceAll('export ','')+';return topProfiles;')();
+const {frontProfilePatches}=require('./front_profile_patches.cjs');
+const effectivePatches=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
+const nameAudit=api.applyResultNameCorrections(records,effectivePatches);
+for(const [id,p] of Object.entries(profiles)){
+ if(p.frontPage&&/^\d+$/.test(id)){
+  assert(!nameAudit.unresolved.includes(id),'Unresolved front profile '+id);
+  assert(records.some(r=>r.id===id&&r.name===p.curated.title),'Name not applied '+id);
+ }
 }
 api.linkKallaRecords(records);
 const index=new Map(),output={schema:1,lists:{}};
@@ -65,10 +75,10 @@ assert.notEqual(noInline,html);
 assert(noInline.includes(patchLoad));
 assert(noInline.includes('verifiedResultNames=r[4].value'));
 assert(Buffer.byteLength(noInline)<500000);
-fs.writeFileSync('public/athlete-name-patches.json',rawNames+'\n');
+fs.writeFileSync('public/athlete-name-patches.json',JSON.stringify(effectivePatches)+'\n');
 fs.writeFileSync('public/home-profiles.json',JSON.stringify(output)+'\n');
 const {versionResultAssets}=require('./version_result_assets.cjs');
 const versioned=versionResultAssets(noInline,fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
 fs.writeFileSync('public/premium.js',versioned.premium);
 fs.writeFileSync('public/index.html',versioned.html);
-console.log('HOME_PAYLOAD',JSON.stringify({namePatches:nameData.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));
+console.log('HOME_PAYLOAD',JSON.stringify({namePatches:effectivePatches.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));
