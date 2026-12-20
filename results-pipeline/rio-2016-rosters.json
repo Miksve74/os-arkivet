@@ -1,0 +1,156 @@
+{
+  "Athletics Men's 110 metres Hurdles": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/358640",
+    "reason": "Official Rio results book lists Anousone's valid 14.40 in original heat 2, cited on the Jury of Appeal record, and Olympedia confirms he placed seventh in that heat. The pinned participant universe omitted him.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-135001",
+          "Xaysa Anousone",
+          "LAO",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/135001"
+      }
+    ]
+  },
+  "Athletics Women's 400 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/359021",
+    "reason": "Official Rio results book p269 and Olympedia biography show 52.41 for fifth in heat 5 for Beckles. The pinned participant universe omitted her.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-130467",
+          "Kanika Beckles",
+          "GRN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/130467"
+      }
+    ]
+  },
+  "Athletics Women's 3,000 metres Steeplechase": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/359093",
+    "reason": "Official Rio results book p365 records CAS ban making Danekova ineligible before competition. The original p354 heat record names Kudzelich (9:32.93), not Sudareva, who was a long-jumper. Olympedia separately confirms their identities.",
+    "remove": [
+      [
+        "25160",
+        "Silviya Georgieva Danekova",
+        "BUL",
+        ""
+      ],
+      [
+        "108811",
+        "Olga Aleksandrovna Sergeyenko-Sudareva",
+        "BLR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-121219",
+          "Sviatlana Kudzelich",
+          "BLR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/121219"
+      }
+    ]
+  },
+  "Basketball Men's Basketball": {
+    "sport": "Basketball",
+    "source": "https://www.olympedia.org/results/359400",
+    "reason": "The official Olympic cumulative report and FIBA actual tournament match statistics list Vaidas Kariniauskas, not the injured original nominee Edgaras Ulanovas.",
+    "remove": [
+      [
+        "123225",
+        "Edgaras Ulanovas",
+        "LTU",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-135038",
+          "Vaidas Kariniauskas",
+          "LTU",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/135038"
+      }
+    ]
+  },
+  "Boxing Men's Flyweight": {
+    "sport": "Boxing",
+    "source": "https://www.olympedia.org/results/356337",
+    "reason": "IOK:s medaljomfördelning efter CAS-bekräftad diskvalifikation av Misha Aloyan: Yoel Finol silver, Hu Jianguan kvar som brons.",
+    "remove": [
+      [
+        "35443",
+        "Yoel Segundo Finol Rivas",
+        "VEN",
+        "Bronze"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "35443",
+          "Yoel Segundo Finol Rivas",
+          "VEN",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Boxing Men's Flyweight",
+          "row": [
+            "35443",
+            "Yoel Segundo Finol Rivas",
+            "VEN",
+            "Bronze"
+          ]
+        },
+        "evidence": "https://www.tas-cas.org/fileadmin/user_upload/Media_Release_4927.pdf ; https://www.olympedia.org/results/356337 ; https://elpitazo.net/deportes/coi-reasigno-medalla-plata-al-boxeador-yoel-finol-los-52-kgs-rio-2016/"
+      }
+    ]
+  },
+  "Weightlifting Men's Middleweight": {
+    "source": "https://www.olympedia.org/results/354317",
+    "remove": [
+      [
+        "98495",
+        "Nidzhat Aliyevich Rakhimov",
+        "KAZ",
+        "Gold"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "98495",
+          "Nidzhat Aliyevich Rakhimov",
+          "KAZ",
+          ""
+        ],
+        "anchor": {
+          "event": "Weightlifting Men's Middleweight",
+          "row": [
+            "98495",
+            "Nidzhat Aliyevich Rakhimov",
+            "KAZ",
+            "Gold"
+          ]
+        },
+        "evidence": "https://ita.sport/news/the-ita-welcomes-the-decision-of-cas-confirming-the-sanction-of-weightlifter-nijat-rahimov-for-sample-swapping/"
+      }
+    ],
+    "sport": "Weightlifting",
+    "reason": "CAS annulled the original 2016 result and no gold has been reallocated; preserve verified published silver and bronze."
+  }
+}

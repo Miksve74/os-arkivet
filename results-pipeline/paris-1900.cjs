@@ -17,6 +17,7 @@ function validateParis(d,e){
  const losangeles84=e.resultProfile==="los-angeles-1984-results";
  const seoul=e.resultProfile==="seoul-1988-results";
  const barcelona=e.resultProfile==="barcelona-1992-results";
+ const rio2016=e.resultProfile==="rio-2016-results";
  const london2012=e.resultProfile==="london-2012-results";
  const beijing2008=e.resultProfile==="beijing-2008-results";
  const athens2004=e.resultProfile==="athens-2004-results";
@@ -28,7 +29,7 @@ function validateParis(d,e){
  const rome=e.resultProfile==="rome-1960-results";
  const melbourne=e.resultProfile==="melbourne-1956-results";
  const helsinki=e.resultProfile==="helsinki-1952-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal&&!moscow&&!losangeles84&&!seoul&&!barcelona&&!atlanta&&!sydney&&!athens2004&&!beijing2008&&!london2012)return false;
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal&&!moscow&&!losangeles84&&!seoul&&!barcelona&&!atlanta&&!sydney&&!athens2004&&!beijing2008&&!london2012&&!rio2016)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
@@ -53,8 +54,9 @@ function validateParis(d,e){
  const athens2004Scope=sydneyScope;
  const beijing2008Scope=athens2004Scope;
  const london2012Scope=beijing2008Scope;
- assert(d.year===(london2012?"2012":beijing2008?"2008":athens2004?"2004":sydney?"2000":atlanta?"1996":barcelona?"1992":seoul?"1988":losangeles84?"1984":moscow?"1980":montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(london2012?london2012Scope:beijing2008?beijing2008Scope:athens2004?athens2004Scope:sydney?sydneyScope:atlanta?atlantaScope:barcelona?barcelonaScope:seoul?seoulScope:losangeles84?losangeles84Scope:(moscow||montreal)?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&(e.event.startsWith(d.sport+" ")||((losangeles84||seoul||barcelona||atlanta||sydney||athens2004||beijing2008||london2012)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Individual")||((atlanta||sydney||athens2004||beijing2008||london2012)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Group")||((atlanta||sydney||athens2004||beijing2008||london2012)&&d.sport==="Volleyball"&&/^Beach Volleyball (?:Men|Women)'s Beach Volleyball$/.test(e.event))||((sydney||athens2004||beijing2008||london2012)&&d.sport==="Gymnastics"&&/^Trampolining (?:Men|Women)'s Individual$/.test(e.event))),"historical summer scope");
- assert((london2012?/^2012-(?:07-(?:2[5-9]|3[01])|08-(?:0[1-9]|1[0-2]))$/:beijing2008?/^2008-08-(?:0[6-9]|1[0-9]|2[0-4])$/:athens2004?/^2004-08-(?:1[1-9]|2[0-9])$/:sydney?/^2000-(?:09-(?:1[3-9]|2[0-9]|30)|10-01)$/:atlanta?/^1996-(?:07-(?:19|2[0-9]|3[01])|08-0[1-4])$/:barcelona?/^1992-(?:07-(?:2[4-9]|3[01])|08-0[1-9])$/:seoul?/^1988-(?:09-(?:1[7-9]|2[0-9]|30)|10-0[1-2])$/:losangeles84?/^1984-(?:07-(?:2[89]|3[01])|08-(?:0[1-9]|1[0-2]))$/:moscow?/^1980-(?:07-(?:19|2[0-9]|3[01])|08-0[1-3])$/:montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const rio2016Scope=new Set([...london2012Scope,"Golf","Rugby Sevens"]);
+ assert(d.year===(rio2016?"2016":london2012?"2012":beijing2008?"2008":athens2004?"2004":sydney?"2000":atlanta?"1996":barcelona?"1992":seoul?"1988":losangeles84?"1984":moscow?"1980":montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(rio2016?rio2016Scope:london2012?london2012Scope:beijing2008?beijing2008Scope:athens2004?athens2004Scope:sydney?sydneyScope:atlanta?atlantaScope:barcelona?barcelonaScope:seoul?seoulScope:losangeles84?losangeles84Scope:(moscow||montreal)?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&(e.event.startsWith(d.sport+" ")||((losangeles84||seoul||barcelona||atlanta||sydney||athens2004||beijing2008||london2012||rio2016)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Individual")||((atlanta||sydney||athens2004||beijing2008||london2012||rio2016)&&d.sport==="Gymnastics"&&e.event==="Rhythmic Gymnastics Women's Group")||((atlanta||sydney||athens2004||beijing2008||london2012||rio2016)&&d.sport==="Volleyball"&&/^Beach Volleyball (?:Men|Women)'s Beach Volleyball$/.test(e.event))||((sydney||athens2004||beijing2008||london2012||rio2016)&&d.sport==="Gymnastics"&&/^Trampolining (?:Men|Women)'s Individual$/.test(e.event))),"historical summer scope");
+ assert((rio2016?/^2016-08-(?:0[3-9]|1[0-9]|2[01])$/:london2012?/^2012-(?:07-(?:2[5-9]|3[01])|08-(?:0[1-9]|1[0-2]))$/:beijing2008?/^2008-08-(?:0[6-9]|1[0-9]|2[0-4])$/:athens2004?/^2004-08-(?:1[1-9]|2[0-9])$/:sydney?/^2000-(?:09-(?:1[3-9]|2[0-9]|30)|10-01)$/:atlanta?/^1996-(?:07-(?:19|2[0-9]|3[01])|08-0[1-4])$/:barcelona?/^1992-(?:07-(?:2[4-9]|3[01])|08-0[1-9])$/:seoul?/^1988-(?:09-(?:1[7-9]|2[0-9]|30)|10-0[1-2])$/:losangeles84?/^1984-(?:07-(?:2[89]|3[01])|08-(?:0[1-9]|1[0-2]))$/:moscow?/^1980-(?:07-(?:19|2[0-9]|3[01])|08-0[1-3])$/:montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  const officialHelsinkiRunningTarget=helsinki&&d.sport==="Shooting"&&e.event==="Shooting Men's Running Target, Single And Double Shot"&&e.sourcePage==="https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1952/ENG/1952-RO-S-Helsinki_IV.pdf#page=45";
  const verifiedMelbourneDiscus=melbourne&&d.sport==="Athletics"&&e.event==="Athletics Men's Discus Throw"&&e.sourcePage==="https://www.olympedia.org/results/59439?id=63539";
  const officialMexicoMenHighJump=mexico&&d.sport==="Athletics"&&e.event==="Athletics Men's High Jump"&&e.sourcePage==="https://digital.la84.org/digital/collection/p17103coll8/id/23544/";
@@ -72,12 +74,14 @@ function validateParis(d,e){
  const officialBeijing2008=beijing2008&&beijing2008OfficialBooks[d.sport]!=null&&e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${beijing2008OfficialBooks[d.sport]}/download`&&(d.sport!=="Volleyball"||e.event.startsWith("Beach Volleyball "));
  const london2012OfficialBooks={Shooting:[84148],Tennis:[84597],Volleyball:[80912],Taekwondo:[84102],Triathlon:[84221],Fencing:[83100],Canoeing:[81198,80578],Basketball:[80120],Judo:[81406],Archery:[80525],"Modern Pentathlon":[82661],Gymnastics:[83290],Cycling:[80786,81037,80751,80726],Hockey:[82625],"Table Tennis":[83917],Badminton:[79976]};
  const officialLondon2012=london2012&&(london2012OfficialBooks[d.sport]??[]).some(id=>e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${id}/download`||e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${id}/page/0/inline/p17103coll8_${id}_0`)&&(d.sport!=="Volleyball"||e.event.startsWith("Beach Volleyball "));
+ const rio2016OfficialBooks={Shooting:[107560],Tennis:[106098],Volleyball:[100561],Taekwondo:[106906],Triathlon:[105268],Fencing:[102649],"Modern Pentathlon":[103255],Canoeing:[100736,100932],Basketball:[100249],Judo:[103212],Archery:[99420],Cycling:[100282,100425,100871,100019],Hockey:[104707],"Table Tennis":[106475],Badminton:[101194]};
+ const officialRio2016=rio2016&&((rio2016OfficialBooks[d.sport]??[]).some(id=>e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${id}/download`||e.sourcePage===`https://digital.la84.org/digital/api/collection/p17103coll8/id/${id}/page/0/inline/p17103coll8_${id}_0`)&&(d.sport!=="Volleyball"||e.event.startsWith("Beach Volleyball "))||d.sport==="Golf"&&/^https:\/\/www\.igfgolf\.org\/olympic-games\/2016\/(mens|womens)-scoring$/.test(e.sourcePage)||d.sport==="Gymnastics"&&e.event.startsWith("Gymnastics ")&&e.event!=="Gymnastics Women's Horse Vault"&&e.sourcePage==="https://static.usagym.org/PDFs/Results/Olympics_2016_CompleteResults.pdf");
  const verifiedSydneyAthletics=sydney&&d.sport==="Athletics"&&({
    "Athletics Men's 100 metres":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/100-metres/heats/result",
    "Athletics Men's Long Jump":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/long-jump/qualification/summary",
    "Athletics Men's Pole Vault":"https://worldathletics.org/results/olympic-games/2000/27th-olympic-games-6951910/men/pole-vault/qualification/result"
  })[e.event]===e.sourcePage;
- assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage)||officialHelsinkiRunningTarget||verifiedMelbourneDiscus||officialMexicoMenHighJump||(montreal&&d.sport==="Athletics"&&e.event==="Athletics Women's 4 x 100 metres Relay"&&e.sourcePage==="https://digital.la84.org/digital/api/collection/p17103coll8/id/29569/download#page=1")||verifiedAtlantaAthletics||officialSydneySport||verifiedSydneyAthletics||officialAthens2004||officialBeijing2008||officialLondon2012,"Paris exact sourced event");
+ assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage)||officialHelsinkiRunningTarget||verifiedMelbourneDiscus||officialMexicoMenHighJump||(montreal&&d.sport==="Athletics"&&e.event==="Athletics Women's 4 x 100 metres Relay"&&e.sourcePage==="https://digital.la84.org/digital/api/collection/p17103coll8/id/29569/download#page=1")||verifiedAtlantaAthletics||officialSydneySport||verifiedSydneyAthletics||officialAthens2004||officialBeijing2008||officialLondon2012||officialRio2016,"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
   assert(["OK","AC","DNF","DNS","DSQ"].includes(r.status),"Paris historical status");
@@ -130,6 +134,14 @@ function validateParis(d,e){
     assert(r.status==="DSQ"&&r.rank===null&&!r.medal&&r.time==null&&r.score==null&&primary&&primary[2]===5&&primary[3]==="OK"&&primary[4]===""&&primary[6]===26,"London 2012 individual team jumping disqualification");
     result=primary;
    }
+   if(rio2016&&d.sport==="Equestrianism"&&e.event==="Equestrianism Mixed Jumping, Team"&&e.sourcePage==="https://www.olympedia.org/results/358444"){
+    const review={"7792":["BRA","brazil",5,13],"101166":["UKR","ukraine",13,undefined]}[r.id];
+    if(review&&t.noc===review[0]&&r.noc===t.noc&&t.key===review[1]){
+     const primary=teams.get(t.key);
+     assert(r.status==="DSQ"&&r.rank===null&&!r.medal&&r.time==null&&r.score==null&&primary&&primary[2]===review[2]&&primary[3]==="OK"&&primary[4]===""&&primary[6]===review[3],"Rio individual team jumping disqualification");
+     result=primary;
+    }
+   }
    if(sydneyRelay&&e.sourcePage===sydneyRelay[0]&&r.id==="55703"&&r.noc==="USA"&&t.noc==="USA"&&t.key==="usa"){
     const primary=teams.get(t.key);
     assert(r.status==="DSQ"&&r.rank===null&&!r.medal&&r.time==null&&r.score==null&&primary&&primary[2]===sydneyRelay[1]&&primary[3]==="OK"&&primary[4]===sydneyRelay[2],"Sydney individual relay disqualification");
@@ -143,9 +155,22 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="2016"&&d.events.some(e=>e.resultProfile==="rio-2016-results")){
+  const before="e.resultProfile==='london-2012-results';";
+  const after="e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results';";
+  assert(html.includes(after)||html.includes(before),"Rio 2016 historical renderer anchor");
+  if(!html.includes(after))html=html.replace(before,after);
+  const oldMedals="resultPlace(r,e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results')";
+  const newMedals="resultPlace(r,e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results')";
+  const oldPerson="resultPlace(r,r.year==='2000'||r.year==='2004'||r.year==='2008'||r.year==='2012')";
+  const newPerson="resultPlace(r,r.year==='2000'||r.year==='2004'||r.year==='2008'||r.year==='2012'||r.year==='2016')";
+  assert((html.includes(oldMedals)||html.includes(newMedals))&&(html.includes(oldPerson)||html.includes(newPerson)),"Rio 2016 result medal flags");
+  return html.replaceAll(oldMedals,newMedals).replace(oldPerson,newPerson);
+ }
  if(d.year==="2012"&&d.events.some(e=>e.resultProfile==="london-2012-results")){
   const before="e.resultProfile==='beijing-2008-results';";
   const after="e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results';";
+  if(html.includes("e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results'"))return html;
   assert(html.includes(after)||html.includes(before),"London 2012 historical renderer anchor");
   if(!html.includes(after))html=html.replace(before,after);
   const oldMedals="resultPlace(r,e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results')";
@@ -373,6 +398,10 @@ function sydneyMedalAllowed(b,e,r){
 }
 function historicMedalAllowed(b,e,r){
  if(sydneyMedalAllowed(b,e,r))return true;
+ if(b.year==="2016"&&b.season==="Summer"&&b.sport==="Weightlifting"&&e.resultProfile==="rio-2016-results"&&e.event==="Weightlifting Men's Middleweight"&&e.sourcePage==="https://www.olympedia.org/results/354317"&&r.status==="OK"){
+  if(r.id==="71921"&&r.noc==="CHN"&&r.rank===1&&r.medal==="Silver")return true;
+  if(r.id==="51727"&&r.noc==="EGY"&&r.rank===2&&r.medal==="Bronze")return true;
+ }
  // The IOC kept both bronze medals and did not award silver in this event.
  if(b.year==="2012"&&b.season==="Summer"&&b.sport==="Weightlifting"&&e.resultProfile==="london-2012-results"&&e.event==="Weightlifting Women's Light-Heavyweight"&&e.sourcePage==="https://www.olympedia.org/results/331063"&&r.id==="87396"&&r.noc==="KAZ"&&r.rank===2&&r.status==="OK"&&r.medal==="Bronze")return true;
  // Eşref Apak moved to second in the result after disqualification but retained bronze.
