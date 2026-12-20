@@ -5,6 +5,7 @@ const {validateMassStart}=require('../results-pipeline/cross-country-mass-start.
 const {validateTeam}=require('../results-pipeline/cross-country-team.cjs');
 const {validateAthens}=require('../results-pipeline/athens-athletics.cjs');
 const {validateAthensRemaining}=require('../results-pipeline/athens-remaining.cjs');
+const {validateTokyo}=require('../results-pipeline/tokyo-2020.cjs');
 const {validateParis,historicMedalAllowed}=require('../results-pipeline/paris-1900.cjs');
 const html=fs.readFileSync('public/index.html','utf8');
 const files=JSON.parse(html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/)[1]);
@@ -15,9 +16,9 @@ for(const [scope,url] of Object.entries(files)){
  for(const e of d.events){
   assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
   validatePhases(e);
-  validateMassStart(d,e);
+  if(!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile))validateMassStart(d,e);
   validateTeam(d,e);
-  const athens=validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
+  const athens=validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
   const ids=new Set();
   for(const r of e.rows){
    assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')),'invalid row/status');
