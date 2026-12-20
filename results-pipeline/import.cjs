@@ -4,6 +4,7 @@ const {validatePhases}=require("./phase-results.cjs");
 const {validateMassStart}=require("./cross-country-mass-start.cjs");
 const {validateTeam}=require("./cross-country-team.cjs");
 const {validateAthens,withAthensResultsRendering}=require("./athens-athletics.cjs");
+const {validateAthensRemaining,addAthensRoster,withAthensRemainingRendering}=require("./athens-remaining.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
 const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function appendEditionNameAliases(sharedAliases,verified,raw,batch){
@@ -48,7 +49,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(roster.length===5&&extra.length===1&&roster.some(r=>r.id==="7"&&r.name==="John Aalberg"),"Unresolved "+b.year+" US men's relay roster");
   raw=raw.filter(r=>r!==extra[0]);
  }
- raw=require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b);
+ raw=addAthensRoster(require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b),b);
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
@@ -78,7 +79,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   validatePhases(e);
   validateMassStart(b,e);
   validateTeam(b,e);
-  const athens=validateAthens(b,e);
+  const historical=validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
@@ -132,6 +133,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
    let row={id,name:r.name,noc:r.noc,rank:r.rank,status:r.status,medal:r.medal};
    if(e.resultProfile==="cross-country-team"){row.teamOrder=r.teamOrder;row.teamSize=r.teamSize;row.teamStage=r.teamStage;if(r.teamQualification)row.teamQualification=r.teamQualification;}
    if(athens){if(r.heat)row.heat=r.heat;if(r.finalDns)row.finalDns=true;}
+   if(historical){if(r.historicalTeam)row.historicalTeam=r.historicalTeam;if(r.historicalDetail)row.historicalDetail=r.historicalDetail;}
    if(r.time!=null)row.time=r.time;if(r.score!=null)row.score=r.score;if(r.inferredRank===true)row.inferredRank=true;if(e.phaseFormat){row.stage=r.stage;row.qualification=r.qualification;if(r.vaultScores)row.vaultScores=r.vaultScores;if(r.apparatusScores)row.apparatusScores=r.apparatusScores;if(r.scoreParts)row.scoreParts=r.scoreParts;if(r.qualificationRank!=null)row.qualificationRank=r.qualificationRank;}rows.push(row);
   }
   for(const a of eventRows.get(e.event))if(["Gold","Silver","Bronze"].includes(a.medal)&&!rows.some(r=>r.id===a.id&&r.medal===a.medal))issues.push({event:e.event,name:a.name,reason:"raw medalist missing"});
@@ -216,7 +218,7 @@ if(require.main===module){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
-  const file="public/index.html",html=withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const file="public/index.html",html=withAthensRemainingRendering(withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
   const beijingStart=html.indexOf("const verifiedBeijingTeamRows="),beijingEnd=html.indexOf("const verifiedMissingAthletes=");
   if(beijingStart<0||beijingEnd<=beijingStart)throw Error("Missing verified Beijing team registry");
   const beijingAudit=new Function(html.slice(beijingStart,beijingEnd)+"return applyVerifiedBeijingTeamRows")()(raw);
