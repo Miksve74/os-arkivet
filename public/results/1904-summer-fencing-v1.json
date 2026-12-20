@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Fencing",
+  "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+  "note": "Placeringar och laguppställningar enligt Olympedia. Träffar i finalen anges där de är belagda.",
+  "events": [
+    {
+      "event": "Fencing Men's Foil, Individual",
+      "title": "Florett individuellt, herrar",
+      "sourcePage": "https://www.olympedia.org/results/72237",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "36144",
+          "name": "Ramón Fonst",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "125020",
+          "name": "Albertson Van Zo Post",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "118746",
+          "name": "Charles Tatham",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "18829",
+          "name": "Gustav Casmir",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "121554",
+          "name": "Fitzhugh Townsend",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49559",
+          "name": "Wilfred Holroyd",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "18616",
+          "name": "Theodore Carstens",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "36559",
+          "name": "Arthur Fox",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "42575",
+          "name": "William Grebe",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-07"
+    },
+    {
+      "event": "Fencing Men's Foil, Team",
+      "title": "Florett lag, herrar",
+      "sourcePage": "https://www.olympedia.org/results/72275",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "36144",
+          "name": "Ramón Fonst",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "mix-cub-usa",
+            "noc": "MIX",
+            "name": "Mixlag (Kuba/USA)"
+          },
+          "score": 7
+        },
+        {
+          "id": "125020",
+          "name": "Albertson Van Zo Post",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "mix-cub-usa",
+            "noc": "MIX",
+            "name": "Mixlag (Kuba/USA)"
+          },
+          "score": 7
+        },
+        {
+          "id": "28277",
+          "name": "Manuel Díaz",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "mix-cub-usa",
+            "noc": "MIX",
+            "name": "Mixlag (Kuba/USA)"
+          },
+          "score": 7
+        },
+        {
+          "id": "118746",
+          "name": "Charles Tatham",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "usa",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "score": 2
+        },
+        {
+          "id": "121554",
+          "name": "Fitzhugh Townsend",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "usa",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "score": 2
+        },
+        {
+          "id": "36559",
+          "name": "Arthur Fox",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "usa",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "score": 2
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-08",
+      "note": "Finalen slutade 7–2. Guldlaget bestod av två kubanska fäktare och en amerikansk."
+    },
+    {
+      "event": "Fencing Men's epee, Individual",
+      "title": "Värja individuellt, herrar",
+      "sourcePage": "https://www.olympedia.org/results/72264",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "36144",
+          "name": "Ramón Fonst",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "118746",
+          "name": "Charles Tatham",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "125020",
+          "name": "Albertson Van Zo Post",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "18829",
+          "name": "Gustav Casmir",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "121554",
+          "name": "Fitzhugh Townsend",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-07"
+    },
+    {
+      "event": "Fencing Men's Sabre, Individual",
+      "title": "Sabel individuellt, herrar",
+      "sourcePage": "https://www.olympedia.org/results/923216",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "28277",
+          "name": "Manuel Díaz",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "21 träffar i finalomgången."
+        },
+        {
+          "id": "42575",
+          "name": "William Grebe",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "20 träffar i finalomgången."
+        },
+        {
+          "id": "125020",
+          "name": "Albertson Van Zo Post",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "18 träffar i finalomgången."
+        },
+        {
+          "id": "18616",
+          "name": "Theodore Carstens",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "36559",
+          "name": "Arthur Fox",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-08"
+    },
+    {
+      "event": "Fencing Men's Single Sticks, Individual",
+      "title": "Fäktning med käpp individuellt, herrar",
+      "sourcePage": "https://www.olympedia.org/results/72274",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/FEN)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "125020",
+          "name": "Albertson Van Zo Post",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 11
+        },
+        {
+          "id": "87895",
+          "name": "William Scott O'Connor",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 8
+        },
+        {
+          "id": "42575",
+          "name": "William Grebe",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 2
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-08",
+      "note": "Placeringar och träffar följer Olympedia. Den samtida Spaldingrapporten hade silver och brons i omvänd ordning."
+    }
+  ]
+}
