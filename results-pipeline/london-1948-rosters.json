@@ -1,0 +1,1472 @@
+{
+  "Diving Women's Springboard": {
+    "sport": "Diving",
+    "source": "https://www.olympedia.org/results/54127",
+    "reason": "Irén Zságot did not start in this springboard event; her platform result remains in scope and is unaffected.",
+    "remove": [
+      [
+        "135301",
+        "Irn Zsgot",
+        "HUN",
+        ""
+      ]
+    ],
+    "add": []
+  },
+  "Athletics Women's 80 metres Hurdles": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/58796",
+    "reason": "The athlete is identified by the Jamaican delegation and listed in heat three; the incomplete printed report omits her time and entry.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-138433",
+          "Mavis Evelyn",
+          "JAM",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/138433"
+      }
+    ]
+  },
+  "Basketball Men's Basketball": {
+    "sport": "Basketball",
+    "source": "https://www.olympedia.org/results/31863",
+    "reason": "Exact London match rosters and historical biographies correct these two older person entries.",
+    "remove": [
+      [
+        "91761",
+        "Eduardo Parra Rojas",
+        "CHI",
+        ""
+      ],
+      [
+        "9758",
+        "Josef Blohradsk",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-119997",
+          "Enrique Parra",
+          "CHI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/119997"
+      },
+      {
+        "row": [
+          "local-olympedia-5705",
+          "Karel Bělohradský",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/5705"
+      }
+    ]
+  },
+  "Football Men's Football": {
+    "sport": "Football",
+    "source": "https://www.olympedia.org/results/33663",
+    "reason": "The pinned record misidentifies the Olympic footballer as Denis Lawler. Olympedia explicitly identifies the Irish starter as Donald Joseph Henry Lawler.",
+    "remove": [
+      [
+        "67296",
+        "Denis Lawler",
+        "IRL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-25894",
+          "Donald Lawler",
+          "IRL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/25894"
+      }
+    ]
+  },
+  "Sailing Mixed 6 metres": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9525",
+    "reason": "The historical event record and the participant biography resolve a distinct or incorrectly named legacy entry.",
+    "remove": [
+      [
+        "65699",
+        "Robert Lacarrire",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-62691",
+          "Roger Lacarrière",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/62691"
+      },
+      {
+        "row": [
+          "110256",
+          "Enrique Adolfo Sieburger Lammerhirt, Jr.",
+          "ARG",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 5.5 metres",
+          "row": [
+            "110256",
+            "Enrique Adolfo Sieburger Lammerhirt, Jr.",
+            "ARG",
+            ""
+          ],
+          "year": "1960",
+          "season": "Summer"
+        },
+        "evidence": "https://www.olympedia.org/athletes/63648"
+      }
+    ]
+  },
+  "Rowing Men's Coxless Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/158055",
+    "reason": "The historical event record and the participant biography resolve a distinct or incorrectly named legacy entry.",
+    "remove": [
+      [
+        "125121",
+        "Ji Vank",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-40090",
+          "Karel Vaněk",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/40090"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/158069",
+    "reason": "The historical event record and the participant biography resolve a distinct or incorrectly named legacy entry.",
+    "remove": [
+      [
+        "74688",
+        "Gaston Maquat",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-37031",
+          "Gérald Maquat",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/37031"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Eights": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/158096",
+    "reason": "The historical event record and the participant biography resolve a distinct or incorrectly named legacy entry.",
+    "remove": [
+      [
+        "34298",
+        "Pierre Fauveau",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-36947",
+          "Philippe Fauveau",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/36947"
+      }
+    ]
+  },
+  "Weightlifting Men's Light-Heavyweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28954",
+    "reason": "The historical event record and the participant biography resolve a distinct or incorrectly named legacy entry.",
+    "remove": [
+      [
+        "11798",
+        "Carlos Bisiak",
+        "PER",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-56476",
+          "Alex Bisiak",
+          "PER",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/56476"
+      }
+    ]
+  },
+  "Sailing Mixed Two Person Keelboat (Star)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9486",
+    "reason": "Two Olympic classes, Star and Swallow, were separate events but share the pinned key. Exact boat classes and Olympic rosters distinguish them.",
+    "splitFrom": "Sailing Mixed Two Person Keelboat",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "112061",
+          "Hilary Hurlburt Smart",
+          "USA",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "112061",
+            "Hilary Hurlburt Smart",
+            "USA",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "112065",
+          "Paul Hurlburt Smart",
+          "USA",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "112065",
+            "Paul Hurlburt Smart",
+            "USA",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "26004",
+          "Carlos Teodor de Crdenas Culmell",
+          "CUB",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "26004",
+            "Carlos Teodor de Crdenas Culmell",
+            "CUB",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "26005",
+          "Carlos de Crdenas Pl",
+          "CUB",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "26005",
+            "Carlos de Crdenas Pl",
+            "CUB",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "72781",
+          "Adrianus Lambertus Joseph \"Bob\" Maas",
+          "NED",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "72781",
+            "Adrianus Lambertus Joseph \"Bob\" Maas",
+            "NED",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "116030",
+          "Edward \"Eddy\" Stutterheim",
+          "NED",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "116030",
+            "Edward \"Eddy\" Stutterheim",
+            "NED",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "61572",
+          "Durward Randolph Knowles",
+          "GBR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "61572",
+            "Durward Randolph Knowles",
+            "GBR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "34166",
+          "Sloane Elmo Farrington",
+          "GBR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "34166",
+            "Sloane Elmo Farrington",
+            "GBR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "115704",
+          "Agostino Straulino",
+          "ITA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "115704",
+            "Agostino Straulino",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "101605",
+          "Nicol \"Nico\" Rode",
+          "ITA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "101605",
+            "Nicol \"Nico\" Rode",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "35659",
+          "Joaquim Mascarenhas Fiza",
+          "POR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "35659",
+            "Joaquim Mascarenhas Fiza",
+            "POR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "42090",
+          "Jlio de Sousa Leite Gourinho",
+          "POR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "42090",
+            "Jlio de Sousa Leite Gourinho",
+            "POR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "116025",
+          "Alexander Stuart \"Jock\" Sturrock",
+          "AUS",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "116025",
+            "Alexander Stuart \"Jock\" Sturrock",
+            "AUS",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "34645",
+          "Leonard \"Len\" Fenton",
+          "AUS",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "34645",
+            "Leonard \"Len\" Fenton",
+            "AUS",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "41685",
+          "Norman William \"Bill\" Gooderham",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "41685",
+            "Norman William \"Bill\" Gooderham",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "33800",
+          "Arthur Gerald \"Gerry\" Fairhead",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "33800",
+            "Arthur Gerald \"Gerry\" Fairhead",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "3033",
+          "Jos Mara Alonso Allende y Allende",
+          "ESP",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "3033",
+            "Jos Mara Alonso Allende y Allende",
+            "ESP",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "2879",
+          "Jos Luis Allende y Garca Baxter",
+          "ESP",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "2879",
+            "Jos Luis Allende y Garca Baxter",
+            "ESP",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "6342",
+          "Eduardo Aznar Coste",
+          "ESP",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "6342",
+            "Eduardo Aznar Coste",
+            "ESP",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "56799",
+          "Georgios Kalambokidis",
+          "GRE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "56799",
+            "Georgios Kalambokidis",
+            "GRE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "96430",
+          "Kharalambos Potamianos",
+          "GRE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "96430",
+            "Kharalambos Potamianos",
+            "GRE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "126968",
+          "Nikolaos Alexandrou Vlangalis",
+          "GRE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "126968",
+            "Nikolaos Alexandrou Vlangalis",
+            "GRE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "57684",
+          "Khristoforos Karolou",
+          "GRE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "57684",
+            "Khristoforos Karolou",
+            "GRE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "71570",
+          "Yves Lorion",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "71570",
+            "Yves Lorion",
+            "FRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "94314",
+          "Jean Peytel",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "94314",
+            "Jean Peytel",
+            "FRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "87548",
+          "Ren Israel Nyman",
+          "FIN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "87548",
+            "Ren Israel Nyman",
+            "FIN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "51895",
+          "Bror-Christian Ilmoni",
+          "FIN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "51895",
+            "Bror-Christian Ilmoni",
+            "FIN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "87754",
+          "Georg Obermller",
+          "AUT",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "87754",
+            "Georg Obermller",
+            "AUT",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "87755",
+          "Horst Obermller",
+          "AUT",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "87755",
+            "Horst Obermller",
+            "AUT",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "106509",
+          "Hans Schachinger",
+          "AUT",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "106509",
+            "Hans Schachinger",
+            "AUT",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "14487",
+          "Joo Jos Bracony",
+          "BRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "14487",
+            "Joo Jos Bracony",
+            "BRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "11846",
+          "Carlos de Melo Bittencourt Filho",
+          "BRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "11846",
+            "Carlos de Melo Bittencourt Filho",
+            "BRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "15915",
+          "Hans Robert Bryner",
+          "SUI",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "15915",
+            "Hans Robert Bryner",
+            "SUI",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "15916",
+          "Kurt Alfred Bryner",
+          "SUI",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "15916",
+            "Kurt Alfred Bryner",
+            "SUI",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "94536",
+          "Jorge Julio Piacentini Estrella",
+          "ARG",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "94536",
+            "Jorge Julio Piacentini Estrella",
+            "ARG",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "18513",
+          "ngel Carrasco",
+          "ARG",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "18513",
+            "ngel Carrasco",
+            "ARG",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "78444",
+          "Bengt Einar Melin",
+          "SWE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "78444",
+            "Bengt Einar Melin",
+            "SWE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "32662",
+          "John Yngve Adolf Engkvist",
+          "SWE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "32662",
+            "John Yngve Adolf Engkvist",
+            "SWE",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed Two Person Keelboat (Swallow)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9499",
+    "reason": "Two Olympic classes, Star and Swallow, were separate events but share the pinned key. Exact boat classes and Olympic rosters distinguish them.",
+    "splitFrom": "Sailing Mixed Two Person Keelboat",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "82273",
+          "Stewart Harold Morris",
+          "GBR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "82273",
+            "Stewart Harold Morris",
+            "GBR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "13117",
+          "David John Were Bond",
+          "GBR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "13117",
+            "David John Were Bond",
+            "GBR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "9712",
+          "Duarte Manuel Pinto Coelho de Almeida Bello",
+          "POR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "9712",
+            "Duarte Manuel Pinto Coelho de Almeida Bello",
+            "POR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "9715",
+          "Fernando Pinto Coelho de Almeida Bello",
+          "POR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "9715",
+            "Fernando Pinto Coelho de Almeida Bello",
+            "POR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "95141",
+          "Lockwood Masters \"Woody\" Pirie",
+          "USA",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "95141",
+            "Lockwood Masters \"Woody\" Pirie",
+            "USA",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "121307",
+          "Owen Cates Torrey, Jr.",
+          "USA",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "121307",
+            "Owen Cates Torrey, Jr.",
+            "USA",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "47069",
+          "Stig Gunnar Hedberg",
+          "SWE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "47069",
+            "Stig Gunnar Hedberg",
+            "SWE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "76717",
+          "Lars Andreas Bertilsson Matton",
+          "SWE",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "76717",
+            "Lars Andreas Bertilsson Matton",
+            "SWE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "99099",
+          "Johan Frederik Rathje",
+          "DEN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "99099",
+            "Johan Frederik Rathje",
+            "DEN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "93886",
+          "Naalli Marius Petersen",
+          "DEN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "93886",
+            "Naalli Marius Petersen",
+            "DEN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "104644",
+          "Dario Salata",
+          "ITA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "104644",
+            "Dario Salata",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "102392",
+          "Achille Roncoroni",
+          "ITA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "102392",
+            "Achille Roncoroni",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "101358",
+          "John Norman Frank Robertson",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "101358",
+            "John Norman Frank Robertson",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "121551",
+          "Richard L. \"Dick\" Townsend",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "121551",
+            "Richard L. \"Dick\" Townsend",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "21269",
+          "ivind Christensen (Kristensen-)",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "21269",
+            "ivind Christensen (Kristensen-)",
+            "NOR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "10057",
+          "Knut Sverre Bengtson",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "10057",
+            "Knut Sverre Bengtson",
+            "NOR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "67672",
+          "Jacques Baptiste Lebrun",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "67672",
+            "Jacques Baptiste Lebrun",
+            "FRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "93568",
+          "Henri Perrissol",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "93568",
+            "Henri Perrissol",
+            "FRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "34971",
+          "Victrio dos Reis Ferraz",
+          "BRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "34971",
+            "Victrio dos Reis Ferraz",
+            "BRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "13399",
+          "Carlos Rodolpho Borchers",
+          "BRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "13399",
+            "Carlos Rodolpho Borchers",
+            "BRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "26769",
+          "Willem \"Wim\" de Vries Lentsch, Jr.",
+          "NED",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "26769",
+            "Willem \"Wim\" de Vries Lentsch, Jr.",
+            "NED",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "58376",
+          "Philippus Harco \"Flip\" Keegstra",
+          "NED",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "58376",
+            "Philippus Harco \"Flip\" Keegstra",
+            "NED",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "104203",
+          "Carlos Alberto Saez Rossi",
+          "URU",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "104203",
+            "Carlos Alberto Saez Rossi",
+            "URU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "11332",
+          "Juan Bautista Ramn Joaquim Bidegaray Pons",
+          "URU",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "11332",
+            "Juan Bautista Ramn Joaquim Bidegaray Pons",
+            "URU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "27191",
+          "Alfred Frederick Joseph Delany",
+          "IRL",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "27191",
+            "Alfred Frederick Joseph Delany",
+            "IRL",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "2845",
+          "Hugh Allen",
+          "IRL",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "2845",
+            "Hugh Allen",
+            "IRL",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "21515",
+          "Gastn Juan Cibert Lanne",
+          "ARG",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "21515",
+            "Gastn Juan Cibert Lanne",
+            "ARG",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "78932",
+          "Silvio Jos Merlo de Marzi",
+          "ARG",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Keelboat",
+          "row": [
+            "78932",
+            "Silvio Jos Merlo de Marzi",
+            "ARG",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Cycling Men's Sprint": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153544",
+    "reason": "Exact London athlete biography and event roster distinguish the actual participant from the older incorrect name.",
+    "remove": [
+      [
+        "124268",
+        "Emile Van De Velde",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-16972",
+          "Ward Van de Velde",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/16972"
+      }
+    ]
+  },
+  "Cycling Men's Team Pursuit, 4,000 metres": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153605",
+    "reason": "Exact London athlete biography and event roster distinguish the actual participant from the older incorrect name.",
+    "remove": [
+      [
+        "124211",
+        "Lionel Van Brabant",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-16967",
+          "Georges Vanbrabant",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/16967"
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Individual": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153626",
+    "reason": "Exact London athlete biography and event roster distinguish the actual participant from the older incorrect name.",
+    "remove": [
+      [
+        "89779",
+        "Mustafa Osmanl",
+        "TUR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-15972",
+          "Enver Osmalı",
+          "TUR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/15972"
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Team": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153627",
+    "reason": "Exact London athlete biography and event roster distinguish the actual participant from the older incorrect name.",
+    "remove": [
+      [
+        "89779",
+        "Mustafa Osmanl",
+        "TUR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-15972",
+          "Enver Osmalı",
+          "TUR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/15972"
+      }
+    ]
+  }
+}
