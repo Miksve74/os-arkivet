@@ -1,0 +1,2107 @@
+{
+  "Shooting Men's Free Pistol, 50 metres": {
+    "source": "https://www.olympedia.org/results/51590",
+    "reason": "Named Canadian competitors listed in the full results and Canada delegation; scores verified without official overall placements.",
+    "sport": "Shooting",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-44153",
+          "James Boa",
+          "CAN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44153"
+      },
+      {
+        "row": [
+          "local-olympedia-44178",
+          "Geoffrey Lehain",
+          "CAN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44178"
+      }
+    ]
+  },
+  "Shooting Men's Military Pistol, 30 metres": {
+    "source": "https://www.olympedia.org/results/51589",
+    "reason": "Named Canadian competitors listed in the full results and Canada delegation; scores verified without official overall placements.",
+    "sport": "Shooting",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-44153",
+          "James Boa",
+          "CAN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44153"
+      },
+      {
+        "row": [
+          "local-olympedia-44178",
+          "Geoffrey Lehain",
+          "CAN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44178"
+      }
+    ]
+  },
+  "Shooting Men's Free Pistol, 50 metres, Team": {
+    "source": "https://www.olympedia.org/results/51600",
+    "reason": "Event sheet and athlete biographies both report Kalle Lappalainen and Vilho Vauhkonen on the Finland roster.",
+    "sport": "Shooting",
+    "remove": [
+      [
+        "62207",
+        "Voitto Valdemar Kolho (Saxberg-)",
+        "FIN",
+        ""
+      ],
+      [
+        "84654",
+        "Frans Reinhold Nssling",
+        "FIN",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "66642",
+          "Kaarlo Kustaa \"Kalle\" Lappalainen",
+          "FIN",
+          ""
+        ],
+        "anchor": {
+          "event": "Shooting Men's Free Rifle, Three Positions, 300 metres, Team",
+          "row": [
+            "66642",
+            "Kaarlo Kustaa \"Kalle\" Lappalainen",
+            "FIN",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/41993"
+      },
+      {
+        "row": [
+          "125534",
+          "Vilhelm \"Vilho\" Vauhkonen",
+          "FIN",
+          ""
+        ],
+        "anchor": {
+          "event": "Shooting Men's Free Rifle, Three Positions, 300 metres, Team",
+          "row": [
+            "125534",
+            "Vilhelm \"Vilho\" Vauhkonen",
+            "FIN",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/42056"
+      }
+    ]
+  },
+  "Fencing Men's Foil, Individual": {
+    "source": "https://www.olympedia.org/results/73962",
+    "reason": "Louis Cuypers competed in 1920 and is distinct from 1928 Modeste Cuypers; legacy Marcel Cuypers conflated the two athletes.",
+    "sport": "Fencing",
+    "remove": [
+      [
+        "24477",
+        "Marcel Marie Cuypers",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-21455",
+          "Louis Cuypers",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/21455"
+      }
+    ]
+  },
+  "Fencing Men's Foil, Team": {
+    "source": "https://www.olympedia.org/results/74010",
+    "reason": "Louis Cuypers competed in 1920 and is distinct from 1928 Modeste Cuypers; legacy Marcel Cuypers conflated the two athletes.",
+    "sport": "Fencing",
+    "remove": [
+      [
+        "24477",
+        "Marcel Marie Cuypers",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-21455",
+          "Louis Cuypers",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/21455"
+      }
+    ]
+  },
+  "Athletics Men's 100 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57032",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "103898",
+          "Adolf Rysler",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/75896",
+        "anchor": {
+          "event": "Athletics Men's 4 x 100 metres Relay",
+          "row": [
+            "103898",
+            "Adolf Rysler",
+            "SUI",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Athletics Men's 200 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57056",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [
+      [
+        "22108",
+        "Cyril Hillyard Coaffee",
+        "CAN",
+        ""
+      ]
+    ],
+    "add": []
+  },
+  "Athletics Men's 1,500 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57113",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [
+      [
+        "75675",
+        "Carlo Martinenghi",
+        "ITA",
+        ""
+      ],
+      [
+        "88644",
+        "Lonc Eugene Ernest J Gh Oleffe",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "27198",
+          "Jean Stphane Delarge",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/65175",
+        "anchor": {
+          "event": "Athletics Men's 800 metres",
+          "row": [
+            "27198",
+            "Jean Stphane Delarge",
+            "BEL",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Athletics Men's 10,000 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57127",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "72359",
+          "Valfrid Viktor Emanuel Lundstrm",
+          "SWE",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/76291",
+        "anchor": {
+          "event": "Athletics Men's 5,000 metres",
+          "row": [
+            "72359",
+            "Valfrid Viktor Emanuel Lundstrm",
+            "SWE",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Athletics Men's 110 metres Hurdles": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57136",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [
+      [
+        "74919",
+        "Frantiek \"Harry\" Marek",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": []
+  },
+  "Athletics Men's Pole Vault": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57196",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [
+      [
+        "37950",
+        "tienne Gajan",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": []
+  },
+  "Athletics Men's Triple Jump": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57204",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "23475",
+          "Charles Courtin",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/68155",
+        "anchor": {
+          "event": "Athletics Men's Long Jump",
+          "row": [
+            "23475",
+            "Charles Courtin",
+            "FRA",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Athletics Men's 56-pound Weight Throw": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57222",
+    "reason": "Start list correction reviewed against the historical event and participant records.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-138441",
+          "John McEachern",
+          "CAN",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/138441"
+      }
+    ]
+  },
+  "Sailing Mixed 6 metres (1907 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9256",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 6 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "1144",
+          "Henrik Agersborg",
+          "NOR",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "1144",
+            "Henrik Agersborg",
+            "NOR",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "8837",
+          "Raymond Bauwens",
+          "BEL",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "8837",
+            "Raymond Bauwens",
+            "BEL",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "10765",
+          "Einar Berntsen",
+          "NOR",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "10765",
+            "Einar Berntsen",
+            "NOR",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "15873",
+          "Frdric-Albert Gustave Bruynseels",
+          "BEL",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "15873",
+            "Frdric-Albert Gustave Bruynseels",
+            "BEL",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "23104",
+          "mile Franois Cornellie",
+          "BEL",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "23104",
+            "mile Franois Cornellie",
+            "BEL",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "23105",
+          "Florimond Joseph Cornellie",
+          "BEL",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "23105",
+            "Florimond Joseph Cornellie",
+            "BEL",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "27670",
+          "Louis Depire",
+          "BEL",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "27670",
+            "Louis Depire",
+            "BEL",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "32881",
+          "Leif Erichsen",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "32881",
+            "Leif Erichsen",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "61593",
+          "Andreas \"Annan\" Knudsen",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "61593",
+            "Andreas \"Annan\" Knudsen",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "92679",
+          "Trygve Bjarne Pedersen",
+          "NOR",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "92679",
+            "Trygve Bjarne Pedersen",
+            "NOR",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "121143",
+          "Einar Torgersen",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "121143",
+            "Einar Torgersen",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "123875",
+          "Willy Valcke",
+          "BEL",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "123875",
+            "Willy Valcke",
+            "BEL",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 6 metres (1919 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9262",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 6 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "14840",
+          "Andreas Bang Brecke",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "14840",
+            "Andreas Bang Brecke",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "51329",
+          "Lon Florent Marie Huybrechts",
+          "BEL",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "51329",
+            "Lon Florent Marie Huybrechts",
+            "BEL",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "56486",
+          "Paal Kaasen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "56486",
+            "Paal Kaasen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "61362",
+          "John Klotz",
+          "BEL",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "61362",
+            "John Klotz",
+            "BEL",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "103129",
+          "Ingolf Richard Rd",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "103129",
+            "Ingolf Richard Rd",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "124325",
+          "Charles Flix Franois Marie Joseph Van Den Bussche",
+          "BEL",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 6 metres",
+          "row": [
+            "124325",
+            "Charles Flix Franois Marie Joseph Van Den Bussche",
+            "BEL",
+            "Silver"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 8 metres (1907 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9275",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 8 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "49302",
+          "Thorleif H. Holbye",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "49302",
+            "Thorleif H. Holbye",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "53390",
+          "Alf Kristian Brun Jakobsen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "53390",
+            "Alf Kristian Brun Jakobsen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "88889",
+          "Kristoffer Olsen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "88889",
+            "Kristoffer Olsen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "100923",
+          "Carl August Ringvold, Sr.",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "100923",
+            "Carl August Ringvold, Sr.",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "127866",
+          "Tellef Kristian \"Tell\" Wagle",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "127866",
+            "Tellef Kristian \"Tell\" Wagle",
+            "NOR",
+            "Gold"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 8 metres (1919 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9279",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 8 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "26244",
+          "Guillaume Marie Denis \"Willy\" De L'Arbre",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "26244",
+            "Guillaume Marie Denis \"Willy\" De L'Arbre",
+            "BEL",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "43017",
+          "Albert Jean Martin Grisar",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "43017",
+            "Albert Jean Martin Grisar",
+            "BEL",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "47428",
+          "Georges Auguste Hellebuyck, Sr.",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "47428",
+            "Georges Auguste Hellebuyck, Sr.",
+            "BEL",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "62536",
+          "Magnus Andreas Thulstrup Clasen Konow",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "62536",
+            "Magnus Andreas Thulstrup Clasen Konow",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "64128",
+          "Thorleif Asbjrn Kristoffersen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "64128",
+            "Thorleif Asbjrn Kristoffersen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "75865",
+          "Johan Reidar Martiniuson",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "75865",
+            "Johan Reidar Martiniuson",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "104908",
+          "Jens Johan Salvesen",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "104908",
+            "Jens Johan Salvesen",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "106808",
+          "Fin Schiander",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "106808",
+            "Fin Schiander",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "107111",
+          "Lauritz Thura Thrap Schmidt",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "107111",
+            "Lauritz Thura Thrap Schmidt",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "114287",
+          "Lopold Standaert",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "114287",
+            "Lopold Standaert",
+            "BEL",
+            "Bronze"
+          ]
+        }
+      },
+      {
+        "row": [
+          "119830",
+          "Nils Marius Thomas",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "119830",
+            "Nils Marius Thomas",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "122247",
+          "Ralph Tschudi",
+          "NOR",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "122247",
+            "Ralph Tschudi",
+            "NOR",
+            "Silver"
+          ]
+        }
+      },
+      {
+        "row": [
+          "126501",
+          "Ragnar Magne Vik (Wik-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "126501",
+            "Ragnar Magne Vik (Wik-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "129240",
+          "Henri Weewauters",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 8 metres",
+          "row": [
+            "129240",
+            "Henri Weewauters",
+            "BEL",
+            "Bronze"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 10 metres (1907 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9284",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 10 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "48200",
+          "Erik Johan Herseth",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "48200",
+            "Erik Johan Herseth",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "49590",
+          "Sigurd Holter",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "49590",
+            "Sigurd Holter",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "53556",
+          "Gunnar Petter Jamvold",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "53556",
+            "Gunnar Petter Jamvold",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "53557",
+          "Peter Krefting Jamvold",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "53557",
+            "Peter Krefting Jamvold",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "56202",
+          "Claus Ludvig Juell",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "56202",
+            "Claus Ludvig Juell",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "85991",
+          "Ingar H. Nielsen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "85991",
+            "Ingar H. Nielsen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "113597",
+          "Ole Srensen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "113597",
+            "Ole Srensen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 10 metres (1919 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9288",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 10 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "4993",
+          "Charles Archer Arentz",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "4993",
+            "Charles Archer Arentz",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "33892",
+          "Otto Gabriel Grubbe Dietrichson Falkenberg",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "33892",
+            "Otto Gabriel Grubbe Dietrichson Falkenberg",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "40206",
+          "Robert Roach Giertsen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "40206",
+            "Robert Roach Giertsen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "40272",
+          "Willy Carl Jens Gilbert",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "40272",
+            "Willy Carl Jens Gilbert",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "106926",
+          "Halfdan Schjtt",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "106926",
+            "Halfdan Schjtt",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "106928",
+          "Trygve Schjtt",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "106928",
+            "Trygve Schjtt",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "108377",
+          "Arne Nannestad Sejersted",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 10 metres",
+          "row": [
+            "108377",
+            "Arne Nannestad Sejersted",
+            "NOR",
+            "Gold"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 12 metres (1907 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9292",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 12 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "11691",
+          "Halvor Olai Birkeland (Olsen-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "11691",
+            "Halvor Olai Birkeland (Olsen-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "11692",
+          "Rasmus Ingvald Birkeland (Olsen-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "11692",
+            "Rasmus Ingvald Birkeland (Olsen-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "21296",
+          "Lauritz Christian Christiansen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "21296",
+            "Lauritz Christian Christiansen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "82741",
+          "Halvor Olai Larsen Mgster (-Kolbeinsvik)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "82741",
+            "Halvor Olai Larsen Mgster (-Kolbeinsvik)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89909",
+          "Henrik Olsen stervold (Austevold-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89909",
+            "Henrik Olsen stervold (Austevold-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89910",
+          "Jan Olsen stervold (Austevold-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89910",
+            "Jan Olsen stervold (Austevold-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89911",
+          "Kristian (-Christian) Johan stervold (Austevold-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89911",
+            "Kristian (-Christian) Johan stervold (Austevold-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89912",
+          "Ole Olai Olsen stervold (Austevold-)",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89912",
+            "Ole Olai Olsen stervold (Austevold-)",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "115340",
+          "Hans Henrik Stoermann-Nss",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "115340",
+            "Hans Henrik Stoermann-Nss",
+            "NOR",
+            "Gold"
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed 12 metres (1919 Rule)": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9296",
+    "reason": "Two contemporary boat-rating classes have separate results and medal tables but share the pinned event key.",
+    "splitFrom": "Sailing Mixed 12 metres",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "2880",
+          "Arthur Allers",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "2880",
+            "Arthur Allers",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "13659",
+          "Martin Luther Borthen",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "13659",
+            "Martin Luther Borthen",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "37203",
+          "Johan Mohr Friele",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "37203",
+            "Johan Mohr Friele",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "46516",
+          "Kaspar Fredrik Hassel",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "46516",
+            "Kaspar Fredrik Hassel",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89652",
+          "Erik rvig",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89652",
+            "Erik rvig",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89653",
+          "Olaf rvig",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89653",
+            "Olaf rvig",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "89654",
+          "Thor rvig",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "89654",
+            "Thor rvig",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "99759",
+          "Egill Reimers",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "99759",
+            "Egill Reimers",
+            "NOR",
+            "Gold"
+          ]
+        }
+      },
+      {
+        "row": [
+          "130271",
+          "Christen Knagenhjelm Wiese",
+          "NOR",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Sailing Mixed 12 metres",
+          "row": [
+            "130271",
+            "Christen Knagenhjelm Wiese",
+            "NOR",
+            "Gold"
+          ]
+        }
+      }
+    ]
+  },
+  "Ice Hockey Men's Ice Hockey": {
+    "sport": "Ice Hockey",
+    "source": "https://www.olympedia.org/results/20000",
+    "reason": "Contemporaneous rosters distinguish the two Dufours and the Winter roster corroborates Walter von Siebenthal.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "127425",
+          "Walter H. von Siebenthal",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/85089",
+        "anchor": {
+          "row": [
+            "127425",
+            "Walter H. von Siebenthal",
+            "SUI",
+            ""
+          ],
+          "event": "Ice Hockey Men's Ice Hockey",
+          "year": "1924",
+          "season": "Winter"
+        }
+      },
+      {
+        "row": [
+          "local-olympedia-138439",
+          "Louis Dufour, Sr.",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/138439"
+      }
+    ]
+  },
+  "Gymnastics Men's Team All-Around, Free System": {
+    "sport": "Gymnastics",
+    "source": "https://www.olympedia.org/results/70060",
+    "reason": "The Norwegian Olympic silver roster and athlete record include Jakob Erstad, absent from the pinned results roster.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-30785",
+          "Jakob Erstad",
+          "NOR",
+          "Silver"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/30785"
+      }
+    ]
+  },
+  "Weightlifting Men's Heavyweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28560",
+    "reason": "Heavyweight medallist Léon Bernot is distinct from his brother Louis Bernot, who died in 1907.",
+    "remove": [
+      [
+        "10756",
+        "Louis Bernot",
+        "FRA",
+        "Bronze"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55638",
+          "Léon Bernot",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55638"
+      }
+    ]
+  },
+  "Tug-Of-War Men's Tug-Of-War": {
+    "sport": "Tug-Of-War",
+    "source": "https://www.olympedia.org/results/21134",
+    "reason": "Desiré Wuyts is the brother of shot put entrant Gustave. The British medal roster includes Alfred Read; matches pulled cannot be assigned reliably.",
+    "remove": [
+      [
+        "131905",
+        "Gustave Marius L. Wuyts",
+        "BEL",
+        "Bronze"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-2304424",
+          "Desiré Wuyts",
+          "BEL",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2304424"
+      },
+      {
+        "row": [
+          "local-olympedia-18092",
+          "Alfred Read",
+          "GBR",
+          "Gold"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/18092"
+      }
+    ]
+  },
+  "Equestrianism Men's Three-Day Event, Team": {
+    "sport": "Equestrianism",
+    "source": "https://www.olympedia.org/results/185031",
+    "reason": "The complete team rosters include these non-scoring competitors. FEI historical Olympic records confirm the medal rosters.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "31082",
+          "Kurt Gustaf Wilhelm Dyrsch",
+          "SWE",
+          "Gold"
+        ],
+        "anchor": {
+          "event": "Equestrianism Men's Three-Day Event, Individual",
+          "row": [
+            "31082",
+            "Kurt Gustaf Wilhelm Dyrsch",
+            "SWE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "5591",
+          "Carlo Asinari Di San Marzano",
+          "ITA",
+          "Silver"
+        ],
+        "anchor": {
+          "event": "Equestrianism Men's Three-Day Event, Individual",
+          "row": [
+            "5591",
+            "Carlo Asinari Di San Marzano",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "80360",
+          "Jacques Pierre Joseph Marie Misonne",
+          "BEL",
+          "Bronze"
+        ],
+        "anchor": {
+          "event": "Equestrianism Men's Three-Day Event, Individual",
+          "row": [
+            "80360",
+            "Jacques Pierre Joseph Marie Misonne",
+            "BEL",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "28947",
+          "Sloan Doak",
+          "USA",
+          ""
+        ],
+        "anchor": {
+          "event": "Equestrianism Men's Three-Day Event, Individual",
+          "row": [
+            "28947",
+            "Sloan Doak",
+            "USA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "126378",
+          "Andr Vidart",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Equestrianism Men's Three-Day Event, Individual",
+          "row": [
+            "126378",
+            "Andr Vidart",
+            "FRA",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Gymnastics Men's Team All-Around": {
+    "sport": "Gymnastics",
+    "source": "https://www.olympedia.org/results/70059",
+    "reason": "Reviewed French Olympic roster from local historical research and exact athlete biographies. Separate brothers Henri and Arthur Hermann; retain Czech NOC identification of Václav Stolař.",
+    "remove": [
+      [
+        "23055",
+        "Eugne Louis Auguste Cordonnier",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "47934",
+        "Arthur Alfred Hermann",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "49077",
+        "Georges Auguste Charles Hol",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "75459",
+        "mile Martel",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "120168",
+        "Georges Thurnherr",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "121290",
+        "Marco Torrs",
+        "FRA",
+        "Bronze"
+      ],
+      [
+        "128098",
+        "Franois Walker",
+        "FRA",
+        "Bronze"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-2306670",
+          "Henri Hermann",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2306670"
+      },
+      {
+        "row": [
+          "local-olympedia-2306671",
+          "Alfred Droesch",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2306671"
+      },
+      {
+        "row": [
+          "local-olympedia-29954",
+          "Hippolyte Vanhoele",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/29954"
+      },
+      {
+        "row": [
+          "local-olympedia-29984",
+          "Émile Boitelle",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/29984"
+      },
+      {
+        "row": [
+          "local-olympedia-2306672",
+          "Arthur Hilbert",
+          "FRA",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2306672"
+      }
+    ]
+  },
+  "Rowing Men's Double Sculls": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157643",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "104171",
+        "mile Sadzawska",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-35736",
+          "Ernest Sadzawka",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/35736"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Pairs": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157649",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "126846",
+        "Guillaume Visser",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-147802",
+          "René Van Damme",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/147802"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157655",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "80833",
+        "Roger douard Louis Marie Joseph Ghislain Moeremans d'Emas",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-147805",
+          "Raphael de Ligne",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/147805"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Eights": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157661",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "8813",
+        "P. Baur",
+        "SUI",
+        ""
+      ],
+      [
+        "23803",
+        "Jules Crickx",
+        "BEL",
+        ""
+      ],
+      [
+        "7743",
+        "mile Barberolle",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-39691",
+          "Benno Baur",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/39691"
+      },
+      {
+        "row": [
+          "local-olympedia-35664",
+          "Joseph Crickx",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/35664"
+      },
+      {
+        "row": [
+          "7744",
+          "Ernest Barberolle",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Rowing Men's Coxed Pairs",
+          "row": [
+            "7744",
+            "Ernest Barberolle",
+            "FRA",
+            "Silver"
+          ]
+        }
+      }
+    ]
+  },
+  "Weightlifting Men's Featherweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28540",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "26162",
+        "Lionel De Haes",
+        "BEL",
+        ""
+      ],
+      [
+        "30339",
+        "Jean Ducher",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55244",
+          "Louis De Haes",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55244"
+      },
+      {
+        "row": [
+          "local-olympedia-55656",
+          "Fernand Ducher",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55656"
+      }
+    ]
+  },
+  "Weightlifting Men's Middleweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28550",
+    "reason": "Modern event research and exact athlete biographies document a corrected roster; uncertain older person links are not reused.",
+    "remove": [
+      [
+        "67766",
+        "Paul Ledran",
+        "FRA",
+        ""
+      ],
+      [
+        "74777",
+        "Marcel Marchand",
+        "BEL",
+        ""
+      ],
+      [
+        "105091",
+        "Ahmed Samy",
+        "EGY",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55678",
+          "Camille Ledran",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55678"
+      },
+      {
+        "row": [
+          "local-olympedia-55250",
+          "René Marchand",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55250"
+      },
+      {
+        "row": [
+          "local-olympedia-55558",
+          "Hamad Samy",
+          "EGY",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55558"
+      }
+    ]
+  }
+}
