@@ -1,6 +1,11 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q131237: Object.freeze({id:"39XnuKZQA70",title:"Carl Lewis ser tillbaka på sina OS-ögonblick",source:"LA28",language:'Engelska',duration:"5 min"}),
+  Q1189: Object.freeze({id:"vPEvXbD1Ncg",title:"Usain Bolt om sina tre guld i London",source:"Olympic Games",language:'Engelska',duration:"6 min"}),
+  Q185044: Object.freeze({id:"vFDNXpdV5-U",title:"Ian Thorpe om karriären och vad som drev honom",source:"Amazon Prime Video Sport",language:'Engelska',duration:"2 min"}),
+  Q229926: Object.freeze({id:"oVBEMF_OHYI",title:"Intervju med Dara Torres",source:"USA Swimming",language:'Engelska',duration:"12 min"}),
+  Q14638241: Object.freeze({id:"Hq2HlbHwDlo",title:"Emma McKeon om karriärslutet och OS i Paris",source:"SwimSwam",language:'Engelska',duration:"49 min"}),
   Q235315: Object.freeze({id:'sarah-simma-lugnt',type:'audio',title:'Sarah Sjöström om livet som elitsimmare',source:'Simma Lugnt · Acast',language:'Svenska',duration:'32 min',embed:'https://embed.acast.com/685c068de36cea9c16a2d516/6874b9dc132b0fdbd9aa4792'}),
   Q233270: Object.freeze({id:'VdQtzfRVEcI',title:'Framgångens baksida och livet efter karriären',source:'Framgångspodden',language:'Svenska',duration:'55 min'}),
   Q33228: Object.freeze({id:'P4L1hLgJNIM',title:'Nadia Comăneci om sin historiska tia i Montréal',source:'CityNews',language:'Engelska',duration:'3 min'}),

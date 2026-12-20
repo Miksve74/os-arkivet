@@ -24,7 +24,12 @@ globalThis.YT={Player:class {
 const fixtures=[
  ['136632','Cross Country Skiing','SWE','VdQtzfRVEcI','Svenska'],
  ['22570','Gymnastics','ROU','P4L1hLgJNIM','Engelska'],
- ['94406','Swimming','USA','9PWcKFUbefs','Engelska']
+ ['94406','Swimming','USA','9PWcKFUbefs','Engelska'],
+ ['69210','Athletics','USA','39XnuKZQA70','Engelska'],
+ ['13029','Athletics','JAM','vPEvXbD1Ncg','Engelska'],
+ ['120087','Swimming','AUS','vFDNXpdV5-U','Engelska'],
+ ['121258','Swimming','USA','oVBEMF_OHYI','Engelska'],
+ ['77716','Swimming','AUS','Hq2HlbHwDlo','Engelska']
 ];
 for(const [id,sport,noc,video,language] of fixtures){
  const verified=verifiedTopProfile([{id,sport,noc}]);assert(verified,id);
@@ -55,7 +60,7 @@ for(const [id,sport,noc,video,language] of fixtures){
 assert.equal(head.children.length,1);
 assert.equal(mountProfileInterview(new Element('details'),'Q19376368',new AbortController().signal),null);
 assert.equal(profileInterview('__proto__'),null);
-console.log('PASS three identity-bound profile interviews, lazy iframe, controls, retry and cleanup');
+console.log('PASS eight identity-bound profile interviews, lazy iframe, controls, retry and cleanup');
 
 const audioProfile=verifiedTopProfile([{id:'140286',sport:'Swimming',noc:'SWE'}]);
 assert.equal(audioProfile?.qid,'Q235315');
