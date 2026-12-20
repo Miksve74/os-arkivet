@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "year": "1908",
+  "season": "Summer",
+  "sport": "Motorboating",
+  "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Motorboating Mixed A-Class (Open)",
+      "title": "Öppen klass, motorbåt",
+      "sourcePage": "https://www.olympedia.org/results/40200",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "120129",
+          "name": "Émile Thubron",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "camille",
+            "noc": "FRA",
+            "name": "Camille"
+          }
+        },
+        {
+          "id": "129853",
+          "name": "Hugh, Duke of Westminster",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "wolseley-siddeley",
+            "noc": "GBR",
+            "name": "Wolseley-Siddeley"
+          }
+        },
+        {
+          "id": "22095",
+          "name": "Winchester Clowes",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "wolseley-siddeley",
+            "noc": "GBR",
+            "name": "Wolseley-Siddeley"
+          }
+        },
+        {
+          "id": "67386",
+          "name": "Joseph Laycock",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "wolseley-siddeley",
+            "noc": "GBR",
+            "name": "Wolseley-Siddeley"
+          }
+        },
+        {
+          "id": "5822",
+          "name": "George Atkinson",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "wolseley-siddeley",
+            "noc": "GBR",
+            "name": "Wolseley-Siddeley"
+          }
+        },
+        {
+          "id": "50334",
+          "name": "Thomas, Lord Howard de Walden",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "dylan",
+            "noc": "GBR",
+            "name": "Dylan"
+          }
+        },
+        {
+          "id": "34641",
+          "name": "Alfred Fentiman",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "dylan",
+            "noc": "GBR",
+            "name": "Dylan"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-08-29",
+      "note": "Två båtar bröt. Det franska ekipagets övriga besättningsmedlemmar är inte namngivna i resultatkällan."
+    },
+    {
+      "event": "Motorboating Mixed B-Class (Under 60 Feet)",
+      "title": "B-klass, motorbåt",
+      "sourcePage": "https://www.olympedia.org/results/40203",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "120083",
+          "name": "Thomas Thornycroft",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:58.8"
+        },
+        {
+          "id": "99504",
+          "name": "Bernard Redwood",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:58.8"
+        },
+        {
+          "id": "35191",
+          "name": "John Field-Richards",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:58.8"
+        },
+        {
+          "id": "41856",
+          "name": "John Gorham",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "quicksilver",
+            "noc": "GBR",
+            "name": "Quicksilver"
+          }
+        },
+        {
+          "id": "41857",
+          "name": "Sophia Gorham",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "quicksilver",
+            "noc": "GBR",
+            "name": "Quicksilver"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-08-28"
+    },
+    {
+      "event": "Motorboating Mixed C-Class",
+      "title": "C-klass, motorbåt",
+      "sourcePage": "https://www.olympedia.org/results/40204",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "120083",
+          "name": "Thomas Thornycroft",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:26"
+        },
+        {
+          "id": "99504",
+          "name": "Bernard Redwood",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:26"
+        },
+        {
+          "id": "35191",
+          "name": "John Field-Richards",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gyrinus",
+            "noc": "GBR",
+            "name": "Gyrinus"
+          },
+          "time": "2:28:26"
+        },
+        {
+          "id": "131731",
+          "name": "Warwick Wright",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sea-dog",
+            "noc": "GBR",
+            "name": "Sea Dog"
+          }
+        },
+        {
+          "id": "129861",
+          "name": "Thomas Weston",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sea-dog",
+            "noc": "GBR",
+            "name": "Sea Dog"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-08-29"
+    }
+  ]
+}

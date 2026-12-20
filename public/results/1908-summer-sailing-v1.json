@@ -1,0 +1,990 @@
+{
+  "schema": 1,
+  "year": "1908",
+  "season": "Summer",
+  "sport": "Sailing",
+  "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Sailing Mixed 6 metres",
+      "title": "6-metersklassen",
+      "sourcePage": "https://www.olympedia.org/results/9217",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "67348",
+          "name": "Gilbert Laws",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "dormy",
+            "noc": "GBR",
+            "name": "Dormy"
+          },
+          "historicalDetail": "Delseglingar: 3:52:14 (1), 4:17:23 (1), 4:19:33 (3).",
+          "score": 7
+        },
+        {
+          "id": "77861",
+          "name": "Thomas McMeekin",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "dormy",
+            "noc": "GBR",
+            "name": "Dormy"
+          },
+          "historicalDetail": "Delseglingar: 3:52:14 (1), 4:17:23 (1), 4:19:33 (3).",
+          "score": 7
+        },
+        {
+          "id": "23801",
+          "name": "Charles Crichton",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "dormy",
+            "noc": "GBR",
+            "name": "Dormy"
+          },
+          "historicalDetail": "Delseglingar: 3:52:14 (1), 4:17:23 (1), 4:19:33 (3).",
+          "score": 7
+        },
+        {
+          "id": "51329",
+          "name": "Léon Huybrechts",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "zut",
+            "noc": "BEL",
+            "name": "Zut"
+          },
+          "historicalDetail": "Delseglingar: 3:56:20 (3), 4:19:17 (4), 4:13:46 (1).",
+          "score": 4
+        },
+        {
+          "id": "51330",
+          "name": "Louis Huybrechts",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "zut",
+            "noc": "BEL",
+            "name": "Zut"
+          },
+          "historicalDetail": "Delseglingar: 3:56:20 (3), 4:19:17 (4), 4:13:46 (1).",
+          "score": 4
+        },
+        {
+          "id": "129240",
+          "name": "Henri Weewauters",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "zut",
+            "noc": "BEL",
+            "name": "Zut"
+          },
+          "historicalDetail": "Delseglingar: 3:56:20 (3), 4:19:17 (4), 4:13:46 (1).",
+          "score": 4
+        },
+        {
+          "id": "5377",
+          "name": "Henri Arthus",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "guyoni",
+            "noc": "FRA",
+            "name": "Guyoni"
+          },
+          "historicalDetail": "Delseglingar: 4:03:21 (4), 4:17:55 (2), 4:15:16 (2).",
+          "score": 4
+        },
+        {
+          "id": "96460",
+          "name": "Louis Potheau",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "guyoni",
+            "noc": "FRA",
+            "name": "Guyoni"
+          },
+          "historicalDetail": "Delseglingar: 4:03:21 (4), 4:17:55 (2), 4:15:16 (2).",
+          "score": 4
+        },
+        {
+          "id": "98065",
+          "name": "Pierre Rabot",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "guyoni",
+            "noc": "FRA",
+            "name": "Guyoni"
+          },
+          "historicalDetail": "Delseglingar: 4:03:21 (4), 4:17:55 (2), 4:15:16 (2).",
+          "score": 4
+        },
+        {
+          "id": "69062",
+          "name": "John Leuchars",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sibindi",
+            "noc": "GBR",
+            "name": "Sibindi"
+          },
+          "historicalDetail": "Delseglingar: 3:54:06 (2), 4:18:19 (3), 4:19:47 (4).",
+          "score": 3
+        },
+        {
+          "id": "69063",
+          "name": "Wilfrid Leuchars",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sibindi",
+            "noc": "GBR",
+            "name": "Sibindi"
+          },
+          "historicalDetail": "Delseglingar: 3:54:06 (2), 4:18:19 (3), 4:19:47 (4).",
+          "score": 3
+        },
+        {
+          "id": "112253",
+          "name": "Frank Smith",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sibindi",
+            "noc": "GBR",
+            "name": "Sibindi"
+          },
+          "historicalDetail": "Delseglingar: 3:54:06 (2), 4:18:19 (3), 4:19:47 (4).",
+          "score": 3
+        },
+        {
+          "id": "111520",
+          "name": "Karl-Einar Sjögren",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "freja",
+            "noc": "SWE",
+            "name": "Freja"
+          },
+          "historicalDetail": "Delseglingar: 4:24:00 (5), 4:36-48 (5), 4:59:51 (5).",
+          "score": 0
+        },
+        {
+          "id": "44090",
+          "name": "Birger Gustafsson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "freja",
+            "noc": "SWE",
+            "name": "Freja"
+          },
+          "historicalDetail": "Delseglingar: 4:24:00 (5), 4:36-48 (5), 4:59:51 (5).",
+          "score": 0
+        },
+        {
+          "id": "55826",
+          "name": "Jonas Jonsson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "freja",
+            "noc": "SWE",
+            "name": "Freja"
+          },
+          "historicalDetail": "Delseglingar: 4:24:00 (5), 4:36-48 (5), 4:59:51 (5).",
+          "score": 0
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-29"
+    },
+    {
+      "event": "Sailing Mixed 7 metres",
+      "title": "7-metersklassen",
+      "sourcePage": "https://www.olympedia.org/results/9222",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "101164",
+          "name": "Charles Rivett-Carnac",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "heroine",
+            "noc": "GBR",
+            "name": "Heroine"
+          },
+          "historicalDetail": "Delseglingar: 2:11:54 (1), 2:11:33 (1).",
+          "score": 6
+        },
+        {
+          "id": "28830",
+          "name": "Richard Dixon",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "heroine",
+            "noc": "GBR",
+            "name": "Heroine"
+          },
+          "historicalDetail": "Delseglingar: 2:11:54 (1), 2:11:33 (1).",
+          "score": 6
+        },
+        {
+          "id": "11617",
+          "name": "Norman Bingley",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "heroine",
+            "noc": "GBR",
+            "name": "Heroine"
+          },
+          "historicalDetail": "Delseglingar: 2:11:54 (1), 2:11:33 (1).",
+          "score": 6
+        },
+        {
+          "id": "101165",
+          "name": "Frances Rivett-Carnac",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "heroine",
+            "noc": "GBR",
+            "name": "Heroine"
+          },
+          "historicalDetail": "Delseglingar: 2:11:54 (1), 2:11:33 (1).",
+          "score": 6
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-28"
+    },
+    {
+      "event": "Sailing Mixed 8 metres",
+      "title": "8-metersklassen",
+      "sourcePage": "https://www.olympedia.org/results/9225",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "22163",
+          "name": "Blair Cochrane",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "cobweb",
+            "noc": "GBR",
+            "name": "Cobweb"
+          },
+          "score": 6
+        },
+        {
+          "id": "131460",
+          "name": "Arthur Wood",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "cobweb",
+            "noc": "GBR",
+            "name": "Cobweb"
+          },
+          "score": 6
+        },
+        {
+          "id": "116745",
+          "name": "Henry Sutton",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "cobweb",
+            "noc": "GBR",
+            "name": "Cobweb"
+          },
+          "score": 6
+        },
+        {
+          "id": "100323",
+          "name": "John Rhodes",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "cobweb",
+            "noc": "GBR",
+            "name": "Cobweb"
+          },
+          "score": 6
+        },
+        {
+          "id": "17688",
+          "name": "Charles Campbell",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "cobweb",
+            "noc": "GBR",
+            "name": "Cobweb"
+          },
+          "score": 6
+        },
+        {
+          "id": "47468",
+          "name": "Carl Hellström",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "vinga",
+            "noc": "SWE",
+            "name": "Vinga"
+          },
+          "score": 3
+        },
+        {
+          "id": "120056",
+          "name": "Edmund Thormählen",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "vinga",
+            "noc": "SWE",
+            "name": "Vinga"
+          },
+          "score": 3
+        },
+        {
+          "id": "128210",
+          "name": "Erik Wallerius",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "vinga",
+            "noc": "SWE",
+            "name": "Vinga"
+          },
+          "score": 3
+        },
+        {
+          "id": "105279",
+          "name": "Eric Sandberg",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "vinga",
+            "noc": "SWE",
+            "name": "Vinga"
+          },
+          "score": 3
+        },
+        {
+          "id": "128218",
+          "name": "Harald Wallin",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "vinga",
+            "noc": "SWE",
+            "name": "Vinga"
+          },
+          "score": 3
+        },
+        {
+          "id": "51034",
+          "name": "Philip Hunloke",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sorais",
+            "noc": "GBR",
+            "name": "Sorais"
+          },
+          "score": 5
+        },
+        {
+          "id": "50860",
+          "name": "Collingwood Hughes",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sorais",
+            "noc": "GBR",
+            "name": "Sorais"
+          },
+          "score": 5
+        },
+        {
+          "id": "50868",
+          "name": "Frederick Hughes",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sorais",
+            "noc": "GBR",
+            "name": "Sorais"
+          },
+          "score": 5
+        },
+        {
+          "id": "99125",
+          "name": "George Ratsey",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sorais",
+            "noc": "GBR",
+            "name": "Sorais"
+          },
+          "score": 5
+        },
+        {
+          "id": "128733",
+          "name": "William Ward",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sorais",
+            "noc": "GBR",
+            "name": "Sorais"
+          },
+          "score": 5
+        },
+        {
+          "id": "4404",
+          "name": "Johan Anker",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram",
+            "noc": "NOR",
+            "name": "Fram"
+          },
+          "score": 4
+        },
+        {
+          "id": "51359",
+          "name": "Einar Hvoslef",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram",
+            "noc": "NOR",
+            "name": "Fram"
+          },
+          "score": 4
+        },
+        {
+          "id": "114706",
+          "name": "Hagbart Steffens",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram",
+            "noc": "NOR",
+            "name": "Fram"
+          },
+          "score": 4
+        },
+        {
+          "id": "62536",
+          "name": "Magnus Konow",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram",
+            "noc": "NOR",
+            "name": "Fram"
+          },
+          "score": 4
+        },
+        {
+          "id": "33852",
+          "name": "Eilert Falch-Lund",
+          "noc": "NOR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram",
+            "noc": "NOR",
+            "name": "Fram"
+          },
+          "score": 4
+        },
+        {
+          "id": "18332",
+          "name": "John Carlsson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "saga",
+            "noc": "SWE",
+            "name": "Saga"
+          },
+          "score": 0
+        },
+        {
+          "id": "44689",
+          "name": "Edvin Hagberg",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "saga",
+            "noc": "SWE",
+            "name": "Saga"
+          },
+          "score": 0
+        },
+        {
+          "id": "71255",
+          "name": "Hjalmar Lönnroth",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "saga",
+            "noc": "SWE",
+            "name": "Saga"
+          },
+          "score": 0
+        },
+        {
+          "id": "70781",
+          "name": "Karl Ljungberg",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "saga",
+            "noc": "SWE",
+            "name": "Saga"
+          },
+          "score": 0
+        },
+        {
+          "id": "88954",
+          "name": "August Olsson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "saga",
+            "noc": "SWE",
+            "name": "Saga"
+          },
+          "score": 0
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-29",
+      "note": "Placeringen avgjordes först av antalet delsegrar, därefter av poäng."
+    },
+    {
+      "event": "Sailing Mixed 12 metres",
+      "title": "12-metersklassen",
+      "sourcePage": "https://www.olympedia.org/results/9230",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "40761",
+          "name": "Thomas Glen-Coats",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "29782",
+          "name": "Arthur Downes",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "29783",
+          "name": "Henry Downes",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "16012",
+          "name": "John Buchanan",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "30669",
+          "name": "David Dunlop",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "73047",
+          "name": "John Mackenzie",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "117845",
+          "name": "Gerald Tait",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "16443",
+          "name": "James Bunten",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "75511",
+          "name": "Albert Martin",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "5658",
+          "name": "Robert Aspin",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "hera",
+            "noc": "GBR",
+            "name": "Hera"
+          },
+          "historicalDetail": "Delseglingar: 3:19:41 (1), 4:47:40 (1).",
+          "score": 6
+        },
+        {
+          "id": "73013",
+          "name": "Charles MacIver",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "73014",
+          "name": "Charles R. MacIver",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "8863",
+          "name": "James Baxter",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "25601",
+          "name": "William Davidson",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "113749",
+          "name": "James Spence",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "70522",
+          "name": "Thomas Littledale",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "54240",
+          "name": "John Jellico",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "77823",
+          "name": "Colin McLeod Robertson",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "58699",
+          "name": "J. Graham Kenion",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        },
+        {
+          "id": "local-olympedia-62093",
+          "name": "John Adam",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mouchette",
+            "noc": "GBR",
+            "name": "Mouchette"
+          },
+          "historicalDetail": "Delseglingar: 3:21:21 (2), 4:48:42 (2).",
+          "score": 4
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-08-12"
+    }
+  ]
+}
