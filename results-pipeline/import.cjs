@@ -107,7 +107,13 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
     const borghiSwiss1948=b.year==="1948"&&b.season==="Winter"&&b.sport==="Cross Country Skiing"
       &&e.event==="Cross Country Skiing Men's 50 kilometres"&&r.noc==="SUI"&&rawNoc==="ITA"
       &&r.status==="DNF"&&r.rank===null&&!r.medal&&alias.id==="13478"&&norm(alias.rawName)==="victor borghi"&&norm(r.name)==="victor borghi";
-    need(rawNoc===r.noc||olympicAthleteFromRussia||borghiSwiss1948,"unsupported reviewed raw NOC "+label);
+    // FIL official Sochi men's singles, p.39, IOP; pinned CSV line 255968 uses IOA.
+    // The IOC reinstated the Indian NOC on 11 February, after this event.
+    const keshavanSochi2014=b.year==="2014"&&b.season==="Winter"&&b.sport==="Luge"
+      &&e.event==="Luge Men's Singles"&&r.noc==="IOP"&&rawNoc==="IOA"
+      &&r.status==="OK"&&r.rank===37&&r.time==="3:37.149"&&!r.medal
+      &&alias.id==="58899"&&norm(alias.rawName)==="shiva keshavan"&&norm(r.name)==="shiva keshavan";
+    need(rawNoc===r.noc||olympicAthleteFromRussia||borghiSwiss1948||keshavanSochi2014,"unsupported reviewed raw NOC "+label);
     candidates=(idx.get(JSON.stringify([e.event,rawNoc,norm(alias.rawName)]))||[]).filter(x=>x.id===alias.id);
     need(candidates.length>0,"reviewed alias does not identify a raw row "+label);
    }
@@ -205,6 +211,13 @@ function selftest(){
  const badID=copy(scoped);badID.events[0].rows[0].reviewedAlias.id="missing";rejects(()=>prepare(badID,exactRaw,{},null));
  const badYear=copy(scoped);badYear.year="2022";rejects(()=>prepare(badYear,exactRaw.map(r=>({...r,year:"2022"})),{},null));
  const badMedal=exactRaw.map(r=>r.id==="1"?{...r,medal:"Silver"}:r);check(prepare(scoped,badMedal,{},null).issues.some(i=>i.reason==="raw medal conflict"));
+ const keshavanEvent="Luge Men's Singles", keshavanRaw=[{id:"58899",name:"Shiva Keshavan",year:"2014",season:"Winter",sport:"Luge",event:keshavanEvent,noc:"IOA",medal:""}];
+ const keshavanBatch={...copy(a),year:"2014",sport:"Luge",events:[{event:keshavanEvent,title:"Luge",sourcePage:"39",complete:true,expectedRows:1,resultType:"time",rows:[{rank:37,name:"Shiva Keshavan",noc:"IOP",time:"3:37.149",status:"OK",medal:"",reviewedAlias:{rawNoc:"IOA",id:"58899",rawName:"Shiva Keshavan",evidence:"FIL page 39 and pinned CSV line 255968"}}]}]};
+ const keshavanResult=prepare(keshavanBatch,keshavanRaw,{},null);
+ check(keshavanResult.issues.length===0&&keshavanResult.data.events[0].rows[0].id==="58899"&&keshavanResult.data.events[0].rows[0].noc==="IOP");
+ const badKeshavan=copy(keshavanBatch);badKeshavan.events[0].rows[0].reviewedAlias.id="58898";rejects(()=>prepare(badKeshavan,keshavanRaw,{},null));
+ const badKeshavanNoc=copy(keshavanBatch);badKeshavanNoc.events[0].rows[0].reviewedAlias.rawNoc="IND";rejects(()=>prepare(badKeshavanNoc,keshavanRaw,{},null));
+ const badKeshavanRank=copy(keshavanBatch);badKeshavanRank.events[0].rows[0].rank=36;rejects(()=>prepare(badKeshavanRank,keshavanRaw,{},null));
  const editionAliases=[], verified=[{id:"1",original:"Eva Test",name:"Eva Marie Test",noc:"SWE",year:"1924",season:"Winter",sport:"Example",source:"fixture"}];
  appendEditionNameAliases(editionAliases,verified,raw,a);check(editionAliases.length===1);
  appendEditionNameAliases(editionAliases,verified,raw,a);check(editionAliases.length===1);
