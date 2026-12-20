@@ -13,13 +13,14 @@ function validateParis(d,e){
  const berlin=e.resultProfile==="berlin-1936-results";
  const london48=e.resultProfile==="london-1948-results";
  const montreal=e.resultProfile==="montreal-1976-results";
+ const moscow=e.resultProfile==="moscow-1980-results";
  const munich=e.resultProfile==="munich-1972-results";
  const mexico=e.resultProfile==="mexico-1968-results";
  const tokyo=e.resultProfile==="tokyo-1964-results";
  const rome=e.resultProfile==="rome-1960-results";
  const melbourne=e.resultProfile==="melbourne-1956-results";
  const helsinki=e.resultProfile==="helsinki-1952-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal)return false;
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo&&!mexico&&!munich&&!montreal&&!moscow)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
@@ -36,8 +37,8 @@ function validateParis(d,e){
  const mexicoScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Volleyball","Water Polo","Weightlifting","Wrestling"]);
  const munichScope=new Set(["Athletics","Archery","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Handball","Hockey","Judo","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Volleyball","Water Polo","Weightlifting","Wrestling"]);
  const montrealScope=new Set(["Athletics","Archery","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Handball","Hockey","Judo","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Volleyball","Water Polo","Weightlifting","Wrestling"]);
- assert(d.year===(montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(montreal?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ assert(d.year===(moscow?"1980":montreal?"1976":munich?"1972":mexico?"1968":tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&((moscow||montreal)?montrealScope:munich?munichScope:mexico?mexicoScope:tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((moscow?/^1980-(?:07-(?:19|2[0-9]|3[01])|08-0[1-3])$/:montreal?/^1976-(?:07-(?:1[6-9]|2[0-9]|3[01])|08-01)$/:munich?/^1972-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:mexico?/^1968-10-(?:1[1-9]|2[0-7])$/:tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  const officialHelsinkiRunningTarget=helsinki&&d.sport==="Shooting"&&e.event==="Shooting Men's Running Target, Single And Double Shot"&&e.sourcePage==="https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1952/ENG/1952-RO-S-Helsinki_IV.pdf#page=45";
  const verifiedMelbourneDiscus=melbourne&&d.sport==="Athletics"&&e.event==="Athletics Men's Discus Throw"&&e.sourcePage==="https://www.olympedia.org/results/59439?id=63539";
  const officialMexicoMenHighJump=mexico&&d.sport==="Athletics"&&e.event==="Athletics Men's High Jump"&&e.sourcePage==="https://digital.la84.org/digital/collection/p17103coll8/id/23544/";
@@ -60,8 +61,8 @@ function validateParis(d,e){
     if(nonScorer&&t.noc===nonScorer[0]&&r.noc===t.noc&&r.rank===nonScorer[1]&&r.status==="OK"&&r.historicalDetail?.includes("räknades inte"))groupMedal=nonScorer[2];
    }
    if(rome&&d.sport==="Sailing"&&e.event==="Sailing Mixed Two Person Heavyweight Dinghy"&&e.sourcePage==="https://www.olympedia.org/results/9694"&&r.id==="56564"&&r.noc==="GER"&&t.noc==="GER"&&t.name==="Macky VI"&&r.rank===3&&r.status==="OK"&&r.medal===""&&r.historicalDetail==="Ersatte Ingo von Bredow i den fjärde delseglingen; tilldelades ingen medalj.")groupMedal="Bronze";
-   if((munich||montreal)&&d.sport==="Swimming"&&r.status==="OK"&&r.medal===""&&r.historicalDetail==="Simmade endast i kvalet och tilldelades ingen individuell medalj enligt dåvarande regler."){
-    const review=(munich?require("./munich-1972-rosters.json"):require("./montreal-1976-rosters.json"))[e.event];
+   if((munich||montreal||moscow)&&d.sport==="Swimming"&&r.status==="OK"&&r.medal===""&&r.historicalDetail==="Simmade endast i kvalet och tilldelades ingen individuell medalj enligt dåvarande regler."){
+    const review=(moscow?require("./moscow-1980-rosters.json"):munich?require("./munich-1972-rosters.json"):require("./montreal-1976-rosters.json"))[e.event];
     const expected={1:"Gold",2:"Silver",3:"Bronze"}[r.rank];
     if(expected&&review?.source===e.sourcePage&&review.remove.some(x=>x[0]===r.id&&x[2]===r.noc&&x[3]===expected)&&review.add.some(x=>x.row[0]===r.id&&x.row[2]===r.noc&&x.row[3]===""&&x.anchor?.event===e.event))groupMedal=expected;
    }
@@ -74,7 +75,14 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1980"&&d.events.some(e=>e.resultProfile==="moscow-1980-results")){
+  const before="e.resultProfile==='montreal-1976-results';";
+  const after="e.resultProfile==='montreal-1976-results'||e.resultProfile==='moscow-1980-results';";
+  assert(html.includes(after)||html.includes(before),"Moscow 1980 historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1976"&&d.events.some(e=>e.resultProfile==="montreal-1976-results")){
+  if(html.includes("e.resultProfile==='montreal-1976-results'||e.resultProfile==='moscow-1980-results'"))return html;
   const before="e.resultProfile==='munich-1972-results';";
   const after="e.resultProfile==='munich-1972-results'||e.resultProfile==='montreal-1976-results';";
   assert(html.includes(after)||html.includes(before),"Montreal 1976 historical renderer anchor");
