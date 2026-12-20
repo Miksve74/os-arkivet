@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Alpine Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=75253&sectorcode=AL",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar, tider och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiella slutresultat, inklusive DNS. DNF omfattar även åkare som startade första åket men inte startade andra. Deltagarantal exklusive DNS kontrollerat mot Olympedias sammanställning.",
+  "events": [
+    {
+      "event": "Alpine Skiing Women's Downhill",
+      "title": "Störtlopp, damer",
+      "date": "2014-02-12",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=75253&sectorcode=AL",
+      "complete": true,
+      "expectedRows": 42,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Tina Maze",
+          "noc": "SLO",
+          "time": "1:41.57",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 1,
+          "name": "Dominique Gisin",
+          "noc": "SUI",
+          "time": "1:41.57",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 3,
+          "name": "Lara Gut",
+          "noc": "SUI",
+          "time": "1:41.67",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Daniela Merighetti",
+          "noc": "ITA",
+          "time": "1:41.84",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Fabienne Suter",
+          "noc": "SUI",
+          "time": "1:41.94",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Lotte Smiseth Sejersted",
+          "noc": "NOR",
+          "time": "1:42.01",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Edit Miklos",
+          "noc": "HUN",
+          "time": "1:42.28",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Julia Mancuso",
+          "noc": "USA",
+          "time": "1:42.56",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Nicole Hosp",
+          "noc": "AUT",
+          "time": "1:42.62",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Ilka Stuhec",
+          "noc": "SLO",
+          "time": "1:42.65",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Laurenne Ross",
+          "noc": "USA",
+          "time": "1:42.68",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Elena Fanchini",
+          "noc": "ITA",
+          "time": "1:42.70",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Maria Hoefl-Riesch",
+          "noc": "GER",
+          "time": "1:42.74",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Verena Stuffer",
+          "noc": "ITA",
+          "time": "1:42.75",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Viktoria Rebensburg",
+          "noc": "GER",
+          "time": "1:42.76",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Elisabeth Goergl",
+          "noc": "AUT",
+          "time": "1:42.82",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Stacey Cook",
+          "noc": "USA",
+          "time": "1:43.05",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Marusa Ferk",
+          "noc": "SLO",
+          "time": "1:43.24",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Chemmy Alcott",
+          "noc": "GBR",
+          "time": "1:43.43",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Larisa Yurkiw",
+          "noc": "CAN",
+          "time": "1:43.46",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Klara Krizova",
+          "noc": "CZE",
+          "time": "1:43.47",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Nadia Fanchini",
+          "noc": "ITA",
+          "time": "1:43.48",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Kajsa Kling",
+          "noc": "SWE",
+          "time": "1:43.69",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Cornelia Huetter",
+          "noc": "AUT",
+          "time": "1:43.82",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 25,
+          "name": "Sara Hector",
+          "noc": "SWE",
+          "time": "1:44.23",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 26,
+          "name": "Jacqueline Wiles",
+          "noc": "USA",
+          "time": "1:44.35",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 27,
+          "name": "Ragnhild Mowinckel",
+          "noc": "NOR",
+          "time": "1:44.43",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 28,
+          "name": "Elena Yakovishina",
+          "noc": "RUS",
+          "time": "1:44.45",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 29,
+          "name": "Greta Small",
+          "noc": "AUS",
+          "time": "1:44.79",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 30,
+          "name": "Maria Bedareva",
+          "noc": "RUS",
+          "time": "1:45.29",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 31,
+          "name": "Kristina Saalova",
+          "noc": "SVK",
+          "time": "1:45.98",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 32,
+          "name": "Macarena Simari Birkner",
+          "noc": "ARG",
+          "time": "1:46.44",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 33,
+          "name": "Karolina Chrapek",
+          "noc": "POL",
+          "time": "1:46.90",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 34,
+          "name": "Noelle Barahona",
+          "noc": "CHI",
+          "time": "1:49.70",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 35,
+          "name": "Anna Berecz",
+          "noc": "HUN",
+          "time": "1:50.97",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Ania Monica Caill",
+          "noc": "ROU",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Alexandra Coletti",
+          "noc": "MON",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Anna Fenninger",
+          "noc": "AUT",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Marianne Kaufmann-Abderhalden",
+          "noc": "SUI",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Carolina Ruiz Castillo",
+          "noc": "ESP",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Marie Marchand-Arvier",
+          "noc": "FRA",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Tina Weirather",
+          "noc": "LIE",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
