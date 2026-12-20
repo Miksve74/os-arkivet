@@ -1,0 +1,53 @@
+{
+  "Modern Pentathlon Men's Individual": {
+    "sport": "Modern Pentathlon",
+    "source": "https://www.olympedia.org/results/50207",
+    "reason": "Anton Liederer is a confirmed Los Angeles 1984 starter in the Austrian pentathlon federation registry and Olympedia; he withdrew during riding and was replaced by Horst Stocker. This individual DNF/team participation must not be linked to unrelated diver Kurt Liederer. Austrian federation: https://www.modernerfuenfkampf.at/de/oesterr.-verband-fuer-modernen-fuefnkampf/sportliche-erfolge/olympia-teilnehmer",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-237",
+          "Anton Liederer",
+          "AUT",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/237"
+      }
+    ]
+  },
+  "Modern Pentathlon Men's Team": {
+    "sport": "Modern Pentathlon",
+    "source": "https://www.olympedia.org/results/50216",
+    "reason": "Anton Liederer is a confirmed Los Angeles 1984 starter in the Austrian pentathlon federation registry and Olympedia; he withdrew during riding and was replaced by Horst Stocker. This individual DNF/team participation must not be linked to unrelated diver Kurt Liederer. Austrian federation: https://www.modernerfuenfkampf.at/de/oesterr.-verband-fuer-modernen-fuefnkampf/sportliche-erfolge/olympia-teilnehmer",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-237",
+          "Anton Liederer",
+          "AUT",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/237"
+      }
+    ]
+  },
+  "Water Polo Men's Water Polo": {
+    "sport": "Water Polo",
+    "source": "https://www.olympedia.org/results/38678",
+    "reason": "The verified West German bronze medallist and reserve goalkeeper Santiago Chalmovsky actually played against Japan; he appears in Olympedia's 1984 athlete and event records and official World Aquatics medals registry, but is absent from the pinned archive. https://www.olympedia.org/athletes/2304833 and https://www.worldaquatics.com/athletes/1078360/santiago-chalmovsky/medals independently confirm same name, edition, sport, West Germany, and bronze. Athlete bio confirms appearance against Japan.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-2304833",
+          "Santiago Chalmovsky",
+          "FRG",
+          "Bronze"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2304833"
+      }
+    ]
+  }
+}
