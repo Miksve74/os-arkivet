@@ -77,6 +77,718 @@
       "resultProfile": "paris-1900-results",
       "resultLabel": "Korrigerad tid",
       "date": "1900-08-02"
+    },
+    {
+      "event": "Sailing Mixed 0-0.5 Ton, Race 1",
+      "title": "0–½ ton, lopp 1",
+      "sourcePage": "https://www.olympedia.org/results/9200",
+      "source": "Paris 1900: Olympedias grentabeller och dokumenterade laglistor (https://www.olympedia.org/editions/2/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "39839",
+          "name": "Pierre Gervais",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Baby",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:01:52",
+          "time": "1:06:16"
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:04:32",
+          "time": "1:08:54"
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:08:54"
+        },
+        {
+          "id": "70374",
+          "name": "Robert Linzeler",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:08:54"
+        },
+        {
+          "id": "19874",
+          "name": "Jean-Baptiste Charcot",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:08:54"
+        },
+        {
+          "id": "81392",
+          "name": "Henri Monnot",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:15:51",
+          "time": "1:19:31"
+        },
+        {
+          "id": "119107",
+          "name": "Léon Tellier",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Olympedia anger förnamnet Alphonse; arkivet anger Léon.",
+          "time": "1:19:31"
+        },
+        {
+          "id": "17308",
+          "name": "Gaston Cailleux",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "time": "1:19:31"
+        },
+        {
+          "id": "81393",
+          "name": "Maurice Monnot",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Souriceau",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:17:21",
+          "time": "1:21:01"
+        },
+        {
+          "id": "25842",
+          "name": "Jean d'Estournelles de Constant",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Plume-Patte",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:18:45",
+          "time": "1:21:37"
+        },
+        {
+          "id": "108545",
+          "name": "Georges Semichon",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Giselle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:18:56",
+          "time": "1:23:20"
+        },
+        {
+          "id": "104113",
+          "name": "Émile Sacré",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Fantlet",
+            "noc": "FRA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-22",
+      "note": "Det här är ett separat medaljlopp. Tabellen visar korrigerad tid; seglad tid finns i lagets noteringar när den är känd."
+    },
+    {
+      "event": "Sailing Mixed 0-0.5 Ton, Race 2",
+      "title": "0–½ ton, lopp 2",
+      "sourcePage": "https://www.olympedia.org/results/9201",
+      "source": "Paris 1900: Olympedias grentabeller och dokumenterade laglistor (https://www.olympedia.org/editions/2/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "104113",
+          "name": "Émile Sacré",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Fantlet",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:31:35",
+          "time": "1:35:59"
+        },
+        {
+          "id": "119448",
+          "name": "François Texier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:36:08",
+          "time": "1:40:42"
+        },
+        {
+          "id": "119449",
+          "name": "Auguste Texier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:40:42"
+        },
+        {
+          "id": "70374",
+          "name": "Robert Linzeler",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:40:42"
+        },
+        {
+          "id": "19874",
+          "name": "Jean-Baptiste Charcot",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Quand-Même",
+            "noc": "FRA"
+          },
+          "time": "1:40:42"
+        },
+        {
+          "id": "39839",
+          "name": "Pierre Gervais",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Baby",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:44:20",
+          "time": "1:48:44"
+        },
+        {
+          "id": "81392",
+          "name": "Henri Monnot",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:04:12",
+          "time": "2:07:52"
+        },
+        {
+          "id": "119107",
+          "name": "Léon Tellier",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Olympedia anger förnamnet Alphonse; arkivet anger Léon.",
+          "time": "2:07:52"
+        },
+        {
+          "id": "17308",
+          "name": "Gaston Cailleux",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Sarcelle",
+            "noc": "FRA"
+          },
+          "time": "2:07:52"
+        },
+        {
+          "id": "81393",
+          "name": "Maurice Monnot",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-5",
+            "name": "Souriceau",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:04:24",
+          "time": "2:08:04"
+        },
+        {
+          "id": "108545",
+          "name": "Georges Semichon",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-6",
+            "name": "Giselle",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 2:29:45",
+          "time": "2:34:09"
+        },
+        {
+          "id": "25842",
+          "name": "Jean d'Estournelles de Constant",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-7",
+            "name": "Plume-Patte",
+            "noc": "FRA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-24",
+      "note": "Det här är ett separat medaljlopp. Tabellen visar korrigerad tid; seglad tid finns i lagets noteringar när den är känd."
+    },
+    {
+      "event": "Sailing Mixed 2-3 Ton, Race 1",
+      "title": "2–3 ton, lopp 1",
+      "sourcePage": "https://www.olympedia.org/results/9206",
+      "source": "Paris 1900: Olympedias grentabeller och dokumenterade laglistor (https://www.olympedia.org/editions/2/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "33564",
+          "name": "William Exshaw",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:47:48",
+          "time": "2:17:30"
+        },
+        {
+          "id": "12115",
+          "name": "Frédéric Blanchy",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "time": "2:17:30"
+        },
+        {
+          "id": "67525",
+          "name": "Jean le Vavasseur",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "time": "2:17:30"
+        },
+        {
+          "id": "116681",
+          "name": "Léon Susse",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:46:16",
+          "time": "2:20:03"
+        },
+        {
+          "id": "29661",
+          "name": "Jacques Doucet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "2:20:03"
+        },
+        {
+          "id": "79304",
+          "name": "Henri Mialaret",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "2:20:03"
+        },
+        {
+          "id": "40973",
+          "name": "Auguste Godinet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "2:20:03"
+        },
+        {
+          "id": "106943",
+          "name": "Ferdinand de Schlatter",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:51:01",
+          "time": "2:24:48"
+        },
+        {
+          "id": "54105",
+          "name": "Émile Jean-Fontaine",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          },
+          "time": "2:24:48"
+        },
+        {
+          "id": "26058",
+          "name": "Gilbert de Cotignon",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          },
+          "time": "2:24:48"
+        },
+        {
+          "id": "29418",
+          "name": "Auguste Donny",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Mignon",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 1:54:11",
+          "time": "2:27:31"
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-22",
+      "note": "Det här är ett separat medaljlopp. Tabellen visar korrigerad tid; seglad tid finns i lagets noteringar när den är känd. Olympedia redovisar vinnarbåten Ollé som fransk; den brittiske William Exshaw står med sin arkivnationalitet."
+    },
+    {
+      "event": "Sailing Mixed 2-3 Ton, Race 2",
+      "title": "2–3 ton, lopp 2",
+      "sourcePage": "https://www.olympedia.org/results/9207",
+      "source": "Paris 1900: Olympedias grentabeller och dokumenterade laglistor (https://www.olympedia.org/editions/2/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "33564",
+          "name": "William Exshaw",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:48:29",
+          "time": "4:17:34"
+        },
+        {
+          "id": "12115",
+          "name": "Frédéric Blanchy",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "time": "4:17:34"
+        },
+        {
+          "id": "67525",
+          "name": "Jean le Vavasseur",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "boat-1",
+            "name": "Ollé",
+            "noc": "FRA"
+          },
+          "time": "4:17:34"
+        },
+        {
+          "id": "116681",
+          "name": "Léon Susse",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 3:50:10",
+          "time": "4:23:57"
+        },
+        {
+          "id": "29661",
+          "name": "Jacques Doucet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "4:23:57"
+        },
+        {
+          "id": "79304",
+          "name": "Henri Mialaret",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "4:23:57"
+        },
+        {
+          "id": "40973",
+          "name": "Auguste Godinet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "boat-2",
+            "name": "Favorite",
+            "noc": "FRA"
+          },
+          "time": "4:23:57"
+        },
+        {
+          "id": "29418",
+          "name": "Auguste Donny",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "boat-3",
+            "name": "Mignon",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Seglad tid 4:18:53",
+          "time": "4:52:13"
+        },
+        {
+          "id": "106943",
+          "name": "Ferdinand de Schlatter",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "54105",
+          "name": "Émile Jean-Fontaine",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "26058",
+          "name": "Gilbert de Cotignon",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "boat-4",
+            "name": "Gwendoline",
+            "noc": "FRA"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-05-27",
+      "note": "Det här är ett separat medaljlopp. Tabellen visar korrigerad tid; seglad tid finns i lagets noteringar när den är känd. Olympedia redovisar vinnarbåten Ollé som fransk; den brittiske William Exshaw står med sin arkivnationalitet."
     }
   ]
 }

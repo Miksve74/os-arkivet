@@ -403,6 +403,176 @@
       "resultProfile": "paris-1900-results",
       "resultLabel": "Poäng",
       "date": "1900-07-11"
+    },
+    {
+      "event": "Tennis Mixed Doubles",
+      "title": "Mixed dubbel",
+      "sourcePage": "https://www.olympedia.org/results/44067",
+      "source": "Paris 1900: Olympedias grentabeller och dokumenterade laglistor (https://www.olympedia.org/editions/2/result)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "22925",
+          "name": "Charlotte Cooper",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "1",
+            "noc": "GBR",
+            "name": "Charlotte Cooper / Reggie Doherty"
+          }
+        },
+        {
+          "id": "29109",
+          "name": "Reggie Doherty",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "1",
+            "noc": "GBR",
+            "name": "Charlotte Cooper / Reggie Doherty"
+          }
+        },
+        {
+          "id": "96920",
+          "name": "Yvonne Prévost",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "2",
+            "noc": "MIX",
+            "name": "Yvonne Prévost / Harold Mahony"
+          }
+        },
+        {
+          "id": "73603",
+          "name": "Harold Mahony",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "2",
+            "noc": "MIX",
+            "name": "Yvonne Prévost / Harold Mahony"
+          }
+        },
+        {
+          "id": "102589",
+          "name": "Hedwig Rosenbaum",
+          "noc": "BOH",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "3",
+            "noc": "MIX",
+            "name": "Hedwig Rosenbaum / Archibald Warden"
+          }
+        },
+        {
+          "id": "128739",
+          "name": "Archibald Warden",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "3",
+            "noc": "MIX",
+            "name": "Hedwig Rosenbaum / Archibald Warden"
+          },
+          "historicalDetail": "Olympedia anger landskod FRA; arkivets landskod GBR."
+        },
+        {
+          "id": "55702",
+          "name": "Marion Jones",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "4",
+            "noc": "MIX",
+            "name": "Marion Jones / Laurie Doherty"
+          }
+        },
+        {
+          "id": "29107",
+          "name": "Laurie Doherty",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "4",
+            "noc": "MIX",
+            "name": "Marion Jones / Laurie Doherty"
+          }
+        },
+        {
+          "id": "local-olympedia-2452",
+          "name": "Antoinette Gilou",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "5",
+            "noc": "FRA",
+            "name": "Antoinette Gilou / Pierre Verdé-Delisle"
+          }
+        },
+        {
+          "id": "125956",
+          "name": "Pierre Verdé-Delisle",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "5",
+            "noc": "FRA",
+            "name": "Antoinette Gilou / Pierre Verdé-Delisle"
+          }
+        },
+        {
+          "id": "55662",
+          "name": "Georgina Jones",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "6",
+            "noc": "MIX",
+            "name": "Georgina Jones / Charles Sands"
+          }
+        },
+        {
+          "id": "105390",
+          "name": "Charles Sands",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "6",
+            "noc": "MIX",
+            "name": "Georgina Jones / Charles Sands"
+          },
+          "historicalDetail": "Olympedia anger landskod FRA; arkivets landskod USA."
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "date": "1900-07-11",
+      "note": "Sex par. Datumet anger turneringens slut. Olympedias grentabell anger Antoinette Gilou, inte systern Katie som tävlade i handikappturneringen."
     }
   ]
 }
