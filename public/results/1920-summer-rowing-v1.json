@@ -1,0 +1,2025 @@
+{
+  "schema": 1,
+  "year": "1920",
+  "season": "Summer",
+  "sport": "Rowing",
+  "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+  "note": "",
+  "events": [
+    {
+      "event": "Rowing Men's Single Sculls",
+      "title": "Enkelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157633",
+      "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "58597",
+          "name": "Jack Kelly, Sr.",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "10345",
+          "name": "Jack Beresford",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "44611",
+          "name": "Darcy Hadfield",
+          "noc": "NZL",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "31723",
+          "name": "Frits Eijken",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "107046",
+          "name": "Max Schmid",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "18914",
+          "name": "Nino Castelli",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "70788",
+          "name": "Nils Ljunglöf",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "33579",
+          "name": "Theodor Eyrich",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "135070",
+          "name": "Gustav Zinke",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "45071",
+          "name": "Jacques Haller",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Heat 2, omgång 1: plats 3"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-27",
+      "note": "Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Eights",
+      "title": "Åtta med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157661",
+      "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "53245",
+          "name": "Virgil Jacomini",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "42503",
+          "name": "Ed Graves",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "55872",
+          "name": "Bill Jordan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "81644",
+          "name": "Ed Moore",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "105122",
+          "name": "Zeke Sanborn",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "55507",
+          "name": "Don Johnston",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "38106",
+          "name": "Vince Gallagher",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "60472",
+          "name": "Clyde King",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "21836",
+          "name": "Sherm Clark",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:05.0"
+        },
+        {
+          "id": "50028",
+          "name": "Ewart Horsfall",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "85842",
+          "name": "Guy O. Nickalls",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "72003",
+          "name": "Richard Lucas",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "53513",
+          "name": "Walter James",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "17722",
+          "name": "John Campbell",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "31177",
+          "name": "Sebastian Earl",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "110009",
+          "name": "Ralph Shove",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "117069",
+          "name": "Sidney Swann",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "55542",
+          "name": "Robin Johnstone",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "noc": "GBR",
+            "name": "Great Britain"
+          },
+          "time": "6:05.8"
+        },
+        {
+          "id": "84055",
+          "name": "Theodor Nag",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "88865",
+          "name": "Conrad Olsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "86336",
+          "name": "Adolf Nilsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "32326",
+          "name": "Haakon Ellingsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "79428",
+          "name": "Thore Michelsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "82324",
+          "name": "Arne Mortensen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "84053",
+          "name": "Karl Nag",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "120827",
+          "name": "Tollef Tollefsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "44715",
+          "name": "Thoralf Hagen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          }
+        },
+        {
+          "id": "28402",
+          "name": "Albert Diebold",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "44776",
+          "name": "Charles Hahn",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "43200",
+          "name": "Frédéric Grossmann",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "35761",
+          "name": "Robert Fleig",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "7727",
+          "name": "Henri Barbenés",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "35760",
+          "name": "Frédéric Fleig",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "106974",
+          "name": "Charles Schlewer",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "103361",
+          "name": "Émile Ruhlmann",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "7744",
+          "name": "Ernest Barberolle",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Heat 2, omgång 2: plats 2"
+        },
+        {
+          "id": "89384",
+          "name": "Emanuel Ordnung",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "15640",
+          "name": "Ferdinand Brožek",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "111373",
+          "name": "Vladimír Širc",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "56915",
+          "name": "Bohdan Kallmünzer",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "111372",
+          "name": "Josef Širc",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "56916",
+          "name": "Jiří Kallmünzer",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "127560",
+          "name": "Ota Votík",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "107907",
+          "name": "Ivo Schweizer",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "21723",
+          "name": "Karel Čížek",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "128295",
+          "name": "Hans Walter",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "103284",
+          "name": "Max Rudolf",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "15683",
+          "name": "Willy Brüderlin",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "103285",
+          "name": "Paul Rudolf",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "local-olympedia-39691",
+          "name": "Benno Baur",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "122742",
+          "name": "Franz Türler",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "37111",
+          "name": "Charles Freuler",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "13774",
+          "name": "Rudolf Bosshard",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "114510",
+          "name": "Paul Staub",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "21763",
+          "name": "Daniël Clarembaux",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "47948",
+          "name": "Joseph Hermans",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "26479",
+          "name": "Gustave De Mulder",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "112107",
+          "name": "René Smet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "118952",
+          "name": "Félix Taymans",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "66072",
+          "name": "Charles Lallemand",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "23804",
+          "name": "Julien Crickx",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "100067",
+          "name": "Maurice Requilé",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "local-olympedia-35664",
+          "name": "Joseph Crickx",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "55782",
+          "name": "Philip Jongeneel",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "124462",
+          "name": "Johannes van der Vegte",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "118979",
+          "name": "Bernard te Hennepe",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "50787",
+          "name": "Willem Hudig",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "62630",
+          "name": "Frederik Koopman",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "14062",
+          "name": "Huibert Boumeester",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "44495",
+          "name": "Johannes Haasnoot",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "12064",
+          "name": "Robbert Blaisse",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        },
+        {
+          "id": "110230",
+          "name": "Liong Siang Sie",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 4, omgång 1: plats 2"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "resultLabel": "Finaltid",
+      "date": "1920-08-27",
+      "note": "Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Pairs",
+      "title": "Tvåa med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157649",
+      "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "88678",
+          "name": "Ercole Olgeni",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:56.0"
+        },
+        {
+          "id": "106486",
+          "name": "Giovanni Scatturin",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:56.0"
+        },
+        {
+          "id": "26086",
+          "name": "Guido De Felip",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:56.0"
+        },
+        {
+          "id": "95745",
+          "name": "Gabriel Poix",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "time": "7:57.0"
+        },
+        {
+          "id": "81383",
+          "name": "Maurice Monney-Bouton",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "time": "7:57.0"
+        },
+        {
+          "id": "7744",
+          "name": "Ernest Barberolle",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "time": "7:57.0"
+        },
+        {
+          "id": "17874",
+          "name": "Édouard Candeveau",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          }
+        },
+        {
+          "id": "34506",
+          "name": "Alfred Felber",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          }
+        },
+        {
+          "id": "94542",
+          "name": "Paul Piaget",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          }
+        },
+        {
+          "id": "124311",
+          "name": "Georges Van Den Bossche",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "124312",
+          "name": "Oscar Van Den Bossche",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "local-olympedia-147802",
+          "name": "René Van Damme",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "resultLabel": "Finaltid",
+      "date": "1920-08-28",
+      "note": "Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Double Sculls",
+      "title": "Dubbelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157643",
+      "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "58597",
+          "name": "Jack Kelly, Sr.",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "7:09.0"
+        },
+        {
+          "id": "23339",
+          "name": "Paul Costello",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "7:09.0"
+        },
+        {
+          "id": "29360",
+          "name": "Erminio Dones",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:19.0"
+        },
+        {
+          "id": "4436",
+          "name": "Pietro Annoni",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "italy",
+            "noc": "ITA",
+            "name": "Italy"
+          },
+          "time": "7:19.0"
+        },
+        {
+          "id": "95434",
+          "name": "Alfred Plé",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "time": "7:21.0"
+        },
+        {
+          "id": "40524",
+          "name": "Gaston Giran",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "time": "7:21.0"
+        },
+        {
+          "id": "local-olympedia-35736",
+          "name": "Ernest Sadzawka",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "68799",
+          "name": "Georges Léonet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "126230",
+          "name": "Bastiaan Veth",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "26160",
+          "name": "Koos de Haas",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "resultLabel": "Finaltid",
+      "date": "1920-08-27",
+      "note": "Placeringar i enskilda heat är inte totalplaceringar."
+    },
+    {
+      "event": "Rowing Men's Coxed Fours",
+      "title": "Fyra med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157655",
+      "source": "Antwerpen 1920: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/7/sports/ROW)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "15683",
+          "name": "Willy Brüderlin",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:54.0"
+        },
+        {
+          "id": "103284",
+          "name": "Max Rudolf",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:54.0"
+        },
+        {
+          "id": "103285",
+          "name": "Paul Rudolf",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:54.0"
+        },
+        {
+          "id": "128295",
+          "name": "Hans Walter",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:54.0"
+        },
+        {
+          "id": "114510",
+          "name": "Paul Staub",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "switzerland",
+            "noc": "SUI",
+            "name": "Switzerland"
+          },
+          "time": "6:54.0"
+        },
+        {
+          "id": "34400",
+          "name": "Franz Federschmidt",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "83858",
+          "name": "Ken Myers",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "34399",
+          "name": "Erich Federschmidt",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "61356",
+          "name": "Carl Klose",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "21836",
+          "name": "Sherm Clark",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "125189",
+          "name": "Birger Var",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "61172",
+          "name": "Theodor Klem",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "66798",
+          "name": "Henry Larsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "43795",
+          "name": "Per Gulbrandsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "44715",
+          "name": "Thoralf Hagen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norway",
+            "noc": "NOR",
+            "name": "Norway"
+          },
+          "time": "6:58.0"
+        },
+        {
+          "id": "65862",
+          "name": "John Lager",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "89838",
+          "name": "Nestor Östergren",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "32947",
+          "name": "Axel Eriksson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "65860",
+          "name": "Gunnar Lager",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "32960",
+          "name": "Gösta Eriksson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 2"
+        },
+        {
+          "id": "124916",
+          "name": "Jean Van Silfhout",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "126996",
+          "name": "Léon Vleurinck",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "28027",
+          "name": "Adrien D'Hondt",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "27523",
+          "name": "Robert Demulder",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "local-olympedia-147805",
+          "name": "Raphael de Ligne",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "belgium",
+            "noc": "BEL",
+            "name": "Belgium"
+          },
+          "historicalDetail": "Heat 2, omgång 1: plats 2"
+        },
+        {
+          "id": "71506",
+          "name": "Guilherme Lorena",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "55924",
+          "name": "João Jório",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "125681",
+          "name": "Alcides Short Vieira",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "104766",
+          "name": "Abrahão Saliture",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "35925",
+          "name": "Ernesto Flores Filho",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brazil",
+            "noc": "BRA",
+            "name": "Brazil"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 2"
+        },
+        {
+          "id": "46797",
+          "name": "Robert Hay",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "45956",
+          "name": "Harold Harcourt",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "66330",
+          "name": "Larry Landrian",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "46798",
+          "name": "Strathy Hay",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "33506",
+          "name": "Art Everett",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "noc": "CAN",
+            "name": "Canada"
+          },
+          "historicalDetail": "Heat 1, omgång 1: plats 3"
+        },
+        {
+          "id": "130324",
+          "name": "Jiří Wihan",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 3"
+        },
+        {
+          "id": "115244",
+          "name": "Dominik Štillip",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 3"
+        },
+        {
+          "id": "89279",
+          "name": "Jaroslav Oplt",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 3"
+        },
+        {
+          "id": "82977",
+          "name": "Jindřich Mulač",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 3"
+        },
+        {
+          "id": "8665",
+          "name": "Jan Bauch",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "czechoslovakia",
+            "noc": "TCH",
+            "name": "Czechoslovakia"
+          },
+          "historicalDetail": "Heat 3, omgång 1: plats 3"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "resultLabel": "Finaltid",
+      "date": "1920-08-28",
+      "note": "Placeringar i enskilda heat är inte totalplaceringar."
+    }
+  ]
+}

@@ -1,0 +1,1856 @@
+{
+  "schema": 1,
+  "year": "1920",
+  "season": "Summer",
+  "sport": "Swimming",
+  "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+  "note": "Finaltider anges när de är verifierade. Ett streck kan betyda att historiska källor ger olika tider. För lagkapp visas lagets tid, inte individuella sträcktider. Tävlingsdatumen följer Olympedias grentabeller. För damernas 300 m frisim anger olika källor finalen den 27 respektive den 28 augusti 1920.",
+  "events": [
+    {
+      "event": "Swimming Men's 100 metres Freestyle",
+      "title": "100 m frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4649",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "56650",
+          "name": "Duke Kahanamoku",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:01.4"
+        },
+        {
+          "id": "58314",
+          "name": "Pua Kele Kealoha",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:02.6"
+        },
+        {
+          "id": "46152",
+          "name": "Bill Harris",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:03.0"
+        },
+        {
+          "id": "47820",
+          "name": "Billy Herald",
+          "noc": "AUS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03.8"
+        },
+        {
+          "id": "102704",
+          "name": "Norman Ross",
+          "noc": "USA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        },
+        {
+          "id": "126109",
+          "name": "George Vernot",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "36876",
+          "name": "Agostino Frassinetti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114581",
+          "name": "Ivan Stedman",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "16001",
+          "name": "Václav Bucháček",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "122015",
+          "name": "Orvar Trolle",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "46793",
+          "name": "Harry Hay",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "60737",
+          "name": "Keith Kirkland",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "62906",
+          "name": "Ko Korsten",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124917",
+          "name": "Jean van Silfhout",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "38247",
+          "name": "Ângelo Gammaro",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "90497",
+          "name": "Henri Padou, Sr.",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "76192",
+          "name": "Mario Massa",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "28354",
+          "name": "Jack Dickin",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "96532",
+          "name": "Georges Pouilley",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "4432",
+          "name": "Harold Annison",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124903",
+          "name": "Martial Van Schelle",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "93711",
+          "name": "Léon Pesch",
+          "noc": "LUX",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "129348",
+          "name": "Rémi Weil",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114610",
+          "name": "Alfred Steen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "28353",
+          "name": "Albert Dickin",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "54305",
+          "name": "Jean Jenni",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "106180",
+          "name": "Leslie Savage",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "123048",
+          "name": "Masayoshi Uchida",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "104431",
+          "name": "Kenkichi Saito",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "3399",
+          "name": "Orlando Amêndola",
+          "noc": "BRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "12286",
+          "name": "Gérard Blitz",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-29"
+    },
+    {
+      "event": "Swimming Men's 400 metres Freestyle",
+      "title": "400 m frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4662",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "102704",
+          "name": "Norman Ross",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "5:26.8"
+        },
+        {
+          "id": "66457",
+          "name": "Ludy Langer",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Finaltiden anges inte eftersom de historiska källorna skiljer sig åt."
+        },
+        {
+          "id": "126109",
+          "name": "George Vernot",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Finaltiden anges inte eftersom de historiska källorna skiljer sig åt."
+        },
+        {
+          "id": "56653",
+          "name": "Fred Kahele",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "9094",
+          "name": "Frank Beaurepaire",
+          "noc": "AUS",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "46152",
+          "name": "Bill Harris",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "118890",
+          "name": "Henry Taylor",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49047",
+          "name": "George Hodgson",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "4432",
+          "name": "Harold Annison",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "104431",
+          "name": "Kenkichi Saito",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "60737",
+          "name": "Keith Kirkland",
+          "noc": "AUS",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "125492",
+          "name": "Paul Vasseur",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "123048",
+          "name": "Masayoshi Uchida",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "46568",
+          "name": "Jack Hatfield",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114610",
+          "name": "Alfred Steen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "50450",
+          "name": "Alois Hrašek",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "13447",
+          "name": "Arne Borg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "46793",
+          "name": "Harry Hay",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "100646",
+          "name": "René Doria",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "93793",
+          "name": "Percy Peter",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "97817",
+          "name": "Antonio Quarantotto",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "11743",
+          "name": "Giglio Bisagno",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-28"
+    },
+    {
+      "event": "Swimming Men's 1,500 metres Freestyle",
+      "title": "1 500 m frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4673",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "102704",
+          "name": "Norman Ross",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "22:23.2"
+        },
+        {
+          "id": "126109",
+          "name": "George Vernot",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "22:36.4"
+        },
+        {
+          "id": "9094",
+          "name": "Frank Beaurepaire",
+          "noc": "AUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "23:04.0"
+        },
+        {
+          "id": "56653",
+          "name": "Fred Kahele",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Uppskattad finaltid (ej officiell): 23:59,1"
+        },
+        {
+          "id": "12940",
+          "name": "Eugene Bolden",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Uppskattad finaltid (ej officiell): 24:04,3"
+        },
+        {
+          "id": "4432",
+          "name": "Harold Annison",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "13447",
+          "name": "Arne Borg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "66457",
+          "name": "Ludy Langer",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49047",
+          "name": "George Hodgson",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "93793",
+          "name": "Percy Peter",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "25900",
+          "name": "Paul De Backer",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "134231",
+          "name": "Cor Zegger",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "11743",
+          "name": "Giglio Bisagno",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "81191",
+          "name": "Frans Möller",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "46568",
+          "name": "Jack Hatfield",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "97817",
+          "name": "Antonio Quarantotto",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "30011",
+          "name": "Hans Drexler",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "24152",
+          "name": "Joaquín Cuadrada",
+          "noc": "ESP",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "50450",
+          "name": "Alois Hrašek",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "97283",
+          "name": "Emanuel Prüll",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "118890",
+          "name": "Henry Taylor",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "100646",
+          "name": "René Doria",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "123048",
+          "name": "Masayoshi Uchida",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "67252",
+          "name": "Pierre Lavraie",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Förnamnet återges enligt den franska simsportens historiska förening; andra källor använder andra förnamn."
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-25"
+    },
+    {
+      "event": "Swimming Men's 4 x 200 metres Freestyle Relay",
+      "title": "4 × 200 m frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4709",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "77549",
+          "name": "Perry McGillivray",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "10:04.4"
+        },
+        {
+          "id": "58314",
+          "name": "Pua Kele Kealoha",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "10:04.4"
+        },
+        {
+          "id": "102704",
+          "name": "Norman Ross",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "10:04.4"
+        },
+        {
+          "id": "56650",
+          "name": "Duke Kahanamoku",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "10:04.4"
+        },
+        {
+          "id": "46793",
+          "name": "Harry Hay",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "10:25.4"
+        },
+        {
+          "id": "47820",
+          "name": "Billy Herald",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "10:25.4"
+        },
+        {
+          "id": "114581",
+          "name": "Ivan Stedman",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "10:25.4"
+        },
+        {
+          "id": "9094",
+          "name": "Frank Beaurepaire",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Simmade i finalen; Keith Kirkland simmade i semifinalen.",
+          "time": "10:25.4"
+        },
+        {
+          "id": "60737",
+          "name": "Keith Kirkland",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Simmade i semifinalen; ersattes i finalen av Frank Beaurepaire.",
+          "time": "10:25.4"
+        },
+        {
+          "id": "106180",
+          "name": "Leslie Savage",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "10:37.2"
+        },
+        {
+          "id": "93793",
+          "name": "Percy Peter",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "10:37.2"
+        },
+        {
+          "id": "118890",
+          "name": "Henry Taylor",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "10:37.2"
+        },
+        {
+          "id": "4432",
+          "name": "Harold Annison",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "10:37.2"
+        },
+        {
+          "id": "3980",
+          "name": "Robert Andersson",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "10:50.2"
+        },
+        {
+          "id": "81191",
+          "name": "Frans Möller",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "10:50.2"
+        },
+        {
+          "id": "122015",
+          "name": "Orvar Trolle",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "10:50.2"
+        },
+        {
+          "id": "13447",
+          "name": "Arne Borg",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "10:50.2"
+        },
+        {
+          "id": "76192",
+          "name": "Mario Massa",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "36876",
+          "name": "Agostino Frassinetti",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "97817",
+          "name": "Antonio Quarantotto",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "11743",
+          "name": "Giglio Bisagno",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "126071",
+          "name": "Pierre Vermetten",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "22097",
+          "name": "Joseph Cludts",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "8838",
+          "name": "René Bauwens",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "12286",
+          "name": "Gérard Blitz",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "76958",
+          "name": "Albert Mayaud",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "125492",
+          "name": "Paul Vasseur",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "96532",
+          "name": "Georges Pouilley",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "90497",
+          "name": "Henri Padou, Sr.",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-29"
+    },
+    {
+      "event": "Swimming Men's 200 metres Breaststroke",
+      "title": "200 m bröstsim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4689",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "74156",
+          "name": "Håkan Malmrot",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:04.4"
+        },
+        {
+          "id": "47676",
+          "name": "Thor Henning",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:09.2"
+        },
+        {
+          "id": "15",
+          "name": "Arvo Aaltonen",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:12.2"
+        },
+        {
+          "id": "50363",
+          "name": "Jack Howell",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "114581",
+          "name": "Ivan Stedman",
+          "noc": "AUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "19260",
+          "name": "Per Cederblom",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "28374",
+          "name": "Olle Dickson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "77443",
+          "name": "Mike McDermott",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "85038",
+          "name": "Paul Neeckx",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "47737",
+          "name": "Edmond Henry",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124630",
+          "name": "Édouard Van Haelen",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "115473",
+          "name": "William Stoney",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "66967",
+          "name": "Rex Lassam",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "79406",
+          "name": "Théodore Michel",
+          "noc": "LUX",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "103261",
+          "name": "Stephen Ruddy",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "118892",
+          "name": "Herbert Taylor",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "41677",
+          "name": "Sydney Gooday",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "4888",
+          "name": "Émile Arbogast",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "115200",
+          "name": "Eduard Stibor",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "67607",
+          "name": "Lucien Lebaillif",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "91653",
+          "name": "Ernest Parker",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "101351",
+          "name": "George Robertson",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "7178",
+          "name": "Luis Balcells",
+          "noc": "ESP",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "23459",
+          "name": "Félicien Courbet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-29"
+    },
+    {
+      "event": "Swimming Men's 400 metres Breaststroke",
+      "title": "400 m bröstsim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4699",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "74156",
+          "name": "Håkan Malmrot",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "6:31.8"
+        },
+        {
+          "id": "47676",
+          "name": "Thor Henning",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "6:45.2"
+        },
+        {
+          "id": "15",
+          "name": "Arvo Aaltonen",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "6:48.0"
+        },
+        {
+          "id": "50363",
+          "name": "Jack Howell",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "6:51.0"
+        },
+        {
+          "id": "19260",
+          "name": "Per Cederblom",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "77443",
+          "name": "Mike McDermott",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "27482",
+          "name": "Henri Demiéville",
+          "noc": "SUI",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "28374",
+          "name": "Olle Dickson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "67607",
+          "name": "Lucien Lebaillif",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "23459",
+          "name": "Félicien Courbet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "101351",
+          "name": "George Robertson",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "103261",
+          "name": "Stephen Ruddy",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "66967",
+          "name": "Rex Lassam",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "97906",
+          "name": "Charles Quinby",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "4888",
+          "name": "Émile Arbogast",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124630",
+          "name": "Édouard Van Haelen",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "47737",
+          "name": "Edmond Henry",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "115200",
+          "name": "Eduard Stibor",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "41677",
+          "name": "Sydney Gooday",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "7178",
+          "name": "Luis Balcells",
+          "noc": "ESP",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-25"
+    },
+    {
+      "event": "Swimming Women's 100 metres Freestyle",
+      "title": "100 m frisim, damer",
+      "sourcePage": "https://www.olympedia.org/results/4715",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "12248",
+          "name": "Ethelda Bleibtrey",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:13.6"
+        },
+        {
+          "id": "43622",
+          "name": "Irene Guest",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:17.0"
+        },
+        {
+          "id": "107567",
+          "name": "Frances Schroth",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:17.2"
+        },
+        {
+          "id": "54125",
+          "name": "Connie Jeans",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:22.8"
+        },
+        {
+          "id": "128256",
+          "name": "Violet Walrond",
+          "noc": "NZL",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "44365",
+          "name": "Jane Gylling",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "14367",
+          "name": "Charlotte Boyle",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog i finalen. Källorna skiljer sig åt om slutplacering och om hon fullföljde."
+        },
+        {
+          "id": "9461",
+          "name": "Rie Beisenherz",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "77696",
+          "name": "Grace McKenzie",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "27015",
+          "name": "Yvonne Degraine",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124514",
+          "name": "Germaine Van Dievoet",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "67670",
+          "name": "Ernestine Lebrun",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "10372",
+          "name": "Aina Berg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "131891",
+          "name": "Suzanne Wurtz",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "84594",
+          "name": "Blanche Nash",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "11694",
+          "name": "Lillian Birkenhead",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "86375",
+          "name": "Carin Nilsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "9095",
+          "name": "Lily Beaurepaire",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "98114",
+          "name": "Charlotte Radcliffe",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-25"
+    },
+    {
+      "event": "Swimming Women's 300 metres Freestyle",
+      "title": "300 m frisim, damer",
+      "sourcePage": "https://www.olympedia.org/results/4721",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "12248",
+          "name": "Ethelda Bleibtrey",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "4:34.0"
+        },
+        {
+          "id": "131502",
+          "name": "Margaret Woodbridge",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Finaltiden anges inte eftersom de historiska källorna skiljer sig åt."
+        },
+        {
+          "id": "107567",
+          "name": "Frances Schroth",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "4:52.0"
+        },
+        {
+          "id": "54125",
+          "name": "Connie Jeans",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "4:52.4"
+        },
+        {
+          "id": "123171",
+          "name": "Eleanor Uhl",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "44365",
+          "name": "Jane Gylling",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "128256",
+          "name": "Violet Walrond",
+          "noc": "NZL",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "86375",
+          "name": "Carin Nilsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "10372",
+          "name": "Aina Berg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "53481",
+          "name": "Hilda James",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "77696",
+          "name": "Grace McKenzie",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "131891",
+          "name": "Suzanne Wurtz",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "9095",
+          "name": "Lily Beaurepaire",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "67670",
+          "name": "Ernestine Lebrun",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "105266",
+          "name": "Florence Sancroft",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "84594",
+          "name": "Blanche Nash",
+          "noc": "RSA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-28"
+    },
+    {
+      "event": "Swimming Women's 4 x 100 metres Freestyle Relay",
+      "title": "4 × 100 m frisim, damer",
+      "sourcePage": "https://www.olympedia.org/results/4728",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "131502",
+          "name": "Margaret Woodbridge",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "5:11.6"
+        },
+        {
+          "id": "107567",
+          "name": "Frances Schroth",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "5:11.6"
+        },
+        {
+          "id": "43622",
+          "name": "Irene Guest",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "5:11.6"
+        },
+        {
+          "id": "12248",
+          "name": "Ethelda Bleibtrey",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "5:11.6"
+        },
+        {
+          "id": "53481",
+          "name": "Hilda James",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "5:40.8"
+        },
+        {
+          "id": "54125",
+          "name": "Connie Jeans",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "5:40.8"
+        },
+        {
+          "id": "98114",
+          "name": "Charlotte Radcliffe",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "5:40.8"
+        },
+        {
+          "id": "77696",
+          "name": "Grace McKenzie",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "5:40.8"
+        },
+        {
+          "id": "10372",
+          "name": "Aina Berg",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "5:43.6"
+        },
+        {
+          "id": "72971",
+          "name": "Emy Machnow",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "5:43.6"
+        },
+        {
+          "id": "86375",
+          "name": "Carin Nilsson",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "5:43.6"
+        },
+        {
+          "id": "44365",
+          "name": "Jane Gylling",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "5:43.6"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-29"
+    },
+    {
+      "event": "Swimming Men's 100 metres Backstroke",
+      "title": "100 m ryggsim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4684",
+      "source": "Antwerpen 1920: Olympedias grentabeller och kontroll av historiska resultat (https://www.olympedia.org/editions/7/sports/SWM)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "58315",
+          "name": "Warren Kealoha",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:15.2"
+        },
+        {
+          "id": "58408",
+          "name": "Ray Kegeris",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Finaltiden anges inte eftersom de historiska källorna skiljer sig åt."
+        },
+        {
+          "id": "12286",
+          "name": "Gérard Blitz",
+          "noc": "BEL",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:19.0"
+        },
+        {
+          "id": "77549",
+          "name": "Perry McGillivray",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:19.4"
+        },
+        {
+          "id": "64340",
+          "name": "Stubby Kruger",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "68605",
+          "name": "Gaspard Lemaire",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "128402",
+          "name": "Asbjørn Wang",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "129178",
+          "name": "George Webster",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "76649",
+          "name": "Henri Matter",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "68445",
+          "name": "Daniel Lehu",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "101351",
+          "name": "George Robertson",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49531",
+          "name": "Per Holmström",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-23"
+    }
+  ]
+}
