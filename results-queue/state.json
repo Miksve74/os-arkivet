@@ -1,4 +1,53 @@
 {
   "schema": 1,
-  "blocked": {}
+  "blocked": {
+    "2014-sochi-figure-men.json": {
+      "status": "retry",
+      "fingerprint": "f7e68e72368f7fec8160d65caec149bdec2efd2359892b73f1d12951e8c27a8e",
+      "issues": [],
+      "error": "Error: incomplete event Figure Skating Men's Singles"
+    },
+    "2014-sochi-figure-women.json": {
+      "status": "retry",
+      "fingerprint": "0286f0d597af732cbeacc88f5781d96c42367054761dd1618b7eef639fac15db",
+      "issues": [],
+      "error": "Error: incomplete event Figure Skating Women's Singles"
+    },
+    "2014-sochi-luge-men.json": {
+      "status": "retry",
+      "fingerprint": "a23dbfeb5554f87472adca8f6e46feb310d0197f971e6785c9bf109527eef1b3",
+      "issues": [],
+      "error": "Error: incomplete event Luge Men's Singles"
+    },
+    "2014-sochi-luge-women.json": {
+      "status": "retry",
+      "fingerprint": "7a01bd428d9702cc30ae460292f3122047f4108dabfdb61eba77570857b24c07",
+      "issues": [],
+      "error": "Error: incomplete event Luge Women's Singles"
+    },
+    "2014-sochi-nordic-large.json": {
+      "status": "retry",
+      "fingerprint": "1851af1111d26d5d0bfd1bf77c287537c63300174499302d9d4a5a7bc4b5298c",
+      "issues": [],
+      "error": "Error: incomplete event Nordic Combined Men's Sprint"
+    },
+    "2014-sochi-nordic-normal.json": {
+      "status": "retry",
+      "fingerprint": "ef9dc3f0690700fc3b580c8dc002b5982d82ba780be28c2b01a2ce8c3fb45175",
+      "issues": [],
+      "error": "Error: incomplete event Nordic Combined Men's Individual"
+    },
+    "2014-sochi-speed-women-1000.json": {
+      "status": "retry",
+      "fingerprint": "6df6210cbba6b197f16e4967deb6006b6fb01ddbf166b583d1cd5c0431d609a8",
+      "issues": [],
+      "error": "Error: incomplete event Speed Skating Women's 1,000 metres"
+    },
+    "2014-sochi-speed-women-5000.json": {
+      "status": "retry",
+      "fingerprint": "50044cfbacab32b1d0df0911d42e767abf2f057f5736e569b8cc50e82f7162eb",
+      "issues": [],
+      "error": "Error: incomplete event Speed Skating Women's 5,000 metres"
+    }
+  }
 }
