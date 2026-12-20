@@ -8,14 +8,16 @@ function validateParis(d,e){
  const stockholm=e.resultProfile==="stockholm-1912-results";
  const antwerp=e.resultProfile==="antwerp-1920-results";
  const paris24=e.resultProfile==="paris-1924-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24)return false;
+ const amsterdam=e.resultProfile==="amsterdam-1928-results";
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const antwerpScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Figure Skating","Football","Gymnastics","Hockey","Ice Hockey","Modern Pentathlon","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const paris24Scope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Water Polo","Weightlifting","Wrestling"]);
- assert(d.year===(paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const amsterdamScope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Swimming","Water Polo","Weightlifting","Wrestling"]);
+ assert(d.year===(amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
@@ -36,9 +38,16 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1928"&&d.events.some(e=>e.resultProfile==="amsterdam-1928-results")){
+  const before="e.resultProfile==='paris-1924-results';";
+  const after="e.resultProfile==='paris-1924-results'||e.resultProfile==='amsterdam-1928-results';";
+  assert(html.includes(after)||html.includes(before),"Amsterdam historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1924"&&d.events.some(e=>e.resultProfile==="paris-1924-results")){
   const before="e.resultProfile==='antwerp-1920-results';";
   const after="e.resultProfile==='antwerp-1920-results'||e.resultProfile==='paris-1924-results';";
+  if(html.includes("e.resultProfile==='paris-1924-results'||e.resultProfile==='amsterdam-1928-results'"))return html;
   assert(html.includes(after)||html.includes(before),"Paris 1924 historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }

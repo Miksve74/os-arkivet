@@ -1,0 +1,622 @@
+{
+  "Fencing Men's epee, Team": {
+    "sport": "Fencing",
+    "source": "https://www.olympedia.org/results/79044",
+    "reason": "Exact reconstructed team rosters identify both entrants, who are independently anchored in the same edition.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "7979",
+          "Edward Willis Barnett",
+          "USA",
+          ""
+        ],
+        "anchor": {
+          "event": "Fencing Men's epee, Individual",
+          "row": [
+            "7979",
+            "Edward Willis Barnett",
+            "USA",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/23655"
+      },
+      {
+        "row": [
+          "86279",
+          "Konstantinos \"Kostas\" Nikolopoulos",
+          "GRE",
+          ""
+        ],
+        "anchor": {
+          "event": "Fencing Men's Sabre, Team",
+          "row": [
+            "86279",
+            "Konstantinos \"Kostas\" Nikolopoulos",
+            "GRE",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/22375"
+      }
+    ]
+  },
+  "Fencing Men's Sabre, Team": {
+    "sport": "Fencing",
+    "source": "https://www.olympedia.org/results/79878",
+    "reason": "Modeste Cuypers competed in 1928, distinct from 1920 entrant Louis Cuypers. Legacy Marcel Cuypers combined both.",
+    "remove": [
+      [
+        "24477",
+        "Marcel Marie Cuypers",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-21236",
+          "Modeste Cuypers",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/21236"
+      }
+    ]
+  },
+  "Cycling Men's Tandem Sprint, 2,000 metres": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153389",
+    "reason": "Named team entries documented in the contemporary classification and tied to the same Olympic edition rider identities.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "32223",
+          "Lewis Robert \"Lew\" Elder",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "row": [
+            "32223",
+            "Lewis Robert \"Lew\" Elder",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "50274",
+          "Andrew N. \"Andy\" Houting",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "row": [
+            "50274",
+            "Andrew N. \"Andy\" Houting",
+            "CAN",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Team": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153421",
+    "reason": "Named team entries documented in the contemporary classification and tied to the same Olympic edition rider identities.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "70510",
+          "Paul Litschi",
+          "SUI",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "70510",
+            "Paul Litschi",
+            "SUI",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "65340",
+          "Anthonius Jacobus \"Anton\" Kuys",
+          "NED",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "65340",
+            "Anthonius Jacobus \"Anton\" Kuys",
+            "NED",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "93713",
+          "Marcel Pesch",
+          "LUX",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "93713",
+            "Marcel Pesch",
+            "LUX",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "32223",
+          "Lewis Robert \"Lew\" Elder",
+          "CAN",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "32223",
+            "Lewis Robert \"Lew\" Elder",
+            "CAN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "129824",
+          "Charles Edward Westerholm, Jr.",
+          "USA",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "129824",
+            "Charles Edward Westerholm, Jr.",
+            "USA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "61767",
+          "Karl Ernst Georg Koch",
+          "GER",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "61767",
+            "Karl Ernst Georg Koch",
+            "GER",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "33273",
+          "Arthur Essing",
+          "GER",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "33273",
+            "Arthur Essing",
+            "GER",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "115940",
+          "Friedrich August Bernhard Stbecke",
+          "GER",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "115940",
+            "Friedrich August Bernhard Stbecke",
+            "GER",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "65187",
+          "Otto Krschner",
+          "GER",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "65187",
+            "Otto Krschner",
+            "GER",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "83500",
+          "Tarchumas \"Tadas\" Murnikas",
+          "LTU",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "83500",
+            "Tarchumas \"Tadas\" Murnikas",
+            "LTU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "39308",
+          "Jurgis Gedminas",
+          "LTU",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "39308",
+            "Jurgis Gedminas",
+            "LTU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "53690",
+          "Vladas Jankauskas",
+          "LTU",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "53690",
+            "Vladas Jankauskas",
+            "LTU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "4445",
+          "Isakas Anolikas",
+          "LTU",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "4445",
+            "Isakas Anolikas",
+            "LTU",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "64098",
+          "Gustav Adolf Kristiansen",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "64098",
+            "Gustav Adolf Kristiansen",
+            "NOR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "45760",
+          "Karl Wilhelm Hansen (-Soligard)",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "45760",
+            "Karl Wilhelm Hansen (-Soligard)",
+            "NOR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "75915",
+          "Ragnvald Martinsen",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "75915",
+            "Ragnvald Martinsen",
+            "NOR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "98020",
+          "Reidar Severin Arne Raaen",
+          "NOR",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "98020",
+            "Reidar Severin Arne Raaen",
+            "NOR",
+            ""
+          ]
+        }
+      }
+    ]
+  },
+  "Sailing Mixed One Person Dinghy": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9335",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "11150",
+        "Egon Beyn",
+        "GER",
+        ""
+      ],
+      [
+        "61059",
+        "Krlis Klsens",
+        "LAT",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-61343",
+          "Edgar Beyn",
+          "GER",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/61343"
+      },
+      {
+        "row": [
+          "local-olympedia-61634",
+          "Kurts Klāsens",
+          "LAT",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/61634"
+      }
+    ]
+  },
+  "Sailing Mixed 6 metres": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9351",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "102913",
+        "Jean Pierre Rouanet",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-63503",
+          "Jean Paul Rouanet",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/63503"
+      }
+    ]
+  },
+  "Weightlifting Men's Middleweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28716",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "121077",
+        "John Henry Tooley",
+        "GBR",
+        ""
+      ],
+      [
+        "124362",
+        "Marcel Van Der Goten",
+        "BEL",
+        ""
+      ],
+      [
+        "126891",
+        "Povilas Vitonis",
+        "LTU",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55774",
+          "James Tooley",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55774"
+      },
+      {
+        "row": [
+          "local-olympedia-55262",
+          "Maurice Vandergoten",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55262"
+      },
+      {
+        "row": [
+          "local-olympedia-56316",
+          "Pranas Vitonis",
+          "LTU",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/56316"
+      }
+    ]
+  },
+  "Weightlifting Men's Heavyweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28744",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "38995",
+        "Walter Gasser",
+        "SUI",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-56679",
+          "Wilhelm Gasser",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/56679"
+      }
+    ]
+  },
+  "Rowing Men's Single Sculls": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157718",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "82532",
+        "Jacques Mottard",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-35725",
+          "Jack Mottart",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/35725"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157827",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "26941",
+        "Antoine G. F. Decours",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-36919",
+          "André Decours",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/36919"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Eights": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157854",
+    "reason": "Historical results and exact athlete biographies document the corrected identity. The incompatible older profile stays unlinked.",
+    "remove": [
+      [
+        "68603",
+        "Andr Lemaire",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-35712",
+          "Armand Lemaire",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/35712"
+      }
+    ]
+  }
+}
