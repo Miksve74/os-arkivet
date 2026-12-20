@@ -1,0 +1,37 @@
+{
+  "Cycling Men's Team Pursuit, 4,000 metres": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/154865",
+    "reason": "Official Atlanta organizer result book Vol. III pp. 183–184 identifies Santos González in Spain’s team pursuit qualification and quarterfinal; confirmed by the Andalusian Olympic Foundation profile of teammate Juan Martínez Oliver. This is not Bernardo González Miñano. https://www.fundacionandaluciaolimpica.org/biografias-olimpicas/juan-martinez-oliver/",
+    "remove": [
+      [
+        "41488",
+        "Bernardo Gonzlez Miano",
+        "ESP",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "41648",
+          "Santos Gonzlez Capilla",
+          "ESP",
+          ""
+        ],
+        "anchor": {
+          "year": "1992",
+          "season": "Summer",
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "row": [
+            "41648",
+            "Santos Gonzlez Capilla",
+            "ESP",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/14534"
+      }
+    ]
+  }
+}
