@@ -1,0 +1,914 @@
+{
+  "schema": 1,
+  "year": "2000",
+  "season": "Summer",
+  "sport": "Taekwondo",
+  "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+  "note": "",
+  "events": [
+    {
+      "event": "Taekwondo Men's Flyweight",
+      "title": "Flugvikt, herrar",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "82626",
+          "name": "Mikhail Mouroutsos",
+          "noc": "GRE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "33190",
+          "name": "Gabriel Esparza Prez",
+          "noc": "ESP",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "50597",
+          "name": "Huang Chih-Hsiung",
+          "noc": "TPE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "118561",
+          "name": "Gabriel Alberto Taraburelli",
+          "noc": "ARG",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "104737",
+          "name": "Jzsef Salim",
+          "noc": "HUN",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "108406",
+          "name": "Youns Sekkat",
+          "noc": "MAR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "53",
+          "name": "Talaat Abada",
+          "noc": "EGY",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "16200",
+          "name": "Naser Buftain",
+          "noc": "KUW",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "24056",
+          "name": "Roberto Cruz",
+          "noc": "PHI",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "104260",
+          "name": "Jos Gabriel Sagastume Ros",
+          "noc": "GUA",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "81958",
+          "name": "Juan Miguel Moreno",
+          "noc": "USA",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "28881",
+          "name": "Mfanukhona Sendo Dlamini",
+          "noc": "SWZ",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "72666",
+          "name": "Paul Michael Lyons",
+          "noc": "AUS",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "48502",
+          "name": "Kiyoteru Higuchi",
+          "noc": "JPN",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-27"
+    },
+    {
+      "event": "Taekwondo Men's Featherweight",
+      "title": "Fjädervikt, herrar",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "71467",
+          "name": "Steven Lopez",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "110934",
+          "name": "Sin Jun-Sik",
+          "noc": "KOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "104185",
+          "name": "Hadi Saei Bonehkohal",
+          "noc": "IRI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "17448",
+          "name": "Tuncay Caliskan",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "666",
+          "name": "Aziz Acharki",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "76235",
+          "name": "Carlo Massimino",
+          "noc": "AUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "31146",
+          "name": "Aslanbek Antonovich Dzitiyev",
+          "noc": "RUS",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "86777",
+          "name": "Claudio Nolano",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "10723",
+          "name": "Olivier Bernasconi",
+          "noc": "MON",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "48104",
+          "name": "Alejandro Fabin Hernando",
+          "noc": "ARG",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "84043",
+          "name": "Nizar Mohamed Naeeli",
+          "noc": "LBA",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "88198",
+          "name": "Hadjekoudoumi Stanislas Ogoudjobi",
+          "noc": "BEN",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "50531",
+          "name": "Hsu Chi-Hung",
+          "noc": "TPE",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "134064",
+          "name": "Francisco Javier Zas Couce",
+          "noc": "ESP",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-28"
+    },
+    {
+      "event": "Taekwondo Men's Welterweight",
+      "title": "Weltervikt, herrar",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "76495",
+          "name": "ngel Volodia Matos Fuentes",
+          "noc": "CUB",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "31280",
+          "name": "Faissal Ebnoutalib",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "33334",
+          "name": "Vctor Manuel Estrada Garibay",
+          "noc": "MEX",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "70720",
+          "name": "Roman Livaja",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "62368",
+          "name": "N'Guessan Sebastien Konan",
+          "noc": "CIV",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "45815",
+          "name": "Warren Hansen",
+          "noc": "AUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "113364",
+          "name": "Flipe Soto Alvrez",
+          "noc": "CHI",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "1899",
+          "name": "Mohamed Al-Fararjeh",
+          "noc": "JOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "81054",
+          "name": "Mokete Mokhosi",
+          "noc": "LES",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "81877",
+          "name": "Marcel More",
+          "noc": "SLO",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "24901",
+          "name": "Muhammed Dahmani",
+          "noc": "DEN",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "39379",
+          "name": "Donald David Geisler, III",
+          "noc": "PHI",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "26451",
+          "name": "Mario De Meo",
+          "noc": "ITA",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "1086",
+          "name": "Madjid Aflaki Khamesh",
+          "noc": "IRI",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-29"
+    },
+    {
+      "event": "Taekwondo Men's Heavyweight",
+      "title": "Tungvikt, herrar",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "59916",
+          "name": "Kim Gyeong-Hun",
+          "noc": "KOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "121832",
+          "name": "Daniel Trenton",
+          "noc": "AUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "39506",
+          "name": "Pascal Guy Gentil",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "1867",
+          "name": "Khaled Al-Dosari",
+          "noc": "KSA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "19019",
+          "name": "Milton Elicer Castro Herrera",
+          "noc": "COL",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "24970",
+          "name": "Colin Trevor Daley",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "120039",
+          "name": "Thomas Anders Marcus Thorn (-Murray)",
+          "noc": "SWE",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "27266",
+          "name": "Carlos Delgado Davila",
+          "noc": "NCA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "86244",
+          "name": "Alexandros Nikolaidis",
+          "noc": "GRE",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "104199",
+          "name": "Nelson Saenz Miller",
+          "noc": "CUB",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "134839",
+          "name": "Zhu Feng",
+          "noc": "CHN",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "98980",
+          "name": "Yahia Rashwan",
+          "noc": "EGY",
+          "rank": 11,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-30"
+    },
+    {
+      "event": "Taekwondo Women's Flyweight",
+      "title": "Flugvikt, damer",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "16696",
+          "name": "Lauren Chantel Burns (-Muller)",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "78410",
+          "name": "Urbia Melndez Rodrguez",
+          "noc": "CUB",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "20614",
+          "name": "Chi Shu-Ju",
+          "noc": "TPE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "96550",
+          "name": "Hanne Hegh Poulsen",
+          "noc": "DEN",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "93264",
+          "name": "gueda Prez Lpez",
+          "noc": "MEX",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "44225",
+          "name": "Dnd Gvenc",
+          "noc": "TUR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "119487",
+          "name": "Likeleli Alinah Thamae",
+          "noc": "LES",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "85737",
+          "name": "Nguyn Th Xun Mai",
+          "noc": "VIE",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "97657",
+          "name": "Juana Wangsa Putri",
+          "noc": "INA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "47500",
+          "name": "Fadime Helvacioglu",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "28767",
+          "name": "Eva Marie Ditan",
+          "noc": "PHI",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "95635",
+          "name": "Kay Lee Ann Poe (-Sheffield)",
+          "noc": "USA",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-27"
+    },
+    {
+      "event": "Taekwondo Women's Featherweight",
+      "title": "Fjädervikt, damer",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "56295",
+          "name": "Jung Jae-Eun",
+          "noc": "KOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "121646",
+          "name": "Trn Hiu Ngn",
+          "noc": "VIE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "11461",
+          "name": "Hamide Bkn (-Tosun)",
+          "noc": "TUR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "71701",
+          "name": "Virginia Alexandrina Lourens",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "23191",
+          "name": "Cristiana Corsi",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "115601",
+          "name": "Jasmin Lanaran Strachan",
+          "noc": "PHI",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "105472",
+          "name": "Cheryl-Ann Sankar",
+          "noc": "TTO",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "5794",
+          "name": "Areti Athanasopoulou",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "50532",
+          "name": "Hsu Chih-Ling",
+          "noc": "TPE",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "110500",
+          "name": "Carmen Carolina Silva",
+          "noc": "BRA",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "17621",
+          "name": "Cynthia Cameron",
+          "noc": "AUS",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "1084",
+          "name": "Shimaa Afifi",
+          "noc": "EGY",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-28"
+    },
+    {
+      "event": "Taekwondo Women's Welterweight",
+      "title": "Weltervikt, damer",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "68122",
+          "name": "Lee Seon-Hui",
+          "noc": "KOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "43887",
+          "name": "Trude Gundersen (-Lehmann)",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "88420",
+          "name": "Yoriko Okamoto",
+          "noc": "JPN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "115112",
+          "name": "Sarah Diana Stevenson",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "83683",
+          "name": "Mirjam Johanna Henrica Mskens",
+          "noc": "NED",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "63030",
+          "name": "Kirsimarja Koskinen",
+          "noc": "FIN",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "64989",
+          "name": "Barbara Stephanie Kunkel",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "46933",
+          "name": "He Lumin",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "88374",
+          "name": "Lisa O'Keefe",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "11320",
+          "name": "Meriem Bidani",
+          "noc": "MAR",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "10115",
+          "name": "Elena Bentez Morales",
+          "noc": "ESP",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "27138",
+          "name": "Monica Deyhanira del Real Jaime",
+          "noc": "MEX",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-29"
+    },
+    {
+      "event": "Taekwondo Women's Heavyweight",
+      "title": "Tungvikt, damer",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/52937/download",
+      "source": "Sydney 2000: officiell turneringsöversikt (https://www.olympedia.org/editions/25/sports/TKW)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "20335",
+          "name": "Chen Zhong",
+          "noc": "CHN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "52863",
+          "name": "Nataliya Nikolayevna Ivanova",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "13775",
+          "name": "Dominique Simone Bosshart",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "126256",
+          "name": "Nataa Vezmar",
+          "noc": "CRO",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "18374",
+          "name": "Adriana Carmona Gutirrez",
+          "noc": "VEN",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "14121",
+          "name": "Mounia Bourguigue",
+          "noc": "MAR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "130021",
+          "name": "Tanya White",
+          "noc": "AUS",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "103398",
+          "name": "Ireane Ruz Arvalo",
+          "noc": "ESP",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "8848",
+          "name": "Myriam milie Baverel",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "70713",
+          "name": "Veera Marita Liukkonen (-Ruoho)",
+          "noc": "FIN",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "68186",
+          "name": "Lee Wan Yuen",
+          "noc": "MAS",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "76952",
+          "name": "Sonallis Mayan Ramos",
+          "noc": "CUB",
+          "rank": 10,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "sydney-2000-results",
+      "date": "2000-09-30"
+    }
+  ]
+}
