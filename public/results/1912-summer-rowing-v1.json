@@ -1,0 +1,2604 @@
+{
+  "schema": 1,
+  "year": "1912",
+  "season": "Summer",
+  "sport": "Rowing",
+  "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Rowing Men's Single Sculls",
+      "title": "Singelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157569",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "60541",
+          "name": "Wally Kinnear",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "7:47.3"
+        },
+        {
+          "id": "125683",
+          "name": "Polydore Veirman",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "7:56.0"
+        },
+        {
+          "id": "65317",
+          "name": "Mart Kuusik",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "16915",
+          "name": "Everard Butler",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Tid i semi-final time: 7:41.0."
+        },
+        {
+          "id": "79088",
+          "name": "József Mészáros",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114193",
+          "name": "Martin Stahnke",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "69164",
+          "name": "Károly Levitzky",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "110856",
+          "name": "Michael Simonsen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "44751",
+          "name": "Axel Matias Haglund",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49152",
+          "name": "Kurt Hoffmann",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "113453",
+          "name": "Jan Šourek",
+          "noc": "BOH",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "47297",
+          "name": "Alfred Heinrich",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        },
+        {
+          "id": "77973",
+          "name": "Cecil McVilly",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-19",
+      "note": "Bronsplaceringarna följer Olympedia. Den samtida arrangörsrapporten redovisar inte utdelade bronsmedaljer i rodden."
+    },
+    {
+      "event": "Rowing Men's Coxed Fours, Outriggers",
+      "title": "Fyra med styrman, utriggare, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157590",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "5214",
+          "name": "Albert Arnheiter",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "ludwigshafener-ruderverein",
+            "noc": "GER",
+            "name": "Ludwigshafener Ruderverein"
+          },
+          "time": "6:59.4"
+        },
+        {
+          "id": "130457",
+          "name": "Hermann Wilker",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "ludwigshafener-ruderverein",
+            "noc": "GER",
+            "name": "Ludwigshafener Ruderverein"
+          },
+          "time": "6:59.4"
+        },
+        {
+          "id": "35157",
+          "name": "Rudolf Fickeisen",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "ludwigshafener-ruderverein",
+            "noc": "GER",
+            "name": "Ludwigshafener Ruderverein"
+          },
+          "time": "6:59.4"
+        },
+        {
+          "id": "35156",
+          "name": "Otto Fickeisen",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "ludwigshafener-ruderverein",
+            "noc": "GER",
+            "name": "Ludwigshafener Ruderverein"
+          },
+          "time": "6:59.4"
+        },
+        {
+          "id": "73648",
+          "name": "Otto Maier",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "ludwigshafener-ruderverein",
+            "noc": "GER",
+            "name": "Ludwigshafener Ruderverein"
+          },
+          "time": "6:59.4"
+        },
+        {
+          "id": "10347",
+          "name": "Julius Beresford",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "thames-rowing-club",
+            "noc": "GBR",
+            "name": "Thames Rowing Club"
+          }
+        },
+        {
+          "id": "126106",
+          "name": "Karl Vernon",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "thames-rowing-club",
+            "noc": "GBR",
+            "name": "Thames Rowing Club"
+          }
+        },
+        {
+          "id": "102936",
+          "name": "Charles Rought",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "thames-rowing-club",
+            "noc": "GBR",
+            "name": "Thames Rowing Club"
+          }
+        },
+        {
+          "id": "71031",
+          "name": "Bruce Logan",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "thames-rowing-club",
+            "noc": "GBR",
+            "name": "Thames Rowing Club"
+          }
+        },
+        {
+          "id": "18478",
+          "name": "Geoffrey Carr",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "thames-rowing-club",
+            "noc": "GBR",
+            "name": "Thames Rowing Club"
+          }
+        },
+        {
+          "id": "11774",
+          "name": "Erik Bisgaard",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "polyteknisk-roklub",
+            "noc": "DEN",
+            "name": "Polyteknisk Roklub"
+          }
+        },
+        {
+          "id": "36729",
+          "name": "Rasmus Frandsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "polyteknisk-roklub",
+            "noc": "DEN",
+            "name": "Polyteknisk Roklub"
+          }
+        },
+        {
+          "id": "110856",
+          "name": "Michael Simonsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "polyteknisk-roklub",
+            "noc": "DEN",
+            "name": "Polyteknisk Roklub"
+          }
+        },
+        {
+          "id": "120174",
+          "name": "Paul Thymann",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "polyteknisk-roklub",
+            "noc": "DEN",
+            "name": "Polyteknisk Roklub"
+          }
+        },
+        {
+          "id": "22001",
+          "name": "Ejgil Clemmensen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "polyteknisk-roklub",
+            "noc": "DEN",
+            "name": "Polyteknisk Roklub"
+          }
+        },
+        {
+          "id": "66798",
+          "name": "Henry Larsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          },
+          "historicalDetail": "Tid i semi-final time: 7:04.8."
+        },
+        {
+          "id": "121328",
+          "name": "Mathias Torstensen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          },
+          "historicalDetail": "Tid i semi-final time: 7:04.8."
+        },
+        {
+          "id": "61172",
+          "name": "Theodor Klem",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          },
+          "historicalDetail": "Tid i semi-final time: 7:04.8."
+        },
+        {
+          "id": "121586",
+          "name": "Haakon Tønsager",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          },
+          "historicalDetail": "Tid i semi-final time: 7:04.8."
+        },
+        {
+          "id": "121585",
+          "name": "Ejnar Tønsager",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          },
+          "historicalDetail": "Tid i semi-final time: 7:04.8."
+        },
+        {
+          "id": "87512",
+          "name": "Johan Nyholm",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "helsingfors-r-k",
+            "noc": "FIN",
+            "name": "Helsingfors R. K."
+          }
+        },
+        {
+          "id": "36330",
+          "name": "Oskar Forsman",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "helsingfors-r-k",
+            "noc": "FIN",
+            "name": "Helsingfors R. K."
+          }
+        },
+        {
+          "id": "71250",
+          "name": "Edvin Lönnberg",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "helsingfors-r-k",
+            "noc": "FIN",
+            "name": "Helsingfors R. K."
+          }
+        },
+        {
+          "id": "87536",
+          "name": "Emil Nylund",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "helsingfors-r-k",
+            "noc": "FIN",
+            "name": "Helsingfors R. K."
+          }
+        },
+        {
+          "id": "47711",
+          "name": "Valdemar Henriksson",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "helsingfors-r-k",
+            "noc": "FIN",
+            "name": "Helsingfors R. K."
+          }
+        },
+        {
+          "id": "25589",
+          "name": "Øyvin Davidsen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "studenternes-roklub",
+            "noc": "NOR",
+            "name": "Studenternes Roklub"
+          }
+        },
+        {
+          "id": "101604",
+          "name": "Leif Rode",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "studenternes-roklub",
+            "noc": "NOR",
+            "name": "Studenternes Roklub"
+          }
+        },
+        {
+          "id": "106925",
+          "name": "Theodor Schjøth",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "studenternes-roklub",
+            "noc": "NOR",
+            "name": "Studenternes Roklub"
+          }
+        },
+        {
+          "id": "24880",
+          "name": "Olaf Dahll",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "studenternes-roklub",
+            "noc": "NOR",
+            "name": "Studenternes Roklub"
+          }
+        },
+        {
+          "id": "32926",
+          "name": "Einar Eriksen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "studenternes-roklub",
+            "noc": "NOR",
+            "name": "Studenternes Roklub"
+          }
+        },
+        {
+          "id": "126846",
+          "name": "Guillaume Visser",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "124311",
+          "name": "Georges Van Den Bossche",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "124986",
+          "name": "Edmond Vanwaes",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "130517",
+          "name": "Georges Willems",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "87431",
+          "name": "Léonard Nuytens",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "80227",
+          "name": "André Mirambeau",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "119863",
+          "name": "Louis Thomaturgé",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "104405",
+          "name": "Pierre Saintongey",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "2724",
+          "name": "Pierre Alibert",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "32280",
+          "name": "Alphonse Elichagaray",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "56116",
+          "name": "Hans Jørgensen",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roklubb-kobnhavn",
+            "noc": "DEN",
+            "name": "Roklubb Købnhavn"
+          }
+        },
+        {
+          "id": "42154",
+          "name": "Knud Gøtke",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roklubb-kobnhavn",
+            "noc": "DEN",
+            "name": "Roklubb Købnhavn"
+          }
+        },
+        {
+          "id": "96720",
+          "name": "Thorolf Praem",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roklubb-kobnhavn",
+            "noc": "DEN",
+            "name": "Roklubb Købnhavn"
+          }
+        },
+        {
+          "id": "33579",
+          "name": "Theodor Eyrich",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roklubb-kobnhavn",
+            "noc": "DEN",
+            "name": "Roklubb Købnhavn"
+          }
+        },
+        {
+          "id": "112075",
+          "name": "Silva Smedberg",
+          "noc": "DEN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roklubb-kobnhavn",
+            "noc": "DEN",
+            "name": "Roklubb Købnhavn"
+          }
+        },
+        {
+          "id": "65862",
+          "name": "Johan Lager",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vaxholm-roddklubb",
+            "noc": "SWE",
+            "name": "Vaxholm Roddklubb"
+          }
+        },
+        {
+          "id": "32947",
+          "name": "Axel Eriksson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vaxholm-roddklubb",
+            "noc": "SWE",
+            "name": "Vaxholm Roddklubb"
+          }
+        },
+        {
+          "id": "129879",
+          "name": "Ernst Wetterstrand",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vaxholm-roddklubb",
+            "noc": "SWE",
+            "name": "Vaxholm Roddklubb"
+          }
+        },
+        {
+          "id": "65860",
+          "name": "Gunnar Lager",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vaxholm-roddklubb",
+            "noc": "SWE",
+            "name": "Vaxholm Roddklubb"
+          }
+        },
+        {
+          "id": "116564",
+          "name": "Carl Sundholm",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vaxholm-roddklubb",
+            "noc": "SWE",
+            "name": "Vaxholm Roddklubb"
+          }
+        },
+        {
+          "id": "64244",
+          "name": "Fritz Krombholz",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "r-v-germania-leitmeritz",
+            "noc": "AUT",
+            "name": "R.-V. Germania, Leitmeritz"
+          }
+        },
+        {
+          "id": "76996",
+          "name": "Richard Mayer",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "r-v-germania-leitmeritz",
+            "noc": "AUT",
+            "name": "R.-V. Germania, Leitmeritz"
+          }
+        },
+        {
+          "id": "24480",
+          "name": "Hugo Cužna",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "r-v-germania-leitmeritz",
+            "noc": "AUT",
+            "name": "R.-V. Germania, Leitmeritz"
+          }
+        },
+        {
+          "id": "64197",
+          "name": "Georg Kröder",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "r-v-germania-leitmeritz",
+            "noc": "AUT",
+            "name": "R.-V. Germania, Leitmeritz"
+          }
+        },
+        {
+          "id": "53577",
+          "name": "Emil Jand",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "r-v-germania-leitmeritz",
+            "noc": "AUT",
+            "name": "R.-V. Germania, Leitmeritz"
+          }
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-19",
+      "note": "Bronsplaceringarna följer Olympedia. Den samtida arrangörsrapporten redovisar inte utdelade bronsmedaljer i rodden."
+    },
+    {
+      "event": "Rowing Men's Coxed Fours, Inriggers",
+      "title": "Fyra med styrman, inriggare, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157608",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "2882",
+          "name": "Ejler Allert",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nykjobings-paa-falster",
+            "noc": "DEN",
+            "name": "Nykjøbings paa Falster"
+          },
+          "time": "7:44.6"
+        },
+        {
+          "id": "45693",
+          "name": "Christian Hansen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nykjobings-paa-falster",
+            "noc": "DEN",
+            "name": "Nykjøbings paa Falster"
+          },
+          "time": "7:44.6"
+        },
+        {
+          "id": "82744",
+          "name": "Carl Møller",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nykjobings-paa-falster",
+            "noc": "DEN",
+            "name": "Nykjøbings paa Falster"
+          },
+          "time": "7:44.6"
+        },
+        {
+          "id": "92612",
+          "name": "Carl Pedersen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nykjobings-paa-falster",
+            "noc": "DEN",
+            "name": "Nykjøbings paa Falster"
+          },
+          "time": "7:44.6"
+        },
+        {
+          "id": "46307",
+          "name": "Poul Hartmann",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "nykjobings-paa-falster",
+            "noc": "DEN",
+            "name": "Nykjøbings paa Falster"
+          },
+          "time": "7:44.6"
+        },
+        {
+          "id": "102819",
+          "name": "Ture Rosvall",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          },
+          "time": "7:56.9"
+        },
+        {
+          "id": "15711",
+          "name": "William Bruhn-Möller",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          },
+          "time": "7:56.9"
+        },
+        {
+          "id": "15796",
+          "name": "Conrad Brunkman",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          },
+          "time": "7:56.9"
+        },
+        {
+          "id": "24852",
+          "name": "Herman Dahlbäck",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          },
+          "time": "7:56.9"
+        },
+        {
+          "id": "130454",
+          "name": "Leo Wilkens",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          },
+          "time": "7:56.9"
+        },
+        {
+          "id": "50430",
+          "name": "Claus Høyer",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "ormsund-roklub",
+            "noc": "NOR",
+            "name": "Ormsund Roklub"
+          }
+        },
+        {
+          "id": "49589",
+          "name": "Reidar Holter",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "ormsund-roklub",
+            "noc": "NOR",
+            "name": "Ormsund Roklub"
+          }
+        },
+        {
+          "id": "48201",
+          "name": "Max Herseth",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "ormsund-roklub",
+            "noc": "NOR",
+            "name": "Ormsund Roklub"
+          }
+        },
+        {
+          "id": "88991",
+          "name": "Frithjof Olstad",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "ormsund-roklub",
+            "noc": "NOR",
+            "name": "Ormsund Roklub"
+          }
+        },
+        {
+          "id": "11960",
+          "name": "Olaf Bjørnstad",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "ormsund-roklub",
+            "noc": "NOR",
+            "name": "Ormsund Roklub"
+          }
+        },
+        {
+          "id": "42440",
+          "name": "Gunnar Grantz",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "112870",
+          "name": "Olaf Solberg",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "46919",
+          "name": "Gustav Hæhre",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "34441",
+          "name": "Hannibal Fegth",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "11958",
+          "name": "John Bjørnstad",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "55468",
+          "name": "Tage Johnson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddforening",
+            "noc": "SWE",
+            "name": "Göteborgs Roddförening"
+          }
+        },
+        {
+          "id": "55149",
+          "name": "Axel Johansson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddforening",
+            "noc": "SWE",
+            "name": "Göteborgs Roddförening"
+          }
+        },
+        {
+          "id": "37814",
+          "name": "Axel Gabrielsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddforening",
+            "noc": "SWE",
+            "name": "Göteborgs Roddförening"
+          }
+        },
+        {
+          "id": "37815",
+          "name": "Charles Gabrielsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddforening",
+            "noc": "SWE",
+            "name": "Göteborgs Roddförening"
+          }
+        },
+        {
+          "id": "14638",
+          "name": "Wilhelm Brandes",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddforening",
+            "noc": "SWE",
+            "name": "Göteborgs Roddförening"
+          }
+        },
+        {
+          "id": "38829",
+          "name": "Charles Garnier",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "78250",
+          "name": "Alphonse Meignant",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "100465",
+          "name": "Auguste Richard",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "95745",
+          "name": "Gabriel Poix",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "32280",
+          "name": "Alphonse Elichagaray",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-18",
+      "note": "Bronsplaceringarna följer Olympedia. Den samtida arrangörsrapporten redovisar inte utdelade bronsmedaljer i rodden."
+    },
+    {
+      "event": "Rowing Men's Coxed Eights",
+      "title": "Åtta med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157617",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "16541",
+          "name": "Edgar Burgess",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "117069",
+          "name": "Sidney Swann",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "131599",
+          "name": "Leslie Wormald",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "50028",
+          "name": "Ewart Horsfall",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "40331",
+          "name": "Angus Gillan",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "38907",
+          "name": "Stanley Garton",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "60646",
+          "name": "Alister Kirby",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "35786",
+          "name": "Philip Fleming",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "129529",
+          "name": "Henry Wells",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "6:15.7"
+        },
+        {
+          "id": "35600",
+          "name": "Guy Fison",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "91681",
+          "name": "William Parker",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "40349",
+          "name": "Thomas Gillespie",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "16489",
+          "name": "Beaufort Burdekin",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "95236",
+          "name": "Hugo Pitman",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "130310",
+          "name": "Arthur Wiggins",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "70525",
+          "name": "Charles Littlejohn",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "14132",
+          "name": "Bob Bourne",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "128114",
+          "name": "John Walker",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "new-college-oxford",
+            "noc": "GBR",
+            "name": "New College, Oxford"
+          },
+          "time": "6:19.2"
+        },
+        {
+          "id": "69736",
+          "name": "Otto Liebing",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "15414",
+          "name": "Max Broeske",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "126243",
+          "name": "Max Vetter",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "8276",
+          "name": "Willi Bartholomae",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "8275",
+          "name": "Fritz Bartholomae",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "27039",
+          "name": "Werner Dehn",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "99661",
+          "name": "Rudolf Reichelt",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "76689",
+          "name": "Hans Matthiae",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "103494",
+          "name": "Kurt Runge",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "berliner-ruderverein-von-1876",
+            "noc": "GER",
+            "name": "Berliner Ruderverein von 1876"
+          },
+          "historicalDetail": "Tid i semi-final time: 6:18.6."
+        },
+        {
+          "id": "15795",
+          "name": "Gustaf Brunkman",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "76722",
+          "name": "Per Mattson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "118216",
+          "name": "Sebastian Tamm",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "127794",
+          "name": "Ted Wachtmeister",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "15796",
+          "name": "Conrad Brunkman",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "15711",
+          "name": "William Bruhn-Möller",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "102819",
+          "name": "Ture Rosvall",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "24852",
+          "name": "Herman Dahlbäck",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "130454",
+          "name": "Leo Wilkens",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roddklubben-af-1912",
+            "noc": "SWE",
+            "name": "Roddklubben af 1912"
+          }
+        },
+        {
+          "id": "31692",
+          "name": "Carl Eichhorn",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "129364",
+          "name": "Ludwig Weinacht",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "37209",
+          "name": "Richard Friesicke",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "129251",
+          "name": "Andreas Wegener",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "31568",
+          "name": "Fritz Eggebrecht",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "66334",
+          "name": "Heinrich Landrock",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "99762",
+          "name": "Egbert Reimsfeld",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "39414",
+          "name": "Gottfried Gelfort",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "19910",
+          "name": "Otto Charlet",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "berliner-ruderclub-sport-borussia",
+            "noc": "GER",
+            "name": "Berliner Ruderclub Sport-Borussia"
+          }
+        },
+        {
+          "id": "103891",
+          "name": "Jack Ryrie",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "36862",
+          "name": "Simon Fraser",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "128715",
+          "name": "Hugh Ward",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "91679",
+          "name": "Thomas Parker",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "46612",
+          "name": "Harry Hauenstein",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "79484",
+          "name": "Syd Middleton",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "102715",
+          "name": "Harry Ross-Soden",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "35645",
+          "name": "Roger Fitzhardinge",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "128071",
+          "name": "Robert Waley",
+          "noc": "ANZ",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sydney-rowing-club",
+            "noc": "ANZ",
+            "name": "Sydney Rowing Club"
+          }
+        },
+        {
+          "id": "5203",
+          "name": "Jean Arné",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "114092",
+          "name": "Gabriel Saint-Laurent",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "68565",
+          "name": "Marius Lejeune",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "65824",
+          "name": "Louis Lafite",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "32281",
+          "name": "Jean Elichagaray",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "17813",
+          "name": "Joseph Campot",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "68948",
+          "name": "Étienne Lesbats",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "3185",
+          "name": "Pierre Alvarez",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "32280",
+          "name": "Alphonse Elichagaray",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "societe-nautique-de-bayonne",
+            "noc": "FRA",
+            "name": "Société Nautique de Bayonne"
+          }
+        },
+        {
+          "id": "3551",
+          "name": "Birger Amundin",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "10556",
+          "name": "Ragnar Bergstedt",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "15218",
+          "name": "Gustaf Broberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "32914",
+          "name": "Simeon Eriksson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "103828",
+          "name": "Ivar Ryberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "3004",
+          "name": "Anders Almqvist",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "116908",
+          "name": "Arvid Svendel",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "113292",
+          "name": "Leif Sörvik",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "1335",
+          "name": "Gillis Ahlberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "goteborgs-roddklubb",
+            "noc": "SWE",
+            "name": "Göteborgs Roddklubb"
+          }
+        },
+        {
+          "id": "117440",
+          "name": "István Szebeny",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "6959",
+          "name": "Artúr Baján",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "74532",
+          "name": "Miltiades Manno",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "54261",
+          "name": "István Jeney",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "42239",
+          "name": "Lajos Gráf",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "117441",
+          "name": "Miklós Szebeny",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "117438",
+          "name": "Antal Szebeny",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "117439",
+          "name": "György Szebeny",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "125459",
+          "name": "Kálmán Vaskó",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hungaria-evezos-egylet",
+            "noc": "HUN",
+            "name": "Hungaria Evezős Egylet"
+          }
+        },
+        {
+          "id": "113047",
+          "name": "Einar Sommerfeldt",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "50419",
+          "name": "Thomas Høie",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "47916",
+          "name": "Harald Herlofson",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "112870",
+          "name": "Olaf Solberg",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "46919",
+          "name": "Gustav Hæhre",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "34441",
+          "name": "Hannibal Fegth",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "42440",
+          "name": "Gunnar Grantz",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "64213",
+          "name": "Otto Krohg",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "11958",
+          "name": "John Bjørnstad",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kristiania-roklub",
+            "noc": "NOR",
+            "name": "Kristiania Roklub"
+          }
+        },
+        {
+          "id": "100656",
+          "name": "Charles Riddy",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "14340",
+          "name": "Phil Boyd",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "58748",
+          "name": "Albert Kent",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "83555",
+          "name": "William Murphy",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "110959",
+          "name": "Alex Sinclair",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "38020",
+          "name": "Becher Gale",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "42741",
+          "name": "Richard Gregory",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "118884",
+          "name": "Geoffrey Taylor",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "77331",
+          "name": "Winslow McCleary",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-19",
+      "note": "Bronsplaceringarna följer Olympedia. Den samtida arrangörsrapporten redovisar inte utdelade bronsmedaljer i rodden."
+    }
+  ]
+}

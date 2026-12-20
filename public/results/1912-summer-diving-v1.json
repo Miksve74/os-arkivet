@@ -1,0 +1,773 @@
+{
+  "schema": 1,
+  "year": "1912",
+  "season": "Summer",
+  "sport": "Diving",
+  "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Diving Men's Springboard",
+      "title": "Svikt, herrar",
+      "sourcePage": "https://www.olympedia.org/results/54024",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "43943",
+          "name": "Paul Günther",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 79.23
+        },
+        {
+          "id": "71958",
+          "name": "Hans Luber",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 76.78
+        },
+        {
+          "id": "9428",
+          "name": "Kurt Behrens",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 73.73
+        },
+        {
+          "id": "135474",
+          "name": "Albert Zürner",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 73.33
+        },
+        {
+          "id": "135016",
+          "name": "Robert Zimmerman",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 72.54
+        },
+        {
+          "id": "96477",
+          "name": "Ernest Pott",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 71.45
+        },
+        {
+          "id": "53830",
+          "name": "Johan Jansson",
+          "noc": "SWE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 69.64
+        },
+        {
+          "id": "37915",
+          "name": "George Gaidzik",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 68.01
+        },
+        {
+          "id": "77220",
+          "name": "Arthur McAleenan",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "31844",
+          "name": "Ernst Eklund",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "14661",
+          "name": "Ernst Brandsten",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "13174",
+          "name": "Carlo Bonfanti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "87539",
+          "name": "Tore Nylund",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "4725",
+          "name": "Ernfrid Appelqvist",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "15254",
+          "name": "Eskil Brodd",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "103507",
+          "name": "Axel Runström",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "129887",
+          "name": "Oskar Wetzell",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "120570",
+          "name": "Erik Tjäder",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-08"
+    },
+    {
+      "event": "Diving Men's Platform",
+      "title": "Höga hopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/54030",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "977",
+          "name": "Erik Adlerz",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 73.94
+        },
+        {
+          "id": "135474",
+          "name": "Albert Zürner",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 72.6
+        },
+        {
+          "id": "12331",
+          "name": "Gustaf Blomgren",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 69.56
+        },
+        {
+          "id": "55200",
+          "name": "Hjalmar Johansson",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 67.8
+        },
+        {
+          "id": "133573",
+          "name": "George Yvon",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 67.66
+        },
+        {
+          "id": "4886",
+          "name": "Harald Arbin",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 62.62
+        },
+        {
+          "id": "18316",
+          "name": "Alvin Carlsson",
+          "noc": "SWE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 63.16
+        },
+        {
+          "id": "5248",
+          "name": "Toivo Aro",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 57.05
+        },
+        {
+          "id": "71958",
+          "name": "Hans Luber",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "111497",
+          "name": "Gösta Sjöberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "31844",
+          "name": "Ernst Eklund",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "3980",
+          "name": "Robert Andersson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "14661",
+          "name": "Ernst Brandsten",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "3778",
+          "name": "Sigvard Andersen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114695",
+          "name": "Jens Stefenson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "37915",
+          "name": "George Gaidzik",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "129887",
+          "name": "Oskar Wetzell",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "53830",
+          "name": "Johan Jansson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "56698",
+          "name": "Kalle Kainuvaara",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "9428",
+          "name": "Kurt Behrens",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "116590",
+          "name": "Leo Suni",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "77220",
+          "name": "Arthur McAleenan",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "72661",
+          "name": "Jack Lyons",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-12"
+    },
+    {
+      "event": "Diving Men's Plain High",
+      "title": "Raka hopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/54036",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "977",
+          "name": "Erik Adlerz",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 40
+        },
+        {
+          "id": "55200",
+          "name": "Hjalmar Johansson",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 39.3
+        },
+        {
+          "id": "53830",
+          "name": "Johan Jansson",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 39.1
+        },
+        {
+          "id": "23894",
+          "name": "Viktor Crondahl",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 37.1
+        },
+        {
+          "id": "5248",
+          "name": "Toivo Aro",
+          "noc": "FIN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 36.5
+        },
+        {
+          "id": "103507",
+          "name": "Axel Runström",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 36
+        },
+        {
+          "id": "14661",
+          "name": "Ernst Brandsten",
+          "noc": "SWE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 36.2
+        },
+        {
+          "id": "43943",
+          "name": "Paul Günther",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "33001",
+          "name": "Torsten Eriksson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "37915",
+          "name": "George Gaidzik",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "129887",
+          "name": "Oskar Wetzell",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "51896",
+          "name": "Tauno Ilmoniemi",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "133573",
+          "name": "George Yvon",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "56698",
+          "name": "Kalle Kainuvaara",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "55143",
+          "name": "Alfred Johansson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "31878",
+          "name": "Gunnar Ekstrand",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "87540",
+          "name": "Albert Nyman",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "122890",
+          "name": "Nils Tvedt",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "77220",
+          "name": "Arthur McAleenan",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "116590",
+          "name": "Leo Suni",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "49476",
+          "name": "Elis Holmer",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "13174",
+          "name": "Carlo Bonfanti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "71958",
+          "name": "Hans Luber",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "135474",
+          "name": "Albert Zürner",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "3778",
+          "name": "Sigvard Andersen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "32644",
+          "name": "Alfred Engelsen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "9428",
+          "name": "Kurt Behrens",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "81442",
+          "name": "Sven Montan",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "72661",
+          "name": "Jack Lyons",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "114695",
+          "name": "Jens Stefenson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "7671",
+          "name": "Viktor Baranov",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-06"
+    },
+    {
+      "event": "Diving Women's Plain High",
+      "title": "Raka hopp, damer",
+      "sourcePage": "https://www.olympedia.org/results/54043",
+      "source": "Stockholm 1912: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/6/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "55189",
+          "name": "Greta Johansson",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 39.9
+        },
+        {
+          "id": "99587",
+          "name": "Lisa Regnell",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 36
+        },
+        {
+          "id": "129979",
+          "name": "Belle White",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 34
+        },
+        {
+          "id": "99586",
+          "name": "Elsa Regnell",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 33.2
+        },
+        {
+          "id": "31843",
+          "name": "Ella Eklund",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 31.9
+        },
+        {
+          "id": "3907",
+          "name": "Elsa Andersson",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 31.3
+        },
+        {
+          "id": "3985",
+          "name": "Selma Andersson",
+          "noc": "SWE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 28.3
+        },
+        {
+          "id": "66921",
+          "name": "Tora Larsson",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 26.8
+        },
+        {
+          "id": "55184",
+          "name": "Gerda Johansson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "86378",
+          "name": "Dagmar Nilsson",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "31459",
+          "name": "Ester Edström",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "120141",
+          "name": "Willy Thulin",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "978",
+          "name": "Märta Adlerz",
+          "noc": "SWE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "58547",
+          "name": "Hanny Kellner",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stockholm-1912-results",
+      "date": "1912-07-10"
+    }
+  ]
+}
