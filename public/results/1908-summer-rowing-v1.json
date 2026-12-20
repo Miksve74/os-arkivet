@@ -1,0 +1,1160 @@
+{
+  "schema": 1,
+  "year": "1908",
+  "season": "Summer",
+  "sport": "Rowing",
+  "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Rowing Men's Single Sculls",
+      "title": "Singelsculler, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157539",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "12019",
+          "name": "Harry Blackstaffe",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "9:26.0"
+        },
+        {
+          "id": "77422",
+          "name": "Alexander McCulloch",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "69164",
+          "name": "Károly Levitzky",
+          "noc": "HUN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "127322",
+          "name": "Bernhard von Gaza",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "107379",
+          "name": "Lou Scholes",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "21488",
+          "name": "Igino Ciabatti",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "47948",
+          "name": "Joseph Hermans",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "14270",
+          "name": "Walter Bowler",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "59736",
+          "name": "Ernő Killer",
+          "noc": "HUN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-31",
+      "note": "Olympedia anger delat brons för de två semifinalförlorarna. Den samtida arrangörsrapporten redovisar endast guld som utdelad roddmedalj."
+    },
+    {
+      "event": "Rowing Men's Coxless Pairs",
+      "title": "Tvåa utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157551",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "34636",
+          "name": "John Fenning",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "john-fenning-gordon-thomson",
+            "noc": "GBR",
+            "name": "John Fenning / Gordon Thomson"
+          },
+          "time": "9:41.0"
+        },
+        {
+          "id": "120002",
+          "name": "Gordon Thomson",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "john-fenning-gordon-thomson",
+            "noc": "GBR",
+            "name": "John Fenning / Gordon Thomson"
+          },
+          "time": "9:41.0"
+        },
+        {
+          "id": "33789",
+          "name": "Eric Fairbairn",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "eric-fairbairn-philip-verdon",
+            "noc": "GBR",
+            "name": "Eric Fairbairn / Philip Verdon"
+          }
+        },
+        {
+          "id": "125966",
+          "name": "Philip Verdon",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "eric-fairbairn-philip-verdon",
+            "noc": "GBR",
+            "name": "Eric Fairbairn / Philip Verdon"
+          }
+        },
+        {
+          "id": "120998",
+          "name": "Frederick Toms",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "frederick-toms-norway-jackes",
+            "noc": "CAN",
+            "name": "Frederick Toms / Norway Jackes"
+          }
+        },
+        {
+          "id": "53076",
+          "name": "Norway Jackes",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "frederick-toms-norway-jackes",
+            "noc": "CAN",
+            "name": "Frederick Toms / Norway Jackes"
+          }
+        },
+        {
+          "id": "114193",
+          "name": "Martin Stahnke",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "martin-stahnke-willy-duskow",
+            "noc": "GER",
+            "name": "Martin Stahnke / Willy Düskow"
+          }
+        },
+        {
+          "id": "30883",
+          "name": "Willy Düskow",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "martin-stahnke-willy-duskow",
+            "noc": "GER",
+            "name": "Martin Stahnke / Willy Düskow"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-31",
+      "note": "Olympedia anger delat brons för de två semifinalförlorarna. Den samtida arrangörsrapporten redovisar endast guld som utdelad roddmedalj."
+    },
+    {
+      "event": "Rowing Men's Coxless Fours",
+      "title": "Fyra utan styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157556",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "24187",
+          "name": "Robert Cudmore",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "magdalen-college-boat-club",
+            "noc": "GBR",
+            "name": "Magdalen College Boat Club"
+          },
+          "time": "8:34.0"
+        },
+        {
+          "id": "40331",
+          "name": "Angus Gillan",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "magdalen-college-boat-club",
+            "noc": "GBR",
+            "name": "Magdalen College Boat Club"
+          },
+          "time": "8:34.0"
+        },
+        {
+          "id": "73066",
+          "name": "Duncan Mackinnon",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "magdalen-college-boat-club",
+            "noc": "GBR",
+            "name": "Magdalen College Boat Club"
+          },
+          "time": "8:34.0"
+        },
+        {
+          "id": "113029",
+          "name": "Robert Somers-Smith",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "magdalen-college-boat-club",
+            "noc": "GBR",
+            "name": "Magdalen College Boat Club"
+          },
+          "time": "8:34.0"
+        },
+        {
+          "id": "35366",
+          "name": "Philip Filleul",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          }
+        },
+        {
+          "id": "7888",
+          "name": "Harold Barker",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          }
+        },
+        {
+          "id": "34636",
+          "name": "John Fenning",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          }
+        },
+        {
+          "id": "120002",
+          "name": "Gordon Thomson",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          }
+        },
+        {
+          "id": "7249",
+          "name": "Gordon Balfour",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "argonaut-rowing-club",
+            "noc": "CAN",
+            "name": "Argonaut Rowing Club"
+          }
+        },
+        {
+          "id": "38020",
+          "name": "Becher Gale",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "argonaut-rowing-club",
+            "noc": "CAN",
+            "name": "Argonaut Rowing Club"
+          }
+        },
+        {
+          "id": "100656",
+          "name": "Charles Riddy",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "argonaut-rowing-club",
+            "noc": "CAN",
+            "name": "Argonaut Rowing Club"
+          }
+        },
+        {
+          "id": "118884",
+          "name": "Geoffrey Taylor",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "argonaut-rowing-club",
+            "noc": "CAN",
+            "name": "Argonaut Rowing Club"
+          }
+        },
+        {
+          "id": "49216",
+          "name": "Hermannus Höfte",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "amstel-amsterdam",
+            "noc": "NED",
+            "name": "Amstel Amsterdam"
+          }
+        },
+        {
+          "id": "130242",
+          "name": "Albertus Wielsma",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "amstel-amsterdam",
+            "noc": "NED",
+            "name": "Amstel Amsterdam"
+          }
+        },
+        {
+          "id": "16591",
+          "name": "Johan Burk",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "amstel-amsterdam",
+            "noc": "NED",
+            "name": "Amstel Amsterdam"
+          }
+        },
+        {
+          "id": "23917",
+          "name": "Bernardus Croon",
+          "noc": "NED",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "amstel-amsterdam",
+            "noc": "NED",
+            "name": "Amstel Amsterdam"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-31",
+      "note": "Brons enligt Olympedia. Den samtida arrangörsrapporten redovisar endast guld som utdelad roddmedalj."
+    },
+    {
+      "event": "Rowing Men's Coxed Eights",
+      "title": "Åtta med styrman, herrar",
+      "sourcePage": "https://www.olympedia.org/results/157561",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "40668",
+          "name": "Albert Gladstone",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "58574",
+          "name": "Frederick Kelly",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "55531",
+          "name": "Banner Johnstone",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "85841",
+          "name": "Guy Nickalls",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "16668",
+          "name": "Charles Burnell",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "105336",
+          "name": "Ronald Sanderson",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "33361",
+          "name": "Raymond Etherington-Smith",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "16107",
+          "name": "Henry Bucknall",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "73089",
+          "name": "Gilchrist Maclagan",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "leander-club",
+            "noc": "GBR",
+            "name": "Leander Club"
+          },
+          "time": "7:52.0"
+        },
+        {
+          "id": "117756",
+          "name": "Oscar Taelman",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "82112",
+          "name": "Marcel Morimont",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "89366",
+          "name": "Rémy Orban",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "83933",
+          "name": "Georges Mys",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "126018",
+          "name": "François Vergucht",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "125683",
+          "name": "Polydore Veirman",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "26670",
+          "name": "Oscar Dessomville",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "95978",
+          "name": "Rodolphe Poma",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "124730",
+          "name": "Alfred Van Landeghem",
+          "noc": "BEL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "royal-club-nautique-de-gand",
+            "noc": "BEL",
+            "name": "Royal Club Nautique de Gand"
+          }
+        },
+        {
+          "id": "101356",
+          "name": "Irvine Robertson",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "131736",
+          "name": "Joe Wright, Sr.",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "120007",
+          "name": "Julius Thomson",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "69266",
+          "name": "Walter Lewis",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "7249",
+          "name": "Gordon Balfour",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "38020",
+          "name": "Becher Gale",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "100656",
+          "name": "Charles Riddy",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "118884",
+          "name": "Geoffrey Taylor",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "58884",
+          "name": "Douglas Kertland",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "toronto-argonauts",
+            "noc": "CAN",
+            "name": "Toronto Argonauts"
+          }
+        },
+        {
+          "id": "54664",
+          "name": "Frank Jerwood",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "96620",
+          "name": "Eric Powell",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "18707",
+          "name": "Waldo Carver",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "130587",
+          "name": "Edward Williams",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "41149",
+          "name": "Henry Goldsmith",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "60920",
+          "name": "Harold Kitching",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "16659",
+          "name": "John Burn",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "115925",
+          "name": "Douglas Stuart",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "14375",
+          "name": "Richard Boyle",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "cambridge-university-boat-club",
+            "noc": "GBR",
+            "name": "Cambridge University Boat Club"
+          }
+        },
+        {
+          "id": "64213",
+          "name": "Otto Krohg",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "17037",
+          "name": "Erik Bye",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "50428",
+          "name": "Ambrosius Høyer",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "46919",
+          "name": "Gustav Hæhre",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "52352",
+          "name": "Emil Irgens",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "34441",
+          "name": "Hannibal Fegth",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "45816",
+          "name": "Wilhelm Hansen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "61593",
+          "name": "Annan Knudsen",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "121585",
+          "name": "Ejnar Tønsager",
+          "noc": "NOR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "norwegian-rowing-association",
+            "noc": "NOR",
+            "name": "Norwegian Rowing Association"
+          }
+        },
+        {
+          "id": "61099",
+          "name": "Sándor Kleckner",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "45941",
+          "name": "Lajos Haraszthy",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "117438",
+          "name": "Antal Szebeny",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "31390",
+          "name": "Róbert Éder",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "46705",
+          "name": "Sándor Hautzinger",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "125196",
+          "name": "Jenő Várady",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "128371",
+          "name": "Imre Wampetich",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "60672",
+          "name": "Ferenc Kirchknopf",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        },
+        {
+          "id": "125459",
+          "name": "Kálmán Vaskó",
+          "noc": "HUN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pannonia-rc-national-rc",
+            "noc": "HUN",
+            "name": "Pannonia RC/National RC"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-07-31",
+      "note": "World Rowing anger Joseph Wright Sr. i det kanadensiska laget; Olympedia anger hans son George Fletcher Wright. Källorna skiljer sig åt om den platsen i besättningen."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "year": "1908",
+  "season": "Summer",
+  "sport": "Racquets",
+  "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Racquets Men's Singles",
+      "title": "Rackets, singel, herrar",
+      "sourcePage": "https://www.olympedia.org/results/30650",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "86723",
+          "name": "Evan Noel",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "67568",
+          "name": "Henry Leaf",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "15435",
+          "name": "Henry Brougham",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "5716",
+          "name": "John Jacob Astor",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "93046",
+          "name": "Vane Pennell",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "15621",
+          "name": "Cecil Browning",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-04-27"
+    },
+    {
+      "event": "Racquets Men's Doubles",
+      "title": "Rackets, dubbel, herrar",
+      "sourcePage": "https://www.olympedia.org/results/30659",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "93046",
+          "name": "Vane Pennell",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "vane-pennell-john-jacob-astor",
+            "noc": "GBR",
+            "name": "Vane Pennell / John Jacob Astor"
+          }
+        },
+        {
+          "id": "5716",
+          "name": "John Jacob Astor",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "vane-pennell-john-jacob-astor",
+            "noc": "GBR",
+            "name": "Vane Pennell / John Jacob Astor"
+          }
+        },
+        {
+          "id": "16786",
+          "name": "Edmond Bury",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "edmond-bury-cecil-browning",
+            "noc": "GBR",
+            "name": "Edmond Bury / Cecil Browning"
+          }
+        },
+        {
+          "id": "15621",
+          "name": "Cecil Browning",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "edmond-bury-cecil-browning",
+            "noc": "GBR",
+            "name": "Edmond Bury / Cecil Browning"
+          }
+        },
+        {
+          "id": "67568",
+          "name": "Henry Leaf",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "henry-leaf-evan-noel",
+            "noc": "GBR",
+            "name": "Henry Leaf / Evan Noel"
+          }
+        },
+        {
+          "id": "86723",
+          "name": "Evan Noel",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "henry-leaf-evan-noel",
+            "noc": "GBR",
+            "name": "Henry Leaf / Evan Noel"
+          }
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-04-30"
+    }
+  ]
+}

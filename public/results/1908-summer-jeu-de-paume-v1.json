@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "year": "1908",
+  "season": "Summer",
+  "sport": "Jeu De Paume",
+  "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Jeu De Paume Men's Singles",
+      "title": "Jeu de paume, singel, herrar",
+      "sourcePage": "https://www.olympedia.org/results/21000",
+      "source": "London 1908: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/5/result)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "42060",
+          "name": "Jay Gould",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "79794",
+          "name": "Eustace Miles",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "72692",
+          "name": "Neville Lytton",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "90545",
+          "name": "Arthur Page",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "11349",
+          "name": "Edwin Biedermann",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "90836",
+          "name": "Arnold Palmer",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "86723",
+          "name": "Evan Noel",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "93046",
+          "name": "Vane Pennell",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "118745",
+          "name": "Charles Tatham",
+          "noc": "GBR",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "19192",
+          "name": "William Cazalet",
+          "noc": "GBR",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "105390",
+          "name": "Charles Sands",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "london-1908-results",
+      "date": "1908-05-18"
+    }
+  ]
+}
