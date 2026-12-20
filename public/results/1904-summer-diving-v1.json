@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Diving",
+  "source": "St. Louis 1904: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/3/result)",
+  "note": "Namngivna startande och belagda placeringar. Landkoder följer OS-kollens register om de skiljer sig från den historiska källans.",
+  "events": [
+    {
+      "event": "Diving Men's Springboard",
+      "title": "Simhopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/54000",
+      "source": "St. Louis 1904: Olympedia och kontrollerade historiska protokoll (https://www.olympedia.org/editions/3/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "109496",
+          "name": "George Sheldon",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 12.66
+        },
+        {
+          "id": "49136",
+          "name": "Georg Hoffmann",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 11.66
+        },
+        {
+          "id": "58414",
+          "name": "Frank Kehoe",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 11.33
+        },
+        {
+          "id": "14779",
+          "name": "Alfred Braunschweiger",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 11.33
+        },
+        {
+          "id": "49790",
+          "name": "Otto Hooff",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-07",
+      "note": "Grennamnet varierar mellan historiska sammanställningar. Frank Kehoe och Alfred Braunschweiger hade samma poäng; Kehoe fick brons."
+    }
+  ]
+}
