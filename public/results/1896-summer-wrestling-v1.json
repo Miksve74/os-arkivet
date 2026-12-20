@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "year": "1896",
+  "season": "Summer",
+  "sport": "Wrestling",
+  "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+  "note": "Listorna visar namngivna deltagare och kända slutplaceringar. Ett streck betyder att tids-, längd- eller poänguppgiften saknas eller inte kan verifieras.",
+  "events": [
+    {
+      "event": "Wrestling Men's Unlimited Class, Greco-Roman",
+      "title": "Grekisk-romersk brottning, öppen klass",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/120000; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "107613",
+          "name": "Carl Schuhmann",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "122329",
+          "name": "Georgios Tsitas",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "59429",
+          "name": "Stefanos Christopoulos",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "118532",
+          "name": "Momcsilló Tapavicza",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "32330",
+          "name": "Launceston Elliot",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-11",
+      "note": "Finalen påbörjades 10 april, avbröts när det blev mörkt och avslutades morgonen därpå."
+    }
+  ]
+}

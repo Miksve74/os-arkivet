@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "year": "1896",
+  "season": "Summer",
+  "sport": "Cycling",
+  "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+  "note": "Listorna visar namngivna deltagare och kända slutplaceringar. Ett streck betyder att tids-, längd- eller poänguppgiften saknas eller inte kan verifieras.",
+  "events": [
+    {
+      "event": "Cycling Men's 333 metres Time Trial",
+      "title": "333⅓ m tidlopp, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153000; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "76252",
+          "name": "Paul Masson",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "24"
+        },
+        {
+          "id": "86280",
+          "name": "Stamatios Nikolopoulos",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Skiljeomgång: 25,4 s",
+          "time": "26"
+        },
+        {
+          "id": "107006",
+          "name": "Adolf Schmal",
+          "noc": "AUT",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Skiljeomgång: 26,6 s",
+          "time": "26"
+        },
+        {
+          "id": "8620",
+          "name": "Edward Battel",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "26.2"
+        },
+        {
+          "id": "58394",
+          "name": "Frederick Keeping",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "27"
+        },
+        {
+          "id": "69087",
+          "name": "Theodor Leupolt",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "27"
+        },
+        {
+          "id": "35708",
+          "name": "Léon Flameng",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "27"
+        },
+        {
+          "id": "102578",
+          "name": "Joseph Rosemeyer",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "27.2"
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "resultLabel": "Tid (s)",
+      "date": "1896-04-11"
+    },
+    {
+      "event": "Cycling Men's Sprint",
+      "title": "Sprint, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153001; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "76252",
+          "name": "Paul Masson",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "4:58.2"
+        },
+        {
+          "id": "86280",
+          "name": "Stamatios Nikolopoulos",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "5:00.2"
+        },
+        {
+          "id": "35708",
+          "name": "Léon Flameng",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "102578",
+          "name": "Joseph Rosemeyer",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-11"
+    },
+    {
+      "event": "Cycling Men's 10,000 metres",
+      "title": "10 000 m bana, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153002; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "76252",
+          "name": "Paul Masson",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "17:54.2"
+        },
+        {
+          "id": "35708",
+          "name": "Léon Flameng",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "17:54.8"
+        },
+        {
+          "id": "107006",
+          "name": "Adolf Schmal",
+          "noc": "AUT",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "102578",
+          "name": "Joseph Rosemeyer",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "62552",
+          "name": "Aristidis Konstantinidis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "62185",
+          "name": "Georgios Koletis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-11"
+    },
+    {
+      "event": "Cycling Men's 100 kilometres",
+      "title": "100 km bana, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153003; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "35708",
+          "name": "Léon Flameng",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:08:19.2"
+        },
+        {
+          "id": "62185",
+          "name": "Georgios Koletis",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "11 varv bakom"
+        },
+        {
+          "id": "61589",
+          "name": "Bernard Knubel",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "69087",
+          "name": "Theodor Leupolt",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "8620",
+          "name": "Edward Battel",
+          "noc": "GBR",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "62552",
+          "name": "Aristidis Konstantinidis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "129584",
+          "name": "Joseph Welzenbacher",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "107006",
+          "name": "Adolf Schmal",
+          "noc": "AUT",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "102578",
+          "name": "Joseph Rosemeyer",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-08"
+    },
+    {
+      "event": "Cycling Men's 12-Hours Race",
+      "title": "12-timmarslopp, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153004; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "107006",
+          "name": "Adolf Schmal",
+          "noc": "AUT",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 295.3
+        },
+        {
+          "id": "58394",
+          "name": "Frederick Keeping",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "354 m bakom"
+        },
+        {
+          "id": "91353",
+          "name": "Georgios Paraskevopoulos",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "129584",
+          "name": "Joseph Welzenbacher",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "122152",
+          "name": "A. Tryfiatis-Trypiapis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "71755",
+          "name": "Nikos Loverdos",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "62558",
+          "name": "Konstantinos Konstantinou",
+          "noc": "GRE",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "resultLabel": "Distans (km)",
+      "date": "1896-04-13",
+      "note": "Distansen visas där den är dokumenterad; marginalen kan stå separat."
+    },
+    {
+      "event": "Cycling Men's Road Race, Individual",
+      "title": "Landsvägslopp, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/153005; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "62552",
+          "name": "Aristidis Konstantinidis",
+          "noc": "GRE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:22:31"
+        },
+        {
+          "id": "40985",
+          "name": "Anton Gödrich",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:42:18"
+        },
+        {
+          "id": "8620",
+          "name": "Edward Battel",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "5660",
+          "name": "Georgios Aspiotis",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "51502",
+          "name": "Miltiades Iatrou",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "62558",
+          "name": "Konstantinos Konstantinou",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "91353",
+          "name": "Georgios Paraskevopoulos",
+          "noc": "GRE",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-12"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "year": "1896",
+  "season": "Summer",
+  "sport": "Fencing",
+  "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+  "note": "Listorna visar namngivna deltagare och kända slutplaceringar. Ett streck betyder att tids-, längd- eller poänguppgiften saknas eller inte kan verifieras.",
+  "events": [
+    {
+      "event": "Fencing Men's Foil, Individual",
+      "title": "Florett, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/72000; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "42499",
+          "name": "Eugène Henry Gravelotte",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "17492",
+          "name": "Henri Callot",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "127573",
+          "name": "Alexandros Vouros",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "94715",
+          "name": "Periklis Pierrakos-Mavromichalis",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "62341",
+          "name": "Konstantinos Komninos-Miliotis",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "26315",
+          "name": "Henri de Laborde",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "96544",
+          "name": "Ioannis Poulos",
+          "noc": "GRE",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "123845",
+          "name": "Georgios Valakakis",
+          "noc": "GRE",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-07",
+      "note": "Delat brons. Källor använder både Alexandros Vouros och Athanasios Vouros för samma historiska deltagare."
+    },
+    {
+      "event": "Fencing Men's Foil, Masters, Individual",
+      "title": "Florett för fäktmästare, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/72029; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "97712",
+          "name": "Leon Pyrgos",
+          "noc": "GRE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "93575",
+          "name": "Joanni Perronet",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-07"
+    },
+    {
+      "event": "Fencing Men's Sabre, Individual",
+      "title": "Sabel, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/923213; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "39588",
+          "name": "Ioannis Georgiadis",
+          "noc": "GRE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "57436",
+          "name": "Tilemachos Karakalos",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "85988",
+          "name": "Holger Nielsen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "107006",
+          "name": "Adolf Schmal",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "51501",
+          "name": "Georgios Iatridis",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-09"
+    }
+  ]
+}

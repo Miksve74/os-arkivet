@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "year": "1896",
+  "season": "Summer",
+  "sport": "Tennis",
+  "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+  "note": "Listorna visar namngivna deltagare och kända slutplaceringar. Ett streck betyder att tids-, längd- eller poänguppgiften saknas eller inte kan verifieras.",
+  "events": [
+    {
+      "event": "Tennis Men's Singles",
+      "title": "Singel, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/44000; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "12929",
+          "name": "John Pius Boland",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "18785",
+          "name": "Demetrius Casdagli",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "118532",
+          "name": "Momcsilló Tapavicza",
+          "noc": "HUN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "91932",
+          "name": "Konstantinos Paspatis",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "1724",
+          "name": "Aristidis Akratopoulos",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "98539",
+          "name": "Evangelos Rallis",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "1725",
+          "name": "Kostas Akratopoulos",
+          "noc": "GRE",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "36738",
+          "name": "D. Frangopoulos",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "26984",
+          "name": "René Defert",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "121713",
+          "name": "Fritz Traun",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "94075",
+          "name": "Dimitrios Petrokokkinos",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "101352",
+          "name": "George Stuart Robertson",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "35698",
+          "name": "Teddy Flack",
+          "noc": "AUS",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-11",
+      "note": "Boland vann finalen med 2–0 i set. Förlorarna i semifinalerna delar tredjeplatsen; inga okända matchresultat har fyllts i."
+    },
+    {
+      "event": "Tennis Men's Doubles",
+      "title": "Dubbel, herrar",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/44019; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "12929",
+          "name": "John Pius Boland",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "pair-1",
+            "noc": "MIX",
+            "name": "Boland / Traun"
+          }
+        },
+        {
+          "id": "121713",
+          "name": "Fritz Traun",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "pair-1",
+            "noc": "MIX",
+            "name": "Boland / Traun"
+          }
+        },
+        {
+          "id": "18785",
+          "name": "Demetrius Casdagli",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "pair-2",
+            "noc": "GRE",
+            "name": "Casdagli / Petrokokkinos"
+          }
+        },
+        {
+          "id": "94075",
+          "name": "Dimitrios Petrokokkinos",
+          "noc": "GRE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "pair-2",
+            "noc": "GRE",
+            "name": "Casdagli / Petrokokkinos"
+          }
+        },
+        {
+          "id": "35698",
+          "name": "Teddy Flack",
+          "noc": "AUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "pair-3",
+            "noc": "MIX",
+            "name": "Flack / Robertson"
+          }
+        },
+        {
+          "id": "101352",
+          "name": "George Stuart Robertson",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "pair-3",
+            "noc": "MIX",
+            "name": "Flack / Robertson"
+          }
+        },
+        {
+          "id": "98539",
+          "name": "Evangelos Rallis",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pair-4",
+            "noc": "GRE",
+            "name": "Rallis / Paspatis"
+          }
+        },
+        {
+          "id": "91932",
+          "name": "Konstantinos Paspatis",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pair-4",
+            "noc": "GRE",
+            "name": "Rallis / Paspatis"
+          }
+        },
+        {
+          "id": "1724",
+          "name": "Aristidis Akratopoulos",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pair-5",
+            "noc": "GRE",
+            "name": "Bröderna Akratopoulos"
+          }
+        },
+        {
+          "id": "1725",
+          "name": "Kostas Akratopoulos",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pair-5",
+            "noc": "GRE",
+            "name": "Bröderna Akratopoulos"
+          }
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "date": "1896-04-11",
+      "note": "Final: Boland/Traun vann med 5–7, 6–3, 6–3. Paren kunde bestå av spelare från olika länder."
+    }
+  ]
+}

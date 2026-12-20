@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "year": "1896",
+  "season": "Summer",
+  "sport": "Weightlifting",
+  "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+  "note": "Listorna visar namngivna deltagare och kända slutplaceringar. Ett streck betyder att tids-, längd- eller poänguppgiften saknas eller inte kan verifieras.",
+  "events": [
+    {
+      "event": "Weightlifting Men's Unlimited, One Hand",
+      "title": "En hand, öppen klass",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/28510; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "32330",
+          "name": "Launceston Elliot",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 71
+        },
+        {
+          "id": "54456",
+          "name": "Viggo Jensen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 57
+        },
+        {
+          "id": "86277",
+          "name": "Alexandros Nikolopoulos",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 57
+        },
+        {
+          "id": "126142",
+          "name": "Sotirios Versis",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 40
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "resultLabel": "Vikt (kg)",
+      "date": "1896-04-07",
+      "note": "Andra och tredje plats hade samma noterade vikt, men rangordnades i tävlingen."
+    },
+    {
+      "event": "Weightlifting Men's Unlimited, Two Hands",
+      "title": "Två händer, öppen klass",
+      "sourcePage": "Slutställning: https://www.olympedia.org/results/28511; jämförelse med officiell rapport när resultatet finns där.",
+      "source": "Aten 1896: officiell OS-rapport och Olympedias grentabeller (https://digital.la84.org/digital/api/collection/p17103coll8/id/6403/page/0/inline/p17103coll8_6403_0)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "54456",
+          "name": "Viggo Jensen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 111.5
+        },
+        {
+          "id": "32330",
+          "name": "Launceston Elliot",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 111.5
+        },
+        {
+          "id": "126142",
+          "name": "Sotirios Versis",
+          "noc": "GRE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 90
+        },
+        {
+          "id": "91250",
+          "name": "Georgios Papasideris",
+          "noc": "GRE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 90
+        },
+        {
+          "id": "107613",
+          "name": "Carl Schuhmann",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 90
+        },
+        {
+          "id": "118532",
+          "name": "Momcsilló Tapavicza",
+          "noc": "HUN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 80
+        }
+      ],
+      "resultProfile": "athens-1896-results",
+      "resultLabel": "Vikt (kg)",
+      "date": "1896-04-07",
+      "note": "De två första lyfte samma vikt; rangordningen följer tävlingens bedömning."
+    }
+  ]
+}
