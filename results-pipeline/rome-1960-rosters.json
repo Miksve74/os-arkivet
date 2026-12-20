@@ -1,0 +1,415 @@
+{
+  "Swimming Women's 100 metres Freestyle": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5588",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "116695",
+        "Dorothy \"Dottie\" Sutcliffe",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "116695",
+          "Dorothy \"Dottie\" Sutcliffe",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 100 metres Freestyle",
+          "row": [
+            "116695",
+            "Dorothy \"Dottie\" Sutcliffe",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Swimming Women's 400 metres Freestyle": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5599",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "130832",
+        "Hillary Wilson",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "130832",
+          "Hillary Wilson",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 400 metres Freestyle",
+          "row": [
+            "130832",
+            "Hillary Wilson",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Swimming Women's 100 metres Backstroke": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5605",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "116695",
+        "Dorothy \"Dottie\" Sutcliffe",
+        "ZIM",
+        ""
+      ],
+      [
+        "22946",
+        "Lynette Cooper",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "116695",
+          "Dorothy \"Dottie\" Sutcliffe",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 100 metres Backstroke",
+          "row": [
+            "116695",
+            "Dorothy \"Dottie\" Sutcliffe",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      },
+      {
+        "row": [
+          "22946",
+          "Lynette Cooper",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 100 metres Backstroke",
+          "row": [
+            "22946",
+            "Lynette Cooper",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Swimming Women's 200 metres Breaststroke": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5612",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "80146",
+        "Margaret \"Meg\" Miners",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "80146",
+          "Margaret \"Meg\" Miners",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 200 metres Breaststroke",
+          "row": [
+            "80146",
+            "Margaret \"Meg\" Miners",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Swimming Women's 100 metres Butterfly": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5619",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "130832",
+        "Hillary Wilson",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "130832",
+          "Hillary Wilson",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 100 metres Butterfly",
+          "row": [
+            "130832",
+            "Hillary Wilson",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Swimming Women's 4 x 100 metres Medley Relay": {
+    "sport": "Swimming",
+    "source": "https://www.olympedia.org/results/5640",
+    "reason": "The Rome 1960 edition records these Rhodesian swimmers as RHO. The pinned ZIM label is a later NOC identity, not their Olympic delegation in this event.",
+    "remove": [
+      [
+        "22946",
+        "Lynette Cooper",
+        "ZIM",
+        ""
+      ],
+      [
+        "80146",
+        "Margaret \"Meg\" Miners",
+        "ZIM",
+        ""
+      ],
+      [
+        "130832",
+        "Hillary Wilson",
+        "ZIM",
+        ""
+      ],
+      [
+        "116695",
+        "Dorothy \"Dottie\" Sutcliffe",
+        "ZIM",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "22946",
+          "Lynette Cooper",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 4 x 100 metres Medley Relay",
+          "row": [
+            "22946",
+            "Lynette Cooper",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      },
+      {
+        "row": [
+          "80146",
+          "Margaret \"Meg\" Miners",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 4 x 100 metres Medley Relay",
+          "row": [
+            "80146",
+            "Margaret \"Meg\" Miners",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      },
+      {
+        "row": [
+          "130832",
+          "Hillary Wilson",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 4 x 100 metres Medley Relay",
+          "row": [
+            "130832",
+            "Hillary Wilson",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      },
+      {
+        "row": [
+          "116695",
+          "Dorothy \"Dottie\" Sutcliffe",
+          "RHO",
+          ""
+        ],
+        "anchor": {
+          "event": "Swimming Women's 4 x 100 metres Medley Relay",
+          "row": [
+            "116695",
+            "Dorothy \"Dottie\" Sutcliffe",
+            "ZIM",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/countries/RHO/editions/15"
+      }
+    ]
+  },
+  "Water Polo Men's Water Polo": {
+    "sport": "Water Polo",
+    "source": "https://www.olympedia.org/results/38341",
+    "reason": "The Brazil 1960 edition and match rosters contain eight starters, including the two brothers Rolando and Everardo da Cruz; the additional pinned Roland d'Alvares da Cruz is not a distinct starter.",
+    "remove": [
+      [
+        "24651",
+        "Roland d'Alvares da Cruz",
+        "BRA",
+        ""
+      ]
+    ],
+    "add": []
+  },
+  "Equestrianism Mixed Jumping, Individual": {
+    "sport": "Equestrianism",
+    "source": "https://www.olympedia.org/results/185195",
+    "reason": "Official event and biography identify Francisco Leite Neto as the participant, not the similarly named person in the historic pinned export. Keep the new identity separate.",
+    "remove": [
+      [
+        "68539",
+        "Mario Rabello Leite Neto",
+        "BRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-12594",
+          "Francisco Leite Neto",
+          "BRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/12594"
+      }
+    ]
+  },
+  "Equestrianism Mixed Jumping, Team": {
+    "sport": "Equestrianism",
+    "source": "https://www.olympedia.org/results/185198",
+    "reason": "Official event and biography identify Francisco Leite Neto as the participant, not the similarly named person in the historic pinned export. Keep the new identity separate.",
+    "remove": [
+      [
+        "68539",
+        "Mario Rabello Leite Neto",
+        "BRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-12594",
+          "Francisco Leite Neto",
+          "BRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/12594"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Eights": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/158382",
+    "reason": "Official event and biography identify Jean-Louis Bellet as the participant, not the similarly named person in the historic pinned export. Keep the new identity separate.",
+    "remove": [
+      [
+        "9688",
+        "Jean-Pierre Bellet",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-36862",
+          "Jean-Louis Bellet",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/36862"
+      }
+    ]
+  },
+  "Sailing Mixed Two Person Heavyweight Dinghy": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9694",
+    "reason": "Kadelbach raced one heat on the third-place boat; the Italian Olympic Committee and contemporary record identify Mulka and von Bredow as the medal recipients.",
+    "remove": [
+      [
+        "56564",
+        "Hans-Joachim \"Achim\" Kadelbach",
+        "GER",
+        "Bronze"
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "56564",
+          "Hans-Joachim \"Achim\" Kadelbach",
+          "GER",
+          ""
+        ],
+        "anchor": {
+          "event": "Sailing Mixed Two Person Heavyweight Dinghy",
+          "row": [
+            "56564",
+            "Hans-Joachim \"Achim\" Kadelbach",
+            "GER",
+            "Bronze"
+          ]
+        },
+        "evidence": "https://parigi2024.coni.it/en/italia-team/previous-olympics-games/all-time-finalists/finalisti_all_time/901.html"
+      }
+    ]
+  }
+}
