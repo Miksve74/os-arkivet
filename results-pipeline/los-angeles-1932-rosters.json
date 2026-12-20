@@ -1,0 +1,138 @@
+{
+  "Athletics Men's 800 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/57971",
+    "reason": "The athlete used bib 342 in both events. Olympedia cites the contemporaneous Los Angeles Times report documenting his DNF in the 800m heat.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "101707",
+          "Amilio Rodrguez",
+          "MEX",
+          ""
+        ],
+        "anchor": {
+          "event": "Athletics Men's 1,500 metres",
+          "row": [
+            "101707",
+            "Amilio Rodrguez",
+            "MEX",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/73565"
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Team": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153460",
+    "reason": "Named team entrants recorded on the contemporary team roster; three individual times count and the fourth rider is marked separately.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "3726",
+          "Gunnar Tycho Langhof Andersen",
+          "DEN",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "3726",
+            "Gunnar Tycho Langhof Andersen",
+            "DEN",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "19204",
+          "Giovanni Cazzulani",
+          "ITA",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "19204",
+            "Giovanni Cazzulani",
+            "ITA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "22617",
+          "Georges Conan",
+          "FRA",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "22617",
+            "Georges Conan",
+            "FRA",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "46348",
+          "William Gladstone Harvell",
+          "GBR",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "46348",
+            "William Gladstone Harvell",
+            "GBR",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "86385",
+          "Carl Folke Nilsson",
+          "SWE",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "86385",
+            "Carl Folke Nilsson",
+            "SWE",
+            ""
+          ]
+        }
+      },
+      {
+        "row": [
+          "111284",
+          "John Sinibaldi",
+          "USA",
+          ""
+        ],
+        "anchor": {
+          "event": "Cycling Men's Road Race, Individual",
+          "row": [
+            "111284",
+            "John Sinibaldi",
+            "USA",
+            ""
+          ]
+        }
+      }
+    ]
+  }
+}

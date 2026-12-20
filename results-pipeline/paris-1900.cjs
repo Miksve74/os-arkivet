@@ -9,15 +9,17 @@ function validateParis(d,e){
  const antwerp=e.resultProfile==="antwerp-1920-results";
  const paris24=e.resultProfile==="paris-1924-results";
  const amsterdam=e.resultProfile==="amsterdam-1928-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam)return false;
+ const la=e.resultProfile==="los-angeles-1932-results";
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const antwerpScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Figure Skating","Football","Gymnastics","Hockey","Ice Hockey","Modern Pentathlon","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const paris24Scope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Water Polo","Weightlifting","Wrestling"]);
  const amsterdamScope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Swimming","Water Polo","Weightlifting","Wrestling"]);
- assert(d.year===(amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const laScope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
+ assert(d.year===(la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
@@ -29,7 +31,14 @@ function validateParis(d,e){
   if(isTeam){
    const t=r.historicalTeam;
    assert(/^[a-z0-9-]+$/.test(t.key)&&/^[A-Z]{3}$/.test(t.noc)&&typeof t.name==="string"&&t.name.trim()&&t.name.length<=100,"Paris team metadata");
-   const result=[t.noc,t.name,r.rank,r.status,r.medal,r.time,r.score];
+   let groupMedal=r.medal;
+   // At Los Angeles, the road team award was for the three counting riders.
+   // The fourth riders are in the team roster but keep their empty personal medal.
+   if(la&&d.sport==="Cycling"&&e.event==="Cycling Men's Road Race, Team"&&e.sourcePage==="https://www.olympedia.org/results/153460"&&!r.medal){
+    const nonScorer={"19204":["ITA",1,"Gold"],"3726":["DEN",2,"Silver"],"86385":["SWE",3,"Bronze"]}[r.id];
+    if(nonScorer&&t.noc===nonScorer[0]&&r.noc===t.noc&&r.rank===nonScorer[1]&&r.status==="OK"&&r.historicalDetail?.includes("räknades inte"))groupMedal=nonScorer[2];
+   }
+   const result=[t.noc,t.name,r.rank,r.status,groupMedal,r.time,r.score];
    if(teams.has(t.key))assert.deepEqual(teams.get(t.key),result,"Paris consistent team result");
    else teams.set(t.key,result);
   }
@@ -38,9 +47,16 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1932"&&d.events.some(e=>e.resultProfile==="los-angeles-1932-results")){
+  const before="e.resultProfile==='amsterdam-1928-results';";
+  const after="e.resultProfile==='amsterdam-1928-results'||e.resultProfile==='los-angeles-1932-results';";
+  assert(html.includes(after)||html.includes(before),"Los Angeles historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1928"&&d.events.some(e=>e.resultProfile==="amsterdam-1928-results")){
   const before="e.resultProfile==='paris-1924-results';";
   const after="e.resultProfile==='paris-1924-results'||e.resultProfile==='amsterdam-1928-results';";
+  if(html.includes("e.resultProfile==='amsterdam-1928-results'||e.resultProfile==='los-angeles-1932-results'"))return html;
   assert(html.includes(after)||html.includes(before),"Amsterdam historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }
