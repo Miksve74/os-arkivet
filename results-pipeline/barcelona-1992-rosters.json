@@ -1,0 +1,35 @@
+{
+  "Fencing Men's Sabre, Team": {
+    "sport": "Fencing",
+    "source": "https://www.olympedia.org/results/113552",
+    "reason": "Olympedia actual Spanish pool roster and federation historical results pp. 5–6 confirm Ángel Fernández competed in the team event; José Luis Álvarez was entered but did not start in this team. Keep Álvarez in the individual source entry. Evidence: https://www.esgrima-fae.com.ar/assets/pdf/historia-campeones-olimpicos/1992-Team-Competitions.pdf",
+    "remove": [
+      [
+        "3169",
+        "Jos Luis lvarez Gil de Tejada",
+        "ESP",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "34785",
+          "ngel Fernndez Garca",
+          "ESP",
+          ""
+        ],
+        "anchor": {
+          "event": "Fencing Men's epee, Team",
+          "row": [
+            "34785",
+            "ngel Fernndez Garca",
+            "ESP",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/results/113552"
+      }
+    ]
+  }
+}
