@@ -1,0 +1,52 @@
+"use strict";
+const assert=require("node:assert/strict");
+const patches=require("./paris-1900-rosters.json");
+const validEvent=/^https:\/\/www\.olympedia\.org\/results\/\d+$/;
+const validAthlete=/^https:\/\/www\.olympedia\.org\/athletes\/\d+$/;
+const allowedMedals=new Set(["","Gold","Silver","Bronze"]);
+const match=(r,key)=>["id","name","noc","medal"].every(k=>r[k]===key[k]);
+
+// This is an event-local validation overlay. It never writes to the pinned
+// DB, the application medal tables, or another event's participation record.
+function applyParisRosters(raw,b){
+ if(b.year!=="1900"||b.season!=="Summer")return raw;
+ const scoped=r=>r.year==="1900"&&r.season==="Summer"&&r.sport===b.sport;
+ let out=raw;
+ for(const e of b.events){
+  const key=b.sport+"|"+e.event;
+  const p=patches[key];
+  if(!p)continue;
+  assert(e.resultProfile==="paris-1900-results"&&validEvent.test(p.source)&&p.source===e.sourcePage,"Paris reviewed roster citation");
+  assert(typeof p.reason==="string"&&p.reason.length>=15,"Paris reviewed roster reason");
+  const targets=out.filter(r=>scoped(r)&&r.event===e.event);
+  if(p.splitFrom){
+   assert(!targets.length&&out.some(r=>scoped(r)&&r.event===p.splitFrom),"Paris split must not replace an existing event");
+   assert(p.removes.length===0,"Paris splits preserve the underlying event");
+  }else assert(targets.length,"Paris reviewed replacement requires a pinned event");
+  const removes=new Set(),add=[];
+  for(const a of p.removes){
+   const rr=targets.filter(r=>match(r,a)&&!removes.has(r));assert.equal(rr.length,1,"Paris ambiguous removed anchor "+a.id);
+   removes.add(rr[0]);
+  }
+  for(const a of p.adds){
+   assert(allowedMedals.has(a.medal)&&typeof a.name==="string"&&a.name.length>1&&/^[A-Z]{3}$/.test(a.noc),"Paris reviewed roster row");
+   if(a.anchor){
+    const from=a.anchor.event,year=a.anchor.year??"1900";
+    assert(typeof from==="string"&&/^\d{4}$/.test(year),"Paris exact reviewed source scope");
+    if(year!=="1900")assert(validAthlete.test(a.evidence),"Paris cross-edition anchor needs biography");
+    const rr=raw.filter(r=>r.year===year&&r.season==="Summer"&&r.sport===b.sport&&r.event===from&&match(r,a.anchor));
+    // The pinned data sometimes duplicates identical athlete/medal rows when
+    // it combines two races. Both identify the same person, not two entries.
+    assert(rr.length&&a.id===a.anchor.id,"Paris exact anchor ID "+a.id);
+   }else{
+    assert(/^local-olympedia-\d+$/.test(a.id)&&validAthlete.test(a.evidence)&&a.evidence.endsWith("/"+a.id.split("-").at(-1)),"Paris reviewed source-only ID");
+    assert(!raw.some(r=>r.id===a.id),"Paris new historical ID already exists");
+   }
+   assert(!add.some(r=>r.id===a.id),"Paris duplicate event identity");
+   add.push({year:"1900",season:"Summer",sport:b.sport,event:e.event,id:a.id,name:a.name,noc:a.noc,medal:a.medal});
+  }
+  out=[...out.filter(r=>!removes.has(r)),...add];
+ }
+ return out;
+}
+module.exports={applyParisRosters};

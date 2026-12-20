@@ -1,0 +1,1527 @@
+{
+  "Tennis|Tennis Mixed Doubles": {
+    "source": "https://www.olympedia.org/results/44067",
+    "reason": "Olympedia 44067 and biography 2452 name Antoinette. Katie Gilou is a distinct entrant in non-medal handicap doubles 925524 only.",
+    "removes": [
+      {
+        "id": "40381",
+        "name": "Catherine Marie Blanche \"Katie\" Gillou (-Fenwick)",
+        "noc": "FRA",
+        "medal": ""
+      }
+    ],
+    "adds": [
+      {
+        "id": "local-olympedia-2452",
+        "name": "Antoinette Gilou",
+        "noc": "FRA",
+        "medal": "",
+        "evidence": "https://www.olympedia.org/athletes/2452"
+      }
+    ]
+  },
+  "Sailing|Sailing Mixed 0-0.5 Ton, Race 1": {
+    "source": "https://www.olympedia.org/results/9200",
+    "reason": "Olympedia records independent races. Athlete anchors verified against exact pinned participation and race medal; display names from respective source team table.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "39839",
+        "name": "Pierre Gervais",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "39839",
+          "name": "Pierre Gervais",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "119448",
+        "name": "François Texier",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119448",
+          "name": "Texier I",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "119449",
+        "name": "Auguste Texier",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119449",
+          "name": "Texier II",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "70374",
+        "name": "Robert Linzeler",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "70374",
+          "name": "Robert Linzeler",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "19874",
+        "name": "Jean-Baptiste Charcot",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "19874",
+          "name": "Jean-Baptiste tienne August Charcot",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "81392",
+        "name": "Henri Monnot",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "81392",
+          "name": "Henri Monnot",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "119107",
+        "name": "Léon Tellier",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119107",
+          "name": "Lon Tellier",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "17308",
+        "name": "Gaston Cailleux",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "17308",
+          "name": "Gaston Cailleux",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "81393",
+        "name": "Maurice Monnot",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "81393",
+          "name": "Maurice Monnot",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "25842",
+        "name": "Jean d'Estournelles de Constant",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0.5-1 Ton",
+          "id": "25842",
+          "name": "Louis Etienne Jean Lonce Balluet d'Estournelles de Constant Rebecque",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "108545",
+        "name": "Georges Semichon",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "108545",
+          "name": "Georges Louis Paul Smichon",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "104113",
+        "name": "Émile Sacré",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "104113",
+          "name": "mile Sacr",
+          "noc": "FRA",
+          "medal": ""
+        }
+      }
+    ],
+    "splitFrom": "Sailing Mixed 0-0.5 Ton"
+  },
+  "Sailing|Sailing Mixed 0-0.5 Ton, Race 2": {
+    "source": "https://www.olympedia.org/results/9201",
+    "reason": "Olympedia records independent races. Athlete anchors verified against exact pinned participation and race medal; display names from respective source team table.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "104113",
+        "name": "Émile Sacré",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "104113",
+          "name": "mile Sacr",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "119448",
+        "name": "François Texier",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119448",
+          "name": "Texier I",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "119449",
+        "name": "Auguste Texier",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119449",
+          "name": "Texier II",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "70374",
+        "name": "Robert Linzeler",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "70374",
+          "name": "Robert Linzeler",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "19874",
+        "name": "Jean-Baptiste Charcot",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "19874",
+          "name": "Jean-Baptiste tienne August Charcot",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "39839",
+        "name": "Pierre Gervais",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "39839",
+          "name": "Pierre Gervais",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "81392",
+        "name": "Henri Monnot",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "81392",
+          "name": "Henri Monnot",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "119107",
+        "name": "Léon Tellier",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "119107",
+          "name": "Lon Tellier",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "17308",
+        "name": "Gaston Cailleux",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "17308",
+          "name": "Gaston Cailleux",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "81393",
+        "name": "Maurice Monnot",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "81393",
+          "name": "Maurice Monnot",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "108545",
+        "name": "Georges Semichon",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0-0.5 Ton",
+          "id": "108545",
+          "name": "Georges Louis Paul Smichon",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "25842",
+        "name": "Jean d'Estournelles de Constant",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 0.5-1 Ton",
+          "id": "25842",
+          "name": "Louis Etienne Jean Lonce Balluet d'Estournelles de Constant Rebecque",
+          "noc": "FRA",
+          "medal": ""
+        }
+      }
+    ],
+    "splitFrom": "Sailing Mixed 0-0.5 Ton"
+  },
+  "Sailing|Sailing Mixed 2-3 Ton, Race 1": {
+    "source": "https://www.olympedia.org/results/9206",
+    "reason": "Olympedia records independent races. Athlete anchors verified against exact pinned participation and race medal; display names from respective source team table.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "33564",
+        "name": "William Exshaw",
+        "noc": "GBR",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "33564",
+          "name": "William Edgar Exshaw",
+          "noc": "GBR",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "12115",
+        "name": "Frédéric Blanchy",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "12115",
+          "name": "Gaston Frdric Blanchy",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "67525",
+        "name": "Jean le Vavasseur",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "67525",
+          "name": "Jacques le Lavasseur",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "116681",
+        "name": "Léon Susse",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "116681",
+          "name": "Henri Lon Victor Susse",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "29661",
+        "name": "Jacques Doucet",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "29661",
+          "name": "Jacques Doucet",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "79304",
+        "name": "Henri Mialaret",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "79304",
+          "name": "Mathias Joseph Ferdinand Jules Henri Mialaret",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "40973",
+        "name": "Auguste Godinet",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "40973",
+          "name": "Victor Auguste Godinet",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "106943",
+        "name": "Ferdinand de Schlatter",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "106943",
+          "name": "Ferdinand Schlatter",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "54105",
+        "name": "Émile Jean-Fontaine",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "54105",
+          "name": "mile Jean-Fontaine",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "26058",
+        "name": "Gilbert de Cotignon",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "26058",
+          "name": "de Cottignon",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "29418",
+        "name": "Auguste Donny",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "29418",
+          "name": "Joseph Augustin \"Auguste\" Donny",
+          "noc": "FRA",
+          "medal": ""
+        }
+      }
+    ],
+    "splitFrom": "Sailing Mixed 2-3 Ton"
+  },
+  "Sailing|Sailing Mixed 2-3 Ton, Race 2": {
+    "source": "https://www.olympedia.org/results/9207",
+    "reason": "Olympedia records independent races. Athlete anchors verified against exact pinned participation and race medal; display names from respective source team table.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "33564",
+        "name": "William Exshaw",
+        "noc": "GBR",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "33564",
+          "name": "William Edgar Exshaw",
+          "noc": "GBR",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "12115",
+        "name": "Frédéric Blanchy",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "12115",
+          "name": "Gaston Frdric Blanchy",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "67525",
+        "name": "Jean le Vavasseur",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "67525",
+          "name": "Jacques le Lavasseur",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "116681",
+        "name": "Léon Susse",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "116681",
+          "name": "Henri Lon Victor Susse",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "29661",
+        "name": "Jacques Doucet",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "29661",
+          "name": "Jacques Doucet",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "79304",
+        "name": "Henri Mialaret",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "79304",
+          "name": "Mathias Joseph Ferdinand Jules Henri Mialaret",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "40973",
+        "name": "Auguste Godinet",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "40973",
+          "name": "Victor Auguste Godinet",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "29418",
+        "name": "Auguste Donny",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "29418",
+          "name": "Joseph Augustin \"Auguste\" Donny",
+          "noc": "FRA",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "106943",
+        "name": "Ferdinand de Schlatter",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "106943",
+          "name": "Ferdinand Schlatter",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "54105",
+        "name": "Émile Jean-Fontaine",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "54105",
+          "name": "mile Jean-Fontaine",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "26058",
+        "name": "Gilbert de Cotignon",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Sailing Mixed 2-3 Ton",
+          "id": "26058",
+          "name": "de Cottignon",
+          "noc": "FRA",
+          "medal": ""
+        }
+      }
+    ],
+    "splitFrom": "Sailing Mixed 2-3 Ton"
+  },
+  "Tug-Of-War|Tug-Of-War Men's Tug-Of-War": {
+    "source": "https://www.olympedia.org/results/21100",
+    "reason": "Olympedia athlete 17910 and Fédération Française d’Athlétisme historical results both identify André Basset, not the pinned Denis Raymond Basset. https://cdm.athle.fr/asp.net/espaces.news/news.aspx?id=340109",
+    "removes": [
+      {
+        "id": "8484",
+        "name": "Denis Raymond Basset",
+        "noc": "FRA",
+        "medal": "Silver"
+      }
+    ],
+    "adds": [
+      {
+        "id": "local-olympedia-17910",
+        "name": "André Basset",
+        "noc": "FRA",
+        "medal": "Silver",
+        "evidence": "https://www.olympedia.org/athletes/17910"
+      }
+    ]
+  },
+  "Rowing|Rowing Men's Coxed Fours, Race 2": {
+    "source": "https://www.olympedia.org/results/157517",
+    "reason": "Paris hade två separata finaler för fyror med styrman. Här visas den andra finalen och lagen i dess försöksgrupper. Försöksplaceringar räknas inte som slutplaceringar.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "41945",
+        "name": "Oscar Goßler",
+        "noc": "GER",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "41945",
+          "name": "Carl Oscar Goler, II",
+          "noc": "GER",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "58050",
+        "name": "Walther Katzenstein",
+        "noc": "GER",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "58050",
+          "name": "Walther Katzenstein",
+          "noc": "GER",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "120277",
+        "name": "Waldemar Tietgens",
+        "noc": "GER",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "120277",
+          "name": "Oscar Waldemar Tietgens",
+          "noc": "GER",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "41944",
+        "name": "Gustav Goßler",
+        "noc": "GER",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "41944",
+          "name": "Gustav Ludwig Goler",
+          "noc": "GER",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "41943",
+        "name": "Carl Heinrich Goßler",
+        "noc": "GER",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "41943",
+          "name": "Carl Heinrich Goler",
+          "noc": "GER",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "119335",
+        "name": "Johannes Terwogt",
+        "noc": "NED",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "119335",
+          "name": "Johannes Hester Lambertus Terwogt",
+          "noc": "NED",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "71628",
+        "name": "Paul Lotsij",
+        "noc": "NED",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "71628",
+          "name": "Paulus Jan \"Paul\" Lotsij",
+          "noc": "NED",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "48444",
+        "name": "Coenraad Hiebendaal",
+        "noc": "NED",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "48444",
+          "name": "Coenraad Christiaan Hiebendaal",
+          "noc": "NED",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "71627",
+        "name": "Geert Lotsij",
+        "noc": "NED",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "71627",
+          "name": "Gerhard Oswald \"Geert\" Lotsij",
+          "noc": "NED",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "15243",
+        "name": "Hermanus Brockmann",
+        "noc": "NED",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "15243",
+          "name": "Hermanus Gerardus Brockmann",
+          "noc": "NED",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "68356",
+        "name": "Karl Lehle",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "68356",
+          "name": "Karl Georg Lehle",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "34574",
+        "name": "Ernst Felle",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "34574",
+          "name": "Ferdinand Ernst Felle",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "130457",
+        "name": "Hermann Wilker",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "130457",
+          "name": "Hermann Wilker",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "35156",
+        "name": "Otto Fickeisen",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "35156",
+          "name": "Otto Fickeisen",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "64289",
+        "name": "Franz Kröwerath",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "64289",
+          "name": "Franz Krwerath",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "97940",
+        "name": "Orestes Quintana",
+        "noc": "ESP",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "97940",
+          "name": "Orestes Demstenes Homero Quintana y Vigo",
+          "noc": "ESP",
+          "medal": ""
+        }
+      },
+      {
+        "id": "17818",
+        "name": "Juan Camps",
+        "noc": "ESP",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "17818",
+          "name": "Juan Camps Mas",
+          "noc": "ESP",
+          "medal": ""
+        }
+      },
+      {
+        "id": "36288",
+        "name": "José Fórmica",
+        "noc": "ESP",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "36288",
+          "name": "Jos Frmica-Corsi Cuevas",
+          "noc": "ESP",
+          "medal": ""
+        }
+      },
+      {
+        "id": "74954",
+        "name": "Ricardo Margarit",
+        "noc": "ESP",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "74954",
+          "name": "Ricardo Margarit Calvet",
+          "noc": "ESP",
+          "medal": ""
+        }
+      },
+      {
+        "id": "125700",
+        "name": "Antonio Vela",
+        "noc": "ESP",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "125700",
+          "name": "Antonio Vela Viv",
+          "noc": "ESP",
+          "medal": ""
+        }
+      },
+      {
+        "id": "93560",
+        "name": "Charles Perrin",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "93560",
+          "name": "Charles Jean Baptiste Perrin",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "113397",
+        "name": "Daniel Soubeyran",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "113397",
+          "name": "Ovide Daniel Louis Henri Soubeyran",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "129244",
+        "name": "Émile Wegelin",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "129244",
+          "name": "mile Robert Wegelin",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "72221",
+        "name": "Georges Lumpp",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "72221",
+          "name": "Georges Joseph Lumpp",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "27223",
+        "name": "Émile Delchambre",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "27223",
+          "name": "mile Henri Delchambre",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "19094",
+        "name": "Jean Cau",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "19094",
+          "name": "Jean Baptiste Albert Joseph Cau",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "13957",
+        "name": "Henri Bouckaert",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "13957",
+          "name": "Jules Henri Bouckaert",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "46896",
+        "name": "Henri Hazebrouck",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "46896",
+          "name": "Henri Alphonse Hazebrouck (Charlet-)",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "19917",
+        "name": "Charlot",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "19917",
+          "name": "Charlot",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "106150",
+        "name": "Saurel",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "106150",
+          "name": "Saurel",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "94312",
+        "name": "Peyronnie",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "94312",
+          "name": "Peyronnie",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "27807",
+        "name": "Léon Deslinières",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "27807",
+          "name": "Lon Deslinires",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "10972",
+        "name": "René Beslaud",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "10972",
+          "name": "Ren Beslaud",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "103655",
+        "name": "Hugo Rüster",
+        "noc": "GER",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "103655",
+          "name": "Carl Wilhelm Hugo Rster",
+          "noc": "GER",
+          "medal": ""
+        }
+      },
+      {
+        "id": "18617",
+        "name": "Wilhelm Carstens",
+        "noc": "GER",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "18617",
+          "name": "Wilhelm Emil Carstens",
+          "noc": "GER",
+          "medal": ""
+        }
+      },
+      {
+        "id": "62819",
+        "name": "Julius Körner",
+        "noc": "GER",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "62819",
+          "name": "Richard Wilhelm Julius Krner",
+          "noc": "GER",
+          "medal": ""
+        }
+      },
+      {
+        "id": "81186",
+        "name": "Adolf Möller",
+        "noc": "GER",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "81186",
+          "name": "Adolf Mller",
+          "noc": "GER",
+          "medal": ""
+        }
+      },
+      {
+        "id": "3476",
+        "name": "Max Ammermann",
+        "noc": "GER",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "3476",
+          "name": "Max Heinrich Ammermann",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "27160",
+        "name": "Henri Delabarre",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "27160",
+          "name": "Henri Delabarre",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "39408",
+        "name": "Robert Gelée",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "39408",
+          "name": "Robert Prosper Georges Gele",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "4343",
+        "name": "Angot",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "4343",
+          "name": "Angot",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "73710",
+        "name": "Maison",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "73710",
+          "name": "Maison",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "27429",
+        "name": "Jules Demaré",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "27429",
+          "name": "Jules Demar",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "128062",
+        "name": "René Waleff",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "128062",
+          "name": "Maxime Ren Waleff",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "22191",
+        "name": "Paul Cocuet",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "22191",
+          "name": "Paul Cocuet",
+          "noc": "FRA",
+          "medal": ""
+        }
+      },
+      {
+        "id": "29518",
+        "name": "Clément Dorlia",
+        "noc": "FRA",
+        "medal": "",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "29518",
+          "name": "Albert mile Clment Dorlia",
+          "noc": "FRA",
+          "medal": ""
+        }
+      }
+    ],
+    "splitFrom": "Rowing Men's Coxed Fours"
+  },
+  "Rowing|Rowing Men's Coxed Fours, Race 1": {
+    "source": "https://www.olympedia.org/results/157515",
+    "reason": "Paris hade två separata finaler för fyror med styrman. Den här tabellen visar den första finalen och kända namn från lagen. Styrmannen för silverlaget är inte belagd.",
+    "removes": [],
+    "adds": [
+      {
+        "id": "27223",
+        "name": "Émile Delchambre",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "27223",
+          "name": "mile Henri Delchambre",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "19094",
+        "name": "Jean Cau",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "19094",
+          "name": "Jean Baptiste Albert Joseph Cau",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "13957",
+        "name": "Henri Bouckaert",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "13957",
+          "name": "Jules Henri Bouckaert",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "46896",
+        "name": "Henri Hazebrouck",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "46896",
+          "name": "Henri Alphonse Hazebrouck (Charlet-)",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "19917",
+        "name": "Charlot",
+        "noc": "FRA",
+        "medal": "Gold",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "19917",
+          "name": "Charlot",
+          "noc": "FRA",
+          "medal": "Gold"
+        }
+      },
+      {
+        "id": "93560",
+        "name": "Charles Perrin",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "93560",
+          "name": "Charles Jean Baptiste Perrin",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "113397",
+        "name": "Daniel Soubeyran",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "113397",
+          "name": "Ovide Daniel Louis Henri Soubeyran",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "129244",
+        "name": "Émile Wegelin",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "129244",
+          "name": "mile Robert Wegelin",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "72221",
+        "name": "Georges Lumpp",
+        "noc": "FRA",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "72221",
+          "name": "Georges Joseph Lumpp",
+          "noc": "FRA",
+          "medal": "Silver"
+        }
+      },
+      {
+        "id": "103655",
+        "name": "Hugo Rüster",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "103655",
+          "name": "Carl Wilhelm Hugo Rster",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "18617",
+        "name": "Wilhelm Carstens",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "18617",
+          "name": "Wilhelm Emil Carstens",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "62819",
+        "name": "Julius Körner",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "62819",
+          "name": "Richard Wilhelm Julius Krner",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "81186",
+        "name": "Adolf Möller",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "81186",
+          "name": "Adolf Mller",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "3476",
+        "name": "Max Ammermann",
+        "noc": "GER",
+        "medal": "Bronze",
+        "anchor": {
+          "event": "Rowing Men's Coxed Fours",
+          "id": "3476",
+          "name": "Max Heinrich Ammermann",
+          "noc": "GER",
+          "medal": "Bronze"
+        }
+      },
+      {
+        "id": "local-olympedia-80289",
+        "name": "Egmont Zahn",
+        "noc": "GER",
+        "medal": "Bronze",
+        "evidence": "https://www.olympedia.org/athletes/80289"
+      }
+    ],
+    "splitFrom": "Rowing Men's Coxed Fours"
+  },
+  "Rowing|Rowing Men's Coxed Pairs": {
+    "source": "https://www.olympedia.org/results/157510",
+    "reason": "I nederländarnas båt rodde Hermanus Brockmann i försöket. Den franske pojken som var styrman i finalen är inte namngiven.",
+    "removes": [
+      {
+        "id": "91167",
+        "name": "Paoli",
+        "noc": "FRA",
+        "medal": "Bronze"
+      }
+    ],
+    "adds": [
+      {
+        "id": "local-olympedia-68433",
+        "name": "Fernand Catala",
+        "noc": "FRA",
+        "medal": "Bronze",
+        "evidence": "https://www.olympedia.org/athletes/68433"
+      }
+    ]
+  },
+  "Rowing|Rowing Men's Coxed Eights": {
+    "source": "https://www.olympedia.org/results/157523",
+    "reason": "Olympedias laglista anger Rodolphe Poma för Belgien 1900. Alfred Van Landeghem deltog 1908 och ska inte listas här. Den tyska ersättaren i finalen är inte namngiven.",
+    "removes": [
+      {
+        "id": "124730",
+        "name": "Alfred Van Landeghem",
+        "noc": "BEL",
+        "medal": "Silver"
+      }
+    ],
+    "adds": [
+      {
+        "id": "95978",
+        "name": "Rodolphe Poma",
+        "noc": "BEL",
+        "medal": "Silver",
+        "anchor": {
+          "event": "Rowing Men's Coxed Eights",
+          "id": "95978",
+          "name": "Rodolphe Joseph (-Rudolph) Poma",
+          "noc": "BEL",
+          "medal": "Silver",
+          "year": "1908"
+        },
+        "evidence": "https://www.olympedia.org/athletes/35732"
+      }
+    ]
+  }
+}
