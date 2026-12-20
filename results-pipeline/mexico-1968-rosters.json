@@ -1,0 +1,52 @@
+{
+  "Football Men's Football": {
+    "sport": "Football",
+    "source": "https://www.olympedia.org/results/33814",
+    "reason": "The pinned Thailand football roster assigns Samruay Chaiyong to Mexico City 1968 by mistake. The source identifies the active starter as his brother Snong Chaiyong; Samruay started only in Melbourne 1956. Do not merge the brothers or change the 1956 record.",
+    "remove": [
+      [
+        "19576",
+        "Samruay Chaiyonk",
+        "THA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-27367",
+          "Snong Chaiyong",
+          "THA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/27367"
+      }
+    ]
+  },
+  "Athletics Men's 800 metres": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/60569",
+    "reason": "The heat record and contemporary coverage identify Rudi Simon as a starter who did not finish. The same edition already pins his individual identity in the 1,500 metres.",
+    "remove": [],
+    "add": [
+      {
+        "row": [
+          "110799",
+          "Rudolf \"Rudi\" Simon",
+          "BEL",
+          ""
+        ],
+        "anchor": {
+          "event": "Athletics Men's 1,500 metres",
+          "row": [
+            "110799",
+            "Rudolf \"Rudi\" Simon",
+            "BEL",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/65287"
+      }
+    ]
+  }
+}
