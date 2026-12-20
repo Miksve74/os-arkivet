@@ -5,7 +5,7 @@ const {validateMassStart}=require('../results-pipeline/cross-country-mass-start.
 const {validateTeam}=require('../results-pipeline/cross-country-team.cjs');
 const {validateAthens}=require('../results-pipeline/athens-athletics.cjs');
 const {validateAthensRemaining}=require('../results-pipeline/athens-remaining.cjs');
-const {validateParis,sydneyMedalAllowed}=require('../results-pipeline/paris-1900.cjs');
+const {validateParis,historicMedalAllowed}=require('../results-pipeline/paris-1900.cjs');
 const html=fs.readFileSync('public/index.html','utf8');
 const files=JSON.parse(html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/)[1]);
 let count=0,events=0;
@@ -24,7 +24,7 @@ for(const [scope,url] of Object.entries(files)){
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
    if(!['OK','LAP'].includes(r.status))assert(r.rank==null,'non-finisher has rank');
-   if(r.medal)assert(r.medal===({1:'Gold',2:'Silver',3:'Bronze'})[r.rank]||require('../results-pipeline/stockholm-1912-rosters.cjs').stockholmMedalAllowed(d,e,r)||sydneyMedalAllowed(d,e,r),'medal/rank mismatch');
+   if(r.medal)assert(r.medal===({1:'Gold',2:'Silver',3:'Bronze'})[r.rank]||require('../results-pipeline/stockholm-1912-rosters.cjs').stockholmMedalAllowed(d,e,r)||historicMedalAllowed(d,e,r),'medal/rank mismatch');
    count++;
   }
  }
