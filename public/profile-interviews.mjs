@@ -1,6 +1,7 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q235315: Object.freeze({id:'sarah-simma-lugnt',type:'audio',title:'Sarah Sjöström om livet som elitsimmare',source:'Simma Lugnt · Acast',language:'Svenska',duration:'32 min',embed:'https://embed.acast.com/685c068de36cea9c16a2d516/6874b9dc132b0fdbd9aa4792'}),
   Q233270: Object.freeze({id:'VdQtzfRVEcI',title:'Framgångens baksida och livet efter karriären',source:'Framgångspodden',language:'Svenska',duration:'55 min'}),
   Q33228: Object.freeze({id:'P4L1hLgJNIM',title:'Nadia Comăneci om sin historiska tia i Montréal',source:'CityNews',language:'Engelska',duration:'3 min'}),
   Q39562: Object.freeze({id:'9PWcKFUbefs',title:'Michael Phelps om karriären inför OS i Rio',source:'USA Swimming',language:'Engelska',duration:'4 min'}),
@@ -45,6 +46,7 @@ const style=`
 .os-interview .os-interview-meta,.os-interview .os-interview-credit{color:#425c77;font-size:12px;font-weight:400}
 .os-interview .os-interview-body{padding:0 12px 12px}
 .os-interview iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:8px;background:#081527}
+.os-interview-audio iframe{height:190px;min-height:0;aspect-ratio:auto;background:#f4f8ff}
 .os-interview .os-interview-credit{display:block;margin:7px 3px 0}
 .os-interview .os-interview-status{margin:4px 3px 0;padding:12px;background:#e8eff9;border-radius:8px;font-size:14px}
 @media(max-width:475px){.os-interview .os-interview-toggle{padding:12px}.os-interview .os-interview-body{padding:0 8px 8px}}
@@ -59,16 +61,18 @@ export function mountProfileInterview(before,qid,signal){
  if(!document.getElementById('os-interview-styles')){
   const sheet=document.createElement('style');sheet.id='os-interview-styles';sheet.textContent=style;document.head.append(sheet);
  }
- const section=element('section','os-interview');
- section.setAttribute('aria-label','Intervju');
+ const audio=clip.type==='audio';
+ const label=audio?'Podd':'Intervju';
+ const section=element('section',audio?'os-interview os-interview-audio':'os-interview');
+ section.setAttribute('aria-label',label);
  const open=element('button','os-interview-toggle');
  open.type='button';
  const icon=element('span','os-interview-icon','▶');
  icon.setAttribute('aria-hidden','true');
  const copy=element('span','os-interview-copy');
- copy.append(element('span','os-interview-kicker','Intervju'),element('strong','os-interview-title',clip.title),element('span','os-interview-meta',clip.language+' · '+clip.duration));
+ copy.append(element('span','os-interview-kicker',label),element('strong','os-interview-title',clip.title),element('span','os-interview-meta',clip.language+' · '+clip.duration));
  const body=element('div','os-interview-body');body.id='os-interview-'+clip.id;body.hidden=true;
- const playLabel='Spela intervju: '+clip.title;
+ const playLabel=(audio?'Öppna podd: ':'Spela intervju: ')+clip.title;
  open.setAttribute('aria-controls',body.id);open.setAttribute('aria-expanded','false');open.setAttribute('aria-label',playLabel);
  open.append(icon,copy);section.append(open,body);before.before(section);
  let player=null,generation=0;
@@ -84,23 +88,30 @@ export function mountProfileInterview(before,qid,signal){
   const ticket=++generation;
   const current=()=>ticket===generation&&!signal.aborted&&section.isConnected;
   body.hidden=false;icon.textContent='×';
-  open.setAttribute('aria-expanded','true');open.setAttribute('aria-label','Stäng intervjun');
-  const credit=element('small','os-interview-credit',clip.source+' · YouTube');
+  open.setAttribute('aria-expanded','true');open.setAttribute('aria-label',audio?'Stäng podden':'Stäng intervjun');
+  const credit=element('small','os-interview-credit',clip.source+(audio?'':' · YouTube'));
   const frame=document.createElement('iframe');
   frame.title=clip.title;
   frame.referrerPolicy='strict-origin-when-cross-origin';
-  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
-  frame.allowFullscreen=true;
-  const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',enablejsapi:'1',origin:location.origin,hl:'sv'});
-  frame.src='https://www.youtube-nocookie.com/embed/'+clip.id+'?'+params;
+  if(audio){
+   // Use Acast's official player, not a copied audio file or a link out.
+   frame.allow='autoplay';
+   frame.src=clip.embed;
+  }else{
+   frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+   frame.allowFullscreen=true;
+   const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',enablejsapi:'1',origin:location.origin,hl:'sv'});
+   frame.src='https://www.youtube-nocookie.com/embed/'+clip.id+'?'+params;
+  }
   body.replaceChildren(frame,credit);
   const unavailable=()=>{
    if(!current())return;
    generation++;player?.destroy();player=null;
-   const note=element('p','os-interview-status','Intervjun går inte att spela här just nu. Stäng och försök igen.');
+   const note=element('p','os-interview-status',(audio?'Podden':'Intervjun')+' går inte att spela här just nu. Stäng och försök igen.');
    note.setAttribute('role','status');body.replaceChildren(note,credit);
   };
   frame.addEventListener('error',unavailable,{once:true});
+  if(audio)return;
   try{
    const yt=await loadPlayerAPI();
    if(!current())return;
