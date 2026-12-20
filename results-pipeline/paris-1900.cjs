@@ -1,0 +1,43 @@
+"use strict";
+const assert=require("node:assert/strict");
+const clock=/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/;
+const scope=new Set(["Athletics","Archery","Basque Pelota","Cricket","Croquet","Cycling","Equestrianism","Fencing","Football","Golf","Gymnastics","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo"]);
+function validateParis(d,e){
+ if(e.resultProfile!=="paris-1900-results")return false;
+ assert(d.year==="1900"&&d.season==="Summer"&&scope.has(d.sport)&&e.event.startsWith(d.sport+" "),"Paris historical scope");
+ assert(/^1900-(0[5-9]|10)-[0-3]\d$/.test(e.date),"Paris historical date");
+ assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
+ const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
+ for(const r of e.rows){
+  assert(["OK","AC","DNF","DNS","DSQ"].includes(r.status),"Paris historical status");
+  assert(r.time==null||(e.resultType==="time"&&r.status==="OK"&&typeof r.time==="string"&&clock.test(r.time)),"Paris historical time");
+  assert(r.score==null||(e.resultType==="score"&&r.status==="OK"&&Number.isFinite(r.score)&&r.score>=0),"Paris historical score");
+  if(r.historicalDetail!=null)assert(typeof r.historicalDetail==="string"&&r.historicalDetail.trim().length>0&&r.historicalDetail.length<=200,"Paris historical detail");
+  assert(isTeam===Boolean(r.historicalTeam),"Paris team scope");
+  if(isTeam){
+   const t=r.historicalTeam;
+   assert(/^[a-z0-9-]+$/.test(t.key)&&/^[A-Z]{3}$/.test(t.noc)&&typeof t.name==="string"&&t.name.trim()&&t.name.length<=100,"Paris team metadata");
+   const result=[t.noc,t.name,r.rank,r.status,r.medal,r.time,r.score];
+   if(teams.has(t.key))assert.deepEqual(teams.get(t.key),result,"Paris consistent team result");
+   else teams.set(t.key,result);
+  }
+ }
+ return true;
+}
+function withParisRendering(html,d){
+ if(d.year!=="1900"||d.season!=="Summer"||!d.events.some(e=>e.resultProfile==="paris-1900-results"))return html;
+ const start=html.indexOf("const resultStatus="),end=html.indexOf("function bindResultPeople",start);
+ assert(start>=0&&end>start,"Paris historical renderer anchors");
+ let view=html.slice(start,end);
+ if(view.includes("const parisHistorical="))return html;
+ const patch=[
+  ["  if(e.resultProfile==='athens-1896-results'&&e.rows[0]?.historicalTeam)return historicAthensTeams(e,country);","  const parisHistorical=e.resultProfile==='paris-1900-results';\n  if((e.resultProfile==='athens-1896-results'||parisHistorical)&&e.rows[0]?.historicalTeam)return historicAthensTeams(e,country);"],
+  ["  const athens=e.resultProfile==='athens-1896-athletics'||e.resultProfile==='athens-1896-results',withHeats=athens&&all.some(r=>r.heat),withDetails=e.resultProfile==='athens-1896-results'&&all.some(r=>r.historicalDetail);","  const athens=parisHistorical||e.resultProfile==='athens-1896-athletics'||e.resultProfile==='athens-1896-results',withHeats=athens&&all.some(r=>r.heat),withDetails=(parisHistorical||e.resultProfile==='athens-1896-results')&&all.some(r=>r.historicalDetail);"],
+  ["const selected=[...groups.values()].filter(g=>!country||g.noc===country||g.rows.some(r=>r.noc===country));","const selected=[...groups.values()].filter(g=>!country||g.noc===country||g.rows.some(r=>r.noc===country));const marked=e.resultType!=='rank';"],
+  ["<th>Deltagare</th></tr></thead><tbody>'+selected.map(g=>{","<th>Deltagare</th>'+(marked?'<th>'+esc(e.resultLabel||(e.resultType==='score'?'Poäng':'Tid'))+'</th>':'')+'</tr></thead><tbody>'+selected.map(g=>{"],
+  ["resultPerson(a)+' ('+esc(a.noc)+')').join(' · ')+'</td></tr>';","resultPerson(a)+' ('+esc(a.noc)+')'+(a.historicalDetail?' · '+esc(a.historicalDetail):'')).join(' · ')+'</td>'+(marked?'<td class=\"fullResultTime\">'+esc(resultTime(r))+'</td>':'')+'</tr>';"],
+ ];
+ for(const [a,b] of patch){assert(view.includes(a)&&view.indexOf(a)===view.lastIndexOf(a),"Paris historical renderer anchor "+a);view=view.replace(a,()=>b)}
+ return html.slice(0,start)+view+html.slice(end);
+}
+module.exports={validateParis,withParisRendering};

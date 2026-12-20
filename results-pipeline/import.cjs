@@ -4,6 +4,7 @@ const {validatePhases}=require("./phase-results.cjs");
 const {validateMassStart}=require("./cross-country-mass-start.cjs");
 const {validateTeam}=require("./cross-country-team.cjs");
 const {validateAthens,withAthensResultsRendering}=require("./athens-athletics.cjs");
+const {validateParis,withParisRendering}=require("./paris-1900.cjs");
 const {validateAthensRemaining,addAthensRoster,withAthensRemainingRendering}=require("./athens-remaining.cjs");
 const {orthographicMatch,existingAliases,resolveVerifiedNamePatches}=require("../name-quality/match.cjs");
 const normForAlias=s=>String(s??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
@@ -79,7 +80,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   validatePhases(e);
   validateMassStart(b,e);
   validateTeam(b,e);
-  const historical=validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
+  const historical=validateParis(b,e)||validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
@@ -218,7 +219,7 @@ if(require.main===module){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
-  const file="public/index.html",html=withAthensRemainingRendering(withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const file="public/index.html",html=withParisRendering(withAthensRemainingRendering(withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
   const beijingStart=html.indexOf("const verifiedBeijingTeamRows="),beijingEnd=html.indexOf("const verifiedMissingAthletes=");
   if(beijingStart<0||beijingEnd<=beijingStart)throw Error("Missing verified Beijing team registry");
   const beijingAudit=new Function(html.slice(beijingStart,beijingEnd)+"return applyVerifiedBeijingTeamRows")()(raw);

@@ -5,6 +5,7 @@ const {validateMassStart}=require('../results-pipeline/cross-country-mass-start.
 const {validateTeam}=require('../results-pipeline/cross-country-team.cjs');
 const {validateAthens}=require('../results-pipeline/athens-athletics.cjs');
 const {validateAthensRemaining}=require('../results-pipeline/athens-remaining.cjs');
+const {validateParis}=require('../results-pipeline/paris-1900.cjs');
 const html=fs.readFileSync('public/index.html','utf8');
 const files=JSON.parse(html.match(/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/)[1]);
 let count=0,events=0;
@@ -16,7 +17,7 @@ for(const [scope,url] of Object.entries(files)){
   validatePhases(e);
   validateMassStart(d,e);
   validateTeam(d,e);
-  const athens=validateAthensRemaining(d,e)||validateAthens(d,e);
+  const athens=validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
   const ids=new Set();
   for(const r of e.rows){
    assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')),'invalid row/status');
