@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "ISU – Official Results SSW050101_73A 1.0",
+  "sourceUrl": "https://media.isuresults.eu/downloads/sochi-2014-5000m-ladies-results_20190619135648.pdf",
+  "rights": "Endast individuella faktauppgifter (namn, nation, placering och officiell tid/status); egen datastruktur, inga skyddade texter, bilder eller källans layout.",
+  "sourceVerified": true,
+  "note": "Officiella sluttider. 16 deltagare, bekräftat mot Olympedias aggregat.",
+  "events": [
+    {
+      "event": "Speed Skating Women's 5,000 metres",
+      "title": "Skridskor – 5 000 m, damer",
+      "complete": true,
+      "expectedRows": 16,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Martina Sablikova",
+          "noc": "CZE",
+          "time": "6:51.54",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Ireen Wust",
+          "noc": "NED",
+          "time": "6:54.28",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Carien Kleibeuker",
+          "noc": "NED",
+          "time": "6:55.66",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Olga Graf",
+          "noc": "RUS",
+          "time": "6:55.77",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "time": "6:58.39",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Yvonne Nauta",
+          "noc": "NED",
+          "time": "7:01.76",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Mari Hemmer",
+          "noc": "NOR",
+          "time": "7:04.45",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Stephanie Beckert",
+          "noc": "GER",
+          "time": "7:07.79",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Anna Chernova",
+          "noc": "RUS",
+          "time": "7:08.71",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Shoko Fujimura",
+          "noc": "JPN",
+          "time": "7:09.65",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Bente Kraus",
+          "noc": "GER",
+          "time": "7:10.65",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Shiho Ishizawa",
+          "noc": "JPN",
+          "time": "7:11.54",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Masako Hozumi",
+          "noc": "JPN",
+          "time": "7:12.42",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "time": "7:20.10",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Katarzyna Wozniak",
+          "noc": "POL",
+          "time": "7:28.53",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Maria Lamb",
+          "noc": "USA",
+          "time": "7:29.64",
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

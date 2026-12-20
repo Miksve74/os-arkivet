@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "ISU – XXII Olympic Winter Games 2014 Final Results",
+  "sourceUrl": "https://results.isu.org/events/cat00028059.htm",
+  "rights": "Endast individuella faktauppgifter (namn, nation, placering och officiell tid/status); egen datastruktur, inga skyddade texter, bilder eller källans layout.",
+  "sourceVerified": true,
+  "note": "ISU:s officiella slutplacering inklusive Final Not Reached. Rank-only eftersom kortprogrammets poäng inte är jämförbar med finalisternas sammanlagda poäng. Herrarnas 29 startande plus Plushenko, återbud före individuellt kortprogram.",
+  "events": [
+    {
+      "event": "Figure Skating Men's Singles",
+      "title": "Konståkning – herrar, singel",
+      "complete": true,
+      "expectedRows": 30,
+      "resultType": "rank",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Yuzuru Hanyu",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Patrick Chan",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Denis Ten",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Javier Fernandez",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Tatsuki Machida",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Daisuke Takahashi",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Han Yan",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Peter Liebers",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Jason Brown",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Michal Brezina",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Tomas Verner",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Jeremy Abbott",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Brian Joubert",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Alexander Majorov",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Kevin Reynolds",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Jorik Hendrickx",
+          "noc": "BEL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Misha Ge",
+          "noc": "UZB",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Florent Amodio",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Michael Christian Martinez",
+          "noc": "PHI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Yakov Godorozha",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Alexei Bychenko",
+          "noc": "ISR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Abzal Rakimgaliev",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Zoltan Kelemen",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Viktor Romanenkov",
+          "noc": "EST",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 25,
+          "name": "Javier Raya",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 26,
+          "name": "Viktor Pfeifer",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 27,
+          "name": "Paul Bonifacio Parkinson",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 28,
+          "name": "Liam Firus",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 29,
+          "name": "Brendan Kerry",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Evgeni Plushenko",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        }
+      ],
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall"
+    }
+  ]
+}
