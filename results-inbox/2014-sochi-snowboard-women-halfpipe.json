@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Snowboarding",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=11147&sectorcode=SB",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+  "events": [
+    {
+      "event": "Snowboarding Women's Halfpipe",
+      "title": "Halfpipe, damer",
+      "date": "2014-02-12",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=11147&sectorcode=SB",
+      "complete": true,
+      "expectedRows": 28,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Kaitlyn Farrington",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Torah Bright",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Kelly Clark",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Hannah Teter",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Rana Okada",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Xuetong Cai",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Sophie Rodriguez",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Shuang Li",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Jiayu Liu",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Mirabelle Thovex",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Queralt Castellet",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Ursina Haller",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Katie Tsuyuki",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Clemence Grimal",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Zhifeng Sun",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Sarka Pancochova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Alexandra Duckworth",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Stephanie Magiros",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Ella Suitiala",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Hannah Trigger",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Rebecca Sinclair",
+          "noc": "NZL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Joanna Zajac",
+          "noc": "POL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Nadja Purtschert",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Morena Makar",
+          "noc": "CRO",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 25,
+          "name": "Mercedes Nicoll",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 26,
+          "name": "Holly Crawford",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 27,
+          "name": "Verena Rohrer",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Arielle Gold",
+          "noc": "USA",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
