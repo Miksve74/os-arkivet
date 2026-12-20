@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Wrestling",
+  "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+  "note": "Namngivna startande. Anmälda som inte startade ingår inte. Placeringar följer Olympedia. Landkoder följer OS-kollens register och kan skilja sig från Olympedia, som listar de amerikanska klubbarna.",
+  "events": [
+    {
+      "event": "Wrestling Men's Light-Flyweight, Freestyle",
+      "title": "Lätt flugvikt, fristil, herrar (upp till 105 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120009",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "24405",
+          "name": "Bob Curry",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "47254",
+          "name": "John Hein",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "120264",
+          "name": "Gustav Tiefenthaler",
+          "noc": "SUI",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "49343",
+          "name": "Claude Holgate",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Flyweight, Freestyle",
+      "title": "Flugvikt, fristil, herrar (upp till 115 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120014",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "78195",
+          "name": "George Mehnert",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "8700",
+          "name": "Gustav Bauer",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "85216",
+          "name": "William Nelson",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Bantamweight, Freestyle",
+      "title": "Bantamvikt, fristil, herrar (upp till 125 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120018",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "86143",
+          "name": "Jack Niflot",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "129802",
+          "name": "Gus Wester",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "115729",
+          "name": "Louis Strebler",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "130048",
+          "name": "Milton Whitehurst",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "18208",
+          "name": "John Cardwell",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "34693",
+          "name": "Frederick Ferguson",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        },
+        {
+          "id": "115067",
+          "name": "Charles Stevens",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Featherweight, Freestyle",
+      "title": "Fjädervikt, fristil, herrar (upp till 135 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120028",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "14517",
+          "name": "Ben Bradshaw",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "77802",
+          "name": "Ted McLear",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "21758",
+          "name": "Charles Clapper",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "34693",
+          "name": "Frederick Ferguson",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "131627",
+          "name": "Dietrich Wortmann",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 3)."
+        },
+        {
+          "id": "6441",
+          "name": "Edward Babcock",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "115729",
+          "name": "Louis Strebler",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "79923",
+          "name": "Max Miller",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "62700",
+          "name": "Theo Koppen",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Lightweight, Freestyle",
+      "title": "Lättvikt, fristil, herrar (upp till 145 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120042",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "101883",
+          "name": "Otto Roehm",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "119369",
+          "name": "Rudolph Tesiny",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "135103",
+          "name": "Al Zirkel",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "47656",
+          "name": "William Hennessy",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 3)."
+        },
+        {
+          "id": "51258",
+          "name": "Fred Huseman",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "44511",
+          "name": "Charles Haberkorn",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "131361",
+          "name": "Rudolph Wolken",
+          "noc": "GER",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "32608",
+          "name": "Charles Eng",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "61899",
+          "name": "Fred Koenig",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        },
+        {
+          "id": "130983",
+          "name": "Jerry Winholtz",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Welterweight, Freestyle",
+      "title": "Weltervikt, fristil, herrar (upp till 158 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120055",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "32882",
+          "name": "Charles Ericksen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "9247",
+          "name": "Bill Beckman",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "130983",
+          "name": "Jerry Winholtz",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "101883",
+          "name": "Otto Roehm",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 3)."
+        },
+        {
+          "id": "47656",
+          "name": "William Hennessy",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 3)."
+        },
+        {
+          "id": "106535",
+          "name": "William Schaefer",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "120705",
+          "name": "Hugo Toeppen",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "78474",
+          "name": "Abraham Mellinger",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "9148",
+          "name": "Albert Bechestobill",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        },
+        {
+          "id": "35365",
+          "name": "Samuel Filler",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 1)."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    },
+    {
+      "event": "Wrestling Men's Heavyweight, Freestyle",
+      "title": "Tungvikt, fristil, herrar (över 158 lb)",
+      "sourcePage": "https://www.olympedia.org/results/120068",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/countries/USA/sports/WRE)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "45682",
+          "name": "Bernhoff Hansen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "64683",
+          "name": "Franz Kugler",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "128763",
+          "name": "Fred Warmbold",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "47656",
+          "name": "William Hennessy",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        },
+        {
+          "id": "28532",
+          "name": "Joseph Dilg",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Deltog men fick ingen slutplacering (omgång 2)."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-10-14"
+    }
+  ]
+}

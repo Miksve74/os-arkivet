@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "year": "1904",
+  "season": "Summer",
+  "sport": "Boxing",
+  "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+  "note": "Namngivna startande. Anmälda som inte startade ingår inte.",
+  "events": [
+    {
+      "event": "Boxing Men's Flyweight",
+      "title": "Flugvikt, herrar (upp till 105 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21200",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "35435",
+          "name": "George Finnegan",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "16612",
+          "name": "Miles Burke",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-22"
+    },
+    {
+      "event": "Boxing Men's Bantamweight",
+      "title": "Bantamvikt, herrar (upp till 115 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21202",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "60713",
+          "name": "Oliver Kirk",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "35435",
+          "name": "George Finnegan",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-22"
+    },
+    {
+      "event": "Boxing Men's Featherweight",
+      "title": "Fjädervikt, herrar (upp till 125 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21204",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "60713",
+          "name": "Oliver Kirk",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "45068",
+          "name": "Frank Haller",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "40395",
+          "name": "Fred Gilmore",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-21"
+    },
+    {
+      "event": "Boxing Men's Lightweight",
+      "title": "Lättvikt, herrar (upp till 135 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21207",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "113662",
+          "name": "Harry Spanjer",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "124679",
+          "name": "Russell Van Horn",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "116013",
+          "name": "Peter Sturholdt",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "54712",
+          "name": "Kenneth Jewett",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "108998",
+          "name": "Arthur Seward",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "72600",
+          "name": "Joe Lydon",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "35959",
+          "name": "Frank Floyd",
+          "noc": "USA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalDetail": "Tävlade under namnet Jack Egan. Diskvalificerades i efterhand 1905."
+        },
+        {
+          "id": "13003",
+          "name": "James Bollinger",
+          "noc": "USA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalDetail": "Tävlade under namnet Carroll Burton och diskvalificerades."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-21",
+      "note": "Slutställning efter AAU:s beslut 1905. Russell Van Horn flyttades upp till silver och Peter Sturholdt till brons."
+    },
+    {
+      "event": "Boxing Men's Welterweight",
+      "title": "Weltervikt, herrar (upp till 145 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21218",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "133185",
+          "name": "Al Young",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "113662",
+          "name": "Harry Spanjer",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "72600",
+          "name": "Joe Lydon",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "35959",
+          "name": "Frank Floyd",
+          "noc": "USA",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalDetail": "Tävlade under namnet Jack Egan. Diskvalificerades i efterhand 1905."
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-21",
+      "note": "Slutställning efter AAU:s beslut 1905. Frank Floyd (som tävlade under namnet Jack Egan) diskvalificerades."
+    },
+    {
+      "event": "Boxing Men's Middleweight",
+      "title": "Mellanvikt, herrar (upp till 158 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21223",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "76972",
+          "name": "Charles Mayer",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "113953",
+          "name": "Ben Spradling",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-22"
+    },
+    {
+      "event": "Boxing Men's Heavyweight",
+      "title": "Tungvikt, herrar (över 158 lb)",
+      "sourcePage": "https://www.olympedia.org/results/21225",
+      "source": "St. Louis 1904: Olympedia, kontrollerat mot Spaldings samtida rapport (https://www.olympedia.org/editions/3/sports/BOX)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "10464",
+          "name": "Sam Berger",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "76972",
+          "name": "Charles Mayer",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "79343",
+          "name": "Bill Michaels",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-21"
+    }
+  ]
+}
