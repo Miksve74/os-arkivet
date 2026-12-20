@@ -10,7 +10,8 @@ function validateParis(d,e){
  const paris24=e.resultProfile==="paris-1924-results";
  const amsterdam=e.resultProfile==="amsterdam-1928-results";
  const la=e.resultProfile==="los-angeles-1932-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la)return false;
+ const berlin=e.resultProfile==="berlin-1936-results";
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
@@ -18,8 +19,9 @@ function validateParis(d,e){
  const paris24Scope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Water Polo","Weightlifting","Wrestling"]);
  const amsterdamScope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Swimming","Water Polo","Weightlifting","Wrestling"]);
  const laScope=new Set(["Athletics","Boxing","Cycling","Diving","Equestrianism","Fencing","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
- assert(d.year===(la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const berlinScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Handball","Hockey","Modern Pentathlon","Polo","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
+ assert(d.year===(berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
@@ -47,9 +49,16 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1936"&&d.events.some(e=>e.resultProfile==="berlin-1936-results")){
+  const before="e.resultProfile==='los-angeles-1932-results';";
+  const after="e.resultProfile==='los-angeles-1932-results'||e.resultProfile==='berlin-1936-results';";
+  assert(html.includes(after)||html.includes(before),"Berlin historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1932"&&d.events.some(e=>e.resultProfile==="los-angeles-1932-results")){
   const before="e.resultProfile==='amsterdam-1928-results';";
   const after="e.resultProfile==='amsterdam-1928-results'||e.resultProfile==='los-angeles-1932-results';";
+  if(html.includes("e.resultProfile==='los-angeles-1932-results'||e.resultProfile==='berlin-1936-results'"))return html;
   assert(html.includes(after)||html.includes(before),"Los Angeles historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }

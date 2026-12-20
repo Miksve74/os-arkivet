@@ -1,0 +1,225 @@
+{
+  "Athletics Men's Shot Put": {
+    "sport": "Athletics",
+    "source": "https://www.olympedia.org/results/58336",
+    "reason": "Daily programme and Czech records identify Miroslav Vítek, not the distinct Jaroslav Vítek.",
+    "remove": [
+      [
+        "126879",
+        "Jaroslav Vtek",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "126880",
+          "Miroslav Vtek",
+          "TCH",
+          ""
+        ],
+        "anchor": {
+          "event": "Athletics Men's Discus Throw",
+          "row": [
+            "126880",
+            "Miroslav Vtek",
+            "TCH",
+            ""
+          ]
+        },
+        "evidence": "https://www.olympedia.org/athletes/76726"
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Individual": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153541",
+    "reason": "Individual biography and the competition roster document the actual participant, distinct from the legacy entry.",
+    "remove": [
+      [
+        "110864",
+        "Gennadi Simov",
+        "BUL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-16586",
+          "Genadi Ignatov",
+          "BUL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/16586"
+      }
+    ]
+  },
+  "Cycling Men's Road Race, Team": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153542",
+    "reason": "Individual biography and the competition roster document the actual participant, distinct from the legacy entry.",
+    "remove": [
+      [
+        "110864",
+        "Gennadi Simov",
+        "BUL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-16586",
+          "Genadi Ignatov",
+          "BUL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/16586"
+      }
+    ]
+  },
+  "Gymnastics Women's Team All-Around": {
+    "sport": "Gymnastics",
+    "source": "https://www.olympedia.org/results/70127",
+    "reason": "Individual biography and the competition roster document the actual participant, distinct from the legacy entry.",
+    "remove": [
+      [
+        "126134",
+        "Maja Vere",
+        "YUG",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-2304791",
+          "Ančka Kržanova",
+          "YUG",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2304791"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157975",
+    "reason": "Individual biography and the competition roster document the actual participant, distinct from the legacy entry.",
+    "remove": [
+      [
+        "134123",
+        "Wodzimierz Zawadzki",
+        "POL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-39429",
+          "Władysław Zawadzki",
+          "POL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/39429"
+      }
+    ]
+  },
+  "Diving Women's Springboard": {
+    "sport": "Diving",
+    "source": "https://www.olympedia.org/results/54123",
+    "reason": "Magdalena Epply-Staudinger competed in 1932 and 1936; the distinct Alma Staudinger competed in 1948 only.",
+    "remove": [
+      [
+        "114517",
+        "Alma Staudinger",
+        "AUT",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "32778",
+          "Magdalene Epply-Staudinger",
+          "AUT",
+          ""
+        ],
+        "anchor": {
+          "event": "Diving Women's Springboard",
+          "row": [
+            "32778",
+            "Magdalene Epply-Staudinger",
+            "AUT",
+            ""
+          ],
+          "year": "1932",
+          "season": "Summer"
+        },
+        "evidence": "https://www.olympedia.org/athletes/45327"
+      }
+    ]
+  },
+  "Diving Women's Platform": {
+    "sport": "Diving",
+    "source": "https://www.olympedia.org/results/54124",
+    "reason": "Magdalena Epply-Staudinger competed in 1932 and 1936; the distinct Alma Staudinger competed in 1948 only.",
+    "remove": [
+      [
+        "114517",
+        "Alma Staudinger",
+        "AUT",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "32778",
+          "Magdalene Epply-Staudinger",
+          "AUT",
+          ""
+        ],
+        "anchor": {
+          "event": "Diving Women's Platform",
+          "row": [
+            "32778",
+            "Magdalene Epply-Staudinger",
+            "AUT",
+            ""
+          ],
+          "year": "1932",
+          "season": "Summer"
+        },
+        "evidence": "https://www.olympedia.org/athletes/45327"
+      }
+    ]
+  },
+  "Basketball Men's Basketball": {
+    "sport": "Basketball",
+    "source": "https://www.olympedia.org/results/31800",
+    "reason": "Olympedia explicitly corrects the former Hubert Prokop identification: Prokop Franc competed for Czechoslovakia.",
+    "remove": [
+      [
+        "97158",
+        "Hubert Prokop",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-6896",
+          "Prokop Franc",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/6896"
+      }
+    ]
+  }
+}
