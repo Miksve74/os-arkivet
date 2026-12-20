@@ -1,0 +1,858 @@
+{
+  "schema": 1,
+  "year": "1932",
+  "season": "Summer",
+  "sport": "Equestrianism",
+  "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+  "note": "",
+  "events": [
+    {
+      "event": "Equestrianism Men's Three-Day Event, Individual",
+      "title": "Fälttävlan, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185082",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "90594",
+          "name": "Charles Pahud de Mortanges",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Marcroix",
+          "score": 1813.833
+        },
+        {
+          "id": "119998",
+          "name": "Earl Thomson",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Jenny Camp",
+          "score": 1811
+        },
+        {
+          "id": "127409",
+          "name": "Clarence, Greve von Rosen, Jr.",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Sunnyside Maid",
+          "score": 1809.416
+        },
+        {
+          "id": "19626",
+          "name": "Harry Chamberlin",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Pleasant Smiles",
+          "score": 1687.833
+        },
+        {
+          "id": "45049",
+          "name": "Ernst Hallberg",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Marokan",
+          "score": 1679.333
+        },
+        {
+          "id": "107740",
+          "name": "Karel Schummelketel",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Duiveltje",
+          "score": 1614.5
+        },
+        {
+          "id": "132313",
+          "name": "Morishige Yamamoto",
+          "noc": "JPN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Kingo",
+          "score": 1609.583
+        },
+        {
+          "id": "5027",
+          "name": "Eddie Argo",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Honolulu Tomboy",
+          "score": 1539.25
+        },
+        {
+          "id": "124746",
+          "name": "Aernout, Jonkheer van Lennep",
+          "noc": "NED",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Henk",
+          "score": 1260.75
+        },
+        {
+          "id": "59577",
+          "name": "Shunzo Kido",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Kyu Gun"
+        },
+        {
+          "id": "36691",
+          "name": "Arne Francke",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Fridolin"
+        },
+        {
+          "id": "93340",
+          "name": "José Pérez Allende",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: El Torero"
+        },
+        {
+          "id": "84513",
+          "name": "Taro Nara",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Sonshin"
+        },
+        {
+          "id": "8126",
+          "name": "Armando Barriguete",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Monza"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "resultLabel": "Poäng",
+      "date": "1932-08-13"
+    },
+    {
+      "event": "Equestrianism Men's Three-Day Event, Team",
+      "title": "Fälttävlan, lag",
+      "sourcePage": "https://www.olympedia.org/results/185087",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "119998",
+          "name": "Earl Thomson",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Jenny Camp",
+          "score": 5038.083
+        },
+        {
+          "id": "19626",
+          "name": "Harry Chamberlin",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Pleasant Smiles",
+          "score": 5038.083
+        },
+        {
+          "id": "5027",
+          "name": "Eddie Argo",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Honolulu Tomboy",
+          "score": 5038.083
+        },
+        {
+          "id": "90594",
+          "name": "Charles Pahud de Mortanges",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Häst: Marcroix",
+          "score": 4689.083
+        },
+        {
+          "id": "107740",
+          "name": "Karel Schummelketel",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Häst: Duiveltje",
+          "score": 4689.083
+        },
+        {
+          "id": "124746",
+          "name": "Aernout, Jonkheer van Lennep",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "netherlands",
+            "noc": "NED",
+            "name": "Netherlands"
+          },
+          "historicalDetail": "Häst: Henk",
+          "score": 4689.083
+        },
+        {
+          "id": "127409",
+          "name": "Clarence, Greve von Rosen, Jr.",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Sunnyside Maid"
+        },
+        {
+          "id": "45049",
+          "name": "Ernst Hallberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Marokan"
+        },
+        {
+          "id": "36691",
+          "name": "Arne Francke",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Fridolin · bröt individuellt"
+        },
+        {
+          "id": "132313",
+          "name": "Morishige Yamamoto",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "japan",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Häst: Kingo"
+        },
+        {
+          "id": "59577",
+          "name": "Shunzo Kido",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "japan",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Häst: Kyu Gun · bröt individuellt"
+        },
+        {
+          "id": "84513",
+          "name": "Taro Nara",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "japan",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Häst: Sonshin · bröt individuellt"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "resultLabel": "Poäng",
+      "date": "1932-08-13",
+      "note": "Två lag fullföljde. Ingen bronsmedalj delades ut."
+    },
+    {
+      "event": "Equestrianism Men's Dressage, Individual",
+      "title": "Dressyr, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185092",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "68946",
+          "name": "Xavier Lesage",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Taine",
+          "score": 1031.25
+        },
+        {
+          "id": "75117",
+          "name": "Charles, Baron Marion",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Linon",
+          "score": 916.25
+        },
+        {
+          "id": "122864",
+          "name": "Hiram Tuttle",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Olympic",
+          "score": 901.5
+        },
+        {
+          "id": "17104",
+          "name": "Thomas Byström",
+          "noc": "SWE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Gulliver",
+          "score": 880.5
+        },
+        {
+          "id": "56030",
+          "name": "André Jousseaumé",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Sorelta",
+          "score": 871.25
+        },
+        {
+          "id": "60936",
+          "name": "Isaac Kitts",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: American Lady",
+          "score": 846.25
+        },
+        {
+          "id": "81633",
+          "name": "Alvin Moore",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Water Pat",
+          "score": 829
+        },
+        {
+          "id": "13033",
+          "name": "Gustaf Adolf Boltenstern, Jr.",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Ingo",
+          "score": 833.5
+        },
+        {
+          "id": "42204",
+          "name": "Gabriel Gracida",
+          "noc": "MEX",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: El Paso",
+          "score": 601.5
+        },
+        {
+          "id": "105400",
+          "name": "Bertil Sandström",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Kreta",
+          "score": 964
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "resultLabel": "Poäng",
+      "date": "1932-08-10",
+      "note": "Placeringen avgjordes av domarnas ordningstal; poängen användes för att skilja lika ordningstal. Bertil Sandström placerades sist efter en jurybedömning."
+    },
+    {
+      "event": "Equestrianism Men's Dressage, Team",
+      "title": "Dressyr, lag",
+      "sourcePage": "https://www.olympedia.org/results/185096",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "68946",
+          "name": "Xavier Lesage",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Häst: Taine",
+          "score": 2818.75
+        },
+        {
+          "id": "75117",
+          "name": "Charles, Baron Marion",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Häst: Linon",
+          "score": 2818.75
+        },
+        {
+          "id": "56030",
+          "name": "André Jousseaumé",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "france",
+            "noc": "FRA",
+            "name": "France"
+          },
+          "historicalDetail": "Häst: Sorelta",
+          "score": 2818.75
+        },
+        {
+          "id": "105400",
+          "name": "Bertil Sandström",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Kreta",
+          "score": 2678
+        },
+        {
+          "id": "17104",
+          "name": "Thomas Byström",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Gulliver",
+          "score": 2678
+        },
+        {
+          "id": "13033",
+          "name": "Gustaf Adolf Boltenstern, Jr.",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Ingo",
+          "score": 2678
+        },
+        {
+          "id": "122864",
+          "name": "Hiram Tuttle",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Olympic",
+          "score": 2576.75
+        },
+        {
+          "id": "60936",
+          "name": "Isaac Kitts",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: American Lady",
+          "score": 2576.75
+        },
+        {
+          "id": "81633",
+          "name": "Alvin Moore",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Water Pat",
+          "score": 2576.75
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "resultLabel": "Poäng",
+      "date": "1932-08-10"
+    },
+    {
+      "event": "Equestrianism Men's Jumping, Individual",
+      "title": "Banhoppning, individuellt",
+      "sourcePage": "https://www.olympedia.org/results/185097",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "86489",
+          "name": "Takeichi, Baron Nishi",
+          "noc": "JPN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalDetail": "Häst: Uranus",
+          "score": 8
+        },
+        {
+          "id": "19626",
+          "name": "Harry Chamberlin",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalDetail": "Häst: Show Girl",
+          "score": 12
+        },
+        {
+          "id": "127409",
+          "name": "Clarence, Greve von Rosen, Jr.",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Häst: Empire",
+          "score": 16
+        },
+        {
+          "id": "14499",
+          "name": "William Bradford",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Joe Aleshire",
+          "score": 24
+        },
+        {
+          "id": "45049",
+          "name": "Ernst Hallberg",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Häst: Kornett",
+          "score": 50.5
+        },
+        {
+          "id": "131221",
+          "name": "John W. Wofford",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Babe Wartham"
+        },
+        {
+          "id": "52007",
+          "name": "Yasushi Imamura",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Sonny Boy"
+        },
+        {
+          "id": "36691",
+          "name": "Arne Francke",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Urfé"
+        },
+        {
+          "id": "89608",
+          "name": "Procopio Ortiz",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Pinello"
+        },
+        {
+          "id": "12506",
+          "name": "Andrés Bocanegra",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: El As"
+        },
+        {
+          "id": "78325",
+          "name": "Carlos Mejía",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Häst: Kanguro"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "resultLabel": "Felpoäng",
+      "date": "1932-08-14"
+    },
+    {
+      "event": "Equestrianism Men's Jumping, Team",
+      "title": "Banhoppning, lag",
+      "sourcePage": "https://www.olympedia.org/results/185098",
+      "source": "Olympedia (https://www.olympedia.org/editions/10/sports/EDR)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "19626",
+          "name": "Harry Chamberlin",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Show Girl"
+        },
+        {
+          "id": "14499",
+          "name": "William Bradford",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Joe Aleshire"
+        },
+        {
+          "id": "131221",
+          "name": "John W. Wofford",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "noc": "USA",
+            "name": "United States"
+          },
+          "historicalDetail": "Häst: Babe Wartham"
+        },
+        {
+          "id": "127409",
+          "name": "Clarence, Greve von Rosen, Jr.",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Empire"
+        },
+        {
+          "id": "45049",
+          "name": "Ernst Hallberg",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Kornett"
+        },
+        {
+          "id": "36691",
+          "name": "Arne Francke",
+          "noc": "SWE",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "noc": "SWE",
+            "name": "Sweden"
+          },
+          "historicalDetail": "Häst: Urfé"
+        },
+        {
+          "id": "89608",
+          "name": "Procopio Ortiz",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Pinello"
+        },
+        {
+          "id": "12506",
+          "name": "Andrés Bocanegra",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: El As"
+        },
+        {
+          "id": "78325",
+          "name": "Carlos Mejía",
+          "noc": "MEX",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "mexico",
+            "noc": "MEX",
+            "name": "Mexico"
+          },
+          "historicalDetail": "Häst: Kanguro"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-14",
+      "note": "Inget lag fullföljde. Inga lagmedaljer delades ut."
+    }
+  ]
+}

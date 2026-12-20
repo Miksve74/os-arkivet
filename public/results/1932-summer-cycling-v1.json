@@ -1,0 +1,1435 @@
+{
+  "schema": 1,
+  "year": "1932",
+  "season": "Summer",
+  "sport": "Cycling",
+  "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+  "note": "Resultat och deltagarlista från tävlingsprotokoll. Placeringar avser officiell slutställning.",
+  "events": [
+    {
+      "event": "Cycling Men's 1,000 metres Time Trial",
+      "title": "1 000 m tidslopp, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153422",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "42523",
+          "name": "Dunc Gray",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:13.0"
+        },
+        {
+          "id": "124570",
+          "name": "Jacques van Egmond",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:13.3"
+        },
+        {
+          "id": "98753",
+          "name": "Charles Rampelberg",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13.4"
+        },
+        {
+          "id": "46348",
+          "name": "Bill Harvell",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.7"
+        },
+        {
+          "id": "22738",
+          "name": "Luigi Consonni",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14.7"
+        },
+        {
+          "id": "103558",
+          "name": "Lew Rush",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15.6"
+        },
+        {
+          "id": "21241",
+          "name": "Harald Christensen",
+          "noc": "DEN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16.0"
+        },
+        {
+          "id": "74259",
+          "name": "Bernard Mammes",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:18.0"
+        },
+        {
+          "id": "43059",
+          "name": "Ernesto Grobet",
+          "noc": "MEX",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25.2"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-01"
+    },
+    {
+      "event": "Cycling Men's Team Pursuit, 4,000 metres",
+      "title": "Lagförföljelse 4 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153451",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "21590",
+          "name": "Marco Cimatti",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "time": "4:53.0"
+        },
+        {
+          "id": "92697",
+          "name": "Paolo Pedretti",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "time": "4:53.0"
+        },
+        {
+          "id": "40022",
+          "name": "Alberto Ghilardi",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "time": "4:53.0"
+        },
+        {
+          "id": "13643",
+          "name": "Nino Borsari",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "time": "4:53.0"
+        },
+        {
+          "id": "36523",
+          "name": "Amédée Fournier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "time": "4:55.7"
+        },
+        {
+          "id": "67514",
+          "name": "René Le Grevès",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "time": "4:55.7"
+        },
+        {
+          "id": "82580",
+          "name": "Henri Mouillefarine",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "time": "4:55.7"
+        },
+        {
+          "id": "20950",
+          "name": "Paul Chocque",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "time": "4:55.7"
+        },
+        {
+          "id": "55370",
+          "name": "Ernest Johnson",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "time": "4:56.0"
+        },
+        {
+          "id": "46348",
+          "name": "Bill Harvell",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "time": "4:56.0"
+        },
+        {
+          "id": "113467",
+          "name": "Frank Southall",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "time": "4:56.0"
+        },
+        {
+          "id": "49364",
+          "name": "Charles Holland",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "time": "4:56.0"
+        },
+        {
+          "id": "103558",
+          "name": "Lew Rush",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "time": "6:04.0"
+        },
+        {
+          "id": "101248",
+          "name": "Glen Robbins",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "time": "6:04.0"
+        },
+        {
+          "id": "51058",
+          "name": "Russ Hunt",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "time": "6:04.0"
+        },
+        {
+          "id": "32335",
+          "name": "Frank Elliott",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "time": "6:04.0"
+        },
+        {
+          "id": "119378",
+          "name": "Eddie Testa",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvaltiden 5:17.4 räckte inte för att gå vidare."
+        },
+        {
+          "id": "10860",
+          "name": "Red Berti",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvaltiden 5:17.4 räckte inte för att gå vidare."
+        },
+        {
+          "id": "891",
+          "name": "Harold Ade",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvaltiden 5:17.4 räckte inte för att gå vidare."
+        },
+        {
+          "id": "2868",
+          "name": "Russell Allen",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvaltiden 5:17.4 räckte inte för att gå vidare."
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-02",
+      "note": "Tider avser guldfinalen eller bronsmatchen. USA åkte ut i kvalet och har ingen finaltid."
+    },
+    {
+      "event": "Cycling Men's Road Race, Individual",
+      "title": "Landsvägslopp, individuell start, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153459",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "92273",
+          "name": "Attilio Pavesi",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:28:05.6"
+        },
+        {
+          "id": "108233",
+          "name": "Guglielmo Segato",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "2:29:21.4"
+        },
+        {
+          "id": "15193",
+          "name": "Bernhard Britz",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:29:45.2"
+        },
+        {
+          "id": "88830",
+          "name": "Giuseppe Olmo",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "2:29:48.2"
+        },
+        {
+          "id": "113566",
+          "name": "Frode Sørensen",
+          "noc": "DEN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "2:30:11.2"
+        },
+        {
+          "id": "113467",
+          "name": "Frank Southall",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "2:30:16.2"
+        },
+        {
+          "id": "19204",
+          "name": "Giovanni Cazzulani",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "2:31:07.2"
+        },
+        {
+          "id": "49240",
+          "name": "Sven Höglund",
+          "noc": "SWE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "2:31:29.4"
+        },
+        {
+          "id": "86011",
+          "name": "Leo Nielsen",
+          "noc": "DEN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "2:32:48.6"
+        },
+        {
+          "id": "20950",
+          "name": "Paul Chocque",
+          "noc": "FRA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:24.4"
+        },
+        {
+          "id": "87683",
+          "name": "Henry O'Brien, Jr.",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "2:33:36.0"
+        },
+        {
+          "id": "45733",
+          "name": "Henry Hansen",
+          "noc": "DEN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "2:35:50.4"
+        },
+        {
+          "id": "36523",
+          "name": "Amédée Fournier",
+          "noc": "FRA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "2:36:06.6"
+        },
+        {
+          "id": "82580",
+          "name": "Henri Mouillefarine",
+          "noc": "FRA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:00.8"
+        },
+        {
+          "id": "49364",
+          "name": "Charles Holland",
+          "noc": "GBR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:17.2"
+        },
+        {
+          "id": "16933",
+          "name": "Stanley Butler",
+          "noc": "GBR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:19.6"
+        },
+        {
+          "id": "22687",
+          "name": "Frank Connell",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:20.4"
+        },
+        {
+          "id": "3726",
+          "name": "Gunnar Andersen",
+          "noc": "DEN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:23.6"
+        },
+        {
+          "id": "46348",
+          "name": "Bill Harvell",
+          "noc": "GBR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:46.8"
+        },
+        {
+          "id": "10376",
+          "name": "Arne Berg",
+          "noc": "SWE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "2:37:58.0"
+        },
+        {
+          "id": "86385",
+          "name": "Folke Nilsson",
+          "noc": "SWE",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "2:38:04.2"
+        },
+        {
+          "id": "101248",
+          "name": "Glen Robbins",
+          "noc": "CAN",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "2:38:24.8"
+        },
+        {
+          "id": "36481",
+          "name": "Ron Foubister",
+          "noc": "NZL",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "2:38:42.4"
+        },
+        {
+          "id": "22617",
+          "name": "Georges Conan",
+          "noc": "FRA",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "2:38:58.6"
+        },
+        {
+          "id": "53112",
+          "name": "James Jackson",
+          "noc": "CAN",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "2:40:29.8"
+        },
+        {
+          "id": "72114",
+          "name": "Otto Luedeke",
+          "noc": "USA",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "2:40:59.2"
+        },
+        {
+          "id": "32335",
+          "name": "Frank Elliott",
+          "noc": "CAN",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "2:42:43.4"
+        },
+        {
+          "id": "131170",
+          "name": "Werner Wittig",
+          "noc": "GER",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "2:43:36.2"
+        },
+        {
+          "id": "111284",
+          "name": "John Sinibaldi",
+          "noc": "USA",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "2:44:01.2"
+        },
+        {
+          "id": "76864",
+          "name": "Julius Maus",
+          "noc": "GER",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "2:45:15.0"
+        },
+        {
+          "id": "107135",
+          "name": "Sebestyén Schmidt",
+          "noc": "HUN",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "2:48:37.0"
+        },
+        {
+          "id": "31275",
+          "name": "Hubert Ebner",
+          "noc": "GER",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "2:52:30.0"
+        },
+        {
+          "id": "28278",
+          "name": "Manuel Díaz",
+          "noc": "MEX",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "3:01:08.2"
+        },
+        {
+          "id": "122039",
+          "name": "Henry Tröndle",
+          "noc": "GER",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "id": "39022",
+          "name": "Ernie Gates",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-04",
+      "note": "100 km individuell start. De 33 noterade sluttiderna kompletteras med två källbelagda cyklister som bröt loppet."
+    },
+    {
+      "event": "Cycling Men's Sprint",
+      "title": "Sprint, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153423",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "124570",
+          "name": "Jacques van Egmond",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "19569",
+          "name": "Louis Chaillot",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "92892",
+          "name": "Bruno Pellizzari",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "42523",
+          "name": "Dunc Gray",
+          "noc": "AUS",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "74822",
+          "name": "Leo Marchiori",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "119768",
+          "name": "Bobby Thomas",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "39841",
+          "name": "Willy Gervin",
+          "noc": "DEN",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "19632",
+          "name": "Ernest Chambers",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "47878",
+          "name": "Enrique Heredia",
+          "noc": "MEX",
+          "rank": 9,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-01"
+    },
+    {
+      "event": "Cycling Men's Tandem Sprint, 2,000 metres",
+      "title": "Tandemsprint 2 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153441",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "93565",
+          "name": "Maurice Perrin",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "19569",
+          "name": "Louis Chaillot",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "19632",
+          "name": "Ernest Chambers",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "19637",
+          "name": "Stan Chambers",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "21241",
+          "name": "Harald Christensen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          }
+        },
+        {
+          "id": "39841",
+          "name": "Willy Gervin",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          }
+        },
+        {
+          "id": "68241",
+          "name": "Bernard Leene",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "name": "Netherlands",
+            "noc": "NED"
+          }
+        },
+        {
+          "id": "124570",
+          "name": "Jacques van Egmond",
+          "noc": "NED",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "netherlands",
+            "name": "Netherlands",
+            "noc": "NED"
+          }
+        },
+        {
+          "id": "119380",
+          "name": "Frank Testa",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "52128",
+          "name": "Buck Ingham",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          }
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-01"
+    },
+    {
+      "event": "Cycling Men's Road Race, Team",
+      "title": "Landsvägslopp, lag, herrar",
+      "sourcePage": "https://www.olympedia.org/results/153460",
+      "source": "Los Angeles 1932: historisk resultatöversikt (https://www.olympedia.org/editions/10/sports/CTR)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "92273",
+          "name": "Attilio Pavesi",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Individuell tid 2:28:05.6, räknades i lagets tid",
+          "time": "7:27:15.2"
+        },
+        {
+          "id": "108233",
+          "name": "Guglielmo Segato",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Individuell tid 2:29:21.4, räknades i lagets tid",
+          "time": "7:27:15.2"
+        },
+        {
+          "id": "88830",
+          "name": "Giuseppe Olmo",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Individuell tid 2:29:48.2, räknades i lagets tid",
+          "time": "7:27:15.2"
+        },
+        {
+          "id": "19204",
+          "name": "Giovanni Cazzulani",
+          "noc": "ITA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "italy",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Individuell tid 2:31:07.2, räknades inte i lagets tid",
+          "time": "7:27:15.2"
+        },
+        {
+          "id": "113566",
+          "name": "Frode Sørensen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          },
+          "historicalDetail": "Individuell tid 2:30:11.2, räknades i lagets tid",
+          "time": "7:38:50.2"
+        },
+        {
+          "id": "86011",
+          "name": "Leo Nielsen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          },
+          "historicalDetail": "Individuell tid 2:32:48.6, räknades i lagets tid",
+          "time": "7:38:50.2"
+        },
+        {
+          "id": "45733",
+          "name": "Henry Hansen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          },
+          "historicalDetail": "Individuell tid 2:35:50.4, räknades i lagets tid",
+          "time": "7:38:50.2"
+        },
+        {
+          "id": "3726",
+          "name": "Gunnar Andersen",
+          "noc": "DEN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "denmark",
+            "name": "Denmark",
+            "noc": "DEN"
+          },
+          "historicalDetail": "Individuell tid 2:37:23.6, räknades inte i lagets tid",
+          "time": "7:38:50.2"
+        },
+        {
+          "id": "15193",
+          "name": "Bernhard Britz",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sweden",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Individuell tid 2:29:45.2, räknades i lagets tid",
+          "time": "7:39:12.6"
+        },
+        {
+          "id": "49240",
+          "name": "Sven Höglund",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sweden",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Individuell tid 2:31:29.4, räknades i lagets tid",
+          "time": "7:39:12.6"
+        },
+        {
+          "id": "10376",
+          "name": "Arne Berg",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "sweden",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Individuell tid 2:37:58.0, räknades i lagets tid",
+          "time": "7:39:12.6"
+        },
+        {
+          "id": "86385",
+          "name": "Folke Nilsson",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sweden",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Individuell tid 2:38:04.2, räknades inte i lagets tid",
+          "time": "7:39:12.6"
+        },
+        {
+          "id": "113467",
+          "name": "Frank Southall",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Individuell tid 2:30:16.2, räknades i lagets tid",
+          "time": "7:44:53.0"
+        },
+        {
+          "id": "49364",
+          "name": "Charles Holland",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Individuell tid 2:37:17.2, räknades i lagets tid",
+          "time": "7:44:53.0"
+        },
+        {
+          "id": "16933",
+          "name": "Stanley Butler",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Individuell tid 2:37:19.6, räknades i lagets tid",
+          "time": "7:44:53.0"
+        },
+        {
+          "id": "46348",
+          "name": "Bill Harvell",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "great-britain",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Individuell tid 2:37:46.8, räknades inte i lagets tid",
+          "time": "7:44:53.0"
+        },
+        {
+          "id": "20950",
+          "name": "Paul Chocque",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Individuell tid 2:33:24.4, räknades i lagets tid",
+          "time": "7:46:31.8"
+        },
+        {
+          "id": "36523",
+          "name": "Amédée Fournier",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Individuell tid 2:36:06.6, räknades i lagets tid",
+          "time": "7:46:31.8"
+        },
+        {
+          "id": "82580",
+          "name": "Henri Mouillefarine",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Individuell tid 2:37:00.8, räknades i lagets tid",
+          "time": "7:46:31.8"
+        },
+        {
+          "id": "22617",
+          "name": "Georges Conan",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "france",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Individuell tid 2:38:58.6, räknades inte i lagets tid",
+          "time": "7:46:31.8"
+        },
+        {
+          "id": "87683",
+          "name": "Henry O'Brien, Jr.",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Individuell tid 2:33:36.0, räknades i lagets tid",
+          "time": "7:51:55.6"
+        },
+        {
+          "id": "22687",
+          "name": "Frank Connell",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Individuell tid 2:37:20.4, räknades i lagets tid",
+          "time": "7:51:55.6"
+        },
+        {
+          "id": "72114",
+          "name": "Otto Luedeke",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Individuell tid 2:40:59.2, räknades i lagets tid",
+          "time": "7:51:55.6"
+        },
+        {
+          "id": "111284",
+          "name": "John Sinibaldi",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "united-states",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Individuell tid 2:44:01.2, räknades inte i lagets tid",
+          "time": "7:51:55.6"
+        },
+        {
+          "id": "101248",
+          "name": "Glen Robbins",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Individuell tid 2:38:24.8, räknades i lagets tid",
+          "time": "8:01:38.0"
+        },
+        {
+          "id": "53112",
+          "name": "James Jackson",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Individuell tid 2:40:29.8, räknades i lagets tid",
+          "time": "8:01:38.0"
+        },
+        {
+          "id": "32335",
+          "name": "Frank Elliott",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Individuell tid 2:42:43.4, räknades i lagets tid",
+          "time": "8:01:38.0"
+        },
+        {
+          "id": "39022",
+          "name": "Ernie Gates",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "canada",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Cyklisten bröt det individuella loppet",
+          "time": "8:01:38.0"
+        },
+        {
+          "id": "131170",
+          "name": "Werner Wittig",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "germany",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Individuell tid 2:43:36.2, räknades i lagets tid",
+          "time": "8:21:21.2"
+        },
+        {
+          "id": "76864",
+          "name": "Julius Maus",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "germany",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Individuell tid 2:45:15.0, räknades i lagets tid",
+          "time": "8:21:21.2"
+        },
+        {
+          "id": "31275",
+          "name": "Hubert Ebner",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "germany",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Individuell tid 2:52:30.0, räknades i lagets tid",
+          "time": "8:21:21.2"
+        },
+        {
+          "id": "122039",
+          "name": "Henry Tröndle",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "germany",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Cyklisten bröt det individuella loppet",
+          "time": "8:21:21.2"
+        }
+      ],
+      "resultProfile": "los-angeles-1932-results",
+      "date": "1932-08-04",
+      "note": "De tre snabbaste individuella tiderna räknades till lagresultatet. Fjärde cyklisten visas i laguppställningen, men räknades inte in och tilldelades inte lagmedalj."
+    }
+  ]
+}
