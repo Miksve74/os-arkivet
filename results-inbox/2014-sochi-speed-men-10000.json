@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Speed Skating, version 1.0, 23 February 2014 (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124",
+  "rights": "Endast individuella faktauppgifter i egen datastruktur: namn, nation, placering, tid, status och medalj; ingen återgivning av källans utformning eller skyddad text.",
+  "sourceVerified": true,
+  "note": "Originalets slutresultat; deltagarantal kontrollerat mot Olympedias grenöversikt och arkivets pinnade deltagarregister. CAS återställde Fatkulinas, Rumyantsevs, Skobrevs och Kuznetcovs individuella resultat 2018: https://www.tas-cas.org/fileadmin/user_upload/Media_Release__decision_RUS_IOC_.pdf och https://jurisprudence.tas-cas.org/Shared%20Documents/5441.pdf. Individuella CAS-avgöranden: https://jurisprudence.tas-cas.org/Shared%20Documents/5440.pdf (Fatkulina), https://jurisprudence.tas-cas.org/Shared%20Documents/5502.pdf (Skobrev), https://jurisprudence.tas-cas.org/Shared%20Documents/5505.pdf (Kuznetcov).",
+  "events": [
+    {
+      "event": "Speed Skating Men's 10,000 metres",
+      "title": "Skridsko – herrar, 10000 m",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124",
+      "date": "2014-02-18",
+      "complete": true,
+      "expectedRows": 14,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Jorrit Bergsma",
+          "noc": "NED",
+          "time": "12:44.45",
+          "status": "OK",
+          "medal": "Gold",
+          "reviewedAlias": {
+            "id": "10555",
+            "rawName": "Jacob Jorrit Bergsma",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, NED, Jorrit Bergsma, placering 1. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 10555, Jacob Jorrit Bergsma."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Sven Kramer",
+          "noc": "NED",
+          "time": "12:49.02",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Bob de Jong",
+          "noc": "NED",
+          "time": "13:07.19",
+          "status": "OK",
+          "medal": "Bronze",
+          "reviewedAlias": {
+            "id": "26200",
+            "rawName": "Bob Johannes Carolus de Jong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, NED, Bob de Jong, placering 3. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 26200, Bob Johannes Carolus de Jong."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Seung Hoon Lee",
+          "noc": "KOR",
+          "time": "13:11.68",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "68140",
+            "rawName": "Lee Seung-Hun",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, KOR, Seung Hoon Lee, placering 4. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 68140, Lee Seung-Hun."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Bart Swings",
+          "noc": "BEL",
+          "time": "13:13.99",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "117150",
+            "rawName": "Bart Ren M. Swings",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, BEL, Bart Swings, placering 5. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 117150, Bart Ren M. Swings."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Patrick Beckert",
+          "noc": "GER",
+          "time": "13:14.26",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Shane Dobbin",
+          "noc": "NZL",
+          "time": "13:16.42",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Moritz Geisreiter",
+          "noc": "GER",
+          "time": "13:20.26",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "39387",
+            "rawName": "Moritz Josef Geisreiter",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, GER, Moritz Geisreiter, placering 8. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 39387, Moritz Josef Geisreiter."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Yevgeny Seryayev",
+          "noc": "RUS",
+          "time": "13:28.61",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "108928",
+            "rawName": "Yevgeny Sergeyevich Seryayev",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, RUS, Yevgeny Seryayev, placering 9. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 108928, Yevgeny Sergeyevich Seryayev."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Emery Lehman",
+          "noc": "USA",
+          "time": "13:28.67",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "68358",
+            "rawName": "Emery Chance Lehman",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, USA, Emery Lehman, placering 10. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 68358, Emery Chance Lehman."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Patrick Meek",
+          "noc": "USA",
+          "time": "13:28.72",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Dmitriy Babenko",
+          "noc": "KAZ",
+          "time": "13:33.18",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "6447",
+            "rawName": "Dmitry Aleksandrovich Babenko",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, KAZ, Dmitriy Babenko, placering 12. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 6447, Dmitry Aleksandrovich Babenko."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Alexej Baumgaertner",
+          "noc": "GER",
+          "time": "13:44.39",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "8790",
+            "rawName": "Alexej Baumgrtner",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, GER, Alexej Baumgaertner, placering 13. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 8790, Alexej Baumgrtner."
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Sebastian Druszkiewicz",
+          "noc": "POL",
+          "time": "13:45.31",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "30134",
+            "rawName": "Sebastian Marek Druszkiewicz",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=124, Speed Skating Men's 10,000 metres, POL, Sebastian Druszkiewicz, placering 14. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 30134, Sebastian Marek Druszkiewicz."
+          }
+        }
+      ]
+    }
+  ]
+}

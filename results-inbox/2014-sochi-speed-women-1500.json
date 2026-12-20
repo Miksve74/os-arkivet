@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Speed Skating, version 1.0, 23 February 2014 (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42",
+  "rights": "Endast individuella faktauppgifter i egen datastruktur: namn, nation, placering, tid, status och medalj; ingen återgivning av källans utformning eller skyddad text.",
+  "sourceVerified": true,
+  "note": "Originalets slutresultat; deltagarantal kontrollerat mot Olympedias grenöversikt och arkivets pinnade deltagarregister. CAS återställde Fatkulinas, Rumyantsevs, Skobrevs och Kuznetcovs individuella resultat 2018: https://www.tas-cas.org/fileadmin/user_upload/Media_Release__decision_RUS_IOC_.pdf och https://jurisprudence.tas-cas.org/Shared%20Documents/5441.pdf. Individuella CAS-avgöranden: https://jurisprudence.tas-cas.org/Shared%20Documents/5440.pdf (Fatkulina), https://jurisprudence.tas-cas.org/Shared%20Documents/5502.pdf (Skobrev), https://jurisprudence.tas-cas.org/Shared%20Documents/5505.pdf (Kuznetcov).",
+  "events": [
+    {
+      "event": "Speed Skating Women's 1,500 metres",
+      "title": "Skridsko – damer, 1500 m",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42",
+      "date": "2014-02-16",
+      "complete": true,
+      "expectedRows": 36,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Jorien ter Mors",
+          "noc": "NED",
+          "time": "1:53.51",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Ireen Wust",
+          "noc": "NED",
+          "time": "1:54.09",
+          "status": "OK",
+          "medal": "Silver",
+          "reviewedAlias": {
+            "id": "131897",
+            "rawName": "Irene Karlijn \"Ireen\" Wst",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, NED, Ireen Wust, placering 2. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 131897, Irene Karlijn \"Ireen\" Wst."
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Lotte van Beek",
+          "noc": "NED",
+          "time": "1:54.54",
+          "status": "OK",
+          "medal": "Bronze",
+          "reviewedAlias": {
+            "id": "124180",
+            "rawName": "Charlotte Willemijn \"Lotte\" van Beek",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, NED, Lotte van Beek, placering 3. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 124180, Charlotte Willemijn \"Lotte\" van Beek."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Marrit Leenstra",
+          "noc": "NED",
+          "time": "1:56.40",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Yuliya Skokova",
+          "noc": "RUS",
+          "time": "1:56.45",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "111723",
+            "rawName": "Yuliya Igorevna Skokova",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, RUS, Yuliya Skokova, placering 5. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 111723, Yuliya Igorevna Skokova."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Katarzyna Bachleda-Curus",
+          "noc": "POL",
+          "time": "1:57.18",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "131240",
+            "rawName": "Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia)",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, POL, Katarzyna Bachleda-Curus, placering 6. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 131240, Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia)."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Heather Richardson",
+          "noc": "USA",
+          "time": "1:57.60",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "100533",
+            "rawName": "Heather Lynn Richardson (-Bergsma)",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, USA, Heather Richardson, placering 7. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 100533, Heather Lynn Richardson (-Bergsma)."
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Yekaterina Lobysheva",
+          "noc": "RUS",
+          "time": "1:57.70",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "70941",
+            "rawName": "Yekaterina Aleksandrovna Lobysheva",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, RUS, Yekaterina Lobysheva, placering 8. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 70941, Yekaterina Aleksandrovna Lobysheva."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Olga Fatkulina",
+          "noc": "RUS",
+          "time": "1:57.88",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "34230",
+            "rawName": "Olga Aleksandrovna Fatkulina",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, RUS, Olga Fatkulina, placering 9. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 34230, Olga Aleksandrovna Fatkulina."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Yekaterina Shikhova",
+          "noc": "RUS",
+          "time": "1:58.09",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "109742",
+            "rawName": "Yekaterina Vladimirovna Shikhova",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, RUS, Yekaterina Shikhova, placering 10. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 109742, Yekaterina Vladimirovna Shikhova."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Luiza Zlotkowska",
+          "noc": "POL",
+          "time": "1:58.18",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "135163",
+            "rawName": "Luiza Zotkowska",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, POL, Luiza Zlotkowska, placering 11. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 135163, Luiza Zotkowska."
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Ida Njaatun",
+          "noc": "NOR",
+          "time": "1:58.21",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "86611",
+            "rawName": "Ida Njtun",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, NOR, Ida Njaatun, placering 12. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 86611, Ida Njtun."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Karolina Erbanova",
+          "noc": "CZE",
+          "time": "1:58.23",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "32802",
+            "rawName": "Karolna Erbanov",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CZE, Karolina Erbanova, placering 13. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 32802, Karolna Erbanov."
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Brittany Bowe",
+          "noc": "USA",
+          "time": "1:58.31",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "14248",
+            "rawName": "Brittany Starr Bowe",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, USA, Brittany Bowe, placering 14. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 14248, Brittany Starr Bowe."
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Natalia Czerwonka",
+          "noc": "POL",
+          "time": "1:58.46",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "24558",
+            "rawName": "Natalia Barbara Czerwonka",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, POL, Natalia Czerwonka, placering 15. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 24558, Natalia Barbara Czerwonka."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Kali Christ",
+          "noc": "CAN",
+          "time": "1:58.63",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "21213",
+            "rawName": "Kali Elysia Christ",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CAN, Kali Christ, placering 16. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 21213, Kali Elysia Christ."
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Christine Nesbitt",
+          "noc": "CAN",
+          "time": "1:58.67",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "85350",
+            "rawName": "Christine Margaret Nesbitt",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CAN, Christine Nesbitt, placering 17. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 85350, Christine Margaret Nesbitt."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Jilleanne Rookard",
+          "noc": "USA",
+          "time": "1:59.15",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "time": "1:59.47",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Jelena Peeters",
+          "noc": "BEL",
+          "time": "1:59.73",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Bo Reum Kim",
+          "noc": "KOR",
+          "time": "1:59.78",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "59765",
+            "rawName": "Kim Bo-Reum",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, KOR, Bo Reum Kim, placering 21. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 59765, Kim Bo-Reum."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Misaki Oshigiri",
+          "noc": "JPN",
+          "time": "2:00.03",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Xin Zhao",
+          "noc": "CHN",
+          "time": "2:00.27",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "134673",
+            "rawName": "Zhao Xin",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CHN, Xin Zhao, placering 23. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 134673, Zhao Xin."
+          }
+        },
+        {
+          "rank": 24,
+          "name": "Monique Angermueller",
+          "noc": "GER",
+          "time": "2:00.32",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "4323",
+            "rawName": "Monique Angermller",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, GER, Monique Angermueller, placering 24. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 4323, Monique Angermller."
+          }
+        },
+        {
+          "rank": 25,
+          "name": "Maki Tabata",
+          "noc": "JPN",
+          "time": "2:00.64",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 26,
+          "name": "Brittany Schussler",
+          "noc": "CAN",
+          "time": "2:00.65",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "107761",
+            "rawName": "Brittany Anne Schussler",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CAN, Brittany Schussler, placering 26. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 107761, Brittany Anne Schussler."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Qishi Li",
+          "noc": "CHN",
+          "time": "2:00.89",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "69473",
+            "rawName": "Li Qishi",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CHN, Qishi Li, placering 27. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 69473, Li Qishi."
+          }
+        },
+        {
+          "rank": 28,
+          "name": "Yekaterina Aydova",
+          "noc": "KAZ",
+          "time": "2:00.93",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "6227",
+            "rawName": "Yekaterina Valeryevna Aydova",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, KAZ, Yekaterina Aydova, placering 28. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 6227, Yekaterina Valeryevna Aydova."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Seon Yeong Noh",
+          "noc": "KOR",
+          "time": "2:01.07",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "86658",
+            "rawName": "No Seon-Yeong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, KOR, Seon Yeong Noh, placering 29. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 86658, No Seon-Yeong."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Gabriele Hirschbichler",
+          "noc": "GER",
+          "time": "2:01.18",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "48815",
+            "rawName": "Gabriele Renate \"Gabi\" Hirschbichler",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, GER, Gabriele Hirschbichler, placering 30. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 48815, Gabriele Renate \"Gabi\" Hirschbichler."
+          }
+        },
+        {
+          "rank": 31,
+          "name": "Ayaka Kikuchi",
+          "noc": "JPN",
+          "time": "2:01.29",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 32,
+          "name": "Nana Takagi",
+          "noc": "JPN",
+          "time": "2:02.16",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 33,
+          "name": "Hege Bokko",
+          "noc": "NOR",
+          "time": "2:02.53",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "14441",
+            "rawName": "Hege Bkko",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, NOR, Hege Bokko, placering 33. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 14441, Hege Bkko."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Vanessa Bittner",
+          "noc": "AUT",
+          "time": "2:02.84",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "11857",
+            "rawName": "Vanessa Bittner (-Herzog)",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, AUT, Vanessa Bittner, placering 34. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 11857, Vanessa Bittner (-Herzog)."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Brianne Tutt",
+          "noc": "CAN",
+          "time": "2:03.69",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "122862",
+            "rawName": "Brianne Kay Tutt",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, CAN, Brianne Tutt, placering 35. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 122862, Brianne Kay Tutt."
+          }
+        },
+        {
+          "rank": 36,
+          "name": "Shin Young Yang",
+          "noc": "KOR",
+          "time": "2:04.13",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "132535",
+            "rawName": "Yang Shin-Yeong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=42, Speed Skating Women's 1,500 metres, KOR, Shin Young Yang, placering 36. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 132535, Yang Shin-Yeong."
+          }
+        }
+      ]
+    }
+  ]
+}

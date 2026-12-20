@@ -1,0 +1,332 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Speed Skating, version 1.0, 23 February 2014 (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17",
+  "rights": "Endast individuella faktauppgifter i egen datastruktur: namn, nation, placering, tid, status och medalj; ingen återgivning av källans utformning eller skyddad text.",
+  "sourceVerified": true,
+  "note": "Originalets slutresultat; deltagarantal kontrollerat mot Olympedias grenöversikt och arkivets pinnade deltagarregister. CAS återställde Fatkulinas, Rumyantsevs, Skobrevs och Kuznetcovs individuella resultat 2018: https://www.tas-cas.org/fileadmin/user_upload/Media_Release__decision_RUS_IOC_.pdf och https://jurisprudence.tas-cas.org/Shared%20Documents/5441.pdf. Individuella CAS-avgöranden: https://jurisprudence.tas-cas.org/Shared%20Documents/5440.pdf (Fatkulina), https://jurisprudence.tas-cas.org/Shared%20Documents/5502.pdf (Skobrev), https://jurisprudence.tas-cas.org/Shared%20Documents/5505.pdf (Kuznetcov).",
+  "events": [
+    {
+      "event": "Speed Skating Women's 3,000 metres",
+      "title": "Skridsko – damer, 3000 m",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17",
+      "date": "2014-02-09",
+      "complete": true,
+      "expectedRows": 28,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Irene Wust",
+          "noc": "NED",
+          "time": "4:00.34",
+          "status": "OK",
+          "medal": "Gold",
+          "reviewedAlias": {
+            "id": "131897",
+            "rawName": "Irene Karlijn \"Ireen\" Wst",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, NED, Irene Wust, placering 1. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 131897, Irene Karlijn \"Ireen\" Wst."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Martina Sablikova",
+          "noc": "CZE",
+          "time": "4:01.95",
+          "status": "OK",
+          "medal": "Silver",
+          "reviewedAlias": {
+            "id": "104048",
+            "rawName": "Martina Sblkov",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, CZE, Martina Sablikova, placering 2. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 104048, Martina Sblkov."
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Olga Graf",
+          "noc": "RUS",
+          "time": "4:03.47",
+          "status": "OK",
+          "medal": "Bronze",
+          "reviewedAlias": {
+            "id": "42244",
+            "rawName": "Olga Borisovna Graf",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, RUS, Olga Graf, placering 3. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 42244, Olga Borisovna Graf."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Claudia Pechstein",
+          "noc": "GER",
+          "time": "4:05.26",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Annouk van der Weijden",
+          "noc": "NED",
+          "time": "4:05.75",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "124494",
+            "rawName": "Annouk Maria van der Weijden",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, NED, Annouk van der Weijden, placering 5. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 124494, Annouk Maria van der Weijden."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Ida Njaatun",
+          "noc": "NOR",
+          "time": "4:06.73",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "86611",
+            "rawName": "Ida Njtun",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, NOR, Ida Njaatun, placering 6. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 86611, Ida Njtun."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Antoinette de Jong",
+          "noc": "NED",
+          "time": "4:06.77",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "26195",
+            "rawName": "Antoinette Lisanne de Jong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, NED, Antoinette de Jong, placering 7. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 26195, Antoinette Lisanne de Jong."
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Yuliya Skokova",
+          "noc": "RUS",
+          "time": "4:09.36",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "111723",
+            "rawName": "Yuliya Igorevna Skokova",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, RUS, Yuliya Skokova, placering 8. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 111723, Yuliya Igorevna Skokova."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Shiho Ishizawa",
+          "noc": "JPN",
+          "time": "4:09.39",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Jilleanne Rookard",
+          "noc": "USA",
+          "time": "4:10.02",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Bente Kraus",
+          "noc": "GER",
+          "time": "4:10.17",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Jelena Peeters",
+          "noc": "BEL",
+          "time": "4:10.87",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Bo Reum Kim",
+          "noc": "KOR",
+          "time": "4:12.08",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "59765",
+            "rawName": "Kim Bo-Reum",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, KOR, Bo Reum Kim, placering 13. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 59765, Kim Bo-Reum."
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Mari Hemmer",
+          "noc": "NOR",
+          "time": "4:12.21",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Shoko Fujimura",
+          "noc": "JPN",
+          "time": "4:12.71",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Natalia Czerwonka",
+          "noc": "POL",
+          "time": "4:13.26",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "24558",
+            "rawName": "Natalia Barbara Czerwonka",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, POL, Natalia Czerwonka, placering 16. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 24558, Natalia Barbara Czerwonka."
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Stephanie Beckert",
+          "noc": "GER",
+          "time": "4:13.55",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Luiza Zlotkowska",
+          "noc": "POL",
+          "time": "4:14.19",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "135163",
+            "rawName": "Luiza Zotkowska",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, POL, Luiza Zlotkowska, placering 18. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 135163, Luiza Zotkowska."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Brittany Schussler",
+          "noc": "CAN",
+          "time": "4:14.65",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "107761",
+            "rawName": "Brittany Anne Schussler",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, CAN, Brittany Schussler, placering 19. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 107761, Brittany Anne Schussler."
+          }
+        },
+        {
+          "rank": 20,
+          "name": "Yekaterina Shikhova",
+          "noc": "RUS",
+          "time": "4:14.97",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "109742",
+            "rawName": "Yekaterina Vladimirovna Shikhova",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, RUS, Yekaterina Shikhova, placering 20. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 109742, Yekaterina Vladimirovna Shikhova."
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Masako Hozumi",
+          "noc": "JPN",
+          "time": "4:15.52",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Anna Rokita",
+          "noc": "AUT",
+          "time": "4:16.43",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "102106",
+            "rawName": "Anna Natalia Rokita",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, AUT, Anna Rokita, placering 22. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 102106, Anna Natalia Rokita."
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Francesca Lollobrigida",
+          "noc": "ITA",
+          "time": "4:16.52",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "time": "4:18.70",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "12354",
+            "rawName": "Ivanie Lise Blondin",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, CAN, Ivanie Blondin, placering 24. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 12354, Ivanie Lise Blondin."
+          }
+        },
+        {
+          "rank": 25,
+          "name": "Seon Yeong Noh",
+          "noc": "KOR",
+          "time": "4:19.02",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "86658",
+            "rawName": "No Seon-Yeong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, KOR, Seon Yeong Noh, placering 25. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 86658, No Seon-Yeong."
+          }
+        },
+        {
+          "rank": 26,
+          "name": "Anna Ringsred",
+          "noc": "USA",
+          "time": "4:21.51",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 27,
+          "name": "Shin Young Yang",
+          "noc": "KOR",
+          "time": "4:23.67",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "132535",
+            "rawName": "Yang Shin-Yeong",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, KOR, Shin Young Yang, placering 27. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 132535, Yang Shin-Yeong."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Katarzyna Bachleda-Curus",
+          "noc": "POL",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "131240",
+            "rawName": "Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia)",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=17, Speed Skating Women's 3,000 metres, POL, Katarzyna Bachleda-Curus, DSQ. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 131240, Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia)."
+          }
+        }
+      ]
+    }
+  ]
+}

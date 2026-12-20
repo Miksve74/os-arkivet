@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Speed Skating, version 1.0, 23 February 2014 (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113",
+  "rights": "Endast individuella faktauppgifter i egen datastruktur: namn, nation, placering, tid, status och medalj; ingen återgivning av källans utformning eller skyddad text.",
+  "sourceVerified": true,
+  "note": "Originalets slutresultat; deltagarantal kontrollerat mot Olympedias grenöversikt och arkivets pinnade deltagarregister. CAS återställde Fatkulinas, Rumyantsevs, Skobrevs och Kuznetcovs individuella resultat 2018: https://www.tas-cas.org/fileadmin/user_upload/Media_Release__decision_RUS_IOC_.pdf och https://jurisprudence.tas-cas.org/Shared%20Documents/5441.pdf. Individuella CAS-avgöranden: https://jurisprudence.tas-cas.org/Shared%20Documents/5440.pdf (Fatkulina), https://jurisprudence.tas-cas.org/Shared%20Documents/5502.pdf (Skobrev), https://jurisprudence.tas-cas.org/Shared%20Documents/5505.pdf (Kuznetcov).",
+  "events": [
+    {
+      "event": "Speed Skating Men's 1,500 metres",
+      "title": "Skridsko – herrar, 1500 m",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113",
+      "date": "2014-02-15",
+      "complete": true,
+      "expectedRows": 40,
+      "resultType": "time",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Zbigniew Brodka",
+          "noc": "POL",
+          "time": "1:45.006",
+          "status": "OK",
+          "medal": "Gold",
+          "reviewedAlias": {
+            "id": "15275",
+            "rawName": "Zbigniew Marcin Brdka",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, POL, Zbigniew Brodka, placering 1. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 15275, Zbigniew Marcin Brdka."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Koen Verweij",
+          "noc": "NED",
+          "time": "1:45.009",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Denny Morrison",
+          "noc": "CAN",
+          "time": "1:45.22",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Denis Yuskov",
+          "noc": "RUS",
+          "time": "1:45.37",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "133545",
+            "rawName": "Denis Igorevich Yuskov",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, RUS, Denis Yuskov, placering 4. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 133545, Denis Igorevich Yuskov."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Mark Tuitert",
+          "noc": "NED",
+          "time": "1:45.42",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "122550",
+            "rawName": "Mark Jan Hendrik Tuitert",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, NED, Mark Tuitert, placering 5. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 122550, Mark Jan Hendrik Tuitert."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Havard Bokko",
+          "noc": "NOR",
+          "time": "1:45.48",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "14440",
+            "rawName": "Hvard Bkko",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, NOR, Havard Bokko, placering 6. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 14440, Hvard Bkko."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Brian Hansen",
+          "noc": "USA",
+          "time": "1:45.59",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Sverre Lunde Pedersen",
+          "noc": "NOR",
+          "time": "1:45.66",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Denis Kuzin",
+          "noc": "KAZ",
+          "time": "1:45.69",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "65349",
+            "rawName": "Denis Valeryevich Kuzin",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, KAZ, Denis Kuzin, placering 9. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 65349, Denis Valeryevich Kuzin."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Bart Swings",
+          "noc": "BEL",
+          "time": "1:45.95",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "117150",
+            "rawName": "Bart Ren M. Swings",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, BEL, Bart Swings, placering 10. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 117150, Bart Ren M. Swings."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Shani Davis",
+          "noc": "USA",
+          "time": "1:45.98",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "25723",
+            "rawName": "Shani Earl Davis",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, USA, Shani Davis, placering 11. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 25723, Shani Earl Davis."
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Stefan Groothuis",
+          "noc": "NED",
+          "time": "1:46.08",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Jan Blokhuijsen",
+          "noc": "NED",
+          "time": "1:46.50",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Haralds Silovs",
+          "noc": "LAT",
+          "time": "1:46.79",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Jan Szymanski",
+          "noc": "POL",
+          "time": "1:46.86",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "117655",
+            "rawName": "Jan Marek Szymaski",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, POL, Jan Szymanski, placering 15. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 117655, Jan Marek Szymaski."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Havard Lorentzen",
+          "noc": "NOR",
+          "time": "1:47.27",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "71512",
+            "rawName": "Hvard Holmefjord Lorentzen",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, NOR, Havard Lorentzen, placering 16. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 71512, Hvard Holmefjord Lorentzen."
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Mirko Nenzi",
+          "noc": "ITA",
+          "time": "1:47.48",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "85310",
+            "rawName": "Mirko Giacomo Nenzi",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, ITA, Mirko Nenzi, placering 17. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 85310, Mirko Giacomo Nenzi."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Ivan Skobrev",
+          "noc": "RUS",
+          "time": "1:47.62",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "111698",
+            "rawName": "Ivan Aleksandrovich Skobrev",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, RUS, Ivan Skobrev, placering 18. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 111698, Ivan Aleksandrovich Skobrev."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Mathieu Giroux",
+          "noc": "CAN",
+          "time": "1:47.65",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Konrad Niedzwiedzki",
+          "noc": "POL",
+          "time": "1:47.77",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "85933",
+            "rawName": "Konrad ukasz Niedwiedzki",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, POL, Konrad Niedzwiedzki, placering 20. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 85933, Konrad ukasz Niedwiedzki."
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Guojun Tian",
+          "noc": "CHN",
+          "time": "1:47.95",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "120207",
+            "rawName": "Tian Guojun",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, CHN, Guojun Tian, placering 21. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 120207, Tian Guojun."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Joey Mantia",
+          "noc": "USA",
+          "time": "1:48.01",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Patrick Beckert",
+          "noc": "GER",
+          "time": "1:48.08",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Aleksey Yesin",
+          "noc": "RUS",
+          "time": "1:48.10",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "132914",
+            "rawName": "Aleksey Yuryevich Yesin",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, RUS, Aleksey Yesin, placering 24. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 132914, Aleksey Yuryevich Yesin."
+          }
+        },
+        {
+          "rank": 25,
+          "name": "Aleksey Suvorov",
+          "noc": "RUS",
+          "time": "1:48.11",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "116778",
+            "rawName": "Aleksey Edmundovich Suvorov",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, RUS, Aleksey Suvorov, placering 25. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 116778, Aleksey Edmundovich Suvorov."
+          }
+        },
+        {
+          "rank": 26,
+          "name": "Konrad Nagy",
+          "noc": "HUN",
+          "time": "1:48.12",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "84172",
+            "rawName": "Konrd Nagy",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, HUN, Konrad Nagy, placering 26. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 84172, Konrd Nagy."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Robert Lehmann",
+          "noc": "GER",
+          "time": "1:48.24",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 28,
+          "name": "Lucas Makowsky",
+          "noc": "CAN",
+          "time": "1:48.51",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "73911",
+            "rawName": "Lucas Markian Makowsky",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, CAN, Lucas Makowsky, placering 28. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 73911, Lucas Markian Makowsky."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Hyong Jun Joo",
+          "noc": "KOR",
+          "time": "1:48.59",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "56153",
+            "rawName": "Ju Hyeong-Jun",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, KOR, Hyong Jun Joo, placering 29. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 56153, Ju Hyeong-Jun."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Dmitriy Babenko",
+          "noc": "KAZ",
+          "time": "1:48.67",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "6447",
+            "rawName": "Dmitry Aleksandrovich Babenko",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, KAZ, Dmitriy Babenko, placering 30. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 6447, Dmitry Aleksandrovich Babenko."
+          }
+        },
+        {
+          "rank": 31,
+          "name": "Taro Kondo",
+          "noc": "JPN",
+          "time": "1:49.31",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 32,
+          "name": "Benjamin Mace",
+          "noc": "FRA",
+          "time": "1:49.34",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "72895",
+            "rawName": "Benjamin Michael Baptiste Mac",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, FRA, Benjamin Mace, placering 32. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 72895, Benjamin Michael Baptiste Mac."
+          }
+        },
+        {
+          "rank": 33,
+          "name": "Vincent de Haitre",
+          "noc": "CAN",
+          "time": "1:49.42",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "26163",
+            "rawName": "Vincent de Hatre",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, CAN, Vincent de Haitre, placering 33. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 26163, Vincent de Hatre."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Aleksandr Zhigin",
+          "noc": "KAZ",
+          "time": "1:49.48",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "134757",
+            "rawName": "Aleksandr Aleksandrovich Zhigin",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, KAZ, Aleksandr Zhigin, placering 34. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 134757, Aleksandr Aleksandrovich Zhigin."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Fyodor Mezentsev",
+          "noc": "KAZ",
+          "time": "1:49.70",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "79269",
+            "rawName": "Fyodor Vladimirovich Mezentsev",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, KAZ, Fyodor Mezentsev, placering 35. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 79269, Fyodor Vladimirovich Mezentsev."
+          }
+        },
+        {
+          "rank": 36,
+          "name": "Simen Spieler Nilsen",
+          "noc": "NOR",
+          "time": "1:49.88",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 37,
+          "name": "Jonathan Kuck",
+          "noc": "USA",
+          "time": "1:50.19",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 38,
+          "name": "David Andersson",
+          "noc": "SWE",
+          "time": "1:50.29",
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "3906",
+            "rawName": "David Erik Andersson",
+            "evidence": "Kontrollerad mot officiell slutlista https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=113, Speed Skating Men's 1,500 metres, SWE, David Andersson, placering 38. Pinnat råregister (moderndive/olympicAthletes commit aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a) har samma OS, gren, nation, identitet och medalj: ID 3906, David Erik Andersson."
+          }
+        },
+        {
+          "rank": 39,
+          "name": "Matteo Anesi",
+          "noc": "ITA",
+          "time": "1:50.59",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 40,
+          "name": "Ewen Fernandez",
+          "noc": "FRA",
+          "time": "1:52.70",
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
