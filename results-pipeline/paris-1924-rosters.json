@@ -1,0 +1,758 @@
+{
+  "Shooting Men's Rapid-Fire Pistol, 25 metres": {
+    "sport": "Shooting",
+    "source": "https://www.olympedia.org/results/51622",
+    "reason": "Event tables name different athletes or first-name forms than the legacy archive; roster records remain local until the older profile is verified.",
+    "remove": [
+      [
+        "48086",
+        "Teodoro Hernndez",
+        "MEX",
+        ""
+      ],
+      [
+        "42884",
+        "Peter H. Griffiths",
+        "GBR",
+        ""
+      ],
+      [
+        "64415",
+        "Josef Kruz",
+        "TCH",
+        ""
+      ],
+      [
+        "120161",
+        "Jacques Thuriaux",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-43320",
+          "Tirso Hernández",
+          "MEX",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/43320"
+      },
+      {
+        "row": [
+          "local-olympedia-42326",
+          "Philip Griffiths",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/42326"
+      },
+      {
+        "row": [
+          "local-olympedia-44354",
+          "Jan Kurz",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44354"
+      },
+      {
+        "row": [
+          "local-olympedia-41331",
+          "Adrien Thuriaux",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/41331"
+      }
+    ]
+  },
+  "Shooting Men's Trap": {
+    "sport": "Shooting",
+    "source": "https://www.olympedia.org/results/51627",
+    "reason": "Event tables name different athletes or first-name forms than the legacy archive; roster records remain local until the older profile is verified.",
+    "remove": [
+      [
+        "27389",
+        "Louis Deloy",
+        "FRA",
+        ""
+      ],
+      [
+        "110278",
+        "Antonn Siegl",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-42134",
+          "Léon Deloy",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/42134"
+      },
+      {
+        "row": [
+          "local-olympedia-44382",
+          "Albin Siegl",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44382"
+      }
+    ]
+  },
+  "Shooting Men's Trap, Team": {
+    "sport": "Shooting",
+    "source": "https://www.olympedia.org/results/51631",
+    "reason": "Event tables name different athletes or first-name forms than the legacy archive; roster records remain local until the older profile is verified.",
+    "remove": [
+      [
+        "27389",
+        "Louis Deloy",
+        "FRA",
+        ""
+      ],
+      [
+        "25954",
+        "Georges de Bordus",
+        "FRA",
+        ""
+      ],
+      [
+        "110278",
+        "Antonn Siegl",
+        "TCH",
+        ""
+      ],
+      [
+        "61229",
+        "Richard Klier",
+        "TCH",
+        ""
+      ],
+      [
+        "72919",
+        "Pavel Mach",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-42134",
+          "Léon Deloy",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/42134"
+      },
+      {
+        "row": [
+          "local-olympedia-42117",
+          "Robert, Comte de Baudus",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/42117"
+      },
+      {
+        "row": [
+          "local-olympedia-44382",
+          "Albin Siegl",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44382"
+      },
+      {
+        "row": [
+          "local-olympedia-44346",
+          "Rudolf Klier",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44346"
+      },
+      {
+        "row": [
+          "local-olympedia-44357",
+          "Petr Mach",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/44357"
+      }
+    ]
+  },
+  "Boxing Men's Flyweight": {
+    "sport": "Boxing",
+    "source": "https://www.olympedia.org/results/21440",
+    "reason": "The pinned entry misidentifies the boxer as Yvon Trèvédic of Brest; Olympedia explicitly identifies the Paris participant as Raymond Henri Trève.",
+    "remove": [
+      [
+        "121859",
+        "Yvon Trvdic",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-3104",
+          "Raymond Trève",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/3104"
+      }
+    ]
+  },
+  "Boxing Men's Welterweight": {
+    "sport": "Boxing",
+    "source": "https://www.olympedia.org/results/21558",
+    "reason": "The Olympic amateur was James George Basham, with names confirmed by a relative. The pinned names refer to a different professional boxer.",
+    "remove": [
+      [
+        "8421",
+        "Joseph J. \"Johnny\" Basham",
+        "GBR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-3360",
+          "James Basham",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/3360"
+      }
+    ]
+  },
+  "Cycling Men's 50 kilometres": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153341",
+    "reason": "Individual source biographies explicitly distinguish the entrants from older misidentified rider profiles.",
+    "remove": [
+      [
+        "13337",
+        "Josef Boons",
+        "BEL",
+        ""
+      ],
+      [
+        "79160",
+        "douard Meunier",
+        "FRA",
+        ""
+      ],
+      [
+        "126037",
+        "Jean Verheyen",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-13670",
+          "Jean Boon",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/13670"
+      },
+      {
+        "row": [
+          "local-olympedia-15649",
+          "Emilien Meunier",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/15649"
+      },
+      {
+        "row": [
+          "local-olympedia-17056",
+          "Joseph Verheyen",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/17056"
+      }
+    ]
+  },
+  "Cycling Men's Sprint": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153296",
+    "reason": "Individual source biographies explicitly distinguish the entrants from older misidentified rider profiles.",
+    "remove": [
+      [
+        "126037",
+        "Jean Verheyen",
+        "BEL",
+        ""
+      ],
+      [
+        "25985",
+        "Pierre De Bruyne",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-17056",
+          "Joseph Verheyen",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/17056"
+      },
+      {
+        "row": [
+          "local-olympedia-14082",
+          "Prudent De Bruyne",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/14082"
+      }
+    ]
+  },
+  "Tennis Men's Singles": {
+    "sport": "Tennis",
+    "source": "https://www.olympedia.org/results/44715",
+    "reason": "The verified Yugoslav player against Brian Gilbert was Đorđe Dunđerski. No evidence supports the different legacy profile.",
+    "remove": [
+      [
+        "30978",
+        "Aleksander urenski",
+        "YUG",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-2817",
+          "Đorđe Dunđerski",
+          "YUG",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/2817"
+      }
+    ]
+  },
+  "Sailing Mixed 6 metres": {
+    "sport": "Sailing",
+    "source": "https://www.olympedia.org/results/9319",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "48123",
+        "Georges Herpin",
+        "FRA",
+        ""
+      ],
+      [
+        "71677",
+        "Henri Louit",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-62332",
+          "Guy Herpin",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/62332"
+      },
+      {
+        "row": [
+          "local-olympedia-62821",
+          "Honoré Louit",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/62821"
+      }
+    ]
+  },
+  "Weightlifting Men's Featherweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28565",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "19037",
+        "Ren Catalas",
+        "FRA",
+        ""
+      ],
+      [
+        "75605",
+        "Maurice Martin",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55644",
+          "Rodolphe Catalaa",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55644"
+      },
+      {
+        "row": [
+          "local-olympedia-55683",
+          "Marius Martin",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55683"
+      }
+    ]
+  },
+  "Weightlifting Men's Lightweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28589",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "121077",
+        "John Henry Tooley",
+        "GBR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55774",
+          "James Tooley",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55774"
+      }
+    ]
+  },
+  "Weightlifting Men's Middleweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28613",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "50023",
+        "Marcel Horsch",
+        "BEL",
+        ""
+      ],
+      [
+        "105091",
+        "Ahmed Samy",
+        "EGY",
+        ""
+      ],
+      [
+        "124362",
+        "Marcel Van Der Goten",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55247",
+          "Nicolas Horsch",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55247"
+      },
+      {
+        "row": [
+          "local-olympedia-55558",
+          "Hamad Samy",
+          "EGY",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55558"
+      },
+      {
+        "row": [
+          "local-olympedia-55262",
+          "Maurice Vandergoten",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55262"
+      }
+    ]
+  },
+  "Weightlifting Men's Light-Heavyweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28637",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "106603",
+        "Anton Schrer",
+        "SUI",
+        ""
+      ],
+      [
+        "115255",
+        "Bohumil Stinn",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-56695",
+          "Albert Schärer",
+          "SUI",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/56695"
+      },
+      {
+        "row": [
+          "local-olympedia-56801",
+          "Bedřich Stiný",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/56801"
+      }
+    ]
+  },
+  "Weightlifting Men's Heavyweight": {
+    "sport": "Weightlifting",
+    "source": "https://www.olympedia.org/results/28661",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "10661",
+        "Georges Bernaert",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-55237",
+          "Gustaaf Bernart",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/55237"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Fours": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157701",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "14231",
+        "Victor Joseph Bovington",
+        "GBR",
+        ""
+      ],
+      [
+        "71285",
+        "Walter Loosli",
+        "SUI",
+        "Gold"
+      ],
+      [
+        "124916",
+        "Jean Van Silfhout",
+        "BEL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-37228",
+          "Vince Boveington",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/37228"
+      },
+      {
+        "row": [
+          "local-olympedia-39761",
+          "Fritz Loosli",
+          "SUI",
+          "Gold"
+        ],
+        "evidence": "https://www.olympedia.org/athletes/39761"
+      },
+      {
+        "row": [
+          "local-olympedia-35751",
+          "Carlos Van den Driessche",
+          "BEL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/35751"
+      }
+    ]
+  },
+  "Rowing Men's Coxed Eights": {
+    "sport": "Rowing",
+    "source": "https://www.olympedia.org/results/157710",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "19731",
+        "Edward Charles Chandler",
+        "GBR",
+        ""
+      ],
+      [
+        "71194",
+        "Arthur F. Long",
+        "GBR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-37253",
+          "Cecil Chandler",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/37253"
+      },
+      {
+        "row": [
+          "local-olympedia-37377",
+          "Alexander Long",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/37377"
+      }
+    ]
+  },
+  "Equestrianism Men's Three-Day Event, Individual": {
+    "sport": "Equestrianism",
+    "source": "https://www.olympedia.org/results/185045",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "67556",
+        "Jean le Vavasseur",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-12313",
+          "Charles Jacques Le Vavasseur",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/12313"
+      }
+    ]
+  },
+  "Equestrianism Men's Three-Day Event, Team": {
+    "sport": "Equestrianism",
+    "source": "https://www.olympedia.org/results/185050",
+    "reason": "Historical roster and individual athlete evidence confirm a different participant or corrected identity; keep the older profile unlinked.",
+    "remove": [
+      [
+        "67556",
+        "Jean le Vavasseur",
+        "FRA",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-12313",
+          "Charles Jacques Le Vavasseur",
+          "FRA",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/12313"
+      }
+    ]
+  },
+  "Football Men's Football": {
+    "sport": "Football",
+    "source": "https://www.olympedia.org/results/33584",
+    "reason": "Contemporary Olympic rosters and athlete biographies identify two distinct players in the legacy wrong-name slots.",
+    "remove": [
+      [
+        "13283",
+        "Boris Bonov",
+        "BUL",
+        ""
+      ],
+      [
+        "126995",
+        "Josef Vlek",
+        "TCH",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-24279",
+          "Boyan Byanov",
+          "BUL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/24279"
+      },
+      {
+        "row": [
+          "local-olympedia-27396",
+          "Jaroslav Vlček",
+          "TCH",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/27396"
+      }
+    ]
+  }
+}
