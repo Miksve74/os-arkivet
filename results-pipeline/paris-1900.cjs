@@ -3,9 +3,11 @@ const assert=require("node:assert/strict");
 const clock=/^\d+(?::\d{1,2}){0,2}(?:[.,]\d+)?$/;
 const scope=new Set(["Athletics","Archery","Basque Pelota","Cricket","Croquet","Cycling","Equestrianism","Fencing","Football","Golf","Gymnastics","Polo","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo"]);
 function validateParis(d,e){
- if(e.resultProfile!=="paris-1900-results")return false;
- assert(d.year==="1900"&&d.season==="Summer"&&scope.has(d.sport)&&e.event.startsWith(d.sport+" "),"Paris historical scope");
- assert(/^1900-(0[5-9]|10)-[0-3]\d$/.test(e.date),"Paris historical date");
+ const stlouis=e.resultProfile==="stlouis-1904-results";
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis)return false;
+ const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
+ assert(d.year===(stlouis?"1904":"1900")&&d.season==="Summer"&&(stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage),"Paris exact sourced event");
  const teams=new Map(),isTeam=e.rows.some(r=>r.historicalTeam);
  for(const r of e.rows){
@@ -25,7 +27,15 @@ function validateParis(d,e){
  return true;
 }
 function withParisRendering(html,d){
- if(d.year!=="1900"||d.season!=="Summer"||!d.events.some(e=>e.resultProfile==="paris-1900-results"))return html;
+ if(d.season!=="Summer")return html;
+ if(d.year==="1904"&&d.events.some(e=>e.resultProfile==="stlouis-1904-results")){
+  const before="const parisHistorical=e.resultProfile==='paris-1900-results';";
+  const after="const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results';";
+  if(html.includes(after))return html;
+  assert.equal(html.split(before).length,2,"St Louis renderer must extend the verified historical view");
+  return html.replace(before,after);
+ }
+ if(d.year!=="1900"||!d.events.some(e=>e.resultProfile==="paris-1900-results"))return html;
  const start=html.indexOf("const resultStatus="),end=html.indexOf("function bindResultPeople",start);
  assert(start>=0&&end>start,"Paris historical renderer anchors");
  let view=html.slice(start,end);
