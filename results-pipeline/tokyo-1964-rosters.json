@@ -1,0 +1,65 @@
+{
+  "Cycling Men's 100 kilometres Team Time Trial": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/154008",
+    "reason": "The official Tokyo competition report and New Zealand Olympic Committee confirm that Des Thomson, not Max Grace, rode the 1964 team time trial. Max Grace stays in the individual road race.",
+    "remove": [
+      [
+        "42194",
+        "Max William Grace",
+        "NZL",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-olympedia-16840",
+          "Des Thomson",
+          "NZL",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/16840"
+      }
+    ]
+  },
+  "Cycling Men's Team Pursuit, 4,000 metres": {
+    "sport": "Cycling",
+    "source": "https://www.olympedia.org/results/153984",
+    "reason": "The official qualification and quarter-final protocol lists Alf Johansen with bib 40, also identified on the contemporary athlete register. Roger Whitfield is documented as riding the British restart after Hugh Porter withdrew. Keep the two original names only in their actual events.",
+    "remove": [
+      [
+        "52149",
+        "Jan Ingstrup-Mikkelsen",
+        "DEN",
+        ""
+      ],
+      [
+        "96313",
+        "Hugh William Porter",
+        "GBR",
+        ""
+      ]
+    ],
+    "add": [
+      {
+        "row": [
+          "local-tokyo1964-alf-johansen",
+          "Alf Johansen",
+          "DEN",
+          ""
+        ],
+        "evidence": "https://digital.la84.org/digital/collection/p17103coll8/id/26781/"
+      },
+      {
+        "row": [
+          "local-olympedia-17169",
+          "Roger Whitfield",
+          "GBR",
+          ""
+        ],
+        "evidence": "https://www.olympedia.org/athletes/17169"
+      }
+    ]
+  }
+}

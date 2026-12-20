@@ -12,10 +12,11 @@ function validateParis(d,e){
  const la=e.resultProfile==="los-angeles-1932-results";
  const berlin=e.resultProfile==="berlin-1936-results";
  const london48=e.resultProfile==="london-1948-results";
+ const tokyo=e.resultProfile==="tokyo-1964-results";
  const rome=e.resultProfile==="rome-1960-results";
  const melbourne=e.resultProfile==="melbourne-1956-results";
  const helsinki=e.resultProfile==="helsinki-1952-results";
- if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome)return false;
+ if(e.resultProfile!=="paris-1900-results"&&!stlouis&&!london&&!stockholm&&!antwerp&&!paris24&&!amsterdam&&!la&&!berlin&&!london48&&!helsinki&&!melbourne&&!rome&&!tokyo)return false;
  const slScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Football","Golf","Gymnastics","Lacrosse","Roque","Rowing","Swimming","Tennis","Tug-Of-War","Water Polo","Weightlifting","Wrestling"]);
  const londonScope=new Set(["Archery","Athletics","Boxing","Cycling","Diving","Fencing","Figure Skating","Football","Gymnastics","Hockey","Jeu De Paume","Lacrosse","Motorboating","Polo","Racquets","Rowing","Rugby","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
  const stockholmScope=new Set(["Art Competitions","Athletics","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Tennis","Tug-Of-War","Water Polo","Wrestling"]);
@@ -28,8 +29,9 @@ function validateParis(d,e){
  const helsinkiScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
  const melbourneScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
  const romeScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Water Polo","Weightlifting","Wrestling"]);
- assert(d.year===(rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
- assert((rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
+ const tokyoScope=new Set(["Athletics","Basketball","Boxing","Canoeing","Cycling","Diving","Equestrianism","Fencing","Football","Gymnastics","Hockey","Judo","Modern Pentathlon","Rowing","Sailing","Shooting","Swimming","Volleyball","Water Polo","Weightlifting","Wrestling"]);
+ assert(d.year===(tokyo?"1964":rome?"1960":melbourne?"1956":helsinki?"1952":london48?"1948":berlin?"1936":la?"1932":amsterdam?"1928":paris24?"1924":antwerp?"1920":stockholm?"1912":london?"1908":stlouis?"1904":"1900")&&d.season==="Summer"&&(tokyo?tokyoScope:rome?romeScope:melbourne?melbourneScope:helsinki?helsinkiScope:london48?london48Scope:berlin?berlinScope:la?laScope:amsterdam?amsterdamScope:paris24?paris24Scope:antwerp?antwerpScope:stockholm?stockholmScope:london?londonScope:stlouis?slScope:scope).has(d.sport)&&e.event.startsWith(d.sport+" "),"historical summer scope");
+ assert((tokyo?/^1964-10-(?:1[0-9]|2[0-4])$/:rome?/^1960-(?:08-(?:2[5-9]|3[01])|09-(?:0[1-9]|1[01]))$/:melbourne?(d.sport==="Equestrianism"?/^1956-06-1[1-7]$/:/^1956-(?:11-(?:2[2-9]|30)|12-0[1-8])$/):helsinki?/^1952-0[7-8]-[0-3]\d$/:london48?/^1948-0[7-8]-[0-3]\d$/:berlin?/^1936-08-[0-3]\d$/:la?/^1932-0[7-8]-[0-3]\d$/:amsterdam?/^1928-0[5-8]-[0-3]\d$/:paris24?/^1924-0[4-8]-[0-3]\d$/:antwerp?/^1920-(0[4-9]|10)-[0-3]\d$/:stockholm?/^1912-(0[5-9]|10)-[0-3]\d$/:london?/^1908-(0[4-9]|10)-[0-3]\d$/:stlouis?/^1904-(0[7-9]|1[01])-[0-3]\d$/:/^1900-(0[5-9]|10)-[0-3]\d$/).test(e.date),"historical summer date");
  const officialHelsinkiRunningTarget=helsinki&&d.sport==="Shooting"&&e.event==="Shooting Men's Running Target, Single And Double Shot"&&e.sourcePage==="https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1952/ENG/1952-RO-S-Helsinki_IV.pdf#page=45";
  const verifiedMelbourneDiscus=melbourne&&d.sport==="Athletics"&&e.event==="Athletics Men's Discus Throw"&&e.sourcePage==="https://www.olympedia.org/results/59439?id=63539";
  assert(/^https:\/\/www\.olympedia\.org\/results\/\d+$/.test(e.sourcePage)||officialHelsinkiRunningTarget||verifiedMelbourneDiscus,"Paris exact sourced event");
@@ -60,9 +62,16 @@ function validateParis(d,e){
 }
 function withParisRendering(html,d){
  if(d.season!=="Summer")return html;
+ if(d.year==="1964"&&d.events.some(e=>e.resultProfile==="tokyo-1964-results")){
+  const before="e.resultProfile==='rome-1960-results';";
+  const after="e.resultProfile==='rome-1960-results'||e.resultProfile==='tokyo-1964-results';";
+  assert(html.includes(after)||html.includes(before),"Tokyo 1964 historical renderer anchor");
+  return html.includes(after)?html:html.replace(before,after);
+ }
  if(d.year==="1960"&&d.events.some(e=>e.resultProfile==="rome-1960-results")){
   const before="e.resultProfile==='melbourne-1956-results';";
   const after="e.resultProfile==='melbourne-1956-results'||e.resultProfile==='rome-1960-results';";
+  if(html.includes("e.resultProfile==='rome-1960-results'||e.resultProfile==='tokyo-1964-results'"))return html;
   assert(html.includes(after)||html.includes(before),"Rome historical renderer anchor");
   return html.includes(after)?html:html.replace(before,after);
  }
