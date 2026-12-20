@@ -169,6 +169,14 @@ function selftest(){
  const a={schema:1,year:"1924",season:"Winter",sport:"Example",source:"Fixture",sourceUrl:"https://example.org/source",rights:"synthetic test",sourceVerified:true,events:[{event:"Example event",title:"Test",sourcePage:1,complete:true,expectedRows:2,resultType:"score",rows:[{name:"Éva Test",noc:"SWE",rank:1,score:10,status:"OK",medal:"Gold"},{name:"Bob Test",noc:"NOR",rank:2,score:9,status:"OK",medal:"Silver"}]}]};
  const raw=[{year:"1924",season:"Winter",sport:"Example",event:"Example event",name:"Eva Test",noc:"SWE",id:"1",medal:"Gold"},{year:"1924",season:"Winter",sport:"Example",event:"Example event",name:"Bob Test",noc:"NOR",id:"2",medal:"Silver"}];
  const copy=x=>JSON.parse(JSON.stringify(x));let n=0;const check=x=>{if(!x)throw Error("selftest "+n);n++};const rejects=fn=>{let b=false;try{fn()}catch{b=true}check(b)};
+ // The exact Olympic medal exception is also used by the deployment validator.
+ const syd={year:"2000",season:"Summer",sport:"Athletics"};
+ const sprint={event:"Athletics Women's 100 metres",resultProfile:"sydney-2000-results",sourcePage:"https://www.olympedia.org/results/65683"};
+ const thanou={id:"119503",noc:"GRE",rank:1,status:"OK",medal:"Silver"};
+ check(sydneyMedalAllowed(syd,sprint,thanou));
+ check(!sydneyMedalAllowed(syd,sprint,{...thanou,id:"67335"}));
+ check(!sydneyMedalAllowed({...syd,year:"2004"},sprint,thanou));
+ check(!sydneyMedalAllowed(syd,{...sprint,sourcePage:"https://www.olympedia.org/results/65684"},thanou));
  let p=prepare(a,raw,{},null);check(p.added===2&&p.matched===2&&p.data.events[0].rows[0].id==="1");
  let b=copy(a);b.events[0].rows[0].rank=null;rejects(()=>prepare(b,raw,{},null));
  b=copy(a);b.events[0].rows[0].score="10";rejects(()=>prepare(b,raw,{},null));
