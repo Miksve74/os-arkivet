@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Freestyle Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=7413&sectorcode=FS",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning. Följande åkare har officiell slutplacering men startade inte i senare tävlingsfas: Anais Caradeux.",
+  "events": [
+    {
+      "event": "Freestyle Skiing Women's Halfpipe",
+      "title": "Halfpipe, damer",
+      "date": "2014-02-20",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=7413&sectorcode=FS",
+      "complete": true,
+      "expectedRows": 23,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning. Följande åkare har officiell slutplacering men startade inte i senare tävlingsfas: Anais Caradeux.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Maddie Bowman",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Marie Martinod",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Ayana Onozuka",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Virginie Faivre",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Janina Kuzma",
+          "noc": "NZL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Brita Sigourney",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Rosalind Groenewoud",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Mirjam Jaeger",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Annalisa Drew",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Amy Sheehan",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Angeli Vanlaanen",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Anais Caradeux",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Keltie Hansen",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Sabrina Cakmakli",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Davina Williams",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Katia Griffiths",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Katrien Aerts",
+          "noc": "BEL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Emma Lonsdale",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Elizavetta Chesnokova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Natalya Makagonova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Hee-jin Park",
+          "noc": "KOR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Nina Ragettli",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Manami Mitsuboshi",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

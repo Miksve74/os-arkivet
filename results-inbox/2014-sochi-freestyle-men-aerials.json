@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Freestyle Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=7411&sectorcode=FS",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+  "events": [
+    {
+      "event": "Freestyle Skiing Men's Aerials",
+      "title": "Hopp, herrar",
+      "date": "2014-02-17",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=7411&sectorcode=FS",
+      "complete": true,
+      "expectedRows": 21,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Anton Kushnir",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "David Morris",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Zongyang Jia",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Guangpu Qi",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Mac Bohonnon",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Oleksandr Abramenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Travis Gerrits",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Dmitri Dashinski",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Denis Osipau",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Pavel Krotov",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Chao Wu",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Renato Ulrich",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Timofei Slivets",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Thomas Lambert",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Alexei Grishin",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Ilya Burov",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Sergei Berestovskiy",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Mischa Gasser",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Baglan Inkarbek",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Mykola Puzderko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Zhongqing Liu",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

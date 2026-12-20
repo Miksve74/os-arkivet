@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Freestyle Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=7408&sectorcode=FS",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+  "events": [
+    {
+      "event": "Freestyle Skiing Women's Slopestyle",
+      "title": "Slopestyle, damer",
+      "date": "2014-02-11",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=7408&sectorcode=FS",
+      "complete": true,
+      "expectedRows": 22,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Dara Howell",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Devin Logan",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Kim Lamarre",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Anna Segal",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Emma Dahlstrom",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Yuki Tsubota",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Katie Summerhayes",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Silvia Bertagna",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Eveline Bhend",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Keri Herman",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Julia Krass",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Camillia Berra",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Dominique Ohaco",
+          "noc": "CHI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Lisa Zimmermann",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Anna Willcox-Silfverberg",
+          "noc": "NZL",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Philomena Bair",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Julia Marino",
+          "noc": "PAR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Natalia Slepecka",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Kaya Turski",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Zuzana Stromkova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Anna Mirtova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Chiho Takao",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

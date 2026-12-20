@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Freestyle Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=7414&sectorcode=FS",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning. Michael Schmid startade inte; FIS listar honom sist med noll FIS-poäng.",
+  "events": [
+    {
+      "event": "Freestyle Skiing Men's Ski Cross",
+      "title": "Skicross, herrar",
+      "date": "2014-02-20",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=7414&sectorcode=FS",
+      "complete": true,
+      "expectedRows": 32,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning. Michael Schmid startade inte; FIS listar honom sist med noll FIS-poäng.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Jean Frederic Chapuis",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Arnaud Bovolenta",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Jonathan Midol",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Brady Leman",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Egor Korotkov",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Filip Flisar",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Armin Niederer",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Florian Eigler",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Victor Oehling Norberg",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Jonas Devouassoux",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "John Eklund",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Andreas Schauer",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Jouni Pellinen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Andreas Matt",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Didrik Bastian Juell",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Thomas Fischer",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Christopher Delbosco",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Tomas Kraus",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Daniel Bohnacker",
+          "noc": "GER",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Christoph Wahrstoetter",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Sergey Mozhaev",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Michael Forslund",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 23,
+          "name": "Scott Kneller",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 24,
+          "name": "Patrick Koller",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 25,
+          "name": "Anton Grimus",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 26,
+          "name": "David Duncan",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 27,
+          "name": "Thomas Zangerl",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 28,
+          "name": "John Teller",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 29,
+          "name": "Christian Mithassel",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 30,
+          "name": "Thomas Borge Lie",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 31,
+          "name": "Alex Fiva",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Michael Schmid",
+          "noc": "SUI",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

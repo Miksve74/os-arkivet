@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Freestyle Skiing",
+  "source": "FIS – officiell slutklassificering Sotji 2014",
+  "sourceUrl": "https://www.fis-ski.com/DB/general/results.html?raceid=7410&sectorcode=FS",
+  "rights": "Endast enskilda faktauppgifter: deltagarnamn, nationer, placeringar och startstatus; ingen text, grafik eller tabellutformning från källan.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+  "events": [
+    {
+      "event": "Freestyle Skiing Women's Aerials",
+      "title": "Hopp, damer",
+      "date": "2014-02-14",
+      "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=7410&sectorcode=FS",
+      "complete": true,
+      "expectedRows": 23,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "note": "Officiell slutklassificering, inte världscuppoäng. Poäng från olika tävlingsfaser är inte direkt jämförbara. Deltagarantal och medaljer kontrollerade mot Olympedias sammanställning.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Alla Tsuper",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "rank": 2,
+          "name": "Mengtao Xu",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "rank": 3,
+          "name": "Lydia Lassila",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "rank": 4,
+          "name": "Nina Li",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 5,
+          "name": "Shuang Cheng",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 6,
+          "name": "Zhanbota Aldabergenova",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 7,
+          "name": "Laura Peel",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 8,
+          "name": "Emily Cook",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 9,
+          "name": "Danielle Scott",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 10,
+          "name": "Ashley Caldwell",
+          "noc": "USA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 11,
+          "name": "Veronika Korsunova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 12,
+          "name": "Assoli Slivets",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 13,
+          "name": "Xin Zhang",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 14,
+          "name": "Tanja Schaerer",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 15,
+          "name": "Olga Polyuk",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 16,
+          "name": "Anastasiya Novosad",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 17,
+          "name": "Nadiya Mokhnatska",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 18,
+          "name": "Samantha Wells",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 19,
+          "name": "Zhibek Arapbayeva",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 20,
+          "name": "Alexandra Orlova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 21,
+          "name": "Hanna Huskova",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": 22,
+          "name": "Joselane Santos",
+          "noc": "BRA",
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Nadiya Didenko",
+          "noc": "UKR",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
