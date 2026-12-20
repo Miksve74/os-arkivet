@@ -1355,16 +1355,904 @@
       ]
     },
     "2014-sochi-nordic-large.json": {
-      "status": "retry",
-      "fingerprint": "633e2bd1ecb7127f66ef74039cf2a1c0c2e03ebbd2da93182f79bc41e36c2b65",
-      "issues": [],
-      "error": "Error: unknown exact raw event Nordic Combined Men's Sprint"
+      "status": "review",
+      "fingerprint": "9bb382860dca0f4fa790cb4943a7448a00c221982756ef2e735d4da0a0626818",
+      "issues": [
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Joergen Graabak",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "42155",
+              "rawName": "Jrgen Nyland Graabak",
+              "medal": "Gold"
+            },
+            {
+              "id": "61180",
+              "rawName": "Hvard Klemetsen",
+              "medal": ""
+            },
+            {
+              "id": "64205",
+              "rawName": "Magnus Krog",
+              "medal": ""
+            },
+            {
+              "id": "80725",
+              "rawName": "Magnus Hovdal Moan",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Fabian Riessle",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "37087",
+              "rawName": "Eric Frenzel",
+              "medal": ""
+            },
+            {
+              "id": "60661",
+              "rawName": "Bjrn Kircheisen",
+              "medal": ""
+            },
+            {
+              "id": "100764",
+              "rawName": "Fabian Riele",
+              "medal": "Bronze"
+            },
+            {
+              "id": "103861",
+              "rawName": "Johannes Rydzek",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Bjoern Kircheisen",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "37087",
+              "rawName": "Eric Frenzel",
+              "medal": ""
+            },
+            {
+              "id": "60661",
+              "rawName": "Bjrn Kircheisen",
+              "medal": ""
+            },
+            {
+              "id": "100764",
+              "rawName": "Fabian Riele",
+              "medal": "Bronze"
+            },
+            {
+              "id": "103861",
+              "rawName": "Johannes Rydzek",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Jason Lamy Chappuis",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Haavard Klemetsen",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "42155",
+              "rawName": "Jrgen Nyland Graabak",
+              "medal": "Gold"
+            },
+            {
+              "id": "61180",
+              "rawName": "Hvard Klemetsen",
+              "medal": ""
+            },
+            {
+              "id": "64205",
+              "rawName": "Magnus Krog",
+              "medal": ""
+            },
+            {
+              "id": "80725",
+              "rawName": "Magnus Hovdal Moan",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Miroslav Dvorak",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Francois Braud",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Sebastien Lacroix",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Tomas Portyk",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Tomas Slavik",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Bill Demong",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "27504",
+              "rawName": "William \"Bill\" Demong",
+              "medal": ""
+            },
+            {
+              "id": "35807",
+              "rawName": "Bryan Fletcher",
+              "medal": ""
+            },
+            {
+              "id": "35822",
+              "rawName": "Taylor Fletcher",
+              "medal": ""
+            },
+            {
+              "id": "70994",
+              "rawName": "Todd Lodwick",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Pavel Churavy",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Gasper Berlot",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "10632",
+              "rawName": "Gaper Berlot",
+              "medal": ""
+            },
+            {
+              "id": "54219",
+              "rawName": "Marjan Jelenko",
+              "medal": ""
+            },
+            {
+              "id": "89348",
+              "rawName": "Mitja Orani",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Eetu Vaehaesoeyrinki",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "48116",
+              "rawName": "Ilkka Herola",
+              "medal": ""
+            },
+            {
+              "id": "68503",
+              "rawName": "Mikke Leinonen",
+              "medal": ""
+            },
+            {
+              "id": "103919",
+              "rawName": "Janne Pekka Ryynnen",
+              "medal": ""
+            },
+            {
+              "id": "123778",
+              "rawName": "Eetu Risto Ilmari Vhsyrinki",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Mitja Oranic",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "10632",
+              "rawName": "Gaper Berlot",
+              "medal": ""
+            },
+            {
+              "id": "54219",
+              "rawName": "Marjan Jelenko",
+              "medal": ""
+            },
+            {
+              "id": "89348",
+              "rawName": "Mitja Orani",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Janne Ryynaenen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "48116",
+              "rawName": "Ilkka Herola",
+              "medal": ""
+            },
+            {
+              "id": "68503",
+              "rawName": "Mikke Leinonen",
+              "medal": ""
+            },
+            {
+              "id": "103919",
+              "rawName": "Janne Pekka Ryynnen",
+              "medal": ""
+            },
+            {
+              "id": "123778",
+              "rawName": "Eetu Risto Ilmari Vhsyrinki",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Ivan Panin",
+          "noc": "RUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "91065",
+              "rawName": "Ivan Aleksandrovich Panin",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Jrgen Nyland Graabak",
+          "reason": "raw medalist missing"
+        },
+        {
+          "event": "Nordic Combined Men's Large Hill / 10 km, Individual",
+          "name": "Fabian Riele",
+          "reason": "raw medalist missing"
+        }
+      ]
     },
     "2014-sochi-nordic-normal.json": {
-      "status": "retry",
-      "fingerprint": "1d3d933e511148b31390639bf8573dde704b84a6c84f0c52b39a96387fa4d1af",
-      "issues": [],
-      "error": "Error: unknown exact raw event Nordic Combined Men's Individual"
+      "status": "review",
+      "fingerprint": "82437948d4382955a9ddc2984939b1ce45375a5610ad772e77d83ee851299a92",
+      "issues": [
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Fabian Riessle",
+          "noc": "GER",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "31377",
+              "rawName": "Tino Edelmann",
+              "medal": ""
+            },
+            {
+              "id": "37087",
+              "rawName": "Eric Frenzel",
+              "medal": "Gold"
+            },
+            {
+              "id": "100764",
+              "rawName": "Fabian Riele",
+              "medal": ""
+            },
+            {
+              "id": "103861",
+              "rawName": "Johannes Rydzek",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Haavard Klemetsen",
+          "noc": "NOR",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "61180",
+              "rawName": "Hvard Klemetsen",
+              "medal": ""
+            },
+            {
+              "id": "62110",
+              "rawName": "Mikko Kokslien",
+              "medal": ""
+            },
+            {
+              "id": "64205",
+              "rawName": "Magnus Krog",
+              "medal": "Bronze"
+            },
+            {
+              "id": "80725",
+              "rawName": "Magnus Hovdal Moan",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Francois Braud",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Pavel Churavy",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Bill Demong",
+          "noc": "USA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "27504",
+              "rawName": "William \"Bill\" Demong",
+              "medal": ""
+            },
+            {
+              "id": "35807",
+              "rawName": "Bryan Fletcher",
+              "medal": ""
+            },
+            {
+              "id": "35822",
+              "rawName": "Taylor Fletcher",
+              "medal": ""
+            },
+            {
+              "id": "70994",
+              "rawName": "Todd Lodwick",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Tomas Slavik",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Sebastien Lacroix",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Miroslav Dvorak",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Tomas Portyk",
+          "noc": "CZE",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "21444",
+              "rawName": "Pavel Churav",
+              "medal": ""
+            },
+            {
+              "id": "30997",
+              "rawName": "Miroslav Dvok",
+              "medal": ""
+            },
+            {
+              "id": "96349",
+              "rawName": "Tom Portyk",
+              "medal": ""
+            },
+            {
+              "id": "111914",
+              "rawName": "Tom Slavk",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Gasper Berlot",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "10632",
+              "rawName": "Gaper Berlot",
+              "medal": ""
+            },
+            {
+              "id": "54219",
+              "rawName": "Marjan Jelenko",
+              "medal": ""
+            },
+            {
+              "id": "89348",
+              "rawName": "Mitja Orani",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Jason Lamy Chappuis",
+          "noc": "FRA",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "14745",
+              "rawName": "Franois Braud",
+              "medal": ""
+            },
+            {
+              "id": "65768",
+              "rawName": "Sbastien Lacroix",
+              "medal": ""
+            },
+            {
+              "id": "65921",
+              "rawName": "Maxime Laheurte",
+              "medal": ""
+            },
+            {
+              "id": "66269",
+              "rawName": "Jason Grgory Lamy-Chappuis",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Janne Ryynaenen",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "48116",
+              "rawName": "Ilkka Herola",
+              "medal": ""
+            },
+            {
+              "id": "68503",
+              "rawName": "Mikke Leinonen",
+              "medal": ""
+            },
+            {
+              "id": "103919",
+              "rawName": "Janne Pekka Ryynnen",
+              "medal": ""
+            },
+            {
+              "id": "123778",
+              "rawName": "Eetu Risto Ilmari Vhsyrinki",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Mitja Oranic",
+          "noc": "SLO",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "10632",
+              "rawName": "Gaper Berlot",
+              "medal": ""
+            },
+            {
+              "id": "54219",
+              "rawName": "Marjan Jelenko",
+              "medal": ""
+            },
+            {
+              "id": "89348",
+              "rawName": "Mitja Orani",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Eetu Vaehaesoeyrinki",
+          "noc": "FIN",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "48116",
+              "rawName": "Ilkka Herola",
+              "medal": ""
+            },
+            {
+              "id": "68503",
+              "rawName": "Mikke Leinonen",
+              "medal": ""
+            },
+            {
+              "id": "103919",
+              "rawName": "Janne Pekka Ryynnen",
+              "medal": ""
+            },
+            {
+              "id": "123778",
+              "rawName": "Eetu Risto Ilmari Vhsyrinki",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "event": "Nordic Combined Men's Normal Hill / 10 km, Individual",
+          "name": "Evgeniy Klimov",
+          "noc": "RUS",
+          "reason": "unmatched ID",
+          "candidates": [],
+          "reviewCandidates": [
+            {
+              "id": "61270",
+              "rawName": "Yevgeny Dmitriyevich Klimov",
+              "medal": ""
+            }
+          ]
+        }
+      ]
     },
     "2014-sochi-speed-women-1000.json": {
       "status": "review",
