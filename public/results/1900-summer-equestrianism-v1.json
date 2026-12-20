@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "year": "1900",
+  "season": "Summer",
+  "sport": "Equestrianism",
+  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+  "note": "Namngivna deltagare och kända slutplaceringar. Ett streck betyder att noteringen inte är känd. Resultat i uppvisningsgrenar ingår inte.",
+  "events": [
+    {
+      "event": "Equestrianism Mixed Long Jump",
+      "title": "Längdhopp till häst",
+      "sourcePage": "https://www.olympedia.org/results/185002",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "124737",
+          "name": "Constant Van Langhendonck",
+          "noc": "BEL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 6.1
+        },
+        {
+          "id": "121960",
+          "name": "Giangiorgio, Conte Trissino",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 5.7
+        },
+        {
+          "id": "26569",
+          "name": "Jacques de Prunelé",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 5.3
+        },
+        {
+          "id": "83439",
+          "name": "Napoléon Murat",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 4.9
+        },
+        {
+          "id": "74349",
+          "name": "Hermann Mandl",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "126815",
+          "name": "Uberto, Duca Visconti di Modrone",
+          "noc": "ITA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "95486",
+          "name": "Henri Plocque",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "124425",
+          "name": "Van Der Meulen",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Poäng",
+      "date": "1900-05-31"
+    }
+  ]
+}

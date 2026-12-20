@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "year": "1900",
+  "season": "Summer",
+  "sport": "Tennis",
+  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+  "note": "Namngivna deltagare och kända slutplaceringar. Ett streck betyder att noteringen inte är känd. Resultat i uppvisningsgrenar ingår inte.",
+  "events": [
+    {
+      "event": "Tennis Men's Singles",
+      "title": "Singel, herrar",
+      "sourcePage": "https://www.olympedia.org/results/44028",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "29107",
+          "name": "Laurie Doherty",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "73603",
+          "name": "Harold Mahony",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "29109",
+          "name": "Reggie Doherty",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "86975",
+          "name": "Arthur Norris",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "26110",
+          "name": "Spalding de Garmendia",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "67675",
+          "name": "Paul Lecaron",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "128739",
+          "name": "Archibald Warden",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Olympedia anger FRA; OS-kollens ursprungsregister anger GBR."
+        },
+        {
+          "id": "127102",
+          "name": "Charles Voigt",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Olympedia anger FRA; OS-kollens ursprungsregister anger USA."
+        },
+        {
+          "id": "67662",
+          "name": "Paul Lebreton",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "30792",
+          "name": "Étienne Durand",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "70416",
+          "name": "Albert Lippmann",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "96913",
+          "name": "André Prévost",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "105390",
+          "name": "Charles Sands",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalDetail": "Olympedia anger FRA; OS-kollens ursprungsregister anger USA."
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Poäng",
+      "date": "1900-07-11"
+    },
+    {
+      "event": "Tennis Men's Doubles",
+      "title": "Dubbel, herrar",
+      "sourcePage": "https://www.olympedia.org/results/44047",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "29107",
+          "name": "Laurie Doherty",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "doherty",
+            "noc": "GBR",
+            "name": "Storbritannien"
+          }
+        },
+        {
+          "id": "29109",
+          "name": "Reggie Doherty",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "doherty",
+            "noc": "GBR",
+            "name": "Storbritannien"
+          }
+        },
+        {
+          "id": "26110",
+          "name": "Spalding de Garmendia",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "garmendia-decugis",
+            "noc": "MIX",
+            "name": "USA / Frankrike"
+          }
+        },
+        {
+          "id": "26951",
+          "name": "Max Decugis",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "garmendia-decugis",
+            "noc": "MIX",
+            "name": "USA / Frankrike"
+          }
+        },
+        {
+          "id": "96913",
+          "name": "André Prévost",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "prevost-chapelle",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "26246",
+          "name": "Guy de la Chapelle",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "prevost-chapelle",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "86975",
+          "name": "Arthur Norris",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norris-mahony",
+            "noc": "GBR",
+            "name": "Storbritannien"
+          }
+        },
+        {
+          "id": "73603",
+          "name": "Harold Mahony",
+          "noc": "GBR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "norris-mahony",
+            "noc": "GBR",
+            "name": "Storbritannien"
+          }
+        },
+        {
+          "id": "26338",
+          "name": "Élie, Comte de Lastours",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lastours-lejeune",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "68563",
+          "name": "Guy, Baron Lejeune",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lastours-lejeune",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "105390",
+          "name": "Charles Sands",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sands-warden",
+            "noc": "MIX",
+            "name": "USA / Storbritannien"
+          }
+        },
+        {
+          "id": "128739",
+          "name": "Archibald Warden",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "sands-warden",
+            "noc": "MIX",
+            "name": "USA / Storbritannien"
+          }
+        },
+        {
+          "id": "67662",
+          "name": "Paul Lebreton",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lebreton-lecaron",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "67675",
+          "name": "Paul Lecaron",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lebreton-lecaron",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "30792",
+          "name": "Étienne Durand",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "durand-fauchier",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        },
+        {
+          "id": "34244",
+          "name": "Adrien Fauchier-Magnan",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "durand-fauchier",
+            "noc": "FRA",
+            "name": "Frankrike"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "date": "1900-07-11"
+    },
+    {
+      "event": "Tennis Women's Singles",
+      "title": "Singel, damer",
+      "sourcePage": "https://www.olympedia.org/results/44057",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "22925",
+          "name": "Charlotte Cooper",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "id": "96920",
+          "name": "Yvonne Prévost",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "55702",
+          "name": "Marion Jones",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "102589",
+          "name": "Hedwig Rosenbaum",
+          "noc": "BOH",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "36538",
+          "name": "Marguerite Fourrier",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "55662",
+          "name": "Georgina Jones",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Poäng",
+      "date": "1900-07-11"
+    }
+  ]
+}

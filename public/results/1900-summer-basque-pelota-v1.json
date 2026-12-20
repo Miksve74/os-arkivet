@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "year": "1900",
+  "season": "Summer",
+  "sport": "Basque Pelota",
+  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+  "note": "Namngivna deltagare och kända slutplaceringar. Ett streck betyder att noteringen inte är känd. Resultat i uppvisningsgrenar ingår inte.",
+  "events": [
+    {
+      "event": "Basque Pelota Men's Two-Man Teams With Cesta",
+      "title": "Baskisk pelota, dubbel med cesta, herrar",
+      "sourcePage": "https://www.olympedia.org/results/28505",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "126675",
+          "name": "Francisco Villota",
+          "noc": "ESP",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "paris-28505-1",
+            "noc": "ESP",
+            "name": "Francisco Villota / José de Amézola"
+          }
+        },
+        {
+          "id": "25866",
+          "name": "José de Amézola",
+          "noc": "ESP",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "paris-28505-1",
+            "noc": "ESP",
+            "name": "Francisco Villota / José de Amézola"
+          }
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "date": "1900-06-14"
+    }
+  ]
+}

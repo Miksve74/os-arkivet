@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "year": "1900",
+  "season": "Summer",
+  "sport": "Sailing",
+  "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+  "note": "Namngivna deltagare och kända slutplaceringar. Ett streck betyder att noteringen inte är känd. Resultat i uppvisningsgrenar ingår inte.",
+  "events": [
+    {
+      "event": "Sailing Mixed 20+ Ton",
+      "title": "20 ton och däröver, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9215",
+      "source": "Paris 1900: Olympedias grentabeller (https://www.olympedia.org/editions/2/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "97858",
+          "name": "Cecil Quentin",
+          "noc": "GBR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "paris-9215-1",
+            "noc": "GBR",
+            "name": "Cicely"
+          },
+          "historicalDetail": "Seglad tid: 6:01:06 · Tidsavdrag: 31:20",
+          "time": "5:29:46"
+        },
+        {
+          "id": "17517",
+          "name": "Selwin Calverley",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "paris-9215-2",
+            "noc": "GBR",
+            "name": "Brynhild"
+          },
+          "historicalDetail": "Seglad tid: 5:30:06 · Tidsavdrag: 0:00",
+          "time": "5:30:06"
+        },
+        {
+          "id": "124193",
+          "name": "Harry Van Bergen",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "paris-9215-3",
+            "noc": "USA",
+            "name": "Formosa"
+          },
+          "historicalDetail": "Seglad tid: 6:21:32 · Tidsavdrag: 48:40",
+          "time": "5:32:52"
+        },
+        {
+          "id": "25964",
+          "name": "Olivier, Baron de Brandois",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "paris-9215-4",
+            "noc": "FRA",
+            "name": "Souvenance"
+          },
+          "historicalDetail": "Seglad tid: 7:18:58 · Tidsavdrag: 58:00",
+          "time": "6:20:58"
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "resultLabel": "Korrigerad tid",
+      "date": "1900-08-02"
+    }
+  ]
+}
