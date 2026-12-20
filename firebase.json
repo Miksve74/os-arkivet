@@ -57,7 +57,7 @@
         "headers": [{"key":"Cache-Control","value":"no-cache, max-age=0, must-revalidate"}]
       },
       {
-        "source": "/athlete-profile.js",
+        "source": "/{athlete-profile.js,profile-interviews.mjs}",
         "headers": [
           {
             "key": "Cache-Control",
