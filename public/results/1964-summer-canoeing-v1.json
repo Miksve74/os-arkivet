@@ -1,0 +1,2230 @@
+{
+  "schema": 1,
+  "year": "1964",
+  "season": "Summer",
+  "sport": "Canoeing",
+  "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+  "note": "Slutplacering enligt den historiska resultatlistan.",
+  "events": [
+    {
+      "event": "Canoeing Men's Kayak Singles, 1,000 metres",
+      "title": "K1 1 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/255227",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "93931",
+          "name": "Rolf Peterson",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:57.13"
+        },
+        {
+          "id": "48288",
+          "name": "Mihály Hesz",
+          "noc": "HUN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:57.28"
+        },
+        {
+          "id": "126091",
+          "name": "Aurel Vernescu",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "4:00.77"
+        },
+        {
+          "id": "116257",
+          "name": "Erich Suhrbier",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "4:01.62"
+        },
+        {
+          "id": "94327",
+          "name": "Günther Pfaff",
+          "noc": "AUT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "4:03.56"
+        },
+        {
+          "id": "39882",
+          "name": "Toon Geurts",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.48"
+        },
+        {
+          "id": "45700",
+          "name": "Erik Hansen",
+          "noc": "DEN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "4:04.48"
+        },
+        {
+          "id": "130782",
+          "name": "Alistair Wilson",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "4:05.80"
+        },
+        {
+          "id": "95181",
+          "name": "Igor Pisarev",
+          "noc": "URS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "4:07.67"
+        },
+        {
+          "id": "109734",
+          "name": "Hideo Shigashiyama",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "110863",
+          "name": "Arpad Simonyik",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "117639",
+          "name": "Władysław Szuszkiewicz",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "87320",
+          "name": "Ilkka Nummisto",
+          "noc": "FIN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 3, heat 3, plats 5"
+        },
+        {
+          "id": "98543",
+          "name": "Tony Ralphs",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 3"
+        },
+        {
+          "id": "52090",
+          "name": "Fernando Inchauste",
+          "noc": "BOL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 2, plats 3"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
+      "title": "K2 1 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/255240",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "111513",
+          "name": "Sven-Olov Sjödelius",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:38.54"
+        },
+        {
+          "id": "123640",
+          "name": "Gunnar Utterberg",
+          "noc": "SWE",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:38.54"
+        },
+        {
+          "id": "39882",
+          "name": "Toon Geurts",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:39.30"
+        },
+        {
+          "id": "49073",
+          "name": "Paul Hoekstra",
+          "noc": "NED",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:39.30"
+        },
+        {
+          "id": "16291",
+          "name": "Heinz Büker",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:40.69"
+        },
+        {
+          "id": "133915",
+          "name": "Holger Zander",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:40.69"
+        },
+        {
+          "id": "52796",
+          "name": "Haralambie Ivanov",
+          "noc": "ROU",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:41.12"
+        },
+        {
+          "id": "85859",
+          "name": "Vasile Nicoară",
+          "noc": "ROU",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:41.12"
+        },
+        {
+          "id": "79086",
+          "name": "György Mészáros",
+          "noc": "HUN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:41.39"
+        },
+        {
+          "id": "117577",
+          "name": "Imre Szöllősi",
+          "noc": "HUN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:41.39"
+        },
+        {
+          "id": "9799",
+          "name": "Cesare Beltrami",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:43.55"
+        },
+        {
+          "id": "134993",
+          "name": "Cesare Zilioli",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:43.55"
+        },
+        {
+          "id": "56984",
+          "name": "Erik Kalugin",
+          "noc": "URS",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:44.19"
+        },
+        {
+          "id": "59217",
+          "name": "Ibragim Khasanov",
+          "noc": "URS",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:44.19"
+        },
+        {
+          "id": "54165",
+          "name": "Gordon Jeffery",
+          "noc": "AUS",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:44.52"
+        },
+        {
+          "id": "96613",
+          "name": "Adrian Powell",
+          "noc": "AUS",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:44.52"
+        },
+        {
+          "id": "54440",
+          "name": "Preben Jensen",
+          "noc": "DEN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "3:47.31"
+        },
+        {
+          "id": "61595",
+          "name": "Hans-Viggo Knudsen",
+          "noc": "DEN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "3:47.31"
+        },
+        {
+          "id": "134956",
+          "name": "Władysław Zieliński",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "57380",
+          "name": "Stefan Kapłaniak",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "55855",
+          "name": "Gabor Joo",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Canada",
+            "key": "can",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "15565",
+          "name": "Michael Brown",
+          "noc": "CAN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Canada",
+            "key": "can",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "101892",
+          "name": "René Roels",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Belgium",
+            "key": "bel",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "125941",
+          "name": "Rik Verbrugghe",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Belgium",
+            "key": "bel",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "98543",
+          "name": "Tony Ralphs",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "42899",
+          "name": "Gert Grigoleit",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "61657",
+          "name": "Hideo Kobayashi",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        },
+        {
+          "id": "57847",
+          "name": "Katsufusa Kashimura",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+      "title": "K4 1 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/255252",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "21470",
+          "name": "Nikolay Chuzhikov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:14.67"
+        },
+        {
+          "id": "43027",
+          "name": "Anatoly Grishin",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:14.67"
+        },
+        {
+          "id": "52289",
+          "name": "Vyacheslav Ionov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:14.67"
+        },
+        {
+          "id": "82222",
+          "name": "Vladimir Morozov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "3:14.67"
+        },
+        {
+          "id": "93483",
+          "name": "Günter Perleberg",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Unified Team of Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:15.39"
+        },
+        {
+          "id": "107698",
+          "name": "Berni Schulze",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Unified Team of Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:15.39"
+        },
+        {
+          "id": "129661",
+          "name": "Friedhelm Wentzke",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Unified Team of Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:15.39"
+        },
+        {
+          "id": "133915",
+          "name": "Holger Zander",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "Unified Team of Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "3:15.39"
+        },
+        {
+          "id": "24177",
+          "name": "Simion Cuciuc",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:15.51"
+        },
+        {
+          "id": "107948",
+          "name": "Atanasie Sciotnic",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:15.51"
+        },
+        {
+          "id": "122683",
+          "name": "Mihai Țurcaș",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:15.51"
+        },
+        {
+          "id": "126091",
+          "name": "Aurel Vernescu",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "3:15.51"
+        },
+        {
+          "id": "58617",
+          "name": "Imre Kemecsey",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:16.24"
+        },
+        {
+          "id": "79086",
+          "name": "György Mészáros",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:16.24"
+        },
+        {
+          "id": "117486",
+          "name": "András Szente",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:16.24"
+        },
+        {
+          "id": "117577",
+          "name": "Imre Szöllősi",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "3:16.24"
+        },
+        {
+          "id": "93931",
+          "name": "Rolf Peterson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:17.47"
+        },
+        {
+          "id": "111513",
+          "name": "Sven-Olov Sjödelius",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:17.47"
+        },
+        {
+          "id": "123640",
+          "name": "Gunnar Utterberg",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:17.47"
+        },
+        {
+          "id": "127323",
+          "name": "Carl von Gerber",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "3:17.47"
+        },
+        {
+          "id": "1175",
+          "name": "Claudio Agnisetta",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:19.32"
+        },
+        {
+          "id": "9799",
+          "name": "Cesare Beltrami",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:19.32"
+        },
+        {
+          "id": "92704",
+          "name": "Angelo Pedroni",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:19.32"
+        },
+        {
+          "id": "134993",
+          "name": "Cesare Zilioli",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Italy",
+            "key": "ita",
+            "noc": "ITA"
+          },
+          "time": "3:19.32"
+        },
+        {
+          "id": "49073",
+          "name": "Paul Hoekstra",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:19.36"
+        },
+        {
+          "id": "124634",
+          "name": "Theo van Halteren",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:19.36"
+        },
+        {
+          "id": "129339",
+          "name": "Chick Weijzen",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:19.36"
+        },
+        {
+          "id": "131159",
+          "name": "Jan Wittenberg",
+          "noc": "NED",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Netherlands",
+            "key": "ned",
+            "noc": "NED"
+          },
+          "time": "3:19.36"
+        },
+        {
+          "id": "27769",
+          "name": "Dragan Desančić",
+          "noc": "YUG",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Yugoslavia",
+            "key": "yug",
+            "noc": "YUG"
+          },
+          "time": "3:19.79"
+        },
+        {
+          "id": "51714",
+          "name": "Vladimir Ignjatijević",
+          "noc": "YUG",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Yugoslavia",
+            "key": "yug",
+            "noc": "YUG"
+          },
+          "time": "3:19.79"
+        },
+        {
+          "id": "58791",
+          "name": "Aleksandar Kerčov",
+          "noc": "YUG",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Yugoslavia",
+            "key": "yug",
+            "noc": "YUG"
+          },
+          "time": "3:19.79"
+        },
+        {
+          "id": "98171",
+          "name": "Staniša Radmanović",
+          "noc": "YUG",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Yugoslavia",
+            "key": "yug",
+            "noc": "YUG"
+          },
+          "time": "3:19.79"
+        },
+        {
+          "id": "22365",
+          "name": "Phil Coles",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:21.69"
+        },
+        {
+          "id": "42621",
+          "name": "Dennis Green",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:21.69"
+        },
+        {
+          "id": "77599",
+          "name": "Denis McGuire",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:21.69"
+        },
+        {
+          "id": "115921",
+          "name": "Barry Stuart",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "3:21.69"
+        },
+        {
+          "id": "67301",
+          "name": "Peter Lawler",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Great Britain",
+            "key": "gbr",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "71810",
+          "name": "Bob Lowery",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Great Britain",
+            "key": "gbr",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "90846",
+          "name": "Glenn Palmer",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Great Britain",
+            "key": "gbr",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "130782",
+          "name": "Alistair Wilson",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Great Britain",
+            "key": "gbr",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Omgång 3, heat 1, plats 4"
+        },
+        {
+          "id": "53708",
+          "name": "Stanisław Jankowiak",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "74828",
+          "name": "Ryszard Marchlik",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "95217",
+          "name": "Rafał Piszcz",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "103669",
+          "name": "Robert Ruszkowski",
+          "noc": "POL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "historicalDetail": "Omgång 3, heat 2, plats 4"
+        },
+        {
+          "id": "48307",
+          "name": "Kurt Heubusch",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Austria",
+            "key": "aut",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "70190",
+          "name": "Kurt Lindlgruber",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Austria",
+            "key": "aut",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "94327",
+          "name": "Günther Pfaff",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Austria",
+            "key": "aut",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "108975",
+          "name": "Ernst Severa",
+          "noc": "AUT",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Austria",
+            "key": "aut",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Omgång 3, heat 3, plats 4"
+        },
+        {
+          "id": "33373",
+          "name": "Izumi Eto",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "106036",
+          "name": "Tadamasa Sato",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "116429",
+          "name": "Tomio Sumimoto",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "123310",
+          "name": "Yuji Umezawa",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "54705",
+          "name": "Bill Jewell",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        },
+        {
+          "id": "98543",
+          "name": "Tony Ralphs",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        },
+        {
+          "id": "100503",
+          "name": "Rich Richards",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        },
+        {
+          "id": "112461",
+          "name": "Bill Smoke",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 2, plats 4"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Men's Canadian Singles, 1,000 metres",
+      "title": "C1 1 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/255264",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "33116",
+          "name": "Jürgen Eschert",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "4:35.14"
+        },
+        {
+          "id": "51718",
+          "name": "Andrei Igorov",
+          "noc": "ROU",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "4:37.89"
+        },
+        {
+          "id": "93082",
+          "name": "Yevgeny Penyayev",
+          "noc": "URS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "4:38.31"
+        },
+        {
+          "id": "121199",
+          "name": "András Törő",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "4:39.95"
+        },
+        {
+          "id": "32473",
+          "name": "Ove Emanuelsson",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "4:42.70"
+        },
+        {
+          "id": "52781",
+          "name": "Bogdan Ivanov",
+          "noc": "BUL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "4:44.76"
+        },
+        {
+          "id": "114183",
+          "name": "Paul Stahl",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "5:04.79"
+        },
+        {
+          "id": "124953",
+          "name": "Dennis Van Valkenburgh",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "5:12.55"
+        },
+        {
+          "id": "54922",
+          "name": "Jan Jiráň",
+          "noc": "TCH",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "5:40.00"
+        },
+        {
+          "id": "133158",
+          "name": "Shoji Yoshio",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "128852",
+          "name": "Fred Wasmer",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 5"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Men's Canadian Doubles, 1,000 metres",
+      "title": "C2 1 000 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/255270",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "59295",
+          "name": "Andrey Khimich",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "4:04.64"
+        },
+        {
+          "id": "89733",
+          "name": "Stepan Oshchepkov",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "4:04.64"
+        },
+        {
+          "id": "13961",
+          "name": "Jean Boudehen",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "France",
+            "key": "fra",
+            "noc": "FRA"
+          },
+          "time": "4:06.52"
+        },
+        {
+          "id": "19865",
+          "name": "Michel Chapuis",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "France",
+            "key": "fra",
+            "noc": "FRA"
+          },
+          "time": "4:06.52"
+        },
+        {
+          "id": "86972",
+          "name": "Peer Norrbohm",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "4:07.48"
+        },
+        {
+          "id": "113584",
+          "name": "John Rungsted Sørensen",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "4:07.48"
+        },
+        {
+          "id": "44850",
+          "name": "Antal Hajba",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "4:08.97"
+        },
+        {
+          "id": "113002",
+          "name": "Árpád Soltész",
+          "noc": "HUN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "4:08.97"
+        },
+        {
+          "id": "70387",
+          "name": "Igor Lipalit",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "4:09.88"
+        },
+        {
+          "id": "110211",
+          "name": "Achim Sidorov",
+          "noc": "ROU",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "4:09.88"
+        },
+        {
+          "id": "12812",
+          "name": "Klaus Böhle",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "4:13.18"
+        },
+        {
+          "id": "69188",
+          "name": "Detlef Lewe",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "4:13.18"
+        },
+        {
+          "id": "32213",
+          "name": "Andor Elbert",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Canada",
+            "key": "can",
+            "noc": "CAN"
+          },
+          "time": "4:21.99"
+        },
+        {
+          "id": "47128",
+          "name": "Fred Heese",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Canada",
+            "key": "can",
+            "noc": "CAN"
+          },
+          "time": "4:21.99"
+        },
+        {
+          "id": "50282",
+          "name": "Miloslav Houzim",
+          "noc": "TCH",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Czechoslovakia",
+            "key": "tch",
+            "noc": "TCH"
+          },
+          "time": "4:22.89"
+        },
+        {
+          "id": "93025",
+          "name": "Rudolf Pěnkava",
+          "noc": "TCH",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Czechoslovakia",
+            "key": "tch",
+            "noc": "TCH"
+          },
+          "time": "4:22.89"
+        },
+        {
+          "id": "73880",
+          "name": "Kari Mäkinen",
+          "noc": "FIN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Finland",
+            "key": "fin",
+            "noc": "FIN"
+          },
+          "time": "4:23.02"
+        },
+        {
+          "id": "84553",
+          "name": "Rudolf Närjänen",
+          "noc": "FIN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Finland",
+            "key": "fin",
+            "noc": "FIN"
+          },
+          "time": "4:23.02"
+        },
+        {
+          "id": "52956",
+          "name": "Shunichi Iwamura",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "49689",
+          "name": "Daisaburo Honda",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "89338",
+          "name": "James O'Rourke, Jr.",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 5"
+        },
+        {
+          "id": "30077",
+          "name": "Joe Dronzek",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 5"
+        },
+        {
+          "id": "128852",
+          "name": "Fred Wasmer",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 6"
+        },
+        {
+          "id": "56386",
+          "name": "Vid Juricskay",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 6"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Women's Kayak Singles, 500 metres",
+      "title": "K1 500 m, damer",
+      "sourcePage": "https://www.olympedia.org/results/255276",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "59511",
+          "name": "Lyudmila Khvedosyuk",
+          "noc": "URS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:12.87"
+        },
+        {
+          "id": "67075",
+          "name": "Hilde Lauer",
+          "noc": "ROU",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "2:15.35"
+        },
+        {
+          "id": "55758",
+          "name": "Marcia Jones",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:15.68"
+        },
+        {
+          "id": "34588",
+          "name": "Elke Felten",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "2:15.94"
+        },
+        {
+          "id": "70199",
+          "name": "Else-Marie Ljungdahl",
+          "noc": "SWE",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16.00"
+        },
+        {
+          "id": "113911",
+          "name": "Hanneliese Spitz",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "2:16.11"
+        },
+        {
+          "id": "128147",
+          "name": "Daniela Pilecka",
+          "noc": "POL",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17.52"
+        },
+        {
+          "id": "102100",
+          "name": "Mária Róka",
+          "noc": "HUN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "2:17.85"
+        },
+        {
+          "id": "45683",
+          "name": "Birthe Lindskov Hansen",
+          "noc": "DEN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "2:18.21"
+        },
+        {
+          "id": "103556",
+          "name": "Nikolina Ruseva",
+          "noc": "BUL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "122487",
+          "name": "Marianne Tucker",
+          "noc": "GBR",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 5"
+        },
+        {
+          "id": "50446",
+          "name": "Zdeňka Hradilová",
+          "noc": "TCH",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 6"
+        },
+        {
+          "id": "16081",
+          "name": "Margaret Buck",
+          "noc": "AUS",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalDetail": "Omgång 2, heat 1, plats 7"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    },
+    {
+      "event": "Canoeing Women's Kayak Doubles, 500 metres",
+      "title": "K2 500 m, damer",
+      "sourcePage": "https://www.olympedia.org/results/255282",
+      "source": "Tokyo 1964: Olympedia (https://www.olympedia.org/editions/16/sports/CSP)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "33269",
+          "name": "Roswitha Esser",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "1:56.95"
+        },
+        {
+          "id": "135018",
+          "name": "Annemarie Zimmermann",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "name": "Germany",
+            "key": "ger",
+            "noc": "GER"
+          },
+          "time": "1:56.95"
+        },
+        {
+          "id": "36566",
+          "name": "Francine Fox",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "time": "1:59.16"
+        },
+        {
+          "id": "93551",
+          "name": "Glo Perrier",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "name": "United States",
+            "key": "usa",
+            "noc": "USA"
+          },
+          "time": "1:59.16"
+        },
+        {
+          "id": "67075",
+          "name": "Hilde Lauer",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "2:00.25"
+        },
+        {
+          "id": "110187",
+          "name": "Cornelia Sideri",
+          "noc": "ROU",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "name": "Romania",
+            "key": "rou",
+            "noc": "ROU"
+          },
+          "time": "2:00.25"
+        },
+        {
+          "id": "43364",
+          "name": "Nina Gruzintseva",
+          "noc": "URS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "2:00.69"
+        },
+        {
+          "id": "108790",
+          "name": "Antonina Seredina",
+          "noc": "URS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Soviet Union",
+            "key": "urs",
+            "noc": "URS"
+          },
+          "time": "2:00.69"
+        },
+        {
+          "id": "45683",
+          "name": "Birthe Lindskov Hansen",
+          "noc": "DEN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "2:00.88"
+        },
+        {
+          "id": "129711",
+          "name": "Anni Werner-Hansen",
+          "noc": "DEN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Denmark",
+            "key": "den",
+            "noc": "DEN"
+          },
+          "time": "2:00.88"
+        },
+        {
+          "id": "70199",
+          "name": "Else-Marie Ljungdahl",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "2:02.24"
+        },
+        {
+          "id": "111430",
+          "name": "Eva Sisth",
+          "noc": "SWE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Sweden",
+            "key": "swe",
+            "noc": "SWE"
+          },
+          "time": "2:02.24"
+        },
+        {
+          "id": "10135",
+          "name": "Katalin Benkő",
+          "noc": "HUN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "2:03.67"
+        },
+        {
+          "id": "102100",
+          "name": "Mária Róka",
+          "noc": "HUN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Hungary",
+            "key": "hun",
+            "noc": "HUN"
+          },
+          "time": "2:03.67"
+        },
+        {
+          "id": "4588",
+          "name": "Izabella Antonowicz",
+          "noc": "POL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "time": "2:04.31"
+        },
+        {
+          "id": "128147",
+          "name": "Daniela Pilecka",
+          "noc": "POL",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Poland",
+            "key": "pol",
+            "noc": "POL"
+          },
+          "time": "2:04.31"
+        },
+        {
+          "id": "16081",
+          "name": "Margaret Buck",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "2:10.70"
+        },
+        {
+          "id": "127862",
+          "name": "Lynette Wagg",
+          "noc": "AUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Australia",
+            "key": "aus",
+            "noc": "AUS"
+          },
+          "time": "2:10.70"
+        },
+        {
+          "id": "89737",
+          "name": "Hiroko Oshima",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        },
+        {
+          "id": "88413",
+          "name": "Keiko Okamoto",
+          "noc": "JPN",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "name": "Japan",
+            "key": "jpn",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Omgång 2, heat 1, plats 4"
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "date": "1964-10-22"
+    }
+  ]
+}

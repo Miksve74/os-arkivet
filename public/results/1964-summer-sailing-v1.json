@@ -1,0 +1,3056 @@
+{
+  "schema": 1,
+  "year": "1964",
+  "season": "Summer",
+  "sport": "Sailing",
+  "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+  "note": "Placeringar och resultat enligt historiska tävlingsprotokoll. Kvalomgångar visas separat där slutplacering saknas.",
+  "events": [
+    {
+      "event": "Sailing Mixed Two Person Keelboat",
+      "title": "Star, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9746",
+      "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "22875",
+          "name": "Cecil George Cooke",
+          "noc": "BAH",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gem",
+            "noc": "BAH",
+            "name": "Gem"
+          },
+          "score": 5664
+        },
+        {
+          "id": "61572",
+          "name": "Durward Randolph Knowles",
+          "noc": "BAH",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "gem",
+            "noc": "BAH",
+            "name": "Gem"
+          },
+          "score": 5664
+        },
+        {
+          "id": "114563",
+          "name": "Richard Irving \"Dick\" Stearns, III",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "glider",
+            "noc": "USA",
+            "name": "Glider"
+          },
+          "score": 5585
+        },
+        {
+          "id": "130630",
+          "name": "Lynn Alfred \"Lindsay\" Williams, III",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "glider",
+            "noc": "USA",
+            "name": "Glider"
+          },
+          "score": 5585
+        },
+        {
+          "id": "94219",
+          "name": "Per Helmer \"Pelle\" Petterson",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "humbug-v",
+            "noc": "SWE",
+            "name": "Humbug V"
+          },
+          "score": 5527
+        },
+        {
+          "id": "116578",
+          "name": "Holger Bertil Sundstrm",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "humbug-v",
+            "noc": "SWE",
+            "name": "Humbug V"
+          },
+          "score": 5527
+        },
+        {
+          "id": "118127",
+          "name": "Henrik Julius Tallberg",
+          "noc": "FIN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "squid-iii",
+            "noc": "FIN",
+            "name": "Squid III"
+          },
+          "score": 5402
+        },
+        {
+          "id": "118131",
+          "name": "Peter Julius Tallberg",
+          "noc": "FIN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "squid-iii",
+            "noc": "FIN",
+            "name": "Squid III"
+          },
+          "score": 5402
+        },
+        {
+          "id": "94967",
+          "name": "Timir Alekseyevich Pinegin",
+          "noc": "URS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "taifun",
+            "noc": "URS",
+            "name": "Taifun"
+          },
+          "score": 4305
+        },
+        {
+          "id": "110094",
+          "name": "Fyodor Vasilyevich Shutkov",
+          "noc": "URS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "taifun",
+            "noc": "URS",
+            "name": "Taifun"
+          },
+          "score": 4305
+        },
+        {
+          "id": "79218",
+          "name": "Max Adolf Karsten Meyer",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bellatrix-xiii",
+            "noc": "GER",
+            "name": "Bellatrix XIII"
+          },
+          "score": 4175
+        },
+        {
+          "id": "113919",
+          "name": "Bruno Splieth",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "bellatrix-xiii",
+            "noc": "GER",
+            "name": "Bellatrix XIII"
+          },
+          "score": 4175
+        },
+        {
+          "id": "79884",
+          "name": "David Stanley \"Dave\" Miller",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "glisten",
+            "noc": "CAN",
+            "name": "Glisten"
+          },
+          "score": 3565
+        },
+        {
+          "id": "129785",
+          "name": "William West",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "glisten",
+            "noc": "CAN",
+            "name": "Glisten"
+          },
+          "score": 3565
+        },
+        {
+          "id": "9712",
+          "name": "Duarte Manuel Pinto Coelho de Almeida Bello",
+          "noc": "POR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "faneca",
+            "noc": "POR",
+            "name": "Faneca"
+          },
+          "score": 3330
+        },
+        {
+          "id": "9715",
+          "name": "Fernando Pinto Coelho de Almeida Bello",
+          "noc": "POR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "faneca",
+            "noc": "POR",
+            "name": "Faneca"
+          },
+          "score": 3330
+        },
+        {
+          "id": "15915",
+          "name": "Hans Robert Bryner",
+          "noc": "SUI",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ali-baba-ix",
+            "noc": "SUI",
+            "name": "Ali-Baba IX"
+          },
+          "score": 2360
+        },
+        {
+          "id": "16040",
+          "name": "Urs-Ulrich Bucher",
+          "noc": "SUI",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ali-baba-ix",
+            "noc": "SUI",
+            "name": "Ali-Baba IX"
+          },
+          "score": 2360
+        },
+        {
+          "id": "90228",
+          "name": "Thomas Alfred Owens",
+          "noc": "AUS",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "maryke",
+            "noc": "AUS",
+            "name": "Maryke"
+          },
+          "score": 2256
+        },
+        {
+          "id": "126850",
+          "name": "Martinus Wiendect Visser",
+          "noc": "AUS",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "maryke",
+            "noc": "AUS",
+            "name": "Maryke"
+          },
+          "score": 2256
+        },
+        {
+          "id": "969",
+          "name": "Harry Herchel Adler",
+          "noc": "BRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "clementine-v",
+            "noc": "BRA",
+            "name": "Clementine V"
+          },
+          "score": 2221
+        },
+        {
+          "id": "98726",
+          "name": "Luiz Carlos Peixoto de Lima Ramos",
+          "noc": "BRA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "clementine-v",
+            "noc": "BRA",
+            "name": "Clementine V"
+          },
+          "score": 2221
+        },
+        {
+          "id": "92788",
+          "name": "Arnoldo Pekelharing",
+          "noc": "ARG",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "rampage",
+            "noc": "ARG",
+            "name": "Rampage"
+          },
+          "score": 1518
+        },
+        {
+          "id": "110255",
+          "name": "Roberto Guillermo Sieburger Safoure",
+          "noc": "ARG",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "rampage",
+            "noc": "ARG",
+            "name": "Rampage"
+          },
+          "score": 1518
+        },
+        {
+          "id": "52505",
+          "name": "Masayuki Ishii",
+          "noc": "JPN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "mitaii",
+            "noc": "JPN",
+            "name": "MitaII"
+          },
+          "score": 1494
+        },
+        {
+          "id": "88522",
+          "name": "Takafumi Okubo",
+          "noc": "JPN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "mitaii",
+            "noc": "JPN",
+            "name": "MitaII"
+          },
+          "score": 1494
+        },
+        {
+          "id": "14681",
+          "name": "Carlos Braniff Corneso",
+          "noc": "MEX",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "nausikaa-4",
+            "noc": "MEX",
+            "name": "Nausikaa 4"
+          },
+          "score": 1424
+        },
+        {
+          "id": "39665",
+          "name": "Andrs Gerard",
+          "noc": "MEX",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "nausikaa-4",
+            "noc": "MEX",
+            "name": "Nausikaa 4"
+          },
+          "score": 1424
+        },
+        {
+          "id": "23862",
+          "name": "Luigi Croce",
+          "noc": "ITA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "umberta-v",
+            "noc": "ITA",
+            "name": "Umberta V"
+          },
+          "score": 1423
+        },
+        {
+          "id": "104348",
+          "name": "Luigi Saidelli",
+          "noc": "ITA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "umberta-v",
+            "noc": "ITA",
+            "name": "Umberta V"
+          },
+          "score": 1423
+        },
+        {
+          "id": "17605",
+          "name": "Daniel Camejo Octavio",
+          "noc": "VEN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "espuma-del-mar",
+            "noc": "VEN",
+            "name": "Espuma del Mar"
+          },
+          "score": 1356
+        },
+        {
+          "id": "34509",
+          "name": "Juan Feld Szanto",
+          "noc": "VEN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "espuma-del-mar",
+            "noc": "VEN",
+            "name": "Espuma del Mar"
+          },
+          "score": 1356
+        },
+        {
+          "id": "3576",
+          "name": "An Dandara",
+          "noc": "CAM",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "gyoshuii",
+            "noc": "CAM",
+            "name": "GyoshuII"
+          },
+          "score": 202
+        },
+        {
+          "id": "60291",
+          "name": "Kim Tal",
+          "noc": "CAM",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "gyoshuii",
+            "noc": "CAM",
+            "name": "GyoshuII"
+          },
+          "score": 202
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "resultLabel": "Poäng",
+      "date": "1964-10-21"
+    },
+    {
+      "event": "Sailing Mixed One Person Dinghy",
+      "title": "Finnjolle, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9733",
+      "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "64738",
+          "name": "Wilhelm \"Willi\" Kuhweide",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 7638
+        },
+        {
+          "id": "8106",
+          "name": "Peter Jones Barrett",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 6373
+        },
+        {
+          "id": "130947",
+          "name": "Henning Nrgaard Wind",
+          "noc": "DEN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 6190
+        },
+        {
+          "id": "74331",
+          "name": "Peter Garth Mander",
+          "noc": "NZL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 5684
+        },
+        {
+          "id": "99155",
+          "name": "Hubert Raudaschl",
+          "noc": "AUT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 5405
+        },
+        {
+          "id": "103890",
+          "name": "Colin Stirling Ryrie",
+          "noc": "AUS",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 5273
+        },
+        {
+          "id": "15679",
+          "name": "Jrg Bruder",
+          "noc": "BRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 4956
+        },
+        {
+          "id": "63283",
+          "name": "Panagiotis Koulingas",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 4546
+        },
+        {
+          "id": "27948",
+          "name": "Grard Devillard",
+          "noc": "FRA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 4528
+        },
+        {
+          "id": "85171",
+          "name": "Andr Nelis",
+          "noc": "BEL",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 4210
+        },
+        {
+          "id": "60648",
+          "name": "Bruce Robert William Kirby",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 4178
+        },
+        {
+          "id": "122424",
+          "name": "Aleksander Tutelov",
+          "noc": "URS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 3774
+        },
+        {
+          "id": "35384",
+          "name": "Gyrgy Finczy",
+          "noc": "HUN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 3771
+        },
+        {
+          "id": "53224",
+          "name": "Boris Alvar Jacobson",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 3692
+        },
+        {
+          "id": "55896",
+          "name": "Per Hans Ernst Jordbakke",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 3687
+        },
+        {
+          "id": "130518",
+          "name": "Hans Willems",
+          "noc": "NED",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 3281
+        },
+        {
+          "id": "77513",
+          "name": "Michael McFadden",
+          "noc": "ZIM",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 3121
+        },
+        {
+          "id": "125695",
+          "name": "Miroslav Vejvoda",
+          "noc": "TCH",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 3070
+        },
+        {
+          "id": "28919",
+          "name": "Hlder Teotnio Pacheco Soares d'Oliveira",
+          "noc": "POR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 2591
+        },
+        {
+          "id": "49820",
+          "name": "Jay Cameron Hooper",
+          "noc": "BER",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "score": 2489
+        },
+        {
+          "id": "132270",
+          "name": "Takashi Yamada",
+          "noc": "JPN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "score": 2486
+        },
+        {
+          "id": "104223",
+          "name": "Brian Linford Saffrey-Cooper",
+          "noc": "GBR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "score": 2445
+        },
+        {
+          "id": "49821",
+          "name": "John Patrick A. \"Johnny\" Hooper",
+          "noc": "IRL",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "score": 2000
+        },
+        {
+          "id": "22890",
+          "name": "Peter Cooke",
+          "noc": "KEN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "score": 1867
+        },
+        {
+          "id": "56770",
+          "name": "Haluk Kak",
+          "noc": "TUR",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "score": 1863
+        },
+        {
+          "id": "13164",
+          "name": "Ricardo Manuel Boneo Campos",
+          "noc": "ARG",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "score": 1583
+        },
+        {
+          "id": "88561",
+          "name": "Juan Olabarri de la Sota",
+          "noc": "ESP",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "score": 1532
+        },
+        {
+          "id": "115064",
+          "name": "Alan Stevens",
+          "noc": "HKG",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "score": 1449
+        },
+        {
+          "id": "14384",
+          "name": "Karsten Konrad Wilhelm Boysen Halblaub",
+          "noc": "VEN",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "score": 1190
+        },
+        {
+          "id": "57251",
+          "name": "Rachot Kanjanavanit",
+          "noc": "THA",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "score": 973
+        },
+        {
+          "id": "121323",
+          "name": "Juan Rafael Torruella del Valle, Sr.",
+          "noc": "PUR",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "score": 958
+        },
+        {
+          "id": "89579",
+          "name": "Fernando Ortz Monasterio",
+          "noc": "MEX",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "score": 785
+        },
+        {
+          "id": "121445",
+          "name": "Touch Kim Sy",
+          "noc": "CAM",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "score": 357
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "resultLabel": "Poäng",
+      "date": "1964-10-21"
+    },
+    {
+      "event": "Sailing Mixed Three Person Keelboat",
+      "title": "Dragon, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9772",
+      "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "10769",
+          "name": "Ole Valdemar Henrik Berntsen",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "white-lady",
+            "noc": "DEN",
+            "name": "White Lady"
+          },
+          "score": 5854
+        },
+        {
+          "id": "96556",
+          "name": "Ole Poulsen (-Van der Heide)",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "white-lady",
+            "noc": "DEN",
+            "name": "White Lady"
+          },
+          "score": 5854
+        },
+        {
+          "id": "127294",
+          "name": "Christian Robert von Blow af Radum",
+          "noc": "DEN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "white-lady",
+            "noc": "DEN",
+            "name": "White Lady"
+          },
+          "score": 5854
+        },
+        {
+          "id": "1442",
+          "name": "Peter Ahrendt",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mutafo",
+            "noc": "GER",
+            "name": "Mutafo"
+          },
+          "score": 5826
+        },
+        {
+          "id": "71535",
+          "name": "Wilfried Lorenz",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mutafo",
+            "noc": "GER",
+            "name": "Mutafo"
+          },
+          "score": 5826
+        },
+        {
+          "id": "78768",
+          "name": "Ulrich Mense",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "mutafo",
+            "noc": "GER",
+            "name": "Mutafo"
+          },
+          "score": 5826
+        },
+        {
+          "id": "26860",
+          "name": "Richard Burke \"Dick\" Deaver",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "aphrodite",
+            "noc": "USA",
+            "name": "Aphrodite"
+          },
+          "score": 5523
+        },
+        {
+          "id": "86999",
+          "name": "Lowell Orton North",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "aphrodite",
+            "noc": "USA",
+            "name": "Aphrodite"
+          },
+          "score": 5523
+        },
+        {
+          "id": "101947",
+          "name": "Charles Sinclair \"Charlie\" Rogers",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "aphrodite",
+            "noc": "USA",
+            "name": "Aphrodite"
+          },
+          "score": 5523
+        },
+        {
+          "id": "46171",
+          "name": "Jeremy David Harris",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "andromeda",
+            "noc": "GBR",
+            "name": "Andromeda"
+          },
+          "score": 5090
+        },
+        {
+          "id": "91784",
+          "name": "Edwin Martin Parry",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "andromeda",
+            "noc": "GBR",
+            "name": "Andromeda"
+          },
+          "score": 5090
+        },
+        {
+          "id": "99357",
+          "name": "Peter John Chorley Reade",
+          "noc": "GBR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "andromeda",
+            "noc": "GBR",
+            "name": "Andromeda"
+          },
+          "score": 5090
+        },
+        {
+          "id": "22944",
+          "name": "Edmund Kirkland \"Kirk\" Cooper",
+          "noc": "BER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "oleander-xii",
+            "noc": "BER",
+            "name": "Oleander XII"
+          },
+          "score": 5055
+        },
+        {
+          "id": "110733",
+          "name": "Eugene Scott \"Penny\" Simmons",
+          "noc": "BER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "oleander-xii",
+            "noc": "BER",
+            "name": "Oleander XII"
+          },
+          "score": 5055
+        },
+        {
+          "id": "112613",
+          "name": "Conrad Paul Soares",
+          "noc": "BER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "oleander-xii",
+            "noc": "BER",
+            "name": "Oleander XII"
+          },
+          "score": 5055
+        },
+        {
+          "id": "37661",
+          "name": "Sergio Furlan",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argeste",
+            "noc": "ITA",
+            "name": "Argeste"
+          },
+          "score": 4636
+        },
+        {
+          "id": "92807",
+          "name": "Annibale Pelaschiar",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argeste",
+            "noc": "ITA",
+            "name": "Argeste"
+          },
+          "score": 4636
+        },
+        {
+          "id": "113286",
+          "name": "Sergio Sorrentino",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "argeste",
+            "noc": "ITA",
+            "name": "Argeste"
+          },
+          "score": 4636
+        },
+        {
+          "id": "31174",
+          "name": "Robert Bradford Eardley",
+          "noc": "BAH",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "guanahani",
+            "noc": "BAH",
+            "name": "Guanahani"
+          },
+          "score": 4294
+        },
+        {
+          "id": "58563",
+          "name": "Basil Trevor Kelly",
+          "noc": "BAH",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "guanahani",
+            "noc": "BAH",
+            "name": "Guanahani"
+          },
+          "score": 4294
+        },
+        {
+          "id": "58576",
+          "name": "Godfrey Kenneth Kelly",
+          "noc": "BAH",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "guanahani",
+            "noc": "BAH",
+            "name": "Guanahani"
+          },
+          "score": 4294
+        },
+        {
+          "id": "33166",
+          "name": "Odyssevs Eskitzoglou",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "proteus-ii",
+            "noc": "GRE",
+            "name": "Proteus II"
+          },
+          "score": 4188
+        },
+        {
+          "id": "73483",
+          "name": "Themistoklis Magoulas",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "proteus-ii",
+            "noc": "GRE",
+            "name": "Proteus II"
+          },
+          "score": 4188
+        },
+        {
+          "id": "133721",
+          "name": "Georgios Zaimis",
+          "noc": "GRE",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "proteus-ii",
+            "noc": "GRE",
+            "name": "Proteus II"
+          },
+          "score": 4188
+        },
+        {
+          "id": "2509",
+          "name": "Lev Borisovich Alekseyev",
+          "noc": "URS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "olen",
+            "noc": "URS",
+            "name": "Olen"
+          },
+          "score": 3996
+        },
+        {
+          "id": "86274",
+          "name": "Valery Nikolin",
+          "noc": "URS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "olen",
+            "noc": "URS",
+            "name": "Olen"
+          },
+          "score": 3996
+        },
+        {
+          "id": "109363",
+          "name": "Yury Sergeyevich Shavrin",
+          "noc": "URS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "olen",
+            "noc": "URS",
+            "name": "Olen"
+          },
+          "score": 3996
+        },
+        {
+          "id": "27143",
+          "name": "Jorge Alberto del Ro Slas",
+          "noc": "ARG",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tango",
+            "noc": "ARG",
+            "name": "Tango"
+          },
+          "score": 3682
+        },
+        {
+          "id": "101089",
+          "name": "Rodolfo Ricardo Rivademar Bravo",
+          "noc": "ARG",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tango",
+            "noc": "ARG",
+            "name": "Tango"
+          },
+          "score": 3682
+        },
+        {
+          "id": "104632",
+          "name": "Jorge Alberto Salas Chvez",
+          "noc": "ARG",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tango",
+            "noc": "ARG",
+            "name": "Tango"
+          },
+          "score": 3682
+        },
+        {
+          "id": "13868",
+          "name": "Edward \"Ed\" Botterell",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "serendipity",
+            "noc": "CAN",
+            "name": "Serendipity"
+          },
+          "score": 3459
+        },
+        {
+          "id": "72843",
+          "name": "Joseph James \"J. J.\" MacBrien",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "serendipity",
+            "noc": "CAN",
+            "name": "Serendipity"
+          },
+          "score": 3459
+        },
+        {
+          "id": "129011",
+          "name": "Lynn Alexander Watters",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "serendipity",
+            "noc": "CAN",
+            "name": "Serendipity"
+          },
+          "score": 3459
+        },
+        {
+          "id": "22912",
+          "name": "John Malcolm Coon",
+          "noc": "AUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cambria",
+            "noc": "AUS",
+            "name": "Cambria"
+          },
+          "score": 3243
+        },
+        {
+          "id": "29924",
+          "name": "Graham Horace Drane",
+          "noc": "AUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cambria",
+            "noc": "AUS",
+            "name": "Cambria"
+          },
+          "score": 3243
+        },
+        {
+          "id": "97823",
+          "name": "Ian Myron Quartermain",
+          "noc": "AUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "cambria",
+            "noc": "AUS",
+            "name": "Cambria"
+          },
+          "score": 3243
+        },
+        {
+          "id": "55785",
+          "name": "Jan Marinus Jongkind",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "barco-deloro",
+            "noc": "NED",
+            "name": "Barco Deloro"
+          },
+          "score": 3218
+        },
+        {
+          "id": "107387",
+          "name": "Hendrik Jacobus \"Henny\" Scholtz",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "barco-deloro",
+            "noc": "NED",
+            "name": "Barco Deloro"
+          },
+          "score": 3218
+        },
+        {
+          "id": "124559",
+          "name": "Willem Paul \"Wim\" van Duyl",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "barco-deloro",
+            "noc": "NED",
+            "name": "Barco Deloro"
+          },
+          "score": 3218
+        },
+        {
+          "id": "129048",
+          "name": "Dirk \"Dick\" Wayboer",
+          "noc": "NED",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "barco-deloro",
+            "noc": "NED",
+            "name": "Barco Deloro"
+          },
+          "score": 3218
+        },
+        {
+          "id": "49449",
+          "name": "Styrbjrn John Robert Holm",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kuling",
+            "noc": "SWE",
+            "name": "Kuling"
+          },
+          "score": 2601
+        },
+        {
+          "id": "56705",
+          "name": "Bo Gunnarsson Kaiser",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kuling",
+            "noc": "SWE",
+            "name": "Kuling"
+          },
+          "score": 2601
+        },
+        {
+          "id": "108963",
+          "name": "Arne Carl Gustaf Settergren",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kuling",
+            "noc": "SWE",
+            "name": "Kuling"
+          },
+          "score": 2601
+        },
+        {
+          "id": "10057",
+          "name": "Knut Sverre Bengtson",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "monica",
+            "noc": "NOR",
+            "name": "Monica"
+          },
+          "score": 2067
+        },
+        {
+          "id": "72578",
+          "name": "Egil Normann Ly",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "monica",
+            "noc": "NOR",
+            "name": "Monica"
+          },
+          "score": 2067
+        },
+        {
+          "id": "111620",
+          "name": "Isak Morits Skaugen",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "monica",
+            "noc": "NOR",
+            "name": "Monica"
+          },
+          "score": 2067
+        },
+        {
+          "id": "8518",
+          "name": "Joaquim Antnio Vasco Leite Pereira de Melo Ferreira Pinto Basto",
+          "noc": "POR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifo-iv",
+            "noc": "POR",
+            "name": "Grifo IV"
+          },
+          "score": 1804
+        },
+        {
+          "id": "26570",
+          "name": "Eduardo Pedro Brando de Melo de Magalhes Guedes de Queiroz",
+          "noc": "POR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifo-iv",
+            "noc": "POR",
+            "name": "Grifo IV"
+          },
+          "score": 1804
+        },
+        {
+          "id": "34978",
+          "name": "Carlos Francisco Jos de Borja Cabral da Cmara Ribeiro Ferreira",
+          "noc": "POR",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifo-iv",
+            "noc": "POR",
+            "name": "Grifo IV"
+          },
+          "score": 1804
+        },
+        {
+          "id": "37629",
+          "name": "Tadashi Funaoka",
+          "noc": "JPN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-v",
+            "noc": "JPN",
+            "name": "Miss Nippon V"
+          },
+          "score": 1762
+        },
+        {
+          "id": "49921",
+          "name": "Teruyuki Horie",
+          "noc": "JPN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-v",
+            "noc": "JPN",
+            "name": "Miss Nippon V"
+          },
+          "score": 1762
+        },
+        {
+          "id": "118361",
+          "name": "Saburo Tanamachi",
+          "noc": "JPN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-v",
+            "noc": "JPN",
+            "name": "Miss Nippon V"
+          },
+          "score": 1762
+        },
+        {
+          "id": "26276",
+          "name": "Mauricio de la Lama",
+          "noc": "MEX",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "acipactli",
+            "noc": "MEX",
+            "name": "Acipactli"
+          },
+          "score": 1632
+        },
+        {
+          "id": "37141",
+          "name": "Juan Frias",
+          "noc": "MEX",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "acipactli",
+            "noc": "MEX",
+            "name": "Acipactli"
+          },
+          "score": 1632
+        },
+        {
+          "id": "96982",
+          "name": "Francisco Eduardo Prieto Lpez",
+          "noc": "MEX",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "acipactli",
+            "noc": "MEX",
+            "name": "Acipactli"
+          },
+          "score": 1632
+        },
+        {
+          "id": "22950",
+          "name": "Paul P. J. Cooper",
+          "noc": "HKG",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "phoenix",
+            "noc": "HKG",
+            "name": "Phoenix"
+          },
+          "score": 1461
+        },
+        {
+          "id": "91548",
+          "name": "John Mitchell Park",
+          "noc": "HKG",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "phoenix",
+            "noc": "HKG",
+            "name": "Phoenix"
+          },
+          "score": 1461
+        },
+        {
+          "id": "122756",
+          "name": "William Turnbull",
+          "noc": "HKG",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "phoenix",
+            "noc": "HKG",
+            "name": "Phoenix"
+          },
+          "score": 1461
+        },
+        {
+          "id": "24594",
+          "name": "Robert Gordon \"Rob\" D'Alton",
+          "noc": "IRL",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "akatonbo",
+            "noc": "IRL",
+            "name": "Akatonbo"
+          },
+          "score": 1331
+        },
+        {
+          "id": "58543",
+          "name": "Edward Joseph \"Eddie\" Kelliher",
+          "noc": "IRL",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "akatonbo",
+            "noc": "IRL",
+            "name": "Akatonbo"
+          },
+          "score": 1331
+        },
+        {
+          "id": "73491",
+          "name": "Harry Maguire",
+          "noc": "IRL",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "akatonbo",
+            "noc": "IRL",
+            "name": "Akatonbo"
+          },
+          "score": 1331
+        },
+        {
+          "id": "56335",
+          "name": "Feliciano Juntareal",
+          "noc": "PHI",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kalayaan",
+            "noc": "PHI",
+            "name": "Kalayaan"
+          },
+          "score": 1056
+        },
+        {
+          "id": "96921",
+          "name": "Fausto Preysler",
+          "noc": "PHI",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kalayaan",
+            "noc": "PHI",
+            "name": "Kalayaan"
+          },
+          "score": 1056
+        },
+        {
+          "id": "126633",
+          "name": "Jess Mara Villareal",
+          "noc": "PHI",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "kalayaan",
+            "noc": "PHI",
+            "name": "Kalayaan"
+          },
+          "score": 1056
+        },
+        {
+          "id": "4959",
+          "name": "Prateep Areerob",
+          "noc": "THA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "linglom",
+            "noc": "THA",
+            "name": "Linglom"
+          },
+          "score": 846
+        },
+        {
+          "id": "11192",
+          "name": "Arunee Bhanubandh (Chultakosin-)",
+          "noc": "THA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "linglom",
+            "noc": "THA",
+            "name": "Linglom"
+          },
+          "score": 846
+        },
+        {
+          "id": "11193",
+          "name": "Birabongse Bhanudej Bhanubandh",
+          "noc": "THA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "linglom",
+            "noc": "THA",
+            "name": "Linglom"
+          },
+          "score": 846
+        },
+        {
+          "id": "47721",
+          "name": "Steven Michael Henriques",
+          "noc": "JAM",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-iv",
+            "noc": "JAM",
+            "name": "Miss Nippon IV"
+          },
+          "score": 832
+        },
+        {
+          "id": "60722",
+          "name": "Barton Gerald Kirkconnell",
+          "noc": "JAM",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-iv",
+            "noc": "JAM",
+            "name": "Miss Nippon IV"
+          },
+          "score": 832
+        },
+        {
+          "id": "118875",
+          "name": "Earl Taylor",
+          "noc": "JAM",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-nippon-iv",
+            "noc": "JAM",
+            "name": "Miss Nippon IV"
+          },
+          "score": 832
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "resultLabel": "Poäng",
+      "date": "1964-10-21",
+      "note": "Greklands slutpoäng är rättad till 4 188 enligt de sex delseglingar som räknades. I den tryckta rapporten står 5 188."
+    },
+    {
+      "event": "Sailing Mixed 5.5 metres",
+      "title": "5,5 meter, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9785",
+      "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "87000",
+          "name": "William Herbert \"Bill\" Northam",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "barrenjoey",
+            "noc": "AUS",
+            "name": "Barrenjoey"
+          },
+          "score": 5981
+        },
+        {
+          "id": "87953",
+          "name": "Peter Joseph O'Donnell",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "barrenjoey",
+            "noc": "AUS",
+            "name": "Barrenjoey"
+          },
+          "score": 5981
+        },
+        {
+          "id": "105771",
+          "name": "James Fred Robert \"Dick\" Sargeant",
+          "noc": "AUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "barrenjoey",
+            "noc": "AUS",
+            "name": "Barrenjoey"
+          },
+          "score": 5981
+        },
+        {
+          "id": "57617",
+          "name": "Ernst Arne Karlsson",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "rush-vii",
+            "noc": "SWE",
+            "name": "Rush VII"
+          },
+          "score": 5254
+        },
+        {
+          "id": "115508",
+          "name": "Sture Henrik Stork",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "rush-vii",
+            "noc": "SWE",
+            "name": "Rush VII"
+          },
+          "score": 5254
+        },
+        {
+          "id": "120060",
+          "name": "Lars Einar Vilhelm Thrn",
+          "noc": "SWE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "rush-vii",
+            "noc": "SWE",
+            "name": "Rush VII"
+          },
+          "score": 5254
+        },
+        {
+          "id": "8538",
+          "name": "Joseph Laws \"Joe\" Batchelder",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "bingo",
+            "noc": "USA",
+            "name": "Bingo"
+          },
+          "score": 5106
+        },
+        {
+          "id": "77898",
+          "name": "John Joseph \"Don\" McNamara, Jr.",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "bingo",
+            "noc": "USA",
+            "name": "Bingo"
+          },
+          "score": 5106
+        },
+        {
+          "id": "108058",
+          "name": "Francis Paul \"Frank\" Scully, Jr.",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "bingo",
+            "noc": "USA",
+            "name": "Bingo"
+          },
+          "score": 5106
+        },
+        {
+          "id": "80149",
+          "name": "Massimo Minervini",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifone",
+            "noc": "ITA",
+            "name": "Grifone"
+          },
+          "score": 4738
+        },
+        {
+          "id": "94082",
+          "name": "Bruno Petronio",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifone",
+            "noc": "ITA",
+            "name": "Grifone"
+          },
+          "score": 4738
+        },
+        {
+          "id": "115704",
+          "name": "Agostino Straulino",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "grifone",
+            "noc": "ITA",
+            "name": "Grifone"
+          },
+          "score": 4738
+        },
+        {
+          "id": "62704",
+          "name": "Fritz A. Kopperschmidt",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "subbnboana",
+            "noc": "GER",
+            "name": "Subbnboana"
+          },
+          "score": 3057
+        },
+        {
+          "id": "74935",
+          "name": "Uwe Horst Konrad Mares",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "subbnboana",
+            "noc": "GER",
+            "name": "Subbnboana"
+          },
+          "score": 3057
+        },
+        {
+          "id": "99645",
+          "name": "Herbert Reich",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "subbnboana",
+            "noc": "GER",
+            "name": "Subbnboana"
+          },
+          "score": 3057
+        },
+        {
+          "id": "127882",
+          "name": "Eckart Johannes Wagner",
+          "noc": "GER",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "subbnboana",
+            "noc": "GER",
+            "name": "Subbnboana"
+          },
+          "score": 3057
+        },
+        {
+          "id": "34360",
+          "name": "Karl Peter Fazer",
+          "noc": "FIN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "chaje-ii",
+            "noc": "FIN",
+            "name": "Chaje II"
+          },
+          "score": 3039
+        },
+        {
+          "id": "43827",
+          "name": "Johan Erik Gullichsen",
+          "noc": "FIN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "chaje-ii",
+            "noc": "FIN",
+            "name": "Chaje II"
+          },
+          "score": 3039
+        },
+        {
+          "id": "104862",
+          "name": "Juhani Richard Salovaara",
+          "noc": "FIN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "chaje-ii",
+            "noc": "FIN",
+            "name": "Chaje II"
+          },
+          "score": 3039
+        },
+        {
+          "id": "72889",
+          "name": "Samuel Alexander \"Sandy\" MacDonald",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "state-vi",
+            "noc": "CAN",
+            "name": "State VI"
+          },
+          "score": 2955
+        },
+        {
+          "id": "111659",
+          "name": "G. Bernard \"Bernie\" Skinner",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "state-vi",
+            "noc": "CAN",
+            "name": "State VI"
+          },
+          "score": 2955
+        },
+        {
+          "id": "131563",
+          "name": "John Douglas \"Doug\" Woodward",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "state-vi",
+            "noc": "CAN",
+            "name": "State VI"
+          },
+          "score": 2955
+        },
+        {
+          "id": "36589",
+          "name": "Stein Arne Fyen",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram-iii",
+            "noc": "NOR",
+            "name": "Fram III"
+          },
+          "score": 2860
+        },
+        {
+          "id": "45925",
+          "name": "Crown Prince Harald",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram-iii",
+            "noc": "NOR",
+            "name": "Fram III"
+          },
+          "score": 2860
+        },
+        {
+          "id": "55075",
+          "name": "Eirik Johannessen",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "fram-iii",
+            "noc": "NOR",
+            "name": "Fram III"
+          },
+          "score": 2860
+        },
+        {
+          "id": "61579",
+          "name": "Percival Andrew \"Percy\" Knowles",
+          "noc": "BAH",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "john-b",
+            "noc": "BAH",
+            "name": "John B"
+          },
+          "score": 2713
+        },
+        {
+          "id": "98767",
+          "name": "George Leroy F. \"Roy\" Ramsay",
+          "noc": "BAH",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "john-b",
+            "noc": "BAH",
+            "name": "John B"
+          },
+          "score": 2713
+        },
+        {
+          "id": "117252",
+          "name": "Robert Hallam \"Bobby\" Symonette",
+          "noc": "BAH",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "john-b",
+            "noc": "BAH",
+            "name": "John B"
+          },
+          "score": 2713
+        },
+        {
+          "id": "42484",
+          "name": "Jean E. M. Graul",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "alain-iv",
+            "noc": "SUI",
+            "name": "Alain IV"
+          },
+          "score": 2474
+        },
+        {
+          "id": "98613",
+          "name": "Paul Ramelet",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "alain-iv",
+            "noc": "SUI",
+            "name": "Alain IV"
+          },
+          "score": 2474
+        },
+        {
+          "id": "102932",
+          "name": "Roger M. E. Rouge",
+          "noc": "SUI",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "alain-iv",
+            "noc": "SUI",
+            "name": "Alain IV"
+          },
+          "score": 2474
+        },
+        {
+          "id": "1512",
+          "name": "Robin Allingham Aisher",
+          "noc": "GBR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yeoman-xii",
+            "noc": "GBR",
+            "name": "Yeoman XII"
+          },
+          "score": 2443
+        },
+        {
+          "id": "27581",
+          "name": "Eric Denham",
+          "noc": "GBR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yeoman-xii",
+            "noc": "GBR",
+            "name": "Yeoman XII"
+          },
+          "score": 2443
+        },
+        {
+          "id": "53894",
+          "name": "Adrian Jardine",
+          "noc": "GBR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "yeoman-xii",
+            "noc": "GBR",
+            "name": "Yeoman XII"
+          },
+          "score": 2443
+        },
+        {
+          "id": "10771",
+          "name": "William Eldred Berntsen",
+          "noc": "DEN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "web-iii",
+            "noc": "DEN",
+            "name": "Web III"
+          },
+          "score": 2095
+        },
+        {
+          "id": "49444",
+          "name": "Per Holm",
+          "noc": "DEN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "web-iii",
+            "noc": "DEN",
+            "name": "Web III"
+          },
+          "score": 2095
+        },
+        {
+          "id": "66971",
+          "name": "Aage Carl Christian Lassen",
+          "noc": "DEN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "web-iii",
+            "noc": "DEN",
+            "name": "Web III"
+          },
+          "score": 2095
+        },
+        {
+          "id": "2479",
+          "name": "Konstantin Aleksandrov",
+          "noc": "URS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "druzhba",
+            "noc": "URS",
+            "name": "Druzhba"
+          },
+          "score": 1596
+        },
+        {
+          "id": "78425",
+          "name": "Konstantin Vasilyevich Melgunov",
+          "noc": "URS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "druzhba",
+            "noc": "URS",
+            "name": "Druzhba"
+          },
+          "score": 1596
+        },
+        {
+          "id": "133883",
+          "name": "Valentin Alekseyevich Zamotaykin",
+          "noc": "URS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "druzhba",
+            "noc": "URS",
+            "name": "Druzhba"
+          },
+          "score": 1596
+        },
+        {
+          "id": "44749",
+          "name": "Takeshi Hagiwara",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roy",
+            "noc": "JPN",
+            "name": "Roy"
+          },
+          "score": 1070
+        },
+        {
+          "id": "76573",
+          "name": "Fujiya Matsumoto",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roy",
+            "noc": "JPN",
+            "name": "Roy"
+          },
+          "score": 1070
+        },
+        {
+          "id": "133126",
+          "name": "Masao Yoshida",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "roy",
+            "noc": "JPN",
+            "name": "Roy"
+          },
+          "score": 1070
+        },
+        {
+          "id": "1253",
+          "name": "Luis Aguilar",
+          "noc": "MEX",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "xolotl",
+            "noc": "MEX",
+            "name": "Xolotl"
+          },
+          "score": 758
+        },
+        {
+          "id": "9556",
+          "name": "Iker Belausteguigoitia Arocena",
+          "noc": "MEX",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "xolotl",
+            "noc": "MEX",
+            "name": "Xolotl"
+          },
+          "score": 758
+        },
+        {
+          "id": "26277",
+          "name": "Vctor Manuel de la Lama",
+          "noc": "MEX",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "xolotl",
+            "noc": "MEX",
+            "name": "Xolotl"
+          },
+          "score": 758
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "resultLabel": "Poäng",
+      "date": "1964-10-21"
+    },
+    {
+      "event": "Sailing Mixed Two Person Heavyweight Dinghy",
+      "title": "Flying Dutchman, öppen klass",
+      "sourcePage": "https://www.olympedia.org/results/9759",
+      "source": "Tokyo 1964: historiska tävlingsresultat (https://www.olympedia.org/editions/16/sports/SAL)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "92637",
+          "name": "Helmer Orla Leif Pedersen",
+          "noc": "NZL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "pandora",
+            "noc": "NZL",
+            "name": "Pandora"
+          },
+          "score": 6255
+        },
+        {
+          "id": "129528",
+          "name": "Earle Leonard Wells",
+          "noc": "NZL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "pandora",
+            "noc": "NZL",
+            "name": "Pandora"
+          },
+          "score": 6255
+        },
+        {
+          "id": "82049",
+          "name": "Arthur William Crawford \"Tony\" Morgan",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "lady-c",
+            "noc": "GBR",
+            "name": "Lady C"
+          },
+          "score": 5556
+        },
+        {
+          "id": "83727",
+          "name": "Franklyn Keith Musto",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "lady-c",
+            "noc": "GBR",
+            "name": "Lady C"
+          },
+          "score": 5556
+        },
+        {
+          "id": "10256",
+          "name": "William Bruce \"Bill\" Bentsen",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "widgeon",
+            "noc": "USA",
+            "name": "Widgeon"
+          },
+          "score": 5158
+        },
+        {
+          "id": "78424",
+          "name": "Harry Clemens \"Buddy\" Melges, Jr.",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "widgeon",
+            "noc": "USA",
+            "name": "Widgeon"
+          },
+          "score": 5158
+        },
+        {
+          "id": "36026",
+          "name": "Hans Marius Fogh",
+          "noc": "DEN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-denmark-1964",
+            "noc": "DEN",
+            "name": "Miss Denmark 1964"
+          },
+          "score": 4500
+        },
+        {
+          "id": "93891",
+          "name": "Ole Erik Gunnar Petersen",
+          "noc": "DEN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "miss-denmark-1964",
+            "noc": "DEN",
+            "name": "Miss Denmark 1964"
+          },
+          "score": 4500
+        },
+        {
+          "id": "94860",
+          "name": "Viktor Vladimirovich Pilchin",
+          "noc": "URS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "almaz",
+            "noc": "URS",
+            "name": "Almaz"
+          },
+          "score": 4375
+        },
+        {
+          "id": "109508",
+          "name": "Aleksandr Sergeyevich Shelkovnikov",
+          "noc": "URS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "almaz",
+            "noc": "URS",
+            "name": "Almaz"
+          },
+          "score": 4375
+        },
+        {
+          "id": "26207",
+          "name": "Nicolaas Pieter \"Nico\" de Jong",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "daisy",
+            "noc": "NED",
+            "name": "Daisy"
+          },
+          "score": 4214
+        },
+        {
+          "id": "126025",
+          "name": "Gijsbertus \"Ben\" Verhagen",
+          "noc": "NED",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "daisy",
+            "noc": "NED",
+            "name": "Daisy"
+          },
+          "score": 4214
+        },
+        {
+          "id": "16192",
+          "name": "Marcel-Andr Buffet",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pigoule",
+            "noc": "FRA",
+            "name": "Pigoule"
+          },
+          "score": 3864
+        },
+        {
+          "id": "68397",
+          "name": "Alain-Franois Lehoerff",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pigoule",
+            "noc": "FRA",
+            "name": "Pigoule"
+          },
+          "score": 3864
+        },
+        {
+          "id": "35544",
+          "name": "Werner Fischer",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brigantia",
+            "noc": "AUT",
+            "name": "Brigantia"
+          },
+          "score": 3706
+        },
+        {
+          "id": "39364",
+          "name": "Karl Geiger",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "brigantia",
+            "noc": "AUT",
+            "name": "Brigantia"
+          },
+          "score": 3706
+        },
+        {
+          "id": "61886",
+          "name": "Einar Laurentius Koefoed",
+          "noc": "NOR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lucky",
+            "noc": "NOR",
+            "name": "Lucky"
+          },
+          "score": 3669
+        },
+        {
+          "id": "78201",
+          "name": "Hans Preben Mehren",
+          "noc": "NOR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "lucky",
+            "noc": "NOR",
+            "name": "Lucky"
+          },
+          "score": 3669
+        },
+        {
+          "id": "18042",
+          "name": "Mario Capio",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "aldebaran",
+            "noc": "ITA",
+            "name": "Aldebaran"
+          },
+          "score": 3664
+        },
+        {
+          "id": "105880",
+          "name": "Marco Enrico Sartori",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "aldebaran",
+            "noc": "ITA",
+            "name": "Aldebaran"
+          },
+          "score": 3664
+        },
+        {
+          "id": "16912",
+          "name": "Alan David Butler",
+          "noc": "ZIM",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "peri-ii",
+            "noc": "ZIM",
+            "name": "Peri II"
+          },
+          "score": 3648
+        },
+        {
+          "id": "23956",
+          "name": "Anthony James Crossley",
+          "noc": "ZIM",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "peri-ii",
+            "noc": "ZIM",
+            "name": "Peri II"
+          },
+          "score": 3648
+        },
+        {
+          "id": "47583",
+          "name": "Paul Franklin Henderson",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "syndi",
+            "noc": "CAN",
+            "name": "Syndi"
+          },
+          "score": 2947
+        },
+        {
+          "id": "68726",
+          "name": "Richard A. Lennox",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "syndi",
+            "noc": "CAN",
+            "name": "Syndi"
+          },
+          "score": 2947
+        },
+        {
+          "id": "39300",
+          "name": "Dietmar Gedde",
+          "noc": "GER",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tantalus",
+            "noc": "GER",
+            "name": "Tantalus"
+          },
+          "score": 2783
+        },
+        {
+          "id": "100081",
+          "name": "Eberhard Reschwamm",
+          "noc": "GER",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tantalus",
+            "noc": "GER",
+            "name": "Tantalus"
+          },
+          "score": 2783
+        },
+        {
+          "id": "25773",
+          "name": "John Gregory Dawe",
+          "noc": "AUS",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "diablo",
+            "noc": "AUS",
+            "name": "Diablo"
+          },
+          "score": 2379
+        },
+        {
+          "id": "131037",
+          "name": "Ian Charles Winter",
+          "noc": "AUS",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "diablo",
+            "noc": "AUS",
+            "name": "Diablo"
+          },
+          "score": 2379
+        },
+        {
+          "id": "76544",
+          "name": "Kenjiro Matsuda",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "riccar",
+            "noc": "JPN",
+            "name": "Riccar"
+          },
+          "score": 2166
+        },
+        {
+          "id": "117773",
+          "name": "Yasutoshi Tagami",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "riccar",
+            "noc": "JPN",
+            "name": "Riccar"
+          },
+          "score": 2166
+        },
+        {
+          "id": "47604",
+          "name": "Klaus Hendriksen",
+          "noc": "BRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vento-sul",
+            "noc": "BRA",
+            "name": "Vento Sul"
+          },
+          "score": 2147
+        },
+        {
+          "id": "101617",
+          "name": "Joaquim Roderbourg",
+          "noc": "BRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "vento-sul",
+            "noc": "BRA",
+            "name": "Vento Sul"
+          },
+          "score": 2147
+        },
+        {
+          "id": "17010",
+          "name": "Michel S. R. Buzzi",
+          "noc": "SUI",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pousse-moi-pas-vii",
+            "noc": "SUI",
+            "name": "Pousse-Moi Pas VII"
+          },
+          "score": 1780
+        },
+        {
+          "id": "99979",
+          "name": "Jean-Pierre Renevier",
+          "noc": "SUI",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "pousse-moi-pas-vii",
+            "noc": "SUI",
+            "name": "Pousse-Moi Pas VII"
+          },
+          "score": 1780
+        },
+        {
+          "id": "56896",
+          "name": "Lars Gunnar Kll",
+          "noc": "SWE",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hayama",
+            "noc": "SWE",
+            "name": "Hayama"
+          },
+          "score": 1561
+        },
+        {
+          "id": "56897",
+          "name": "Stig Lennart Kll",
+          "noc": "SWE",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "hayama",
+            "noc": "SWE",
+            "name": "Hayama"
+          },
+          "score": 1561
+        },
+        {
+          "id": "8167",
+          "name": "Cordell Hull Barrow",
+          "noc": "TTO",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "firebird-ii",
+            "noc": "TTO",
+            "name": "Firebird II"
+          },
+          "score": 1070
+        },
+        {
+          "id": "8169",
+          "name": "Rawle Hamilton D. Barrow",
+          "noc": "TTO",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "firebird-ii",
+            "noc": "TTO",
+            "name": "Firebird II"
+          },
+          "score": 1070
+        },
+        {
+          "id": "1604",
+          "name": "Metin Akdurak",
+          "noc": "TUR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "turkey",
+            "noc": "TUR",
+            "name": "Turkey"
+          },
+          "score": 895
+        },
+        {
+          "id": "5326",
+          "name": "Erdoan Arsal",
+          "noc": "TUR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "turkey",
+            "noc": "TUR",
+            "name": "Turkey"
+          },
+          "score": 895
+        },
+        {
+          "id": "41651",
+          "name": "Sergio S. Gonzlez Karg",
+          "noc": "MEX",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tlaloc",
+            "noc": "MEX",
+            "name": "Tlaloc"
+          },
+          "score": 845
+        },
+        {
+          "id": "108875",
+          "name": "Alfonso Serrano",
+          "noc": "MEX",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "tlaloc",
+            "noc": "MEX",
+            "name": "Tlaloc"
+          },
+          "score": 845
+        }
+      ],
+      "resultProfile": "tokyo-1964-results",
+      "resultLabel": "Poäng",
+      "date": "1964-10-21"
+    }
+  ]
+}
