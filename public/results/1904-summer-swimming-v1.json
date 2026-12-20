@@ -63,6 +63,232 @@
       "resultLabel": "Distans (m)",
       "date": "1904-09-05",
       "note": "Olympedia klassar längddykning som simhopp; i arkivets grunddata ligger grenen under simning."
+    },
+    {
+      "event": "Swimming Men's 50 yard Freestyle",
+      "title": "50 yard frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4453",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "127339",
+          "name": "Zoltán Halmay",
+          "noc": "HUN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "28.0"
+        },
+        {
+          "id": "67596",
+          "name": "Scott Leary",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "28.6"
+        },
+        {
+          "id": "25215",
+          "name": "Charlie Daniels",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "39088",
+          "name": "David Gaul",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "41713",
+          "name": "Budd Goodwin",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "120070",
+          "name": "Ray Thorne",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-06",
+      "note": "Finalen gick till omsimning efter delad första tid; omsimningstiderna visas där de är kända."
+    },
+    {
+      "event": "Swimming Men's 100 yard Freestyle",
+      "title": "100 yard frisim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4458",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "127339",
+          "name": "Zoltán Halmay",
+          "noc": "HUN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:02.8"
+        },
+        {
+          "id": "25215",
+          "name": "Charlie Daniels",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "67596",
+          "name": "Scott Leary",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "39088",
+          "name": "David Gaul",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "45355",
+          "name": "David Hammond",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "41713",
+          "name": "Budd Goodwin",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-05"
+    },
+    {
+      "event": "Swimming Men's 100 Yard Backstroke",
+      "title": "100 yard ryggsim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4467",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "14482",
+          "name": "Walter Brack",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:16.8"
+        },
+        {
+          "id": "49136",
+          "name": "Georg Hoffmann",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "133620",
+          "name": "Georg Zacharias",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "89564",
+          "name": "Bill Orthwein",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "id": "117085",
+          "name": "Edwin Swatek",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        },
+        {
+          "id": "45355",
+          "name": "David Hammond",
+          "noc": "USA",
+          "rank": null,
+          "status": "AC",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-06"
+    },
+    {
+      "event": "Swimming Men's 440 Yard Breaststroke",
+      "title": "440 yard bröstsim, herrar",
+      "sourcePage": "https://www.olympedia.org/results/4468",
+      "source": "St. Louis 1904: Olympedias grentabeller (https://www.olympedia.org/editions/3/result)",
+      "resultType": "time",
+      "rows": [
+        {
+          "id": "133620",
+          "name": "Georg Zacharias",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "7:23.6"
+        },
+        {
+          "id": "14482",
+          "name": "Walter Brack",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver"
+        },
+        {
+          "id": "45556",
+          "name": "Jam Handy",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze"
+        },
+        {
+          "id": "49136",
+          "name": "Georg Hoffmann",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": ""
+        }
+      ],
+      "resultProfile": "stlouis-1904-results",
+      "date": "1904-09-07"
     }
   ]
 }
