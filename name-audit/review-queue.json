@@ -278,6 +278,103 @@
       "registry_present": false,
       "status": "open"
     },
+    "BIH:105723": {
+      "candidates": [
+        {
+          "birthYear": 1956,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "105723",
+          "medalist": false,
+          "name": "Zlatan Saračević",
+          "noc": "BIH",
+          "olympediaId": "65384",
+          "original": "Zlatan Saraevi",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q207131",
+          "sport": "Athletics",
+          "year": "1992"
+        },
+        {
+          "birthYear": 1956,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "105723",
+          "medalist": false,
+          "name": "Zlatan Saraĉeviĉ",
+          "noc": "BIH",
+          "olympediaId": "65384",
+          "original": "Zlatan Saraevi",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q207131",
+          "sport": "Athletics",
+          "year": "1992"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "105723",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "BIH",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "BIH:19376": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "19376",
+          "medalist": false,
+          "name": "Larisa Cerić",
+          "noc": "BIH",
+          "olympediaId": "129162",
+          "original": "Larisa Ceri",
+          "reason": "raw_name_collision",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q17161136",
+          "sport": "Judo",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "19376",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "BIH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "BIH:95337": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "95337",
+          "medalist": false,
+          "name": "Mladen Plakalović",
+          "noc": "BIH",
+          "olympediaId": "118815",
+          "original": "Mladen Plakalovi",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q3432406",
+          "sport": "Cross Country Skiing",
+          "year": "2010"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "95337",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "BIH",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "BRA:38578": {
       "candidates": [
         {
@@ -1709,6 +1806,62 @@
       "id": "19587",
       "last_seen": "2026-12-18T17:01:13.181629+00:00",
       "noc": "ECU",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ESA:35242": {
+      "candidates": [
+        {
+          "birthYear": 1985,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "35242",
+          "medalist": false,
+          "name": "Carlos Figueroa-Alarcón",
+          "noc": "ESA",
+          "olympediaId": "126054",
+          "original": "Carlos Figueroa Alarcn",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q2107289",
+          "sport": "Judo",
+          "year": "2012"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "35242",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "ESA",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
+    "ESA:75711": {
+      "candidates": [
+        {
+          "birthYear": 1971,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "75711",
+          "medalist": false,
+          "name": "Henry (\"Donald\") Martínez",
+          "noc": "ESA",
+          "olympediaId": "1860",
+          "original": "Henry \"Donald\" Martnez",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q5725565",
+          "sport": "Boxing",
+          "year": "1988"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "75711",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "ESA",
       "reasons": [
         "punctuation_or_order_change"
       ],
@@ -11753,6 +11906,47 @@
       "registry_present": false,
       "status": "open"
     },
+    "VIE:48952": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "48952",
+          "medalist": false,
+          "name": "Hồ Thị Lỷ",
+          "noc": "VIE",
+          "olympediaId": "132234",
+          "original": "H Th L",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q27049286",
+          "sport": "Rowing",
+          "year": "2016"
+        },
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "48952",
+          "medalist": false,
+          "name": "Hồ Thị Lý",
+          "noc": "VIE",
+          "olympediaId": "132234",
+          "original": "H Th L",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q27049286",
+          "sport": "Rowing",
+          "year": "2016"
+        }
+      ],
+      "first_seen": "2026-12-20T07:04:26.231087+00:00",
+      "id": "48952",
+      "last_seen": "2026-12-20T07:04:26.231087+00:00",
+      "noc": "VIE",
+      "reasons": [
+        "ambiguous_reference"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "YUG:110418": {
       "candidates": [
         {
@@ -11988,5 +12182,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-20T01:26:59.786397+00:00"
+  "updated": "2026-12-20T07:04:26.231087+00:00"
 }
