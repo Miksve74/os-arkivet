@@ -182,6 +182,19 @@
       "reference_people": 972,
       "reference_rows": 2429
     },
+    "BOH": {
+      "added": 9,
+      "attempts": 1,
+      "candidates": 9,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-21T00:22:28.457392+00:00",
+      "quality_version": 2,
+      "raw_ids": 66,
+      "reference_people": 16,
+      "reference_rows": 33
+    },
     "BOL": {
       "added": 5,
       "attempts": 1,
@@ -483,12 +496,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 6,
+      "attempts": 7,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-20T17:51:32.832247+00:00",
+      "last_run": "2026-12-21T00:22:28.457392+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -1066,6 +1079,19 @@
       "reference_people": 103,
       "reference_rows": 194
     },
+    "NCA": {
+      "added": 6,
+      "attempts": 1,
+      "candidates": 6,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-21T00:22:28.457392+00:00",
+      "quality_version": 2,
+      "raw_ids": 107,
+      "reference_people": 57,
+      "reference_rows": 105
+    },
     "NED": {
       "added": 9,
       "attempts": 3,
@@ -1130,6 +1156,19 @@
       "raw_ids": 375,
       "reference_people": 343,
       "reference_rows": 459
+    },
+    "PAN": {
+      "added": 3,
+      "attempts": 1,
+      "candidates": 3,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-21T00:22:28.457392+00:00",
+      "quality_version": 2,
+      "raw_ids": 97,
+      "reference_people": 103,
+      "reference_rows": 162
     },
     "PAR": {
       "added": 3,
@@ -1366,11 +1405,17 @@
       "reference_rows": 915
     },
     "SRI": {
-      "attempts": 1,
-      "complete": false,
-      "last_error": "SRI: time budget; resume 2005-2007",
-      "last_run": "2026-12-20T21:04:21.865317+00:00",
-      "quality_version": 2
+      "added": 0,
+      "attempts": 2,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-21T00:22:28.457392+00:00",
+      "quality_version": 2,
+      "raw_ids": 106,
+      "reference_people": 108,
+      "reference_rows": 226
     },
     "SUI": {
       "added": 292,
@@ -1673,30 +1718,25 @@
     }
   },
   "last_batch": {
-    "added": 41,
-    "candidates": 48,
-    "created": "2026-12-20T21:04:21.865317+00:00",
-    "errors": [
-      {
-        "error": "SRI: time budget; resume 2005-2007",
-        "noc": "SRI"
-      }
-    ],
-    "held": 7
+    "added": 18,
+    "candidates": 18,
+    "created": "2026-12-21T00:22:28.457392+00:00",
+    "errors": [],
+    "held": 0
   },
   "metrics": {
-    "coverage_gated_countries": 125,
+    "coverage_gated_countries": 129,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
     "open_review_cases": 413,
     "open_review_unique_ids": 413,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8804,
-    "registered_correction_entries": 8806,
-    "unique_ids_in_coverage_gated_countries": 148800,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 148800,
-    "unique_ids_not_yet_in_coverage_gated_countries": 8577,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 8577
+    "registered_corrected_unique_raw_ids": 8822,
+    "registered_correction_entries": 8824,
+    "unique_ids_in_coverage_gated_countries": 149157,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 149157,
+    "unique_ids_not_yet_in_coverage_gated_countries": 8220,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 8220
   },
   "schema": 1
 }
