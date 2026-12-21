@@ -1,0 +1,1238 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 final results, IBU-hosted original SOCOG report; revised per IOC/CAS: https://www.olympics.com/ioc/news/events-from-sochi-2014-and-tokyo-2020-to-have-medals-and-diplomas-reallocated",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf",
+  "rights": "Individual factual results, national team rosters, places, times and statuses only; no source layout, prose, logos or protected imagery.",
+  "sourceVerified": true,
+  "note": "Reviderad efter Rysslands diskvalifikation (CAS 2020, IOK 19 maj 2022). Norge silver och Tjeckien brons. Frankrike bröt; fyra lag varvades.",
+  "events": [
+    {
+      "event": "Biathlon Women's 4 x 6 kilometres Relay",
+      "title": "Damernas stafett 4 × 6 km",
+      "sourcePage": "1–2",
+      "date": "2014-02-21",
+      "complete": true,
+      "expectedRows": 68,
+      "resultType": "time",
+      "resultLabel": "Lagtid",
+      "resultProfile": "sochi-2014-biathlon-relay-verified",
+      "note": "Reviderad efter Rysslands diskvalifikation (CAS 2020, IOK 19 maj 2022). Norge silver och Tjeckien brons. Frankrike bröt; fyra lag varvades.",
+      "rows": [
+        {
+          "id": "108541",
+          "name": "Vita Semerenko",
+          "noc": "UKR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:10:02.5",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "108541",
+            "rawName": "Viktoriya Oleksandrivna \"Vita\" Semerenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 2-1: SEMERENKO Vita (UKR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "31127",
+          "name": "Juliya Dzhyma",
+          "noc": "UKR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:10:02.5",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "31127",
+            "rawName": "Yuliya Valentynivna Dzhyma",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 2-2: DZHYMA Juliya (UKR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "108540",
+          "name": "Valj Semerenko",
+          "noc": "UKR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:10:02.5",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "108540",
+            "rawName": "Valentyna Oleksandrivna \"Valj\" Semerenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 2-3: SEMERENKO Valj (UKR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "94648",
+          "name": "Olena Pidhrushna",
+          "noc": "UKR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:10:02.5",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "94648",
+            "rawName": "Olena Mykhailivna Pidhrushna",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 2-4: PIDHRUSHNA Olena (UKR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "49953",
+          "name": "Fanny Welle-Strand Horn",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:10:40.1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "49953",
+            "rawName": "Fanny Welle-Strand Horn (-Birkeland)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 4-1: HORN Fanny Welle-Strand (NOR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; https://www.olympedia.org/athletes/128185."
+          }
+        },
+        {
+          "id": "31342",
+          "name": "Tiril Eckhoff",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:10:40.1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "31342",
+            "rawName": "Tiril Kampenhaug Eckhoff",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 4-2: ECKHOFF Tiril (NOR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "35738",
+          "name": "Ann Kristin Aafedt Flatland",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:10:40.1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "10467",
+          "name": "Tora Berger",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:10:40.1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "10467",
+            "rawName": "Tora Berger (-Tveldal)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 4-4: BERGER Tora (NOR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "97626",
+          "name": "Eva Puskarcikova",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:11:25.7",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "97626",
+            "rawName": "Eva Puskarkov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 10-1: PUSKARCIKOVA Eva (CZE); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "113417",
+          "name": "Gabriela Soukalova",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:11:25.7",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "113417",
+            "rawName": "Gabriela Soukalov (-Koukalov)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 10-2: SOUKALOVA Gabriela (CZE); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "66322",
+          "name": "Jitka Landova",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:11:25.7",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "66322",
+            "rawName": "Jitka Landov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 10-3: LANDOVA Jitka (CZE); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "126885",
+          "name": "Veronika Vitkova",
+          "noc": "CZE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:11:25.7",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "126885",
+            "rawName": "Veronika Vtkov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 10-4: VITKOVA Veronika (CZE); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "56861",
+          "name": "Liudmila Kalinchik",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:33.4",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "56861",
+            "rawName": "Lyudmila Georgiyevna Kalinchik",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 6-1: KALINCHIK Liudmila (BLR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "111598",
+          "name": "Nadezhda Skardino",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:33.4",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "111598",
+            "rawName": "Nadezhda Valeryevna Skardino",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 6-2: SKARDINO Nadezhda (BLR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "95184",
+          "name": "Nadzeya Pisareva",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:33.4",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "95184",
+            "rawName": "Nadezhda Mikhaylovna Pisareva",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 6-3: PISAREVA Nadzeya (BLR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "29305",
+          "name": "Darya Domracheva",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:33.4",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "29305",
+            "rawName": "Darya Vladimirovna Domracheva",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 6-4: DOMRACHEVA Darya (BLR); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "130253",
+          "name": "Dorothea Wierer",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:43.3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "41447",
+          "name": "Nicole Gontier",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:43.3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "96082",
+          "name": "Michela Ponza",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:43.3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "87736",
+          "name": "Karin Oberhofer",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:43.3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "30660",
+          "name": "Susan Dunklee",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:14.2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "30660",
+            "rawName": "Susan Krista Dunklee",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 14-1: DUNKLEE Susan (USA); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "29974",
+          "name": "Hannah Dreissigacker",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:14.2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "115953",
+          "name": "Sara Studebaker",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:14.2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "115953",
+            "rawName": "Sara Studebaker (-Hall)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 14-3: STUDEBAKER Sara (USA); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "22837",
+          "name": "Annelies Cook",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:14.2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "23721",
+          "name": "Rosanna Crawford",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:21.5",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "23721",
+            "rawName": "Rosanna Lee Crawford",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 7-1: CRAWFORD Rosanna (CAN); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "52056",
+          "name": "Megan Imrie",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:21.5",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "47278",
+          "name": "Megan Heinicke",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:21.5",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "47278",
+            "rawName": "Megan Elizabeth Heinicke-Tandy",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 7-3: HEINICKE Megan (CAN); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "61791",
+          "name": "Zina Kocher",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:21.5",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "38977",
+          "name": "Selina Gasparin",
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.3",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "38976",
+          "name": "Elisa Gasparin",
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.3",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "38975",
+          "name": "Aita Gasparin",
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.3",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "17243",
+          "name": "Irene Cadurisch",
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.3",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "17243",
+            "rawName": "Irne Cadurisch",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 12-4: CADURISCH Irene (SUI); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "92465",
+          "name": "Krystyna Palka",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.4",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "92465",
+            "rawName": "Krystyna Stanisawa Paka (-Guzik)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 11-1: PALKA Krystyna (POL); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "44322",
+          "name": "Magdalena Gwizdon",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.4",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "44322",
+            "rawName": "Magdalena Gwizdo",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 11-2: GWIZDON Magdalena (POL); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "87223",
+          "name": "Weronika Nowakowska-Ziemniak",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.4",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "49283",
+          "name": "Monika Hojnisz",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.4",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "96905",
+          "name": "Franziska Preuss",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:44.2",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "96905",
+            "rawName": "Franziska Preu",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 1-1: PREUSS Franziska (GER); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "47627",
+          "name": "Andrea Henkel",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:44.2",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "47627",
+            "rawName": "Andrea Henkel (-Burke)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 1-2: HENKEL Andrea (GER); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "48529",
+          "name": "Franziska Hildebrand",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:44.2",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "24887",
+          "name": "Laura Dahlmeier",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:44.2",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "126821",
+          "name": "Galina Vishnevskaya",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:54.7",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "126821",
+            "rawName": "Galina Aleksandrovna Vishnevskaya",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 13-1: VISHNEVSKAYA Galina (KAZ); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "59471",
+          "name": "Elena Khrustaleva",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:54.7",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "59471",
+            "rawName": "Yelena Vladimirovna Khrustalyova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 13-2: KHRUSTALEVA Elena (KAZ); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "123543",
+          "name": "Darya Usanova",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:54.7",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "123543",
+            "rawName": "Darya Sergeyevna Usanova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 13-3: USANOVA Darya (KAZ); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "67623",
+          "name": "Marina Lebedeva",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:54.7",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "67623",
+            "rawName": "Marina Petrovna Lebedeva",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 13-4: LEBEDEVA Marina (KAZ); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "116808",
+          "name": "Fuyuko Suzuki",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "116808",
+            "rawName": "Fuyuko Suzuki (-Tachizaki)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 17-1: SUZUKI Fuyuko (JPN); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "84287",
+          "name": "Yuki Nakajima",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "61667",
+          "name": "Miki Kobayashi",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "116826",
+          "name": "Rina Suzuki",
+          "noc": "JPN",
+          "rank": 12,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "39717",
+          "name": "Jana Gerekova",
+          "noc": "SVK",
+          "rank": 13,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "39717",
+            "rawName": "Jana \"Janka\" Gerekov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 9-1: GEREKOVA Jana (SVK); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "35132",
+          "name": "Paulina Fialkova",
+          "noc": "SVK",
+          "rank": 13,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "35132",
+            "rawName": "Paulna Fialkov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 9-2: FIALKOVA Paulina (SVK); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "95823",
+          "name": "Terezia Poliakova",
+          "noc": "SVK",
+          "rank": 13,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "95823",
+            "rawName": "Terzia \"Terka\" Poliakov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 9-3: POLIAKOVA Terezia (SVK); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "21205",
+          "name": "Martina Chrapanova",
+          "noc": "SVK",
+          "rank": 13,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "21205",
+            "rawName": "Martina Chrapnov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 9-4: CHRAPANOVA Martina (SVK); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "113106",
+          "name": "SONG Chaoqing",
+          "noc": "CHN",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "134591",
+          "name": "ZHANG Yan",
+          "noc": "CHN",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "118416",
+          "name": "TANG Jialin",
+          "noc": "CHN",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "116586",
+          "name": "Na Song",
+          "noc": "CHN",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "116586",
+            "rawName": "Sung Na",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 16-4: SONG Na (CHN); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "68423",
+          "name": "Kadri Lehtla",
+          "noc": "EST",
+          "rank": 15,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "37933",
+          "name": "Grete Gaim",
+          "noc": "EST",
+          "rank": 15,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "56403",
+          "name": "Daria Yurlova",
+          "noc": "EST",
+          "rank": 15,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "56403",
+            "rawName": "Darja Jurlova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 15-3: YURLOVA Daria (EST); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "118117",
+          "name": "Johanna Talihaerm",
+          "noc": "EST",
+          "rank": 15,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "118117",
+            "rawName": "Johanna Talihrm",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 15-4: TALIHAERM Johanna (EST); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "102260",
+          "name": "Yana Romanova",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "102260",
+            "rawName": "Yana Sergeyevna Romanova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 3-1: ROMANOVA Yana (RUS); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "134154",
+          "name": "Olga Zaitseva",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "134154",
+            "rawName": "Olga Alekseyevna Zaytseva (-Augustin)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 3-2: ZAITSEVA Olga (RUS); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "110077",
+          "name": "Ekaterina Shumilova",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "110077",
+            "rawName": "Yekaterina Yevgenyevna Shumilova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 3-3: SHUMILOVA Ekaterina (RUS); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "126690",
+          "name": "Olga Vilukhina",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "126690",
+            "rawName": "Olga Gennadyevna Vilukhina",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 3-4: VILUKHINA Olga (RUS); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "15771",
+          "name": "Marie Laure Brunet",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "15771",
+            "rawName": "Marie Laure Louise Graldine Brunet",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 5-1: BRUNET Marie Laure (FRA); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "29493",
+          "name": "Marie Dorin Habert",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "20580",
+          "name": "Anais Chevalier",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "20580",
+            "rawName": "Anas Chevalier",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 5-3: CHEVALIER Anais (FRA); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "10962",
+          "name": "Anais Bescond",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "10962",
+            "rawName": "Anas Bescond",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWRL/BTW406101_C73C_1.0.pdf bib 5-4: BESCOND Anais (FRA); exact raw event Biathlon Women's 4 x 6 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        }
+      ]
+    }
+  ]
+}

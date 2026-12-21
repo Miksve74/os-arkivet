@@ -1,0 +1,1175 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 final results, IBU-hosted original SOCOG report; revised per IOC/CAS: https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf",
+  "rights": "Individual factual results, national team rosters, places, times and statuses only; no source layout, prose, logos or protected imagery.",
+  "sourceVerified": true,
+  "note": "Tyskland diskvalificerades i reviderat officiellt resultat 22 februari 2014; Ryssland diskvalificerades enligt CAS 2020. Ett lag varvades.",
+  "events": [
+    {
+      "event": "Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay",
+      "title": "Mixedstafett 2 × 6 + 2 × 7,5 km",
+      "sourcePage": "1–2",
+      "date": "2014-02-19",
+      "complete": true,
+      "expectedRows": 64,
+      "resultType": "time",
+      "resultLabel": "Lagtid",
+      "resultProfile": "sochi-2014-biathlon-relay-verified",
+      "note": "Tyskland diskvalificerades i reviderat officiellt resultat 22 februari 2014; Ryssland diskvalificerades enligt CAS 2020. Ett lag varvades.",
+      "rows": [
+        {
+          "id": "10467",
+          "name": "Tora Berger",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:09:17.0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "10467",
+            "rawName": "Tora Berger (-Tveldal)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 2-1: BERGER Tora (NOR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "31342",
+          "name": "Tiril Eckhoff",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:09:17.0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "31342",
+            "rawName": "Tiril Kampenhaug Eckhoff",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 2-2: ECKHOFF Tiril (NOR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "11951",
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:09:17.0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 2-3: BJOERNDALEN Ole Einar (NOR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "116916",
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:09:17.0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "126885",
+          "name": "Veronika Vitkova",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:09:49.6",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "126885",
+            "rawName": "Veronika Vtkov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 1-1: VITKOVA Veronika (CZE); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "113417",
+          "name": "Gabriela Soukalova",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:09:49.6",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "113417",
+            "rawName": "Gabriela Soukalov (-Koukalov)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 1-2: SOUKALOVA Gabriela (CZE); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "113421",
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:09:49.6",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "81846",
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:09:49.6",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 1-4: MORAVEC Ondrej (CZE); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "130253",
+          "name": "Dorothea Wierer",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:10:15.2",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "87736",
+          "name": "Karin Oberhofer",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:10:15.2",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "130959",
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:10:15.2",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "49094",
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:10:15.2",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "39717",
+          "name": "Jana Gerekova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:04.7",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "39717",
+            "rawName": "Jana \"Janka\" Gerekov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 12-1: GEREKOVA Jana (SVK); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "65376",
+          "name": "Anastasiya Kuzmina",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:04.7",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "65376",
+            "rawName": "Anastasia Vladimirovna Kuzmina (Shipulina-)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 12-2: KUZMINA Anastasiya (SVK); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "51117",
+          "name": "Pavol Hurajt",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:04.7",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "58285",
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:04.7",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 12-4: KAZAR Matej (SVK); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "29493",
+          "name": "Marie Dorin Habert",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:04.3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "10962",
+          "name": "Anais Bescond",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:04.3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "10962",
+            "rawName": "Anas Bescond",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 5-2: BESCOND Anais (FRA); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "9048",
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:04.3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 5-3: BEATRIX Jean Guillaume (FRA); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "36512",
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:04.3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "16498",
+          "name": "Natalya Burdyga",
+          "noc": "UKR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "16498",
+            "rawName": "Nataliya Leonidivna Burdyga",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 3-1: BURDYGA Natalya (UKR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; https://www.olympedia.org/athletes/128644."
+          }
+        },
+        {
+          "id": "91036",
+          "name": "Mariya Panfilova",
+          "noc": "UKR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "91036",
+            "rawName": "Mariya Oleksandrivna Panfilova (Sadilova-)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 3-2: PANFILOVA Mariya (UKR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; https://www.olympedia.org/athletes/128646."
+          }
+        },
+        {
+          "id": "27762",
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "27762",
+            "rawName": "Andriy Vasylovych Deryzemlia",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 3-3: DERYZEMLYA Andriy (UKR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "108529",
+          "name": "Serhiy Semenov",
+          "noc": "UKR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:05.2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "108529",
+            "rawName": "Serhiy Oleksandrovych Semenov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 3-4: SEMENOV Serhiy (UKR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "30660",
+          "name": "Susan Dunklee",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:20.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "30660",
+            "rawName": "Susan Krista Dunklee",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 11-1: DUNKLEE Susan (USA); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "29974",
+          "name": "Hannah Dreissigacker",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:20.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "16615",
+          "name": "Tim Burke",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:20.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "16615",
+            "rawName": "Timothy John \"Tim\" Burke",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 11-3: BURKE Tim (USA); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "6899",
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:20.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 11-4: BAILEY Lowell (USA); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "46680",
+          "name": "Lisa Theresa Hauser",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.8",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "52168",
+          "name": "Katharina Innerhofer",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.8",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "79041",
+          "name": "Daniel Mesotitsch",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.8",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "95033",
+          "name": "Friedrich Pinter",
+          "noc": "AUT",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:12:34.8",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "95033",
+            "rawName": "Friedrich \"Fritz\" Pinter",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 9-4: PINTER Friedrich (AUT); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; exact given name and surname in same Austrian mixed relay roster, raw middle nickname Fritz."
+          }
+        },
+        {
+          "id": "56861",
+          "name": "Liudmila Kalinchik",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:11.8",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "56861",
+            "rawName": "Lyudmila Georgiyevna Kalinchik",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 8-1: KALINCHIK Liudmila (BLR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "30242",
+          "name": "Nastassia Dubarezava",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:11.8",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "30242",
+            "rawName": "Anastasiya Viktorovna Dubarezova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 8-2: DUBAREZAVA Nastassia (BLR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "20407",
+          "name": "Vladimir Chepelin",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:11.8",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "20407",
+            "rawName": "Vladimir Vitalyevich Chepelin",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 8-3: CHEPELIN Vladimir (BLR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "535",
+          "name": "Evgeny Abramenko",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:11.8",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "535",
+            "rawName": "Yevgeny Sergeyevich Abramenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 8-4: ABRAMENKO Evgeny (BLR); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "52056",
+          "name": "Megan Imrie",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:27.7",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "23721",
+          "name": "Rosanna Crawford",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:27.7",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "23721",
+            "rawName": "Rosanna Lee Crawford",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 10-2: CRAWFORD Rosanna (CAN); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "42609",
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:27.7",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "93525",
+          "name": "Scott Perras",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:27.7",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "38976",
+          "name": "Elisa Gasparin",
+          "noc": "SUI",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:33.9",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "38977",
+          "name": "Selina Gasparin",
+          "noc": "SUI",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:33.9",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "129253",
+          "name": "Benjamin Weger",
+          "noc": "SUI",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:33.9",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "45064",
+          "name": "Simon Hallenbarter",
+          "noc": "SUI",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:33.9",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "92465",
+          "name": "Krystyna Palka",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:36.0",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "92465",
+            "rawName": "Krystyna Stanisawa Paka (-Guzik)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 14-1: PALKA Krystyna (POL); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "44322",
+          "name": "Magdalena Gwizdon",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:36.0",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "44322",
+            "rawName": "Magdalena Gwizdo",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 14-2: GWIZDON Magdalena (POL); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "117433",
+          "name": "Lukasz Szczurek",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:36.0",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "117433",
+            "rawName": "ukasz Szczurek",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 14-3: SZCZUREK Lukasz (POL); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "95552",
+          "name": "Krzysztof Plywaczyk",
+          "noc": "POL",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:36.0",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "95552",
+            "rawName": "Krzysztof Pywaczyk",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 14-4: PLYWACZYK Krzysztof (POL); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "59471",
+          "name": "Elena Khrustaleva",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:46.4",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "59471",
+            "rawName": "Yelena Vladimirovna Khrustalyova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 15-1: KHRUSTALEVA Elena (KAZ); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "123543",
+          "name": "Darya Usanova",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:46.4",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "123543",
+            "rawName": "Darya Sergeyevna Usanova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 15-2: USANOVA Darya (KAZ); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "84732",
+          "name": "Sergey Naumik",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:46.4",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "84732",
+            "rawName": "Sergey Konstantinovich Naumik",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 15-3: NAUMIK Sergey (KAZ); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "91138",
+          "name": "Anton Pantov",
+          "noc": "KAZ",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:46.4",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "91138",
+            "rawName": "Anton Dmitriyevich Pantov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 15-4: PANTOV Anton (KAZ); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "68423",
+          "name": "Kadri Lehtla",
+          "noc": "EST",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "56403",
+          "name": "Daria Yurlova",
+          "noc": "EST",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "56403",
+            "rawName": "Darja Jurlova",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 16-2: YURLOVA Daria (EST); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "62028",
+          "name": "Kauri Koiv",
+          "noc": "EST",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "62028",
+            "rawName": "Kauri Kiv",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 16-3: KOIV Kauri (EST); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "115004",
+          "name": "Danil Steptsenko",
+          "noc": "EST",
+          "rank": 14,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "115004",
+            "rawName": "Daniil Steptenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 16-4: STEPTSENKO Danil (EST); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "134154",
+          "name": "Olga Zaitseva",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "134154",
+            "rawName": "Olga Alekseyevna Zaytseva (-Augustin)",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 6-1: ZAITSEVA Olga (RUS); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "126690",
+          "name": "Olga Vilukhina",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "126690",
+            "rawName": "Olga Gennadyevna Vilukhina",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 6-2: VILUKHINA Olga (RUS); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "38449",
+          "name": "Evgeniy Garanichev",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "38449",
+            "rawName": "Yevgeny Aleksandrovich Garanichev",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 6-3: GARANICHEV Evgeniy (RUS); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "109863",
+          "name": "Anton Shipulin",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "109863",
+            "rawName": "Anton Vladimirovich Shipulin",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 6-4: SHIPULIN Anton (RUS); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "104094",
+          "name": "Evi Sachenbacher-Stehle",
+          "noc": "GER",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "24887",
+          "name": "Laura Dahlmeier",
+          "noc": "GER",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "12820",
+          "name": "Daniel Boehm",
+          "noc": "GER",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "12820",
+            "rawName": "Daniel Bhm",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/MXRL/BTX408101_C73C_1.1.pdf bib 7-3: BOEHM Daniel (GER); exact raw event Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "106721",
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 4"
+        }
+      ]
+    }
+  ]
+}

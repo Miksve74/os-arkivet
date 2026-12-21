@@ -3,6 +3,7 @@ const fs=require("node:fs"),path=require("node:path");
 const {validatePhases}=require("./phase-results.cjs");
 const {validateMassStart}=require("./cross-country-mass-start.cjs");
 const {validateTeam}=require("./cross-country-team.cjs");
+const {validateSochiBiathlon,applySochiBiathlonMedals,withSochiBiathlonRendering}=require("./sochi-biathlon-certified.cjs");
 const {validateAthens,withAthensResultsRendering}=require("./athens-athletics.cjs");
 const {validateTokyo,applyTokyoRosters}=require("./tokyo-2020.cjs");
 const {validateParis2024,applyParis2024Rosters}=require("./paris-2024.cjs");
@@ -55,6 +56,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  raw=addAthensRoster(require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b),b);
  raw=require("./paris-1900-rosters.cjs").applyParisRosters(raw,b);
  raw=applyParis2024Rosters(applyTokyoRosters(require("./stlouis-1904-rosters.cjs").applyStLouisRosters(raw,b),b),b);
+ raw=applySochiBiathlonMedals(raw,b);
  const idx=new Map(),eventRows=new Map();
  for(const r of raw){if(r.year!==b.year||r.season!==b.season||r.sport!==b.sport)continue;let a=eventRows.get(r.event)||[];a.push(r);eventRows.set(r.event,a);let k=JSON.stringify([r.event,r.noc,norm(r.name)]),v=idx.get(k)||[];v.push(r);idx.set(k,v)}
  const knownNames=new Map();
@@ -82,9 +84,10 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
   need(!existing||upgrade,"already registered event "+e.event);
   need(eventRows.has(e.event),"unknown exact raw event "+e.event);
   validatePhases(e);
-  if(!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(b.sport)))validateMassStart(b,e);
+  const sochi=validateSochiBiathlon(b,e);
+  if(!sochi&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(b.sport)))validateMassStart(b,e);
   validateTeam(b,e);
-  const historical=validateParis2024(b,e)||validateTokyo(b,e)||validateParis(b,e)||validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
+  const historical=sochi||validateParis2024(b,e)||validateTokyo(b,e)||validateParis(b,e)||validateAthensRemaining(b,e),athens=historical||validateAthens(b,e);
   const rows=[],ids=new Set(),names=new Set();
   for(const r of e.rows){
    const label=e.event+": "+r.name;
@@ -244,7 +247,7 @@ if(require.main===module){
   const [batchPath,csvPath,mode]=process.argv.slice(2);
   if(!batchPath||!csvPath)throw Error("Usage: node results-pipeline/import.cjs batch.json athletes.csv [--apply]");
   const batch=JSON.parse(fs.readFileSync(batchPath,"utf8")),raw=parseCsv(fs.readFileSync(csvPath,"utf8"));
-  const file="public/index.html",html=withParisRendering(withAthensRemainingRendering(withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
+  const file="public/index.html",html=withSochiBiathlonRendering(withParisRendering(withAthensRemainingRendering(withAthensResultsRendering(require("./lake-placid-identity.cjs").withLakePlacidIdentity(fs.readFileSync(file,"utf8"),batch),batch),batch),batch),batch),rx=/const resultFiles\s*=\s*(\{[^\n]*\})\s*;/;
   const beijingStart=html.indexOf("const verifiedBeijingTeamRows="),beijingEnd=html.indexOf("const verifiedMissingAthletes=");
   if(beijingStart<0||beijingEnd<=beijingStart)throw Error("Missing verified Beijing team registry");
   const beijingAudit=new Function(html.slice(beijingStart,beijingEnd)+"return applyVerifiedBeijingTeamRows")()(raw);

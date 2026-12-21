@@ -1,0 +1,1356 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 final results, IBU-hosted original SOCOG report; revised per IOC/CAS: https://www.thenewsmarket.com/news/ioc-executive-board-approves-olympic-medal-reallocations-for-vancouver-2010-and-sochi-2014/s/0ca118da-8e74-471d-b0b8-08d8e2810cc5; IOC medal ceremony: https://www.olympics.com/ioc/news/olympians-from-vancouver-2010-and-sochi-2014-receive-reallocated-olympic-medals-during-emotional-ceremony-at-milano-cortina-2026",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf",
+  "rights": "Individual factual results, national team rosters, places, times and statuses only; no source layout, prose, logos or protected imagery.",
+  "sourceVerified": true,
+  "note": "Reviderad enligt IBU/IOK 19 september 2025: Ryssland diskvalificerat, Tyskland guld, Österrike silver, Norge brons. Tre lag varvades. Medaljerna återutdelades 2026.",
+  "events": [
+    {
+      "event": "Biathlon Men's 4 x 7.5 kilometres Relay",
+      "title": "Herrarnas stafett 4 × 7,5 km",
+      "sourcePage": "1–2",
+      "date": "2014-02-22",
+      "complete": true,
+      "expectedRows": 76,
+      "resultType": "time",
+      "resultLabel": "Lagtid",
+      "resultProfile": "sochi-2014-biathlon-relay-verified",
+      "note": "Reviderad enligt IBU/IOK 19 september 2025: Ryssland diskvalificerat, Tyskland guld, Österrike silver, Norge brons. Tre lag varvades. Medaljerna återutdelades 2026.",
+      "rows": [
+        {
+          "id": "69006",
+          "name": "Erik Lesser",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:12:19.4",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "12820",
+          "name": "Daniel Boehm",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:12:19.4",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "12820",
+            "rawName": "Daniel Bhm",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 1-2: BOEHM Daniel (GER); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "92760",
+          "name": "Arnd Peiffer",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:12:19.4",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "106721",
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:12:19.4",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "116413",
+          "name": "Christoph Sumann",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:12:45.7",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "79041",
+          "name": "Daniel Mesotitsch",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:12:45.7",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "31391",
+          "name": "Simon Eder",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:12:45.7",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "66305",
+          "name": "Dominik Landertinger",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:12:45.7",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "14435",
+          "name": "Tarjei Boe",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13:10.3",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "14435",
+            "rawName": "Tarjei B",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 5-1: BOE Tarjei (NOR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "14434",
+          "name": "Johannes Thingnes Boe",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13:10.3",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "14434",
+            "rawName": "Johannes Thingnes B",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 5-2: BOE Johannes Thingnes (NOR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "11951",
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13:10.3",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 5-3: BJOERNDALEN Ole Einar (NOR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "116916",
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:13:10.3",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "26384",
+          "name": "Christian de Lorenzi",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:15.5",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "130959",
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:15.5",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "130960",
+          "name": "Markus Windisch",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:15.5",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "49094",
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:15.5",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "29139",
+          "name": "Peter Dokl",
+          "noc": "SLO",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:43.1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "33832",
+          "name": "Jakov Fak",
+          "noc": "SLO",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:43.1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "8709",
+          "name": "Klemen Bauer",
+          "noc": "SLO",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:43.1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "75017",
+          "name": "Janez Maric",
+          "noc": "SLO",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:43.1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "75017",
+            "rawName": "Janez Mari",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 9-4: MARIC Janez (SLO); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "67515",
+          "name": "Jean-Philippe le Guellec",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "93525",
+          "name": "Scott Perras",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "42609",
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "112361",
+          "name": "Nathan Smith",
+          "noc": "CAN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "12701",
+          "name": "Alexis Boeuf",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.4",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "9048",
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.4",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 6-2: BEATRIX Jean Guillaume (FRA); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "27872",
+          "name": "Simon Desthieux",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.4",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "36512",
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:13:46.4",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "94651",
+          "name": "Dmytro Pidruchnyi",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:21.1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "94651",
+            "rawName": "Dmytro Volodymyrovych Pidruchniy",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 10-1: PIDRUCHNYI Dmytro (UKR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "27762",
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:21.1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "27762",
+            "rawName": "Andriy Vasylovych Deryzemlia",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 10-2: DERYZEMLYA Andriy (UKR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "97310",
+          "name": "Artem Pryma",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:21.1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "97310",
+            "rawName": "Artem Andriyovych Pryma",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 10-3: PRYMA Artem (UKR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "108529",
+          "name": "Serhiy Semenov",
+          "noc": "UKR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:21.1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "108529",
+            "rawName": "Serhiy Oleksandrovych Semenov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 10-4: SEMENOV Serhiy (UKR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "5431",
+          "name": "Tobias Arwidson",
+          "noc": "SWE",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:32.0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "5431",
+            "rawName": "Skinnar Per Tobias Arwidson",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 2-1: ARWIDSON Tobias (SWE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "35064",
+          "name": "Bjoern Ferry",
+          "noc": "SWE",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:32.0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "35064",
+            "rawName": "Bjrn Lars Johannes Erik Ferry",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 2-2: FERRY Bjoern (SWE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "70274",
+          "name": "Fredrik Lindstroem",
+          "noc": "SWE",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:32.0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "70274",
+            "rawName": "Fredrik Wilhelm Lindstrm",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 2-3: LINDSTROEM Fredrik (SWE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "10511",
+          "name": "Carl Johan Bergman",
+          "noc": "SWE",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:14:32.0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "10511",
+            "rawName": "Carl Johan Lennart Bergman",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 2-4: BERGMAN Carl Johan (SWE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "63915",
+          "name": "Michal Krcmar",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:11.9",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "63915",
+            "rawName": "Michal Krm",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 7-1: KRCMAR Michal (CZE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "113421",
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:11.9",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "64384",
+          "name": "Tomas Krupcik",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:11.9",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "64384",
+            "rawName": "Tom Krupk",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 7-3: KRUPCIK Tomas (CZE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "81846",
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:11.9",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 7-4: MORAVEC Ondrej (CZE); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "51117",
+          "name": "Pavol Hurajt",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:23.8",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 1"
+        },
+        {
+          "id": "46444",
+          "name": "Tomas Hasilla",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:23.8",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "46444",
+            "rawName": "Tom Hasilla",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 11-2: HASILLA Tomas (SVK); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "76458",
+          "name": "Miroslav Matiasko",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:23.8",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "76458",
+            "rawName": "Miroslav Matiako",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 11-3: MATIASKO Miroslav (SVK); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "58285",
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:23.8",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 11-4: KAZAR Matej (SVK); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "87148",
+          "name": "Sergey Novikov",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:02.3",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "87148",
+            "rawName": "Sergey Valentinovich Novikov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 17-1: NOVIKOV Sergey (BLR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "20407",
+          "name": "Vladimir Chepelin",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:02.3",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "20407",
+            "rawName": "Vladimir Vitalyevich Chepelin",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 17-2: CHEPELIN Vladimir (BLR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "72580",
+          "name": "Yuryi Liadov",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:02.3",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "72580",
+            "rawName": "Yury Grigoryevich Lyadov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 17-3: LIADOV Yuryi (BLR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "535",
+          "name": "Evgeny Abramenko",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:02.3",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "535",
+            "rawName": "Yevgeny Sergeyevich Abramenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 17-4: ABRAMENKO Evgeny (BLR); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "12566",
+          "name": "Claudio Boeckli",
+          "noc": "SUI",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:15.8",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "12566",
+            "rawName": "Claudio Bckli",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 8-1: BOECKLI Claudio (SUI); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "55572",
+          "name": "Ivan Joller",
+          "noc": "SUI",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:15.8",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "130296",
+          "name": "Serafin Wiestner",
+          "noc": "SUI",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:15.8",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "129253",
+          "name": "Benjamin Weger",
+          "noc": "SUI",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:16:15.8",
+          "historicalTeam": {
+            "key": "SUI",
+            "name": "Switzerland",
+            "noc": "SUI"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "61094",
+          "name": "Michail Kletcherov",
+          "noc": "BUL",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:38.4",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "61094",
+            "rawName": "Mikhail Klecherov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 13-1: KLETCHEROV Michail (BUL); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "135151",
+          "name": "Ivan Zlatev",
+          "noc": "BUL",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:38.4",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "51857",
+          "name": "Vladimir Iliev",
+          "noc": "BUL",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:38.4",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "4257",
+          "name": "Krasimir Anev",
+          "noc": "BUL",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:38.4",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "6899",
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:39.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 18-1: BAILEY Lowell (USA); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "24403",
+          "name": "Russell Currier",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:39.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "29110",
+          "name": "Sean Doherty",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:39.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 3"
+        },
+        {
+          "id": "86879",
+          "name": "Leif Nordgren",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:17:39.1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "115004",
+          "name": "Danil Steptsenko",
+          "noc": "EST",
+          "rank": 16,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "115004",
+            "rawName": "Daniil Steptenko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 14-1: STEPTSENKO Danil (EST); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "33027",
+          "name": "Kalev Ermits",
+          "noc": "EST",
+          "rank": 16,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 2"
+        },
+        {
+          "id": "62028",
+          "name": "Kauri Koiv",
+          "noc": "EST",
+          "rank": 16,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "62028",
+            "rawName": "Kauri Kiv",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 14-3: KOIV Kauri (EST); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "69009",
+          "name": "Roland Lessing",
+          "noc": "EST",
+          "rank": 16,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          },
+          "historicalDetail": "Sträcka 4"
+        },
+        {
+          "id": "91138",
+          "name": "Anton Pantov",
+          "noc": "KAZ",
+          "rank": 17,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "91138",
+            "rawName": "Anton Dmitriyevich Pantov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 15-1: PANTOV Anton (KAZ); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "84732",
+          "name": "Sergey Naumik",
+          "noc": "KAZ",
+          "rank": 17,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "84732",
+            "rawName": "Sergey Konstantinovich Naumik",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 15-2: NAUMIK Sergey (KAZ); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "121907",
+          "name": "Alexandr Trifonov",
+          "noc": "KAZ",
+          "rank": 17,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "121907",
+            "rawName": "Aleksandr Valeryevich Trifonov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 15-3: TRIFONOV Alexandr (KAZ); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "58691",
+          "name": "Dias Keneshev",
+          "noc": "KAZ",
+          "rank": 17,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "58691",
+            "rawName": "Dias Yerikulovich Keneshev",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 15-4: KENESHEV Dias (KAZ); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "95552",
+          "name": "Krzysztof Plywaczyk",
+          "noc": "POL",
+          "rank": 18,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "95552",
+            "rawName": "Krzysztof Pywaczyk",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 19-1: PLYWACZYK Krzysztof (POL); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "117433",
+          "name": "Lukasz Szczurek",
+          "noc": "POL",
+          "rank": 18,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "117433",
+            "rawName": "ukasz Szczurek",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 19-2: SZCZUREK Lukasz (POL); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "112024",
+          "name": "Lukasz Slonina",
+          "noc": "POL",
+          "rank": 18,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "112024",
+            "rawName": "ukasz Sonina",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 19-3: SLONINA Lukasz (POL); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "68845",
+          "name": "Rafal Lepel",
+          "noc": "POL",
+          "rank": 18,
+          "status": "LAP",
+          "medal": "",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "68845",
+            "rawName": "Rafa Lepel",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 19-4: LEPEL Rafal (POL); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "127185",
+          "name": "Alexey Volkov",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 1",
+          "reviewedAlias": {
+            "id": "127185",
+            "rawName": "Aleksey Anatolyevich Volkov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 4-1: VOLKOV Alexey (RUS); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "123616",
+          "name": "Evgeny Ustyugov",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 2",
+          "reviewedAlias": {
+            "id": "123616",
+            "rawName": "Yevgeny Romanovich Ustyugov",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 4-2: USTYUGOV Evgeny (RUS); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "74228",
+          "name": "Dmitry Malyshko",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 3",
+          "reviewedAlias": {
+            "id": "74228",
+            "rawName": "Dmitry Vladimirovich Malyshko",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 4-3: MALYSHKO Dmitry (RUS); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        },
+        {
+          "id": "109863",
+          "name": "Anton Shipulin",
+          "noc": "RUS",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Sträcka 4",
+          "reviewedAlias": {
+            "id": "109863",
+            "rawName": "Anton Vladimirovich Shipulin",
+            "evidence": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMRL/BTM407101_C73C_1.0.pdf bib 4-4: SHIPULIN Anton (RUS); exact raw event Biathlon Men's 4 x 7.5 kilometres Relay; Exact source name or previously verified individual Sochi identity, same NOC and raw relay event."
+          }
+        }
+      ]
+    }
+  ]
+}
