@@ -3,12 +3,14 @@
 // to the exact event, delegation and original archive identity.
 const A=require("node:assert/strict"),{createHash}=require("node:crypto");
 const evidence=require("./sochi-final-certified.json");
+const {validateHockey,validateHockeyRaw,withHockeyRendering}=require("./sochi-hockey-certified.cjs");
 const profile="sochi-2014-final-verified";
 const fields=["id","name","noc","rank","status","medal","time","score","historicalTeam","historicalDetail"];
 const digest=rows=>createHash("sha256").update(JSON.stringify(rows.map(r=>fields.map(k=>r[k]??null)))).digest("hex");
 const komuro={id:"local-olympedia-119508",name:"Nozomi Komuro",aliases:["Komuro Nozomi","小室希"],noc:"JPN",sport:"Skeleton",sex:"F",birth:"1985-05-29",team:"Japan",source:"https://www.joc.or.jp/games/olympic/sochi/sports/skeleton/result/0214.html",identitySource:"https://www.joc.or.jp/athletes/nozomikomuro/index.html",editions:[{year:"2014",city:"Sochi",age:"28",events:["Skeleton"],rawEvents:["Skeleton Women's Skeleton"],ranks:[19]}]};
 function validateSochiFinal(d,e){
  if(e.resultProfile!==profile)return false;
+ if(d.sport==="Ice Hockey")return validateHockey(d,e);
  const a=evidence[e.event];
  A(d.year==="2014"&&d.season==="Winter"&&a&&e.event.startsWith(d.sport+" "),"2014 official certification scope");
  A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel,e.rows.length,digest(e.rows)],[a.sourcePage,a.date,a.type,a.label,a.rows,a.digest],"Certified exact source classification");
@@ -38,6 +40,7 @@ function validateSochiFinal(d,e){
  return true;
 }
 function applySochiFinalRaw(raw,b){
+ if(b.year==="2014"&&b.season==="Winter"&&b.sport==="Ice Hockey"&&b.events.some(e=>e.resultProfile===profile))return validateHockeyRaw(raw,b);
  const changes=new Map();
  for(const e of b.events){
   if(!validateSochiFinal(b,e))continue;
@@ -56,6 +59,7 @@ function applySochiFinalRaw(raw,b){
 }
 function withSochiFinalRendering(html,b){
  if(!b.events.some(e=>e.resultProfile===profile))return html;
+ html=withHockeyRendering(html,b);
  const replace=(old,repl)=>{if(html.includes(repl))return;A(html.includes(old),"Existing exact renderer not found");html=html.replace(old,repl);};
  const cond="e.resultProfile==='sochi-2014-sliding-jumping-verified'",repl=cond+"||e.resultProfile==='"+profile+"'";
  if(!html.includes(repl)){A.equal(html.split(cond).length,3);html=html.replaceAll(cond,repl);}
