@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Short Track Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Short Track Speed Skating, Event Classification (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71",
+  "rights": "Återger enskilda verifierade idrottsfakta i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell slutklassificering, inte tider från olika heat. PEN eller DNF i sista loppet behåller den officiellt tilldelade slutplatsen; oplacerad PEN = DSQ, oplacerad DNF = DNF. Deltagarantal och medaljer även kontrollerade mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/STK samt pinnat råregister. Inga ändrade medaljer i dessa individuella grenar.",
+  "events": [
+    {
+      "event": "Short Track Speed Skating Men's 1,500 metres",
+      "title": "1500 m herrar",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71",
+      "date": "2014-02-10",
+      "complete": true,
+      "expectedRows": 36,
+      "resultType": "rank",
+      "detailLevel": "classification",
+      "classificationBasis": "official-overall",
+      "rows": [
+        {
+          "name": "Charles Hamelin",
+          "noc": "CAN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold"
+        },
+        {
+          "name": "Tianyu Han",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "reviewedAlias": {
+            "id": "45489",
+            "rawName": "Han Tianyu",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, CHN, HAN Tianyu, placering 2. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 45489, Han Tianyu."
+          }
+        },
+        {
+          "name": "Victor An",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "reviewedAlias": {
+            "id": "3604",
+            "rawName": "Viktor An",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, RUS, AN Victor, placering 3. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 3604, Viktor An."
+          }
+        },
+        {
+          "name": "J.R. Celski",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "19311",
+            "rawName": "John Robert \"J. R.\" Celski",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, USA, CELSKI J.R., placering 4. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 19311, John Robert \"J. R.\" Celski."
+          }
+        },
+        {
+          "name": "Dequan Chen",
+          "noc": "CHN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "20181",
+            "rawName": "Chen Dequan",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, CHN, CHEN Dequan, placering 5. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 20181, Chen Dequan."
+          }
+        },
+        {
+          "name": "Han-Bin Lee",
+          "noc": "KOR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "67913",
+            "rawName": "Lee Han-Bin",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, KOR, LEE Han-Bin, placering 6. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 67913, Lee Han-Bin."
+          }
+        },
+        {
+          "name": "Jack Whelbourne",
+          "noc": "GBR",
+          "rank": 7,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Sebastien Lepape",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "68841",
+            "rawName": "Sbastien Lepape",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, FRA, LEPAPE Sebastien, placering 8. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 68841, Sbastien Lepape."
+          }
+        },
+        {
+          "name": "Francois Hamelin",
+          "noc": "CAN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "45243",
+            "rawName": "Franois Hamelin",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, CAN, HAMELIN Francois, placering 9. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 45243, Franois Hamelin."
+          }
+        },
+        {
+          "name": "Da Woon Sin",
+          "noc": "KOR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "110919",
+            "rawName": "Sin Da-Un",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, KOR, SIN Da Woon, placering 10. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 110919, Sin Da-Un."
+          }
+        },
+        {
+          "name": "Semen Elistratov",
+          "noc": "RUS",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "132818",
+            "rawName": "Semyon Andreyevich Yelistratov",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, RUS, ELISTRATOV Semen, placering 11. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 132818, Semyon Andreyevich Yelistratov."
+          }
+        },
+        {
+          "name": "Sjinkie Knegt",
+          "noc": "NED",
+          "rank": 12,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Se Yeong Park",
+          "noc": "KOR",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "91585",
+            "rawName": "Park Se-Yeong",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, KOR, PARK Se Yeong, placering 13. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 91585, Park Se-Yeong."
+          }
+        },
+        {
+          "name": "Yuri Confortola",
+          "noc": "ITA",
+          "rank": 14,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Roberto Pukitis",
+          "noc": "LAT",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "97475",
+            "rawName": "Roberto Putis",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, LAT, PUKITIS Roberto, placering 15. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 97475, Roberto Putis."
+          }
+        },
+        {
+          "name": "Niels Kerstholt",
+          "noc": "NED",
+          "rank": 16,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Michael Gilday",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Thibaut Fauconnet",
+          "noc": "FRA",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "34247",
+            "rawName": "Thibault Fauconnet",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, FRA, FAUCONNET Thibaut, placering 18. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 34247, Thibault Fauconnet."
+          }
+        },
+        {
+          "name": "Eduardo Alvarez",
+          "noc": "USA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "3150",
+            "rawName": "Eduardo C. \"Eddy\" Alvarez",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, USA, ALVAREZ Eduardo, placering 19. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 3150, Eduardo C. \"Eddy\" Alvarez."
+          }
+        },
+        {
+          "name": "Sandor Liu Shaolin",
+          "noc": "HUN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "70632",
+            "rawName": "Shaolin Sndor Liu",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, HUN, LIU SHAOLIN Sandor, placering 20. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 70632, Shaolin Sndor Liu."
+          }
+        },
+        {
+          "name": "Chris Creveling",
+          "noc": "USA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "23793",
+            "rawName": "Christopher \"Chris\" Creveling",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, USA, CREVELING Chris, placering 21. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 23793, Christopher \"Chris\" Creveling."
+          }
+        },
+        {
+          "name": "Robert Seifert",
+          "noc": "GER",
+          "rank": 22,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Maxime Chataignier",
+          "noc": "FRA",
+          "rank": 23,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Ryosuke Sakazume",
+          "noc": "JPN",
+          "rank": 24,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Vladislav Bykanov",
+          "noc": "ISR",
+          "rank": 25,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Vojtech Loudin",
+          "noc": "CZE",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "71656",
+            "rawName": "Vojtch Loudin",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, CZE, LOUDIN Vojtech, placering 26. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 71656, Vojtch Loudin."
+          }
+        },
+        {
+          "name": "Tommaso Dotti",
+          "noc": "ITA",
+          "rank": 27,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Maksim Siarheyu",
+          "noc": "BLR",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "108813",
+            "rawName": "Maksim Vyacheslavovich Sergeyev",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, BLR, SIARHEYU Maksim, placering 28. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 108813, Maksim Vyacheslavovich Sergeyev."
+          }
+        },
+        {
+          "name": "Aydar Bekzhanov",
+          "noc": "KAZ",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "9514",
+            "rawName": "Aydar Bolatovich Bekzhanov",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, KAZ, BEKZHANOV Aydar, placering 29. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 9514, Aydar Bolatovich Bekzhanov."
+          }
+        },
+        {
+          "name": "Pan To Barton Lui",
+          "noc": "HKG",
+          "rank": 30,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Denis Nikisha",
+          "noc": "KAZ",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "86203",
+            "rawName": "Denis Andreyevich Nikisha",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, KAZ, NIKISHA Denis, placering 31. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 86203, Denis Andreyevich Nikisha."
+          }
+        },
+        {
+          "name": "Satoshi Sakashita",
+          "noc": "JPN",
+          "rank": 32,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Bence Beres",
+          "noc": "HUN",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "10339",
+            "rawName": "Bence Bres",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, HUN, BERES Bence, placering 33. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 10339, Bence Bres."
+          }
+        },
+        {
+          "name": "Viktor Knoch",
+          "noc": "HUN",
+          "rank": 34,
+          "status": "OK",
+          "medal": ""
+        },
+        {
+          "name": "Jingnan Shi",
+          "noc": "CHN",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "109677",
+            "rawName": "Shi Jingnan",
+            "evidence": "Originalets officiella slutklassificering https://digital.la84.org/digital/api/collection/p17103coll8/id/73639/download#page=71, Short Track Speed Skating Men's 1,500 metres, CHN, SHI Jingnan, placering 35. Pinnat råregister aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj, ID 109677, Shi Jingnan."
+          }
+        },
+        {
+          "name": "Yuzo Takamido",
+          "noc": "JPN",
+          "rank": null,
+          "status": "DSQ",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
