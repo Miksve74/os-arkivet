@@ -1,5 +1,12 @@
 {
   "countries": {
+    "AFG": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "AFG: time budget; resume 1920-1925",
+      "last_run": "2026-12-21T06:04:38.873312+00:00",
+      "quality_version": 2
+    },
     "ALG": {
       "added": 15,
       "attempts": 1,
@@ -38,6 +45,13 @@
       "raw_ids": 196,
       "reference_people": 200,
       "reference_rows": 301
+    },
+    "ANT": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "ANT: rate limited; resume 1970-1980",
+      "last_run": "2026-12-21T06:04:38.873312+00:00",
+      "quality_version": 2
     },
     "ARG": {
       "added": 155,
@@ -925,12 +939,12 @@
     },
     "LIB": {
       "added": 0,
-      "attempts": 5,
+      "attempts": 6,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-20T21:04:21.865317+00:00",
+      "last_run": "2026-12-21T06:04:38.873312+00:00",
       "quality_version": 2,
       "raw_ids": 176,
       "reference_people": 0,
@@ -974,6 +988,13 @@
       "raw_ids": 398,
       "reference_people": 430,
       "reference_rows": 572
+    },
+    "MAD": {
+      "attempts": 1,
+      "complete": false,
+      "last_error": "MAD: time budget; resume 2000-2005",
+      "last_run": "2026-12-21T06:04:38.873312+00:00",
+      "quality_version": 2
     },
     "MAR": {
       "added": 9,
@@ -1276,12 +1297,12 @@
     },
     "ROC": {
       "added": 0,
-      "attempts": 6,
+      "attempts": 7,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-20T21:04:21.865317+00:00",
+      "last_run": "2026-12-21T06:04:38.873312+00:00",
       "quality_version": 2,
       "raw_ids": 560,
       "reference_people": 0,
@@ -1718,10 +1739,23 @@
     }
   },
   "last_batch": {
-    "added": 18,
-    "candidates": 18,
-    "created": "2026-12-21T00:22:28.457392+00:00",
-    "errors": [],
+    "added": 0,
+    "candidates": 0,
+    "created": "2026-12-21T06:04:38.873312+00:00",
+    "errors": [
+      {
+        "error": "ANT: rate limited; resume 1970-1980",
+        "noc": "ANT"
+      },
+      {
+        "error": "MAD: time budget; resume 2000-2005",
+        "noc": "MAD"
+      },
+      {
+        "error": "AFG: time budget; resume 1920-1925",
+        "noc": "AFG"
+      }
+    ],
     "held": 0
   },
   "metrics": {
