@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "ISU official Sochi 2014 result and segment classifications; https://www.isuresults.com/events/cat00028061.htm; https://www.isuresults.com/results/owg2014/SEG005.HTM; https://www.isuresults.com/results/owg2014/SEG006.HTM (verified every finalist total equals short plus free score)",
+  "sourceUrl": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM",
+  "rights": "Individual factual placements, scores and participating names only; no source layout, prose, logos or images.",
+  "sourceVerified": true,
+  "note": "Slutpoängen gäller båda programmen. Ej final: kortprogram/kortdans visas separat vid deltagaren, utan jämförbar slutpoäng.",
+  "events": [
+    {
+      "event": "Figure Skating Mixed Pairs",
+      "title": "Paråkning",
+      "sourcePage": "Final result and official segment classifications",
+      "date": "2014-02-12",
+      "complete": true,
+      "expectedRows": 40,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "resultProfile": "sochi-2014-figure-skating-verified",
+      "note": "Slutpoängen gäller båda programmen. Ej final: kortprogram/kortdans visas separat vid deltagaren, utan jämförbar slutpoäng.",
+      "rows": [
+        {
+          "id": "127236",
+          "name": "Tatiana Volosozhar",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Tatiana Volosozhar / Maxim Trankov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 84.17 p · slutpoäng av båda programmen",
+          "score": 236.86,
+          "reviewedAlias": {
+            "id": "127236",
+            "rawName": "Tetiana Andrivna Volosozhar",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 1 (VOLOSOZHAR Tatiana / TRANKOV Maxim); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Tatiana Volosozhar, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 127236, raw name Tetiana Andrivna Volosozhar."
+          }
+        },
+        {
+          "id": "121669",
+          "name": "Maxim Trankov",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Tatiana Volosozhar / Maxim Trankov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 84.17 p · slutpoäng av båda programmen",
+          "score": 236.86,
+          "reviewedAlias": {
+            "id": "121669",
+            "rawName": "Maksim Leonidovich Trankov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 1 (VOLOSOZHAR Tatiana / TRANKOV Maxim); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Maxim Trankov, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 121669, raw name Maksim Leonidovich Trankov."
+          }
+        },
+        {
+          "id": "115419",
+          "name": "Ksenia Stolbova",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "RUS-2",
+            "name": "Ksenia Stolbova / Fedor Klimov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 75.21 p · slutpoäng av båda programmen",
+          "score": 218.68,
+          "reviewedAlias": {
+            "id": "115419",
+            "rawName": "Kseniya Andreyevna Stolbova",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 2 (STOLBOVA Ksenia / KLIMOV Fedor); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Ksenia Stolbova, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 115419, raw name Kseniya Andreyevna Stolbova."
+          }
+        },
+        {
+          "id": "61264",
+          "name": "Fedor Klimov",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "RUS-2",
+            "name": "Ksenia Stolbova / Fedor Klimov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 75.21 p · slutpoäng av båda programmen",
+          "score": 218.68,
+          "reviewedAlias": {
+            "id": "61264",
+            "rawName": "Fyodor Aleksandrovich Klimov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 2 (STOLBOVA Ksenia / KLIMOV Fedor); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Fedor Klimov, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 61264, raw name Fyodor Aleksandrovich Klimov."
+          }
+        },
+        {
+          "id": "106347",
+          "name": "Aliona Savchenko",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "GER-3",
+            "name": "Aliona Savchenko / Robin Szolkowy",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortprogram: 79.64 p · slutpoäng av båda programmen",
+          "score": 215.78,
+          "reviewedAlias": {
+            "id": "106347",
+            "rawName": "Aljona Sawtchenko",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 3 (SAVCHENKO Aliona / SZOLKOWY Robin); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Aliona Savchenko, NOC GER; verified exact raw event Figure Skating Mixed Pairs, ID 106347, raw name Aljona Sawtchenko."
+          }
+        },
+        {
+          "id": "117573",
+          "name": "Robin Szolkowy",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "GER-3",
+            "name": "Aliona Savchenko / Robin Szolkowy",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortprogram: 79.64 p · slutpoäng av båda programmen",
+          "score": 215.78
+        },
+        {
+          "id": "91040",
+          "name": "Pang Qing",
+          "noc": "CHN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-4",
+            "name": "Pang Qing / Tong Jian",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortprogram: 73.30 p · slutpoäng av båda programmen",
+          "score": 209.88
+        },
+        {
+          "id": "121033",
+          "name": "Tong Jian",
+          "noc": "CHN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-4",
+            "name": "Pang Qing / Tong Jian",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortprogram: 73.30 p · slutpoäng av båda programmen",
+          "score": 209.88
+        },
+        {
+          "id": "81689",
+          "name": "Kirsten Moore-Towers",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-5",
+            "name": "Kirsten Moore-Towers / Dylan Moscovitch",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 70.92 p · slutpoäng av båda programmen",
+          "score": 202.1
+        },
+        {
+          "id": "82381",
+          "name": "Dylan Moscovitch",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-5",
+            "name": "Kirsten Moore-Towers / Dylan Moscovitch",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 70.92 p · slutpoäng av båda programmen",
+          "score": 202.1
+        },
+        {
+          "id": "8960",
+          "name": "Vera Bazarova",
+          "noc": "RUS",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-6",
+            "name": "Vera Bazarova / Yuri Larionov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 69.66 p · slutpoäng av båda programmen",
+          "score": 199.6,
+          "reviewedAlias": {
+            "id": "8960",
+            "rawName": "Vera Yevgenyevna Bazarova",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 6 (BAZAROVA Vera / LARIONOV Yuri); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Vera Bazarova, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 8960, raw name Vera Yevgenyevna Bazarova."
+          }
+        },
+        {
+          "id": "66712",
+          "name": "Yuri Larionov",
+          "noc": "RUS",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-6",
+            "name": "Vera Bazarova / Yuri Larionov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortprogram: 69.66 p · slutpoäng av båda programmen",
+          "score": 199.6,
+          "reviewedAlias": {
+            "id": "66712",
+            "rawName": "Yury Yuryevich Larionov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 6 (BAZAROVA Vera / LARIONOV Yuri); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Yuri Larionov, NOC RUS; verified exact raw event Figure Skating Mixed Pairs, ID 66712, raw name Yury Yuryevich Larionov."
+          }
+        },
+        {
+          "id": "30491",
+          "name": "Meagan Duhamel",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-7",
+            "name": "Meagan Duhamel / Eric Radford",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 72.21 p · slutpoäng av båda programmen",
+          "score": 199.53
+        },
+        {
+          "id": "98141",
+          "name": "Eric Radford",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-7",
+            "name": "Meagan Duhamel / Eric Radford",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 72.21 p · slutpoäng av båda programmen",
+          "score": 199.53
+        },
+        {
+          "id": "93006",
+          "name": "Peng Cheng",
+          "noc": "CHN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-8",
+            "name": "Peng Cheng / Zhang Hao",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortprogram: 70.59 p · slutpoäng av båda programmen",
+          "score": 195.72
+        },
+        {
+          "id": "134461",
+          "name": "Zhang Hao",
+          "noc": "CHN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-8",
+            "name": "Peng Cheng / Zhang Hao",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortprogram: 70.59 p · slutpoäng av båda programmen",
+          "score": 195.72
+        },
+        {
+          "id": "18913",
+          "name": "Marissa Castelli",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-9",
+            "name": "Marissa Castelli / Simon Shnapir",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortprogram: 67.44 p · slutpoäng av båda programmen",
+          "score": 187.82
+        },
+        {
+          "id": "109956",
+          "name": "Simon Shnapir",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-9",
+            "name": "Marissa Castelli / Simon Shnapir",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortprogram: 67.44 p · slutpoäng av båda programmen",
+          "score": 187.82
+        },
+        {
+          "id": "53512",
+          "name": "Vanessa James",
+          "noc": "FRA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-10",
+            "name": "Vanessa James / Morgan Cipres",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortprogram: 65.36 p · slutpoäng av båda programmen",
+          "score": 179.43
+        },
+        {
+          "id": "21651",
+          "name": "Morgan Cipres",
+          "noc": "FRA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-10",
+            "name": "Vanessa James / Morgan Cipres",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortprogram: 65.36 p · slutpoäng av båda programmen",
+          "score": 179.43
+        },
+        {
+          "id": "10898",
+          "name": "Stefania Berton",
+          "noc": "ITA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Stefania Berton / Ondrej Hotarek",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortprogram: 63.57 p · slutpoäng av båda programmen",
+          "score": 179.08
+        },
+        {
+          "id": "50183",
+          "name": "Ondrej Hotarek",
+          "noc": "ITA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Stefania Berton / Ondrej Hotarek",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortprogram: 63.57 p · slutpoäng av båda programmen",
+          "score": 179.08
+        },
+        {
+          "id": "134446",
+          "name": "Felicia Zhang",
+          "noc": "USA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-12",
+            "name": "Felicia Zhang / Nathan Bartholomay",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortprogram: 56.90 p · slutpoäng av båda programmen",
+          "score": 167.21
+        },
+        {
+          "id": "8278",
+          "name": "Nathan Bartholomay",
+          "noc": "USA",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-12",
+            "name": "Felicia Zhang / Nathan Bartholomay",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortprogram: 56.90 p · slutpoäng av båda programmen",
+          "score": 167.21
+        },
+        {
+          "id": "46665",
+          "name": "Maylin Wende",
+          "noc": "GER",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-13",
+            "name": "Maylin Wende / Daniel Wende",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortprogram: 59.25 p · slutpoäng av båda programmen",
+          "score": 166.25,
+          "reviewedAlias": {
+            "id": "46665",
+            "rawName": "Maylin Hausch-Wende",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 13 (WENDE Maylin / WENDE Daniel); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Maylin Wende, NOC GER; verified exact raw event Figure Skating Mixed Pairs, ID 46665, raw name Maylin Hausch-Wende."
+          }
+        },
+        {
+          "id": "129599",
+          "name": "Daniel Wende",
+          "noc": "GER",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-13",
+            "name": "Maylin Wende / Daniel Wende",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortprogram: 59.25 p · slutpoäng av båda programmen",
+          "score": 166.25
+        },
+        {
+          "id": "67328",
+          "name": "Paige Lawrence",
+          "noc": "CAN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-14",
+            "name": "Paige Lawrence / Rudi Swiegers",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 58.97 p · slutpoäng av båda programmen",
+          "score": 161.98
+        },
+        {
+          "id": "117131",
+          "name": "Rudi Swiegers",
+          "noc": "CAN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-14",
+            "name": "Paige Lawrence / Rudi Swiegers",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortprogram: 58.97 p · slutpoäng av båda programmen",
+          "score": 161.98
+        },
+        {
+          "id": "25581",
+          "name": "Andrea Davidovich",
+          "noc": "ISR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ISR-15",
+            "name": "Andrea Davidovich / Evgeni Krasnopolski",
+            "noc": "ISR"
+          },
+          "historicalDetail": "Kortprogram: 53.38 p · slutpoäng av båda programmen",
+          "score": 147.73
+        },
+        {
+          "id": "63771",
+          "name": "Evgeni Krasnopolski",
+          "noc": "ISR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ISR-15",
+            "name": "Andrea Davidovich / Evgeni Krasnopolski",
+            "noc": "ISR"
+          },
+          "historicalDetail": "Kortprogram: 53.38 p · slutpoäng av båda programmen",
+          "score": 147.73
+        },
+        {
+          "id": "27342",
+          "name": "Nicole Della Monica",
+          "noc": "ITA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-16",
+            "name": "Nicole Della Monica / Matteo Guarise",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortprogram: 51.64 p · slutpoäng av båda programmen",
+          "score": 137.86
+        },
+        {
+          "id": "43469",
+          "name": "Matteo Guarise",
+          "noc": "ITA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-16",
+            "name": "Nicole Della Monica / Matteo Guarise",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortprogram: 51.64 p · slutpoäng av båda programmen",
+          "score": 137.86
+        },
+        {
+          "id": "134939",
+          "name": "Miriam Ziegler",
+          "noc": "AUT",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AUT-17",
+            "name": "Miriam Ziegler / Severin Kiefer",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Kortprogram: 49.62 p (ej final)"
+        },
+        {
+          "id": "59590",
+          "name": "Severin Kiefer",
+          "noc": "AUT",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AUT-17",
+            "name": "Miriam Ziegler / Severin Kiefer",
+            "noc": "AUT"
+          },
+          "historicalDetail": "Kortprogram: 49.62 p (ej final)"
+        },
+        {
+          "id": "117931",
+          "name": "Narumi Takahashi",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN-18",
+            "name": "Narumi Takahashi / Ryuichi Kihara",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Kortprogram: 48.45 p (ej final)"
+        },
+        {
+          "id": "59662",
+          "name": "Ryuichi Kihara",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN-18",
+            "name": "Narumi Takahashi / Ryuichi Kihara",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Kortprogram: 48.45 p (ej final)"
+        },
+        {
+          "id": "58639",
+          "name": "Stacey Kemp",
+          "noc": "GBR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR-19",
+            "name": "Stacey Kemp / David King",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kortprogram: 44.98 p (ej final)",
+          "reviewedAlias": {
+            "id": "58639",
+            "rawName": "Stacey Louise Kemp",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 19 (KEMP Stacey / KING David); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Stacey Kemp, NOC GBR; verified exact raw event Figure Skating Mixed Pairs, ID 58639, raw name Stacey Louise Kemp."
+          }
+        },
+        {
+          "id": "60476",
+          "name": "David King",
+          "noc": "GBR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR-19",
+            "name": "Stacey Kemp / David King",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kortprogram: 44.98 p (ej final)",
+          "reviewedAlias": {
+            "id": "60476",
+            "rawName": "David Steven King",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 19 (KEMP Stacey / KING David); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name David King, NOC GBR; verified exact raw event Figure Skating Mixed Pairs, ID 60476, raw name David Steven King."
+          }
+        },
+        {
+          "id": "67256",
+          "name": "Julia Lavrentieva",
+          "noc": "UKR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR-20",
+            "name": "Julia Lavrentieva / Yuri Rudyk",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Kortprogram: 44.30 p (ej final)",
+          "reviewedAlias": {
+            "id": "67256",
+            "rawName": "Yuliya Lavrentieva",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 20 (LAVRENTIEVA Julia / RUDYK Yuri); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Julia Lavrentieva, NOC UKR; verified exact raw event Figure Skating Mixed Pairs, ID 67256, raw name Yuliya Lavrentieva."
+          }
+        },
+        {
+          "id": "103304",
+          "name": "Yuri Rudyk",
+          "noc": "UKR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR-20",
+            "name": "Julia Lavrentieva / Yuri Rudyk",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Kortprogram: 44.30 p (ej final)",
+          "reviewedAlias": {
+            "id": "103304",
+            "rawName": "Yuriy Rudyk",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT003RS.HTM rank 20 (LAVRENTIEVA Julia / RUDYK Yuri); https://www.isuresults.com/events/cat00028061.htm full names; https://www.isuresults.com/results/owg2014/SEG005.HTM; source name Yuri Rudyk, NOC UKR; verified exact raw event Figure Skating Mixed Pairs, ID 103304, raw name Yuriy Rudyk."
+          }
+        }
+      ]
+    }
+  ]
+}

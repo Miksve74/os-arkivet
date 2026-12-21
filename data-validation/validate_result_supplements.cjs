@@ -6,6 +6,7 @@ const {validateTeam}=require('../results-pipeline/cross-country-team.cjs');
 const {validateAthens}=require('../results-pipeline/athens-athletics.cjs');
 const {validateAthensRemaining}=require('../results-pipeline/athens-remaining.cjs');
 const {validateTokyo}=require('../results-pipeline/tokyo-2020.cjs');
+const {validateSochiFigure}=require('../results-pipeline/sochi-figure-skating-certified.cjs');
 const {validateSochiBiathlon}=require('../results-pipeline/sochi-biathlon-certified.cjs');
 const {validatePyeongchang}=require('../results-pipeline/pyeongchang-certified.cjs');
 const {validateBeijing}=require('../results-pipeline/beijing-certified.cjs');
@@ -21,7 +22,7 @@ for(const [scope,url] of Object.entries(files)){
  for(const e of d.events){
   assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
   validatePhases(e);
-  const milano=validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
+  const milano=validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
   if(!milano&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(d.sport)))validateMassStart(d,e);
   validateTeam(d,e);
   const athens=milano||validateParis2024(d,e)||validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);

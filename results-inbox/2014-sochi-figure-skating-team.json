@@ -1,0 +1,1257 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "ISU official Sochi 2014 result and segment classifications; https://www.isuresults.com/results/owg2014/TeamEntries.pdf; https://www.isuresults.com/results/owg2014/SEG009.HTM, https://www.isuresults.com/results/owg2014/SEG010.HTM, https://www.isuresults.com/results/owg2014/SEG011.HTM, https://www.isuresults.com/results/owg2014/SEG012.HTM, https://www.isuresults.com/results/owg2014/SEG013.HTM, https://www.isuresults.com/results/owg2014/SEG014.HTM, https://www.isuresults.com/results/owg2014/SEG015.HTM, https://www.isuresults.com/results/owg2014/SEG016.HTM",
+  "sourceUrl": "https://www.isuresults.com/results/owg2014/TEC001RS.HTM",
+  "rights": "Individual factual placements, scores and participating names only; no source layout, prose, logos or images.",
+  "sourceVerified": true,
+  "note": "Endast deltagare som faktiskt åkte i minst ett program; reserver utan start ingår inte. Fem lag gick till final. Lagpoäng i kvalet visas separat för övriga lag.",
+  "events": [
+    {
+      "event": "Figure Skating Mixed Team",
+      "title": "Lagtävling",
+      "sourcePage": "Final result and official segment classifications",
+      "date": "2014-02-09",
+      "complete": true,
+      "expectedRows": 74,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "resultProfile": "sochi-2014-figure-skating-verified",
+      "note": "Endast deltagare som faktiskt åkte i minst ett program; reserver utan start ingår inte. Fem lag gick till final. Lagpoäng i kvalet visas separat för övriga lag.",
+      "rows": [
+        {
+          "id": "95546",
+          "name": "Evgeny Plushenko",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Herrarnas kortprogram; Herrarnas friåkning",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "95546",
+            "rawName": "Yevgeny Viktorovich Plyushchenko",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG009.HTM PLYUSHCHENKO Evgeny rank 2; https://www.isuresults.com/results/owg2014/SEG010.HTM PLYUSHCHENKO Evgeny rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Evgeny Plushenko, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 95546, raw name Yevgeny Viktorovich Plyushchenko."
+          }
+        },
+        {
+          "id": "70401",
+          "name": "Yulia Lipnitskaya",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Damernas kortprogram; Damernas friåkning",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "70401",
+            "rawName": "Yuliya Vyacheslavovna Lipnitskaya",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG011.HTM LIPNITSKAYA Yulia rank 1; https://www.isuresults.com/results/owg2014/SEG012.HTM LIPNITSKAYA Yulia rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Yulia Lipnitskaya, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 70401, raw name Yuliya Vyacheslavovna Lipnitskaya."
+          }
+        },
+        {
+          "id": "127236",
+          "name": "Tatiana Volosozhar",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Paråkning kortprogram",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "127236",
+            "rawName": "Tetiana Andrivna Volosozhar",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM VOLOSOZHAR Tatiana / TRANKOV Maxim rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Tatiana Volosozhar, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 127236, raw name Tetiana Andrivna Volosozhar."
+          }
+        },
+        {
+          "id": "121669",
+          "name": "Maxim Trankov",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Paråkning kortprogram",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "121669",
+            "rawName": "Maksim Leonidovich Trankov",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM VOLOSOZHAR Tatiana / TRANKOV Maxim rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Maxim Trankov, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 121669, raw name Maksim Leonidovich Trankov."
+          }
+        },
+        {
+          "id": "115419",
+          "name": "Ksenia Stolbova",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Paråkning friåkning",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "115419",
+            "rawName": "Kseniya Andreyevna Stolbova",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG014.HTM STOLBOVA Ksenia / KLIMOV Fedor rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Ksenia Stolbova, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 115419, raw name Kseniya Andreyevna Stolbova."
+          }
+        },
+        {
+          "id": "61264",
+          "name": "Fedor Klimov",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Paråkning friåkning",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "61264",
+            "rawName": "Fyodor Aleksandrovich Klimov",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG014.HTM STOLBOVA Ksenia / KLIMOV Fedor rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Fedor Klimov, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 61264, raw name Fyodor Aleksandrovich Klimov."
+          }
+        },
+        {
+          "id": "12494",
+          "name": "Ekaterina Bobrova",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Isdans kortdans",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "12494",
+            "rawName": "Yekaterina Aleksandrovna Bobrova",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM BOBROVA Ekaterina / SOLOVIEV Dmitri rank 3; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Ekaterina Bobrova, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 12494, raw name Yekaterina Aleksandrovna Bobrova."
+          }
+        },
+        {
+          "id": "113511",
+          "name": "Dmitri Soloviev",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Isdans kortdans",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "113511",
+            "rawName": "Dmitry Vladimirovich Sovolyov",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM BOBROVA Ekaterina / SOLOVIEV Dmitri rank 3; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Dmitri Soloviev, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 113511, raw name Dmitry Vladimirovich Sovolyov."
+          }
+        },
+        {
+          "id": "51927",
+          "name": "Elena Ilinykh",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Isdans fridans",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "51927",
+            "rawName": "Yelena Ruslanovna Ilyinykh",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG016.HTM ILINYKH Elena / KATSALAPOV Nikita rank 3; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Elena Ilinykh, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 51927, raw name Yelena Ruslanovna Ilyinykh."
+          }
+        },
+        {
+          "id": "58024",
+          "name": "Nikita Katsalapov",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russian Federation",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Isdans fridans",
+          "score": 75,
+          "reviewedAlias": {
+            "id": "58024",
+            "rawName": "Nikita Gennadyevich Katsalapov",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG016.HTM ILINYKH Elena / KATSALAPOV Nikita rank 3; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Nikita Katsalapov, NOC RUS; verified exact raw event Figure Skating Mixed Team, ID 58024, raw name Nikita Gennadyevich Katsalapov."
+          }
+        },
+        {
+          "id": "19695",
+          "name": "Patrick Chan",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Herrarnas kortprogram",
+          "score": 65,
+          "reviewedAlias": {
+            "id": "19695",
+            "rawName": "Patrick Lewis Chan",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG009.HTM CHAN Patrick rank 3; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Patrick Chan, NOC CAN; verified exact raw event Figure Skating Mixed Team, ID 19695, raw name Patrick Lewis Chan."
+          }
+        },
+        {
+          "id": "100262",
+          "name": "Kevin Reynolds",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Herrarnas friåkning",
+          "score": 65
+        },
+        {
+          "id": "89787",
+          "name": "Kaetlyn Osmond",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Damernas kortprogram; Damernas friåkning",
+          "score": 65
+        },
+        {
+          "id": "30491",
+          "name": "Meagan Duhamel",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Paråkning kortprogram",
+          "score": 65
+        },
+        {
+          "id": "98141",
+          "name": "Eric Radford",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Paråkning kortprogram",
+          "score": 65
+        },
+        {
+          "id": "81689",
+          "name": "Kirsten Moore-Towers",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Paråkning friåkning",
+          "score": 65
+        },
+        {
+          "id": "82381",
+          "name": "Dylan Moscovitch",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Paråkning friåkning",
+          "score": 65
+        },
+        {
+          "id": "126799",
+          "name": "Tessa Virtue",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 65,
+          "reviewedAlias": {
+            "id": "126799",
+            "rawName": "Tessa Jane Virtue (-McCormick)",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM VIRTUE Tessa / MOIR Scott rank 2; https://www.isuresults.com/results/owg2014/SEG016.HTM VIRTUE Tessa / MOIR Scott rank 2; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Tessa Virtue, NOC CAN; verified exact raw event Figure Skating Mixed Team, ID 126799, raw name Tessa Jane Virtue (-McCormick)."
+          }
+        },
+        {
+          "id": "81017",
+          "name": "Scott Moir",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 65,
+          "reviewedAlias": {
+            "id": "81017",
+            "rawName": "Scott Patrick Moir",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM VIRTUE Tessa / MOIR Scott rank 2; https://www.isuresults.com/results/owg2014/SEG016.HTM VIRTUE Tessa / MOIR Scott rank 2; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Scott Moir, NOC CAN; verified exact raw event Figure Skating Mixed Team, ID 81017, raw name Scott Patrick Moir."
+          }
+        },
+        {
+          "id": "145",
+          "name": "Jeremy Abbott",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Herrarnas kortprogram",
+          "score": 60
+        },
+        {
+          "id": "15537",
+          "name": "Jason Brown",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Herrarnas friåkning",
+          "score": 60
+        },
+        {
+          "id": "127874",
+          "name": "Ashley Wagner",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Damernas kortprogram",
+          "score": 60,
+          "reviewedAlias": {
+            "id": "127874",
+            "rawName": "Ashley Elisabeth Wagner",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG011.HTM WAGNER Ashley rank 4; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Ashley Wagner, NOC USA; verified exact raw event Figure Skating Mixed Team, ID 127874, raw name Ashley Elisabeth Wagner."
+          }
+        },
+        {
+          "id": "41104",
+          "name": "Gracie Gold",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Damernas friåkning",
+          "score": 60,
+          "reviewedAlias": {
+            "id": "41104",
+            "rawName": "Grace Elizabeth \"Gracie\" Gold",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG012.HTM GOLD Gracie rank 2; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Gracie Gold, NOC USA; verified exact raw event Figure Skating Mixed Team, ID 41104, raw name Grace Elizabeth \"Gracie\" Gold."
+          }
+        },
+        {
+          "id": "18913",
+          "name": "Marissa Castelli",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 60
+        },
+        {
+          "id": "109956",
+          "name": "Simon Shnapir",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 60
+        },
+        {
+          "id": "25713",
+          "name": "Meryl Davis",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 60,
+          "reviewedAlias": {
+            "id": "25713",
+            "rawName": "Meryl Elizabeth Davis",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM DAVIS Meryl / WHITE Charlie rank 1; https://www.isuresults.com/results/owg2014/SEG016.HTM DAVIS Meryl / WHITE Charlie rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Meryl Davis, NOC USA; verified exact raw event Figure Skating Mixed Team, ID 25713, raw name Meryl Elizabeth Davis."
+          }
+        },
+        {
+          "id": "130032",
+          "name": "Charlie White",
+          "noc": "USA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States of America",
+            "noc": "USA"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 60,
+          "reviewedAlias": {
+            "id": "130032",
+            "rawName": "Charles Allen \"Charlie\" White, Jr.",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM DAVIS Meryl / WHITE Charlie rank 1; https://www.isuresults.com/results/owg2014/SEG016.HTM DAVIS Meryl / WHITE Charlie rank 1; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Charlie White, NOC USA; verified exact raw event Figure Skating Mixed Team, ID 130032, raw name Charles Allen \"Charlie\" White, Jr.."
+          }
+        },
+        {
+          "id": "91701",
+          "name": "Paul Bonifacio Parkinson",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Herrarnas kortprogram; Herrarnas friåkning",
+          "score": 52
+        },
+        {
+          "id": "63125",
+          "name": "Carolina Kostner",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Damernas kortprogram",
+          "score": 52
+        },
+        {
+          "id": "74792",
+          "name": "Valentina Marchei",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Damernas friåkning",
+          "score": 52
+        },
+        {
+          "id": "10898",
+          "name": "Stefania Berton",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 52
+        },
+        {
+          "id": "50183",
+          "name": "Ondrej Hotarek",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 52
+        },
+        {
+          "id": "18073",
+          "name": "Anna Cappellini",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Isdans kortdans",
+          "score": 52
+        },
+        {
+          "id": "66547",
+          "name": "Luca Lanotte",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Isdans kortdans",
+          "score": 52
+        },
+        {
+          "id": "43694",
+          "name": "Charlene Guignard",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Isdans fridans",
+          "score": 52,
+          "reviewedAlias": {
+            "id": "43694",
+            "rawName": "Charlene Edith Magali Guignard",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG016.HTM GUIGNARD Charlene / FABBRI Marco rank 4; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Charlene Guignard, NOC ITA; verified exact raw event Figure Skating Mixed Team, ID 43694, raw name Charlene Edith Magali Guignard."
+          }
+        },
+        {
+          "id": "33619",
+          "name": "Marco Fabbri",
+          "noc": "ITA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Isdans fridans",
+          "score": 52
+        },
+        {
+          "id": "45869",
+          "name": "Yuzuru Hanyu",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Herrarnas kortprogram",
+          "score": 51
+        },
+        {
+          "id": "72963",
+          "name": "Tatsuki Machida",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Herrarnas friåkning",
+          "score": 51
+        },
+        {
+          "id": "5451",
+          "name": "Mao Asada",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Damernas kortprogram",
+          "score": 51
+        },
+        {
+          "id": "116798",
+          "name": "Akiko Suzuki",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Damernas friåkning",
+          "score": 51
+        },
+        {
+          "id": "117931",
+          "name": "Narumi Takahashi",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 51
+        },
+        {
+          "id": "59662",
+          "name": "Ryuichi Kihara",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Paråkning kortprogram; Paråkning friåkning",
+          "score": 51
+        },
+        {
+          "id": "99510",
+          "name": "Cathy Reed",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 51
+        },
+        {
+          "id": "99511",
+          "name": "Chris Reed",
+          "noc": "JPN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Isdans kortdans; Isdans fridans",
+          "score": 51
+        },
+        {
+          "id": "3486",
+          "name": "Florent Amodio",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Herrarnas kortprogram · kval: 22 lagpoäng (ej final)"
+        },
+        {
+          "id": "78319",
+          "name": "Mae Berenice Meite",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Damernas kortprogram · kval: 22 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "78319",
+            "rawName": "Ma-Brnice Meit",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG011.HTM MEITE Mae Berenice rank 6; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Mae Berenice Meite, NOC FRA; verified exact raw event Figure Skating Mixed Team, ID 78319, raw name Ma-Brnice Meit."
+          }
+        },
+        {
+          "id": "53512",
+          "name": "Vanessa James",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 22 lagpoäng (ej final)"
+        },
+        {
+          "id": "21651",
+          "name": "Morgan Cipres",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 22 lagpoäng (ej final)"
+        },
+        {
+          "id": "92549",
+          "name": "Nathalie Pechalat",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 22 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "92549",
+            "rawName": "Nathalie Pchalat",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM PECHALAT Nathalie / BOURZAT Fabian rank 4; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Nathalie Pechalat, NOC FRA; verified exact raw event Figure Skating Mixed Team, ID 92549, raw name Nathalie Pchalat."
+          }
+        },
+        {
+          "id": "14148",
+          "name": "Fabian Bourzat",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 22 lagpoäng (ej final)"
+        },
+        {
+          "id": "132406",
+          "name": "Yan Han",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Herrarnas kortprogram · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "134492",
+          "name": "Zhang Kexin",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Damernas kortprogram · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "93006",
+          "name": "Peng Cheng",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "134461",
+          "name": "Zhang Hao",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "50658",
+          "name": "Huang Xintong",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "134744",
+          "name": "Zheng Xun",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "People's Republic of China",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 20 lagpoäng (ej final)"
+        },
+        {
+          "id": "69731",
+          "name": "Peter Liebers",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Herrarnas kortprogram · kval: 17 lagpoäng (ej final)"
+        },
+        {
+          "id": "129399",
+          "name": "Nathalie Weinzierl",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Damernas kortprogram · kval: 17 lagpoäng (ej final)"
+        },
+        {
+          "id": "46665",
+          "name": "Maylin Wende",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 17 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "46665",
+            "rawName": "Maylin Hausch-Wende",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM WENDE Maylin / WENDE Daniel rank 6; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Maylin Wende, NOC GER; verified exact raw event Figure Skating Mixed Team, ID 46665, raw name Maylin Hausch-Wende."
+          }
+        },
+        {
+          "id": "129599",
+          "name": "Daniel Wende",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 17 lagpoäng (ej final)"
+        },
+        {
+          "id": "134754",
+          "name": "Nelli Zhiganshina",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 17 lagpoäng (ej final)"
+        },
+        {
+          "id": "39228",
+          "name": "Alexander Gazsi",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 17 lagpoäng (ej final)"
+        },
+        {
+          "id": "49055",
+          "name": "Yakov Godorozha",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Herrarnas kortprogram · kval: 10 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "49055",
+            "rawName": "Yakiv Semenovych Hodorozha",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG009.HTM GODOROZHA Yakov rank 8; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Yakov Godorozha, NOC UKR; verified exact raw event Figure Skating Mixed Team, ID 49055, raw name Yakiv Semenovych Hodorozha."
+          }
+        },
+        {
+          "id": "96198",
+          "name": "Natalia Popova",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Damernas kortprogram · kval: 10 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "96198",
+            "rawName": "Nataliya Ihorivna Popova",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG011.HTM POPOVA Natalia rank 8; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Natalia Popova, NOC UKR; verified exact raw event Figure Skating Mixed Team, ID 96198, raw name Nataliya Ihorivna Popova."
+          }
+        },
+        {
+          "id": "67256",
+          "name": "Julia Lavrentieva",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 10 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "67256",
+            "rawName": "Yuliya Lavrentieva",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM LAVRENTIEVA Julia / RUDYK Yuri rank 9; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Julia Lavrentieva, NOC UKR; verified exact raw event Figure Skating Mixed Team, ID 67256, raw name Yuliya Lavrentieva."
+          }
+        },
+        {
+          "id": "103304",
+          "name": "Yuri Rudyk",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 10 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "103304",
+            "rawName": "Yuriy Rudyk",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM LAVRENTIEVA Julia / RUDYK Yuri rank 9; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Yuri Rudyk, NOC UKR; verified exact raw event Figure Skating Mixed Team, ID 103304, raw name Yuriy Rudyk."
+          }
+        },
+        {
+          "id": "47115",
+          "name": "Siobhan Heekin-Canedy",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 10 lagpoäng (ej final)"
+        },
+        {
+          "id": "30604",
+          "name": "Dmitri Dun",
+          "noc": "UKR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 10 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "30604",
+            "rawName": "Dmytro Oleksiyovych Dun",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM HEEKIN-CANEDY Siobhan / DUN Dmitri rank 9; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Dmitri Dun, NOC UKR; verified exact raw event Figure Skating Mixed Team, ID 30604, raw name Dmytro Oleksiyovych Dun."
+          }
+        },
+        {
+          "id": "91755",
+          "name": "Matthew Parr",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Herrarnas kortprogram · kval: 8 lagpoäng (ej final)"
+        },
+        {
+          "id": "77370",
+          "name": "Jenna McCorkell",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Damernas kortprogram · kval: 8 lagpoäng (ej final)"
+        },
+        {
+          "id": "58639",
+          "name": "Stacey Kemp",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 8 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "58639",
+            "rawName": "Stacey Louise Kemp",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM KEMP Stacey / KING David rank 10; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Stacey Kemp, NOC GBR; verified exact raw event Figure Skating Mixed Team, ID 58639, raw name Stacey Louise Kemp."
+          }
+        },
+        {
+          "id": "60476",
+          "name": "David King",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Paråkning kortprogram · kval: 8 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "60476",
+            "rawName": "David Steven King",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG013.HTM KEMP Stacey / KING David rank 10; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name David King, NOC GBR; verified exact raw event Figure Skating Mixed Team, ID 60476, raw name David Steven King."
+          }
+        },
+        {
+          "id": "22911",
+          "name": "Penny Coomes",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 8 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "22911",
+            "rawName": "Penny Jane Coomes",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM COOMES Penny / BUCKLAND Nicholas rank 7; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Penny Coomes, NOC GBR; verified exact raw event Figure Skating Mixed Team, ID 22911, raw name Penny Jane Coomes."
+          }
+        },
+        {
+          "id": "16094",
+          "name": "Nicholas Buckland",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Isdans kortdans · kval: 8 lagpoäng (ej final)",
+          "reviewedAlias": {
+            "id": "16094",
+            "rawName": "Nicholas Frederick \"Nick\" Buckland",
+            "evidence": "https://www.isuresults.com/results/owg2014/SEG015.HTM COOMES Penny / BUCKLAND Nicholas rank 7; https://www.isuresults.com/results/owg2014/TeamEntries.pdf (Qual/Final marks); https://www.isuresults.com/results/owg2014/TEC001RS.HTM; source name Nicholas Buckland, NOC GBR; verified exact raw event Figure Skating Mixed Team, ID 16094, raw name Nicholas Frederick \"Nick\" Buckland."
+          }
+        }
+      ]
+    }
+  ]
+}

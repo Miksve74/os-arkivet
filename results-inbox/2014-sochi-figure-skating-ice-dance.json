@@ -1,0 +1,869 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "ISU official Sochi 2014 result and segment classifications; https://www.isuresults.com/events/cat00028062.htm; https://www.isuresults.com/results/owg2014/SEG007.HTM; https://www.isuresults.com/results/owg2014/SEG008.HTM (verified every finalist total equals short plus free score)",
+  "sourceUrl": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM",
+  "rights": "Individual factual placements, scores and participating names only; no source layout, prose, logos or images.",
+  "sourceVerified": true,
+  "note": "Slutpoängen gäller båda programmen. Ej final: kortprogram/kortdans visas separat vid deltagaren, utan jämförbar slutpoäng.",
+  "events": [
+    {
+      "event": "Figure Skating Mixed Ice Dancing",
+      "title": "Isdans",
+      "sourcePage": "Final result and official segment classifications",
+      "date": "2014-02-17",
+      "complete": true,
+      "expectedRows": 48,
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "resultProfile": "sochi-2014-figure-skating-verified",
+      "note": "Slutpoängen gäller båda programmen. Ej final: kortprogram/kortdans visas separat vid deltagaren, utan jämförbar slutpoäng.",
+      "rows": [
+        {
+          "id": "25713",
+          "name": "Meryl Davis",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Meryl Davis / Charlie White",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 78.89 p · slutpoäng av båda programmen",
+          "score": 195.52,
+          "reviewedAlias": {
+            "id": "25713",
+            "rawName": "Meryl Elizabeth Davis",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 1 (DAVIS Meryl / WHITE Charlie); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Meryl Davis, NOC USA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 25713, raw name Meryl Elizabeth Davis."
+          }
+        },
+        {
+          "id": "130032",
+          "name": "Charlie White",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Meryl Davis / Charlie White",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 78.89 p · slutpoäng av båda programmen",
+          "score": 195.52,
+          "reviewedAlias": {
+            "id": "130032",
+            "rawName": "Charles Allen \"Charlie\" White, Jr.",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 1 (DAVIS Meryl / WHITE Charlie); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Charlie White, NOC USA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 130032, raw name Charles Allen \"Charlie\" White, Jr.."
+          }
+        },
+        {
+          "id": "126799",
+          "name": "Tessa Virtue",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Tessa Virtue / Scott Moir",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 76.33 p · slutpoäng av båda programmen",
+          "score": 190.99,
+          "reviewedAlias": {
+            "id": "126799",
+            "rawName": "Tessa Jane Virtue (-McCormick)",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 2 (VIRTUE Tessa / MOIR Scott); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Tessa Virtue, NOC CAN; verified exact raw event Figure Skating Mixed Ice Dancing, ID 126799, raw name Tessa Jane Virtue (-McCormick)."
+          }
+        },
+        {
+          "id": "81017",
+          "name": "Scott Moir",
+          "noc": "CAN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Tessa Virtue / Scott Moir",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 76.33 p · slutpoäng av båda programmen",
+          "score": 190.99,
+          "reviewedAlias": {
+            "id": "81017",
+            "rawName": "Scott Patrick Moir",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 2 (VIRTUE Tessa / MOIR Scott); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Scott Moir, NOC CAN; verified exact raw event Figure Skating Mixed Ice Dancing, ID 81017, raw name Scott Patrick Moir."
+          }
+        },
+        {
+          "id": "51927",
+          "name": "Elena Ilinykh",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "RUS-3",
+            "name": "Elena Ilinykh / Nikita Katsalapov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 73.04 p · slutpoäng av båda programmen",
+          "score": 183.48,
+          "reviewedAlias": {
+            "id": "51927",
+            "rawName": "Yelena Ruslanovna Ilyinykh",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 3 (ILINYKH Elena / KATSALAPOV Nikita); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Elena Ilinykh, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 51927, raw name Yelena Ruslanovna Ilyinykh."
+          }
+        },
+        {
+          "id": "58024",
+          "name": "Nikita Katsalapov",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "RUS-3",
+            "name": "Elena Ilinykh / Nikita Katsalapov",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 73.04 p · slutpoäng av båda programmen",
+          "score": 183.48,
+          "reviewedAlias": {
+            "id": "58024",
+            "rawName": "Nikita Gennadyevich Katsalapov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 3 (ILINYKH Elena / KATSALAPOV Nikita); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Nikita Katsalapov, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 58024, raw name Nikita Gennadyevich Katsalapov."
+          }
+        },
+        {
+          "id": "92549",
+          "name": "Nathalie Pechalat",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-4",
+            "name": "Nathalie Pechalat / Fabian Bourzat",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortdans: 72.78 p · slutpoäng av båda programmen",
+          "score": 177.22,
+          "reviewedAlias": {
+            "id": "92549",
+            "rawName": "Nathalie Pchalat",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 4 (PECHALAT Nathalie / BOURZAT Fabian); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Nathalie Pechalat, NOC FRA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 92549, raw name Nathalie Pchalat."
+          }
+        },
+        {
+          "id": "14148",
+          "name": "Fabian Bourzat",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-4",
+            "name": "Nathalie Pechalat / Fabian Bourzat",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortdans: 72.78 p · slutpoäng av båda programmen",
+          "score": 177.22
+        },
+        {
+          "id": "12494",
+          "name": "Ekaterina Bobrova",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-5",
+            "name": "Ekaterina Bobrova / Dmitri Soloviev",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 69.97 p · slutpoäng av båda programmen",
+          "score": 172.92,
+          "reviewedAlias": {
+            "id": "12494",
+            "rawName": "Yekaterina Aleksandrovna Bobrova",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 5 (BOBROVA Ekaterina / SOLOVIEV Dmitri); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Ekaterina Bobrova, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 12494, raw name Yekaterina Aleksandrovna Bobrova."
+          }
+        },
+        {
+          "id": "113511",
+          "name": "Dmitri Soloviev",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-5",
+            "name": "Ekaterina Bobrova / Dmitri Soloviev",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 69.97 p · slutpoäng av båda programmen",
+          "score": 172.92,
+          "reviewedAlias": {
+            "id": "113511",
+            "rawName": "Dmitry Vladimirovich Sovolyov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 5 (BOBROVA Ekaterina / SOLOVIEV Dmitri); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Dmitri Soloviev, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 113511, raw name Dmitry Vladimirovich Sovolyov."
+          }
+        },
+        {
+          "id": "18073",
+          "name": "Anna Cappellini",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-6",
+            "name": "Anna Cappellini / Luca Lanotte",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortdans: 67.58 p · slutpoäng av båda programmen",
+          "score": 169.5
+        },
+        {
+          "id": "66547",
+          "name": "Luca Lanotte",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-6",
+            "name": "Anna Cappellini / Luca Lanotte",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortdans: 67.58 p · slutpoäng av båda programmen",
+          "score": 169.5
+        },
+        {
+          "id": "129076",
+          "name": "Kaitlyn Weaver",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-7",
+            "name": "Kaitlyn Weaver / Andrew Poje",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 65.93 p · slutpoäng av båda programmen",
+          "score": 169.11,
+          "reviewedAlias": {
+            "id": "129076",
+            "rawName": "Kaitlyn Elizabeth Weaver",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 7 (WEAVER Kaitlyn / POJE Andrew); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Kaitlyn Weaver, NOC CAN; verified exact raw event Figure Skating Mixed Ice Dancing, ID 129076, raw name Kaitlyn Elizabeth Weaver."
+          }
+        },
+        {
+          "id": "95746",
+          "name": "Andrew Poje",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-7",
+            "name": "Kaitlyn Weaver / Andrew Poje",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 65.93 p · slutpoäng av båda programmen",
+          "score": 169.11
+        },
+        {
+          "id": "20947",
+          "name": "Madison Chock",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-8",
+            "name": "Madison Chock / Evan Bates",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 65.46 p · slutpoäng av båda programmen",
+          "score": 164.64,
+          "reviewedAlias": {
+            "id": "20947",
+            "rawName": "Madison La'akea Te-Lan Hall Chock",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 8 (CHOCK Madison / BATES Evan); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Madison Chock, NOC USA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 20947, raw name Madison La'akea Te-Lan Hall Chock."
+          }
+        },
+        {
+          "id": "8553",
+          "name": "Evan Bates",
+          "noc": "USA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-8",
+            "name": "Madison Chock / Evan Bates",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 65.46 p · slutpoäng av båda programmen",
+          "score": 164.64
+        },
+        {
+          "id": "109714",
+          "name": "Maia Shibutani",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-9",
+            "name": "Maia Shibutani / Alex Shibutani",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 64.47 p · slutpoäng av båda programmen",
+          "score": 155.17,
+          "reviewedAlias": {
+            "id": "109714",
+            "rawName": "Maia Harumi Shibutani",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 9 (SHIBUTANI Maia / SHIBUTANI Alex); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Maia Shibutani, NOC USA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 109714, raw name Maia Harumi Shibutani."
+          }
+        },
+        {
+          "id": "109712",
+          "name": "Alex Shibutani",
+          "noc": "USA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-9",
+            "name": "Maia Shibutani / Alex Shibutani",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kortdans: 64.47 p · slutpoäng av båda programmen",
+          "score": 155.17,
+          "reviewedAlias": {
+            "id": "109712",
+            "rawName": "Alex Hideo Shibutani",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 9 (SHIBUTANI Maia / SHIBUTANI Alex); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Alex Shibutani, NOC USA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 109712, raw name Alex Hideo Shibutani."
+          }
+        },
+        {
+          "id": "22911",
+          "name": "Penny Coomes",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR-10",
+            "name": "Penny Coomes / Nicholas Buckland",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kortdans: 59.33 p · slutpoäng av båda programmen",
+          "score": 151.11,
+          "reviewedAlias": {
+            "id": "22911",
+            "rawName": "Penny Jane Coomes",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 10 (COOMES Penny / BUCKLAND Nicholas); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Penny Coomes, NOC GBR; verified exact raw event Figure Skating Mixed Ice Dancing, ID 22911, raw name Penny Jane Coomes."
+          }
+        },
+        {
+          "id": "16094",
+          "name": "Nicholas Buckland",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GBR-10",
+            "name": "Penny Coomes / Nicholas Buckland",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kortdans: 59.33 p · slutpoäng av båda programmen",
+          "score": 151.11,
+          "reviewedAlias": {
+            "id": "16094",
+            "rawName": "Nicholas Frederick \"Nick\" Buckland",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 10 (COOMES Penny / BUCKLAND Nicholas); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Nicholas Buckland, NOC GBR; verified exact raw event Figure Skating Mixed Ice Dancing, ID 16094, raw name Nicholas Frederick \"Nick\" Buckland."
+          }
+        },
+        {
+          "id": "134754",
+          "name": "Nelli Zhiganshina",
+          "noc": "GER",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-11",
+            "name": "Nelli Zhiganshina / Alexander Gazsi",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortdans: 60.91 p · slutpoäng av båda programmen",
+          "score": 150.77
+        },
+        {
+          "id": "39228",
+          "name": "Alexander Gazsi",
+          "noc": "GER",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-11",
+            "name": "Nelli Zhiganshina / Alexander Gazsi",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortdans: 60.91 p · slutpoäng av båda programmen",
+          "score": 150.77
+        },
+        {
+          "id": "135159",
+          "name": "Julia Zlobina",
+          "noc": "AZE",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AZE-12",
+            "name": "Julia Zlobina / Alexei Sitnikov",
+            "noc": "AZE"
+          },
+          "historicalDetail": "Kortdans: 58.15 p · slutpoäng av båda programmen",
+          "score": 148.63,
+          "reviewedAlias": {
+            "id": "135159",
+            "rawName": "Yuliya Zlobina",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 12 (ZLOBINA Julia / SITNIKOV Alexei); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Julia Zlobina, NOC AZE; verified exact raw event Figure Skating Mixed Ice Dancing, ID 135159, raw name Yuliya Zlobina."
+          }
+        },
+        {
+          "id": "111448",
+          "name": "Alexei Sitnikov",
+          "noc": "AZE",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AZE-12",
+            "name": "Julia Zlobina / Alexei Sitnikov",
+            "noc": "AZE"
+          },
+          "historicalDetail": "Kortdans: 58.15 p · slutpoäng av båda programmen",
+          "score": 148.63,
+          "reviewedAlias": {
+            "id": "111448",
+            "rawName": "Aleksey Sitnikov",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 12 (ZLOBINA Julia / SITNIKOV Alexei); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Alexei Sitnikov, NOC AZE; verified exact raw event Figure Skating Mixed Ice Dancing, ID 111448, raw name Aleksey Sitnikov."
+          }
+        },
+        {
+          "id": "51167",
+          "name": "Sara Hurtado",
+          "noc": "ESP",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ESP-13",
+            "name": "Sara Hurtado / Adria Diaz",
+            "noc": "ESP"
+          },
+          "historicalDetail": "Kortdans: 58.58 p · slutpoäng av båda programmen",
+          "score": 146.97,
+          "reviewedAlias": {
+            "id": "51167",
+            "rawName": "Sara Hurtado Martn",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 13 (HURTADO Sara / DIAZ Adria); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Sara Hurtado, NOC ESP; verified exact raw event Figure Skating Mixed Ice Dancing, ID 51167, raw name Sara Hurtado Martn."
+          }
+        },
+        {
+          "id": "28216",
+          "name": "Adria Diaz",
+          "noc": "ESP",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ESP-13",
+            "name": "Sara Hurtado / Adria Diaz",
+            "noc": "ESP"
+          },
+          "historicalDetail": "Kortdans: 58.58 p · slutpoäng av båda programmen",
+          "score": 146.97,
+          "reviewedAlias": {
+            "id": "28216",
+            "rawName": "Adrin Daz Bronchud",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 13 (HURTADO Sara / DIAZ Adria); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Adria Diaz, NOC ESP; verified exact raw event Figure Skating Mixed Ice Dancing, ID 28216, raw name Adrin Daz Bronchud."
+          }
+        },
+        {
+          "id": "43694",
+          "name": "Charlene Guignard",
+          "noc": "ITA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-14",
+            "name": "Charlene Guignard / Marco Fabbri",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortdans: 58.14 p · slutpoäng av båda programmen",
+          "score": 144.78,
+          "reviewedAlias": {
+            "id": "43694",
+            "rawName": "Charlene Edith Magali Guignard",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 14 (GUIGNARD Charlene / FABBRI Marco); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Charlene Guignard, NOC ITA; verified exact raw event Figure Skating Mixed Ice Dancing, ID 43694, raw name Charlene Edith Magali Guignard."
+          }
+        },
+        {
+          "id": "33619",
+          "name": "Marco Fabbri",
+          "noc": "ITA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "ITA-14",
+            "name": "Charlene Guignard / Marco Fabbri",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kortdans: 58.14 p · slutpoäng av båda programmen",
+          "score": 144.78
+        },
+        {
+          "id": "18594",
+          "name": "Pernelle Carron",
+          "noc": "FRA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-15",
+            "name": "Pernelle Carron / Lloyd Jones",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortdans: 58.25 p · slutpoäng av båda programmen",
+          "score": 142.87
+        },
+        {
+          "id": "55694",
+          "name": "Lloyd Jones",
+          "noc": "FRA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "FRA-15",
+            "name": "Pernelle Carron / Lloyd Jones",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kortdans: 58.25 p · slutpoäng av båda programmen",
+          "score": 142.87
+        },
+        {
+          "id": "111290",
+          "name": "Victoria Sinitsina",
+          "noc": "RUS",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-16",
+            "name": "Victoria Sinitsina / Ruslan Zhiganshin",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 58.01 p · slutpoäng av båda programmen",
+          "score": 140.66,
+          "reviewedAlias": {
+            "id": "111290",
+            "rawName": "Viktoriya Aleksandrovna Sinitsina",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 16 (SINITSINA V / ZHIGANSHIN R); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Victoria Sinitsina, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 111290, raw name Viktoriya Aleksandrovna Sinitsina."
+          }
+        },
+        {
+          "id": "134753",
+          "name": "Ruslan Zhiganshin",
+          "noc": "RUS",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "RUS-16",
+            "name": "Victoria Sinitsina / Ruslan Zhiganshin",
+            "noc": "RUS"
+          },
+          "historicalDetail": "Kortdans: 58.01 p · slutpoäng av båda programmen",
+          "score": 140.66,
+          "reviewedAlias": {
+            "id": "134753",
+            "rawName": "Ruslan Nailyevich Zhiganshin",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 16 (SINITSINA V / ZHIGANSHIN R); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Ruslan Zhiganshin, NOC RUS; verified exact raw event Figure Skating Mixed Ice Dancing, ID 134753, raw name Ruslan Nailyevich Zhiganshin."
+          }
+        },
+        {
+          "id": "120626",
+          "name": "Isabella Tobias",
+          "noc": "LTU",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "LTU-17",
+            "name": "Isabella Tobias / Deividas Stagniunas",
+            "noc": "LTU"
+          },
+          "historicalDetail": "Kortdans: 56.40 p · slutpoäng av båda programmen",
+          "score": 139
+        },
+        {
+          "id": "114175",
+          "name": "Deividas Stagniunas",
+          "noc": "LTU",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "LTU-17",
+            "name": "Isabella Tobias / Deividas Stagniunas",
+            "noc": "LTU"
+          },
+          "historicalDetail": "Kortdans: 56.40 p · slutpoäng av båda programmen",
+          "score": 139,
+          "reviewedAlias": {
+            "id": "114175",
+            "rawName": "Deividas Stagninas",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 17 (TOBIAS I / STAGNIUNAS D); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Deividas Stagniunas, NOC LTU; verified exact raw event Figure Skating Mixed Ice Dancing, ID 114175, raw name Deividas Stagninas."
+          }
+        },
+        {
+          "id": "92151",
+          "name": "Alexandra Paul",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-18",
+            "name": "Alexandra Paul / Mitchell Islam",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 55.91 p · slutpoäng av båda programmen",
+          "score": 138.7,
+          "reviewedAlias": {
+            "id": "92151",
+            "rawName": "Alexandra Jane Paul",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 18 (PAUL Alexandra / ISLAM Mitchell); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Alexandra Paul, NOC CAN; verified exact raw event Figure Skating Mixed Ice Dancing, ID 92151, raw name Alexandra Jane Paul."
+          }
+        },
+        {
+          "id": "52566",
+          "name": "Mitchell Islam",
+          "noc": "CAN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CAN-18",
+            "name": "Alexandra Paul / Mitchell Islam",
+            "noc": "CAN"
+          },
+          "historicalDetail": "Kortdans: 55.91 p · slutpoäng av båda programmen",
+          "score": 138.7
+        },
+        {
+          "id": "62141",
+          "name": "Tanja Kolbe",
+          "noc": "GER",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-19",
+            "name": "Tanja Kolbe / Stefano Caruso",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortdans: 54.43 p · slutpoäng av båda programmen",
+          "score": 130.56
+        },
+        {
+          "id": "18680",
+          "name": "Stefano Caruso",
+          "noc": "GER",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "GER-19",
+            "name": "Tanja Kolbe / Stefano Caruso",
+            "noc": "GER"
+          },
+          "historicalDetail": "Kortdans: 54.43 p · slutpoäng av båda programmen",
+          "score": 130.56
+        },
+        {
+          "id": "87652",
+          "name": "Danielle O'Brien",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AUS-20",
+            "name": "Danielle O'Brien / Gregory Merriman",
+            "noc": "AUS"
+          },
+          "historicalDetail": "Kortdans: 52.68 p · slutpoäng av båda programmen",
+          "score": 128.53
+        },
+        {
+          "id": "78959",
+          "name": "Gregory Merriman",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "AUS-20",
+            "name": "Danielle O'Brien / Gregory Merriman",
+            "noc": "AUS"
+          },
+          "historicalDetail": "Kortdans: 52.68 p · slutpoäng av båda programmen",
+          "score": 128.53
+        },
+        {
+          "id": "99510",
+          "name": "Cathy Reed",
+          "noc": "JPN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN-21",
+            "name": "Cathy Reed / Chris Reed",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Kortdans: 52.29 p (ej final)"
+        },
+        {
+          "id": "99511",
+          "name": "Chris Reed",
+          "noc": "JPN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JPN-21",
+            "name": "Cathy Reed / Chris Reed",
+            "noc": "JPN"
+          },
+          "historicalDetail": "Kortdans: 52.29 p (ej final)"
+        },
+        {
+          "id": "1111",
+          "name": "Alisa Agafonova",
+          "noc": "TUR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "TUR-22",
+            "name": "Alisa Agafonova / Alper Ucar",
+            "noc": "TUR"
+          },
+          "historicalDetail": "Kortdans: 49.84 p (ej final)"
+        },
+        {
+          "id": "123041",
+          "name": "Alper Ucar",
+          "noc": "TUR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "TUR-22",
+            "name": "Alisa Agafonova / Alper Ucar",
+            "noc": "TUR"
+          },
+          "historicalDetail": "Kortdans: 49.84 p (ej final)",
+          "reviewedAlias": {
+            "id": "123041",
+            "rawName": "Alper Uar",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 22 (AGAFONOVA Alisa / UCAR Alper); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Alper Ucar, NOC TUR; verified exact raw event Figure Skating Mixed Ice Dancing, ID 123041, raw name Alper Uar."
+          }
+        },
+        {
+          "id": "50658",
+          "name": "Huang Xintong",
+          "noc": "CHN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-23",
+            "name": "Huang Xintong / Zheng Xun",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortdans: 48.96 p (ej final)"
+        },
+        {
+          "id": "134744",
+          "name": "Zheng Xun",
+          "noc": "CHN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "CHN-23",
+            "name": "Huang Xintong / Zheng Xun",
+            "noc": "CHN"
+          },
+          "historicalDetail": "Kortdans: 48.96 p (ej final)"
+        },
+        {
+          "id": "47115",
+          "name": "Siobhan Heekin-Canedy",
+          "noc": "UKR",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR-24",
+            "name": "Siobhan Heekin-Canedy / Dmitri Dun",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Kortdans: 41.90 p (ej final)"
+        },
+        {
+          "id": "30604",
+          "name": "Dmitri Dun",
+          "noc": "UKR",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "UKR-24",
+            "name": "Siobhan Heekin-Canedy / Dmitri Dun",
+            "noc": "UKR"
+          },
+          "historicalDetail": "Kortdans: 41.90 p (ej final)",
+          "reviewedAlias": {
+            "id": "30604",
+            "rawName": "Dmytro Oleksiyovych Dun",
+            "evidence": "https://www.isuresults.com/results/owg2014/CAT004RS.HTM rank 24 (HEEKIN-CANEDY Siobhan / DUN Dmitri); https://www.isuresults.com/events/cat00028062.htm full names; https://www.isuresults.com/results/owg2014/SEG007.HTM; source name Dmitri Dun, NOC UKR; verified exact raw event Figure Skating Mixed Ice Dancing, ID 30604, raw name Dmytro Oleksiyovych Dun."
+          }
+        }
+      ]
+    }
+  ]
+}
