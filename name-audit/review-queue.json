@@ -6601,6 +6601,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "MLT:92850": {
+      "candidates": [
+        {
+          "birthYear": 1991,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "92850",
+          "medalist": false,
+          "name": "Élise Pellegrin",
+          "noc": "MLT",
+          "olympediaId": "128157",
+          "original": "lise Pellegrin",
+          "reason": "raw_name_collision",
+          "season": "Winter",
+          "source": "http://www.wikidata.org/entity/Q15622062",
+          "sport": "Alpine Skiing",
+          "year": "2014"
+        }
+      ],
+      "first_seen": "2026-12-21T14:59:29.528537+00:00",
+      "id": "92850",
+      "last_seen": "2026-12-21T14:59:29.528537+00:00",
+      "noc": "MLT",
+      "reasons": [
+        "raw_name_collision"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "MNE:30522": {
       "candidates": [
         {
@@ -12378,5 +12406,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-21T06:04:38.873312+00:00"
+  "updated": "2026-12-21T14:59:29.528537+00:00"
 }
