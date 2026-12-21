@@ -1,0 +1,586 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Sochi 2014 Official Results Book – Speed Skating (LA84 Foundation, IOC permission)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/73792/download#page=73",
+  "rights": "Factual competition results and participant identities only; no reproduced document layout or copyrighted prose.",
+  "sourceVerified": true,
+  "events": [
+    {
+      "event": "Speed Skating Women's Team Pursuit (6 laps)",
+      "title": "Lagtempo 6 varv, damer",
+      "sourcePage": "61, 67, 72–73",
+      "date": "2014-02-22",
+      "resultType": "time",
+      "resultLabel": "Finaltid",
+      "resultProfile": "sochi-2014-skating-team-verified",
+      "complete": true,
+      "expectedRows": 30,
+      "note": "Slutplacering enligt final A–D; tiden avser respektive finalheat, inte snabbaste tid i tidigare omgång. Samtliga åkare som deltog i minst en omgång ingår.",
+      "rows": [
+        {
+          "id": "68244",
+          "name": "Marrit Leenstra",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:58.05",
+          "historicalTeam": {
+            "key": "NED",
+            "noc": "NED",
+            "name": "Nederländerna"
+          },
+          "historicalDetail": "Semifinal, Final"
+        },
+        {
+          "id": "119226",
+          "name": "Jorien ter Mors",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:58.05",
+          "historicalTeam": {
+            "key": "NED",
+            "noc": "NED",
+            "name": "Nederländerna"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final"
+        },
+        {
+          "id": "124180",
+          "name": "Lotte van Beek",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:58.05",
+          "historicalTeam": {
+            "key": "NED",
+            "noc": "NED",
+            "name": "Nederländerna"
+          },
+          "historicalDetail": "Kvartsfinal",
+          "reviewedAlias": {
+            "id": "124180",
+            "rawName": "Charlotte Willemijn \"Lotte\" van Beek",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, NED, van BEEK Lotte, Q; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 124180, Charlotte Willemijn \"Lotte\" van Beek, NED."
+          }
+        },
+        {
+          "id": "131897",
+          "name": "Irene Wust",
+          "noc": "NED",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "2:58.05",
+          "historicalTeam": {
+            "key": "NED",
+            "noc": "NED",
+            "name": "Nederländerna"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final",
+          "reviewedAlias": {
+            "id": "131897",
+            "rawName": "Irene Karlijn \"Ireen\" Wst",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, NED, WUST Ireen, Q,S,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 131897, Irene Karlijn \"Ireen\" Wst, NED."
+          }
+        },
+        {
+          "id": "131240",
+          "name": "Katarzyna Bachleda-Curus",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:05.55",
+          "historicalTeam": {
+            "key": "POL",
+            "noc": "POL",
+            "name": "Polen"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final",
+          "reviewedAlias": {
+            "id": "131240",
+            "rawName": "Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia)",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, POL, BACHLEDA-CURUS Katarzyna, Q,S,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 131240, Katarzyna Wjcicka-Bachleda-Curu (-Trzebunia), POL."
+          }
+        },
+        {
+          "id": "24558",
+          "name": "Natalia Czerwonka",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:05.55",
+          "historicalTeam": {
+            "key": "POL",
+            "noc": "POL",
+            "name": "Polen"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal",
+          "reviewedAlias": {
+            "id": "24558",
+            "rawName": "Natalia Barbara Czerwonka",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, POL, CZERWONKA Natalia, Q,S; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 24558, Natalia Barbara Czerwonka, POL."
+          }
+        },
+        {
+          "id": "131657",
+          "name": "Katarzyna Wozniak",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:05.55",
+          "historicalTeam": {
+            "key": "POL",
+            "noc": "POL",
+            "name": "Polen"
+          },
+          "historicalDetail": "Final",
+          "reviewedAlias": {
+            "id": "131657",
+            "rawName": "Katarzyna Bronisawa Woniak",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, POL, WOZNIAK Katarzyna, F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 131657, Katarzyna Bronisawa Woniak, POL."
+          }
+        },
+        {
+          "id": "135163",
+          "name": "Luiza Zlotkowska",
+          "noc": "POL",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:05.55",
+          "historicalTeam": {
+            "key": "POL",
+            "noc": "POL",
+            "name": "Polen"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final",
+          "reviewedAlias": {
+            "id": "135163",
+            "rawName": "Luiza Zotkowska",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, POL, ZLOTKOWSKA Luiza, Q,S,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 135163, Luiza Zotkowska, POL."
+          }
+        },
+        {
+          "id": "42244",
+          "name": "Olga Graf",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:59.73",
+          "historicalTeam": {
+            "key": "RUS",
+            "noc": "RUS",
+            "name": "Ryssland"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final",
+          "reviewedAlias": {
+            "id": "42244",
+            "rawName": "Olga Borisovna Graf",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, RUS, GRAF Olga, Q,S,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 42244, Olga Borisovna Graf, RUS."
+          }
+        },
+        {
+          "id": "70941",
+          "name": "Yekaterina Lobysheva",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:59.73",
+          "historicalTeam": {
+            "key": "RUS",
+            "noc": "RUS",
+            "name": "Ryssland"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "70941",
+            "rawName": "Yekaterina Aleksandrovna Lobysheva",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, RUS, LOBYSHEVA Yekaterina, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 70941, Yekaterina Aleksandrovna Lobysheva, RUS."
+          }
+        },
+        {
+          "id": "109742",
+          "name": "Yekaterina Shikhova",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:59.73",
+          "historicalTeam": {
+            "key": "RUS",
+            "noc": "RUS",
+            "name": "Ryssland"
+          },
+          "historicalDetail": "Semifinal",
+          "reviewedAlias": {
+            "id": "109742",
+            "rawName": "Yekaterina Vladimirovna Shikhova",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, RUS, SHIKHOVA Yekaterina, S; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 109742, Yekaterina Vladimirovna Shikhova, RUS."
+          }
+        },
+        {
+          "id": "111723",
+          "name": "Yuliya Skokova",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "2:59.73",
+          "historicalTeam": {
+            "key": "RUS",
+            "noc": "RUS",
+            "name": "Ryssland"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final",
+          "reviewedAlias": {
+            "id": "111723",
+            "rawName": "Yuliya Igorevna Skokova",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, RUS, SKOKOVA Yuliya, Q,S,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 111723, Yuliya Igorevna Skokova, RUS."
+          }
+        },
+        {
+          "id": "59682",
+          "name": "Ayaka Kikuchi",
+          "noc": "JPN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.57",
+          "historicalTeam": {
+            "key": "JPN",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Semifinal"
+        },
+        {
+          "id": "89735",
+          "name": "Misaki Oshigiri",
+          "noc": "JPN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.57",
+          "historicalTeam": {
+            "key": "JPN",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final"
+        },
+        {
+          "id": "117696",
+          "name": "Maki Tabata",
+          "noc": "JPN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.57",
+          "historicalTeam": {
+            "key": "JPN",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Kvartsfinal, Final"
+        },
+        {
+          "id": "117903",
+          "name": "Nana Takagi",
+          "noc": "JPN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.57",
+          "historicalTeam": {
+            "key": "JPN",
+            "noc": "JPN",
+            "name": "Japan"
+          },
+          "historicalDetail": "Kvartsfinal, Semifinal, Final"
+        },
+        {
+          "id": "12354",
+          "name": "Ivanie Blondin",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.04",
+          "historicalTeam": {
+            "key": "CAN",
+            "noc": "CAN",
+            "name": "Kanada"
+          },
+          "historicalDetail": "Final",
+          "reviewedAlias": {
+            "id": "12354",
+            "rawName": "Ivanie Lise Blondin",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, CAN, BLONDIN Ivanie, F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 12354, Ivanie Lise Blondin, CAN."
+          }
+        },
+        {
+          "id": "21213",
+          "name": "Kali Christ",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.04",
+          "historicalTeam": {
+            "key": "CAN",
+            "noc": "CAN",
+            "name": "Kanada"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "21213",
+            "rawName": "Kali Elysia Christ",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, CAN, CHRIST Kali, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 21213, Kali Elysia Christ, CAN."
+          }
+        },
+        {
+          "id": "85350",
+          "name": "Christine Nesbitt",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.04",
+          "historicalTeam": {
+            "key": "CAN",
+            "noc": "CAN",
+            "name": "Kanada"
+          },
+          "historicalDetail": "Kvartsfinal",
+          "reviewedAlias": {
+            "id": "85350",
+            "rawName": "Christine Margaret Nesbitt",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, CAN, NESBITT Christine, Q; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 85350, Christine Margaret Nesbitt, CAN."
+          }
+        },
+        {
+          "id": "107761",
+          "name": "Brittany Schussler",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:02.04",
+          "historicalTeam": {
+            "key": "CAN",
+            "noc": "CAN",
+            "name": "Kanada"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "107761",
+            "rawName": "Brittany Anne Schussler",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, CAN, SCHUSSLER Brittany, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 107761, Brittany Anne Schussler, CAN."
+          }
+        },
+        {
+          "id": "14248",
+          "name": "Brittany Bowe",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:03.77",
+          "historicalTeam": {
+            "key": "USA",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "14248",
+            "rawName": "Brittany Starr Bowe",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, USA, BOWE Brittany, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 14248, Brittany Starr Bowe, USA."
+          }
+        },
+        {
+          "id": "100533",
+          "name": "Heather Richardson",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:03.77",
+          "historicalTeam": {
+            "key": "USA",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "100533",
+            "rawName": "Heather Lynn Richardson (-Bergsma)",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, USA, RICHARDSON Heather, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 100533, Heather Lynn Richardson (-Bergsma), USA."
+          }
+        },
+        {
+          "id": "102432",
+          "name": "Jilleanne Rookard",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:03.77",
+          "historicalTeam": {
+            "key": "USA",
+            "noc": "USA",
+            "name": "USA"
+          },
+          "historicalDetail": "Kvartsfinal, Final"
+        },
+        {
+          "id": "14441",
+          "name": "Hege Bokko",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:08.35",
+          "historicalTeam": {
+            "key": "NOR",
+            "noc": "NOR",
+            "name": "Norge"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "14441",
+            "rawName": "Hege Bkko",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, NOR, BOKKO Hege, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 14441, Hege Bkko, NOR."
+          }
+        },
+        {
+          "id": "34039",
+          "name": "Camilla Halls Farestveit",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:08.35",
+          "historicalTeam": {
+            "key": "NOR",
+            "noc": "NOR",
+            "name": "Norge"
+          },
+          "historicalDetail": "Final",
+          "reviewedAlias": {
+            "id": "34039",
+            "rawName": "Camilla Helene Halls Farestveit",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, NOR, FARESTVEIT Camilla H, F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 34039, Camilla Helene Halls Farestveit, NOR."
+          }
+        },
+        {
+          "id": "47524",
+          "name": "Mari Hemmer",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:08.35",
+          "historicalTeam": {
+            "key": "NOR",
+            "noc": "NOR",
+            "name": "Norge"
+          },
+          "historicalDetail": "Kvartsfinal"
+        },
+        {
+          "id": "86611",
+          "name": "Ida Njaatun",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:08.35",
+          "historicalTeam": {
+            "key": "NOR",
+            "noc": "NOR",
+            "name": "Norge"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "86611",
+            "rawName": "Ida Njtun",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, NOR, NJAATUN Ida, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 86611, Ida Njtun, NOR."
+          }
+        },
+        {
+          "id": "59765",
+          "name": "Bo Reum Kim",
+          "noc": "KOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:11.54",
+          "historicalTeam": {
+            "key": "KOR",
+            "noc": "KOR",
+            "name": "Sydkorea"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "59765",
+            "rawName": "Kim Bo-Reum",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, KOR, KIM Bo Reum, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 59765, Kim Bo-Reum, KOR."
+          }
+        },
+        {
+          "id": "86658",
+          "name": "Seon Yeong Noh",
+          "noc": "KOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:11.54",
+          "historicalTeam": {
+            "key": "KOR",
+            "noc": "KOR",
+            "name": "Sydkorea"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "86658",
+            "rawName": "No Seon-Yeong",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, KOR, NOH Seon Yeong, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 86658, No Seon-Yeong, KOR."
+          }
+        },
+        {
+          "id": "132535",
+          "name": "Shin Young Yang",
+          "noc": "KOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:11.54",
+          "historicalTeam": {
+            "key": "KOR",
+            "noc": "KOR",
+            "name": "Sydkorea"
+          },
+          "historicalDetail": "Kvartsfinal, Final",
+          "reviewedAlias": {
+            "id": "132535",
+            "rawName": "Yang Shin-Yeong",
+            "evidence": "SOCOG Speed Skating women 61, 67, 72–73, KOR, YANG Shin Young, Q,F; pinned raw exact event Speed Skating Women's Team Pursuit (6 laps), ID 132535, Yang Shin-Yeong, KOR."
+          }
+        }
+      ]
+    }
+  ]
+}
