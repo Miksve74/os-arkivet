@@ -39,8 +39,10 @@ const missingAudit=missingAPI.applyVerifiedMissingAthletes(data);
 assert.deepEqual(missingAudit.unresolved,[]);
 const aaland=missingAPI.verifiedMissingAthletes.find(x=>x.id==='local-olympedia-99332');
 const restoredAaland=aaland?.editions.reduce((n,e)=>n+(e.events??aaland.events).length,0)??0;
-assert.equal(missingAudit.added,15+restoredAaland);
-assert.equal(data.length,beforeMissing+15+restoredAaland);
+const restoredKomuro=missingAPI.verifiedMissingAthletes.some(x=>x.id==="local-olympedia-119508")?1:0;
+assert.equal(missingAudit.added,15+restoredAaland+restoredKomuro);
+if(restoredKomuro)assert.equal(data.filter(r=>r.id==="local-olympedia-119508"&&r.name==="Nozomi Komuro"&&r.noc==="JPN"&&r.year==="2014"&&r.event==="Skeleton Women's Skeleton"&&r.rank===19).length,1);
+assert.equal(data.length,beforeMissing+15+restoredAaland+restoredKomuro);
 const innsbruck=aaland?.editions.some(e=>e.year==='1976');
 if(innsbruck){
  const starts=data.filter(r=>r.id===aaland.id&&r.year==='1976');

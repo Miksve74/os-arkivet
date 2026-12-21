@@ -1,3 +1,4 @@
+const {validateSochiFinal}=require("../results-pipeline/sochi-final-certified.cjs");
 // Small reusable supplement check. Source/identity validation must also be performed before import.
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {validatePhases}=require('../results-pipeline/phase-results.cjs');
@@ -24,7 +25,7 @@ for(const [scope,url] of Object.entries(files)){
  for(const e of d.events){
   assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
   validatePhases(e);
-  const milano=validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
+  const milano=validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
   if(!milano&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(d.sport)))validateMassStart(d,e);
   validateTeam(d,e);
   const athens=milano||validateParis2024(d,e)||validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
