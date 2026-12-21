@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Luge",
+  "source": "Sochi 2014 Organising Committee official Results Book (Olympic World Library / LA84)",
+  "sourceUrl": "https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66",
+  "sourceVerified": true,
+  "rights": "Publicly available official competition facts only; independently transcribed individual results, no copied creative content or images.",
+  "events": [
+    {
+      "event": "Luge Mixed (Men)'s Doubles",
+      "title": "Dubbel, herrar",
+      "sourcePage": "66–67",
+      "date": "2014-02-12",
+      "resultType": "time",
+      "resultLabel": "Totaltid",
+      "resultProfile": "sochi-2014-sliding-jumping-verified",
+      "expectedRows": 38,
+      "complete": true,
+      "rows": [
+        {
+          "id": "129611",
+          "name": "Tobias Wendl",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:38.933",
+          "historicalTeam": {
+            "key": "GER-4",
+            "noc": "GER",
+            "name": "Tobias Wendl / Tobias Arlt"
+          },
+          "historicalDetail": "Startnummer 4; lagmedlem 1"
+        },
+        {
+          "id": "5117",
+          "name": "Tobias Arlt",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:38.933",
+          "historicalTeam": {
+            "key": "GER-4",
+            "noc": "GER",
+            "name": "Tobias Wendl / Tobias Arlt"
+          },
+          "historicalDetail": "Startnummer 4; lagmedlem 2"
+        },
+        {
+          "id": "70312",
+          "name": "Andreas Linger",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:39.455",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "noc": "AUT",
+            "name": "Andreas Linger / Wolfgang Linger"
+          },
+          "historicalDetail": "Startnummer 2; lagmedlem 1"
+        },
+        {
+          "id": "70313",
+          "name": "Wolfgang Linger",
+          "noc": "AUT",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:39.455",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "noc": "AUT",
+            "name": "Andreas Linger / Wolfgang Linger"
+          },
+          "historicalDetail": "Startnummer 2; lagmedlem 2"
+        },
+        {
+          "id": "110173",
+          "name": "Andris Sics",
+          "noc": "LAT",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:39.790",
+          "historicalTeam": {
+            "key": "LAT-9",
+            "noc": "LAT",
+            "name": "Andris Sics / Juris Sics"
+          },
+          "historicalDetail": "Startnummer 9; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "110173",
+            "rawName": "Andris ics",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, LAT, bib 9, official SICS Andris, pinned raw ID 110173 (Andris ics). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "110174",
+          "name": "Juris Sics",
+          "noc": "LAT",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:39.790",
+          "historicalTeam": {
+            "key": "LAT-9",
+            "noc": "LAT",
+            "name": "Andris Sics / Juris Sics"
+          },
+          "historicalDetail": "Startnummer 9; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "110174",
+            "rawName": "Juris ics",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, LAT, bib 9, official SICS Juris, pinned raw ID 110174 (Juris ics). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "128142",
+          "name": "Tristan Walker",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39.840",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "noc": "CAN",
+            "name": "Tristan Walker / Justin Snith"
+          },
+          "historicalDetail": "Startnummer 1; lagmedlem 1"
+        },
+        {
+          "id": "112566",
+          "name": "Justin Snith",
+          "noc": "CAN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39.840",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "noc": "CAN",
+            "name": "Tristan Walker / Justin Snith"
+          },
+          "historicalDetail": "Startnummer 1; lagmedlem 2"
+        },
+        {
+          "id": "27609",
+          "name": "Alexander Denisyev",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39.949",
+          "historicalTeam": {
+            "key": "RUS-12",
+            "noc": "RUS",
+            "name": "Alexander Denisyev / Vladislav Antonov"
+          },
+          "historicalDetail": "Startnummer 12; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "27609",
+            "rawName": "Aleksandr Vladimirovich Denisyev",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, RUS, bib 12, official DENISYEV Alexander, pinned raw ID 27609 (Aleksandr Vladimirovich Denisyev). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "4579",
+          "name": "Vladislav Antonov",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:39.949",
+          "historicalTeam": {
+            "key": "RUS-12",
+            "noc": "RUS",
+            "name": "Alexander Denisyev / Vladislav Antonov"
+          },
+          "historicalDetail": "Startnummer 12; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "4579",
+            "rawName": "Vladislav Nikolayevich Antonov",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, RUS, bib 12, official ANTONOV Vladislav, pinned raw ID 4579 (Vladislav Nikolayevich Antonov). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "87762",
+          "name": "Christian Oberstolz",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.019",
+          "historicalTeam": {
+            "key": "ITA-10",
+            "noc": "ITA",
+            "name": "Christian Oberstolz / Patrick Gruber"
+          },
+          "historicalDetail": "Startnummer 10; lagmedlem 1"
+        },
+        {
+          "id": "43279",
+          "name": "Patrick Gruber",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.019",
+          "historicalTeam": {
+            "key": "ITA-10",
+            "noc": "ITA",
+            "name": "Christian Oberstolz / Patrick Gruber"
+          },
+          "historicalDetail": "Startnummer 10; lagmedlem 2"
+        },
+        {
+          "id": "100692",
+          "name": "Ludwig Rieder",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.039",
+          "historicalTeam": {
+            "key": "ITA-7",
+            "noc": "ITA",
+            "name": "Ludwig Rieder / Patrick Rastner"
+          },
+          "historicalDetail": "Startnummer 7; lagmedlem 1"
+        },
+        {
+          "id": "99074",
+          "name": "Patrick Rastner",
+          "noc": "ITA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.039",
+          "historicalTeam": {
+            "key": "ITA-7",
+            "noc": "ITA",
+            "name": "Ludwig Rieder / Patrick Rastner"
+          },
+          "historicalDetail": "Startnummer 7; lagmedlem 2"
+        },
+        {
+          "id": "31590",
+          "name": "Toni Eggert",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.218",
+          "historicalTeam": {
+            "key": "GER-8",
+            "noc": "GER",
+            "name": "Toni Eggert / Sascha Benecken"
+          },
+          "historicalDetail": "Startnummer 8; lagmedlem 1"
+        },
+        {
+          "id": "10010",
+          "name": "Sascha Benecken",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.218",
+          "historicalTeam": {
+            "key": "GER-8",
+            "noc": "GER",
+            "name": "Toni Eggert / Sascha Benecken"
+          },
+          "historicalDetail": "Startnummer 8; lagmedlem 2"
+        },
+        {
+          "id": "133567",
+          "name": "Vladislav Yuzhakov",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.337",
+          "historicalTeam": {
+            "key": "RUS-3",
+            "noc": "RUS",
+            "name": "Vladislav Yuzhakov / Vladimir Makhnutin"
+          },
+          "historicalDetail": "Startnummer 3; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "133567",
+            "rawName": "Vladislav Gennadyevich Yuzhakov",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, RUS, bib 3, official YUZHAKOV Vladislav, pinned raw ID 133567 (Vladislav Gennadyevich Yuzhakov). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "73860",
+          "name": "Vladimir Makhnutin",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.337",
+          "historicalTeam": {
+            "key": "RUS-3",
+            "noc": "RUS",
+            "name": "Vladislav Yuzhakov / Vladimir Makhnutin"
+          },
+          "historicalDetail": "Startnummer 3; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "73860",
+            "rawName": "Vladimir Vladimirovich Makhnutin",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, RUS, bib 3, official MAKHNUTIN Vladimir, pinned raw ID 73860 (Vladimir Vladimirovich Makhnutin). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "43519",
+          "name": "Oskars Gudramovics",
+          "noc": "LAT",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.462",
+          "historicalTeam": {
+            "key": "LAT-18",
+            "noc": "LAT",
+            "name": "Oskars Gudramovics / Peteris Kalnins"
+          },
+          "historicalDetail": "Startnummer 18; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "43519",
+            "rawName": "Oskars Gudramovis",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, LAT, bib 18, official GUDRAMOVICS Oskars, pinned raw ID 43519 (Oskars Gudramovis). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "56942",
+          "name": "Peteris Kalnins",
+          "noc": "LAT",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.462",
+          "historicalTeam": {
+            "key": "LAT-18",
+            "noc": "LAT",
+            "name": "Oskars Gudramovics / Peteris Kalnins"
+          },
+          "historicalDetail": "Startnummer 18; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "56942",
+            "rawName": "Pteris Kalni",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, LAT, bib 18, official KALNINS Peteris, pinned raw ID 56942 (Pteris Kalni). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "85788",
+          "name": "Christian Niccum",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.945",
+          "historicalTeam": {
+            "key": "USA-6",
+            "noc": "USA",
+            "name": "Christian Niccum / Jayson Terdiman"
+          },
+          "historicalDetail": "Startnummer 6; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "85788",
+            "rawName": "Christian Elza Niccum",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, USA, bib 6, official NICCUM Christian, pinned raw ID 85788 (Christian Elza Niccum). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "119251",
+          "name": "Jayson Terdiman",
+          "noc": "USA",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.945",
+          "historicalTeam": {
+            "key": "USA-6",
+            "noc": "USA",
+            "name": "Christian Niccum / Jayson Terdiman"
+          },
+          "historicalDetail": "Startnummer 6; lagmedlem 2"
+        },
+        {
+          "id": "134308",
+          "name": "Marian Zemanik",
+          "noc": "SVK",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.957",
+          "historicalTeam": {
+            "key": "SVK-13",
+            "noc": "SVK",
+            "name": "Marian Zemanik / Jozef Petrulak"
+          },
+          "historicalDetail": "Startnummer 13; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "134308",
+            "rawName": "Marin Zemank",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, SVK, bib 13, official ZEMANIK Marian, pinned raw ID 134308 (Marin Zemank). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "94183",
+          "name": "Jozef Petrulak",
+          "noc": "SVK",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:40.957",
+          "historicalTeam": {
+            "key": "SVK-13",
+            "noc": "SVK",
+            "name": "Marian Zemanik / Jozef Petrulak"
+          },
+          "historicalDetail": "Startnummer 13; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "94183",
+            "rawName": "Jozef Petrulk",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, SVK, bib 13, official PETRULAK Jozef, pinned raw ID 94183 (Jozef Petrulk). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "15639",
+          "name": "Lukas Broz",
+          "noc": "CZE",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41.052",
+          "historicalTeam": {
+            "key": "CZE-5",
+            "noc": "CZE",
+            "name": "Lukas Broz / Antonin Broz"
+          },
+          "historicalDetail": "Startnummer 5; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "15639",
+            "rawName": "Luk Bro",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, CZE, bib 5, official BROZ Lukas, pinned raw ID 15639 (Luk Bro). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "15635",
+          "name": "Antonin Broz",
+          "noc": "CZE",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41.052",
+          "historicalTeam": {
+            "key": "CZE-5",
+            "noc": "CZE",
+            "name": "Lukas Broz / Antonin Broz"
+          },
+          "historicalDetail": "Startnummer 5; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "15635",
+            "rawName": "Antonn Bro",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, CZE, bib 5, official BROZ Antonin, pinned raw ID 15635 (Antonn Bro). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "82333",
+          "name": "Matthew Mortensen",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41.703",
+          "historicalTeam": {
+            "key": "USA-16",
+            "noc": "USA",
+            "name": "Matthew Mortensen / Preston Griffall"
+          },
+          "historicalDetail": "Startnummer 16; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "82333",
+            "rawName": "Matthew \"Matt\" Mortensen",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, USA, bib 16, official MORTENSEN Matthew, pinned raw ID 82333 (Matthew \"Matt\" Mortensen). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "42841",
+          "name": "Preston Griffall",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41.703",
+          "historicalTeam": {
+            "key": "USA-16",
+            "noc": "USA",
+            "name": "Matthew Mortensen / Preston Griffall"
+          },
+          "historicalDetail": "Startnummer 16; lagmedlem 2"
+        },
+        {
+          "id": "96251",
+          "name": "Patryk Poreba",
+          "noc": "POL",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42.180",
+          "historicalTeam": {
+            "key": "POL-14",
+            "noc": "POL",
+            "name": "Patryk Poreba / Karol Mikrut"
+          },
+          "historicalDetail": "Startnummer 14; lagmedlem 1"
+        },
+        {
+          "id": "79716",
+          "name": "Karol Mikrut",
+          "noc": "POL",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42.180",
+          "historicalTeam": {
+            "key": "POL-14",
+            "noc": "POL",
+            "name": "Patryk Poreba / Karol Mikrut"
+          },
+          "historicalDetail": "Startnummer 14; lagmedlem 2"
+        },
+        {
+          "id": "112875",
+          "name": "Marek Solcansky",
+          "noc": "SVK",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42.385",
+          "historicalTeam": {
+            "key": "SVK-15",
+            "noc": "SVK",
+            "name": "Marek Solcansky / Karol Stuchlak"
+          },
+          "historicalDetail": "Startnummer 15; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "112875",
+            "rawName": "Marek Solansk",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, SVK, bib 15, official SOLCANSKY Marek, pinned raw ID 112875 (Marek Solansk). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "115945",
+          "name": "Karol Stuchlak",
+          "noc": "SVK",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42.385",
+          "historicalTeam": {
+            "key": "SVK-15",
+            "noc": "SVK",
+            "name": "Marek Solcansky / Karol Stuchlak"
+          },
+          "historicalDetail": "Startnummer 15; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "115945",
+            "rawName": "Karol Stuchlk",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, SVK, bib 15, official STUCHLAK Karol, pinned raw ID 115945 (Karol Stuchlk). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "87805",
+          "name": "Oleksandr Obolonchyk",
+          "noc": "UKR",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43.028",
+          "historicalTeam": {
+            "key": "UKR-19",
+            "noc": "UKR",
+            "name": "Oleksandr Obolonchyk / Roman Zakharkiv"
+          },
+          "historicalDetail": "Startnummer 19; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "87805",
+            "rawName": "Oleksandr Volodimyrovich Obolonchyk",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, UKR, bib 19, official OBOLONCHYK Oleksandr, pinned raw ID 87805 (Oleksandr Volodimyrovich Obolonchyk). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "133769",
+          "name": "Roman Zakharkiv",
+          "noc": "UKR",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43.028",
+          "historicalTeam": {
+            "key": "UKR-19",
+            "noc": "UKR",
+            "name": "Oleksandr Obolonchyk / Roman Zakharkiv"
+          },
+          "historicalDetail": "Startnummer 19; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "133769",
+            "rawName": "Roman Yaroslavovych Zakharkiv",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, UKR, bib 19, official ZAKHARKIV Roman, pinned raw ID 133769 (Roman Yaroslavovych Zakharkiv). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "91546",
+          "name": "Jinyong Park",
+          "noc": "KOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43.118",
+          "historicalTeam": {
+            "key": "KOR-17",
+            "noc": "KOR",
+            "name": "Jinyong Park / Jung Myung Cho"
+          },
+          "historicalDetail": "Startnummer 17; lagmedlem 1",
+          "reviewedAlias": {
+            "id": "91546",
+            "rawName": "Park Jin-Yong",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, KOR, bib 17, official PARK Jinyong, pinned raw ID 91546 (Park Jin-Yong). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "54983",
+          "name": "Jung Myung Cho",
+          "noc": "KOR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43.118",
+          "historicalTeam": {
+            "key": "KOR-17",
+            "noc": "KOR",
+            "name": "Jinyong Park / Jung Myung Cho"
+          },
+          "historicalDetail": "Startnummer 17; lagmedlem 2",
+          "reviewedAlias": {
+            "id": "54983",
+            "rawName": "Jo Jeong-Myeong",
+            "evidence": "SOCOG Results Book p. 66–67, Luge Mixed (Men)'s Doubles, KOR, bib 17, official CHO Jung Myung, pinned raw ID 54983 (Jo Jeong-Myeong). https://digital.la84.org/digital/api/collection/p17103coll8/id/72804/download#page=66"
+          }
+        },
+        {
+          "id": "93086",
+          "name": "Peter Penz",
+          "noc": "AUT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44.045",
+          "historicalTeam": {
+            "key": "AUT-11",
+            "noc": "AUT",
+            "name": "Peter Penz / Georg Fischler"
+          },
+          "historicalDetail": "Startnummer 11; lagmedlem 1"
+        },
+        {
+          "id": "35552",
+          "name": "Georg Fischler",
+          "noc": "AUT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44.045",
+          "historicalTeam": {
+            "key": "AUT-11",
+            "noc": "AUT",
+            "name": "Peter Penz / Georg Fischler"
+          },
+          "historicalDetail": "Startnummer 11; lagmedlem 2"
+        }
+      ],
+      "note": "Officiell slutklassificering; poäng och tider avser OS, inte världscup."
+    }
+  ]
+}
