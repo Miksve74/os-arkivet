@@ -1,0 +1,945 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 82 startande från 32 nationer, 2 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 15): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf; Ekaterina Glazyrina (RUS, ursprunglig placering 61): https://ibu.blob.core.windows.net/docs/1718/IBU_PR_22062018_Glazyrina.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+  "events": [
+    {
+      "event": "Biathlon Women's 15 kilometres",
+      "title": "15 km distans, damer",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf",
+      "date": "2014-02-14",
+      "complete": true,
+      "expectedRows": 84,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 82 startande från 32 nationer, 2 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 15): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf; Ekaterina Glazyrina (RUS, ursprunglig placering 61): https://ibu.blob.core.windows.net/docs/1718/IBU_PR_22062018_Glazyrina.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Darya Domracheva",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "43:19.6",
+          "reviewedAlias": {
+            "id": "29305",
+            "rawName": "Darya Vladimirovna Domracheva",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BLR, DOMRACHEVA Darya, ursprunglig placering 1. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 29305, Darya Vladimirovna Domracheva."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Selina Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "44:35.3"
+        },
+        {
+          "rank": 3,
+          "name": "Nadezhda Skardino",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "44:57.8",
+          "reviewedAlias": {
+            "id": "111598",
+            "rawName": "Nadezhda Valeryevna Skardino",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BLR, SKARDINO Nadezhda, ursprunglig placering 3. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 111598, Nadezhda Valeryevna Skardino."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Gabriela Soukalova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "45:17.1",
+          "reviewedAlias": {
+            "id": "113417",
+            "rawName": "Gabriela Soukalov (-Koukalov)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CZE, SOUKALOVA Gabriela, ursprunglig placering 4. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 113417, Gabriela Soukalov (-Koukalov)."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Anais Bescond",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "45:34.0",
+          "reviewedAlias": {
+            "id": "10962",
+            "rawName": "Anas Bescond",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, FRA, BESCOND Anais, ursprunglig placering 5. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10962, Anas Bescond."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Veronika Vitkova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "45:46.0",
+          "reviewedAlias": {
+            "id": "126885",
+            "rawName": "Veronika Vtkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CZE, VITKOVA Veronika, ursprunglig placering 6. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126885, Veronika Vtkov."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Juliya Dzhyma",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "45:49.9",
+          "reviewedAlias": {
+            "id": "31127",
+            "rawName": "Yuliya Valentynivna Dzhyma",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, UKR, DZHYMA Juliya, ursprunglig placering 7. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 31127, Yuliya Valentynivna Dzhyma."
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Olena Pidhrushna",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "45:59.5",
+          "reviewedAlias": {
+            "id": "94648",
+            "rawName": "Olena Mykhailivna Pidhrushna",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, UKR, PIDHRUSHNA Olena, ursprunglig placering 8. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94648, Olena Mykhailivna Pidhrushna."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Kaisa Makarainen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "46:02.5",
+          "reviewedAlias": {
+            "id": "73799",
+            "rawName": "Kaisa Leena Mkrinen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, FIN, MAKARAINEN Kaisa, ursprunglig placering 9. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 73799, Kaisa Leena Mkrinen."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Krystyna Palka",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "46:27.3",
+          "reviewedAlias": {
+            "id": "92465",
+            "rawName": "Krystyna Stanisawa Paka (-Guzik)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, POL, PALKA Krystyna, ursprunglig placering 10. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 92465, Krystyna Stanisawa Paka (-Guzik)."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Teja Gregorin",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "46:38.7"
+        },
+        {
+          "rank": 12,
+          "name": "Monika Hojnisz",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "46:44.3"
+        },
+        {
+          "rank": 13,
+          "name": "Laura Dahlmeier",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "46:45.7"
+        },
+        {
+          "rank": 14,
+          "name": "Karin Oberhofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "46:46.6"
+        },
+        {
+          "rank": null,
+          "name": "Olga Zaitseva",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "134154",
+            "rawName": "Olga Alekseyevna Zaytseva (-Augustin)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, RUS, ZAITSEVA Olga, ursprunglig placering 15. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 134154, Olga Alekseyevna Zaytseva (-Augustin)."
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Tora Berger",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "47:12.6",
+          "reviewedAlias": {
+            "id": "10467",
+            "rawName": "Tora Berger (-Tveldal)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, NOR, BERGER Tora, ursprunglig placering 16. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10467, Tora Berger (-Tveldal)."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Marie Laure Brunet",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "47:13.6",
+          "reviewedAlias": {
+            "id": "15771",
+            "rawName": "Marie Laure Louise Graldine Brunet",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, FRA, BRUNET Marie Laure, ursprunglig placering 17. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 15771, Marie Laure Louise Graldine Brunet."
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Tiril Eckhoff",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "47:20.4",
+          "reviewedAlias": {
+            "id": "31342",
+            "rawName": "Tiril Kampenhaug Eckhoff",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, NOR, ECKHOFF Tiril, ursprunglig placering 18. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 31342, Tiril Kampenhaug Eckhoff."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Valj Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "47:28.2",
+          "reviewedAlias": {
+            "id": "108540",
+            "rawName": "Valentyna Oleksandrivna \"Valj\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, UKR, SEMERENKO Valj, ursprunglig placering 19. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108540, Valentyna Oleksandrivna \"Valj\" Semerenko."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Evi Sachenbacher-Stehle",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "47:30.4"
+        },
+        {
+          "rank": 20,
+          "name": "Eva Tofalvi",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "47:30.8"
+        },
+        {
+          "rank": 21,
+          "name": "Eva Puskarcikova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "47:34.6",
+          "reviewedAlias": {
+            "id": "97626",
+            "rawName": "Eva Puskarkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CZE, PUSKARCIKOVA Eva, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97626, Eva Puskarkov."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Hannah Dreissigacker",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "47:51.7"
+        },
+        {
+          "rank": 23,
+          "name": "Elise Ringen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "47:54.0"
+        },
+        {
+          "rank": 24,
+          "name": "Liudmila Kalinchik",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "48:06.2",
+          "reviewedAlias": {
+            "id": "56861",
+            "rawName": "Lyudmila Georgiyevna Kalinchik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BLR, KALINCHIK Liudmila, ursprunglig placering 25. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56861, Lyudmila Georgiyevna Kalinchik."
+          }
+        },
+        {
+          "rank": 25,
+          "name": "Marine Bolliet",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "48:12.1"
+        },
+        {
+          "rank": 26,
+          "name": "Anastasiya Kuzmina",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "48:14.1",
+          "reviewedAlias": {
+            "id": "65376",
+            "rawName": "Anastasia Vladimirovna Kuzmina (Shipulina-)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, SVK, KUZMINA Anastasiya, ursprunglig placering 27. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 65376, Anastasia Vladimirovna Kuzmina (Shipulina-)."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Katharina Innerhofer",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "48:28.3"
+        },
+        {
+          "rank": 28,
+          "name": "Vita Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "48:29.2",
+          "reviewedAlias": {
+            "id": "108541",
+            "rawName": "Viktoriya Oleksandrivna \"Vita\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, UKR, SEMERENKO Vita, ursprunglig placering 29. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108541, Viktoriya Oleksandrivna \"Vita\" Semerenko."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Megan Imrie",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "48:32.7"
+        },
+        {
+          "rank": 30,
+          "name": "Weronika Nowakowska-Ziemniak",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "48:35.2"
+        },
+        {
+          "rank": 31,
+          "name": "Magdalena Gwizdon",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "48:44.1",
+          "reviewedAlias": {
+            "id": "44322",
+            "rawName": "Magdalena Gwizdo",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, POL, GWIZDON Magdalena, ursprunglig placering 32. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 44322, Magdalena Gwizdo."
+          }
+        },
+        {
+          "rank": 32,
+          "name": "Elisa Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "48:46.9"
+        },
+        {
+          "rank": 33,
+          "name": "Susan Dunklee",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "48:54.1",
+          "reviewedAlias": {
+            "id": "30660",
+            "rawName": "Susan Krista Dunklee",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, USA, DUNKLEE Susan, ursprunglig placering 34. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 30660, Susan Krista Dunklee."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Nadzeya Pisareva",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "48:55.4",
+          "reviewedAlias": {
+            "id": "95184",
+            "rawName": "Nadezhda Mikhaylovna Pisareva",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BLR, PISAREVA Nadzeya, ursprunglig placering 35. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 95184, Nadezhda Mikhaylovna Pisareva."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Lisa Theresa Hauser",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "48:56.4"
+        },
+        {
+          "rank": 36,
+          "name": "Irene Cadurisch",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "49:01.0",
+          "reviewedAlias": {
+            "id": "17243",
+            "rawName": "Irne Cadurisch",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, SUI, CADURISCH Irene, ursprunglig placering 37. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 17243, Irne Cadurisch."
+          }
+        },
+        {
+          "rank": 37,
+          "name": "Franziska Hildebrand",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "49:06.4"
+        },
+        {
+          "rank": 38,
+          "name": "Marie Dorin Habert",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "49:06.5"
+        },
+        {
+          "rank": 39,
+          "name": "Darya Usanova",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "49:13.5",
+          "reviewedAlias": {
+            "id": "123543",
+            "rawName": "Darya Sergeyevna Usanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, KAZ, USANOVA Darya, ursprunglig placering 40. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123543, Darya Sergeyevna Usanova."
+          }
+        },
+        {
+          "rank": 40,
+          "name": "Galina Vishnevskaya",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "49:26.9",
+          "reviewedAlias": {
+            "id": "126821",
+            "rawName": "Galina Aleksandrovna Vishnevskaya",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, KAZ, VISHNEVSKAYA Galina, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126821, Galina Aleksandrovna Vishnevskaya."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Diana Rasimoviciute",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "49:32.5",
+          "reviewedAlias": {
+            "id": "98983",
+            "rawName": "Diana Rasimoviit",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, LTU, RASIMOVICIUTE Diana, ursprunglig placering 42. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 98983, Diana Rasimoviit."
+          }
+        },
+        {
+          "rank": 42,
+          "name": "Alexia Runggaldier",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "49:35.6"
+        },
+        {
+          "rank": 43,
+          "name": "Kadri Lehtla",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "49:44.8"
+        },
+        {
+          "rank": 44,
+          "name": "Nicole Gontier",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "49:51.2"
+        },
+        {
+          "rank": 45,
+          "name": "ZHANG Yan",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "49:57.0"
+        },
+        {
+          "rank": 46,
+          "name": "Elena Khrustaleva",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "50:00.1",
+          "reviewedAlias": {
+            "id": "59471",
+            "rawName": "Yelena Vladimirovna Khrustalyova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, KAZ, KHRUSTALEVA Elena, ursprunglig placering 47. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 59471, Yelena Vladimirovna Khrustalyova."
+          }
+        },
+        {
+          "rank": 47,
+          "name": "Laure Soulie",
+          "noc": "AND",
+          "status": "OK",
+          "medal": "",
+          "time": "50:04.2",
+          "reviewedAlias": {
+            "id": "113434",
+            "rawName": "Laure Souli",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, AND, SOULIE Laure, ursprunglig placering 48. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 113434, Laure Souli."
+          }
+        },
+        {
+          "rank": 48,
+          "name": "Olga Podchufarova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "50:13.3",
+          "reviewedAlias": {
+            "id": "95582",
+            "rawName": "Olga Vladimirovna Podchufarova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, RUS, PODCHUFAROVA Olga, ursprunglig placering 49. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 95582, Olga Vladimirovna Podchufarova."
+          }
+        },
+        {
+          "rank": 49,
+          "name": "Jana Gerekova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "50:20.8",
+          "reviewedAlias": {
+            "id": "39717",
+            "rawName": "Jana \"Janka\" Gerekov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, SVK, GEREKOVA Jana, ursprunglig placering 50. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 39717, Jana \"Janka\" Gerekov."
+          }
+        },
+        {
+          "rank": 50,
+          "name": "Megan Heinicke",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "50:26.8",
+          "reviewedAlias": {
+            "id": "47278",
+            "rawName": "Megan Elizabeth Heinicke-Tandy",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CAN, HEINICKE Megan, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 47278, Megan Elizabeth Heinicke-Tandy."
+          }
+        },
+        {
+          "rank": 51,
+          "name": "Fuyuko Suzuki",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "50:27.4",
+          "reviewedAlias": {
+            "id": "116808",
+            "rawName": "Fuyuko Suzuki (-Tachizaki)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, JPN, SUZUKI Fuyuko, ursprunglig placering 52. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 116808, Fuyuko Suzuki (-Tachizaki)."
+          }
+        },
+        {
+          "rank": 52,
+          "name": "Yana Romanova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "50:42.1",
+          "reviewedAlias": {
+            "id": "102260",
+            "rawName": "Yana Sergeyevna Romanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, RUS, ROMANOVA Yana, ursprunglig placering 53. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 102260, Yana Sergeyevna Romanova."
+          }
+        },
+        {
+          "rank": 53,
+          "name": "Victoria Padial Hernandez",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": "",
+          "time": "50:48.5",
+          "reviewedAlias": {
+            "id": "90475",
+            "rawName": "Victoria Padial Hernndez",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, ESP, PADIAL HERNANDEZ Victoria, ursprunglig placering 54. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 90475, Victoria Padial Hernndez."
+          }
+        },
+        {
+          "rank": 54,
+          "name": "Sara Studebaker",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "50:53.4",
+          "reviewedAlias": {
+            "id": "115953",
+            "rawName": "Sara Studebaker (-Hall)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, USA, STUDEBAKER Sara, ursprunglig placering 55. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115953, Sara Studebaker (-Hall)."
+          }
+        },
+        {
+          "rank": 55,
+          "name": "Ann Kristin Aafedt Flatland",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "51:00.0"
+        },
+        {
+          "rank": 56,
+          "name": "TANG Jialin",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "51:03.7"
+        },
+        {
+          "rank": 57,
+          "name": "Grete Gaim",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "51:28.5"
+        },
+        {
+          "rank": 58,
+          "name": "Martina Chrapanova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "52:00.5",
+          "reviewedAlias": {
+            "id": "21205",
+            "rawName": "Martina Chrapnov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, SVK, CHRAPANOVA Martina, ursprunglig placering 59. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 21205, Martina Chrapnov."
+          }
+        },
+        {
+          "rank": 59,
+          "name": "Jitka Landova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "52:05.7",
+          "reviewedAlias": {
+            "id": "66322",
+            "rawName": "Jitka Landov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CZE, LANDOVA Jitka, ursprunglig placering 60. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 66322, Jitka Landov."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Ekaterina Glazyrina",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "40736",
+            "rawName": "Yekaterina Ivanovna Glazyrina",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, RUS, GLAZYRINA Ekaterina, ursprunglig placering 61. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 40736, Yekaterina Ivanovna Glazyrina."
+          }
+        },
+        {
+          "rank": 60,
+          "name": "Aita Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "52:14.9"
+        },
+        {
+          "rank": 61,
+          "name": "Zina Kocher",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "53:00.7"
+        },
+        {
+          "rank": 62,
+          "name": "Lanny Barnes",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "53:02.2",
+          "reviewedAlias": {
+            "id": "7962",
+            "rawName": "Lanny L. Barnes",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, USA, BARNES Lanny, ursprunglig placering 64. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 7962, Lanny L. Barnes."
+          }
+        },
+        {
+          "rank": 63,
+          "name": "Alina Raikova",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "53:15.6",
+          "reviewedAlias": {
+            "id": "99267",
+            "rawName": "Alina Sergeyevna Raykova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, KAZ, RAIKOVA Alina, ursprunglig placering 65. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 99267, Alina Sergeyevna Raykova."
+          }
+        },
+        {
+          "rank": 64,
+          "name": "Terezia Poliakova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "53:19.8",
+          "reviewedAlias": {
+            "id": "95823",
+            "rawName": "Terzia \"Terka\" Poliakov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, SVK, POLIAKOVA Terezia, ursprunglig placering 66. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 95823, Terzia \"Terka\" Poliakov."
+          }
+        },
+        {
+          "rank": 65,
+          "name": "Rosanna Crawford",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "53:29.8",
+          "reviewedAlias": {
+            "id": "23721",
+            "rawName": "Rosanna Lee Crawford",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CAN, CRAWFORD Rosanna, ursprunglig placering 67. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 23721, Rosanna Lee Crawford."
+          }
+        },
+        {
+          "rank": 66,
+          "name": "Miki Kobayashi",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "54:01.0"
+        },
+        {
+          "rank": 67,
+          "name": "Ji-Hee Mun",
+          "noc": "KOR",
+          "status": "OK",
+          "medal": "",
+          "time": "54:06.7",
+          "reviewedAlias": {
+            "id": "83233",
+            "rawName": "Mun Ji-Hui",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, KOR, MUN Ji-Hee, ursprunglig placering 69. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 83233, Mun Ji-Hui."
+          }
+        },
+        {
+          "rank": 68,
+          "name": "Emoke Szocs",
+          "noc": "HUN",
+          "status": "OK",
+          "medal": "",
+          "time": "54:12.3",
+          "reviewedAlias": {
+            "id": "117563",
+            "rawName": "Emke Szcs",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, HUN, SZOCS Emoke, ursprunglig placering 70. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 117563, Emke Szcs."
+          }
+        },
+        {
+          "rank": 69,
+          "name": "Amanda Lightfoot",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": "",
+          "time": "54:38.1",
+          "reviewedAlias": {
+            "id": "69806",
+            "rawName": "Amanda Mary Lightfoot",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, GBR, LIGHTFOOT Amanda, ursprunglig placering 71. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 69806, Amanda Mary Lightfoot."
+          }
+        },
+        {
+          "rank": 70,
+          "name": "Desislava Stoyanova",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "54:41.1"
+        },
+        {
+          "rank": 71,
+          "name": "Johanna Talihaerm",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "55:16.5",
+          "reviewedAlias": {
+            "id": "118117",
+            "rawName": "Johanna Talihrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, EST, TALIHAERM Johanna, ursprunglig placering 73. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 118117, Johanna Talihrm."
+          }
+        },
+        {
+          "rank": 72,
+          "name": "Daria Yurlova",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "55:18.0",
+          "reviewedAlias": {
+            "id": "56403",
+            "rawName": "Darja Jurlova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, EST, YURLOVA Daria, ursprunglig placering 74. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56403, Darja Jurlova."
+          }
+        },
+        {
+          "rank": 73,
+          "name": "Yuki Nakajima",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "56:00.2"
+        },
+        {
+          "rank": 74,
+          "name": "Jaqueline Mourao",
+          "noc": "BRA",
+          "status": "OK",
+          "medal": "",
+          "time": "57:22.6",
+          "reviewedAlias": {
+            "id": "82613",
+            "rawName": "Jaqueline Mouro",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BRA, MOURAO Jaqueline, ursprunglig placering 76. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 82613, Jaqueline Mouro."
+          }
+        },
+        {
+          "rank": 75,
+          "name": "Na Song",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "59:43.3",
+          "reviewedAlias": {
+            "id": "116586",
+            "rawName": "Sung Na",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, CHN, SONG Na, ursprunglig placering 77. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 116586, Sung Na."
+          }
+        },
+        {
+          "rank": 76,
+          "name": "Lucy Glanville",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:00.7"
+        },
+        {
+          "rank": null,
+          "name": "Zanna Juskane",
+          "noc": "LAT",
+          "status": "DNF",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "56410",
+            "rawName": "anna Jukne",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, LAT, JUSKANE Zanna, DNF. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56410, anna Jukne."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Tanja Karisik",
+          "noc": "BIH",
+          "status": "DNF",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "57570",
+            "rawName": "Tanja Kariik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, BIH, KARISIK Tanja, DNF. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 57570, Tanja Kariik."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Franziska Preuss",
+          "noc": "GER",
+          "status": "DNF",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "96905",
+            "rawName": "Franziska Preu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWIN/BTW015101_C73A_1.0.pdf, Biathlon Women's 15 kilometres, GER, PREUSS Franziska, DNF. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 96905, Franziska Preu."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Rina Suzuki",
+          "noc": "JPN",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Mari Laukkanen",
+          "noc": "FIN",
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Dorothea Wierer",
+          "noc": "ITA",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

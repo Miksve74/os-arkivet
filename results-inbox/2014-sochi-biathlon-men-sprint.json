@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 87 startande från 31 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 16): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2; Serguei Sednev (UKR, ursprunglig placering 44): https://www.antidopingdatabase.com/news/ukrainian-biathlete-suspended-for-epo (IBU-beslut 20 april 2015); https://ibu.blob.core.windows.net/docs/1213/BT/SWRL/CH__/SMSP/BT_C73B_1.1.pdf (IBU korrigerat VM-resultat 2013). Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+  "events": [
+    {
+      "event": "Biathlon Men's 10 kilometres Sprint",
+      "title": "10 km sprint, herrar",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf",
+      "date": "2014-02-08",
+      "complete": true,
+      "expectedRows": 87,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 87 startande från 31 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 16): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2; Serguei Sednev (UKR, ursprunglig placering 44): https://www.antidopingdatabase.com/news/ukrainian-biathlete-suspended-for-epo (IBU-beslut 20 april 2015); https://ibu.blob.core.windows.net/docs/1213/BT/SWRL/CH__/SMSP/BT_C73B_1.1.pdf (IBU korrigerat VM-resultat 2013). Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "24:33.5",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, NOR, BJOERNDALEN Ole Einar, ursprunglig placering 1. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 11951, Ole Einar Bjrndalen."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Dominik Landertinger",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "24:34.8"
+        },
+        {
+          "rank": 3,
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "24:39.2"
+        },
+        {
+          "rank": 4,
+          "name": "Anton Shipulin",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "24:39.9",
+          "reviewedAlias": {
+            "id": "109863",
+            "rawName": "Anton Vladimirovich Shipulin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, RUS, SHIPULIN Anton, ursprunglig placering 4. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 109863, Anton Vladimirovich Shipulin."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Jean-Philippe le Guellec",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "24:43.2"
+        },
+        {
+          "rank": 6,
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "24:45.9"
+        },
+        {
+          "rank": 7,
+          "name": "Simon Eder",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "24:47.2"
+        },
+        {
+          "rank": 8,
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "24:48.1",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, CZE, MORAVEC Ondrej, ursprunglig placering 8. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 81846, Ondej Moravec."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "25:02.8"
+        },
+        {
+          "rank": 10,
+          "name": "Jakov Fak",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "25:06.5"
+        },
+        {
+          "rank": 11,
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "25:07.6"
+        },
+        {
+          "rank": 12,
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "25:08.8"
+        },
+        {
+          "rank": 13,
+          "name": "Nathan Smith",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "25:09.7"
+        },
+        {
+          "rank": 14,
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "25:12.1",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, FRA, BEATRIX Jean Guillaume, ursprunglig placering 14. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 9048, Jean-Guillaume Batrix."
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "25:16.4"
+        },
+        {
+          "rank": null,
+          "name": "Evgeny Ustyugov",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "123616",
+            "rawName": "Yevgeny Romanovich Ustyugov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, RUS, USTYUGOV Evgeny, ursprunglig placering 16. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123616, Yevgeny Romanovich Ustyugov."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Andrejs Rastorgujevs",
+          "noc": "LAT",
+          "status": "OK",
+          "medal": "",
+          "time": "25:20.2"
+        },
+        {
+          "rank": 17,
+          "name": "Fredrik Lindstroem",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "25:21.0",
+          "reviewedAlias": {
+            "id": "70274",
+            "rawName": "Fredrik Wilhelm Lindstrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SWE, LINDSTROEM Fredrik, ursprunglig placering 18. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 70274, Fredrik Wilhelm Lindstrm."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Tim Burke",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "25:23.3",
+          "reviewedAlias": {
+            "id": "16615",
+            "rawName": "Timothy John \"Tim\" Burke",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, USA, BURKE Tim, ursprunglig placering 19. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 16615, Timothy John \"Tim\" Burke."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Christoph Sumann",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "25:25.5"
+        },
+        {
+          "rank": 20,
+          "name": "Erik Lesser",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "25:26.7"
+        },
+        {
+          "rank": 21,
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "25:29.0",
+          "reviewedAlias": {
+            "id": "27762",
+            "rawName": "Andriy Vasylovych Deryzemlia",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, UKR, DERYZEMLYA Andriy, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 27762, Andriy Vasylovych Deryzemlia."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "25:31.7"
+        },
+        {
+          "rank": 23,
+          "name": "Carl Johan Bergman",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "25:35.9",
+          "reviewedAlias": {
+            "id": "10511",
+            "rawName": "Carl Johan Lennart Bergman",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SWE, BERGMAN Carl Johan, ursprunglig placering 24. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10511, Carl Johan Lennart Bergman."
+          }
+        },
+        {
+          "rank": 24,
+          "name": "Bjoern Ferry",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "25:36.4",
+          "reviewedAlias": {
+            "id": "35064",
+            "rawName": "Bjrn Lars Johannes Erik Ferry",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SWE, FERRY Bjoern, ursprunglig placering 25. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 35064, Bjrn Lars Johannes Erik Ferry."
+          }
+        },
+        {
+          "rank": 25,
+          "name": "Klemen Bauer",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "25:40.7"
+        },
+        {
+          "rank": 26,
+          "name": "Evgeniy Garanichev",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "25:43.0",
+          "reviewedAlias": {
+            "id": "38449",
+            "rawName": "Yevgeny Aleksandrovich Garanichev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, RUS, GARANICHEV Evgeniy, ursprunglig placering 27. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 38449, Yevgeny Aleksandrovich Garanichev."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Dmitry Malyshko",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "25:48.5",
+          "reviewedAlias": {
+            "id": "74228",
+            "rawName": "Dmitry Vladimirovich Malyshko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, RUS, MALYSHKO Dmitry, ursprunglig placering 28. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 74228, Dmitry Vladimirovich Malyshko."
+          }
+        },
+        {
+          "rank": 28,
+          "name": "Vladimir Chepelin",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "25:49.7",
+          "reviewedAlias": {
+            "id": "20407",
+            "rawName": "Vladimir Vitalyevich Chepelin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, BLR, CHEPELIN Vladimir, ursprunglig placering 29. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 20407, Vladimir Vitalyevich Chepelin."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Cornel Puchianu",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "25:50.7",
+          "reviewedAlias": {
+            "id": "97391",
+            "rawName": "Cornel Dumitru Puchlanu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, ROU, PUCHIANU Cornel, ursprunglig placering 30. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97391, Cornel Dumitru Puchlanu."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Michal Slesingr",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "25:51.7",
+          "reviewedAlias": {
+            "id": "111939",
+            "rawName": "Michal lesingr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, CZE, SLESINGR Michal, ursprunglig placering 31. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 111939, Michal lesingr."
+          }
+        },
+        {
+          "rank": 31,
+          "name": "Artem Pryma",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "25:57.6",
+          "reviewedAlias": {
+            "id": "97310",
+            "rawName": "Artem Andriyovych Pryma",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, UKR, PRYMA Artem, ursprunglig placering 32. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97310, Artem Andriyovych Pryma."
+          }
+        },
+        {
+          "rank": 32,
+          "name": "Sergey Novikov",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:00.8",
+          "reviewedAlias": {
+            "id": "87148",
+            "rawName": "Sergey Valentinovich Novikov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, BLR, NOVIKOV Sergey, ursprunglig placering 33. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 87148, Sergey Valentinovich Novikov."
+          }
+        },
+        {
+          "rank": 33,
+          "name": "Arnd Peiffer",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "26:01.2"
+        },
+        {
+          "rank": 34,
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:04.1",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, USA, BAILEY Lowell, ursprunglig placering 35. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 6899, Lowell Conrad Bailey."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Simon Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:04.2"
+        },
+        {
+          "rank": 36,
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "26:04.8",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SVK, KAZAR Matej, ursprunglig placering 37. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58285, Matej Kazr."
+          }
+        },
+        {
+          "rank": 37,
+          "name": "Daniel Mesotitsch",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "26:06.6"
+        },
+        {
+          "rank": 38,
+          "name": "Tarjei Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:10.1",
+          "reviewedAlias": {
+            "id": "14435",
+            "rawName": "Tarjei B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, NOR, BOE Tarjei, ursprunglig placering 39. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14435, Tarjei B."
+          }
+        },
+        {
+          "rank": 39,
+          "name": "Serafin Wiestner",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "26:10.2"
+        },
+        {
+          "rank": 40,
+          "name": "Serhiy Semenov",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:10.4",
+          "reviewedAlias": {
+            "id": "108529",
+            "rawName": "Serhiy Oleksandrovych Semenov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, UKR, SEMENOV Serhiy, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108529, Serhiy Oleksandrovych Semenov."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Tobias Arwidson",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "26:11.8",
+          "reviewedAlias": {
+            "id": "5431",
+            "rawName": "Skinnar Per Tobias Arwidson",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SWE, ARWIDSON Tobias, ursprunglig placering 42. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 5431, Skinnar Per Tobias Arwidson."
+          }
+        },
+        {
+          "rank": 42,
+          "name": "Yan Savitskiy",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "26:13.0",
+          "reviewedAlias": {
+            "id": "106281",
+            "rawName": "Yan Anatolyevich Savitsky",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, KAZ, SAVITSKIY Yan, ursprunglig placering 43. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 106281, Yan Anatolyevich Savitsky."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Serguei Sednev",
+          "noc": "UKR",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "108180",
+            "rawName": "Serhiy Anatoliyovych Sednev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, UKR, SEDNEV Serguei, ursprunglig placering 44. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108180, Serhiy Anatoliyovych Sednev."
+          }
+        },
+        {
+          "rank": 43,
+          "name": "Leif Nordgren",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:17.4"
+        },
+        {
+          "rank": 44,
+          "name": "Simon Desthieux",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:18.2"
+        },
+        {
+          "rank": 45,
+          "name": "Christian de Lorenzi",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:25.4"
+        },
+        {
+          "rank": 46,
+          "name": "Tomas Kaukenas",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "26:26.2",
+          "reviewedAlias": {
+            "id": "58080",
+            "rawName": "Tomas Kauknas",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, LTU, KAUKENAS Tomas, ursprunglig placering 48. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58080, Tomas Kauknas."
+          }
+        },
+        {
+          "rank": 47,
+          "name": "Krasimir Anev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "26:28.0"
+        },
+        {
+          "rank": 48,
+          "name": "Danil Steptsenko",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "26:40.5",
+          "reviewedAlias": {
+            "id": "115004",
+            "rawName": "Daniil Steptenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, EST, STEPTSENKO Danil, ursprunglig placering 50. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115004, Daniil Steptenko."
+          }
+        },
+        {
+          "rank": 49,
+          "name": "Janez Maric",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "26:41.3",
+          "reviewedAlias": {
+            "id": "75017",
+            "rawName": "Janez Mari",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SLO, MARIC Janez, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 75017, Janez Mari."
+          }
+        },
+        {
+          "rank": 50,
+          "name": "Pavol Hurajt",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "26:45.8"
+        },
+        {
+          "rank": 51,
+          "name": "Indrek Tobreluts",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "26:46.5"
+        },
+        {
+          "rank": 52,
+          "name": "Kauri Koiv",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "26:47.1",
+          "reviewedAlias": {
+            "id": "62028",
+            "rawName": "Kauri Kiv",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, EST, KOIV Kauri, ursprunglig placering 54. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 62028, Kauri Kiv."
+          }
+        },
+        {
+          "rank": 53,
+          "name": "Johannes Thingnes Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:51.0",
+          "reviewedAlias": {
+            "id": "14434",
+            "rawName": "Johannes Thingnes B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, NOR, BOE Johannes Thingnes, ursprunglig placering 55. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14434, Johannes Thingnes B."
+          }
+        },
+        {
+          "rank": 54,
+          "name": "Evgeny Abramenko",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:55.0",
+          "reviewedAlias": {
+            "id": "535",
+            "rawName": "Yevgeny Sergeyevich Abramenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, BLR, ABRAMENKO Evgeny, ursprunglig placering 56. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 535, Yevgeny Sergeyevich Abramenko."
+          }
+        },
+        {
+          "rank": 55,
+          "name": "Yuryi Liadov",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "26:55.1",
+          "reviewedAlias": {
+            "id": "72580",
+            "rawName": "Yury Grigoryevich Lyadov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, BLR, LIADOV Yuryi, ursprunglig placering 57. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 72580, Yury Grigoryevich Lyadov."
+          }
+        },
+        {
+          "rank": 56,
+          "name": "Christoph Stephan",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "26:55.4"
+        },
+        {
+          "rank": 57,
+          "name": "Sergey Naumik",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "26:55.5",
+          "reviewedAlias": {
+            "id": "84732",
+            "rawName": "Sergey Konstantinovich Naumik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, KAZ, NAUMIK Sergey, ursprunglig placering 59. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 84732, Sergey Konstantinovich Naumik."
+          }
+        },
+        {
+          "rank": 58,
+          "name": "Vladimir Iliev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "26:55.9"
+        },
+        {
+          "rank": 59,
+          "name": "Russell Currier",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "26:58.5"
+        },
+        {
+          "rank": 60,
+          "name": "Ahti Toivanen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "26:58.6"
+        },
+        {
+          "rank": 61,
+          "name": "Benjamin Weger",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "27:00.5"
+        },
+        {
+          "rank": 62,
+          "name": "Krzysztof Plywaczyk",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "27:02.3",
+          "reviewedAlias": {
+            "id": "95552",
+            "rawName": "Krzysztof Pywaczyk",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, POL, PLYWACZYK Krzysztof, ursprunglig placering 64. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 95552, Krzysztof Pywaczyk."
+          }
+        },
+        {
+          "rank": 63,
+          "name": "Tomas Hasilla",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "27:05.4",
+          "reviewedAlias": {
+            "id": "46444",
+            "rawName": "Tom Hasilla",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SVK, HASILLA Tomas, ursprunglig placering 65. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 46444, Tom Hasilla."
+          }
+        },
+        {
+          "rank": 64,
+          "name": "Roland Lessing",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "27:06.3"
+        },
+        {
+          "rank": 65,
+          "name": "Lee-Steve Jackson",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": "",
+          "time": "27:07.5",
+          "reviewedAlias": {
+            "id": "53132",
+            "rawName": "Lee Steven Jackson",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, GBR, JACKSON Lee-Steve, ursprunglig placering 67. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 53132, Lee Steven Jackson."
+          }
+        },
+        {
+          "rank": 66,
+          "name": "Martin Otcenas",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "27:07.8",
+          "reviewedAlias": {
+            "id": "89948",
+            "rawName": "Martin Oten",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SVK, OTCENAS Martin, ursprunglig placering 68. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 89948, Martin Oten."
+          }
+        },
+        {
+          "rank": 67,
+          "name": "Milanko Petrovic",
+          "noc": "SRB",
+          "status": "OK",
+          "medal": "",
+          "time": "27:08.2",
+          "reviewedAlias": {
+            "id": "94162",
+            "rawName": "Milanko Petrovi",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, SRB, PETROVIC Milanko, ursprunglig placering 69. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94162, Milanko Petrovi."
+          }
+        },
+        {
+          "rank": 68,
+          "name": "Michail Kletcherov",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "27:13.6",
+          "reviewedAlias": {
+            "id": "61094",
+            "rawName": "Mikhail Klecherov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, BUL, KLETCHEROV Michail, ursprunglig placering 70. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 61094, Mikhail Klecherov."
+          }
+        },
+        {
+          "rank": 69,
+          "name": "Hidenori Isa",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "27:15.2"
+        },
+        {
+          "rank": 70,
+          "name": "Peter Dokl",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "27:20.1"
+        },
+        {
+          "rank": 71,
+          "name": "Alexei Almoukov",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "",
+          "time": "27:24.6"
+        },
+        {
+          "rank": 72,
+          "name": "Scott Perras",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "27:32.1"
+        },
+        {
+          "rank": 73,
+          "name": "Tomas Krupcik",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "27:39.3",
+          "reviewedAlias": {
+            "id": "64384",
+            "rawName": "Tom Krupk",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, CZE, KRUPCIK Tomas, ursprunglig placering 75. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 64384, Tom Krupk."
+          }
+        },
+        {
+          "rank": 74,
+          "name": "Ivan Zlatev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "27:48.5"
+        },
+        {
+          "rank": 75,
+          "name": "Lukasz Szczurek",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "27:57.2",
+          "reviewedAlias": {
+            "id": "117433",
+            "rawName": "ukasz Szczurek",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, POL, SZCZUREK Lukasz, ursprunglig placering 77. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 117433, ukasz Szczurek."
+          }
+        },
+        {
+          "rank": 76,
+          "name": "Jarkko Kauppinen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "27:57.8"
+        },
+        {
+          "rank": 77,
+          "name": "Karoly Gombos",
+          "noc": "HUN",
+          "status": "OK",
+          "medal": "",
+          "time": "28:04.3",
+          "reviewedAlias": {
+            "id": "41243",
+            "rawName": "Kroly Gombos",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, HUN, GOMBOS Karoly, ursprunglig placering 79. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 41243, Kroly Gombos."
+          }
+        },
+        {
+          "rank": 78,
+          "name": "Anton Pantov",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "28:05.0",
+          "reviewedAlias": {
+            "id": "91138",
+            "rawName": "Anton Dmitriyevich Pantov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, KAZ, PANTOV Anton, ursprunglig placering 80. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 91138, Anton Dmitriyevich Pantov."
+          }
+        },
+        {
+          "rank": 79,
+          "name": "Markus Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "28:14.4"
+        },
+        {
+          "rank": 80,
+          "name": "LEE In-Bok",
+          "noc": "KOR",
+          "status": "OK",
+          "medal": "",
+          "time": "28:35.9"
+        },
+        {
+          "rank": 81,
+          "name": "REN Long",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "28:53.2"
+        },
+        {
+          "rank": 82,
+          "name": "Victor Lobo Escolar",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": "",
+          "time": "28:53.3"
+        },
+        {
+          "rank": 83,
+          "name": "Grzegorz Guzik",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "29:17.2"
+        },
+        {
+          "rank": 84,
+          "name": "Rafal Lepel",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "29:25.8",
+          "reviewedAlias": {
+            "id": "68845",
+            "rawName": "Rafa Lepel",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, POL, LEPEL Rafal, ursprunglig placering 86. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 68845, Rafa Lepel."
+          }
+        },
+        {
+          "rank": 85,
+          "name": "Dias Keneshev",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "30:06.8",
+          "reviewedAlias": {
+            "id": "58691",
+            "rawName": "Dias Yerikulovich Keneshev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMSP/BTM010101_C73B_1.0.pdf, Biathlon Men's 10 kilometres Sprint, KAZ, KENESHEV Dias, ursprunglig placering 87. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58691, Dias Yerikulovich Keneshev."
+          }
+        }
+      ]
+    }
+  ]
+}

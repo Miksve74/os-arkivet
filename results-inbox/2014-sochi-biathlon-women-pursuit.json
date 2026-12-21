@@ -1,0 +1,686 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 57 startande från 23 nationer, 3 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 11): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+  "events": [
+    {
+      "event": "Biathlon Women's 10 kilometres Pursuit",
+      "title": "10 km jaktstart, damer",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf",
+      "date": "2014-02-11",
+      "complete": true,
+      "expectedRows": 60,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 57 startande från 23 nationer, 3 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 11): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Darya Domracheva",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "29:30.7",
+          "reviewedAlias": {
+            "id": "29305",
+            "rawName": "Darya Vladimirovna Domracheva",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, BLR, DOMRACHEVA Darya, ursprunglig placering 1. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 29305, Darya Vladimirovna Domracheva."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Tora Berger",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "30:08.3",
+          "reviewedAlias": {
+            "id": "10467",
+            "rawName": "Tora Berger (-Tveldal)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, NOR, BERGER Tora, ursprunglig placering 2. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10467, Tora Berger (-Tveldal)."
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Teja Gregorin",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "30:12.7"
+        },
+        {
+          "rank": 4,
+          "name": "Gabriela Soukalova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "30:18.3",
+          "reviewedAlias": {
+            "id": "113417",
+            "rawName": "Gabriela Soukalov (-Koukalov)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CZE, SOUKALOVA Gabriela, ursprunglig placering 4. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 113417, Gabriela Soukalov (-Koukalov)."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Valj Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "30:23.6",
+          "reviewedAlias": {
+            "id": "108540",
+            "rawName": "Valentyna Oleksandrivna \"Valj\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, UKR, SEMERENKO Valj, ursprunglig placering 5. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108540, Valentyna Oleksandrivna \"Valj\" Semerenko."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Anastasiya Kuzmina",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "30:29.1",
+          "reviewedAlias": {
+            "id": "65376",
+            "rawName": "Anastasia Vladimirovna Kuzmina (Shipulina-)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, SVK, KUZMINA Anastasiya, ursprunglig placering 6. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 65376, Anastasia Vladimirovna Kuzmina (Shipulina-)."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Olga Vilukhina",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "30:32.9",
+          "reviewedAlias": {
+            "id": "126690",
+            "rawName": "Olga Gennadyevna Vilukhina",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, RUS, VILUKHINA Olga, ursprunglig placering 7. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126690, Olga Gennadyevna Vilukhina."
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Karin Oberhofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "30:37.8"
+        },
+        {
+          "rank": 9,
+          "name": "Ann Kristin Aafedt Flatland",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "30:40.2"
+        },
+        {
+          "rank": 10,
+          "name": "Vita Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "30:40.3",
+          "reviewedAlias": {
+            "id": "108541",
+            "rawName": "Viktoriya Oleksandrivna \"Vita\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, UKR, SEMERENKO Vita, ursprunglig placering 10. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108541, Viktoriya Oleksandrivna \"Vita\" Semerenko."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Olga Zaitseva",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "134154",
+            "rawName": "Olga Alekseyevna Zaytseva (-Augustin)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, RUS, ZAITSEVA Olga, ursprunglig placering 11. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 134154, Olga Alekseyevna Zaytseva (-Augustin)."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Anais Bescond",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "30:43.7",
+          "reviewedAlias": {
+            "id": "10962",
+            "rawName": "Anas Bescond",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, FRA, BESCOND Anais, ursprunglig placering 12. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10962, Anas Bescond."
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Nadezhda Skardino",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "30:43.7",
+          "reviewedAlias": {
+            "id": "111598",
+            "rawName": "Nadezhda Valeryevna Skardino",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, BLR, SKARDINO Nadezhda, ursprunglig placering 13. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 111598, Nadezhda Valeryevna Skardino."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Marie Dorin Habert",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "30:53.6"
+        },
+        {
+          "rank": 14,
+          "name": "Selina Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "30:59.1"
+        },
+        {
+          "rank": 15,
+          "name": "Kaisa Makarainen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "31:02.3",
+          "reviewedAlias": {
+            "id": "73799",
+            "rawName": "Kaisa Leena Mkrinen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, FIN, MAKARAINEN Kaisa, ursprunglig placering 16. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 73799, Kaisa Leena Mkrinen."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Dorothea Wierer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "31:03.2"
+        },
+        {
+          "rank": 17,
+          "name": "Susan Dunklee",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "31:11.6",
+          "reviewedAlias": {
+            "id": "30660",
+            "rawName": "Susan Krista Dunklee",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, USA, DUNKLEE Susan, ursprunglig placering 18. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 30660, Susan Krista Dunklee."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Monika Hojnisz",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "31:14.0"
+        },
+        {
+          "rank": 19,
+          "name": "Weronika Nowakowska-Ziemniak",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "31:25.4"
+        },
+        {
+          "rank": 20,
+          "name": "Veronika Vitkova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "31:42.9",
+          "reviewedAlias": {
+            "id": "126885",
+            "rawName": "Veronika Vtkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CZE, VITKOVA Veronika, ursprunglig placering 21. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126885, Veronika Vtkov."
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Olena Pidhrushna",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "31:54.2",
+          "reviewedAlias": {
+            "id": "94648",
+            "rawName": "Olena Mykhailivna Pidhrushna",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, UKR, PIDHRUSHNA Olena, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94648, Olena Mykhailivna Pidhrushna."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Yana Romanova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "31:55.1",
+          "reviewedAlias": {
+            "id": "102260",
+            "rawName": "Yana Sergeyevna Romanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, RUS, ROMANOVA Yana, ursprunglig placering 23. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 102260, Yana Sergeyevna Romanova."
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Tiril Eckhoff",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "32:12.3",
+          "reviewedAlias": {
+            "id": "31342",
+            "rawName": "Tiril Kampenhaug Eckhoff",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, NOR, ECKHOFF Tiril, ursprunglig placering 24. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 31342, Tiril Kampenhaug Eckhoff."
+          }
+        },
+        {
+          "rank": 24,
+          "name": "Zina Kocher",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "32:15.1"
+        },
+        {
+          "rank": 25,
+          "name": "Eva Tofalvi",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "32:15.3"
+        },
+        {
+          "rank": 26,
+          "name": "Evi Sachenbacher-Stehle",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "32:16.6"
+        },
+        {
+          "rank": 27,
+          "name": "Megan Imrie",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "32:22.7"
+        },
+        {
+          "rank": 28,
+          "name": "Andrea Henkel",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "32:30.4",
+          "reviewedAlias": {
+            "id": "47627",
+            "rawName": "Andrea Henkel (-Burke)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, GER, HENKEL Andrea, ursprunglig placering 29. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 47627, Andrea Henkel (-Burke)."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Laura Dahlmeier",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "32:38.8"
+        },
+        {
+          "rank": 30,
+          "name": "Elisa Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "32:42.8"
+        },
+        {
+          "rank": 31,
+          "name": "Fuyuko Suzuki",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "32:49.0",
+          "reviewedAlias": {
+            "id": "116808",
+            "rawName": "Fuyuko Suzuki (-Tachizaki)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, JPN, SUZUKI Fuyuko, ursprunglig placering 32. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 116808, Fuyuko Suzuki (-Tachizaki)."
+          }
+        },
+        {
+          "rank": 32,
+          "name": "Liudmila Kalinchik",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "32:54.9",
+          "reviewedAlias": {
+            "id": "56861",
+            "rawName": "Lyudmila Georgiyevna Kalinchik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, BLR, KALINCHIK Liudmila, ursprunglig placering 33. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56861, Lyudmila Georgiyevna Kalinchik."
+          }
+        },
+        {
+          "rank": 33,
+          "name": "Krystyna Palka",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "32:56.3",
+          "reviewedAlias": {
+            "id": "92465",
+            "rawName": "Krystyna Stanisawa Paka (-Guzik)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, POL, PALKA Krystyna, ursprunglig placering 34. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 92465, Krystyna Stanisawa Paka (-Guzik)."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Jana Gerekova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "32:57.7",
+          "reviewedAlias": {
+            "id": "39717",
+            "rawName": "Jana \"Janka\" Gerekov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, SVK, GEREKOVA Jana, ursprunglig placering 35. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 39717, Jana \"Janka\" Gerekov."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Synnoeve Solemdal",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "33:04.3",
+          "reviewedAlias": {
+            "id": "112891",
+            "rawName": "Synnve Solemdal",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, NOR, SOLEMDAL Synnoeve, ursprunglig placering 36. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 112891, Synnve Solemdal."
+          }
+        },
+        {
+          "rank": 36,
+          "name": "Elena Khrustaleva",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "33:06.5",
+          "reviewedAlias": {
+            "id": "59471",
+            "rawName": "Yelena Vladimirovna Khrustalyova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, KAZ, KHRUSTALEVA Elena, ursprunglig placering 37. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 59471, Yelena Vladimirovna Khrustalyova."
+          }
+        },
+        {
+          "rank": 37,
+          "name": "Magdalena Gwizdon",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "33:14.3",
+          "reviewedAlias": {
+            "id": "44322",
+            "rawName": "Magdalena Gwizdo",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, POL, GWIZDON Magdalena, ursprunglig placering 38. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 44322, Magdalena Gwizdo."
+          }
+        },
+        {
+          "rank": 38,
+          "name": "Lisa Theresa Hauser",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "33:25.0"
+        },
+        {
+          "rank": 39,
+          "name": "Franziska Preuss",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "33:34.0",
+          "reviewedAlias": {
+            "id": "96905",
+            "rawName": "Franziska Preu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, GER, PREUSS Franziska, ursprunglig placering 40. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 96905, Franziska Preu."
+          }
+        },
+        {
+          "rank": 40,
+          "name": "Darya Usanova",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "33:54.6",
+          "reviewedAlias": {
+            "id": "123543",
+            "rawName": "Darya Sergeyevna Usanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, KAZ, USANOVA Darya, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123543, Darya Sergeyevna Usanova."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Eva Puskarcikova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "33:59.0",
+          "reviewedAlias": {
+            "id": "97626",
+            "rawName": "Eva Puskarkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CZE, PUSKARCIKOVA Eva, ursprunglig placering 42. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97626, Eva Puskarkov."
+          }
+        },
+        {
+          "rank": 42,
+          "name": "Diana Rasimoviciute",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "34:07.1",
+          "reviewedAlias": {
+            "id": "98983",
+            "rawName": "Diana Rasimoviit",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, LTU, RASIMOVICIUTE Diana, ursprunglig placering 43. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 98983, Diana Rasimoviit."
+          }
+        },
+        {
+          "rank": 43,
+          "name": "Anais Chevalier",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "34:14.5",
+          "reviewedAlias": {
+            "id": "20580",
+            "rawName": "Anas Chevalier",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, FRA, CHEVALIER Anais, ursprunglig placering 44. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 20580, Anas Chevalier."
+          }
+        },
+        {
+          "rank": 44,
+          "name": "Rosanna Crawford",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "34:15.6",
+          "reviewedAlias": {
+            "id": "23721",
+            "rawName": "Rosanna Lee Crawford",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CAN, CRAWFORD Rosanna, ursprunglig placering 45. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 23721, Rosanna Lee Crawford."
+          }
+        },
+        {
+          "rank": 45,
+          "name": "Victoria Padial Hernandez",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": "",
+          "time": "34:30.3",
+          "reviewedAlias": {
+            "id": "90475",
+            "rawName": "Victoria Padial Hernndez",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, ESP, PADIAL HERNANDEZ Victoria, ursprunglig placering 46. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 90475, Victoria Padial Hernndez."
+          }
+        },
+        {
+          "rank": 46,
+          "name": "Ekaterina Shumilova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "34:34.2",
+          "reviewedAlias": {
+            "id": "110077",
+            "rawName": "Yekaterina Yevgenyevna Shumilova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, RUS, SHUMILOVA Ekaterina, ursprunglig placering 47. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 110077, Yekaterina Yevgenyevna Shumilova."
+          }
+        },
+        {
+          "rank": 47,
+          "name": "Michela Ponza",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "34:36.4"
+        },
+        {
+          "rank": 48,
+          "name": "Nicole Gontier",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "34:37.5"
+        },
+        {
+          "rank": 49,
+          "name": "TANG Jialin",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "34:40.4"
+        },
+        {
+          "rank": 50,
+          "name": "Sara Studebaker",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "35:00.0",
+          "reviewedAlias": {
+            "id": "115953",
+            "rawName": "Sara Studebaker (-Hall)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, USA, STUDEBAKER Sara, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115953, Sara Studebaker (-Hall)."
+          }
+        },
+        {
+          "rank": 51,
+          "name": "Jitka Landova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "35:37.6",
+          "reviewedAlias": {
+            "id": "66322",
+            "rawName": "Jitka Landov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CZE, LANDOVA Jitka, ursprunglig placering 52. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 66322, Jitka Landov."
+          }
+        },
+        {
+          "rank": 52,
+          "name": "ZHANG Yan",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "36:12.1"
+        },
+        {
+          "rank": 53,
+          "name": "Annelies Cook",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "36:20.9"
+        },
+        {
+          "rank": 54,
+          "name": "Johanna Talihaerm",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "37:52.5",
+          "reviewedAlias": {
+            "id": "118117",
+            "rawName": "Johanna Talihrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, EST, TALIHAERM Johanna, ursprunglig placering 55. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 118117, Johanna Talihrm."
+          }
+        },
+        {
+          "rank": 55,
+          "name": "Nastassia Dubarezava",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "41:01.8",
+          "reviewedAlias": {
+            "id": "30242",
+            "rawName": "Anastasiya Viktorovna Dubarezova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, BLR, DUBAREZAVA Nastassia, ursprunglig placering 56. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 30242, Anastasiya Viktorovna Dubarezova."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Megan Heinicke",
+          "noc": "CAN",
+          "status": "DNF",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "47278",
+            "rawName": "Megan Elizabeth Heinicke-Tandy",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWPU/BTW510101_C73D_1.0.pdf, Biathlon Women's 10 kilometres Pursuit, CAN, HEINICKE Megan, DNF. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 47278, Megan Elizabeth Heinicke-Tandy."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Mari Laukkanen",
+          "noc": "FIN",
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Juliya Dzhyma",
+          "noc": "UKR",
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Marie Laure Brunet",
+          "noc": "FRA",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

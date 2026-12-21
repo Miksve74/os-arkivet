@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 30 startande från 13 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 19): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+  "events": [
+    {
+      "event": "Biathlon Men's 15 kilometres Mass Start",
+      "title": "15 km masstart, herrar",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf",
+      "date": "2014-02-18",
+      "complete": true,
+      "expectedRows": 30,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 30 startande från 13 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 19): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "42:29.1"
+        },
+        {
+          "rank": 2,
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "42:29.1"
+        },
+        {
+          "rank": 3,
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "42:42.9",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, CZE, MORAVEC Ondrej, ursprunglig placering 3. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 81846, Ondej Moravec."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Jakov Fak",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "42:57.2"
+        },
+        {
+          "rank": 5,
+          "name": "Evgeniy Garanichev",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "43:25.3",
+          "reviewedAlias": {
+            "id": "38449",
+            "rawName": "Yevgeny Aleksandrovich Garanichev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, RUS, GARANICHEV Evgeniy, ursprunglig placering 5. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 38449, Yevgeny Aleksandrovich Garanichev."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Fredrik Lindstroem",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "43:30.5",
+          "reviewedAlias": {
+            "id": "70274",
+            "rawName": "Fredrik Wilhelm Lindstrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, SWE, LINDSTROEM Fredrik, ursprunglig placering 6. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 70274, Fredrik Wilhelm Lindstrm."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Dominik Landertinger",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "43:32.8"
+        },
+        {
+          "rank": 8,
+          "name": "Johannes Thingnes Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "43:34.2",
+          "reviewedAlias": {
+            "id": "14434",
+            "rawName": "Johannes Thingnes B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, NOR, BOE Johannes Thingnes, ursprunglig placering 8. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14434, Johannes Thingnes B."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "43:38.3"
+        },
+        {
+          "rank": 10,
+          "name": "Jean-Philippe le Guellec",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "43:41.6"
+        },
+        {
+          "rank": 11,
+          "name": "Anton Shipulin",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "43:48.2",
+          "reviewedAlias": {
+            "id": "109863",
+            "rawName": "Anton Vladimirovich Shipulin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, RUS, SHIPULIN Anton, ursprunglig placering 11. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 109863, Anton Vladimirovich Shipulin."
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Bjoern Ferry",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "43:48.3",
+          "reviewedAlias": {
+            "id": "35064",
+            "rawName": "Bjrn Lars Johannes Erik Ferry",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, SWE, FERRY Bjoern, ursprunglig placering 12. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 35064, Bjrn Lars Johannes Erik Ferry."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "43:48.3"
+        },
+        {
+          "rank": 14,
+          "name": "Andrejs Rastorgujevs",
+          "noc": "LAT",
+          "status": "OK",
+          "medal": "",
+          "time": "43:53.1"
+        },
+        {
+          "rank": 15,
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "44:25.6",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, SVK, KAZAR Matej, ursprunglig placering 15. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58285, Matej Kazr."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Simon Eder",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "44:30.7"
+        },
+        {
+          "rank": 17,
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "44:34.2",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, FRA, BEATRIX Jean Guillaume, ursprunglig placering 17. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 9048, Jean-Guillaume Batrix."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Arnd Peiffer",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "44:35.0"
+        },
+        {
+          "rank": null,
+          "name": "Evgeny Ustyugov",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "123616",
+            "rawName": "Yevgeny Romanovich Ustyugov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, RUS, USTYUGOV Evgeny, ursprunglig placering 19. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123616, Yevgeny Romanovich Ustyugov."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Dmitry Malyshko",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "44:42.9",
+          "reviewedAlias": {
+            "id": "74228",
+            "rawName": "Dmitry Vladimirovich Malyshko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, RUS, MALYSHKO Dmitry, ursprunglig placering 20. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 74228, Dmitry Vladimirovich Malyshko."
+          }
+        },
+        {
+          "rank": 20,
+          "name": "Tim Burke",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "44:55.9",
+          "reviewedAlias": {
+            "id": "16615",
+            "rawName": "Timothy John \"Tim\" Burke",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, USA, BURKE Tim, ursprunglig placering 21. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 16615, Timothy John \"Tim\" Burke."
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "45:08.3",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, NOR, BJOERNDALEN Ole Einar, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 11951, Ole Einar Bjrndalen."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "45:19.2",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMMS/BTM715101_C73E_1.0.pdf, Biathlon Men's 15 kilometres Mass Start, USA, BAILEY Lowell, ursprunglig placering 23. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 6899, Lowell Conrad Bailey."
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "45:22.2"
+        },
+        {
+          "rank": 24,
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "45:28.4"
+        },
+        {
+          "rank": 25,
+          "name": "Erik Lesser",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "45:34.2"
+        },
+        {
+          "rank": 26,
+          "name": "Christoph Sumann",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "45:39.0"
+        },
+        {
+          "rank": null,
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Nathan Smith",
+          "noc": "CAN",
+          "status": "DNF",
+          "medal": ""
+        },
+        {
+          "rank": null,
+          "name": "Simon Fourcade",
+          "noc": "FRA",
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

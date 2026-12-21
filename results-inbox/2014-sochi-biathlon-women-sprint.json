@@ -1,0 +1,962 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 84 startande från 33 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 28): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+  "events": [
+    {
+      "event": "Biathlon Women's 7.5 kilometres Sprint",
+      "title": "7,5 km sprint, damer",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf",
+      "date": "2014-02-09",
+      "complete": true,
+      "expectedRows": 84,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 84 startande från 33 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Olga Zaitseva (RUS, ursprunglig placering 28): https://jurisprudence.tas-cas.org/Shared%20Documents/5444.pdf. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. CAS 24 september 2020 återställde Vilukhinas och Romanovas individuella resultat; Zaytsevas diskvalifikation kvarstår: https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS_Media_Release_5434_5435_5444.pdf.",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Anastasiya Kuzmina",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "21:06.8",
+          "reviewedAlias": {
+            "id": "65376",
+            "rawName": "Anastasia Vladimirovna Kuzmina (Shipulina-)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, SVK, KUZMINA Anastasiya, ursprunglig placering 1. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 65376, Anastasia Vladimirovna Kuzmina (Shipulina-)."
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Olga Vilukhina",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "21:26.7",
+          "reviewedAlias": {
+            "id": "126690",
+            "rawName": "Olga Gennadyevna Vilukhina",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, RUS, VILUKHINA Olga, ursprunglig placering 2. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126690, Olga Gennadyevna Vilukhina."
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Vita Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "21:28.5",
+          "reviewedAlias": {
+            "id": "108541",
+            "rawName": "Viktoriya Oleksandrivna \"Vita\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, UKR, SEMERENKO Vita, ursprunglig placering 3. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108541, Viktoriya Oleksandrivna \"Vita\" Semerenko."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Karin Oberhofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "21:34.7"
+        },
+        {
+          "rank": 5,
+          "name": "Anais Bescond",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "21:36.7",
+          "reviewedAlias": {
+            "id": "10962",
+            "rawName": "Anas Bescond",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, FRA, BESCOND Anais, ursprunglig placering 5. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10962, Anas Bescond."
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Dorothea Wierer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "21:37.4"
+        },
+        {
+          "rank": 7,
+          "name": "Weronika Nowakowska-Ziemniak",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "21:37.6"
+        },
+        {
+          "rank": 8,
+          "name": "Elisa Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "21:38.2"
+        },
+        {
+          "rank": 9,
+          "name": "Darya Domracheva",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "21:38.6",
+          "reviewedAlias": {
+            "id": "29305",
+            "rawName": "Darya Vladimirovna Domracheva",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BLR, DOMRACHEVA Darya, ursprunglig placering 9. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 29305, Darya Vladimirovna Domracheva."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Tora Berger",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "21:40.6",
+          "reviewedAlias": {
+            "id": "10467",
+            "rawName": "Tora Berger (-Tveldal)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, NOR, BERGER Tora, ursprunglig placering 10. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10467, Tora Berger (-Tveldal)."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Evi Sachenbacher-Stehle",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "21:40.8"
+        },
+        {
+          "rank": 12,
+          "name": "Valj Semerenko",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "21:44.9",
+          "reviewedAlias": {
+            "id": "108540",
+            "rawName": "Valentyna Oleksandrivna \"Valj\" Semerenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, UKR, SEMERENKO Valj, ursprunglig placering 12. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108540, Valentyna Oleksandrivna \"Valj\" Semerenko."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Selina Gasparin",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "21:46.5"
+        },
+        {
+          "rank": 14,
+          "name": "Susan Dunklee",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "21:48.3",
+          "reviewedAlias": {
+            "id": "30660",
+            "rawName": "Susan Krista Dunklee",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, USA, DUNKLEE Susan, ursprunglig placering 14. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 30660, Susan Krista Dunklee."
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Teja Gregorin",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "21:48.9"
+        },
+        {
+          "rank": 16,
+          "name": "Veronika Vitkova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "21:50.8",
+          "reviewedAlias": {
+            "id": "126885",
+            "rawName": "Veronika Vtkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CZE, VITKOVA Veronika, ursprunglig placering 16. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126885, Veronika Vtkov."
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Nadezhda Skardino",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "21:50.9",
+          "reviewedAlias": {
+            "id": "111598",
+            "rawName": "Nadezhda Valeryevna Skardino",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BLR, SKARDINO Nadezhda, ursprunglig placering 17. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 111598, Nadezhda Valeryevna Skardino."
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Tiril Eckhoff",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "21:51.4",
+          "reviewedAlias": {
+            "id": "31342",
+            "rawName": "Tiril Kampenhaug Eckhoff",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, NOR, ECKHOFF Tiril, ursprunglig placering 18. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 31342, Tiril Kampenhaug Eckhoff."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Yana Romanova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "21:53.4",
+          "reviewedAlias": {
+            "id": "102260",
+            "rawName": "Yana Sergeyevna Romanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, RUS, ROMANOVA Yana, ursprunglig placering 19. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 102260, Yana Sergeyevna Romanova."
+          }
+        },
+        {
+          "rank": 20,
+          "name": "Marie Dorin Habert",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "21:55.0"
+        },
+        {
+          "rank": 21,
+          "name": "Monika Hojnisz",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "21:55.1"
+        },
+        {
+          "rank": 22,
+          "name": "Andrea Henkel",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "22:01.5",
+          "reviewedAlias": {
+            "id": "47627",
+            "rawName": "Andrea Henkel (-Burke)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, GER, HENKEL Andrea, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 47627, Andrea Henkel (-Burke)."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Eva Tofalvi",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "22:01.5"
+        },
+        {
+          "rank": 24,
+          "name": "Ann Kristin Aafedt Flatland",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:10.6"
+        },
+        {
+          "rank": 25,
+          "name": "Rosanna Crawford",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:10.8",
+          "reviewedAlias": {
+            "id": "23721",
+            "rawName": "Rosanna Lee Crawford",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CAN, CRAWFORD Rosanna, ursprunglig placering 25. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 23721, Rosanna Lee Crawford."
+          }
+        },
+        {
+          "rank": 26,
+          "name": "Olena Pidhrushna",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:12.8",
+          "reviewedAlias": {
+            "id": "94648",
+            "rawName": "Olena Mykhailivna Pidhrushna",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, UKR, PIDHRUSHNA Olena, ursprunglig placering 26. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94648, Olena Mykhailivna Pidhrushna."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Lisa Theresa Hauser",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "22:15.6"
+        },
+        {
+          "rank": null,
+          "name": "Olga Zaitseva",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "134154",
+            "rawName": "Olga Alekseyevna Zaytseva (-Augustin)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, RUS, ZAITSEVA Olga, ursprunglig placering 28. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 134154, Olga Alekseyevna Zaytseva (-Augustin)."
+          }
+        },
+        {
+          "rank": 28,
+          "name": "Gabriela Soukalova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "22:17.5",
+          "reviewedAlias": {
+            "id": "113417",
+            "rawName": "Gabriela Soukalov (-Koukalov)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CZE, SOUKALOVA Gabriela, ursprunglig placering 29. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 113417, Gabriela Soukalov (-Koukalov)."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Kaisa Makarainen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:18.4",
+          "reviewedAlias": {
+            "id": "73799",
+            "rawName": "Kaisa Leena Mkrinen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, FIN, MAKARAINEN Kaisa, ursprunglig placering 30. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 73799, Kaisa Leena Mkrinen."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Megan Imrie",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:19.5"
+        },
+        {
+          "rank": 31,
+          "name": "Zina Kocher",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:25.5"
+        },
+        {
+          "rank": 32,
+          "name": "Krystyna Palka",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "22:27.8",
+          "reviewedAlias": {
+            "id": "92465",
+            "rawName": "Krystyna Stanisawa Paka (-Guzik)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, POL, PALKA Krystyna, ursprunglig placering 33. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 92465, Krystyna Stanisawa Paka (-Guzik)."
+          }
+        },
+        {
+          "rank": 33,
+          "name": "Nastassia Dubarezava",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:29.7",
+          "reviewedAlias": {
+            "id": "30242",
+            "rawName": "Anastasiya Viktorovna Dubarezova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BLR, DUBAREZAVA Nastassia, ursprunglig placering 34. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 30242, Anastasiya Viktorovna Dubarezova."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Synnoeve Solemdal",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:32.1",
+          "reviewedAlias": {
+            "id": "112891",
+            "rawName": "Synnve Solemdal",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, NOR, SOLEMDAL Synnoeve, ursprunglig placering 35. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 112891, Synnve Solemdal."
+          }
+        },
+        {
+          "rank": 35,
+          "name": "Mari Laukkanen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:37.3"
+        },
+        {
+          "rank": 36,
+          "name": "Liudmila Kalinchik",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:37.8",
+          "reviewedAlias": {
+            "id": "56861",
+            "rawName": "Lyudmila Georgiyevna Kalinchik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BLR, KALINCHIK Liudmila, ursprunglig placering 37. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56861, Lyudmila Georgiyevna Kalinchik."
+          }
+        },
+        {
+          "rank": 37,
+          "name": "Michela Ponza",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "22:47.0"
+        },
+        {
+          "rank": 38,
+          "name": "Fuyuko Suzuki",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "22:47.4",
+          "reviewedAlias": {
+            "id": "116808",
+            "rawName": "Fuyuko Suzuki (-Tachizaki)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, JPN, SUZUKI Fuyuko, ursprunglig placering 39. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 116808, Fuyuko Suzuki (-Tachizaki)."
+          }
+        },
+        {
+          "rank": 39,
+          "name": "Magdalena Gwizdon",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "22:51.2",
+          "reviewedAlias": {
+            "id": "44322",
+            "rawName": "Magdalena Gwizdo",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, POL, GWIZDON Magdalena, ursprunglig placering 40. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 44322, Magdalena Gwizdo."
+          }
+        },
+        {
+          "rank": 40,
+          "name": "Franziska Preuss",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "22:53.1",
+          "reviewedAlias": {
+            "id": "96905",
+            "rawName": "Franziska Preu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, GER, PREUSS Franziska, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 96905, Franziska Preu."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Juliya Dzhyma",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "22:55.5",
+          "reviewedAlias": {
+            "id": "31127",
+            "rawName": "Yuliya Valentynivna Dzhyma",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, UKR, DZHYMA Juliya, ursprunglig placering 42. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 31127, Yuliya Valentynivna Dzhyma."
+          }
+        },
+        {
+          "rank": 42,
+          "name": "Jana Gerekova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "22:58.0",
+          "reviewedAlias": {
+            "id": "39717",
+            "rawName": "Jana \"Janka\" Gerekov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, SVK, GEREKOVA Jana, ursprunglig placering 43. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 39717, Jana \"Janka\" Gerekov."
+          }
+        },
+        {
+          "rank": 43,
+          "name": "Sara Studebaker",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "22:59.5",
+          "reviewedAlias": {
+            "id": "115953",
+            "rawName": "Sara Studebaker (-Hall)",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, USA, STUDEBAKER Sara, ursprunglig placering 44. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115953, Sara Studebaker (-Hall)."
+          }
+        },
+        {
+          "rank": 44,
+          "name": "Eva Puskarcikova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "23:00.9",
+          "reviewedAlias": {
+            "id": "97626",
+            "rawName": "Eva Puskarkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CZE, PUSKARCIKOVA Eva, ursprunglig placering 45. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97626, Eva Puskarkov."
+          }
+        },
+        {
+          "rank": 45,
+          "name": "Laura Dahlmeier",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "23:03.2"
+        },
+        {
+          "rank": 46,
+          "name": "Anais Chevalier",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "23:03.4",
+          "reviewedAlias": {
+            "id": "20580",
+            "rawName": "Anas Chevalier",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, FRA, CHEVALIER Anais, ursprunglig placering 47. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 20580, Anas Chevalier."
+          }
+        },
+        {
+          "rank": 47,
+          "name": "Johanna Talihaerm",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "23:09.3",
+          "reviewedAlias": {
+            "id": "118117",
+            "rawName": "Johanna Talihrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, EST, TALIHAERM Johanna, ursprunglig placering 48. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 118117, Johanna Talihrm."
+          }
+        },
+        {
+          "rank": 48,
+          "name": "ZHANG Yan",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "23:09.4"
+        },
+        {
+          "rank": 49,
+          "name": "Jitka Landova",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "23:16.9",
+          "reviewedAlias": {
+            "id": "66322",
+            "rawName": "Jitka Landov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CZE, LANDOVA Jitka, ursprunglig placering 50. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 66322, Jitka Landov."
+          }
+        },
+        {
+          "rank": 50,
+          "name": "Diana Rasimoviciute",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "23:18.6",
+          "reviewedAlias": {
+            "id": "98983",
+            "rawName": "Diana Rasimoviit",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, LTU, RASIMOVICIUTE Diana, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 98983, Diana Rasimoviit."
+          }
+        },
+        {
+          "rank": 51,
+          "name": "Victoria Padial Hernandez",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": "",
+          "time": "23:21.5",
+          "reviewedAlias": {
+            "id": "90475",
+            "rawName": "Victoria Padial Hernndez",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, ESP, PADIAL HERNANDEZ Victoria, ursprunglig placering 52. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 90475, Victoria Padial Hernndez."
+          }
+        },
+        {
+          "rank": 52,
+          "name": "Annelies Cook",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "23:23.4"
+        },
+        {
+          "rank": 53,
+          "name": "Nicole Gontier",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "23:26.3"
+        },
+        {
+          "rank": 54,
+          "name": "TANG Jialin",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "23:26.7"
+        },
+        {
+          "rank": 55,
+          "name": "Marie Laure Brunet",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "23:27.4",
+          "reviewedAlias": {
+            "id": "15771",
+            "rawName": "Marie Laure Louise Graldine Brunet",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, FRA, BRUNET Marie Laure, ursprunglig placering 56. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 15771, Marie Laure Louise Graldine Brunet."
+          }
+        },
+        {
+          "rank": 56,
+          "name": "Elena Khrustaleva",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "23:29.6",
+          "reviewedAlias": {
+            "id": "59471",
+            "rawName": "Yelena Vladimirovna Khrustalyova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, KAZ, KHRUSTALEVA Elena, ursprunglig placering 57. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 59471, Yelena Vladimirovna Khrustalyova."
+          }
+        },
+        {
+          "rank": 57,
+          "name": "Darya Usanova",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "23:33.3",
+          "reviewedAlias": {
+            "id": "123543",
+            "rawName": "Darya Sergeyevna Usanova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, KAZ, USANOVA Darya, ursprunglig placering 58. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123543, Darya Sergeyevna Usanova."
+          }
+        },
+        {
+          "rank": 58,
+          "name": "Megan Heinicke",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "23:34.5",
+          "reviewedAlias": {
+            "id": "47278",
+            "rawName": "Megan Elizabeth Heinicke-Tandy",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CAN, HEINICKE Megan, ursprunglig placering 59. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 47278, Megan Elizabeth Heinicke-Tandy."
+          }
+        },
+        {
+          "rank": 59,
+          "name": "Ekaterina Shumilova",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "23:38.4",
+          "reviewedAlias": {
+            "id": "110077",
+            "rawName": "Yekaterina Yevgenyevna Shumilova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, RUS, SHUMILOVA Ekaterina, ursprunglig placering 60. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 110077, Yekaterina Yevgenyevna Shumilova."
+          }
+        },
+        {
+          "rank": 60,
+          "name": "Desislava Stoyanova",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "23:48.1"
+        },
+        {
+          "rank": 61,
+          "name": "Martina Chrapanova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "23:48.3",
+          "reviewedAlias": {
+            "id": "21205",
+            "rawName": "Martina Chrapnov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, SVK, CHRAPANOVA Martina, ursprunglig placering 62. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 21205, Martina Chrapnov."
+          }
+        },
+        {
+          "rank": 62,
+          "name": "SONG Chaoqing",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "23:49.5"
+        },
+        {
+          "rank": 63,
+          "name": "Galina Vishnevskaya",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "23:52.0",
+          "reviewedAlias": {
+            "id": "126821",
+            "rawName": "Galina Aleksandrovna Vishnevskaya",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, KAZ, VISHNEVSKAYA Galina, ursprunglig placering 64. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 126821, Galina Aleksandrovna Vishnevskaya."
+          }
+        },
+        {
+          "rank": 64,
+          "name": "Hannah Dreissigacker",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "23:55.0"
+        },
+        {
+          "rank": 65,
+          "name": "Laure Soulie",
+          "noc": "AND",
+          "status": "OK",
+          "medal": "",
+          "time": "23:57.8",
+          "reviewedAlias": {
+            "id": "113434",
+            "rawName": "Laure Souli",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, AND, SOULIE Laure, ursprunglig placering 66. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 113434, Laure Souli."
+          }
+        },
+        {
+          "rank": 66,
+          "name": "Daria Yurlova",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "24:01.1",
+          "reviewedAlias": {
+            "id": "56403",
+            "rawName": "Darja Jurlova",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, EST, YURLOVA Daria, ursprunglig placering 67. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56403, Darja Jurlova."
+          }
+        },
+        {
+          "rank": 67,
+          "name": "Yuki Nakajima",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "24:12.9"
+        },
+        {
+          "rank": 68,
+          "name": "Kadri Lehtla",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "24:13.3"
+        },
+        {
+          "rank": 69,
+          "name": "Emoke Szocs",
+          "noc": "HUN",
+          "status": "OK",
+          "medal": "",
+          "time": "24:15.4",
+          "reviewedAlias": {
+            "id": "117563",
+            "rawName": "Emke Szcs",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, HUN, SZOCS Emoke, ursprunglig placering 70. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 117563, Emke Szcs."
+          }
+        },
+        {
+          "rank": 70,
+          "name": "Grete Gaim",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "24:18.2"
+        },
+        {
+          "rank": 71,
+          "name": "Paulina Fialkova",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "24:27.1",
+          "reviewedAlias": {
+            "id": "35132",
+            "rawName": "Paulna Fialkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, SVK, FIALKOVA Paulina, ursprunglig placering 72. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 35132, Paulna Fialkov."
+          }
+        },
+        {
+          "rank": 72,
+          "name": "Marina Lebedeva",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "24:31.9",
+          "reviewedAlias": {
+            "id": "67623",
+            "rawName": "Marina Petrovna Lebedeva",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, KAZ, LEBEDEVA Marina, ursprunglig placering 73. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 67623, Marina Petrovna Lebedeva."
+          }
+        },
+        {
+          "rank": 73,
+          "name": "Ji-Hee Mun",
+          "noc": "KOR",
+          "status": "OK",
+          "medal": "",
+          "time": "24:32.0",
+          "reviewedAlias": {
+            "id": "83233",
+            "rawName": "Mun Ji-Hui",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, KOR, MUN Ji-Hee, ursprunglig placering 74. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 83233, Mun Ji-Hui."
+          }
+        },
+        {
+          "rank": 74,
+          "name": "Amanda Lightfoot",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": "",
+          "time": "24:48.9",
+          "reviewedAlias": {
+            "id": "69806",
+            "rawName": "Amanda Mary Lightfoot",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, GBR, LIGHTFOOT Amanda, ursprunglig placering 75. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 69806, Amanda Mary Lightfoot."
+          }
+        },
+        {
+          "rank": 75,
+          "name": "Katharina Innerhofer",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "24:49.0"
+        },
+        {
+          "rank": 76,
+          "name": "Jaqueline Mourao",
+          "noc": "BRA",
+          "status": "OK",
+          "medal": "",
+          "time": "25:06.4",
+          "reviewedAlias": {
+            "id": "82613",
+            "rawName": "Jaqueline Mouro",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BRA, MOURAO Jaqueline, ursprunglig placering 77. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 82613, Jaqueline Mouro."
+          }
+        },
+        {
+          "rank": 77,
+          "name": "Tanja Karisik",
+          "noc": "BIH",
+          "status": "OK",
+          "medal": "",
+          "time": "25:06.8",
+          "reviewedAlias": {
+            "id": "57570",
+            "rawName": "Tanja Kariik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, BIH, KARISIK Tanja, ursprunglig placering 78. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 57570, Tanja Kariik."
+          }
+        },
+        {
+          "rank": 78,
+          "name": "Zanna Juskane",
+          "noc": "LAT",
+          "status": "OK",
+          "medal": "",
+          "time": "25:36.5",
+          "reviewedAlias": {
+            "id": "56410",
+            "rawName": "anna Jukne",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, LAT, JUSKANE Zanna, ursprunglig placering 79. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 56410, anna Jukne."
+          }
+        },
+        {
+          "rank": 79,
+          "name": "Rina Suzuki",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "25:40.6"
+        },
+        {
+          "rank": 80,
+          "name": "Miki Kobayashi",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "25:52.3"
+        },
+        {
+          "rank": 81,
+          "name": "Lucy Glanville",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "",
+          "time": "26:57.1"
+        },
+        {
+          "rank": 82,
+          "name": "Na Song",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "27:01.5",
+          "reviewedAlias": {
+            "id": "116586",
+            "rawName": "Sung Na",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, CHN, SONG Na, ursprunglig placering 83. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 116586, Sung Na."
+          }
+        },
+        {
+          "rank": 83,
+          "name": "Alexandra Camenscic",
+          "noc": "MDA",
+          "status": "OK",
+          "medal": "",
+          "time": "27:37.0",
+          "reviewedAlias": {
+            "id": "17611",
+            "rawName": "Alexandra Camencic",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SWSP/BTW007101_C73B_1.0.pdf, Biathlon Women's 7.5 kilometres Sprint, MDA, CAMENSCIC Alexandra, ursprunglig placering 84. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 17611, Alexandra Camencic."
+          }
+        }
+      ]
+    }
+  ]
+}

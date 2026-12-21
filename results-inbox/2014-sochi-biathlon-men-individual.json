@@ -1,0 +1,970 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 89 startande från 31 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Alexander Loginov (RUS, ursprunglig placering 30): https://assets.ctfassets.net/cz0vl36hcq0x/7qVMY41VSetZAfKFMDL3ix/9ee089840f6321162af1de3d3ccff2e8/ERC_Final_report._Redacted_publication_version_28.01.2021.pdf#page=55; Evgeny Ustyugov (RUS, ursprunglig placering 38): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+  "events": [
+    {
+      "event": "Biathlon Men's 20 kilometres",
+      "title": "20 km distans, herrar",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf",
+      "date": "2014-02-13",
+      "complete": true,
+      "expectedRows": 89,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 89 startande från 31 nationer, 0 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Historiska diskvalifikationer: Alexander Loginov (RUS, ursprunglig placering 30): https://assets.ctfassets.net/cz0vl36hcq0x/7qVMY41VSetZAfKFMDL3ix/9ee089840f6321162af1de3d3ccff2e8/ERC_Final_report._Redacted_publication_version_28.01.2021.pdf#page=55; Evgeny Ustyugov (RUS, ursprunglig placering 38): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2. Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. ",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "49:31.7"
+        },
+        {
+          "rank": 2,
+          "name": "Erik Lesser",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "49:43.9"
+        },
+        {
+          "rank": 3,
+          "name": "Evgeniy Garanichev",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "50:06.2",
+          "reviewedAlias": {
+            "id": "38449",
+            "rawName": "Yevgeny Aleksandrovich Garanichev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, RUS, GARANICHEV Evgeniy, ursprunglig placering 3. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 38449, Yevgeny Aleksandrovich Garanichev."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Simon Eder",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "50:09.5"
+        },
+        {
+          "rank": 5,
+          "name": "Dominik Landertinger",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "50:14.2"
+        },
+        {
+          "rank": 6,
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "50:15.5",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, FRA, BEATRIX Jean Guillaume, ursprunglig placering 6. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 9048, Jean-Guillaume Batrix."
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "50:30.3"
+        },
+        {
+          "rank": 8,
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "50:57.4",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, USA, BAILEY Lowell, ursprunglig placering 8. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 6899, Lowell Conrad Bailey."
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Serhiy Semenov",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "51:07.9",
+          "reviewedAlias": {
+            "id": "108529",
+            "rawName": "Serhiy Oleksandrovych Semenov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, UKR, SEMENOV Serhiy, ursprunglig placering 9. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108529, Serhiy Oleksandrovych Semenov."
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Daniel Boehm",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "51:09.4",
+          "reviewedAlias": {
+            "id": "12820",
+            "rawName": "Daniel Bhm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, GER, BOEHM Daniel, ursprunglig placering 10. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 12820, Daniel Bhm."
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Johannes Thingnes Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "51:16.5",
+          "reviewedAlias": {
+            "id": "14434",
+            "rawName": "Johannes Thingnes B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, NOR, BOE Johannes Thingnes, ursprunglig placering 11. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14434, Johannes Thingnes B."
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Bjoern Ferry",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "51:18.3",
+          "reviewedAlias": {
+            "id": "35064",
+            "rawName": "Bjrn Lars Johannes Erik Ferry",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SWE, FERRY Bjoern, ursprunglig placering 12. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 35064, Bjrn Lars Johannes Erik Ferry."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Simon Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "51:29.9"
+        },
+        {
+          "rank": 14,
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "51:34.6"
+        },
+        {
+          "rank": 15,
+          "name": "Fredrik Lindstroem",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "51:50.2",
+          "reviewedAlias": {
+            "id": "70274",
+            "rawName": "Fredrik Wilhelm Lindstrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SWE, LINDSTROEM Fredrik, ursprunglig placering 15. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 70274, Fredrik Wilhelm Lindstrm."
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "51:50.3"
+        },
+        {
+          "rank": 17,
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "51:55.1"
+        },
+        {
+          "rank": 18,
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "51:55.8",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, CZE, MORAVEC Ondrej, ursprunglig placering 18. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 81846, Ondej Moravec."
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "51:56.9",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SVK, KAZAR Matej, ursprunglig placering 19. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58285, Matej Kazr."
+          }
+        },
+        {
+          "rank": 20,
+          "name": "Yan Savitskiy",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "52:00.0",
+          "reviewedAlias": {
+            "id": "106281",
+            "rawName": "Yan Anatolyevich Savitsky",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, KAZ, SAVITSKIY Yan, ursprunglig placering 20. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 106281, Yan Anatolyevich Savitsky."
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "52:05.3"
+        },
+        {
+          "rank": 22,
+          "name": "Andreas Birnbacher",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "52:17.9",
+          "reviewedAlias": {
+            "id": "11715",
+            "rawName": "Andreas \"Andi\" Birnbacher",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, GER, BIRNBACHER Andreas, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 11715, Andreas \"Andi\" Birnbacher."
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Tomas Kaukenas",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "52:38.9",
+          "reviewedAlias": {
+            "id": "58080",
+            "rawName": "Tomas Kauknas",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, LTU, KAUKENAS Tomas, ursprunglig placering 23. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58080, Tomas Kauknas."
+          }
+        },
+        {
+          "rank": 24,
+          "name": "Christoph Sumann",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "52:39.1"
+        },
+        {
+          "rank": 25,
+          "name": "Nathan Smith",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "52:41.3"
+        },
+        {
+          "rank": 26,
+          "name": "Tarjei Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "52:41.5",
+          "reviewedAlias": {
+            "id": "14435",
+            "rawName": "Tarjei B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, NOR, BOE Tarjei, ursprunglig placering 26. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14435, Tarjei B."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Anton Pantov",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "52:51.5",
+          "reviewedAlias": {
+            "id": "91138",
+            "rawName": "Anton Dmitriyevich Pantov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, KAZ, PANTOV Anton, ursprunglig placering 27. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 91138, Anton Dmitriyevich Pantov."
+          }
+        },
+        {
+          "rank": 28,
+          "name": "Pavol Hurajt",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "52:53.3"
+        },
+        {
+          "rank": 29,
+          "name": "Indrek Tobreluts",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "53:02.5"
+        },
+        {
+          "rank": null,
+          "name": "Alexander Loginov",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "71051",
+            "rawName": "Aleksandr Viktorovich Loginov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, RUS, LOGINOV Alexander, ursprunglig placering 30. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 71051, Aleksandr Viktorovich Loginov."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Christian de Lorenzi",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "53:13.1"
+        },
+        {
+          "rank": 31,
+          "name": "Jakov Fak",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "53:17.6"
+        },
+        {
+          "rank": 32,
+          "name": "Andrejs Rastorgujevs",
+          "noc": "LAT",
+          "status": "OK",
+          "medal": "",
+          "time": "53:18.9"
+        },
+        {
+          "rank": 33,
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "53:21.9",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, NOR, BJOERNDALEN Ole Einar, ursprunglig placering 34. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 11951, Ole Einar Bjrndalen."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Jean-Philippe le Guellec",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "53:25.5"
+        },
+        {
+          "rank": 35,
+          "name": "Krasimir Anev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "53:30.3"
+        },
+        {
+          "rank": 36,
+          "name": "Carl Johan Bergman",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "53:37.5",
+          "reviewedAlias": {
+            "id": "10511",
+            "rawName": "Carl Johan Lennart Bergman",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SWE, BERGMAN Carl Johan, ursprunglig placering 37. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10511, Carl Johan Lennart Bergman."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Evgeny Ustyugov",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "123616",
+            "rawName": "Yevgeny Romanovich Ustyugov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, RUS, USTYUGOV Evgeny, ursprunglig placering 38. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123616, Yevgeny Romanovich Ustyugov."
+          }
+        },
+        {
+          "rank": 37,
+          "name": "Vladimir Iliev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "53:52.6"
+        },
+        {
+          "rank": 38,
+          "name": "Daniel Mesotitsch",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "53:53.3"
+        },
+        {
+          "rank": 39,
+          "name": "Tobias Arwidson",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "54:03.0",
+          "reviewedAlias": {
+            "id": "5431",
+            "rawName": "Skinnar Per Tobias Arwidson",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SWE, ARWIDSON Tobias, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 5431, Skinnar Per Tobias Arwidson."
+          }
+        },
+        {
+          "rank": 40,
+          "name": "Lee-Steve Jackson",
+          "noc": "GBR",
+          "status": "OK",
+          "medal": "",
+          "time": "54:11.3",
+          "reviewedAlias": {
+            "id": "53132",
+            "rawName": "Lee Steven Jackson",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, GBR, JACKSON Lee-Steve, ursprunglig placering 42. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 53132, Lee Steven Jackson."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Tomas Hasilla",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "54:16.9",
+          "reviewedAlias": {
+            "id": "46444",
+            "rawName": "Tom Hasilla",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SVK, HASILLA Tomas, ursprunglig placering 43. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 46444, Tom Hasilla."
+          }
+        },
+        {
+          "rank": 42,
+          "name": "Tim Burke",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "54:21.2",
+          "reviewedAlias": {
+            "id": "16615",
+            "rawName": "Timothy John \"Tim\" Burke",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, USA, BURKE Tim, ursprunglig placering 44. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 16615, Timothy John \"Tim\" Burke."
+          }
+        },
+        {
+          "rank": 43,
+          "name": "Alexei Almoukov",
+          "noc": "AUS",
+          "status": "OK",
+          "medal": "",
+          "time": "54:35.4"
+        },
+        {
+          "rank": 44,
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "54:40.0",
+          "reviewedAlias": {
+            "id": "27762",
+            "rawName": "Andriy Vasylovych Deryzemlia",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, UKR, DERYZEMLYA Andriy, ursprunglig placering 46. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 27762, Andriy Vasylovych Deryzemlia."
+          }
+        },
+        {
+          "rank": 45,
+          "name": "Simon Hallenbarter",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "54:52.2"
+        },
+        {
+          "rank": 46,
+          "name": "Benjamin Weger",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "54:54.5"
+        },
+        {
+          "rank": 47,
+          "name": "Vladimir Chepelin",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "54:59.2",
+          "reviewedAlias": {
+            "id": "20407",
+            "rawName": "Vladimir Vitalyevich Chepelin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, BLR, CHEPELIN Vladimir, ursprunglig placering 49. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 20407, Vladimir Vitalyevich Chepelin."
+          }
+        },
+        {
+          "rank": 48,
+          "name": "Russell Currier",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "55:07.5"
+        },
+        {
+          "rank": 49,
+          "name": "Lukasz Szczurek",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "55:18.6",
+          "reviewedAlias": {
+            "id": "117433",
+            "rawName": "ukasz Szczurek",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, POL, SZCZUREK Lukasz, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 117433, ukasz Szczurek."
+          }
+        },
+        {
+          "rank": 50,
+          "name": "Klemen Bauer",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "55:29.1"
+        },
+        {
+          "rank": 51,
+          "name": "Evgeny Abramenko",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "55:38.8",
+          "reviewedAlias": {
+            "id": "535",
+            "rawName": "Yevgeny Sergeyevich Abramenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, BLR, ABRAMENKO Evgeny, ursprunglig placering 53. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 535, Yevgeny Sergeyevich Abramenko."
+          }
+        },
+        {
+          "rank": 52,
+          "name": "Sergey Novikov",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "55:41.7",
+          "reviewedAlias": {
+            "id": "87148",
+            "rawName": "Sergey Valentinovich Novikov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, BLR, NOVIKOV Sergey, ursprunglig placering 54. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 87148, Sergey Valentinovich Novikov."
+          }
+        },
+        {
+          "rank": 53,
+          "name": "Dmytro Pidruchnyi",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "55:53.4",
+          "reviewedAlias": {
+            "id": "94651",
+            "rawName": "Dmytro Volodymyrovych Pidruchniy",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, UKR, PIDRUCHNYI Dmytro, ursprunglig placering 55. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94651, Dmytro Volodymyrovych Pidruchniy."
+          }
+        },
+        {
+          "rank": 54,
+          "name": "Ahti Toivanen",
+          "noc": "FIN",
+          "status": "OK",
+          "medal": "",
+          "time": "55:55.4"
+        },
+        {
+          "rank": 55,
+          "name": "Michal Slesingr",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "55:57.9",
+          "reviewedAlias": {
+            "id": "111939",
+            "rawName": "Michal lesingr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, CZE, SLESINGR Michal, ursprunglig placering 57. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 111939, Michal lesingr."
+          }
+        },
+        {
+          "rank": 56,
+          "name": "Miroslav Matiasko",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "55:58.7",
+          "reviewedAlias": {
+            "id": "76458",
+            "rawName": "Miroslav Matiako",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SVK, MATIASKO Miroslav, ursprunglig placering 58. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 76458, Miroslav Matiako."
+          }
+        },
+        {
+          "rank": 57,
+          "name": "Scott Perras",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "56:04.3"
+        },
+        {
+          "rank": 58,
+          "name": "Cornel Puchianu",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "56:10.4",
+          "reviewedAlias": {
+            "id": "97391",
+            "rawName": "Cornel Dumitru Puchlanu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, ROU, PUCHIANU Cornel, ursprunglig placering 60. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97391, Cornel Dumitru Puchlanu."
+          }
+        },
+        {
+          "rank": 59,
+          "name": "Michal Krcmar",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "56:14.1",
+          "reviewedAlias": {
+            "id": "63915",
+            "rawName": "Michal Krm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, CZE, KRCMAR Michal, ursprunglig placering 61. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 63915, Michal Krm."
+          }
+        },
+        {
+          "rank": 60,
+          "name": "Danil Steptsenko",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "56:14.4",
+          "reviewedAlias": {
+            "id": "115004",
+            "rawName": "Daniil Steptenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, EST, STEPTSENKO Danil, ursprunglig placering 62. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115004, Daniil Steptenko."
+          }
+        },
+        {
+          "rank": 61,
+          "name": "Janez Maric",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "56:22.4",
+          "reviewedAlias": {
+            "id": "75017",
+            "rawName": "Janez Mari",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SLO, MARIC Janez, ursprunglig placering 63. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 75017, Janez Mari."
+          }
+        },
+        {
+          "rank": 62,
+          "name": "Alexey Volkov",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "56:30.3",
+          "reviewedAlias": {
+            "id": "127185",
+            "rawName": "Aleksey Anatolyevich Volkov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, RUS, VOLKOV Alexey, ursprunglig placering 64. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 127185, Aleksey Anatolyevich Volkov."
+          }
+        },
+        {
+          "rank": 63,
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "56:31.4"
+        },
+        {
+          "rank": 64,
+          "name": "REN Long",
+          "noc": "CHN",
+          "status": "OK",
+          "medal": "",
+          "time": "56:35.8"
+        },
+        {
+          "rank": 65,
+          "name": "Ivan Joller",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "56:40.6"
+        },
+        {
+          "rank": 66,
+          "name": "Michail Kletcherov",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "56:41.8",
+          "reviewedAlias": {
+            "id": "61094",
+            "rawName": "Mikhail Klecherov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, BUL, KLETCHEROV Michail, ursprunglig placering 68. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 61094, Mikhail Klecherov."
+          }
+        },
+        {
+          "rank": 67,
+          "name": "Milanko Petrovic",
+          "noc": "SRB",
+          "status": "OK",
+          "medal": "",
+          "time": "56:45.4",
+          "reviewedAlias": {
+            "id": "94162",
+            "rawName": "Milanko Petrovi",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SRB, PETROVIC Milanko, ursprunglig placering 69. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 94162, Milanko Petrovi."
+          }
+        },
+        {
+          "rank": 68,
+          "name": "Kalev Ermits",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "57:04.5"
+        },
+        {
+          "rank": 69,
+          "name": "Markus Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "57:18.5"
+        },
+        {
+          "rank": 70,
+          "name": "Victor Lobo Escolar",
+          "noc": "ESP",
+          "status": "OK",
+          "medal": "",
+          "time": "57:22.8"
+        },
+        {
+          "rank": 71,
+          "name": "LEE In-Bok",
+          "noc": "KOR",
+          "status": "OK",
+          "medal": "",
+          "time": "57:29.0"
+        },
+        {
+          "rank": 72,
+          "name": "Peter Dokl",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "57:51.5"
+        },
+        {
+          "rank": 73,
+          "name": "Miroslav Kenanov",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "58:01.1"
+        },
+        {
+          "rank": 74,
+          "name": "Sergey Naumik",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "58:03.2",
+          "reviewedAlias": {
+            "id": "84732",
+            "rawName": "Sergey Konstantinovich Naumik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, KAZ, NAUMIK Sergey, ursprunglig placering 76. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 84732, Sergey Konstantinovich Naumik."
+          }
+        },
+        {
+          "rank": 75,
+          "name": "Krzysztof Plywaczyk",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "58:12.5",
+          "reviewedAlias": {
+            "id": "95552",
+            "rawName": "Krzysztof Pywaczyk",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, POL, PLYWACZYK Krzysztof, ursprunglig placering 77. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 95552, Krzysztof Pywaczyk."
+          }
+        },
+        {
+          "rank": 76,
+          "name": "Kauri Koiv",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "58:17.3",
+          "reviewedAlias": {
+            "id": "62028",
+            "rawName": "Kauri Kiv",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, EST, KOIV Kauri, ursprunglig placering 78. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 62028, Kauri Kiv."
+          }
+        },
+        {
+          "rank": 77,
+          "name": "Claudio Boeckli",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "58:19.2",
+          "reviewedAlias": {
+            "id": "12566",
+            "rawName": "Claudio Bckli",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, SUI, BOECKLI Claudio, ursprunglig placering 79. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 12566, Claudio Bckli."
+          }
+        },
+        {
+          "rank": 78,
+          "name": "Aliaksandr Darozhka",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "58:27.7",
+          "reviewedAlias": {
+            "id": "29546",
+            "rawName": "Aleksandr Sergeyevich Dorozhko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, BLR, DAROZHKA Aliaksandr, ursprunglig placering 80. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 29546, Aleksandr Sergeyevich Dorozhko."
+          }
+        },
+        {
+          "rank": 79,
+          "name": "Artem Pryma",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "58:35.2",
+          "reviewedAlias": {
+            "id": "97310",
+            "rawName": "Artem Andriyovych Pryma",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, UKR, PRYMA Artem, ursprunglig placering 81. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97310, Artem Andriyovych Pryma."
+          }
+        },
+        {
+          "rank": 80,
+          "name": "Alexis Boeuf",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "58:39.0"
+        },
+        {
+          "rank": 81,
+          "name": "Leif Nordgren",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "58:47.6"
+        },
+        {
+          "rank": 82,
+          "name": "Hidenori Isa",
+          "noc": "JPN",
+          "status": "OK",
+          "medal": "",
+          "time": "58:56.1"
+        },
+        {
+          "rank": 83,
+          "name": "Alexandr Trifonov",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:08.9",
+          "reviewedAlias": {
+            "id": "121907",
+            "rawName": "Aleksandr Valeryevich Trifonov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, KAZ, TRIFONOV Alexandr, ursprunglig placering 85. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 121907, Aleksandr Valeryevich Trifonov."
+          }
+        },
+        {
+          "rank": 84,
+          "name": "Grzegorz Guzik",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:20.7"
+        },
+        {
+          "rank": 85,
+          "name": "Lukasz Slonina",
+          "noc": "POL",
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:29.5",
+          "reviewedAlias": {
+            "id": "112024",
+            "rawName": "ukasz Sonina",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, POL, SLONINA Lukasz, ursprunglig placering 87. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 112024, ukasz Sonina."
+          }
+        },
+        {
+          "rank": 86,
+          "name": "Karoly Gombos",
+          "noc": "HUN",
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:16.7",
+          "reviewedAlias": {
+            "id": "41243",
+            "rawName": "Kroly Gombos",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMIN/BTM020101_C73A_1.0.pdf, Biathlon Men's 20 kilometres, HUN, GOMBOS Karoly, ursprunglig placering 88. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 41243, Kroly Gombos."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Jarkko Kauppinen",
+          "noc": "FIN",
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}

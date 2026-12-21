@@ -1,0 +1,658 @@
+{
+  "schema": 1,
+  "year": "2014",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "Sochi 2014 – officiell SOCOG/IBU Final Results, med senare verifierade individuella diskvalifikationer och återställda resultat",
+  "sourceUrl": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf",
+  "rights": "Endast individuella faktauppgifter i egen struktur, inga rapporttexter, tabellbilder eller grafisk formgivning.",
+  "sourceVerified": true,
+  "note": "Officiell SOCOG/IBU-slutlista; 59 startande från 21 nationer, 1 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 5): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2; Serguei Sednev (UKR, ursprunglig placering 54): https://www.antidopingdatabase.com/news/ukrainian-biathlete-suspended-for-epo (IBU-beslut 20 april 2015); https://ibu.blob.core.windows.net/docs/1213/BT/SWRL/CH__/SMSP/BT_C73B_1.1.pdf (IBU korrigerat VM-resultat 2013). Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. IOC:s uppdaterade placeringar 5–8 bekräftar justeringen: https://www.olympics.com/ioc/news/ioc-executive-board-approves-olympic-medal-reallocations-for-vancouver-2010-and-sochi-2014. ",
+  "events": [
+    {
+      "event": "Biathlon Men's 12.5 kilometres Pursuit",
+      "title": "12,5 km jaktstart, herrar",
+      "sourcePage": "https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf",
+      "date": "2014-02-10",
+      "complete": true,
+      "expectedRows": 60,
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "note": "Officiell SOCOG/IBU-slutlista; 59 startande från 21 nationer, 1 DNS. Deltagarantal kontrollerat mot Olympedias grenöversikt https://www.olympedia.org/editions/58/sports/BTH och pinnat råregister. Sluttider beräknade exakt från segrarens officiella totaltid och respektive officiella tidsavstånd; placeringarna följer slutlistan, inte sortering på avrundade tider. Historiska diskvalifikationer: Evgeny Ustyugov (RUS, ursprunglig placering 5): https://www.biathlonworld.com/news/ibu-biu-ustyugov-case/3DAVianR8LYFVPBFV3taP2; Serguei Sednev (UKR, ursprunglig placering 54): https://www.antidopingdatabase.com/news/ukrainian-biathlete-suspended-for-epo (IBU-beslut 20 april 2015); https://ibu.blob.core.windows.net/docs/1213/BT/SWRL/CH__/SMSP/BT_C73B_1.1.pdf (IBU korrigerat VM-resultat 2013). Kvarvarande placeringar justerade utan de diskvalificerade resultaten; officiella delade placeringar bevarade. IOC:s uppdaterade placeringar 5–8 bekräftar justeringen: https://www.olympics.com/ioc/news/ioc-executive-board-approves-olympic-medal-reallocations-for-vancouver-2010-and-sochi-2014. ",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Martin Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Gold",
+          "time": "33:48.6"
+        },
+        {
+          "rank": 2,
+          "name": "Ondrej Moravec",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "Silver",
+          "time": "34:02.7",
+          "reviewedAlias": {
+            "id": "81846",
+            "rawName": "Ondej Moravec",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, CZE, MORAVEC Ondrej, ursprunglig placering 2. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 81846, Ondej Moravec."
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Jean Guillaume Beatrix",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "34:12.8",
+          "reviewedAlias": {
+            "id": "9048",
+            "rawName": "Jean-Guillaume Batrix",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, FRA, BEATRIX Jean Guillaume, ursprunglig placering 3. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 9048, Jean-Guillaume Batrix."
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "34:14.5",
+          "reviewedAlias": {
+            "id": "11951",
+            "rawName": "Ole Einar Bjrndalen",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, NOR, BJOERNDALEN Ole Einar, ursprunglig placering 4. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 11951, Ole Einar Bjrndalen."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Evgeny Ustyugov",
+          "noc": "RUS",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "123616",
+            "rawName": "Yevgeny Romanovich Ustyugov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, RUS, USTYUGOV Evgeny, ursprunglig placering 5. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 123616, Yevgeny Romanovich Ustyugov."
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Simon Schempp",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "34:27.7"
+        },
+        {
+          "rank": 6,
+          "name": "Emil Hegle Svendsen",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "34:28.8"
+        },
+        {
+          "rank": 7,
+          "name": "Simon Eder",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "34:28.9"
+        },
+        {
+          "rank": 8,
+          "name": "Andrejs Rastorgujevs",
+          "noc": "LAT",
+          "status": "OK",
+          "medal": "",
+          "time": "34:36.9"
+        },
+        {
+          "rank": 9,
+          "name": "Dominik Landertinger",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "34:37.5"
+        },
+        {
+          "rank": 10,
+          "name": "Nathan Smith",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "34:37.7"
+        },
+        {
+          "rank": 11,
+          "name": "Christoph Sumann",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "34:43.0"
+        },
+        {
+          "rank": 12,
+          "name": "Fredrik Lindstroem",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "34:45.7",
+          "reviewedAlias": {
+            "id": "70274",
+            "rawName": "Fredrik Wilhelm Lindstrm",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SWE, LINDSTROEM Fredrik, ursprunglig placering 13. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 70274, Fredrik Wilhelm Lindstrm."
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Anton Shipulin",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "34:47.1",
+          "reviewedAlias": {
+            "id": "109863",
+            "rawName": "Anton Vladimirovich Shipulin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, RUS, SHIPULIN Anton, ursprunglig placering 14. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 109863, Anton Vladimirovich Shipulin."
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Evgeniy Garanichev",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "34:47.7",
+          "reviewedAlias": {
+            "id": "38449",
+            "rawName": "Yevgeny Aleksandrovich Garanichev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, RUS, GARANICHEV Evgeniy, ursprunglig placering 15. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 38449, Yevgeny Aleksandrovich Garanichev."
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Erik Lesser",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "34:53.1"
+        },
+        {
+          "rank": 16,
+          "name": "Lukas Hofer",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "34:53.1"
+        },
+        {
+          "rank": 17,
+          "name": "Simon Fourcade",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "35:15.0"
+        },
+        {
+          "rank": 18,
+          "name": "Arnd Peiffer",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "35:21.4"
+        },
+        {
+          "rank": 19,
+          "name": "Jaroslav Soukup",
+          "noc": "CZE",
+          "status": "OK",
+          "medal": "",
+          "time": "35:35.0"
+        },
+        {
+          "rank": 20,
+          "name": "Simon Desthieux",
+          "noc": "FRA",
+          "status": "OK",
+          "medal": "",
+          "time": "35:35.6"
+        },
+        {
+          "rank": 21,
+          "name": "Tim Burke",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "35:37.0",
+          "reviewedAlias": {
+            "id": "16615",
+            "rawName": "Timothy John \"Tim\" Burke",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, USA, BURKE Tim, ursprunglig placering 22. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 16615, Timothy John \"Tim\" Burke."
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Matej Kazar",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "35:38.4",
+          "reviewedAlias": {
+            "id": "58285",
+            "rawName": "Matej Kazr",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SVK, KAZAR Matej, ursprunglig placering 23. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58285, Matej Kazr."
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Klemen Bauer",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "35:39.8"
+        },
+        {
+          "rank": 24,
+          "name": "Dominik Windisch",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "35:40.0"
+        },
+        {
+          "rank": 25,
+          "name": "Jean-Philippe le Guellec",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "35:45.3"
+        },
+        {
+          "rank": 26,
+          "name": "Tarjei Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "35:50.5",
+          "reviewedAlias": {
+            "id": "14435",
+            "rawName": "Tarjei B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, NOR, BOE Tarjei, ursprunglig placering 27. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14435, Tarjei B."
+          }
+        },
+        {
+          "rank": 27,
+          "name": "Tobias Arwidson",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "35:51.2",
+          "reviewedAlias": {
+            "id": "5431",
+            "rawName": "Skinnar Per Tobias Arwidson",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SWE, ARWIDSON Tobias, ursprunglig placering 28. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 5431, Skinnar Per Tobias Arwidson."
+          }
+        },
+        {
+          "rank": 28,
+          "name": "Yan Savitskiy",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "35:57.0",
+          "reviewedAlias": {
+            "id": "106281",
+            "rawName": "Yan Anatolyevich Savitsky",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, KAZ, SAVITSKIY Yan, ursprunglig placering 29. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 106281, Yan Anatolyevich Savitsky."
+          }
+        },
+        {
+          "rank": 29,
+          "name": "Bjoern Ferry",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "36:06.9",
+          "reviewedAlias": {
+            "id": "35064",
+            "rawName": "Bjrn Lars Johannes Erik Ferry",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SWE, FERRY Bjoern, ursprunglig placering 30. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 35064, Bjrn Lars Johannes Erik Ferry."
+          }
+        },
+        {
+          "rank": 30,
+          "name": "Jakov Fak",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "36:11.2"
+        },
+        {
+          "rank": 31,
+          "name": "Johannes Thingnes Boe",
+          "noc": "NOR",
+          "status": "OK",
+          "medal": "",
+          "time": "36:12.4",
+          "reviewedAlias": {
+            "id": "14434",
+            "rawName": "Johannes Thingnes B",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, NOR, BOE Johannes Thingnes, ursprunglig placering 32. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 14434, Johannes Thingnes B."
+          }
+        },
+        {
+          "rank": 32,
+          "name": "Dmitry Malyshko",
+          "noc": "RUS",
+          "status": "OK",
+          "medal": "",
+          "time": "36:17.0",
+          "reviewedAlias": {
+            "id": "74228",
+            "rawName": "Dmitry Vladimirovich Malyshko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, RUS, MALYSHKO Dmitry, ursprunglig placering 33. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 74228, Dmitry Vladimirovich Malyshko."
+          }
+        },
+        {
+          "rank": 33,
+          "name": "Carl Johan Bergman",
+          "noc": "SWE",
+          "status": "OK",
+          "medal": "",
+          "time": "36:20.9",
+          "reviewedAlias": {
+            "id": "10511",
+            "rawName": "Carl Johan Lennart Bergman",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SWE, BERGMAN Carl Johan, ursprunglig placering 34. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 10511, Carl Johan Lennart Bergman."
+          }
+        },
+        {
+          "rank": 34,
+          "name": "Brendan Green",
+          "noc": "CAN",
+          "status": "OK",
+          "medal": "",
+          "time": "36:21.2"
+        },
+        {
+          "rank": 35,
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "36:21.5",
+          "reviewedAlias": {
+            "id": "27762",
+            "rawName": "Andriy Vasylovych Deryzemlia",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, UKR, DERYZEMLYA Andriy, ursprunglig placering 36. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 27762, Andriy Vasylovych Deryzemlia."
+          }
+        },
+        {
+          "rank": 36,
+          "name": "Daniel Mesotitsch",
+          "noc": "AUT",
+          "status": "OK",
+          "medal": "",
+          "time": "36:23.4"
+        },
+        {
+          "rank": 37,
+          "name": "Lowell Bailey",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "36:34.8",
+          "reviewedAlias": {
+            "id": "6899",
+            "rawName": "Lowell Conrad Bailey",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, USA, BAILEY Lowell, ursprunglig placering 38. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 6899, Lowell Conrad Bailey."
+          }
+        },
+        {
+          "rank": 38,
+          "name": "Serhiy Semenov",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "36:48.1",
+          "reviewedAlias": {
+            "id": "108529",
+            "rawName": "Serhiy Oleksandrovych Semenov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, UKR, SEMENOV Serhiy, ursprunglig placering 39. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108529, Serhiy Oleksandrovych Semenov."
+          }
+        },
+        {
+          "rank": 39,
+          "name": "Tomas Kaukenas",
+          "noc": "LTU",
+          "status": "OK",
+          "medal": "",
+          "time": "36:49.8",
+          "reviewedAlias": {
+            "id": "58080",
+            "rawName": "Tomas Kauknas",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, LTU, KAUKENAS Tomas, ursprunglig placering 40. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 58080, Tomas Kauknas."
+          }
+        },
+        {
+          "rank": 40,
+          "name": "Vladimir Chepelin",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "36:57.2",
+          "reviewedAlias": {
+            "id": "20407",
+            "rawName": "Vladimir Vitalyevich Chepelin",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, BLR, CHEPELIN Vladimir, ursprunglig placering 41. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 20407, Vladimir Vitalyevich Chepelin."
+          }
+        },
+        {
+          "rank": 41,
+          "name": "Christian de Lorenzi",
+          "noc": "ITA",
+          "status": "OK",
+          "medal": "",
+          "time": "36:58.2"
+        },
+        {
+          "rank": 42,
+          "name": "Christoph Stephan",
+          "noc": "GER",
+          "status": "OK",
+          "medal": "",
+          "time": "37:18.8"
+        },
+        {
+          "rank": 43,
+          "name": "Artem Pryma",
+          "noc": "UKR",
+          "status": "OK",
+          "medal": "",
+          "time": "37:39.3",
+          "reviewedAlias": {
+            "id": "97310",
+            "rawName": "Artem Andriyovych Pryma",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, UKR, PRYMA Artem, ursprunglig placering 44. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97310, Artem Andriyovych Pryma."
+          }
+        },
+        {
+          "rank": 44,
+          "name": "Indrek Tobreluts",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "38:00.5"
+        },
+        {
+          "rank": 45,
+          "name": "Kauri Koiv",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "38:10.2",
+          "reviewedAlias": {
+            "id": "62028",
+            "rawName": "Kauri Kiv",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, EST, KOIV Kauri, ursprunglig placering 46. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 62028, Kauri Kiv."
+          }
+        },
+        {
+          "rank": 46,
+          "name": "Cornel Puchianu",
+          "noc": "ROU",
+          "status": "OK",
+          "medal": "",
+          "time": "38:19.8",
+          "reviewedAlias": {
+            "id": "97391",
+            "rawName": "Cornel Dumitru Puchlanu",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, ROU, PUCHIANU Cornel, ursprunglig placering 47. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 97391, Cornel Dumitru Puchlanu."
+          }
+        },
+        {
+          "rank": 47,
+          "name": "Krasimir Anev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "38:47.6"
+        },
+        {
+          "rank": 48,
+          "name": "Janez Maric",
+          "noc": "SLO",
+          "status": "OK",
+          "medal": "",
+          "time": "38:58.4",
+          "reviewedAlias": {
+            "id": "75017",
+            "rawName": "Janez Mari",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, SLO, MARIC Janez, ursprunglig placering 49. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 75017, Janez Mari."
+          }
+        },
+        {
+          "rank": 49,
+          "name": "Sergey Novikov",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "38:59.5",
+          "reviewedAlias": {
+            "id": "87148",
+            "rawName": "Sergey Valentinovich Novikov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, BLR, NOVIKOV Sergey, ursprunglig placering 50. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 87148, Sergey Valentinovich Novikov."
+          }
+        },
+        {
+          "rank": 50,
+          "name": "Evgeny Abramenko",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "39:11.5",
+          "reviewedAlias": {
+            "id": "535",
+            "rawName": "Yevgeny Sergeyevich Abramenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, BLR, ABRAMENKO Evgeny, ursprunglig placering 51. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 535, Yevgeny Sergeyevich Abramenko."
+          }
+        },
+        {
+          "rank": 51,
+          "name": "Pavol Hurajt",
+          "noc": "SVK",
+          "status": "OK",
+          "medal": "",
+          "time": "39:14.3"
+        },
+        {
+          "rank": 52,
+          "name": "Leif Nordgren",
+          "noc": "USA",
+          "status": "OK",
+          "medal": "",
+          "time": "39:31.4"
+        },
+        {
+          "rank": null,
+          "name": "Serguei Sednev",
+          "noc": "UKR",
+          "status": "DSQ",
+          "medal": "",
+          "reviewedAlias": {
+            "id": "108180",
+            "rawName": "Serhiy Anatoliyovych Sednev",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, UKR, SEDNEV Serguei, ursprunglig placering 54. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 108180, Serhiy Anatoliyovych Sednev."
+          }
+        },
+        {
+          "rank": 53,
+          "name": "Vladimir Iliev",
+          "noc": "BUL",
+          "status": "OK",
+          "medal": "",
+          "time": "39:44.6"
+        },
+        {
+          "rank": 54,
+          "name": "Yuryi Liadov",
+          "noc": "BLR",
+          "status": "OK",
+          "medal": "",
+          "time": "39:46.2",
+          "reviewedAlias": {
+            "id": "72580",
+            "rawName": "Yury Grigoryevich Lyadov",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, BLR, LIADOV Yuryi, ursprunglig placering 56. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 72580, Yury Grigoryevich Lyadov."
+          }
+        },
+        {
+          "rank": 55,
+          "name": "Serafin Wiestner",
+          "noc": "SUI",
+          "status": "OK",
+          "medal": "",
+          "time": "39:48.1"
+        },
+        {
+          "rank": 56,
+          "name": "Sergey Naumik",
+          "noc": "KAZ",
+          "status": "OK",
+          "medal": "",
+          "time": "40:06.5",
+          "reviewedAlias": {
+            "id": "84732",
+            "rawName": "Sergey Konstantinovich Naumik",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, KAZ, NAUMIK Sergey, ursprunglig placering 58. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 84732, Sergey Konstantinovich Naumik."
+          }
+        },
+        {
+          "rank": 57,
+          "name": "Danil Steptsenko",
+          "noc": "EST",
+          "status": "OK",
+          "medal": "",
+          "time": "40:52.0",
+          "reviewedAlias": {
+            "id": "115004",
+            "rawName": "Daniil Steptenko",
+            "evidence": "Kontrollerad mot officiell SOCOG/IBU-slutlista https://ibu.blob.core.windows.net/docs/1314/BT/SWRL/OG__/SMPU/BTM512101_C73D_1.0.pdf, Biathlon Men's 12.5 kilometres Pursuit, EST, STEPTSENKO Danil, ursprunglig placering 59. Pinnat råregister moderndive/olympicAthletes aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a: samma OS, gren, nation, identitet och medalj: ID 115004, Daniil Steptenko."
+          }
+        },
+        {
+          "rank": null,
+          "name": "Michal Slesingr",
+          "noc": "CZE",
+          "status": "DNS",
+          "medal": ""
+        }
+      ]
+    }
+  ]
+}
