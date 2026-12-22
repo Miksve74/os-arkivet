@@ -1,25 +1,160 @@
-body{background:#fcf8f0;color:#231f1c;font-family:Georgia,serif}
-main{max-width:1180px}
-main header{background:none;color:#211b17;text-align:center;border-block:4px double #702034;border-radius:0;padding:24px 0}
-main header h1{font:700 clamp(42px,8vw,95px)/1 Georgia,serif;letter-spacing:-.055em}
-main header p{margin:16px auto;max-width:740px}
-main header a,main header small,main .meta,main .years{color:#762039;font:700 14px/1.6 Arial,sans-serif;letter-spacing:.06em}
-main article{border:0;border-top:1px solid #bba899;background:none;border-radius:0;padding:26px 0;gap:clamp(15px,3vw,40px);box-shadow:none}
-main article h2{font:700 clamp(26px,4vw,48px)/1.08 Georgia,serif;letter-spacing:-.03em}
-main article figure img,main .fact,main :is(button,input,select){border-radius:2px}
-main :is(button,input,select,figcaption,table){font-family:Arial,sans-serif}
-main .odd-view-nav button[aria-pressed=true]{background:#681b30;color:white}
-main .fact{background:#f1e8d9}
-main a{color:#702034}
-
-main .history-shelf,main .history-step{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;font:15px/1.5 Arial,sans-serif}
-main .history-shelf{border-block:1px solid #c9ad9d;padding:12px 0;margin:16px 0}
-main .history-step{grid-column:1/-1;border-top:1px solid #e1d3c4;padding-top:12px}
-main .history-step[hidden]{display:none}
-main .history-step button,main .history-save,main .history-shelf button{font:700 14px Arial;min-height:44px;background:transparent;color:#692237;border:1px solid #ab8f83;padding:8px 11px;cursor:pointer}
-main .history-save{margin:8px 0 12px}
+/* Olympic Heritage – Editorial Edition. Scoped to the historical encyclopedia. */
+:root{--paper:#f8f5ed;--surface:#fffdf8;--ink:#252722;--muted:#656861;--line:#d8d1c5;--wine:#701f36;--navy:#22384b;--sand:#eee7d9;--gold:#a27b3f;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);font-variant-numeric:lining-nums}
+main{width:min(100%,1320px);max-width:none;padding:0 clamp(18px,4vw,60px) 48px;margin:0 auto}
+main a{color:var(--wine)}
+main>header{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,.77fr);grid-template-areas:"return return" "kicker kicker" "title intro";gap:12px clamp(32px,5vw,80px);align-items:end;background:none;color:var(--ink);border:0;border-bottom:1px solid var(--ink);border-radius:0;text-align:left;padding:22px 0 34px}
+main>header>a{grid-area:return;width:fit-content;color:var(--navy);font-size:13px;font-weight:650;text-decoration:none;letter-spacing:0;border-bottom:1px solid transparent;padding:4px 0;justify-self:start;margin-bottom:32px}
+main>header>a:hover{border-color:currentColor}
+main>header>p:first-of-type{grid-area:kicker;margin:0;max-width:none}
+main>header small{font:650 11px/1.4 var(--sans);letter-spacing:.15em;color:var(--wine)}
+main>header h1{grid-area:title;font:500 clamp(54px,7vw,100px)/.97 var(--serif);letter-spacing:-.055em;margin:0}
+main>header>p:last-of-type{grid-area:intro;font:15px/1.7 var(--sans);color:var(--muted);max-width:48ch;margin:0}
+main .odd-view-nav{display:flex;flex-wrap:wrap;gap:0;margin:0;border-bottom:1px solid var(--line);align-items:stretch}
+main .odd-view-nav button{flex:0 1 auto;min-height:60px;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);border-radius:0;font:650 14px/1.25 var(--sans);text-align:left;padding:17px 25px 15px 0;margin-right:22px}
+main .odd-view-nav button[aria-pressed=true]{background:none;color:var(--wine);border-bottom-color:var(--wine)}
+main .odd-view-nav button:hover{color:var(--wine)}
+main .history-shelf{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:19px 0 8px;padding:0;border:0}
+main .history-shelf span{color:var(--muted);font-size:12px}
+main .history-shelf button,main .history-save,main .history-step button{border:1px solid var(--line);background:var(--surface);color:var(--wine);font:650 13px/1.35 var(--sans);min-height:42px;padding:10px 15px;cursor:pointer;border-radius:4px}
+main :is(.history-shelf button,.history-save,.sport-chip)[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+main nav{display:grid;grid-template-columns:.75fr 1.5fr 1.3fr 1.2fr 1.2fr auto;gap:12px 10px;align-items:end;margin:16px 0 12px}
+main nav label,main nav label:first-child,main nav label:last-child{min-width:0;font:650 12px/1.6 var(--sans);gap:5px;color:var(--navy)}
+main nav .odd-search{grid-column:1/-1}
+main nav select,main nav input{background:var(--surface);color:var(--ink);font:15px/1.4 var(--sans);border:1px solid var(--line);border-radius:4px;width:100%;min-width:0;min-height:44px;padding:10px}
+main nav input{padding:14px 16px;min-height:52px;font-size:17px}
+main #resetFilters{white-space:nowrap;min-height:44px;background:transparent;border:1px solid var(--line);border-radius:4px;color:var(--navy);font:650 12px/1.35 var(--sans);padding:10px 11px}
+main .search-suggestions{border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 26px #25272219;background:var(--surface)}
+main .suggestion-option{background:var(--surface);color:var(--navy);border-radius:3px}
+main .suggestion-option[aria-selected=true],main .suggestion-option:hover{background:var(--sand)}
+main .sport-index{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:13px 0 19px;margin:0 0 20px}
+main .sport-index summary{color:var(--navy);font:650 13px/1.4 var(--sans)}
+main #sportLinks{gap:7px;max-height:none}
+main .sport-chip{background:none;border:1px solid var(--line);color:var(--navy);border-radius:3px;font:550 12px/1.4 var(--sans);padding:7px 10px}
+main .sport-chip:hover,main #resetFilters:hover,main .history-shelf button:hover,main .history-save:hover,main .history-step button:not(:disabled):hover{background:var(--sand);color:var(--wine)}
+main #count{color:var(--muted);font:550 13px/1.4 var(--sans);margin:18px 0}
+main .sport-group{display:flex;align-items:baseline;gap:12px;background:none;border-radius:0;border-block:1px solid var(--line);margin:28px 0 0;padding:15px 0;color:var(--navy);font:500 clamp(25px,3vw,34px)/1.2 var(--serif)}
+main .sport-group small{font:500 12px/1.4 var(--sans);color:var(--muted);margin:0}
+main article{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);grid-template-areas:"heading heading" "media copy" "steps steps";gap:28px clamp(25px,4vw,54px);align-items:start;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:32px 0 30px;margin:0 0 20px;overflow:visible;scroll-margin-top:16px}
+main article[hidden],main .history-step[hidden]{display:none!important}
+.heritage-article-head{grid-area:heading;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;align-items:center;min-width:0}
+.heritage-article-head .meta{grid-column:1;align-self:start;font:650 11px/1.5 var(--sans);letter-spacing:.095em;color:var(--wine);text-transform:uppercase}
+.heritage-article-head .sport-tag{grid-column:1;margin:0;font:600 13px/1.5 var(--sans);color:var(--muted)}
+main article h2{grid-column:1;grid-row:auto;font:500 clamp(34px,4.6vw,65px)/1.05 var(--serif);letter-spacing:-.045em;color:var(--ink);margin:8px 0 6px;max-width:30ch;overflow-wrap:anywhere}
+main .history-save{grid-column:2;grid-row:1/4;align-self:start;justify-self:end;margin:0}
+.heritage-article-head .years{grid-column:1/-1;color:var(--wine);font:650 14px/1.6 var(--sans);letter-spacing:.015em;margin:0}
+.heritage-article-head .quality-mark,.heritage-article-head .audit-mark{grid-column:1/-1;font:550 12px/1.45 var(--sans);margin:0}
+.heritage-article-head .quality-mark{color:#34664f}
+.heritage-article-head .audit-mark{color:var(--muted)}
+.heritage-media{grid-area:media;display:grid;gap:22px;min-width:0}
+main article figure{min-width:0;margin:0}
+main article figure img,main article figure .diagram{display:block;width:100%;height:auto;max-height:430px;min-height:0;aspect-ratio:4/3;object-fit:contain;background:var(--sand);border-radius:2px}
+main article figure img[hidden],main article .image-fallback[hidden]{display:none}
+main article figcaption{font:12px/1.6 var(--sans);margin:11px 0 0;color:var(--muted);overflow-wrap:anywhere}
+main .heritage-illustration img{aspect-ratio:16/10;object-fit:cover}
+main .gallery-controls{padding:10px 0 0;justify-content:flex-start;gap:12px}
+main .gallery-controls button{border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--navy);min-width:44px;min-height:44px}
+main .gallery-count{font:600 12px/1.4 var(--sans);color:var(--muted)}
+main .copy{grid-area:copy;min-width:0;font:16px/1.75 var(--sans);max-width:74ch}
+main .copy h3{font:650 16px/1.4 var(--sans);color:var(--navy);margin:22px 0 5px}
+main .copy h3:first-child{margin-top:0}
+main .copy p{margin:0 0 14px}
+main .copy .fact{color:var(--ink);background:var(--sand);border-left:3px solid var(--gold);border-radius:0;padding:14px 16px;margin:22px 0}
+main .fact strong{color:var(--navy)}
+main .copy details{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:0}
+main .copy details:last-child{border-bottom:1px solid var(--line)}
+main .copy details summary{padding:13px 0;color:var(--navy);font:650 14px/1.5 var(--sans);cursor:pointer}
+main figure .source summary{font:650 12px/1.5 var(--sans);color:var(--navy)}
+main .source p,main .archive-data p,main .history-note{font:13px/1.6 var(--sans);color:var(--muted);overflow-wrap:anywhere}
+main .history-scroll,main .archive-data .scroll{border:1px solid var(--line);border-radius:2px;margin:4px 0 12px}
+main .history-table,main .archive-data table{font:13px/1.5 var(--sans);background:var(--surface)}
+main .history-table th,main .archive-data th{background:var(--sand);color:var(--navy);font-weight:650}
+main .history-table td,main .history-table th,main .archive-data td,main .archive-data th{border-color:var(--line);padding:9px}
+main .history-step{grid-area:steps;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:3px;border-top:1px solid var(--line);padding:14px 0 0;color:var(--muted);font:550 13px/1.4 var(--sans)}
 main .history-step button:disabled{opacity:.42;cursor:default}
-main :is(.history-save,.history-shelf button)[aria-pressed=true]{background:#681b30;color:white}
-main article{scroll-margin-top:12px}
-main :focus-visible{outline:3px solid #965322;outline-offset:3px}
-@media(max-width:640px){main article{display:flex;flex-direction:column}main article[hidden]{display:none}main .history-step{gap:4px;font-size:13px}main .history-step button{padding:7px;font-size:13px}}
+main .odd-overview{background:none;border:0;border-radius:0;padding:8px 0 24px;margin:22px 0}
+main .odd-overview h2{font:500 clamp(33px,4vw,48px)/1.1 var(--serif);letter-spacing:-.035em;color:var(--navy)}
+main .odd-overview-tools select{background:var(--surface);border-color:var(--line);border-radius:3px}
+main .odd-medal-stat{border-color:var(--line);border-radius:3px;background:var(--surface)}
+main .odd-medal-group{border-color:var(--line)}
+main .odd-timeline-scroll{border-color:var(--line);border-radius:3px}
+main .odd-timeline-table thead th,main .odd-timeline-table thead .odd-timeline-name,main .odd-timeline-table .odd-year-selected{background:var(--sand)!important;color:var(--navy)}
+main .odd-timeline-table .odd-timeline-name,main .odd-timeline-table td{background:var(--surface)}
+main .odd-timeline-table tr:nth-child(even) :is(td,.odd-timeline-name){background:var(--paper)}
+main footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font:12px/1.7 var(--sans);max-width:90ch}
+main :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1000px){main nav{grid-template-columns:repeat(3,minmax(0,1fr))}main>header{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 30px}main>header h1{font-size:clamp(50px,7.5vw,76px)}}
+@media(max-width:760px){main>header{display:block;padding:18px 0 24px}main>header>a{display:inline-block;margin-bottom:32px}main>header h1{margin:9px 0 17px;font-size:clamp(48px,10vw,76px)}main>header>p:last-of-type{max-width:63ch}main .odd-view-nav button{font-size:12px;min-height:48px;margin:0;flex:1;padding:13px 5px 11px;text-align:center}main nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}main article{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "media" "copy" "steps";gap:20px;padding:25px 0}main article h2{font-size:clamp(32px,7vw,50px)}main .copy{max-width:100%;font-size:16px}main .history-save{padding:8px 10px;min-height:40px}main article figure img,main article figure .diagram{max-height:370px}main .history-step button{font-size:12px;padding:8px}main #sportLinks{max-height:210px;overflow-y:auto}main .history-shelf span{font-size:11px}}
+@media(max-width:400px){main{padding-inline:16px}main .heritage-article-head{gap:6px 9px}main .heritage-article-head .meta{font-size:10px}main article h2{font-size:33px}main .history-save{font-size:12px}main .history-step{font-size:11px}main .sport-chip{font-size:11px}}
+@media print{body{background:white;color:black}main{padding:0}main>header{display:block;border-bottom:1px solid black}main>header>a,main .odd-view-nav,main nav,main .history-shelf,main .history-save,main .history-step,main .sport-index{display:none!important}main article{display:block;break-inside:avoid}main article[hidden]{display:none!important}main .heritage-media{position:static;max-height:none;overflow:visible;margin:10px 0}main article figure img,main article figure .diagram{max-height:250px;object-fit:contain}}
+
+/* A generated illustration is visually and semantically distinct from the original archive. */
+main .heritage-media .heritage-illustration{margin:0}
+main .heritage-illustration img{width:100%;height:auto;max-height:none;aspect-ratio:16/10;object-fit:cover;background:var(--sand)}
+main .heritage-illustration figcaption{color:var(--muted);font:11px/1.5 var(--sans);margin-top:7px;letter-spacing:0}
+main .heritage-archive{border-top:1px solid var(--line);padding-top:16px;min-width:0}
+main .heritage-archive-heading{display:block;color:var(--navy);font:650 13px/1.5 var(--sans);margin:0 0 12px}
+main .heritage-original-art{border-top:1px solid var(--line);padding-top:12px}
+main .heritage-original-art summary{color:var(--navy);font:650 12px/1.5 var(--sans);cursor:pointer}
+main .heritage-original-art[open] summary{margin-bottom:12px}
+
+/* Editorial refinement: a journal, not a dashboard. */
+:root{--ink:#27241f;--muted:#6d665c;--navy:#343d3b;--line:#cfc6b6;--sand:#eee7d9;--wine:#782f38;--surface:#fcf9f2}
+body{font-family:Arial,Helvetica,sans-serif}
+main{width:min(100%,1380px);padding-inline:clamp(22px,5vw,82px)}
+main>header{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:12px clamp(35px,5vw,74px);padding:24px 0 42px;border-bottom:2px solid var(--ink)}
+main>header>a{font-weight:400;font-size:14px;margin-bottom:36px}
+main>header small{font:400 12px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.09em}
+main>header h1{font:700 clamp(46px,6.5vw,90px)/1.01 var(--serif);letter-spacing:-.043em}
+main>header>p:last-of-type{font:17px/1.5 var(--serif);color:var(--ink);max-width:49ch}
+main .odd-view-nav{border-bottom:1px solid var(--line);gap:32px}
+main .odd-view-nav button{font:600 15px/1.3 Arial,Helvetica,sans-serif;min-height:60px;margin:0;padding:16px 0}
+main .history-shelf{margin:21px 0 0;padding:0;gap:12px}
+main .history-shelf button,main .history-save,main .history-step button{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;font:500 14px/1.4 Arial,Helvetica,sans-serif;color:var(--wine);padding:7px 0;min-height:38px}
+main .history-shelf button[aria-pressed=true],main .history-save[aria-pressed=true]{background:none;color:var(--wine);border-bottom-color:var(--wine);font-weight:700}
+main .history-shelf span{font-size:12px}
+main nav{gap:17px 18px;margin:20px 0 10px}
+main nav .odd-search{border-bottom:1px solid var(--ink)}
+main nav label,main nav label:first-child,main nav label:last-child{font:400 13px/1.4 Arial,Helvetica,sans-serif;color:var(--muted)}
+main nav input{background:transparent;border:0;border-radius:0;min-height:55px;padding:8px 0;font:22px/1.4 var(--serif);color:var(--ink)}
+main nav input::placeholder{color:var(--muted)}
+main nav select{border:0;border-bottom:1px solid var(--line);background:transparent;border-radius:0;padding:9px 22px 9px 0;font:15px/1.4 Arial,Helvetica,sans-serif}
+main #resetFilters{border:0;background:transparent;color:var(--wine);font:500 13px/1.4 Arial,Helvetica,sans-serif;text-decoration:underline;text-underline-offset:4px;padding-inline:0}
+main .sport-index{padding:10px 0 19px;margin-bottom:24px}
+main .sport-index summary{font:500 14px/1.5 Arial,Helvetica,sans-serif;color:var(--wine)}
+main #sportLinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:13px 0 0}
+main .sport-chip{border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;background:transparent;font:400 14px/1.4 Arial,Helvetica,sans-serif;color:var(--ink);padding:10px 6px 10px 0;min-height:38px}
+main .sport-chip[aria-pressed=true]{background:transparent;color:var(--wine);border-color:var(--wine);font-weight:700}
+main #count{font:400 14px/1.5 Arial,Helvetica,sans-serif;margin:24px 0 10px}
+main .sport-group{border-top:0;border-bottom:1px solid var(--ink);margin:26px 0 0;padding:10px 0;font:400 28px/1.2 var(--serif);color:var(--ink)}
+main .sport-group small{font-weight:400}
+main article{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:28px clamp(30px,5vw,70px);padding:40px 0 42px;margin-bottom:28px}
+main .heritage-article-head{border-bottom:1px solid var(--line);padding-bottom:22px;gap:5px 16px}
+main .heritage-article-head .meta{font:400 12px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.06em;color:var(--wine)}
+main .heritage-article-head .sport-tag{font:400 14px/1.5 Arial,Helvetica,sans-serif;color:var(--muted)}
+main article h2{font:700 clamp(40px,5.2vw,72px)/1.04 var(--serif);letter-spacing:-.035em;margin:10px 0;max-width:32ch}
+main article h2:focus{outline:none}
+main .heritage-article-head .years{font:400 19px/1.3 var(--serif);color:var(--wine);margin:0 0 6px}
+main .heritage-article-head .quality-mark,main .heritage-article-head .audit-mark{font:400 12px/1.4 Arial,Helvetica,sans-serif;color:var(--muted)}
+main .history-save{grid-row:1/4;align-self:start;padding:9px 4px}
+main .heritage-media{gap:30px}
+main article figure img,main article figure .diagram{border-radius:0}
+main article figure .diagram{background:var(--sand)}
+main .heritage-illustration img{aspect-ratio:3/2;object-fit:contain}
+main article figcaption,main .heritage-illustration figcaption{font:400 13px/1.5 Arial,Helvetica,sans-serif;color:var(--muted);margin:10px 0 0}
+main .heritage-archive{padding-top:20px}
+main .heritage-archive-heading{font:400 italic 20px/1.4 var(--serif);color:var(--ink);margin:0 0 12px}
+main .heritage-original-art summary,main figure .source summary{font:400 13px/1.5 Arial,Helvetica,sans-serif;color:var(--wine)}
+main .copy{font:19px/1.62 var(--serif);max-width:64ch;color:var(--ink)}
+main .copy h3{font:700 21px/1.3 var(--serif);color:var(--ink);margin:27px 0 8px;letter-spacing:-.012em}
+main .copy h3:first-child{margin-top:0}
+main .copy p{margin:0 0 18px}
+main .copy .fact{background:transparent;border-left:2px solid var(--wine);padding:0 0 0 20px;margin:27px 0;font:italic 19px/1.6 var(--serif)}
+main .fact strong{font-style:normal;color:var(--wine)}
+main .copy details summary{padding:16px 0;font:500 15px/1.45 Arial,Helvetica,sans-serif;color:var(--wine)}
+main .copy details summary::marker{font-size:12px}
+main .history-step{font-weight:400}
+main .history-step button{padding-inline:12px}
+@media(max-width:1000px){main>header{gap:12px 30px;grid-template-columns:1fr 1fr}main>header h1{font-size:clamp(45px,6.8vw,72px)}main .copy{font-size:18px}main .copy h3{font-size:20px}main #sportLinks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){main{padding-inline:22px}main>header{display:block;padding-bottom:24px}main>header h1{font-size:clamp(43px,9vw,66px);margin:8px 0 19px}main>header>p:last-of-type{font-size:17px}main>header>a{margin-bottom:26px}main .odd-view-nav{gap:12px}main .odd-view-nav button{font-size:12px;min-height:52px;padding-inline:0;text-align:center}main nav{gap:14px 15px}main nav input{font-size:19px}main nav select{font-size:14px}main #sportLinks{grid-template-columns:repeat(2,minmax(0,1fr));max-height:300px}main .sport-chip{font-size:13px}main .heritage-article-head{padding-bottom:17px}main article{grid-template-columns:minmax(0,1fr);gap:23px;padding:24px 0 32px}main article h2{font-size:clamp(35px,8vw,54px);max-width:100%}main .copy{font-size:18px;max-width:none}main .copy h3{font-size:21px}main .heritage-illustration img{max-height:none}main .history-shelf span{font-size:11px}}
+@media(max-width:400px){main{padding-inline:17px}main .heritage-article-head .meta{font-size:10px}main .history-save{font-size:13px}main .history-step button{font-size:12px;padding-inline:0}}

@@ -1,0 +1,78 @@
+name: Olympic Heritage preview
+on:
+  push:
+    branches: [olympic-heritage-v2]
+    paths:
+      - 'public/udda-os-grenar.html'
+      - 'public/heritage*'
+      - 'public/heritage-illustrations/**'
+      - 'data-validation/heritage-browser.py'
+      - 'data-validation/test-heritage-illustrations.cjs'
+      - '.github/workflows/heritage-preview.yml'
+concurrency:
+  group: olympic-heritage-preview
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/olympic-heritage-v2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate article content and illustration layout
+        run: |
+          node --check public/heritage-layout.js
+          node data-validation/test-heritage-illustrations.cjs
+          node data-validation/test_odd_archive.cjs
+      - name: Install browser
+        run: |
+          python3 -m venv /tmp/heritage-test
+          /tmp/heritage-test/bin/pip install playwright==1.52.0
+          /tmp/heritage-test/bin/playwright install --with-deps chromium
+      - name: Test three viewport sizes locally
+        run: |
+          python3 -m http.server 8765 --directory public >/tmp/heritage-server.log 2>&1 &
+          sleep 2
+          HERITAGE_QA_DIR=/tmp/heritage-qa/local /tmp/heritage-test/bin/python data-validation/heritage-browser.py
+      - name: Build preview support data
+        run: |
+          curl --fail --retry 2 -L https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv -o /tmp/os-athletes.csv
+          python3 data-validation/build_corrections.py /tmp/os-athletes.csv public/medal-corrections.json
+          node data-validation/build_home_payload.cjs /tmp/os-athletes.csv
+          mkdir -p public/flags/modern
+          npm pack flag-icons@7.5.0 --pack-destination /tmp --silent
+          tar -xzf /tmp/flag-icons-7.5.0.tgz -C /tmp package/flags/4x3 package/LICENSE
+          cp /tmp/package/flags/4x3/*.svg public/flags/modern/
+          cp /tmp/package/LICENSE public/flags/modern/LICENSE.txt
+      - name: Deploy only to isolated preview channel
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        id: preview
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_OS_ARKIVET }}
+          channelId: olympic-heritage-v2
+          expires: 7d
+          projectId: os-arkivet
+      - name: Verify the deployed preview and record URL
+        env:
+          URL: ${{ steps.preview.outputs.details_url }}
+        run: |
+          python3 - <<'PY'
+          import os, urllib.parse
+          u=urllib.parse.urlsplit(os.environ['URL'])
+          assert u.scheme=='https' and u.hostname.startswith('os-arkivet--olympic-heritage-v2-') and u.hostname.endswith('.web.app')
+          PY
+          export HERITAGE_URL="${URL%/}/udda-os-grenar.html"
+          echo "Heritage preview: $HERITAGE_URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          HERITAGE_QA_DIR=/tmp/heritage-qa/live /tmp/heritage-test/bin/python data-validation/heritage-browser.py
+      - name: Save QA screenshots and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: heritage-preview-qa
+          path: /tmp/heritage-qa
+          if-no-files-found: warn
+          retention-days: 7
