@@ -143,6 +143,60 @@
     "rows": 68,
     "digest": "1e61329daf0bb449b75eca3d60160e83d4f1fc555197f23070b53bf09214c539"
   },
+  "Bobsleigh Men's Two": {
+    "sport": "Bobsleigh",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37112/download",
+    "date": "1994-02-20",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 86,
+    "digest": "6264cd1cf6a7d105ab146c6ea9e2a0474ef00f6d2153b4f7dc7dbc3c1777ba31"
+  },
+  "Bobsleigh Men's Four": {
+    "sport": "Bobsleigh",
+    "sourcePage": "https://www.oslo.net/historie/OL/27/3.html",
+    "date": "1994-02-27",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 121,
+    "digest": "108eb23908f580f3cbb82e959c4e631c0c9d288f654025ef4e39b2428583e947"
+  },
+  "Figure Skating Men's Singles": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37162/download",
+    "date": "1994-02-19",
+    "type": "score",
+    "label": "Placeringspoäng (lägre är bättre)",
+    "rows": 25,
+    "digest": "77dc1291f36f91fb1a6c284e5196a4d988b16415cb9947ddffeb2edf54f7e35f"
+  },
+  "Figure Skating Women's Singles": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37163/download",
+    "date": "1994-02-25",
+    "type": "score",
+    "label": "Placeringspoäng (lägre är bättre)",
+    "rows": 27,
+    "digest": "016372475ebb304168e80fcb733a4c34e41b594bfc7282a3cf41fe7c6934785f"
+  },
+  "Figure Skating Mixed Pairs": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37160/download",
+    "date": "1994-02-15",
+    "type": "score",
+    "label": "Placeringspoäng (lägre är bättre)",
+    "rows": 36,
+    "digest": "b2587c71981ab26472972704864608489b2886963f6283dfda0c08f0c27e7088"
+  },
+  "Figure Skating Mixed Ice Dancing": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37161/download",
+    "date": "1994-02-21",
+    "type": "score",
+    "label": "Placeringspoäng (lägre är bättre)",
+    "rows": 42,
+    "digest": "d528f8f537652e39d353ea3fe505717405218a006294c62a30764e906225696e"
+  },
   "Freestyle Skiing Women's Moguls": {
     "sport": "Freestyle Skiing",
     "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37117/download",
@@ -178,6 +232,78 @@
     "label": "Finalpoäng",
     "rows": 24,
     "digest": "f23ab45c14e272fd835f08b995b2b27bed176c75eb2a31349db3ba1675a1fcdf"
+  },
+  "Luge Men's Singles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37082/download",
+    "date": "1994-02-14",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 33,
+    "digest": "c5e578608cff8be1ce9557d5922c6f0a83ea5cec8c047b7591c09b763dcf3387"
+  },
+  "Luge Women's Singles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37083/download",
+    "date": "1994-02-16",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 25,
+    "digest": "8616a0e5ba9ff9babde7b59b7a088fce3d27e373255d149c21626b30930b3f47"
+  },
+  "Luge Mixed (Men)'s Doubles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37084/download",
+    "date": "1994-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 40,
+    "digest": "c909fa8bafff469ffc117e013162790d272d4054d15451ec0f4b8aadff3bbfd5"
+  },
+  "Nordic Combined Men's Individual": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37147/download",
+    "date": "1994-02-19",
+    "type": "time",
+    "label": "Längdtid",
+    "rows": 53,
+    "digest": "161b8a7df679a29a09fb4bd5c0024fd6eaf173cac9cfdf830599dd3dc60f03db"
+  },
+  "Nordic Combined Men's Team": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37151/download",
+    "date": "1994-02-24",
+    "type": "time",
+    "label": "Tid efter vinnaren",
+    "rows": 36,
+    "digest": "cdf467f00a6adbd0e87dc764f384b1f874747b3f7bee4f6873afeda4cd70b27a"
+  },
+  "Ski Jumping Men's Large Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37122/download",
+    "date": "1994-02-20",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 58,
+    "digest": "e4acfc8daeed9de6b39cd41f2025268c92f0c8dff72794b4b61d0a5ee4d5b0ec"
+  },
+  "Ski Jumping Men's Normal Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37126/download",
+    "date": "1994-02-25",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 58,
+    "digest": "8f19d955c371811ac92c4c34cfa92836b0a2fe30dd912f7e39fa0e72f0882dd9"
+  },
+  "Ski Jumping Men's Large Hill, Team": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37124/download",
+    "date": "1994-02-22",
+    "type": "score",
+    "label": "Lagpoäng",
+    "rows": 48,
+    "digest": "f0c056167b20002f85ef247a2c4ca5400082d2aa88a69e119bc84994aa5d4926"
   },
   "Speed Skating Women's 3,000 metres": {
     "sport": "Speed Skating",

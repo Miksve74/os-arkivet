@@ -1,0 +1,2932 @@
+{
+  "schema": 1,
+  "year": "1994",
+  "season": "Winter",
+  "sport": "Bobsleigh",
+  "source": "LOOC:s officiella resultatbok och den samtida officiella resultatlistan från Norsk Telegrambyrå (NTB), kontrollerade mot deltagarregistren.",
+  "events": [
+    {
+      "event": "Bobsleigh Men's Two",
+      "title": "Tvåmannabob",
+      "date": "1994-02-20",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37112/download",
+      "resultProfile": "lillehammer-1994-verified",
+      "rows": [
+        {
+          "id": "129212",
+          "name": "Gustav Weder",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "705",
+          "name": "Donat Acklin",
+          "noc": "SUI",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "42002",
+          "name": "Reto Goetschi",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:30.86",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Reto Goetschi / Guido Acklin",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "706",
+          "name": "Guido Acklin",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:30.86",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Reto Goetschi / Guido Acklin",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "50708",
+          "name": "Gunther Huber",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:31.01",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Gunther Huber / Steffano Ticci",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "120242",
+          "name": "Steffano Ticci",
+          "noc": "ITA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:31.01",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Gunther Huber / Steffano Ticci",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "70961",
+          "name": "Rudi Lochner",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.78",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Rudi Lochner / Markus Zimmermann",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "135034",
+          "name": "Markus Zimmermann",
+          "noc": "GER",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.78",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Rudi Lochner / Markus Zimmermann",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "107465",
+          "name": "Hubert Schoesser",
+          "noc": "AUT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.93",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schoesser / Thomas Schroll",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "107562",
+          "name": "Thomas Schroll",
+          "noc": "AUT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.93",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schoesser / Thomas Schroll",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "121511",
+          "name": "Mark Tout",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.15",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "92164",
+          "name": "Lennox Paul",
+          "noc": "GBR",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.15",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "31151",
+          "name": "Jiri Dzmura",
+          "noc": "CZE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Polomsky",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "95918",
+          "name": "Pavel Polomsky",
+          "noc": "CZE",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Polomsky",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "72115",
+          "name": "Pierre Lueders",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David Maceachern",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "72896",
+          "name": "David Maceachern",
+          "noc": "CAN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David Maceachern",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "39868",
+          "name": "Pasquale Gesuito",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.45",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Pasquale Gesuito / Antonio Tartaglia",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "118659",
+          "name": "Antonio Tartaglia",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.45",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Pasquale Gesuito / Antonio Tartaglia",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "88985",
+          "name": "Sean Olsson",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.83",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "35189",
+          "name": "Paul Field",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.83",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "31864",
+          "name": "Zintis Ekmanis",
+          "noc": "LAT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.83",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Aldis Intlers",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "52229",
+          "name": "Aldis Intlers",
+          "noc": "LAT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.83",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Aldis Intlers",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "29632",
+          "name": "Sepp Dostthaler",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.84",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Sepp Dostthaler / Bogdan Musiol",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "83678",
+          "name": "Bogdan Musiol",
+          "noc": "GER",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.84",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Sepp Dostthaler / Bogdan Musiol",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "109774",
+          "name": "Brian Shimer",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.85",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Randy Jones",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "55720",
+          "name": "Randy Jones",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.85",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Randy Jones",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "47830",
+          "name": "Jim Herberich",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.41",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Jim Herberich / Nathan Minton Iii",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "80200",
+          "name": "Nathan Minton Iii",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.41",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Jim Herberich / Nathan Minton Iii",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "71557",
+          "name": "Christopher Lori",
+          "noc": "CAN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.49",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "40265",
+          "name": "Glenroy Gilbert",
+          "noc": "CAN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.49",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "97294",
+          "name": "Sandis Prusis",
+          "noc": "LAT",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.58",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "95516",
+          "name": "Adris Pluksna",
+          "noc": "LAT",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.58",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "31742",
+          "name": "Kurt Einberger",
+          "noc": "AUT",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.69",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Martin Schuetzenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "107801",
+          "name": "Martin Schuetzenauer",
+          "noc": "AUT",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.69",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Martin Schuetzenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "118050",
+          "name": "Naomi Takewaki",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.00",
+          "historicalTeam": {
+            "key": "JPN-2",
+            "name": "Naomi Takewaki / Hiroshi Suzuki",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "116813",
+          "name": "Hiroshi Suzuki",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.00",
+          "historicalTeam": {
+            "key": "JPN-2",
+            "name": "Naomi Takewaki / Hiroshi Suzuki",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "128012",
+          "name": "Toshio Wakita",
+          "noc": "JPN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.10",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Toshio Wakita / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "88301",
+          "name": "Takashi Ohori",
+          "noc": "JPN",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.10",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Toshio Wakita / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "97625",
+          "name": "Pavel Puskar",
+          "noc": "CZE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.25",
+          "historicalTeam": {
+            "key": "CZE-2",
+            "name": "Pavel Puskar / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "61703",
+          "name": "Jan Kobian",
+          "noc": "CZE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.25",
+          "historicalTeam": {
+            "key": "CZE-2",
+            "name": "Pavel Puskar / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "35693",
+          "name": "Christophe Flacher",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.30",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "101264",
+          "name": "Max Robert",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.30",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "44096",
+          "name": "Fredrik Gustafsson",
+          "noc": "SWE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.53",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "17027",
+          "name": "Hans Byberg",
+          "noc": "SWE",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.53",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "36515",
+          "name": "Gabriel Fourmigue",
+          "noc": "FRA",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.80",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Gabriel Fourmigue / Philippe Tanchon",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "118381",
+          "name": "Philippe Tanchon",
+          "noc": "FRA",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.80",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Gabriel Fourmigue / Philippe Tanchon",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "39881",
+          "name": "Rob Geurts",
+          "noc": "NED",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.07",
+          "historicalTeam": {
+            "key": "NED-1",
+            "name": "Rob Geurts / Robert De Wit",
+            "noc": "NED"
+          }
+        },
+        {
+          "id": "26793",
+          "name": "Robert De Wit",
+          "noc": "NED",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.07",
+          "historicalTeam": {
+            "key": "NED-1",
+            "name": "Rob Geurts / Robert De Wit",
+            "noc": "NED"
+          }
+        },
+        {
+          "id": "126513",
+          "name": "Zvetozar I. Viktorov",
+          "noc": "BUL",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.81",
+          "historicalTeam": {
+            "key": "BUL-1",
+            "name": "Zvetozar I. Viktorov / Valentin G. Atanassov",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "5765",
+          "name": "Valentin G. Atanassov",
+          "noc": "BUL",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.81",
+          "historicalTeam": {
+            "key": "BUL-1",
+            "name": "Zvetozar I. Viktorov / Valentin G. Atanassov",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "116299",
+          "name": "Oleg Sukhoruchenko",
+          "noc": "RUS",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:36.09",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhoruchenko / Andrej Gorohov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "41896",
+          "name": "Andrej Gorohov",
+          "noc": "RUS",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:36.09",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhoruchenko / Andrej Gorohov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "77468",
+          "name": "Justin Mcdonald",
+          "noc": "AUS",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:36.47",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin Mcdonald / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "18579",
+          "name": "Glenn Carroll",
+          "noc": "AUS",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:36.47",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin Mcdonald / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "36783",
+          "name": "Nicholas Frankl",
+          "noc": "HUN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:37.06",
+          "historicalTeam": {
+            "key": "HUN-1",
+            "name": "Nicholas Frankl / Miklos Gyulai",
+            "noc": "HUN"
+          }
+        },
+        {
+          "id": "44398",
+          "name": "Miklos Gyulai",
+          "noc": "HUN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:37.06",
+          "historicalTeam": {
+            "key": "HUN-1",
+            "name": "Nicholas Frankl / Miklos Gyulai",
+            "noc": "HUN"
+          }
+        },
+        {
+          "id": "132763",
+          "name": "Vladimir Yefimov",
+          "noc": "RUS",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:37.10",
+          "historicalTeam": {
+            "key": "RUS-2",
+            "name": "Vladimir Yefimov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "94120",
+          "name": "Oleg Petrov",
+          "noc": "RUS",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:37.10",
+          "historicalTeam": {
+            "key": "RUS-2",
+            "name": "Vladimir Yefimov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "32534",
+          "name": "Florian Enache",
+          "noc": "ROU",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.05",
+          "historicalTeam": {
+            "key": "ROM-1",
+            "name": "Florian Enache / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "30567",
+          "name": "Mihai Dumitrascu",
+          "noc": "ROU",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.05",
+          "historicalTeam": {
+            "key": "ROM-1",
+            "name": "Florian Enache / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "42951",
+          "name": "Albert Grimaldi",
+          "noc": "MON",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.27",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "10991",
+          "name": "Gilbert Bessi",
+          "noc": "MON",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.27",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "134879",
+          "name": "Alexei Joukov",
+          "noc": "UKR",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.74",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Alexei Joukov / Alexandre Bortiouk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "13660",
+          "name": "Alexandre Bortiouk",
+          "noc": "UKR",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "3:38.74",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Alexei Joukov / Alexandre Bortiouk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "115394",
+          "name": "Zdravko Stojnic",
+          "noc": "BIH",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.07",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zdravko Stojnic / Zoran Sokolovic",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "112819",
+          "name": "Zoran Sokolovic",
+          "noc": "BIH",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.07",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zdravko Stojnic / Zoran Sokolovic",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "108101",
+          "name": "Gregory Sebald",
+          "noc": "GRE",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.40",
+          "historicalTeam": {
+            "key": "GRE-1",
+            "name": "Gregory Sebald / Christodoulos Marinos",
+            "noc": "GRE"
+          }
+        },
+        {
+          "id": "59428",
+          "name": "Christodoulos Marinos",
+          "noc": "GRE",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.40",
+          "historicalTeam": {
+            "key": "GRE-1",
+            "name": "Gregory Sebald / Christodoulos Marinos",
+            "noc": "GRE"
+          }
+        },
+        {
+          "id": "116472",
+          "name": "Kuang-Ming Sun",
+          "noc": "TPE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.44",
+          "historicalTeam": {
+            "key": "TPE-1",
+            "name": "Kuang-Ming Sun / Min-Jung Chang",
+            "noc": "TPE"
+          }
+        },
+        {
+          "id": "19768",
+          "name": "Min-Jung Chang",
+          "noc": "TPE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.44",
+          "historicalTeam": {
+            "key": "TPE-1",
+            "name": "Kuang-Ming Sun / Min-Jung Chang",
+            "noc": "TPE"
+          }
+        },
+        {
+          "id": "2961",
+          "name": "Joseph Almasian",
+          "noc": "ARM",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.81",
+          "historicalTeam": {
+            "key": "ARM-1",
+            "name": "Joseph Almasian / Kenneth Topalian",
+            "noc": "ARM"
+          }
+        },
+        {
+          "id": "121093",
+          "name": "Kenneth Topalian",
+          "noc": "ARM",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.81",
+          "historicalTeam": {
+            "key": "ARM-1",
+            "name": "Joseph Almasian / Kenneth Topalian",
+            "noc": "ARM"
+          }
+        },
+        {
+          "id": "116460",
+          "name": "Gregory Sun",
+          "noc": "TTO",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "3:40.24",
+          "historicalTeam": {
+            "key": "TRI-1",
+            "name": "Gregory Sun / Curtis Harry",
+            "noc": "TTO"
+          }
+        },
+        {
+          "id": "46231",
+          "name": "Curtis Harry",
+          "noc": "TTO",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "3:40.24",
+          "historicalTeam": {
+            "key": "TRI-1",
+            "name": "Gregory Sun / Curtis Harry",
+            "noc": "TTO"
+          }
+        },
+        {
+          "id": "116183",
+          "name": "Keith Sudziarski",
+          "noc": "ISV",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "3:40.78",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Keith Sudziarski / Todd R. Schultz",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "107672",
+          "name": "Todd R. Schultz",
+          "noc": "ISV",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "3:40.78",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Keith Sudziarski / Todd R. Schultz",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "82826",
+          "name": "Tia Muagututia",
+          "noc": "ASA",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.04",
+          "historicalTeam": {
+            "key": "ASA-1",
+            "name": "Tia Muagututia / Brad Kiltz",
+            "noc": "ASA"
+          }
+        },
+        {
+          "id": "59756",
+          "name": "Brad Kiltz",
+          "noc": "ASA",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.04",
+          "historicalTeam": {
+            "key": "ASA-1",
+            "name": "Tia Muagututia / Brad Kiltz",
+            "noc": "ASA"
+          }
+        },
+        {
+          "id": "3259",
+          "name": "John Amabile",
+          "noc": "PUR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.21",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "John Amabile / Jorge Bonnet",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "13257",
+          "name": "Jorge Bonnet",
+          "noc": "PUR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.21",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "John Amabile / Jorge Bonnet",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "23760",
+          "name": "Dino Crescentini",
+          "noc": "SMR",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.25",
+          "historicalTeam": {
+            "key": "SMR-1",
+            "name": "Dino Crescentini / Mike Crocenzi",
+            "noc": "SMR"
+          }
+        },
+        {
+          "id": "23865",
+          "name": "Mike Crocenzi",
+          "noc": "SMR",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "3:41.25",
+          "historicalTeam": {
+            "key": "SMR-1",
+            "name": "Dino Crescentini / Mike Crocenzi",
+            "noc": "SMR"
+          }
+        },
+        {
+          "id": "135215",
+          "name": "Zachary Zoller",
+          "noc": "ISV",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "3:45.01",
+          "historicalTeam": {
+            "key": "ISV-2",
+            "name": "Zachary Zoller / Paul Zar",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "133996",
+          "name": "Paul Zar",
+          "noc": "ISV",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "3:45.01",
+          "historicalTeam": {
+            "key": "ISV-2",
+            "name": "Zachary Zoller / Paul Zar",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "115400",
+          "name": "Dudley Stokes",
+          "noc": "JAM",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        },
+        {
+          "id": "119855",
+          "name": "Wayne Thomas",
+          "noc": "JAM",
+          "rank": null,
+          "status": "DSQ",
+          "medal": "",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        }
+      ]
+    },
+    {
+      "event": "Bobsleigh Men's Four",
+      "title": "Fyrmannabob",
+      "date": "1994-02-27",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://www.oslo.net/historie/OL/27/3.html",
+      "resultProfile": "lillehammer-1994-verified",
+      "rows": [
+        {
+          "id": "24575",
+          "name": "Harald Czudaj",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:27.78",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Harald Czudaj / Karsten Brannasch / Olaf Hampel / Alexander Szelig",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "14686",
+          "name": "Karsten Brannasch",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:27.78",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Harald Czudaj / Karsten Brannasch / Olaf Hampel / Alexander Szelig",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "45387",
+          "name": "Olaf Hampel",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:27.78",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Harald Czudaj / Karsten Brannasch / Olaf Hampel / Alexander Szelig",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "117471",
+          "name": "Alexander Szelig",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "3:27.78",
+          "historicalTeam": {
+            "key": "GER-2",
+            "name": "Harald Czudaj / Karsten Brannasch / Olaf Hampel / Alexander Szelig",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "129212",
+          "name": "Gustav Weder",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:27.84",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin / Kurt Meier / Domenico Semeraro",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "705",
+          "name": "Donat Acklin",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:27.84",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin / Kurt Meier / Domenico Semeraro",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "78231",
+          "name": "Kurt Meier",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:27.84",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin / Kurt Meier / Domenico Semeraro",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "108536",
+          "name": "Domenico Semeraro",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "3:27.84",
+          "historicalTeam": {
+            "key": "SUI-1",
+            "name": "Gustav Weder / Donat Acklin / Kurt Meier / Domenico Semeraro",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "49870",
+          "name": "Wolfgang Hoppe",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:28.01",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Wolfgang Hoppe / Ulf Hielscher / René Hannemann / Carsten Embach",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "48446",
+          "name": "Ulf Hielscher",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:28.01",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Wolfgang Hoppe / Ulf Hielscher / René Hannemann / Carsten Embach",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "45630",
+          "name": "René Hannemann",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:28.01",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Wolfgang Hoppe / Ulf Hielscher / René Hannemann / Carsten Embach",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "32475",
+          "name": "Carsten Embach",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "3:28.01",
+          "historicalTeam": {
+            "key": "GER-1",
+            "name": "Wolfgang Hoppe / Ulf Hielscher / René Hannemann / Carsten Embach",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "107465",
+          "name": "Hubert Schösser",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.40",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schösser / Gerhard Redl / Harald Winkler / Gerhard Haidacher",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "99483",
+          "name": "Gerhard Redl",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.40",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schösser / Gerhard Redl / Harald Winkler / Gerhard Haidacher",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "131001",
+          "name": "Harald Winkler",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.40",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schösser / Gerhard Redl / Harald Winkler / Gerhard Haidacher",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "44800",
+          "name": "Gerhard Haidacher",
+          "noc": "AUT",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.40",
+          "historicalTeam": {
+            "key": "AUT-1",
+            "name": "Hubert Schösser / Gerhard Redl / Harald Winkler / Gerhard Haidacher",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "121511",
+          "name": "Mark Tout",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.87",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / George Farrell / Jason Wing / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "34139",
+          "name": "George Farrell",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.87",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / George Farrell / Jason Wing / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "130975",
+          "name": "Jason Wing",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.87",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / George Farrell / Jason Wing / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "92164",
+          "name": "Lennox Paul",
+          "noc": "GBR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.87",
+          "historicalTeam": {
+            "key": "GBR-1",
+            "name": "Mark Tout / George Farrell / Jason Wing / Lennox Paul",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "31742",
+          "name": "Kurt Einberger",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.91",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Thomas Bachler / Carsten Nentwig / Martin Schützenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "6544",
+          "name": "Thomas Bachler",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.91",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Thomas Bachler / Carsten Nentwig / Martin Schützenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "85308",
+          "name": "Carsten Nentwig",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.91",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Thomas Bachler / Carsten Nentwig / Martin Schützenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "107801",
+          "name": "Martin Schützenauer",
+          "noc": "AUT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "3:28.91",
+          "historicalTeam": {
+            "key": "AUT-2",
+            "name": "Kurt Einberger / Thomas Bachler / Carsten Nentwig / Martin Schützenauer",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "78266",
+          "name": "Christian Meili",
+          "noc": "SUI",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.33",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Christian Meili / René Schmidheiny / Gerry Löffler / Christian Reich",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "107065",
+          "name": "René Schmidheiny",
+          "noc": "SUI",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.33",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Christian Meili / René Schmidheiny / Gerry Löffler / Christian Reich",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "71008",
+          "name": "Gerry Löffler",
+          "noc": "SUI",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.33",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Christian Meili / René Schmidheiny / Gerry Löffler / Christian Reich",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "99641",
+          "name": "Christian Reich",
+          "noc": "SUI",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.33",
+          "historicalTeam": {
+            "key": "SUI-2",
+            "name": "Christian Meili / René Schmidheiny / Gerry Löffler / Christian Reich",
+            "noc": "SUI"
+          }
+        },
+        {
+          "id": "88985",
+          "name": "Sean Olsson",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.41",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / John Herbert / Dean Ward / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "47837",
+          "name": "John Herbert",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.41",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / John Herbert / Dean Ward / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "128712",
+          "name": "Dean Ward",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.41",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / John Herbert / Dean Ward / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "35189",
+          "name": "Paul Field",
+          "noc": "GBR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.41",
+          "historicalTeam": {
+            "key": "GBR-2",
+            "name": "Sean Olsson / John Herbert / Dean Ward / Paul Field",
+            "noc": "GBR"
+          }
+        },
+        {
+          "id": "50708",
+          "name": "Gunther Huber",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.42",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Gunther Huber / Antonio Tartaglia / Stefano Ticci / Bernhard Mair / Mirco Ruggiero",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Besättningsbyte under tävlingen; fem namngivna åkare"
+        },
+        {
+          "id": "118659",
+          "name": "Antonio Tartaglia",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.42",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Gunther Huber / Antonio Tartaglia / Stefano Ticci / Bernhard Mair / Mirco Ruggiero",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Besättningsbyte under tävlingen; fem namngivna åkare"
+        },
+        {
+          "id": "120242",
+          "name": "Stefano Ticci",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.42",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Gunther Huber / Antonio Tartaglia / Stefano Ticci / Bernhard Mair / Mirco Ruggiero",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Besättningsbyte under tävlingen; fem namngivna åkare"
+        },
+        {
+          "id": "73693",
+          "name": "Bernhard Mair",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.42",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Gunther Huber / Antonio Tartaglia / Stefano Ticci / Bernhard Mair / Mirco Ruggiero",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Besättningsbyte under tävlingen; fem namngivna åkare"
+        },
+        {
+          "id": "103352",
+          "name": "Mirco Ruggiero",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.42",
+          "historicalTeam": {
+            "key": "ITA-2",
+            "name": "Gunther Huber / Antonio Tartaglia / Stefano Ticci / Bernhard Mair / Mirco Ruggiero",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Besättningsbyte under tävlingen; fem namngivna åkare"
+        },
+        {
+          "id": "31151",
+          "name": "Jiri Dzmura",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.51",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Puskar / Pavel Polomsky / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "97625",
+          "name": "Pavel Puskar",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.51",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Puskar / Pavel Polomsky / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "95918",
+          "name": "Pavel Polomsky",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.51",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Puskar / Pavel Polomsky / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "61703",
+          "name": "Jan Kobian",
+          "noc": "CZE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.51",
+          "historicalTeam": {
+            "key": "CZE-1",
+            "name": "Jiri Dzmura / Pavel Puskar / Pavel Polomsky / Jan Kobian",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "71557",
+          "name": "Christopher Lori",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.56",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Christian Farstad / Sheridon Baptiste / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "34174",
+          "name": "Christian Farstad",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.56",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Christian Farstad / Sheridon Baptiste / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "7607",
+          "name": "Sheridon Baptiste",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.56",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Christian Farstad / Sheridon Baptiste / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "40265",
+          "name": "Glenroy Gilbert",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.56",
+          "historicalTeam": {
+            "key": "CAN-2",
+            "name": "Christopher Lori / Christian Farstad / Sheridon Baptiste / Glenroy Gilbert",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "72115",
+          "name": "Pierre Lueders",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.57",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David MacEachern / Jacek Pyc / Pascal Caron",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "72896",
+          "name": "David MacEachern",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.57",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David MacEachern / Jacek Pyc / Pascal Caron",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "97694",
+          "name": "Jacek Pyc",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.57",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David MacEachern / Jacek Pyc / Pascal Caron",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "18428",
+          "name": "Pascal Caron",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.57",
+          "historicalTeam": {
+            "key": "CAN-1",
+            "name": "Pierre Lueders / David MacEachern / Jacek Pyc / Pascal Caron",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "31864",
+          "name": "Zintis Ekmanis",
+          "noc": "LAT",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.81",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Boriss Artemjevs / Aldis Intlers / Didzis Skuska",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "5364",
+          "name": "Boriss Artemjevs",
+          "noc": "LAT",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.81",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Boriss Artemjevs / Aldis Intlers / Didzis Skuska",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "52229",
+          "name": "Aldis Intlers",
+          "noc": "LAT",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.81",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Boriss Artemjevs / Aldis Intlers / Didzis Skuska",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "111841",
+          "name": "Didzis Skuska",
+          "noc": "LAT",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.81",
+          "historicalTeam": {
+            "key": "LAT-1",
+            "name": "Zintis Ekmanis / Boriss Artemjevs / Aldis Intlers / Didzis Skuska",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "115400",
+          "name": "Dudley Stokes",
+          "noc": "JAM",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.96",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Winston Watt / Nelson Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        },
+        {
+          "id": "129024",
+          "name": "Winston Watt",
+          "noc": "JAM",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.96",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Winston Watt / Nelson Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        },
+        {
+          "id": "115398",
+          "name": "Nelson Stokes",
+          "noc": "JAM",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.96",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Winston Watt / Nelson Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        },
+        {
+          "id": "119855",
+          "name": "Wayne Thomas",
+          "noc": "JAM",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.96",
+          "historicalTeam": {
+            "key": "JAM-1",
+            "name": "Dudley Stokes / Winston Watt / Nelson Stokes / Wayne Thomas",
+            "noc": "JAM"
+          }
+        },
+        {
+          "id": "130498",
+          "name": "Randy Will",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.97",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Randy Will / Jeffrey Woodard / Joseph Sawyer / Christopher Coleman",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "131500",
+          "name": "Jeffrey Woodard",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.97",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Randy Will / Jeffrey Woodard / Joseph Sawyer / Christopher Coleman",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "106349",
+          "name": "Joseph Sawyer",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.97",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Randy Will / Jeffrey Woodard / Joseph Sawyer / Christopher Coleman",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "22341",
+          "name": "Christopher Coleman",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "3:29.97",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "Randy Will / Jeffrey Woodard / Joseph Sawyer / Christopher Coleman",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "80156",
+          "name": "Bruno Mingeon",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.04",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Bruno Mingeon / Philippe Tanchon / Gabriel Fourmigue / Eric Le Chanony",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "118381",
+          "name": "Philippe Tanchon",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.04",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Bruno Mingeon / Philippe Tanchon / Gabriel Fourmigue / Eric Le Chanony",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "36515",
+          "name": "Gabriel Fourmigue",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.04",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Bruno Mingeon / Philippe Tanchon / Gabriel Fourmigue / Eric Le Chanony",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "67493",
+          "name": "Eric Le Chanony",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.04",
+          "historicalTeam": {
+            "key": "FRA-2",
+            "name": "Bruno Mingeon / Philippe Tanchon / Gabriel Fourmigue / Eric Le Chanony",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "44096",
+          "name": "Fredrik Gustafsson",
+          "noc": "SWE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.32",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Jørgen Kruse / Lennart Westermark / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "64397",
+          "name": "Jørgen Kruse",
+          "noc": "SWE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.32",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Jørgen Kruse / Lennart Westermark / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "129836",
+          "name": "Lennart Westermark",
+          "noc": "SWE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.32",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Jørgen Kruse / Lennart Westermark / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "17027",
+          "name": "Hans Byberg",
+          "noc": "SWE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.32",
+          "historicalTeam": {
+            "key": "SWE-1",
+            "name": "Fredrik Gustafsson / Jørgen Kruse / Lennart Westermark / Hans Byberg",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "118050",
+          "name": "Naomi Takewaki",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.67",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Naomi Takewaki / Hiroyuki Oshima / Hiroshi Suzuki / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "89738",
+          "name": "Hiroyuki Oshima",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.67",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Naomi Takewaki / Hiroyuki Oshima / Hiroshi Suzuki / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "116813",
+          "name": "Hiroshi Suzuki",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.67",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Naomi Takewaki / Hiroyuki Oshima / Hiroshi Suzuki / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "88301",
+          "name": "Takashi Ohori",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.67",
+          "historicalTeam": {
+            "key": "JPN-1",
+            "name": "Naomi Takewaki / Hiroyuki Oshima / Hiroshi Suzuki / Takashi Ohori",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "97294",
+          "name": "Sandis Prusis",
+          "noc": "LAT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Juris Tone / Otomars Rihters / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "121022",
+          "name": "Juris Tone",
+          "noc": "LAT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Juris Tone / Otomars Rihters / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "100823",
+          "name": "Otomars Rihters",
+          "noc": "LAT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Juris Tone / Otomars Rihters / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "95516",
+          "name": "Adris Pluksna",
+          "noc": "LAT",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "3:30.81",
+          "historicalTeam": {
+            "key": "LAT-2",
+            "name": "Sandis Prusis / Juris Tone / Otomars Rihters / Adris Pluksna",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "77468",
+          "name": "Justin McDonald",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.02",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin McDonald / Adam Barclay / Scott Walker / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "7797",
+          "name": "Adam Barclay",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.02",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin McDonald / Adam Barclay / Scott Walker / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "128139",
+          "name": "Scott Walker",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.02",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin McDonald / Adam Barclay / Scott Walker / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "18579",
+          "name": "Glenn Carroll",
+          "noc": "AUS",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.02",
+          "historicalTeam": {
+            "key": "AUS-1",
+            "name": "Justin McDonald / Adam Barclay / Scott Walker / Glenn Carroll",
+            "noc": "AUS"
+          }
+        },
+        {
+          "id": "35693",
+          "name": "Christophe Flacher",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.18",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Thierry Tribondeau / Claude Dasse / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "121895",
+          "name": "Thierry Tribondeau",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.18",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Thierry Tribondeau / Claude Dasse / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "25467",
+          "name": "Claude Dasse",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.18",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Thierry Tribondeau / Claude Dasse / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "101264",
+          "name": "Max Robert",
+          "noc": "FRA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.18",
+          "historicalTeam": {
+            "key": "FRA-1",
+            "name": "Christophe Flacher / Thierry Tribondeau / Claude Dasse / Max Robert",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "39868",
+          "name": "Pasquale Gesuito",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.95",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Pasquale Gesuito / Paolo Canedi / Silvio Calcagno / Marcantonio Stiffi",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "17890",
+          "name": "Paolo Canedi",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.95",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Pasquale Gesuito / Paolo Canedi / Silvio Calcagno / Marcantonio Stiffi",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "17372",
+          "name": "Silvio Calcagno",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.95",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Pasquale Gesuito / Paolo Canedi / Silvio Calcagno / Marcantonio Stiffi",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "115224",
+          "name": "Marcantonio Stiffi",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "3:31.95",
+          "historicalTeam": {
+            "key": "ITA-1",
+            "name": "Pasquale Gesuito / Paolo Canedi / Silvio Calcagno / Marcantonio Stiffi",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "32534",
+          "name": "Florian Enache",
+          "noc": "ROU",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "ROU-1",
+            "name": "Florian Enache / Marian Chitescu / Iulian Pacioianu / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "20860",
+          "name": "Marian Chitescu",
+          "noc": "ROU",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "ROU-1",
+            "name": "Florian Enache / Marian Chitescu / Iulian Pacioianu / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "90439",
+          "name": "Iulian Pacioianu",
+          "noc": "ROU",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "ROU-1",
+            "name": "Florian Enache / Marian Chitescu / Iulian Pacioianu / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "30567",
+          "name": "Mihai Dumitrascu",
+          "noc": "ROU",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "3:32.18",
+          "historicalTeam": {
+            "key": "ROU-1",
+            "name": "Florian Enache / Marian Chitescu / Iulian Pacioianu / Mihai Dumitrascu",
+            "noc": "ROU"
+          }
+        },
+        {
+          "id": "116299",
+          "name": "Oleg Sukhorutsjenko",
+          "noc": "RUS",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.18",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhorutsjenko / Aidar Teregulov / Sergej Kruglov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "119252",
+          "name": "Aidar Teregulov",
+          "noc": "RUS",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.18",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhorutsjenko / Aidar Teregulov / Sergej Kruglov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "64345",
+          "name": "Sergej Kruglov",
+          "noc": "RUS",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.18",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhorutsjenko / Aidar Teregulov / Sergej Kruglov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "94120",
+          "name": "Oleg Petrov",
+          "noc": "RUS",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "3:33.18",
+          "historicalTeam": {
+            "key": "RUS-1",
+            "name": "Oleg Sukhorutsjenko / Aidar Teregulov / Sergej Kruglov / Oleg Petrov",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "12533",
+          "name": "Liston Bochette",
+          "noc": "PUR",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.02",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "Liston Bochette / José Ferrer / Jorge Bonnet / Douglas Rosado",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "35019",
+          "name": "José Ferrer",
+          "noc": "PUR",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.02",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "Liston Bochette / José Ferrer / Jorge Bonnet / Douglas Rosado",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "13257",
+          "name": "Jorge Bonnet",
+          "noc": "PUR",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.02",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "Liston Bochette / José Ferrer / Jorge Bonnet / Douglas Rosado",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "102511",
+          "name": "Douglas Rosado",
+          "noc": "PUR",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.02",
+          "historicalTeam": {
+            "key": "PUR-1",
+            "name": "Liston Bochette / José Ferrer / Jorge Bonnet / Douglas Rosado",
+            "noc": "PUR"
+          }
+        },
+        {
+          "id": "42951",
+          "name": "Albert Grimaldi",
+          "noc": "MON",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.62",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / David Tomatis / Pascal Camia / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "120910",
+          "name": "David Tomatis",
+          "noc": "MON",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.62",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / David Tomatis / Pascal Camia / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "17642",
+          "name": "Pascal Camia",
+          "noc": "MON",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.62",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / David Tomatis / Pascal Camia / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "10991",
+          "name": "Gilbert Bessi",
+          "noc": "MON",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "3:34.62",
+          "historicalTeam": {
+            "key": "MON-1",
+            "name": "Albert Grimaldi / David Tomatis / Pascal Camia / Gilbert Bessi",
+            "noc": "MON"
+          }
+        },
+        {
+          "id": "134879",
+          "name": "Aleksej Joukov",
+          "noc": "UKR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.32",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Aleksej Joukov / Andrej Petuskhov / Vasili Lantutsj / Aleksander Bortjuk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "94274",
+          "name": "Andrej Petuskhov",
+          "noc": "UKR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.32",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Aleksej Joukov / Andrej Petuskhov / Vasili Lantutsj / Aleksander Bortjuk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "66566",
+          "name": "Vasili Lantutsj",
+          "noc": "UKR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.32",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Aleksej Joukov / Andrej Petuskhov / Vasili Lantutsj / Aleksander Bortjuk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "13660",
+          "name": "Aleksander Bortjuk",
+          "noc": "UKR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.32",
+          "historicalTeam": {
+            "key": "UKR-1",
+            "name": "Aleksej Joukov / Andrej Petuskhov / Vasili Lantutsj / Aleksander Bortjuk",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "135215",
+          "name": "Zachary Zoller",
+          "noc": "ISV",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.65",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Zachary Zoller / Paul Zar / David Entwistle / Alexander Poe",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "133996",
+          "name": "Paul Zar",
+          "noc": "ISV",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.65",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Zachary Zoller / Paul Zar / David Entwistle / Alexander Poe",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "32742",
+          "name": "David Entwistle",
+          "noc": "ISV",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.65",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Zachary Zoller / Paul Zar / David Entwistle / Alexander Poe",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "95634",
+          "name": "Alexander Poe",
+          "noc": "ISV",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "3:35.65",
+          "historicalTeam": {
+            "key": "ISV-1",
+            "name": "Zachary Zoller / Paul Zar / David Entwistle / Alexander Poe",
+            "noc": "ISV"
+          }
+        },
+        {
+          "id": "112819",
+          "name": "Zoran Sokolovic",
+          "noc": "BIH",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.77",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zoran Sokolovic / Izet Haracic / Nizar Zaciragic / Igor Boras",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "45906",
+          "name": "Izet Haracic",
+          "noc": "BIH",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.77",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zoran Sokolovic / Izet Haracic / Nizar Zaciragic / Igor Boras",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "133633",
+          "name": "Nizar Zaciragic",
+          "noc": "BIH",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.77",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zoran Sokolovic / Izet Haracic / Nizar Zaciragic / Igor Boras",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "13389",
+          "name": "Igor Boras",
+          "noc": "BIH",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "3:39.77",
+          "historicalTeam": {
+            "key": "BIH-1",
+            "name": "Zoran Sokolovic / Izet Haracic / Nizar Zaciragic / Igor Boras",
+            "noc": "BIH"
+          }
+        },
+        {
+          "id": "109774",
+          "name": "Brian Shimer",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Bryan Leturgez / Karlos Kirby / Randy Jones",
+            "noc": "USA"
+          },
+          "historicalDetail": "Startade inte tredje åket (NTB)"
+        },
+        {
+          "id": "69053",
+          "name": "Bryan Leturgez",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Bryan Leturgez / Karlos Kirby / Randy Jones",
+            "noc": "USA"
+          },
+          "historicalDetail": "Startade inte tredje åket (NTB)"
+        },
+        {
+          "id": "60650",
+          "name": "Karlos Kirby",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Bryan Leturgez / Karlos Kirby / Randy Jones",
+            "noc": "USA"
+          },
+          "historicalDetail": "Startade inte tredje åket (NTB)"
+        },
+        {
+          "id": "55720",
+          "name": "Randy Jones",
+          "noc": "USA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalTeam": {
+            "key": "USA-2",
+            "name": "Brian Shimer / Bryan Leturgez / Karlos Kirby / Randy Jones",
+            "noc": "USA"
+          },
+          "historicalDetail": "Startade inte tredje åket (NTB)"
+        }
+      ]
+    }
+  ]
+}
