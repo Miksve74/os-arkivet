@@ -55,3 +55,30 @@ for(const [scope,url] of Object.entries(files)){
  }
 }
 console.log('RESULT SUPPLEMENT CHECK',events,'events',count,'rows');
+
+/* Audit the actual app renderer against every registered team result, on every deployment. */
+const begin=html.indexOf('const resultStatus='),end=html.indexOf('function bindResultPeople(',begin);
+assert(begin>=0&&end>begin,'team renderer functions missing');
+const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const render=new Function('esc','flagHTML','countryName','verifiedProfileIds','personIndex',html.slice(begin,end)+';return {fullResultsHTML,teamResultsHTML,historicAthensTeams};')(escapeText,()=>'',c=>c,new Map(),new Map());
+let teamEvents=0,teamRows=0,teamMembers=0,partialEvents=0;
+for(const url of Object.values(files)){
+ const d=JSON.parse(fs.readFileSync('public/'+url,'utf8'));
+ for(const e of d.events){
+  const relay=e.resultProfile==='cross-country-team';
+  const historical=e.rows.some(r=>r.historicalTeam?.key);
+  if(!relay&&!historical)continue;
+  const label=[url,e.title].join(' · ');
+  const keyed=e.rows.filter(r=>r.historicalTeam?.key).length;
+  if(historical&&keyed!==e.rows.length){partialEvents++;console.warn('PARTIAL TEAM METADATA:',label,keyed,'/',e.rows.length);}
+  const groupCount=new Set(e.rows.map((r,i)=>relay?r.noc:(r.historicalTeam?.key??'unassigned-'+i))).size;
+  const output=e.phaseFormat?(relay?render.teamResultsHTML(e):render.historicAthensTeams(e)):render.fullResultsHTML({...d,events:[e]});
+  assert(output.includes('team-result-table'),'not rendered as team: '+label);
+  assert.equal((output.match(/<tr>/g)||[]).length-1,groupCount,'team count mismatch: '+label);
+  assert.equal((output.match(/class="team-member"/g)||[]).length,e.rows.length,'lost participants: '+label);
+  const ranks=[...output.matchAll(/class="team-rank ([^"]*)"[^>]*>([^<]*)/g)].map(m=>[({gold:0,silver:1,bronze:2})[m[1]]??3,parseInt(m[2],10)||Infinity]);
+  for(let i=1;i<ranks.length;i++){const [a,b]=ranks[i-1],[c,f]=ranks[i];assert(c>a||c===a&&f>=b,'team ranks out of order: '+label);}
+  teamEvents++;teamRows+=groupCount;teamMembers+=e.rows.length;
+ }
+}
+console.log('TEAM DISPLAY AUDIT',Object.keys(files).length,'files;',teamEvents,'events;',teamRows,'teams;',teamMembers,'participants;',partialEvents,'partial metadata events');

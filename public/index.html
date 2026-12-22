@@ -429,26 +429,53 @@ function resultPerson(row){
  return id&&personIndex.has(id)?'<button type="button" class="drill" data-result-person="'+esc(id)+'">'+esc(row.name)+'</button>':esc(row.name);
 }
 function resultSections(e){if(!e.phaseFormat)return [e];const q=e.rows.map(r=>({...r,...r.qualification,stage:'qualification',medal:''})).sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity));const f=e.rows.filter(r=>r.stage==='final').sort((a,b)=>a.rank-b.rank);return [{...e,title:e.title+' – Final',date:e.phaseRules.finalDate,rows:f},{...e,title:e.title+' – Kval',date:e.phaseRules.qualificationDate,note:'',rows:q}];}
-function teamResultsHTML(e,country=''){
- const groups=new Map();for(const r of e.rows){if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r)}
- const teams=[...groups.values()].sort((a,b)=>(a[0].rank??Infinity)-(b[0].rank??Infinity));
- const show=teams.filter(g=>!country||g[0].noc===country),qual=teams.some(g=>g[0].teamQualification);
- return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+teams.length+' lag · '+e.rows.length+' åkare</p><div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Nation</th><th>Laguppställning</th><th>Lagtid</th>'+(qual?'<th>Kval (plats/tid)</th>':'')+'</tr></thead><tbody>'+show.map(g=>{const r=g[0];return '<tr><td class="fullResultPlace">'+esc(resultPlace(r))+'</td><td>'+flagHTML(r.noc)+esc(r.noc)+'</td><td>'+g.slice().sort((a,b)=>a.teamOrder-b.teamOrder).map(x=>'<div>'+esc(x.teamOrder)+'. '+resultPerson(x)+'</div>').join('')+'</td><td>'+esc(r.teamStage==='qualification'?'Ej till final':resultTime(r))+'</td>'+(qual?'<td>'+esc(r.teamQualification?r.teamQualification.rank+' · '+String(r.teamQualification.time).replace('.',','):'–')+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>'+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
-}
-function historicAthensTeams(e,country){
- const groups=new Map();
- for(const r of e.rows){const t=r.historicalTeam;let g=groups.get(t.key);if(!g){g={...t,rows:[]};groups.set(t.key,g)}g.rows.push(r)}
- const selected=[...groups.values()].filter(g=>!country||g.noc===country||g.rows.some(r=>r.noc===country));const marked=e.resultType!=='rank',tokyoGym=e.resultProfile==='tokyo-2020-gymnastics-team'||e.resultProfile==='tokyo-2020-gymnastics-group';
- return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+(e.resultProfile==='tokyo-2020-equestrian'?new Set(e.rows.map(r=>r.noc)).size:groups.size)+' lag/par · '+e.rows.length+' namngivna deltagare</p><div class="fullResultScroll"><table class="fullResultTable"><thead><tr><th>Plats</th><th>Lag / par</th><th>Deltagare</th>'+(marked?'<th>'+esc(e.resultLabel||(e.resultType==='score'?'Poäng':'Tid'))+'</th>':'')+'</tr></thead><tbody>'+selected.map(g=>{
-   const r=g.rows[0];return '<tr><td class="fullResultPlace">'+esc(tokyoGym&&r.status==='AC'?r.historicalDetail:resultPlace(r,e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results'))+'</td><td>'+flagHTML(g.noc)+esc(g.name)+'<br>'+esc(g.noc==='MIX'?'Mixlag':g.noc)+'</td><td>'+g.rows.map(a=>resultPerson(a)+' ('+esc(a.noc)+')'+(!tokyoGym&&a.historicalDetail?' · '+esc(a.historicalDetail):'')).join(' · ')+'</td>'+(marked?'<td class="fullResultTime">'+esc(resultTime(r))+'</td>':'')+'</tr>';
- }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
-}
+function teamSortRow(rows){
+  const rank=r=>r.rank!=null&&Number.isFinite(Number(r.rank))&&Number(r.rank)>0?Number(r.rank):Infinity;
+  const medal=r=>({Gold:0,Silver:1,Bronze:2})[r.medal]??3;
+  const compare=(a,b)=>medal(a)-medal(b)||rank(a)-rank(b)||0;
+  return rows.slice().sort(compare)[0];
+ }
+ function compareTeamRows(a,b){
+  const medal=r=>({Gold:0,Silver:1,Bronze:2})[r.medal]??3;
+  const rank=r=>r.rank!=null&&Number.isFinite(Number(r.rank))&&Number(r.rank)>0?Number(r.rank):Infinity;
+  return medal(a)-medal(b)||rank(a)-rank(b)||0;
+ }
+ function teamPlaceHTML(r){
+  const medal=({Gold:['gold','Guld'],Silver:['silver','Silver'],Bronze:['bronze','Brons']})[r.medal];
+  if(r.finalDns||r.rank==null&&!medal)return '<span class="team-status">'+esc(resultPlace(r,true))+'</span>';
+  const rank=r.rank!=null?String(r.rank)+(r.inferredRank?'*':''):'–';
+  return '<span class="team-rank '+(medal?medal[0]:'')+'"'+(medal?' aria-label="'+medal[1]+', plats '+esc(rank)+'"':'')+'>'+esc(rank)+'</span>'+(medal?'<span class="team-medal-label">'+medal[1]+'</span>':'');
+ }
+ function teamNationHTML(noc,name=''){
+  const nation=noc==='MIX'?'Mixlag':countryName(noc);
+  const title=name&&name!==nation&&name!==noc?'<span class="team-subtitle">'+esc(name)+'</span>':'';
+  return '<div class="team-nation">'+flagHTML(noc)+'<span>'+esc(nation)+'</span></div>'+title;
+ }
+ function teamRosterHTML(rows,ordered=false,showDetails=true,noc=''){
+  const members=rows.slice();if(ordered)members.sort((a,b)=>(a.teamOrder??Infinity)-(b.teamOrder??Infinity));
+  const list='<div class="team-roster-list"'+(members.length>6?' tabindex="0" role="region" aria-label="Laguppställning"':'')+'>'+members.map(r=>'<div class="team-member">'+(ordered&&r.teamOrder!=null?'<span class="team-order">'+esc(r.teamOrder)+'.</span>':'')+'<span>'+resultPerson(r)+(r.noc!==noc&&r.noc?'<small class="team-member-noc"> '+esc(r.noc)+'</small>':'')+(showDetails&&r.historicalDetail?'<small class="team-member-detail">'+esc(r.historicalDetail)+'</small>':'')+'</span></div>').join('')+'</div>';
+  return members.length>6?'<details class="team-roster"><summary><span>'+members.length+' deltagare</span><span class="team-roster-action">Visa lag</span></summary>'+list+'</details>':list;
+ }
+ function teamResultsHTML(e,country=''){
+  const groups=new Map();for(const r of e.rows){if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r)}
+  const teams=[...groups.values()].map(rows=>({rows,r:teamSortRow(rows)})).sort((a,b)=>compareTeamRows(a.r,b.r));
+  const show=teams.filter(g=>!country||g.r.noc===country),qual=teams.some(g=>g.r.teamQualification);
+  return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+teams.length+' lag · '+e.rows.length+' åkare</p><div class="fullResultScroll"><table class="fullResultTable team-result-table"><thead><tr><th>Plats</th><th>Nation</th><th>Laguppställning</th><th>Lagtid</th>'+(qual?'<th>Kval (plats/tid)</th>':'')+'</tr></thead><tbody>'+show.map(g=>{const r=g.r;return '<tr><td class="fullResultPlace">'+teamPlaceHTML(r)+'</td><td>'+teamNationHTML(r.noc)+'</td><td>'+teamRosterHTML(g.rows,true,false,r.noc)+'</td><td>'+esc(r.teamStage==='qualification'?'Ej till final':resultTime(r))+'</td>'+(qual?'<td>'+esc(r.teamQualification?r.teamQualification.rank+' · '+String(r.teamQualification.time).replace('.',','):'–')+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>'+(show.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
+ }
+ function historicAthensTeams(e,country){
+  const groups=new Map();
+  for(const [i,r] of e.rows.entries()){const t=r.historicalTeam||{key:'unassigned-'+i,noc:r.noc,name:''};let g=groups.get(t.key);if(!g){g={...t,rows:[]};groups.set(t.key,g)}g.rows.push(r)}
+  const selected=[...groups.values()].map(g=>({...g,r:teamSortRow(g.rows)})).filter(g=>!country||g.noc===country||g.rows.some(r=>r.noc===country)).sort((a,b)=>compareTeamRows(a.r,b.r));const marked=e.resultType!=='rank',tokyoGym=e.resultProfile==='tokyo-2020-gymnastics-team'||e.resultProfile==='tokyo-2020-gymnastics-group';
+  return '<article class="sportResult fullResultEvent"><h3>'+esc(e.title)+'</h3><p class="note">'+esc(e.date)+' · '+(e.resultProfile==='tokyo-2020-equestrian'?new Set(e.rows.map(r=>r.noc)).size:groups.size)+' lag/par · '+e.rows.length+' namngivna deltagare</p><div class="fullResultScroll"><table class="fullResultTable team-result-table"><thead><tr><th>Plats</th><th>Nation / lag</th><th>Deltagare</th>'+(marked?'<th>'+esc(e.resultLabel||(e.resultType==='score'?'Poäng':'Tid'))+'</th>':'')+'</tr></thead><tbody>'+selected.map(g=>{
+   const r=g.r;return '<tr><td class="fullResultPlace">'+(tokyoGym&&r.status==='AC'?'<span class="team-status">'+esc(r.historicalDetail)+'</span>':teamPlaceHTML(r))+'</td><td>'+teamNationHTML(g.noc,g.name)+'</td><td>'+teamRosterHTML(g.rows,false,!tokyoGym,g.noc)+'</td>'+(marked?'<td class="fullResultTime">'+esc(resultTime(r))+'</td>':'')+'</tr>';
+  }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
+ }
 function fullResultsHTML(d,country='',event=''){
  const selected=d.events.filter(e=>!event||e.event===event).flatMap(resultSections);
  return selected.map(e=>{
   if(e.resultProfile==='cross-country-team')return teamResultsHTML(e,country);
   const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results'||e.resultProfile==='london-1908-results'||e.resultProfile==='stockholm-1912-results'||e.resultProfile==='antwerp-1920-results'||e.resultProfile==='paris-1924-results'||e.resultProfile==='amsterdam-1928-results'||e.resultProfile==='los-angeles-1932-results'||e.resultProfile==='berlin-1936-results'||e.resultProfile==='london-1948-results'||e.resultProfile==='helsinki-1952-results'||e.resultProfile==='melbourne-1956-results'||e.resultProfile==='rome-1960-results'||e.resultProfile==='tokyo-1964-results'||e.resultProfile==='mexico-1968-results'||e.resultProfile==='munich-1972-results'||e.resultProfile==='montreal-1976-results'||e.resultProfile==='moscow-1980-results'||e.resultProfile==='los-angeles-1984-results'||e.resultProfile==='seoul-1988-results'||e.resultProfile==='barcelona-1992-results'||e.resultProfile==='atlanta-1996-results'||e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results';
-  if((e.resultProfile==='athens-1896-results'||parisHistorical||(e.resultProfile?.startsWith('tokyo-2020-')||e.resultProfile==='paris-2024-verified'||e.resultProfile==='milano-cortina-2026-verified'||e.resultProfile==='beijing-2022-verified'||e.resultProfile==='pyeongchang-2018-verified'||e.resultProfile==='vancouver-2010-verified'||e.resultProfile==='sochi-2014-biathlon-relay-verified'||e.resultProfile==='sochi-2014-figure-skating-verified'||e.resultProfile==='sochi-2014-skating-team-verified'||e.resultProfile==='sochi-2014-sliding-jumping-verified'||e.resultProfile==='sochi-2014-final-verified'))&&e.rows[0]?.historicalTeam)return historicAthensTeams(e,country);
+   if(e.rows.some(r=>r.historicalTeam?.key))return historicAthensTeams(e,country);
   const all=e.rows,rows=all.filter(r=>!country||r.noc===country);
   const athens=parisHistorical||e.resultProfile==='athens-1896-athletics'||e.resultProfile==='athens-1896-results',withHeats=athens&&all.some(r=>r.heat),withDetails=(parisHistorical||e.resultProfile==='athens-1896-results'||(e.resultProfile?.startsWith('tokyo-2020-')||e.resultProfile==='paris-2024-verified'||e.resultProfile==='milano-cortina-2026-verified'||e.resultProfile==='beijing-2022-verified'||e.resultProfile==='pyeongchang-2018-verified'||e.resultProfile==='vancouver-2010-verified'||e.resultProfile==='sochi-2014-sliding-jumping-verified'||e.resultProfile==='sochi-2014-final-verified'))&&all.some(r=>r.historicalDetail);
   function heatLabel(r){if(!r.heat)return '–';const h=r.heat;return 'Heat '+h.number+(h.rank?' · plats '+h.rank:'')+(h.time?' · '+String(h.time).replace('.',','):'');}
