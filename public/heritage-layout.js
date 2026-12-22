@@ -572,6 +572,186 @@
     "alt": "En viktkastare med båda händerna på handtaget till en tung järnvikt i kastcirkeln.",
     "width": 1200,
     "height": 800
+  },
+  "Diskuskastning i grekisk stil": {
+    "file": "diskus-grekisk-stil.webp",
+    "alt": "Diskuskastare på ett sluttande underlag med diskusen i höger hand.",
+    "width": 1200,
+    "height": 800
+  },
+  "Vikbar kajak – enmansbåt, 10 km": {
+    "file": "vikbar-kajak-k1.webp",
+    "alt": "En paddlare i en vikbar dukklädd kajak med dubbelbladig paddel.",
+    "width": 1200,
+    "height": 800
+  },
+  "Vikbar kajak – tvåmansbåt, 10 km": {
+    "file": "vikbar-kajak-k2.webp",
+    "alt": "Två paddlare i en dukklädd tvåmanskajak med varsin dubbelbladig paddel.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kajak K1 – 10 000 meter": {
+    "file": "kajak-k1-10000m.webp",
+    "alt": "En ensam tävlingspaddlare i en smal kajak på en långdistansbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kajak K2 – 10 000 meter": {
+    "file": "kajak-k2-10000m.webp",
+    "alt": "Två tävlingspaddlare i en lång smal kajak med dubbelbladiga paddlar.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kanadensare C2 – 10 000 meter": {
+    "file": "kanadensare-c2-10000m.webp",
+    "alt": "Två knästående kanotister paddlar med enkelbladiga paddlar i en öppen kanot.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – O-jolle": {
+    "file": "segling-o-jolle.webp",
+    "alt": "En ensam seglare i en träbyggd O-jolle med ett trekantigt storsegel.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Firefly": {
+    "file": "segling-firefly.webp",
+    "alt": "En ensam seglare kappseglar i en Fireflyjolle med storsegel och fock.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Starbåt": {
+    "file": "segling-starbat.webp",
+    "alt": "Två seglare kappseglar i en Starbåt med storsegel och fock.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Tempest": {
+    "file": "segling-tempest.webp",
+    "alt": "Två seglare i en Tempestkölbåt, en utanför relingen i trapets.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Tornado": {
+    "file": "segling-tornado.webp",
+    "alt": "Två seglare på en Tornadokatamaran med två parallella skrov.",
+    "width": 1200,
+    "height": 800
+  },
+  "Alpinism – olympiskt hederspris": {
+    "file": "alpinism-hederspris.webp",
+    "alt": "Bergsbestigare med rep och isyxor på en snöklädd bergssluttning.",
+    "width": 1200,
+    "height": 800
+  },
+  "Aeronautik – olympiskt hederspris": {
+    "file": "aeronautik-hederspris.webp",
+    "alt": "Ett tidigt segelflygplan med långa vingar flyger över berg.",
+    "width": 1200,
+    "height": 800
+  },
+  "Singlestick – käppfäktning": {
+    "file": "singlestick.webp",
+    "alt": "Två utövare i historiska fäktmasker möts med träkäppar och handskydd.",
+    "width": 1200,
+    "height": 800
+  },
+  "Värja för fäktmästare": {
+    "file": "varja-faktmastare.webp",
+    "alt": "Två äldre tiders fäktmästare möts med värja utomhus.",
+    "width": 1200,
+    "height": 800
+  },
+  "Värja – mästare och amatörer": {
+    "file": "varja-mastare-amatorer.webp",
+    "alt": "Två värjfäktare möts med domare och åskådare i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "Tumbling": {
+    "file": "tumbling.webp",
+    "alt": "En gymnast mitt i en akrobatisk volt på ett golv utan handredskap.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hopp över sidohäst": {
+    "file": "hopp-sidohast.webp",
+    "alt": "En gymnast gör ett hopp över en tvärställd gymnastikhäst utan byglar.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastisk mångkamp med friidrott": {
+    "file": "gymnastik-friidrott.webp",
+    "alt": "En gymnast utför en övning i barr, medan andra tävlingsredskap syns i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik – redskapsmångkamp i juli": {
+    "file": "gymnastik-redskapsmangkamp-juli.webp",
+    "alt": "En gymnast utför ett moment i räck på en utomhusplats för gymnastik.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik – friidrottens tremångkamp": {
+    "file": "gymnastik-friidrott-tremangkamp.webp",
+    "alt": "En deltagare i friidrottens tremångkamp utför en kulstötning.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik – fyrredskapsmångkamp i oktober": {
+    "file": "gymnastik-fyrredskap-oktober.webp",
+    "alt": "En gymnast arbetar på en historisk läderklädd häst med gymnastikredskap i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "Laggymnastik med friidrott": {
+    "file": "laggymnastik-friidrott.webp",
+    "alt": "Gymnaster från en förening förbereder sig för lagmångkamp med redskap och friidrott.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hinderlöpning 2 500 meter": {
+    "file": "hinderlopning-2500m.webp",
+    "alt": "Löpare passerar ett lågt stenstaket i en tidig hinderlöpning.",
+    "width": 1200,
+    "height": 800
+  },
+  "Medleystafett 1 600 meter": {
+    "file": "medleystafett-1600m.webp",
+    "alt": "Två stafettlöpare växlar genom beröring utan stafettpinne.",
+    "width": 1200,
+    "height": 800
+  },
+  "Laglöpning på bana": {
+    "file": "laglopning-bana.webp",
+    "alt": "En grupp löpare tävlar på bana i en tidig lagtävling.",
+    "width": 1200,
+    "height": 800
+  },
+  "Spjutkastning – fri stil": {
+    "file": "spjutkastning-fri-stil.webp",
+    "alt": "En spjutkastare förbereder ett kast med historiskt spjut.",
+    "width": 1200,
+    "height": 800
+  },
+  "All-around championship – tiokampens föregångare": {
+    "file": "all-around-championship.webp",
+    "alt": "En mångkampare tävlar i stavhopp på en regnvåt idrottsplats.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 10 kilometer – damer": {
+    "file": "gang-10km-damer.webp",
+    "alt": "Kvinnliga tävlingsgångare på en väg under tidigt 1990-tal.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 50 kilometer – herrar": {
+    "file": "gang-50km-herrar.webp",
+    "alt": "Manliga tävlingsgångare under ett långt lopp på landsväg.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
