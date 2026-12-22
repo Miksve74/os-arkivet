@@ -6,7 +6,7 @@ const profile="nagano-1998-verified";
 const fields=["id","name","noc","rank","status","medal","time","score","historicalTeam","historicalDetail"];
 const pick=r=>fields.map(k=>r[k]??null);
 const digest=rows=>createHash("sha256").update(JSON.stringify(rows.map(pick))).digest("hex");
-function rankedNaganoDQ(d,e,r){return d.year==="1998"&&d.season==="Winter"&&d.sport==="Short Track Speed Skating"&&e.resultProfile===profile&&r.status==="DSQ"&&Number.isSafeInteger(r.rank)&&r.rank>3&&r.historicalDetail?.includes("officiell slutplacering");}
+function rankedNaganoDQ(d,e,r){return d.year==="1998"&&d.season==="Winter"&&["Short Track Speed Skating","Snowboarding","Freestyle Skiing"].includes(d.sport)&&e.resultProfile===profile&&["DSQ","DNS","DNF"].includes(r.status)&&Number.isSafeInteger(r.rank)&&r.rank>3&&r.historicalDetail?.includes("officiell slutplacering");}
 function validateNagano(d,e){
  if(e.resultProfile!==profile)return false;
  const a=evidence[e.event],elig=d.year==='1998'&&d.season==='Winter'&&d.sport!=='Cross Country Skiing'&&a?.sport===d.sport;
