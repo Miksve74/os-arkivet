@@ -1,3 +1,4 @@
+const {validateInnsbruck,rankedInnsbruckDQ}=require("../results-pipeline/innsbruck-certified.cjs");
 const {validateLakePlacid,rankedLakePlacidDQ}=require("../results-pipeline/lake-placid-certified.cjs");
 const {validateSarajevo,rankedSarajevoDQ}=require("../results-pipeline/sarajevo-certified.cjs");
 const {validateCalgary,rankedCalgaryDQ}=require("../results-pipeline/calgary-certified.cjs");
@@ -38,21 +39,22 @@ for(const [scope,url] of Object.entries(files)){
   const turin=validateTurin(d,e);
   const saltLake=validateSaltLake(d,e);
   const nagano=validateNagano(d,e);
+  const innsbruck=validateInnsbruck(d,e);
   const lakePlacid=validateLakePlacid(d,e);
   const sarajevo=validateSarajevo(d,e);
   const calgary=validateCalgary(d,e);
   const albertville=validateAlbertville(d,e);
   const lillehammer=validateLillehammer(d,e);
-  const milano=lakePlacid||sarajevo||calgary||albertville||lillehammer||nagano||saltLake||turin||vancouver||validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
+  const milano=innsbruck||lakePlacid||sarajevo||calgary||albertville||lillehammer||nagano||saltLake||turin||vancouver||validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
   if(!milano&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(d.sport)))validateMassStart(d,e);
   validateTeam(d,e);
   const athens=milano||validateParis2024(d,e)||validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
   const ids=new Set();
   for(const r of e.rows){
-   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||((vancouver||turin||saltLake||nagano||lillehammer||albertville||calgary||sarajevo||lakePlacid)&&r.status==='NQ')),'invalid row/status');
+   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||((vancouver||turin||saltLake||nagano||lillehammer||albertville||calgary||sarajevo||lakePlacid||innsbruck)&&r.status==='NQ')),'invalid row/status');
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
-   if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r)&&!rankedSaltLakeDQ(d,e,r)&&!rankedNaganoDQ(d,e,r)&&!rankedLillehammerDQ(d,e,r)&&!rankedAlbertvilleDQ(d,e,r)&&!rankedCalgaryDQ(d,e,r)&&!rankedSarajevoDQ(d,e,r)&&!rankedLakePlacidDQ(d,e,r))assert(r.rank==null,'non-finisher has rank');
+   if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r)&&!rankedSaltLakeDQ(d,e,r)&&!rankedNaganoDQ(d,e,r)&&!rankedLillehammerDQ(d,e,r)&&!rankedAlbertvilleDQ(d,e,r)&&!rankedCalgaryDQ(d,e,r)&&!rankedSarajevoDQ(d,e,r)&&!rankedLakePlacidDQ(d,e,r)&&!rankedInnsbruckDQ(d,e,r))assert(r.rank==null,'non-finisher has rank');
    if(r.medal)assert(r.medal===({1:'Gold',2:'Silver',3:'Bronze'})[r.rank]||require('../results-pipeline/stockholm-1912-rosters.cjs').stockholmMedalAllowed(d,e,r)||historicMedalAllowed(d,e,r),'medal/rank mismatch');
    count++;
   }
