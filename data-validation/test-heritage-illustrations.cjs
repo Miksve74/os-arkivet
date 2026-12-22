@@ -25,6 +25,7 @@ for(const [title,art] of Object.entries(inventory)){
  assert(/^[a-z0-9-]+\.webp$/.test(art.file),'Invalid file '+art.file);
  assert(!files.has(art.file),'Duplicate illustration '+art.file); files.add(art.file);
  assert(art.alt?.trim(),'Missing alt text '+title);
+ if(art.width!==undefined || art.height!==undefined){ assert.equal(art.width,1200); assert.equal(art.height,800); }
  const data=fs.readFileSync(path.join(publicDir,'heritage-illustrations',art.file));
  assert(data.length>10000,'Invalid image length '+art.file);
  assert.equal(data.toString('ascii',0,4),'RIFF');

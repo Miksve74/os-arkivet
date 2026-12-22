@@ -17,7 +17,7 @@ assert set(inventory).issubset(photo_by_title)
 assert len({art["file"] for art in inventory.values()})==len(inventory)
 # Full inventory checked for existence and decode. Exercise latest batch plus early regression samples on each viewport.
 all_art=[(title,art["file"].removesuffix(".webp"),photo_by_title[title]!="pending") for title,art in inventory.items()]
-pilot=list(dict.fromkeys(all_art[:3]+all_art[-10:]))
+pilot=list(dict.fromkeys(all_art[:3]+all_art[-30:]))
 checks = []
 def verify_width(page, name):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"{name}: global horizontal overflow"
@@ -49,7 +49,7 @@ with sync_playwright() as pw:
         verify_width(page,name+" landing")
         if name=="desktop":
             # Decode every generated image in fresh groups, including lazy/offscreen content.
-            assert page.evaluate("""async (files) => { for(let i=0;i<files.length;i+=8){ const ok=await Promise.all(files.slice(i,i+8).map(url=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(img.naturalWidth>0);img.onerror=()=>resolve(false);img.src=url;})));if(ok.some(x=>!x))return false;}return true;}""",["./heritage-illustrations/"+art["file"] for art in inventory.values()])
+            assert page.evaluate("""async (files) => { for(let i=0;i<files.length;i+=8){ const ok=await Promise.all(files.slice(i,i+8).map(url=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(img.naturalWidth>0 && (!url.width || img.naturalWidth===url.width) && (!url.height || img.naturalHeight===url.height));img.onerror=()=>resolve(false);img.src=url.src;})));if(ok.some(x=>!x))return false;}return true;}""",[{"src":"./heritage-illustrations/"+art["file"],"width":art.get("width"),"height":art.get("height")} for art in inventory.values()])
         page.screenshot(path=str(out/f"{name}-home.png"),animations="disabled")
         for title,slug,archival in pilot:
             card=show_article(page,title)

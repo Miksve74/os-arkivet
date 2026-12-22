@@ -98,6 +98,132 @@
     "alt": "Historisk tolkning av ett av de stående hoppen i trestegsgrenen omkring 1904.",
     "width": 1200,
     "height": 800
+  },
+  "Spjutkastning med båda händerna": {
+    "file": "spjutkastning-bada-hander.webp",
+    "alt": "En friidrottare förbereder ett spjutkast med vänster hand på en tidstypisk tävlingsarena.",
+    "width": 1200,
+    "height": 800
+  },
+  "Diskuskastning med båda händerna": {
+    "file": "diskuskastning-bada-hander.webp",
+    "alt": "En diskuskastare med diskusen i vänster hand i en kastcirkel omkring 1912.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kulstötning med båda händerna": {
+    "file": "kulstotning-bada-hander.webp",
+    "alt": "En kulstötare håller kulan vid vänster sida av halsen inför en stöt omkring 1912.",
+    "width": 1200,
+    "height": 800
+  },
+  "Klubbsvingning": {
+    "file": "klubbsvingning.webp",
+    "alt": "En gymnast utför en övning med två träklubbor i en äldre gymnastiksal.",
+    "width": 1200,
+    "height": 800
+  },
+  "Tandemsprint": {
+    "file": "tandemsprint.webp",
+    "alt": "Två cyklister trampar gemensamt på en tandemcykel på en äldre velodrom.",
+    "width": 1200,
+    "height": 800
+  },
+  "Höjdhopp till häst": {
+    "file": "hojdhopp-till-hast.webp",
+    "alt": "En häst och ryttare hoppar över ett högt hinder på en ridbana omkring 1900.",
+    "width": 1200,
+    "height": 800
+  },
+  "Längdhopp till häst": {
+    "file": "langdhopp-till-hast.webp",
+    "alt": "En häst och ryttare hoppar över ett brett vattenhinder omkring 1900.",
+    "width": 1200,
+    "height": 800
+  },
+  "Specialfigurer på skridskor": {
+    "file": "specialfigurer-skridskor.webp",
+    "alt": "En konståkare tecknar kurvor i isen med skridskoskäret i en ishall omkring 1908.",
+    "width": 1200,
+    "height": 800
+  },
+  "Konstsim – solo": {
+    "file": "konstsim-solo.webp",
+    "alt": "En ensam konstsimmare utför en armrörelse i en bassäng i 1980-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Olympiska konsttävlingar": {
+    "file": "olympiska-konsttavlingar.webp",
+    "alt": "En jury bedömer idrottsmåleri och en modell av en idrottsarena i ett 1930-talsgalleri.",
+    "width": 1200,
+    "height": 800
+  },
+  "Speedskiing": {
+    "file": "speedskiing.webp",
+    "alt": "En skidåkare i aerodynamisk dräkt och hjälm åker rakt nedför en brant snösluttning.",
+    "width": 1200,
+    "height": 800
+  },
+  "400 meter bröstsim": {
+    "file": "400-meter-brostsim.webp",
+    "alt": "Bröstsimmare tävlar i en utomhusbassäng i början av 1900-talet.",
+    "width": 1200,
+    "height": 800
+  },
+  "200 meter lagsimning": {
+    "file": "200-meter-lagsimning.webp",
+    "alt": "Simmare tävlar individuellt i en vattenbana i Seine omkring 1900.",
+    "width": 1200,
+    "height": 800
+  },
+  "Cykling i tolv timmar": {
+    "file": "cykling-tolv-timmar.webp",
+    "alt": "Två uthållighetscyklister kämpar i regnet på en äldre velodrom.",
+    "width": 1200,
+    "height": 800
+  },
+  "100 kilometer bancykling": {
+    "file": "100-km-bancykling.webp",
+    "alt": "En rad bancyklister håller tempo på en velodrom i tidig 1900-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "50 kilometer bancykling": {
+    "file": "50-km-bancykling.webp",
+    "alt": "Bancyklister spurtar mot mållinjen på en velodrom i 1920-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik enligt svenska systemet": {
+    "file": "gymnastik-svenska-systemet.webp",
+    "alt": "En gymnastiktrupp utför koordinerade armövningar på en gräsplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik enligt fria systemet": {
+    "file": "gymnastik-fria-systemet.webp",
+    "alt": "En gymnastiktrupp utför en gemensam utfallsrörelse med armarna utsträckta.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gymnastik enligt europeiska systemet": {
+    "file": "gymnastik-europeiska-systemet.webp",
+    "alt": "Gymnaster övar på barr och häst enligt äldre redskapsgymnastik.",
+    "width": 1200,
+    "height": 800
+  },
+  "Terränglöpning – individuellt och lag": {
+    "file": "terranglopning.webp",
+    "alt": "Löpare springer i grupp längs en ojämn stig i 1920-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "60 meter löpning utomhus": {
+    "file": "60-meter-lopning.webp",
+    "alt": "Sprinters accelererar från start på en äldre utomhusbana.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
