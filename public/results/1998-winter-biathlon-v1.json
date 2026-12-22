@@ -1,0 +1,4909 @@
+{
+  "schema": 1,
+  "year": "1998",
+  "season": "Winter",
+  "sport": "Biathlon",
+  "source": "IBU:s officiella resultatarkiv, Nagano 1998.",
+  "events": [
+    {
+      "event": "Biathlon Men's 20 kilometres",
+      "title": "20 km, herrar",
+      "date": "1998-02-11",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SMIN",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "45571",
+          "name": "Halvard Hanevold",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "56:14.4",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "18506",
+          "name": "Pieralberto Carrara",
+          "noc": "ITA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "56:21.9",
+          "historicalDetail": "Bom: 0+0+0+0"
+        },
+        {
+          "id": "6217",
+          "name": "Alexei Aidarov",
+          "noc": "BLR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "56:46.5",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "76069",
+          "name": "Ivan Masarik",
+          "noc": "CZE",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "57:30.7",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "15047",
+          "name": "Ilmars Bricis",
+          "noc": "LAT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "58:15.1",
+          "historicalDetail": "Bom: 0+1+2+0"
+        },
+        {
+          "id": "43154",
+          "name": "Ricco Gross",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "58:15.4",
+          "historicalDetail": "Bom: 0+0+1+0"
+        },
+        {
+          "id": "11951",
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "58:16.8",
+          "historicalDetail": "Bom: 1+0+2+1"
+        },
+        {
+          "id": "108598",
+          "name": "Peter Sendel",
+          "noc": "GER",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "58:30.3",
+          "historicalDetail": "Bom: 1+0+0+0"
+        },
+        {
+          "id": "103921",
+          "name": "Oleg Ryzhenkov",
+          "noc": "BLR",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "58:31.3",
+          "historicalDetail": "Bom: 0+1+0+1"
+        },
+        {
+          "id": "11950",
+          "name": "Dag Bjoerndalen",
+          "noc": "NOR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "58:34.7",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "40788",
+          "name": "Tomas Globocnik",
+          "noc": "SLO",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "58:55.5",
+          "historicalDetail": "Bom: 1+1+0+0"
+        },
+        {
+          "id": "42601",
+          "name": "Ludwig Gredler",
+          "noc": "AUT",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "58:56.5",
+          "historicalDetail": "Bom: 1+0+0+2"
+        },
+        {
+          "id": "105939",
+          "name": "Vadim Sashurin",
+          "noc": "BLR",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "59:08.6",
+          "historicalDetail": "Bom: 1+0+1+0"
+        },
+        {
+          "id": "116195",
+          "name": "Kyoji Suga",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "59:15.6",
+          "historicalDetail": "Bom: 1+0+0+1"
+        },
+        {
+          "id": "118599",
+          "name": "Sergei Sen. Tarasov",
+          "noc": "RUS",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "59:24.3",
+          "historicalDetail": "Bom: 1+0+2+1"
+        },
+        {
+          "id": "35539",
+          "name": "Sven Fischer",
+          "noc": "GER",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "59:26.1",
+          "historicalDetail": "Bom: 1+0+1+1"
+        },
+        {
+          "id": "83688",
+          "name": "Pavel Mouslimov",
+          "noc": "RUS",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "59:26.5",
+          "historicalDetail": "Bom: 0+1+1+1"
+        },
+        {
+          "id": "96741",
+          "name": "Janno Prants",
+          "noc": "EST",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "59:38.3",
+          "historicalDetail": "Bom: 1+0+1+0"
+        },
+        {
+          "id": "4124",
+          "name": "Frode Andresen",
+          "noc": "NOR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "59:51.0",
+          "historicalDetail": "Bom: 1+1+1+2"
+        },
+        {
+          "id": "71016",
+          "name": "Mikael Loefgren",
+          "noc": "SWE",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:00.3",
+          "historicalDetail": "Bom: 0+2+0+0"
+        },
+        {
+          "id": "19082",
+          "name": "Rene Cattarinussi",
+          "noc": "ITA",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:00.5",
+          "historicalDetail": "Bom: 2+1+0+0"
+        },
+        {
+          "id": "95722",
+          "name": "Raphael Poiree",
+          "noc": "FRA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:08.4",
+          "historicalDetail": "Bom: 0+0+2+0"
+        },
+        {
+          "id": "97677",
+          "name": "Paavo Puurunen",
+          "noc": "FIN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:11.7",
+          "historicalDetail": "Bom: 1+1+1+0"
+        },
+        {
+          "id": "93497",
+          "name": "Wolfgang Perner",
+          "noc": "AUT",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:14.1",
+          "historicalDetail": "Bom: 0+1+1+2"
+        },
+        {
+          "id": "42321",
+          "name": "Aleksander Grajf",
+          "noc": "SLO",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:18.2",
+          "historicalDetail": "Bom: 1+1+0+0"
+        },
+        {
+          "id": "102908",
+          "name": "Wolfgang Rottmann",
+          "noc": "AUT",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:23.5",
+          "historicalDetail": "Bom: 0+1+0+1"
+        },
+        {
+          "id": "98407",
+          "name": "Ville Raikkonen",
+          "noc": "FIN",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:25.3",
+          "historicalDetail": "Bom: 0+0+1+2"
+        },
+        {
+          "id": "78163",
+          "name": "Hironao Meguro",
+          "noc": "JPN",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:38.2",
+          "historicalDetail": "Bom: 1+0+1+0"
+        },
+        {
+          "id": "96171",
+          "name": "Alexandr Popov",
+          "noc": "BLR",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:39.6",
+          "historicalDetail": "Bom: 0+2+0+1"
+        },
+        {
+          "id": "63615",
+          "name": "Wojciech Kozub",
+          "noc": "POL",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:41.1",
+          "historicalDetail": "Bom: 1+1+1+1"
+        },
+        {
+          "id": "13601",
+          "name": "Dimitri Borovik",
+          "noc": "EST",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:07.7",
+          "historicalDetail": "Bom: 1+0+1+1"
+        },
+        {
+          "id": "131899",
+          "name": "Jan Wuestenfeld",
+          "noc": "GER",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:07.9",
+          "historicalDetail": "Bom: 0+0+2+2"
+        },
+        {
+          "id": "28828",
+          "name": "Michael Dixon",
+          "noc": "GBR",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:08.0",
+          "historicalDetail": "Bom: 0+1+0+0"
+        },
+        {
+          "id": "49608",
+          "name": "Jiri Holubec",
+          "noc": "CZE",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:08.8",
+          "historicalDetail": "Bom: 1+1+0+0"
+        },
+        {
+          "id": "29857",
+          "name": "Vladimir Drachev",
+          "noc": "RUS",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:13.9",
+          "historicalDetail": "Bom: 1+2+1+2"
+        },
+        {
+          "id": "122048",
+          "name": "Alexandr Tropnikov",
+          "noc": "KGZ",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:17.7",
+          "historicalDetail": "Bom: 0+1+1+0"
+        },
+        {
+          "id": "84410",
+          "name": "Jekabs Nakums",
+          "noc": "LAT",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:40.1",
+          "historicalDetail": "Bom: 4+0+1+0"
+        },
+        {
+          "id": "72984",
+          "name": "Lubomir Machyniak",
+          "noc": "SVK",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:43.7",
+          "historicalDetail": "Bom: 1+0+1+2"
+        },
+        {
+          "id": "65051",
+          "name": "Fredrik Kuoppa",
+          "noc": "SWE",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:59.2",
+          "historicalDetail": "Bom: 0+0+1+1"
+        },
+        {
+          "id": "101263",
+          "name": "Julien Robert",
+          "noc": "FRA",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:01.6",
+          "historicalDetail": "Bom: 0+1+0+0"
+        },
+        {
+          "id": "90798",
+          "name": "Wilfried Pallhuber",
+          "noc": "ITA",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:07.7",
+          "historicalDetail": "Bom: 2+1+2+0"
+        },
+        {
+          "id": "44905",
+          "name": "Jay Hakkinen",
+          "noc": "USA",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:10.3",
+          "historicalDetail": "Bom: 1+1+0+2"
+        },
+        {
+          "id": "7858",
+          "name": "Liutauras Barila",
+          "noc": "LTU",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:12.2",
+          "historicalDetail": "Bom: 1+0+3+1"
+        },
+        {
+          "id": "88355",
+          "name": "Kalju Ojaste",
+          "noc": "EST",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:15.7",
+          "historicalDetail": "Bom: 2+0+2+0"
+        },
+        {
+          "id": "58267",
+          "name": "Atsushi Kazama",
+          "noc": "JPN",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:23.5",
+          "historicalDetail": "Bom: 1+1+1+1"
+        },
+        {
+          "id": "30891",
+          "name": "Thierry Dusserre",
+          "noc": "FRA",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:26.6",
+          "historicalDetail": "Bom: 0+1+0+0"
+        },
+        {
+          "id": "110415",
+          "name": "Tomasz Sikora",
+          "noc": "POL",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:39.9",
+          "historicalDetail": "Bom: 1+0+1+3"
+        },
+        {
+          "id": "134962",
+          "name": "Wieslaw Ziemianin",
+          "noc": "POL",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:39.9",
+          "historicalDetail": "Bom: 2+1+1+0"
+        },
+        {
+          "id": "91139",
+          "name": "Dmitriy Pantov",
+          "noc": "KAZ",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:10.5",
+          "historicalDetail": "Bom: 1+2+0+2"
+        },
+        {
+          "id": "27721",
+          "name": "Vyacheslav Derkach",
+          "noc": "UKR",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:14.6",
+          "historicalDetail": "Bom: 3+1+0+0"
+        },
+        {
+          "id": "19521",
+          "name": "Jean Marc Chabloz",
+          "noc": "SUI",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:41.0",
+          "historicalDetail": "Bom: 1+1+1+1"
+        },
+        {
+          "id": "52842",
+          "name": "Valeri Ivanov",
+          "noc": "KAZ",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:55.9",
+          "historicalDetail": "Bom: 3+2+0+2"
+        },
+        {
+          "id": "125544",
+          "name": "Pavel Vavilov",
+          "noc": "RUS",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:59.4",
+          "historicalDetail": "Bom: 1+2+3+1"
+        },
+        {
+          "id": "34321",
+          "name": "Patrick Favre",
+          "noc": "ITA",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "1:04:10.5",
+          "historicalDetail": "Bom: 1+3+3+0"
+        },
+        {
+          "id": "24503",
+          "name": "Steve Cyr",
+          "noc": "CAN",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "1:04:12.9",
+          "historicalDetail": "Bom: 0+3+1+2"
+        },
+        {
+          "id": "38440",
+          "name": "Petr Garabik",
+          "noc": "CZE",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "1:04:28.8",
+          "historicalDetail": "Bom: 2+2+0+2"
+        },
+        {
+          "id": "48372",
+          "name": "Andreas Heymann",
+          "noc": "FRA",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "1:04:42.7",
+          "historicalDetail": "Bom: 1+1+2+2"
+        },
+        {
+          "id": "90298",
+          "name": "Janez Ozbolt",
+          "noc": "SLO",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:18.9",
+          "historicalDetail": "Bom: 2+1+1+1"
+        },
+        {
+          "id": "96669",
+          "name": "Dmitry Pozdnjakov",
+          "noc": "KAZ",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:22.9",
+          "historicalDetail": "Bom: 0+1+4+1"
+        },
+        {
+          "id": "32594",
+          "name": "Marius Ene",
+          "noc": "ROU",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:23.9",
+          "historicalDetail": "Bom: 1+1+2+1"
+        },
+        {
+          "id": "134331",
+          "name": "Tomaz Zemva",
+          "noc": "SLO",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:27.0",
+          "historicalDetail": "Bom: 3+2+1+2"
+        },
+        {
+          "id": "27579",
+          "name": "Günther Dengg",
+          "noc": "AUT",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:33.9",
+          "historicalDetail": "Bom: 0+2+2+1"
+        },
+        {
+          "id": "64389",
+          "name": "Nikolai Kroupnik",
+          "noc": "UKR",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:36.3",
+          "historicalDetail": "Bom: 2+1+2+1"
+        },
+        {
+          "id": "97969",
+          "name": "Kevin Quintilio",
+          "noc": "CAN",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:37.2",
+          "historicalDetail": "Bom: 2+0+1+1"
+        },
+        {
+          "id": "122195",
+          "name": "Athanasios Tsakiris",
+          "noc": "GRE",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "1:06:38.8",
+          "historicalDetail": "Bom: 2+1+1+1"
+        },
+        {
+          "id": "123378",
+          "name": "Gundars Upenieks",
+          "noc": "LAT",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "1:06:42.6",
+          "historicalDetail": "Bom: 3+1+2+2"
+        },
+        {
+          "id": "57792",
+          "name": "Georgi Kassabov",
+          "noc": "BUL",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "1:06:59.5",
+          "historicalDetail": "Bom: 0+2+1+2"
+        },
+        {
+          "id": "39317",
+          "name": "Mark Gee",
+          "noc": "GBR",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "1:07:46.8",
+          "historicalDetail": "Bom: 2+2+0+3"
+        },
+        {
+          "id": "102729",
+          "name": "Robert Rosser",
+          "noc": "USA",
+          "rank": 69,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:35.7",
+          "historicalDetail": "Bom: 1+4+1+1"
+        },
+        {
+          "id": "16115",
+          "name": "Ivan Bucsa",
+          "noc": "MDA",
+          "rank": 70,
+          "status": "OK",
+          "medal": "",
+          "time": "1:11:27.5",
+          "historicalDetail": "Bom: 0+2+3+1"
+        },
+        {
+          "id": "54485",
+          "name": "Ja-Won Jeon",
+          "noc": "KOR",
+          "rank": 71,
+          "status": "OK",
+          "medal": "",
+          "time": "1:15:17.8",
+          "historicalDetail": "Bom: 4+2+3+4"
+        },
+        {
+          "id": null,
+          "name": "Janos Panyik",
+          "noc": "HUN",
+          "rank": null,
+          "status": "DNS",
+          "medal": ""
+        },
+        {
+          "id": "48462",
+          "name": "Vesa Hietalahti",
+          "noc": "FIN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Bom: 0"
+        }
+      ]
+    },
+    {
+      "event": "Biathlon Men's 10 kilometres Sprint",
+      "title": "10 km sprint, herrar",
+      "date": "1998-02-18",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SMSP",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "11951",
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "27:16.2",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "4124",
+          "name": "Frode Andresen",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "28:17.8",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "98407",
+          "name": "Ville Raikkonen",
+          "noc": "FIN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "28:21.7",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "77015",
+          "name": "Victor Maygurov",
+          "noc": "RUS",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "28:36.0",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "84410",
+          "name": "Jekabs Nakums",
+          "noc": "LAT",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "28:36.9",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "74209",
+          "name": "Olegs Maluhins",
+          "noc": "LAT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "28:37.4",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "72051",
+          "name": "Frank Luck",
+          "noc": "GER",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "28:40.3",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "45571",
+          "name": "Halvard Hanevold",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "28:40.8",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "97677",
+          "name": "Paavo Puurunen",
+          "noc": "FIN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "28:44.0",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "18506",
+          "name": "Pieralberto Carrara",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "28:44.2",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "42601",
+          "name": "Ludwig Gredler",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "28:44.3",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "29857",
+          "name": "Vladimir Drachev",
+          "noc": "RUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "28:46.4",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "40650",
+          "name": "Egil Gjelland",
+          "noc": "NOR",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "28:49.1",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "90798",
+          "name": "Wilfried Pallhuber",
+          "noc": "ITA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "28:50.1",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "76069",
+          "name": "Ivan Masarik",
+          "noc": "CZE",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "28:58.6",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "95758",
+          "name": "Joze Poklukar",
+          "noc": "SLO",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "29:00.5",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "43154",
+          "name": "Ricco Gross",
+          "noc": "GER",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "29:13.9",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "13601",
+          "name": "Dimitri Borovik",
+          "noc": "EST",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "29:19.4",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "116195",
+          "name": "Kyoji Suga",
+          "noc": "JPN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "29:19.4",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "32422",
+          "name": "Harri Eloranta",
+          "noc": "FIN",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "29:21.8",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "65051",
+          "name": "Fredrik Kuoppa",
+          "noc": "SWE",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "29:22.0",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "118599",
+          "name": "Sergei Sen. Tarasov",
+          "noc": "RUS",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "29:23.2",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "63615",
+          "name": "Wojciech Kozub",
+          "noc": "POL",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "29:28.5",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "96669",
+          "name": "Dmitry Pozdnjakov",
+          "noc": "KAZ",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "29:30.1",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "71016",
+          "name": "Mikael Loefgren",
+          "noc": "SWE",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "29:31.6",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "134962",
+          "name": "Wieslaw Ziemianin",
+          "noc": "POL",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "29:34.4",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "103921",
+          "name": "Oleg Ryzhenkov",
+          "noc": "BLR",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "29:38.2",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "110415",
+          "name": "Tomasz Sikora",
+          "noc": "POL",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "29:40.8",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "35539",
+          "name": "Sven Fischer",
+          "noc": "GER",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "29:47.1",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "72680",
+          "name": "Ruslan Lysenko",
+          "noc": "UKR",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "29:49.6",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "52842",
+          "name": "Valeri Ivanov",
+          "noc": "KAZ",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "29:58.8",
+          "historicalDetail": "Bom: 1+4"
+        },
+        {
+          "id": "15047",
+          "name": "Ilmars Bricis",
+          "noc": "LAT",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "30:01.7",
+          "historicalDetail": "Bom: 2+2"
+        },
+        {
+          "id": "40788",
+          "name": "Tomas Globocnik",
+          "noc": "SLO",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "30:04.4",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "48374",
+          "name": "Carsten Heymann",
+          "noc": "GER",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "30:09.6",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "68540",
+          "name": "Hubert Leitgeb",
+          "noc": "ITA",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "30:10.0",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "120642",
+          "name": "Indrek Tobreluts",
+          "noc": "EST",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "30:11.3",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "6217",
+          "name": "Alexei Aidarov",
+          "noc": "BLR",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "30:12.3",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "93497",
+          "name": "Wolfgang Perner",
+          "noc": "AUT",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "30:13.5",
+          "historicalDetail": "Bom: 2+2"
+        },
+        {
+          "id": "102908",
+          "name": "Wolfgang Rottmann",
+          "noc": "AUT",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "30:16.0",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "42321",
+          "name": "Aleksander Grajf",
+          "noc": "SLO",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "30:24.2",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "72984",
+          "name": "Lubomir Machyniak",
+          "noc": "SVK",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "30:30.3",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "134331",
+          "name": "Tomaz Zemva",
+          "noc": "SLO",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "30:32.1",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "108403",
+          "name": "Shuichi Sekiya",
+          "noc": "JPN",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "30:33.4",
+          "historicalDetail": "Bom: 3+0"
+        },
+        {
+          "id": "96741",
+          "name": "Janno Prants",
+          "noc": "EST",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "30:33.4",
+          "historicalDetail": "Bom: 3+0"
+        },
+        {
+          "id": "27762",
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "30:33.6",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "105939",
+          "name": "Vadim Sashurin",
+          "noc": "BLR",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "30:34.0",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "28828",
+          "name": "Michael Dixon",
+          "noc": "GBR",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "30:34.4",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "24503",
+          "name": "Steve Cyr",
+          "noc": "CAN",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "30:35.0",
+          "historicalDetail": "Bom: 3+0"
+        },
+        {
+          "id": "129863",
+          "name": "Dan Westover",
+          "noc": "USA",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "30:39.5",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "30891",
+          "name": "Thierry Dusserre",
+          "noc": "FRA",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "30:43.6",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "126882",
+          "name": "Zdenek Vitek",
+          "noc": "CZE",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "30:46.5",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "19082",
+          "name": "Rene Cattarinussi",
+          "noc": "ITA",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "30:50.0",
+          "historicalDetail": "Bom: 1+3"
+        },
+        {
+          "id": "38440",
+          "name": "Petr Garabik",
+          "noc": "CZE",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "30:51.3",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "91139",
+          "name": "Dmitriy Pantov",
+          "noc": "KAZ",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "30:51.8",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "96171",
+          "name": "Alexandr Popov",
+          "noc": "BLR",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "30:53.0",
+          "historicalDetail": "Bom: 0+4"
+        },
+        {
+          "id": "61687",
+          "name": "Alexei Kobelev",
+          "noc": "RUS",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "31:02.8",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "57792",
+          "name": "Georgi Kassabov",
+          "noc": "BUL",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "31:09.5",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "122195",
+          "name": "Athanasios Tsakiris",
+          "noc": "GRE",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "31:14.6",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "7858",
+          "name": "Liutauras Barila",
+          "noc": "LTU",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "31:23.7",
+          "historicalDetail": "Bom: 4+1"
+        },
+        {
+          "id": "44905",
+          "name": "Jay Hakkinen",
+          "noc": "USA",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "31:31.6",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "58267",
+          "name": "Atsushi Kazama",
+          "noc": "JPN",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "31:41.2",
+          "historicalDetail": "Bom: 2+4"
+        },
+        {
+          "id": "85494",
+          "name": "Reinhard Neuner",
+          "noc": "AUT",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "31:45.3",
+          "historicalDetail": "Bom: 2+3"
+        },
+        {
+          "id": "91156",
+          "name": "Janos Panyik",
+          "noc": "HUN",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "31:50.0",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "32594",
+          "name": "Marius Ene",
+          "noc": "ROU",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "31:54.8",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "122048",
+          "name": "Alexandr Tropnikov",
+          "noc": "KGZ",
+          "rank": 65,
+          "status": "OK",
+          "medal": "",
+          "time": "31:55.8",
+          "historicalDetail": "Bom: 3+1"
+        },
+        {
+          "id": "97969",
+          "name": "Kevin Quintilio",
+          "noc": "CAN",
+          "rank": 66,
+          "status": "OK",
+          "medal": "",
+          "time": "32:32.6",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "101263",
+          "name": "Julien Robert",
+          "noc": "FRA",
+          "rank": 67,
+          "status": "OK",
+          "medal": "",
+          "time": "32:52.4",
+          "historicalDetail": "Bom: 3+5"
+        },
+        {
+          "id": "39317",
+          "name": "Mark Gee",
+          "noc": "GBR",
+          "rank": 68,
+          "status": "OK",
+          "medal": "",
+          "time": "33:00.3",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "48372",
+          "name": "Andreas Heymann",
+          "noc": "FRA",
+          "rank": 69,
+          "status": "OK",
+          "medal": "",
+          "time": "33:06.9",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "54485",
+          "name": "Ja-Won Jeon",
+          "noc": "KOR",
+          "rank": 70,
+          "status": "OK",
+          "medal": "",
+          "time": "35:09.5",
+          "historicalDetail": "Bom: 4+2"
+        },
+        {
+          "id": "16115",
+          "name": "Ivan Bucsa",
+          "noc": "MDA",
+          "rank": 71,
+          "status": "OK",
+          "medal": "",
+          "time": "36:33.8",
+          "historicalDetail": "Bom: 2+4"
+        },
+        {
+          "id": "95722",
+          "name": "Raphael Poiree",
+          "noc": "FRA",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Bom: 4"
+        },
+        {
+          "id": "19521",
+          "name": "Jean Marc Chabloz",
+          "noc": "SUI",
+          "rank": null,
+          "status": "DNF",
+          "medal": ""
+        }
+      ]
+    },
+    {
+      "event": "Biathlon Men's 4 x 7.5 kilometres Relay",
+      "title": "4 × 7,5 km stafett, herrar",
+      "date": "1998-02-21",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SMRL",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "43154",
+          "name": "Ricco Gross",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:21:36.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "108598",
+          "name": "Peter Sendel",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:21:36.2",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "35539",
+          "name": "Sven Fischer",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:21:36.2",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "72051",
+          "name": "Frank Luck",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:21:36.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 0+1",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "40650",
+          "name": "Egil Gjelland",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:21:56.3",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "45571",
+          "name": "Halvard Hanevold",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:21:56.3",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "11950",
+          "name": "Dag Bjoerndalen",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:21:56.3",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "11951",
+          "name": "Ole Einar Bjoerndalen",
+          "noc": "NOR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:21:56.3",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "83688",
+          "name": "Pavel Mouslimov",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:22:19.3",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "29857",
+          "name": "Vladimir Drachev",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:22:19.3",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "118599",
+          "name": "Sergei Sen. Tarasov",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:22:19.3",
+          "historicalDetail": "Sträcka 3; Bom: 0+3 0+0",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "77015",
+          "name": "Victor Maygurov",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:22:19.3",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "6217",
+          "name": "Alexei Aidarov",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:23:14.0",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "103921",
+          "name": "Oleg Ryzhenkov",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:23:14.0",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "96171",
+          "name": "Alexandr Popov",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:23:14.0",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "105939",
+          "name": "Vadim Sashurin",
+          "noc": "BLR",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:23:14.0",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "134962",
+          "name": "Wieslaw Ziemianin",
+          "noc": "POL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:09.8",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "110415",
+          "name": "Tomasz Sikora",
+          "noc": "POL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:09.8",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "134961",
+          "name": "Jan Ziemianin",
+          "noc": "POL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:09.8",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "63615",
+          "name": "Wojciech Kozub",
+          "noc": "POL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:09.8",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "74209",
+          "name": "Olegs Maluhins",
+          "noc": "LAT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:24.4",
+          "historicalDetail": "Sträcka 1; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "LAT",
+            "name": "Latvia",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "15047",
+          "name": "Ilmars Bricis",
+          "noc": "LAT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:24.4",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "LAT",
+            "name": "Latvia",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "123378",
+          "name": "Gundars Upenieks",
+          "noc": "LAT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:24.4",
+          "historicalDetail": "Sträcka 3; Bom: 0+3 1+3",
+          "historicalTeam": {
+            "key": "LAT",
+            "name": "Latvia",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "84410",
+          "name": "Jekabs Nakums",
+          "noc": "LAT",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:24.4",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 1+3",
+          "historicalTeam": {
+            "key": "LAT",
+            "name": "Latvia",
+            "noc": "LAT"
+          }
+        },
+        {
+          "id": "48372",
+          "name": "Andreas Heymann",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:53.0",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "95722",
+          "name": "Raphael Poiree",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:53.0",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 0+1",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "30891",
+          "name": "Thierry Dusserre",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:53.0",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 1+3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "6931",
+          "name": "Patrice Bailly-Salins",
+          "noc": "FRA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:24:53.0",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 1+3",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "98407",
+          "name": "Ville Raikkonen",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:01.4",
+          "historicalDetail": "Sträcka 1; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "FIN",
+            "name": "Finland",
+            "noc": "FIN"
+          }
+        },
+        {
+          "id": "97677",
+          "name": "Paavo Puurunen",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:01.4",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "FIN",
+            "name": "Finland",
+            "noc": "FIN"
+          }
+        },
+        {
+          "id": "32422",
+          "name": "Harri Eloranta",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:01.4",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 1+3",
+          "historicalTeam": {
+            "key": "FIN",
+            "name": "Finland",
+            "noc": "FIN"
+          }
+        },
+        {
+          "id": "92911",
+          "name": "Olli-Pekka Peltola",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:01.4",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 1+3",
+          "historicalTeam": {
+            "key": "FIN",
+            "name": "Finland",
+            "noc": "FIN"
+          }
+        },
+        {
+          "id": "34321",
+          "name": "Patrick Favre",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:07.3",
+          "historicalDetail": "Sträcka 1; Bom: 0+3 0+3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "90798",
+          "name": "Wilfried Pallhuber",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:07.3",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "19082",
+          "name": "Rene Cattarinussi",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:07.3",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "18506",
+          "name": "Pieralberto Carrara",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:07.3",
+          "historicalDetail": "Sträcka 4; Bom: 0+3 1+3",
+          "historicalTeam": {
+            "key": "ITA",
+            "name": "Italy",
+            "noc": "ITA"
+          }
+        },
+        {
+          "id": "71016",
+          "name": "Mikael Loefgren",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:25.7",
+          "historicalDetail": "Sträcka 1; Bom: 0+3 0+2",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "32972",
+          "name": "Jonas Eriksson",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:25.7",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 0+3",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "130368",
+          "name": "Tord Wiksten",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:25.7",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "65051",
+          "name": "Fredrik Kuoppa",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:25.7",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "93497",
+          "name": "Wolfgang Perner",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:33.8",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "42601",
+          "name": "Ludwig Gredler",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:33.8",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 1+3",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "85494",
+          "name": "Reinhard Neuner",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:33.8",
+          "historicalDetail": "Sträcka 3; Bom: 1+3 0+3",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "102908",
+          "name": "Wolfgang Rottmann",
+          "noc": "AUT",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:33.8",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "AUT",
+            "name": "Austria",
+            "noc": "AUT"
+          }
+        },
+        {
+          "id": "42321",
+          "name": "Aleksander Grajf",
+          "noc": "SLO",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:43.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "95758",
+          "name": "Joze Poklukar",
+          "noc": "SLO",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:43.2",
+          "historicalDetail": "Sträcka 2; Bom: 2+3 0+1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "90298",
+          "name": "Janez Ozbolt",
+          "noc": "SLO",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:43.2",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+1",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "40788",
+          "name": "Tomas Globocnik",
+          "noc": "SLO",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:25:43.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "96741",
+          "name": "Janno Prants",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:30.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          }
+        },
+        {
+          "id": "120642",
+          "name": "Indrek Tobreluts",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:30.2",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          }
+        },
+        {
+          "id": "88355",
+          "name": "Kalju Ojaste",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:30.2",
+          "historicalDetail": "Sträcka 3; Bom: 0+3 0+3",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          }
+        },
+        {
+          "id": "13601",
+          "name": "Dimitri Borovik",
+          "noc": "EST",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:30.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+3",
+          "historicalTeam": {
+            "key": "EST",
+            "name": "Estonia",
+            "noc": "EST"
+          }
+        },
+        {
+          "id": "38440",
+          "name": "Petr Garabik",
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:35.5",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "126882",
+          "name": "Zdenek Vitek",
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:35.5",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "49608",
+          "name": "Jiri Holubec",
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:35.5",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "76069",
+          "name": "Ivan Masarik",
+          "noc": "CZE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:26:35.5",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "116195",
+          "name": "Kyoji Suga",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:55.7",
+          "historicalDetail": "Sträcka 1; Bom: 1+3 0+2",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "78163",
+          "name": "Hironao Meguro",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:55.7",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "108403",
+          "name": "Shuichi Sekiya",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:55.7",
+          "historicalDetail": "Sträcka 3; Bom: 0+3 0+1",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "58267",
+          "name": "Atsushi Kazama",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:55.7",
+          "historicalDetail": "Sträcka 4; Bom: 1+3 2+3",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "91139",
+          "name": "Dmitriy Pantov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:56.0",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 1+3",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "96669",
+          "name": "Dmitry Pozdnjakov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:56.0",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "78771",
+          "name": "Alexandre Menshikov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:56.0",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "52842",
+          "name": "Valeri Ivanov",
+          "noc": "KAZ",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:27:56.0",
+          "historicalDetail": "Sträcka 4; Bom: 0+3 0+2",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "44905",
+          "name": "Jay Hakkinen",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:13.9",
+          "historicalDetail": "Sträcka 1; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "129863",
+          "name": "Dan Westover",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:13.9",
+          "historicalDetail": "Sträcka 2; Bom: 0+3 0+1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "32884",
+          "name": "Andrew Erickson",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:13.9",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+3",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "102729",
+          "name": "Robert Rosser",
+          "noc": "USA",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:13.9",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "27721",
+          "name": "Vyacheslav Derkach",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:57.1",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "72680",
+          "name": "Ruslan Lysenko",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:57.1",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "64389",
+          "name": "Nikolai Kroupnik",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:57.1",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "27762",
+          "name": "Andriy Deryzemlya",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "1:28:57.1",
+          "historicalDetail": "Sträcka 4; Bom: 3+3 1+3",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        }
+      ]
+    },
+    {
+      "event": "Biathlon Women's 15 kilometres",
+      "title": "15 km, damer",
+      "date": "1998-02-09",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SWIN",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "24808",
+          "name": "Ekaterina Dafovska",
+          "noc": "BUL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "54:52.0",
+          "historicalDetail": "Bom: 0+0+1+0"
+        },
+        {
+          "id": "94143",
+          "name": "Olena Petrova",
+          "noc": "UKR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "55:09.8",
+          "historicalDetail": "Bom: 1+0+0+0"
+        },
+        {
+          "id": "28751",
+          "name": "Uschi Disl",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "55:17.9",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "35326",
+          "name": "Pavlina Filipova",
+          "noc": "BUL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "55:18.1",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "42453",
+          "name": "Andreja Koblar",
+          "noc": "SLO",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "56:01.0",
+          "historicalDetail": "Bom: 1+0+1+2"
+        },
+        {
+          "id": "117935",
+          "name": "Ryoko Takahashi",
+          "noc": "JPN",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "56:17.4",
+          "historicalDetail": "Bom: 1+0+1+1"
+        },
+        {
+          "id": "1639",
+          "name": "Albina Akhatova",
+          "noc": "RUS",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "56:21.7",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "110419",
+          "name": "Annette Sikveland",
+          "noc": "NOR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "56:38.7",
+          "historicalDetail": "Bom: 0+0+2+1"
+        },
+        {
+          "id": "133366",
+          "name": "Shumei Yu",
+          "noc": "CHN",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "56:41.3",
+          "historicalDetail": "Bom: 0+1+1+0"
+        },
+        {
+          "id": "134294",
+          "name": "Martina Zellner",
+          "noc": "GER",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "56:46.3",
+          "historicalDetail": "Bom: 1+2+1+0"
+        },
+        {
+          "id": "120711",
+          "name": "Eva Tofalvi",
+          "noc": "ROU",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "56:48.6",
+          "historicalDetail": "Bom: 0+0+1+0"
+        },
+        {
+          "id": "91344",
+          "name": "Svetlana Paramyguina",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "56:53.4",
+          "historicalDetail": "Bom: 0+0+2+0"
+        },
+        {
+          "id": "78498",
+          "name": "Olga Melnik",
+          "noc": "RUS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "57:10.8",
+          "historicalDetail": "Bom: 0+0+2+0"
+        },
+        {
+          "id": "128223",
+          "name": "Magdalena Forsberg",
+          "noc": "SWE",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "57:16.9",
+          "historicalDetail": "Bom: 0+1+2+0"
+        },
+        {
+          "id": "111677",
+          "name": "Liv Grete Skjelbreid",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "57:21.2",
+          "historicalDetail": "Bom: 0+3+1+1"
+        },
+        {
+          "id": "86467",
+          "name": "Corinne Niogret",
+          "noc": "FRA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "57:51.1",
+          "historicalDetail": "Bom: 0+0+0+1"
+        },
+        {
+          "id": "115007",
+          "name": "Anna Stera-Kustusz",
+          "noc": "POL",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "57:56.0",
+          "historicalDetail": "Bom: 0+0+0+2"
+        },
+        {
+          "id": "105568",
+          "name": "Nathalie Santer",
+          "noc": "ITA",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "58:01.0",
+          "historicalDetail": "Bom: 2+1+1+0"
+        },
+        {
+          "id": "103922",
+          "name": "Natalia Ryzhenkova",
+          "noc": "BLR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "58:03.5",
+          "historicalDetail": "Bom: 0+2+1+0"
+        },
+        {
+          "id": "15034",
+          "name": "Anne Briand",
+          "noc": "FRA",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "58:13.1",
+          "historicalDetail": "Bom: 0+0+0+3"
+        },
+        {
+          "id": "116488",
+          "name": "Ribo Sun",
+          "noc": "CHN",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "58:19.2",
+          "historicalDetail": "Bom: 2+2+0+2"
+        },
+        {
+          "id": "118364",
+          "name": "Irina Tananaiko",
+          "noc": "BLR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "58:25.4",
+          "historicalDetail": "Bom: 0+1+0+0"
+        },
+        {
+          "id": "44033",
+          "name": "Ludmila Gurieva",
+          "noc": "KAZ",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "58:42.8",
+          "historicalDetail": "Bom: 1+0+2+1"
+        },
+        {
+          "id": "127015",
+          "name": "Tetyana Vodopyanova",
+          "noc": "UKR",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "58:45.9",
+          "historicalDetail": "Bom: 1+1+1+0"
+        },
+        {
+          "id": "19269",
+          "name": "Ieva Cederstrema",
+          "noc": "LAT",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "58:54.4",
+          "historicalDetail": "Bom: 0+0+1+0"
+        },
+        {
+          "id": "79583",
+          "name": "Sona Mihokova",
+          "noc": "SVK",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "59:20.8",
+          "historicalDetail": "Bom: 1+1+0+1"
+        },
+        {
+          "id": "9399",
+          "name": "Petra Behle",
+          "noc": "GER",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "59:29.7",
+          "historicalDetail": "Bom: 0+0+1+0"
+        },
+        {
+          "id": "135360",
+          "name": "Olena Zubrilova",
+          "noc": "UKR",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "59:43.0",
+          "historicalDetail": "Bom: 2+0+0+0"
+        },
+        {
+          "id": "109823",
+          "name": "Mami Shindo",
+          "noc": "JPN",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "59:59.3",
+          "historicalDetail": "Bom: 0+0+0+4"
+        },
+        {
+          "id": "87178",
+          "name": "Irena Cesnekova",
+          "noc": "CZE",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:09.0",
+          "historicalDetail": "Bom: 1+0+1+1"
+        },
+        {
+          "id": "64781",
+          "name": "Galina Koukleva",
+          "noc": "RUS",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:29.2",
+          "historicalDetail": "Bom: 1+2+3+0"
+        },
+        {
+          "id": "66251",
+          "name": "Mari Lampinen",
+          "noc": "FIN",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:55.2",
+          "historicalDetail": "Bom: 0+2+0+3"
+        },
+        {
+          "id": "102280",
+          "name": "Olga Romasko",
+          "noc": "RUS",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "1:00:58.8",
+          "historicalDetail": "Bom: 3+0+0+0"
+        },
+        {
+          "id": "111676",
+          "name": "Ann Elen Skjelbreid",
+          "noc": "NOR",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:00.3",
+          "historicalDetail": "Bom: 2+1+1+3"
+        },
+        {
+          "id": "66720",
+          "name": "Lucija Larisi",
+          "noc": "SLO",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:05.8",
+          "historicalDetail": "Bom: 1+1+2+2"
+        },
+        {
+          "id": "14685",
+          "name": "Tadeja Brankovic",
+          "noc": "SLO",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:19.1",
+          "historicalDetail": "Bom: 3+2+2+1"
+        },
+        {
+          "id": "108357",
+          "name": "Hiromi Suga",
+          "noc": "JPN",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:21.9",
+          "historicalDetail": "Bom: 3+0+2+2"
+        },
+        {
+          "id": "792",
+          "name": "Jirina Pelcova",
+          "noc": "CZE",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:26.3",
+          "historicalDetail": "Bom: 1+1+0+1"
+        },
+        {
+          "id": "9342",
+          "name": "Katja Wuestenfeld",
+          "noc": "GER",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:26.4",
+          "historicalDetail": "Bom: 0+1+2+1"
+        },
+        {
+          "id": "4085",
+          "name": "Gunn Margit Andreassen",
+          "noc": "NOR",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:28.5",
+          "historicalDetail": "Bom: 0+1+3+1"
+        },
+        {
+          "id": "93491",
+          "name": "Natalia Permiakova",
+          "noc": "BLR",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:33.5",
+          "historicalDetail": "Bom: 1+2+0+0"
+        },
+        {
+          "id": "116689",
+          "name": "Agata Suszka",
+          "noc": "POL",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:35.4",
+          "historicalDetail": "Bom: 2+0+2+2"
+        },
+        {
+          "id": "93951",
+          "name": "Kerryn Rim",
+          "noc": "AUS",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:38.1",
+          "historicalDetail": "Bom: 0+3+0+1"
+        },
+        {
+          "id": "71610",
+          "name": "Katerina Holubcova",
+          "noc": "CZE",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:48.9",
+          "historicalDetail": "Bom: 1+0+0+0"
+        },
+        {
+          "id": "49294",
+          "name": "Katja Holanti",
+          "noc": "FIN",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:50.9",
+          "historicalDetail": "Bom: 0+1+0+2"
+        },
+        {
+          "id": "53993",
+          "name": "Martina Halinarova",
+          "noc": "SVK",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:56.5",
+          "historicalDetail": "Bom: 2+1+2+0"
+        },
+        {
+          "id": "122274",
+          "name": "Valentina Tserbe Nessina",
+          "noc": "UKR",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "1:01:58.8",
+          "historicalDetail": "Bom: 0+3+1+0"
+        },
+        {
+          "id": "83494",
+          "name": "Anna Murinova",
+          "noc": "SVK",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:06.7",
+          "historicalDetail": "Bom: 0+1+1+0"
+        },
+        {
+          "id": "107937",
+          "name": "Maria Schylander",
+          "noc": "SWE",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:35.0",
+          "historicalDetail": "Bom: 1+1+0+2"
+        },
+        {
+          "id": "9278",
+          "name": "Myriam Bedard",
+          "noc": "CAN",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:44.1",
+          "historicalDetail": "Bom: 1+0+1+1"
+        },
+        {
+          "id": "95239",
+          "name": "Halina Piton",
+          "noc": "POL",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "1:02:45.0",
+          "historicalDetail": "Bom: 2+0+2+2"
+        },
+        {
+          "id": "129840",
+          "name": "Eva Karin Westin",
+          "noc": "SWE",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:00.5",
+          "historicalDetail": "Bom: 1+1+0+0"
+        },
+        {
+          "id": "44913",
+          "name": "Eva Hakova",
+          "noc": "CZE",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:25.4",
+          "historicalDetail": "Bom: 2+2+1+1"
+        },
+        {
+          "id": "109638",
+          "name": "Inna Sheshkil",
+          "noc": "KAZ",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:27.7",
+          "historicalDetail": "Bom: 2+2+2+1"
+        },
+        {
+          "id": "131573",
+          "name": "Stacey Wooley",
+          "noc": "USA",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "1:03:57.3",
+          "historicalDetail": "Bom: 1+1+0+0"
+        },
+        {
+          "id": "104794",
+          "name": "Kara Salmela",
+          "noc": "USA",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "1:04:43.7",
+          "historicalDetail": "Bom: 1+0+3+1"
+        },
+        {
+          "id": "14423",
+          "name": "Anna Bozsik",
+          "noc": "HUN",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:41.1",
+          "historicalDetail": "Bom: 2+3+1+0"
+        },
+        {
+          "id": "117476",
+          "name": "Eva Szemcsak",
+          "noc": "HUN",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "1:05:51.8",
+          "historicalDetail": "Bom: 0+1+3+1"
+        },
+        {
+          "id": "43145",
+          "name": "Christelle Gros",
+          "noc": "FRA",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "1:06:33.8",
+          "historicalDetail": "Bom: 2+1+1+3"
+        },
+        {
+          "id": "58362",
+          "name": "Nikki Keddie",
+          "noc": "CAN",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "1:08:46.5",
+          "historicalDetail": "Bom: 1+1+1+2"
+        },
+        {
+          "id": null,
+          "name": "Ntala Quintilio",
+          "noc": "USA",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:09.0",
+          "historicalDetail": "Bom: 1+0+0+2"
+        },
+        {
+          "id": "41895",
+          "name": "Elena Gorohova",
+          "noc": "MDA",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:18.1",
+          "historicalDetail": "Bom: 3+0+2+4"
+        },
+        {
+          "id": "8849",
+          "name": "Florence Baverel",
+          "noc": "FRA",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:42.8",
+          "historicalDetail": "Bom: 0+0+1+3"
+        },
+        {
+          "id": "15440",
+          "name": "Kristina Brouneus",
+          "noc": "SWE",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "1:09:51.1",
+          "historicalDetail": "Bom: 0+2+2+1"
+        }
+      ]
+    },
+    {
+      "event": "Biathlon Women's 7.5 kilometres Sprint",
+      "title": "7,5 km sprint, damer",
+      "date": "1998-02-15",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SWSP",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "64781",
+          "name": "Galina Koukleva",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "23:08.0",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "28751",
+          "name": "Uschi Disl",
+          "noc": "GER",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "23:08.7",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "4685",
+          "name": "Katrin Apel",
+          "noc": "GER",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "23:32.4",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "79583",
+          "name": "Sona Mihokova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "23:42.3",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "133366",
+          "name": "Shumei Yu",
+          "noc": "CHN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "23:44.0",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "115007",
+          "name": "Anna Stera-Kustusz",
+          "noc": "POL",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "23:53.1",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "53993",
+          "name": "Martina Halinarova",
+          "noc": "SVK",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "23:54.5",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "66251",
+          "name": "Mari Lampinen",
+          "noc": "FIN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "23:55.2",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "83494",
+          "name": "Anna Murinova",
+          "noc": "SVK",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "23:56.7",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "105568",
+          "name": "Nathalie Santer",
+          "noc": "ITA",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "23:59.6",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "94143",
+          "name": "Olena Petrova",
+          "noc": "UKR",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "24:04.5",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "42453",
+          "name": "Andreja Koblar",
+          "noc": "SLO",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "24:05.2",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "1639",
+          "name": "Albina Akhatova",
+          "noc": "RUS",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "24:06.4",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "21765",
+          "name": "Emmanuelle Claret",
+          "noc": "FRA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "24:08.7",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "110419",
+          "name": "Annette Sikveland",
+          "noc": "NOR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "24:09.5",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "9399",
+          "name": "Petra Behle",
+          "noc": "GER",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "24:09.9",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "128223",
+          "name": "Magdalena Forsberg",
+          "noc": "SWE",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "24:19.5",
+          "historicalDetail": "Bom: 0+3"
+        },
+        {
+          "id": "30545",
+          "name": "Margarita Doulova",
+          "noc": "KAZ",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "time": "24:21.7",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "127015",
+          "name": "Tetyana Vodopyanova",
+          "noc": "UKR",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "time": "24:23.3",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "109638",
+          "name": "Inna Sheshkil",
+          "noc": "KAZ",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "time": "24:32.9",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "68629",
+          "name": "Nina Lemesh",
+          "noc": "UKR",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "time": "24:39.8",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "118364",
+          "name": "Irina Tananaiko",
+          "noc": "BLR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "time": "24:42.5",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "111677",
+          "name": "Liv Grete Skjelbreid",
+          "noc": "NOR",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "time": "24:44.0",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "91344",
+          "name": "Svetlana Paramyguina",
+          "noc": "BLR",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "time": "24:50.0",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "86467",
+          "name": "Corinne Niogret",
+          "noc": "FRA",
+          "rank": 25,
+          "status": "OK",
+          "medal": "",
+          "time": "24:54.7",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "44913",
+          "name": "Eva Hakova",
+          "noc": "CZE",
+          "rank": 26,
+          "status": "OK",
+          "medal": "",
+          "time": "24:58.6",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "102280",
+          "name": "Olga Romasko",
+          "noc": "RUS",
+          "rank": 27,
+          "status": "OK",
+          "medal": "",
+          "time": "25:03.6",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "82212",
+          "name": "Natalia Murschtschakina",
+          "noc": "BLR",
+          "rank": 28,
+          "status": "OK",
+          "medal": "",
+          "time": "25:04.7",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "24808",
+          "name": "Ekaterina Dafovska",
+          "noc": "BUL",
+          "rank": 29,
+          "status": "OK",
+          "medal": "",
+          "time": "25:06.7",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "134294",
+          "name": "Martina Zellner",
+          "noc": "GER",
+          "rank": 30,
+          "status": "OK",
+          "medal": "",
+          "time": "25:09.8",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "120711",
+          "name": "Eva Tofalvi",
+          "noc": "ROU",
+          "rank": 31,
+          "status": "OK",
+          "medal": "",
+          "time": "25:10.3",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "9278",
+          "name": "Myriam Bedard",
+          "noc": "CAN",
+          "rank": 32,
+          "status": "OK",
+          "medal": "",
+          "time": "25:11.3",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "104013",
+          "name": "Kristina Sabasteanski",
+          "noc": "USA",
+          "rank": 33,
+          "status": "OK",
+          "medal": "",
+          "time": "25:12.2",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "19269",
+          "name": "Ieva Cederstrema",
+          "noc": "LAT",
+          "rank": 34,
+          "status": "OK",
+          "medal": "",
+          "time": "25:12.7",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "792",
+          "name": "Jirina Pelcova",
+          "noc": "CZE",
+          "rank": 35,
+          "status": "OK",
+          "medal": "",
+          "time": "25:14.5",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "14685",
+          "name": "Tadeja Brankovic",
+          "noc": "SLO",
+          "rank": 36,
+          "status": "OK",
+          "medal": "",
+          "time": "25:20.1",
+          "historicalDetail": "Bom: 2+1"
+        },
+        {
+          "id": "111676",
+          "name": "Ann Elen Skjelbreid",
+          "noc": "NOR",
+          "rank": 37,
+          "status": "OK",
+          "medal": "",
+          "time": "25:22.8",
+          "historicalDetail": "Bom: 1+3"
+        },
+        {
+          "id": "22402",
+          "name": "Michelle Collard",
+          "noc": "CAN",
+          "rank": 38,
+          "status": "OK",
+          "medal": "",
+          "time": "25:26.1",
+          "historicalDetail": "Bom: 0+0"
+        },
+        {
+          "id": "116488",
+          "name": "Ribo Sun",
+          "noc": "CHN",
+          "rank": 39,
+          "status": "OK",
+          "medal": "",
+          "time": "25:29.0",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "87178",
+          "name": "Irena Cesnekova",
+          "noc": "CZE",
+          "rank": 40,
+          "status": "OK",
+          "medal": "",
+          "time": "25:30.4",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "35326",
+          "name": "Pavlina Filipova",
+          "noc": "BUL",
+          "rank": 41,
+          "status": "OK",
+          "medal": "",
+          "time": "25:34.8",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "87219",
+          "name": "Halina Gunka",
+          "noc": "POL",
+          "rank": 42,
+          "status": "OK",
+          "medal": "",
+          "time": "25:39.0",
+          "historicalDetail": "Bom: 3+2"
+        },
+        {
+          "id": "8849",
+          "name": "Florence Baverel",
+          "noc": "FRA",
+          "rank": 43,
+          "status": "OK",
+          "medal": "",
+          "time": "25:39.6",
+          "historicalDetail": "Bom: 0+1"
+        },
+        {
+          "id": "127198",
+          "name": "Anna Sprung",
+          "noc": "RUS",
+          "rank": 44,
+          "status": "OK",
+          "medal": "",
+          "time": "25:42.7",
+          "historicalDetail": "Bom: 0+4"
+        },
+        {
+          "id": "116689",
+          "name": "Agata Suszka",
+          "noc": "POL",
+          "rank": 45,
+          "status": "OK",
+          "medal": "",
+          "time": "25:45.1",
+          "historicalDetail": "Bom: 0+3"
+        },
+        {
+          "id": "49294",
+          "name": "Katja Holanti",
+          "noc": "FIN",
+          "rank": 46,
+          "status": "OK",
+          "medal": "",
+          "time": "25:46.2",
+          "historicalDetail": "Bom: 2+0"
+        },
+        {
+          "id": "93951",
+          "name": "Kerryn Rim",
+          "noc": "AUS",
+          "rank": 47,
+          "status": "OK",
+          "medal": "",
+          "time": "25:49.1",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "86916",
+          "name": "Deborah Nordyke",
+          "noc": "USA",
+          "rank": 48,
+          "status": "OK",
+          "medal": "",
+          "time": "25:50.5",
+          "historicalDetail": "Bom: 0+2"
+        },
+        {
+          "id": "78916",
+          "name": "Irina Merkushyna",
+          "noc": "UKR",
+          "rank": 49,
+          "status": "OK",
+          "medal": "",
+          "time": "25:58.6",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "15440",
+          "name": "Kristina Brouneus",
+          "noc": "SWE",
+          "rank": 50,
+          "status": "OK",
+          "medal": "",
+          "time": "26:05.3",
+          "historicalDetail": "Bom: 1+1"
+        },
+        {
+          "id": "129840",
+          "name": "Eva Karin Westin",
+          "noc": "SWE",
+          "rank": 51,
+          "status": "OK",
+          "medal": "",
+          "time": "26:07.8",
+          "historicalDetail": "Bom: 1+0"
+        },
+        {
+          "id": "103922",
+          "name": "Natalia Ryzhenkova",
+          "noc": "BLR",
+          "rank": 52,
+          "status": "OK",
+          "medal": "",
+          "time": "26:10.5",
+          "historicalDetail": "Bom: 1+3"
+        },
+        {
+          "id": "108357",
+          "name": "Hiromi Suga",
+          "noc": "JPN",
+          "rank": 53,
+          "status": "OK",
+          "medal": "",
+          "time": "26:13.5",
+          "historicalDetail": "Bom: 4+0"
+        },
+        {
+          "id": "15034",
+          "name": "Anne Briand",
+          "noc": "FRA",
+          "rank": 54,
+          "status": "OK",
+          "medal": "",
+          "time": "26:16.1",
+          "historicalDetail": "Bom: 3+2"
+        },
+        {
+          "id": "117935",
+          "name": "Ryoko Takahashi",
+          "noc": "JPN",
+          "rank": 55,
+          "status": "OK",
+          "medal": "",
+          "time": "26:34.2",
+          "historicalDetail": "Bom: 2+3"
+        },
+        {
+          "id": "4085",
+          "name": "Gunn Margit Andreassen",
+          "noc": "NOR",
+          "rank": 56,
+          "status": "OK",
+          "medal": "",
+          "time": "26:36.2",
+          "historicalDetail": "Bom: 3+1"
+        },
+        {
+          "id": "71610",
+          "name": "Katerina Holubcova",
+          "noc": "CZE",
+          "rank": 57,
+          "status": "OK",
+          "medal": "",
+          "time": "26:51.7",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "131573",
+          "name": "Stacey Wooley",
+          "noc": "USA",
+          "rank": 58,
+          "status": "OK",
+          "medal": "",
+          "time": "27:03.0",
+          "historicalDetail": "Bom: 1+2"
+        },
+        {
+          "id": "66720",
+          "name": "Lucija Larisi",
+          "noc": "SLO",
+          "rank": 59,
+          "status": "OK",
+          "medal": "",
+          "time": "27:14.9",
+          "historicalDetail": "Bom: 1+3"
+        },
+        {
+          "id": "107937",
+          "name": "Maria Schylander",
+          "noc": "SWE",
+          "rank": 60,
+          "status": "OK",
+          "medal": "",
+          "time": "27:46.9",
+          "historicalDetail": "Bom: 2+2"
+        },
+        {
+          "id": "118015",
+          "name": "Mie Takeda",
+          "noc": "JPN",
+          "rank": 61,
+          "status": "OK",
+          "medal": "",
+          "time": "28:10.1",
+          "historicalDetail": "Bom: 4+2"
+        },
+        {
+          "id": "41895",
+          "name": "Elena Gorohova",
+          "noc": "MDA",
+          "rank": 62,
+          "status": "OK",
+          "medal": "",
+          "time": "28:21.5",
+          "historicalDetail": "Bom: 2+3"
+        },
+        {
+          "id": "28733",
+          "name": "Bernadett Dira",
+          "noc": "HUN",
+          "rank": 63,
+          "status": "OK",
+          "medal": "",
+          "time": "28:48.9",
+          "historicalDetail": "Bom: 3+2"
+        },
+        {
+          "id": "9484",
+          "name": "Zsuzsanna Bekecs",
+          "noc": "HUN",
+          "rank": 64,
+          "status": "OK",
+          "medal": "",
+          "time": "29:50.3",
+          "historicalDetail": "Bom: 3+3"
+        }
+      ]
+    },
+    {
+      "event": "Biathlon Women's 4 x 7.5 kilometres Relay",
+      "title": "4 × 7,5 km stafett, damer",
+      "date": "1998-02-19",
+      "resultType": "time",
+      "resultLabel": "Sluttid",
+      "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9798SWRLOG__SWRL",
+      "resultProfile": "nagano-1998-verified",
+      "rows": [
+        {
+          "id": "28751",
+          "name": "Uschi Disl",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:40:13.6",
+          "historicalDetail": "Sträcka 1; Bom: 0+2 0+3",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "134294",
+          "name": "Martina Zellner",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:40:13.6",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "4685",
+          "name": "Katrin Apel",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:40:13.6",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "9399",
+          "name": "Petra Behle",
+          "noc": "GER",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "time": "1:40:13.6",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 0+1",
+          "historicalTeam": {
+            "key": "GER",
+            "name": "Germany",
+            "noc": "GER"
+          }
+        },
+        {
+          "id": "78498",
+          "name": "Olga Melnik",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:40:25.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "64781",
+          "name": "Galina Koukleva",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:40:25.2",
+          "historicalDetail": "Sträcka 2; Bom: 0+3 0+0",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "1639",
+          "name": "Albina Akhatova",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:40:25.2",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "102280",
+          "name": "Olga Romasko",
+          "noc": "RUS",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "time": "1:40:25.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "RUS",
+            "name": "Russia",
+            "noc": "RUS"
+          }
+        },
+        {
+          "id": "111676",
+          "name": "Ann Elen Skjelbreid",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:40:37.3",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 1+3",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "110419",
+          "name": "Annette Sikveland",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:40:37.3",
+          "historicalDetail": "Sträcka 2; Bom: 1+3 0+1",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "4085",
+          "name": "Gunn Margit Andreassen",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:40:37.3",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "111677",
+          "name": "Liv Grete Skjelbreid",
+          "noc": "NOR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "time": "1:40:37.3",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "NOR",
+            "name": "Norway",
+            "noc": "NOR"
+          }
+        },
+        {
+          "id": "53993",
+          "name": "Martina Halinarova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:20.6",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          }
+        },
+        {
+          "id": "83494",
+          "name": "Anna Murinova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:20.6",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 0+1",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          }
+        },
+        {
+          "id": "65284",
+          "name": "Tatiana Kutlikova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:20.6",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 2+3",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          }
+        },
+        {
+          "id": "79583",
+          "name": "Sona Mihokova",
+          "noc": "SVK",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "time": "1:41:20.6",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "SVK",
+            "name": "Slovakia",
+            "noc": "SVK"
+          }
+        },
+        {
+          "id": "122274",
+          "name": "Valentina Tserbe Nessina",
+          "noc": "UKR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:32.6",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "94143",
+          "name": "Olena Petrova",
+          "noc": "UKR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:32.6",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "127015",
+          "name": "Tetyana Vodopyanova",
+          "noc": "UKR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:32.6",
+          "historicalDetail": "Sträcka 3; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "135360",
+          "name": "Olena Zubrilova",
+          "noc": "UKR",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "time": "1:42:32.6",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "UKR",
+            "name": "Ukraine",
+            "noc": "UKR"
+          }
+        },
+        {
+          "id": "71610",
+          "name": "Katerina Holubcova",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:20.5",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "87178",
+          "name": "Irena Cesnekova",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:20.5",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+3",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "792",
+          "name": "Jirina Pelcova",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:20.5",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "44913",
+          "name": "Eva Hakova",
+          "noc": "CZE",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:20.5",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "CZE",
+            "name": "Czech Republic",
+            "noc": "CZE"
+          }
+        },
+        {
+          "id": "133366",
+          "name": "Shumei Yu",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:32.6",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          }
+        },
+        {
+          "id": "116488",
+          "name": "Ribo Sun",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:32.6",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          }
+        },
+        {
+          "id": "70598",
+          "name": "Jinfeng Liu",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:32.6",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          }
+        },
+        {
+          "id": "70658",
+          "name": "Xianying Liu",
+          "noc": "CHN",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:32.6",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 1+3",
+          "historicalTeam": {
+            "key": "CHN",
+            "name": "China",
+            "noc": "CHN"
+          }
+        },
+        {
+          "id": "43145",
+          "name": "Christelle Gros",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:54.6",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "21765",
+          "name": "Emmanuelle Claret",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:54.6",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "8849",
+          "name": "Florence Baverel",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:54.6",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "86467",
+          "name": "Corinne Niogret",
+          "noc": "FRA",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "time": "1:43:54.6",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "FRA",
+            "name": "France",
+            "noc": "FRA"
+          }
+        },
+        {
+          "id": "66720",
+          "name": "Lucija Larisi",
+          "noc": "SLO",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:18.8",
+          "historicalDetail": "Sträcka 1; Bom: 1+3 1+3",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "42453",
+          "name": "Andreja Koblar",
+          "noc": "SLO",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:18.8",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+3",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "80982",
+          "name": "Matejka Mohoric",
+          "noc": "SLO",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:18.8",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "14685",
+          "name": "Tadeja Brankovic",
+          "noc": "SLO",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:18.8",
+          "historicalDetail": "Sträcka 4; Bom: 1+3 0+0",
+          "historicalTeam": {
+            "key": "SLO",
+            "name": "Slovenia",
+            "noc": "SLO"
+          }
+        },
+        {
+          "id": "107937",
+          "name": "Maria Schylander",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:50.8",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "128223",
+          "name": "Magdalena Forsberg",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:50.8",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "15440",
+          "name": "Kristina Brouneus",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:50.8",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+2",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "129840",
+          "name": "Eva Karin Westin",
+          "noc": "SWE",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "time": "1:44:50.8",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "SWE",
+            "name": "Sweden",
+            "noc": "SWE"
+          }
+        },
+        {
+          "id": "109638",
+          "name": "Inna Sheshkil",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:22.9",
+          "historicalDetail": "Sträcka 1; Bom: 0+2 0+2",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "30545",
+          "name": "Margarita Doulova",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:22.9",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "30296",
+          "name": "Elena Dubok",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:22.9",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 2+3",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "44033",
+          "name": "Ludmila Gurieva",
+          "noc": "KAZ",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:22.9",
+          "historicalDetail": "Sträcka 4; Bom: 0+3 0+0",
+          "historicalTeam": {
+            "key": "KAZ",
+            "name": "Kazakhstan",
+            "noc": "KAZ"
+          }
+        },
+        {
+          "id": "118364",
+          "name": "Irina Tananaiko",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:24.1",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "103922",
+          "name": "Natalia Ryzhenkova",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:24.1",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 0+0",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "82212",
+          "name": "Natalia Murschtschakina",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:24.1",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "91344",
+          "name": "Svetlana Paramyguina",
+          "noc": "BLR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:24.1",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "BLR",
+            "name": "Belarus",
+            "noc": "BLR"
+          }
+        },
+        {
+          "id": "116689",
+          "name": "Agata Suszka",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:45.5",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "95239",
+          "name": "Halina Piton",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:45.5",
+          "historicalDetail": "Sträcka 2; Bom: 0+2 1+3",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "25266",
+          "name": "Iwona Daniluk",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:45.5",
+          "historicalDetail": "Sträcka 3; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "115007",
+          "name": "Anna Stera-Kustusz",
+          "noc": "POL",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "time": "1:45:45.5",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 1+3",
+          "historicalTeam": {
+            "key": "POL",
+            "name": "Poland",
+            "noc": "POL"
+          }
+        },
+        {
+          "id": "109823",
+          "name": "Mami Shindo",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:23.0",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+1",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "108357",
+          "name": "Hiromi Suga",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:23.0",
+          "historicalDetail": "Sträcka 2; Bom: 1+3 0+3",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "118015",
+          "name": "Mie Takeda",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:23.0",
+          "historicalDetail": "Sträcka 3; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": "117935",
+          "name": "Ryoko Takahashi",
+          "noc": "JPN",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "time": "1:46:23.0",
+          "historicalDetail": "Sträcka 4; Bom: 0+3 0+1",
+          "historicalTeam": {
+            "key": "JPN",
+            "name": "Japan",
+            "noc": "JPN"
+          }
+        },
+        {
+          "id": null,
+          "name": "Ntala Quintilio",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:30.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "131573",
+          "name": "Stacey Wooley",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:30.2",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "104794",
+          "name": "Kara Salmela",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:30.2",
+          "historicalDetail": "Sträcka 3; Bom: 0+3 0+0",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "104013",
+          "name": "Kristina Sabasteanski",
+          "noc": "USA",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:30.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+2 1+3",
+          "historicalTeam": {
+            "key": "USA",
+            "name": "United States",
+            "noc": "USA"
+          }
+        },
+        {
+          "id": "96200",
+          "name": "Radka Popova",
+          "noc": "BUL",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:55.2",
+          "historicalDetail": "Sträcka 1; Bom: 0+0 0+1",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "24808",
+          "name": "Ekaterina Dafovska",
+          "noc": "BUL",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:55.2",
+          "historicalDetail": "Sträcka 2; Bom: 0+0 0+0",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "35326",
+          "name": "Pavlina Filipova",
+          "noc": "BUL",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:55.2",
+          "historicalDetail": "Sträcka 3; Bom: 3+3 0+2",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "94306",
+          "name": "Valentina Peytchinova",
+          "noc": "BUL",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "time": "1:48:55.2",
+          "historicalDetail": "Sträcka 4; Bom: 0+0 0+3",
+          "historicalTeam": {
+            "key": "BUL",
+            "name": "Bulgaria",
+            "noc": "BUL"
+          }
+        },
+        {
+          "id": "10386",
+          "name": "Inger-Kristin Berg",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:53:15.0",
+          "historicalDetail": "Sträcka 1; Bom: 1+3 0+2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "9278",
+          "name": "Myriam Bedard",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:53:15.0",
+          "historicalDetail": "Sträcka 2; Bom: 0+1 0+0",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "58362",
+          "name": "Nikki Keddie",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:53:15.0",
+          "historicalDetail": "Sträcka 3; Bom: 1+3 1+3",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          }
+        },
+        {
+          "id": "22402",
+          "name": "Michelle Collard",
+          "noc": "CAN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "time": "1:53:15.0",
+          "historicalDetail": "Sträcka 4; Bom: 0+1 0+2",
+          "historicalTeam": {
+            "key": "CAN",
+            "name": "Canada",
+            "noc": "CAN"
+          }
+        }
+      ]
+    }
+  ]
+}
