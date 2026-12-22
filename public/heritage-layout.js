@@ -926,6 +926,108 @@
     "alt": "Ett lag gymnaster utför samordnade övningar i barr på en utomhusplats.",
     "width": 1200,
     "height": 800
+  },
+  "Fyra med styrman – damer": {
+    "file": "rodd-fyra-styrman-damer.webp",
+    "alt": "Fyra kvinnliga roddare med en enda åra var och en styrman.",
+    "width": 1200,
+    "height": 800
+  },
+  "Laggymnastik med handredskap – damer": {
+    "file": "laggymnastik-handredskap-damer.webp",
+    "alt": "En grupp kvinnliga gymnaster utför samordnade övningar med handredskap.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hantelmångkamp – St. Louis 1904": {
+    "file": "hantelmangkamp-1904.webp",
+    "alt": "En tyngdlyftare lyfter en tidstypisk hantel med fasta runda vikter.",
+    "width": 1200,
+    "height": 800
+  },
+  "Cricket – Paris 1900": {
+    "file": "cricket-paris-1900.webp",
+    "alt": "En slagman och en wicketkeeper i tidstypiska cricketkläder på en gräsplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Lacrosse – St. Louis och London": {
+    "file": "lacrosse-1904-1908.webp",
+    "alt": "Lacrossespelare springer med nätförsedda träklubbor mot ett mål.",
+    "width": 1200,
+    "height": 800
+  },
+  "4 × 50 yards frisim": {
+    "file": "simstafett-4x50-yards.webp",
+    "alt": "En simmare startar nästa etapp i en tidstypisk fristafett.",
+    "width": 1200,
+    "height": 800
+  },
+  "Modern femkamp – herrarnas lagtävling": {
+    "file": "modern-femkamp-lag-herrar.webp",
+    "alt": "En femkampare genomför hästhoppning under en historisk modern femkamp.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bancykling i miles – St. Louis 1904": {
+    "file": "bancykel-miles-1904.webp",
+    "alt": "En grupp bancyklister i tidstypiska tävlingskläder tävlar på en oval bana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 30 och 40 m² skärgårdskryssare": {
+    "file": "segling-skargardskryssare-30-40.webp",
+    "alt": "Två smala klassiska skärgårdskryssare med höga segel på öppet vatten.",
+    "width": 1200,
+    "height": 800
+  },
+  "Cykelpolo – London 1908": {
+    "file": "cykelpolo-1908.webp",
+    "alt": "Cykelpolospelare använder långa klubbor för att föra en boll över gräs.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kaatsen – Amsterdam 1928": {
+    "file": "kaatsen-1928.webp",
+    "alt": "En kaatsenspelare slår en liten boll med handen på en gräsplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Sumo – Tokyo 1964": {
+    "file": "sumo-1964.webp",
+    "alt": "Två sumobrottare möts i en cirkelformad dohyō-ring.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kyūdō – Tokyo 1964": {
+    "file": "kyudo-1964.webp",
+    "alt": "En kyūdō-utövare spänner en asymmetrisk japansk långbåge.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kendō – Tokyo 1964": {
+    "file": "kendo-1964.webp",
+    "alt": "Två kendō-utövare i traditionella skydd tränar med shinai.",
+    "width": 1200,
+    "height": 800
+  },
+  "Automobil- och motorcykeltävlingar – Paris 1900": {
+    "file": "automobil-motorcykeltavling-1900.webp",
+    "alt": "En tidig automobil och en motorcykel färdas på en landsväg under en historisk utställningstävling.",
+    "width": 1200,
+    "height": 800
+  },
+  "Brandkårstävlingar – Paris 1900": {
+    "file": "brandkarstavlingar-1900.webp",
+    "alt": "Brandmän i tidstypiska uniformer visar en övning med slang och spruta.",
+    "width": 1200,
+    "height": 800
+  },
+  "Sportfiske – Paris 1900": {
+    "file": "sportfiske-1900.webp",
+    "alt": "Sportfiskare med långa spön längs en flodstrand.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
