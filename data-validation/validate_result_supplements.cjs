@@ -1,4 +1,4 @@
-const {validateSaltLake}=require("../results-pipeline/salt-lake-certified.cjs");
+const {validateSaltLake,rankedSaltLakeDQ}=require("../results-pipeline/salt-lake-certified.cjs");
 const {validateTurin}=require("../results-pipeline/turin-certified.cjs");
 const {validateVancouver}=require("../results-pipeline/vancouver-certified.cjs");
 const {validateSochiFinal}=require("../results-pipeline/sochi-final-certified.cjs");
@@ -40,7 +40,7 @@ for(const [scope,url] of Object.entries(files)){
    assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||((vancouver||turin||saltLake)&&r.status==='NQ')),'invalid row/status');
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
-   if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r))assert(r.rank==null,'non-finisher has rank');
+   if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r)&&!rankedSaltLakeDQ(d,e,r))assert(r.rank==null,'non-finisher has rank');
    if(r.medal)assert(r.medal===({1:'Gold',2:'Silver',3:'Bronze'})[r.rank]||require('../results-pipeline/stockholm-1912-rosters.cjs').stockholmMedalAllowed(d,e,r)||historicMedalAllowed(d,e,r),'medal/rank mismatch');
    count++;
   }
