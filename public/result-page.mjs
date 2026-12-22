@@ -205,6 +205,51 @@ td img,td svg{width:16px;margin-right:3px}
 select{font-size:15px;padding-inline:5px}
 .totals{gap:4px 10px;margin-top:16px}
 }
+/* Team results, shared presentation in the sport view and isolated Results page. */
+.team-result-table{width:100%;font-size:16px;table-layout:auto;border-collapse:separate;border-spacing:0}
+.team-result-table th{padding:10px 8px;white-space:normal}
+.team-result-table td{vertical-align:middle;padding:13px 8px;border-bottom:1px solid #dce5ef}
+.team-result-table tr:nth-child(even) td{background:#f7f9fc}
+.team-result-table .fullResultPlace{width:70px;min-width:60px;text-align:center;vertical-align:middle}
+.team-rank{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 6px;border-radius:12px;font-size:22px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;background:#eaf0f6;color:#233c55}
+.team-rank.gold,.team-rank.silver,.team-rank.bronze{border:1px solid #0002;border-radius:50%;box-shadow:inset 0 1px 3px #fff9,0 2px 4px #17283a22}
+.team-rank.gold{background:linear-gradient(145deg,#fff1ad,#e6b94a 60%,#c88a20);color:#614100}
+.team-rank.silver{background:linear-gradient(145deg,#f3f6fa,#bac8d6 60%,#8c9fb4);color:#34485d}
+.team-rank.bronze{background:linear-gradient(145deg,#ffe1c1,#d89a6d 60%,#b77a4a);color:#663812}
+.team-medal-label{display:block;font-size:11px;font-weight:750;margin-top:3px;color:#526174;line-height:1.15}
+.team-status{font-size:12px;font-weight:650;white-space:normal;display:inline-block;max-width:100px}
+.team-nation{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:750;line-height:1.3}
+.team-nation .flag{flex:none;display:inline-flex;align-items:center}
+.team-nation .flag img{width:24px;height:17px;object-fit:contain;display:block;margin:0}
+.team-nation>span:last-child{min-width:0;overflow-wrap:anywhere}
+.team-subtitle{display:block;margin-top:5px;font-size:12px;color:#526174;line-height:1.4;overflow-wrap:anywhere}
+.team-roster-list{display:grid;gap:8px;min-width:0}
+.team-member{display:flex;gap:6px;align-items:baseline;line-height:1.35;font-size:15px;overflow-wrap:anywhere}
+.team-member>span:last-child{min-width:0}
+.team-member .drill{font-size:inherit;text-align:left;white-space:normal;line-height:inherit;min-height:0;padding:4px 0}
+.team-member-detail,.team-member-noc{display:block;font-size:12px;color:#526174}
+.team-order{color:#63768a;font-size:13px;flex:none}
+.team-roster{border:1px solid #cbd9e8;border-radius:10px;background:#f7f9fc;min-width:0}
+.team-roster summary{cursor:pointer;list-style:none;padding:10px 9px;font-size:14px;font-weight:700;display:flex;gap:5px;align-items:center;justify-content:space-between;color:#23486e;min-height:44px}
+.team-roster summary::-webkit-details-marker{display:none}
+.team-roster summary::marker{content:''}
+.team-roster-action{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e5edf6;color:#365b83}
+.team-roster-action:after{content:'';width:7px;height:7px;transform:rotate(45deg);border-right:2px solid currentColor;border-bottom:2px solid currentColor;margin-top:-3px}
+.team-roster[open] .team-roster-action:after{transform:rotate(225deg);margin-top:3px}
+.team-roster .team-roster-list{border-top:1px solid #d6e0e9;padding:10px;max-height:250px;overflow:auto;overscroll-behavior:contain}
+@media(max-width:600px){
+.team-result-table{font-size:14px;min-width:0}
+.team-result-table th,.team-result-table td{padding:9px 5px}
+.team-result-table .fullResultPlace{width:55px;min-width:50px}
+.team-rank{min-width:39px;height:39px;font-size:20px}
+.team-nation{font-size:14px;gap:5px}
+.team-nation .flag img{width:20px;height:14px}
+.team-roster summary{font-size:12px;padding:8px 6px;gap:4px}
+.team-roster-action{width:18px;height:18px}
+.team-roster .team-roster-list{padding:8px}
+.team-member{font-size:13px}
+}
+
 `
 
 export function mountResults(host,home){

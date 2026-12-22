@@ -446,15 +446,19 @@ function teamSortRow(rows){
   const rank=r.rank!=null?String(r.rank)+(r.inferredRank?'*':''):'–';
   return '<span class="team-rank '+(medal?medal[0]:'')+'"'+(medal?' aria-label="'+medal[1]+', plats '+esc(rank)+'"':'')+'>'+esc(rank)+'</span>'+(medal?'<span class="team-medal-label">'+medal[1]+'</span>':'');
  }
+ const teamEnglishNames=new Intl.DisplayNames(['en'],{type:'region'});
  function teamNationHTML(noc,name=''){
   const nation=noc==='MIX'?'Mixlag':countryName(noc);
-  const title=name&&name!==nation&&name!==noc?'<span class="team-subtitle">'+esc(name)+'</span>':'';
+  const english=typeof iso!=='undefined'&&Object.hasOwn(iso,noc)?teamEnglishNames.of(iso[noc]):'';
+  const aliases=[nation,noc,english,noc==='USA'?'United States of America':'',noc==='GBR'?'Great Britain':'',noc==='URS'?'Soviet Union':'',noc==='GDR'?'East Germany':'',noc==='FRG'?'West Germany':''];
+  const norm=x=>String(x??'').trim().replace(/\s+/g,' ').toLowerCase();
+  const title=name&&!aliases.some(x=>norm(x)===norm(name))?'<span class="team-subtitle">'+esc(name)+'</span>':'';
   return '<div class="team-nation">'+flagHTML(noc)+'<span>'+esc(nation)+'</span></div>'+title;
  }
  function teamRosterHTML(rows,ordered=false,showDetails=true,noc=''){
   const members=rows.slice();if(ordered)members.sort((a,b)=>(a.teamOrder??Infinity)-(b.teamOrder??Infinity));
   const list='<div class="team-roster-list"'+(members.length>6?' tabindex="0" role="region" aria-label="Laguppställning"':'')+'>'+members.map(r=>'<div class="team-member">'+(ordered&&r.teamOrder!=null?'<span class="team-order">'+esc(r.teamOrder)+'.</span>':'')+'<span>'+resultPerson(r)+(r.noc!==noc&&r.noc?'<small class="team-member-noc"> '+esc(r.noc)+'</small>':'')+(showDetails&&r.historicalDetail?'<small class="team-member-detail">'+esc(r.historicalDetail)+'</small>':'')+'</span></div>').join('')+'</div>';
-  return members.length>6?'<details class="team-roster"><summary><span>'+members.length+' deltagare</span><span class="team-roster-action">Visa lag</span></summary>'+list+'</details>':list;
+  return members.length>6?'<details class="team-roster"><summary><span>'+members.length+' deltagare</span><span class="team-roster-action" aria-hidden="true"></span></summary>'+list+'</details>':list;
  }
  function teamResultsHTML(e,country=''){
   const groups=new Map();for(const r of e.rows){if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r)}

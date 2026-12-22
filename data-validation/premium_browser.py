@@ -40,8 +40,8 @@ with sync_playwright() as pw:
           const id=coverageKey(year,season,sport,e.event)
           if(!e.rows.length||loaded.has(id)||counts.get(id)!==e.rows.length)failures.push(key+' '+e.event)
           if(year==='2018'&&sport==='Cross Country Skiing'&&e.event.includes('Relay')){
-            if(e.rows.length!==56||teamResultsHTML(e).indexOf('🥇')<0)failures.push(e.event)
-            if(e.rows.some(r=>r.status==='DSQ')&&teamResultsHTML(e).indexOf('Diskvalificerad')<teamResultsHTML(e).indexOf('🥇'))failures.push('DSQ order')
+            if(e.rows.length!==56||teamResultsHTML(e).indexOf('team-rank gold')<0)failures.push(e.event)
+            if(e.rows.some(r=>r.status==='DSQ')&&teamResultsHTML(e).indexOf('Diskvalificerad')<teamResultsHTML(e).indexOf('team-rank gold'))failures.push('DSQ order')
             for(const r of e.rows){
               if(!personList.some(p=>p.records.some(x=>x.year===year&&x.event===e.event&&x.id===r.id)))failures.push(r.name)
             }
@@ -535,6 +535,23 @@ with sync_playwright() as pw:
     results.get_by_role('button',name='Charlotte Kalla',exact=True).click()
     expect(page.locator('#athleteEnrichment h2')).to_have_text('Charlotte Kalla')
     page.locator('#closeDetails').click()
+    # Verify the Shadow DOM in the Results tab, where the global site CSS is not inherited.
+    results.locator('#reset').click()
+    results.locator('#discipline').select_option('Ice Hockey')
+    results.locator('#games').select_option('2026-Winter')
+    results.locator('.open').filter(has_text='Ishockey, herrar').click()
+    gold=results.locator('.panel:visible .team-rank.gold')
+    expect(gold).to_have_text('1')
+    page.set_viewport_size(dict(width=390,height=844))
+    assert gold.evaluate("el=>getComputedStyle(el).backgroundImage.includes('linear-gradient') && el.getBoundingClientRect().height>=38")
+    assert results.locator('.panel:visible .team-medal-label').first.evaluate("el=>getComputedStyle(el).display==='block'")
+    expect(results.locator('.panel:visible .team-subtitle')).to_have_count(0)
+    roster=results.locator('.panel:visible .team-roster').first
+    expect(roster.locator('summary')).to_contain_text('25 deltagare')
+    roster.locator('summary').click()
+    assert roster.locator('.team-roster-list').evaluate("el=>getComputedStyle(el).overflowY==='auto' && el.scrollHeight>el.clientHeight")
+    assert results.evaluate('el=>el.scrollWidth <= el.clientWidth+1')
+    roster.locator('summary').click()
     results.locator('#reset').click()
     expect(results.locator('#total')).to_have_text(str(audit['events'])+' grenar')
     results.locator('#games').select_option('2024-Summer')
