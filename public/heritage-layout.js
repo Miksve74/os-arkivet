@@ -27,6 +27,9 @@
     const button=document.getElementById(id);
     if(button)button.textContent=label;
   }
+  // The searchable sport selector remains visible; expand the duplicate browse index on demand.
+  const sportIndex=document.getElementById('sportIndex');
+  if(sportIndex)sportIndex.open=false;
   for(const article of document.querySelectorAll('#entries article')){
     if(article.querySelector('.heritage-article-head'))continue;
     const copy=article.querySelector('.copy');
