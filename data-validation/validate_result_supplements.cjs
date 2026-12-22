@@ -60,20 +60,38 @@ console.log('RESULT SUPPLEMENT CHECK',events,'events',count,'rows');
 const begin=html.indexOf('const resultStatus='),end=html.indexOf('function bindResultPeople(',begin);
 assert(begin>=0&&end>begin,'team renderer functions missing');
 const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const render=new Function('esc','flagHTML','countryName','verifiedProfileIds','personIndex',html.slice(begin,end)+';return {fullResultsHTML,teamResultsHTML,historicAthensTeams};')(escapeText,()=>'',c=>c,new Map(),new Map());
-let teamEvents=0,teamRows=0,teamMembers=0,partialEvents=0;
+const render=new Function('esc','flagHTML','countryName','verifiedProfileIds','personIndex',html.slice(begin,end)+';return {fullResultsHTML,teamResultsHTML,historicAthensTeams,resultSections,resultBadgeHTML};')(escapeText,()=>'',c=>c,new Map(),new Map());
+let teamEvents=0,teamRows=0,teamMembers=0,partialEvents=0,individualEvents=0,individualRows=0;
 for(const url of Object.values(files)){
  const d=JSON.parse(fs.readFileSync('public/'+url,'utf8'));
  for(const e of d.events){
   const relay=e.resultProfile==='cross-country-team';
   const historical=e.rows.some(r=>r.historicalTeam?.key);
-  if(!relay&&!historical)continue;
+  if(!relay&&!historical){
+   const sections=render.resultSections(e);
+   const participants=sections.flatMap(section=>section.rows);
+   const output=render.fullResultsHTML({...d,events:[e]});
+   const label=[url,e.title].join(' · ');
+   assert(output.includes('individual-result-table'),'not rendered as individual: '+label);
+   assert.equal((output.match(/class="fullResultPlace"/g)||[]).length,participants.length,'individual result count mismatch: '+label);
+   assert(!output.includes('team-medal-label'),'redundant medal text: '+label);
+   for(const r of participants){
+    const badge=render.resultBadgeHTML(r);
+    const color=({Gold:'gold',Silver:'silver',Bronze:'bronze'})[r.medal];
+    if(!r.finalDns&&color)assert(badge.includes('team-rank '+color),'wrong medal color: '+label);
+    if(!color)assert(!/team-rank (gold|silver|bronze)/.test(badge),'false medal in: '+label);
+    if(r.rank!=null&&!r.finalDns)assert(badge.includes('>'+r.rank+(r.inferredRank?'*':'')+'</span>'),'wrong displayed rank: '+label);
+   }
+   individualEvents++;individualRows+=participants.length;
+   continue;
+  }
   const label=[url,e.title].join(' · ');
   const keyed=e.rows.filter(r=>r.historicalTeam?.key).length;
   if(historical&&keyed!==e.rows.length){partialEvents++;console.warn('PARTIAL TEAM METADATA:',label,keyed,'/',e.rows.length);}
   const groupCount=new Set(e.rows.map((r,i)=>relay?r.noc:(r.historicalTeam?.key??'unassigned-'+i))).size;
   const output=e.phaseFormat?(relay?render.teamResultsHTML(e):render.historicAthensTeams(e)):render.fullResultsHTML({...d,events:[e]});
   assert(output.includes('team-result-table'),'not rendered as team: '+label);
+  assert(!output.includes('team-medal-label'),'redundant medal text: '+label);
   assert.equal((output.match(/<tr>/g)||[]).length-1,groupCount,'team count mismatch: '+label);
   assert.equal((output.match(/class="team-member"/g)||[]).length,e.rows.length,'lost participants: '+label);
   const ranks=[...output.matchAll(/class="team-rank ([^"]*)"[^>]*>([^<]*)/g)].map(m=>[({gold:0,silver:1,bronze:2})[m[1]]??3,parseInt(m[2],10)||Infinity]);
@@ -82,3 +100,5 @@ for(const url of Object.values(files)){
  }
 }
 console.log('TEAM DISPLAY AUDIT',Object.keys(files).length,'files;',teamEvents,'events;',teamRows,'teams;',teamMembers,'participants;',partialEvents,'partial metadata events');
+
+console.log('INDIVIDUAL DISPLAY AUDIT',individualEvents,'events;',individualRows,'result rows');
