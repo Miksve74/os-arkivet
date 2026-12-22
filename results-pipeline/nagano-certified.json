@@ -96,7 +96,7 @@
     "type": "time",
     "label": "Sluttid",
     "rows": 73,
-    "digest": "b9151f2766599468f3cc3a5377740b56844b0e785ad8f8c254b60c137a6f9e6b"
+    "digest": "fdb5e970344364719e30db9f574453bebaf05f7e9580ba2e82da19e4da40ec28"
   },
   "Biathlon Men's 10 kilometres Sprint": {
     "sport": "Biathlon",
@@ -123,7 +123,7 @@
     "type": "time",
     "label": "Sluttid",
     "rows": 64,
-    "digest": "f6015b1fca6e891e3c05762a4ac8d3525c2b849d1fe0a023ea26af1ecd8f5b85"
+    "digest": "21fda8408cc2d6e808a1dcc12942149fafd333c60c783b92b9aec6d1262d6c47"
   },
   "Biathlon Women's 7.5 kilometres Sprint": {
     "sport": "Biathlon",
@@ -141,7 +141,7 @@
     "type": "time",
     "label": "Sluttid",
     "rows": 68,
-    "digest": "939023dd98339752ec473e63c2130d45f5006500cb8b784e769e3b573651e82b"
+    "digest": "5eb7b0fa12d5f850c8fd32ccd548a00eb8bf53218cb176dcec9659820b5c76e0"
   },
   "Bobsleigh Men's Two": {
     "sport": "Bobsleigh",
@@ -160,6 +160,24 @@
     "label": "Sluttid",
     "rows": 128,
     "digest": "a6b3b818459e405e05131100501625ebb4da0264883c15e9aaebeb8e1e90db82"
+  },
+  "Curling Men's Curling": {
+    "sport": "Curling",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=230",
+    "date": "1998-02-15",
+    "type": "rank",
+    "label": "Placering",
+    "rows": 40,
+    "digest": "c583f3ed8565618b24f2921eb0fa2cab2af3d8356098c9171fe7afec1c626e6e"
+  },
+  "Curling Women's Curling": {
+    "sport": "Curling",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=234",
+    "date": "1998-02-15",
+    "type": "rank",
+    "label": "Placering",
+    "rows": 40,
+    "digest": "8745ab9792749acf9a2b85d9cf3eaf73807bb7cfa7e846e5bded237a8f715610"
   },
   "Figure Skating Men's Singles": {
     "sport": "Figure Skating",
@@ -233,6 +251,24 @@
     "rows": 24,
     "digest": "191eb9daea8098ae5cdda18b7932d72f91c770569de6c9881791a3f06a0010e4"
   },
+  "Ice Hockey Men's Ice Hockey": {
+    "sport": "Ice Hockey",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=172",
+    "date": "1998-02-22",
+    "type": "rank",
+    "label": "Placering",
+    "rows": 322,
+    "digest": "9538c3fe8eb9fcc55ca048b65f831df43fa9afd84fa01baab6e6513e7d7300b8"
+  },
+  "Ice Hockey Women's Ice Hockey": {
+    "sport": "Ice Hockey",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=181",
+    "date": "1998-02-17",
+    "type": "rank",
+    "label": "Placering",
+    "rows": 120,
+    "digest": "05e3833b20e271edddb53da423f3b3af4fc57a3597b4a93173cf75ee10297e14"
+  },
   "Luge Men's Singles": {
     "sport": "Luge",
     "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=196",
@@ -277,6 +313,60 @@
     "label": "Måltid",
     "rows": 44,
     "digest": "575c31548cd8706e5241eb3510d6d0eeaec5fd4c7a863df4a377f1085905f751"
+  },
+  "Short Track Speed Skating Men's 500 metres": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=155",
+    "date": "1998-02-21",
+    "type": "time",
+    "label": "Avgörande tid (enligt slutprotokollet)",
+    "rows": 30,
+    "digest": "7f75914d09b2c9150d11aa2133b9f5fa7dc25fb054d964c4ec5ddfd8e91cd487"
+  },
+  "Short Track Speed Skating Men's 1,000 metres": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=157",
+    "date": "1998-02-17",
+    "type": "time",
+    "label": "Avgörande tid (enligt slutprotokollet)",
+    "rows": 30,
+    "digest": "693b75fbba9e0b5e994294374783f5219fd56795c444d96fad14271b88695a98"
+  },
+  "Short Track Speed Skating Women's 500 metres": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=161",
+    "date": "1998-02-19",
+    "type": "time",
+    "label": "Avgörande tid (enligt slutprotokollet)",
+    "rows": 32,
+    "digest": "a780540b2ad7eabdd9c432f5c3e439da29fab4ce16f2430399d0ab422fcd4c81"
+  },
+  "Short Track Speed Skating Women's 1,000 metres": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=163",
+    "date": "1998-02-21",
+    "type": "time",
+    "label": "Avgörande tid (enligt slutprotokollet)",
+    "rows": 32,
+    "digest": "9bb9d9fcb4d07dfebb9f770d2b2375938e8592deaa8edc39ec3b75abec51c0ff"
+  },
+  "Short Track Speed Skating Men's 5,000 metres Relay": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=159",
+    "date": "1998-02-21",
+    "type": "time",
+    "label": "Avgörande tid",
+    "rows": 34,
+    "digest": "13bc611f54e70b672f901f9727e9fe6fe315bf51bc8e9b9015f031c4c8f8be58"
+  },
+  "Short Track Speed Skating Women's 3,000 metres Relay": {
+    "sport": "Short Track Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=165",
+    "date": "1998-02-17",
+    "type": "time",
+    "label": "Avgörande tid",
+    "rows": 33,
+    "digest": "0e6f9975bc632d31f4eaee5893f1979de70cba8017b913295dcfda38e415242a"
   },
   "Ski Jumping Men's Normal Hill, Individual": {
     "sport": "Ski Jumping",
