@@ -20,6 +20,36 @@
   "Skidbalett": {
     "file": "ski-ballet-1988.webp",
     "alt": "Historisk tolkning av en koreograferad skidbalettuppvisning i slutet av 1980-talet."
+  },
+  "Dragkamp": {
+    "file": "tug-of-war-1912.webp",
+    "alt": "Historisk tolkning av olympisk dragkamp på en sandbana omkring 1912.",
+    "width": 1200,
+    "height": 800
+  },
+  "Krocket": {
+    "file": "croquet-1900.webp",
+    "alt": "Historisk tolkning av krocket på en gräsbana omkring år 1900.",
+    "width": 1200,
+    "height": 800
+  },
+  "Längddykning": {
+    "file": "plunge-for-distance-1904.webp",
+    "alt": "Historisk tolkning av längddykning, där simmaren glider stilla fram efter dyket.",
+    "width": 1200,
+    "height": 800
+  },
+  "Polo": {
+    "file": "polo-1936.webp",
+    "alt": "Historisk tolkning av hästpolo med tidstypisk utrustning omkring 1936.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hindersimning": {
+    "file": "obstacle-swimming-1900.webp",
+    "alt": "Historisk tolkning av hindersimning på Seine omkring år 1900, där en simmare passerar en båt.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
@@ -52,8 +82,8 @@
       img.alt=art.alt;
       img.loading='lazy';
       img.decoding='async';
-      img.width=1200;
-      img.height=750;
+      img.width=art.width||1200;
+      img.height=art.height||750;
       img.src='./heritage-illustrations/'+art.file;
       const caption=document.createElement('figcaption');
       caption.textContent='AI-genererad historisk illustration · inte ett arkivfoto.';

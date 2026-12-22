@@ -54,7 +54,12 @@
       },
       {
         "source": "/{home-profiles.json,athlete-name-patches.json,top-profiles.mjs}",
-        "headers": [{"key":"Cache-Control","value":"no-cache, max-age=0, must-revalidate"}]
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, max-age=0, must-revalidate"
+          }
+        ]
       },
       {
         "source": "/{athlete-profile.js,profile-interviews.mjs}",
@@ -80,6 +85,33 @@
           {
             "key": "Cache-Control",
             "value": "no-store, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/udda-os-grenar.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/heritage.css",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/heritage-layout.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, max-age=0, must-revalidate"
           }
         ]
       }

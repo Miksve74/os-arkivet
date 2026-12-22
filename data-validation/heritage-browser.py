@@ -13,6 +13,11 @@ pilot = [
     ("Repklättring", "rope-climbing-1896", True),
     ("Militärpatrull", "military-patrol-1924", True),
     ("Skidbalett", "ski-ballet-1988", False),
+    ("Dragkamp", "tug-of-war-1912", True),
+    ("Krocket", "croquet-1900", True),
+    ("Längddykning", "plunge-for-distance-1904", True),
+    ("Polo", "polo-1936", True),
+    ("Hindersimning", "obstacle-swimming-1900", True),
 ]
 checks = []
 def verify_width(page, name):
@@ -39,7 +44,9 @@ with sync_playwright() as pw:
         page.locator("html.heritage-edition").wait_for()
         assert page.locator(".heritage-article-head").count()==173
         assert page.locator("article:not([hidden])").count()==173
-        assert page.locator(".heritage-illustration").count()==5
+        assert page.locator(".heritage-illustration").count()==len(pilot)
+        assert page.evaluate("!document.querySelector('#sportIndex').open")
+        assert page.evaluate("getComputedStyle(document.querySelector('h1')).fontWeight === '700'")
         verify_width(page,name+" landing")
         page.screenshot(path=str(out/f"{name}-home.png"),animations="disabled")
         for title,slug,archival in pilot:
@@ -93,7 +100,7 @@ with sync_playwright() as pw:
         page.locator("#oddBookView").click()
         assert page.locator("article:not([hidden])").count()==173
         assert not errors,errors
-        checks.append({"device":name,"width":width,"status":"PASS","articles":173,"illustrations":5,"checks":"layout, images, archive figures, result panels, search, bookmarks, filters, timeline, medals"})
+        checks.append({"device":name,"width":width,"status":"PASS","articles":173,"illustrations":len(pilot),"checks":"layout, images, archive figures, result panels, search, bookmarks, filters, timeline, medals"})
         print(json.dumps(checks[-1],ensure_ascii=False),flush=True)
         context.close()
     browser.close()

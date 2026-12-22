@@ -9,7 +9,7 @@ class Node {
  querySelector(s){let direct=s.startsWith(':scope > ');let v=direct?s.slice(9):s;for(const child of this.children){if(child.matches(v))return child;if(!direct){let n=child.querySelector(v);if(n)return n;}}return null;}
  addEventListener(name, fn){this.events[name]=fn;}
 }
-const items=[['Amerikansk fotboll – Los Angeles 1932','pending'],['Roque','checked'],['Repklättring','checked'],['Militärpatrull','checked'],['Skidbalett','pending'],['Dragkamp','checked']];
+const items=[['Amerikansk fotboll – Los Angeles 1932','pending'],['Roque','checked'],['Repklättring','checked'],['Militärpatrull','checked'],['Skidbalett','pending'],["Dragkamp",'checked'],["Krocket",'checked'],["Längddykning",'checked'],["Polo",'checked'],["Hindersimning",'checked'],['Racquets (rackets)','checked']];
 const original=new Map();
 const articles=items.map(([title,photo])=>{
  const article=new Node('article'),fig=new Node('figure'),copy=new Node('div','copy');
@@ -25,7 +25,7 @@ for(const [title,photo] of items){
  const media=article.querySelector('.heritage-media');
  assert(media);
  const fig=media.querySelector('.heritage-illustration');
- if(title==='Dragkamp'){assert(!fig);assert.equal(media.children[0],original.get(title));continue;}
+ if(title==='Racquets (rackets)'){assert(!fig);assert.equal(media.children[0],original.get(title));continue;}
  added++;
  assert(fig);
  assert.equal(media.children[0],fig);
@@ -39,5 +39,5 @@ for(const [title,photo] of items){
   assert.equal(media.children[0],original.get(title));
  }
 }
-assert.equal(added,5);
-console.log('Verified five illustrated articles, separate source material and missing-image fallback; unaffected control article.');
+assert.equal(added,10);
+console.log('Verified ten illustrated articles, separate source material and missing-image fallback; unaffected control article.');
