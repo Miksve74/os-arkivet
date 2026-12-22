@@ -1,3 +1,4 @@
+const {validateSaltLake}=require("../results-pipeline/salt-lake-certified.cjs");
 const {validateTurin}=require("../results-pipeline/turin-certified.cjs");
 const {validateVancouver}=require("../results-pipeline/vancouver-certified.cjs");
 const {validateSochiFinal}=require("../results-pipeline/sochi-final-certified.cjs");
@@ -29,13 +30,14 @@ for(const [scope,url] of Object.entries(files)){
   validatePhases(e);
   const vancouver=validateVancouver(d,e);
   const turin=validateTurin(d,e);
-  const milano=turin||vancouver||validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
+  const saltLake=validateSaltLake(d,e);
+  const milano=saltLake||turin||vancouver||validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
   if(!milano&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(d.sport)))validateMassStart(d,e);
   validateTeam(d,e);
   const athens=milano||validateParis2024(d,e)||validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
   const ids=new Set();
   for(const r of e.rows){
-   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||((vancouver||turin)&&r.status==='NQ')),'invalid row/status');
+   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||((vancouver||turin||saltLake)&&r.status==='NQ')),'invalid row/status');
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
    if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r))assert(r.rank==null,'non-finisher has rank');
