@@ -1,0 +1,1816 @@
+{
+  "schema": 1,
+  "year": "2006",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "TOROC:s officiella resultatbok, samtliga slutklassificeringar.",
+  "events": [
+    {
+      "event": "Figure Skating Mixed Pairs",
+      "title": "Paråkning",
+      "date": "2006-02-13",
+      "resultType": "score",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62062/download#page=8",
+      "resultProfile": "turin-2006-verified",
+      "rows": [
+        {
+          "id": "121426",
+          "name": "Tatiana Totmianina",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 204.48,
+          "historicalTeam": {
+            "key": "RUS-1",
+            "noc": "RUS",
+            "name": "Tatiana Totmianina / Maxim Marinin"
+          }
+        },
+        {
+          "id": "75084",
+          "name": "Maxim Marinin",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 204.48,
+          "historicalTeam": {
+            "key": "RUS-1",
+            "noc": "RUS",
+            "name": "Tatiana Totmianina / Maxim Marinin"
+          }
+        },
+        {
+          "id": "134439",
+          "name": "Zhang Dan",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 189.73,
+          "historicalTeam": {
+            "key": "CHN-2",
+            "noc": "CHN",
+            "name": "Zhang Dan / Zhang Hao"
+          }
+        },
+        {
+          "id": "134461",
+          "name": "Zhang Hao",
+          "noc": "CHN",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 189.73,
+          "historicalTeam": {
+            "key": "CHN-2",
+            "noc": "CHN",
+            "name": "Zhang Dan / Zhang Hao"
+          }
+        },
+        {
+          "id": "109553",
+          "name": "Shen Xue",
+          "noc": "CHN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 186.91,
+          "historicalTeam": {
+            "key": "CHN-3",
+            "noc": "CHN",
+            "name": "Shen Xue / Zhao Hongbo"
+          }
+        },
+        {
+          "id": "134641",
+          "name": "Zhao Hongbo",
+          "noc": "CHN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 186.91,
+          "historicalTeam": {
+            "key": "CHN-3",
+            "noc": "CHN",
+            "name": "Shen Xue / Zhao Hongbo"
+          }
+        },
+        {
+          "id": "91040",
+          "name": "Pang Qing",
+          "noc": "CHN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 186.67,
+          "historicalTeam": {
+            "key": "CHN-4",
+            "noc": "CHN",
+            "name": "Pang Qing / Tong Jian"
+          }
+        },
+        {
+          "id": "121033",
+          "name": "Tong Jian",
+          "noc": "CHN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 186.67,
+          "historicalTeam": {
+            "key": "CHN-4",
+            "noc": "CHN",
+            "name": "Pang Qing / Tong Jian"
+          }
+        },
+        {
+          "id": "94137",
+          "name": "Maria Petrova",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 181.69,
+          "historicalTeam": {
+            "key": "RUS-5",
+            "noc": "RUS",
+            "name": "Maria Petrova / Alexei Tikhonov"
+          }
+        },
+        {
+          "id": "120317",
+          "name": "Alexei Tikhonov",
+          "noc": "RUS",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 181.69,
+          "historicalTeam": {
+            "key": "RUS-5",
+            "noc": "RUS",
+            "name": "Maria Petrova / Alexei Tikhonov"
+          }
+        },
+        {
+          "id": "106347",
+          "name": "Aliona Savchenko",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 180.15,
+          "historicalTeam": {
+            "key": "GER-6",
+            "noc": "GER",
+            "name": "Aliona Savchenko / Robin Szolkowy"
+          }
+        },
+        {
+          "id": "117573",
+          "name": "Robin Szolkowy",
+          "noc": "GER",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 180.15,
+          "historicalTeam": {
+            "key": "GER-6",
+            "noc": "GER",
+            "name": "Aliona Savchenko / Robin Szolkowy"
+          }
+        },
+        {
+          "id": "52206",
+          "name": "Rena Inoue",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 175.01,
+          "historicalTeam": {
+            "key": "USA-7",
+            "noc": "USA",
+            "name": "Rena Inoue / John Baldwin"
+          }
+        },
+        {
+          "id": "7232",
+          "name": "John Baldwin",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 175.01,
+          "historicalTeam": {
+            "key": "USA-7",
+            "noc": "USA",
+            "name": "Rena Inoue / John Baldwin"
+          }
+        },
+        {
+          "id": "87765",
+          "name": "Julia Obertas",
+          "noc": "RUS",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 166.54,
+          "historicalTeam": {
+            "key": "RUS-8",
+            "noc": "RUS",
+            "name": "Julia Obertas / Sergei Slavnov"
+          }
+        },
+        {
+          "id": "111917",
+          "name": "Sergei Slavnov",
+          "noc": "RUS",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 166.54,
+          "historicalTeam": {
+            "key": "RUS-8",
+            "noc": "RUS",
+            "name": "Julia Obertas / Sergei Slavnov"
+          }
+        },
+        {
+          "id": "133678",
+          "name": "Dorota Zagórska",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 165.95,
+          "historicalTeam": {
+            "key": "POL-9",
+            "noc": "POL",
+            "name": "Dorota Zagórska / Mariusz Siudek"
+          }
+        },
+        {
+          "id": "111460",
+          "name": "Mariusz Siudek",
+          "noc": "POL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 165.95,
+          "historicalTeam": {
+            "key": "POL-9",
+            "noc": "POL",
+            "name": "Dorota Zagórska / Mariusz Siudek"
+          }
+        },
+        {
+          "id": "30251",
+          "name": "Jessica Dube",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 159.71,
+          "historicalTeam": {
+            "key": "CAN-10",
+            "noc": "CAN",
+            "name": "Jessica Dube / Bryce Davison"
+          }
+        },
+        {
+          "id": "25736",
+          "name": "Bryce Davison",
+          "noc": "CAN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 159.71,
+          "historicalTeam": {
+            "key": "CAN-10",
+            "noc": "CAN",
+            "name": "Jessica Dube / Bryce Davison"
+          }
+        },
+        {
+          "id": "74873",
+          "name": "Valérie Marcoux",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 158.21,
+          "historicalTeam": {
+            "key": "CAN-11",
+            "noc": "CAN",
+            "name": "Valérie Marcoux / Craig Buntin"
+          }
+        },
+        {
+          "id": "16446",
+          "name": "Craig Buntin",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 158.21,
+          "historicalTeam": {
+            "key": "CAN-11",
+            "noc": "CAN",
+            "name": "Valérie Marcoux / Craig Buntin"
+          }
+        },
+        {
+          "id": "127236",
+          "name": "Tatiana Volosozhar",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 148.38,
+          "historicalTeam": {
+            "key": "UKR-12",
+            "noc": "UKR",
+            "name": "Tatiana Volosozhar / Stanislav Morozov"
+          }
+        },
+        {
+          "id": "82219",
+          "name": "Stanislav Morozov",
+          "noc": "UKR",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 148.38,
+          "historicalTeam": {
+            "key": "UKR-12",
+            "noc": "UKR",
+            "name": "Tatiana Volosozhar / Stanislav Morozov"
+          }
+        },
+        {
+          "id": "48735",
+          "name": "Marcy Hinzmann",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 147.05,
+          "historicalTeam": {
+            "key": "USA-13",
+            "noc": "USA",
+            "name": "Marcy Hinzmann / Aaron Parchem"
+          }
+        },
+        {
+          "id": "91360",
+          "name": "Aaron Parchem",
+          "noc": "USA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 147.05,
+          "historicalTeam": {
+            "key": "USA-13",
+            "noc": "USA",
+            "name": "Marcy Hinzmann / Aaron Parchem"
+          }
+        },
+        {
+          "id": "95311",
+          "name": "Marylin Pla",
+          "noc": "FRA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 132.84,
+          "historicalTeam": {
+            "key": "FRA-14",
+            "noc": "FRA",
+            "name": "Marylin Pla / Yannick Bonheur"
+          }
+        },
+        {
+          "id": "13198",
+          "name": "Yannick Bonheur",
+          "noc": "FRA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 132.84,
+          "historicalTeam": {
+            "key": "FRA-14",
+            "noc": "FRA",
+            "name": "Marylin Pla / Yannick Bonheur"
+          }
+        },
+        {
+          "id": "35625",
+          "name": "Eva-Maria Fitze",
+          "noc": "GER",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 120.23,
+          "historicalTeam": {
+            "key": "GER-15",
+            "noc": "GER",
+            "name": "Eva-Maria Fitze / Rico Rex"
+          }
+        },
+        {
+          "id": "100183",
+          "name": "Rico Rex",
+          "noc": "GER",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 120.23,
+          "historicalTeam": {
+            "key": "GER-15",
+            "noc": "GER",
+            "name": "Eva-Maria Fitze / Rico Rex"
+          }
+        },
+        {
+          "id": "1115",
+          "name": "Marina Aganina",
+          "noc": "UZB",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 119.55,
+          "historicalTeam": {
+            "key": "UZB-16",
+            "noc": "UZB",
+            "name": "Marina Aganina / Artem Knyazev"
+          }
+        },
+        {
+          "id": "61626",
+          "name": "Artem Knyazev",
+          "noc": "UZB",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 119.55,
+          "historicalTeam": {
+            "key": "UZB-16",
+            "noc": "UZB",
+            "name": "Marina Aganina / Artem Knyazev"
+          }
+        },
+        {
+          "id": "100003",
+          "name": "Diana Rennik",
+          "noc": "EST",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 118.13,
+          "historicalTeam": {
+            "key": "EST-17",
+            "noc": "EST",
+            "name": "Diana Rennik / Aleksei Saks"
+          }
+        },
+        {
+          "id": "104560",
+          "name": "Aleksei Saks",
+          "noc": "EST",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 118.13,
+          "historicalTeam": {
+            "key": "EST-17",
+            "noc": "EST",
+            "name": "Diana Rennik / Aleksei Saks"
+          }
+        },
+        {
+          "id": "11542",
+          "name": "Julia Beloglazova",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 115.62,
+          "historicalTeam": {
+            "key": "UKR-18",
+            "noc": "UKR",
+            "name": "Julia Beloglazova / Andrei Bekh"
+          }
+        },
+        {
+          "id": "9496",
+          "name": "Andrei Bekh",
+          "noc": "UKR",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 115.62,
+          "historicalTeam": {
+            "key": "UKR-18",
+            "noc": "UKR",
+            "name": "Julia Beloglazova / Andrei Bekh"
+          }
+        },
+        {
+          "id": "113699",
+          "name": "Rumiana Spassova",
+          "noc": "BUL",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 111.25,
+          "historicalTeam": {
+            "key": "BUL-19",
+            "noc": "BUL",
+            "name": "Rumiana Spassova / Stanimir Todorov"
+          }
+        },
+        {
+          "id": "120684",
+          "name": "Stanimir Todorov",
+          "noc": "BUL",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 111.25,
+          "historicalTeam": {
+            "key": "BUL-19",
+            "noc": "BUL",
+            "name": "Rumiana Spassova / Stanimir Todorov"
+          }
+        },
+        {
+          "id": "94530",
+          "name": "Phyo Yong Myong",
+          "noc": "PRK",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Drog sig ur; tidigare poäng: 33.63",
+          "historicalTeam": {
+            "key": "PRK-Phyo Yong Myong / Jong Yong Hyok",
+            "noc": "PRK",
+            "name": "Phyo Yong Myong / Jong Yong Hyok"
+          }
+        },
+        {
+          "id": "55773",
+          "name": "Jong Yong Hyok",
+          "noc": "PRK",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Drog sig ur; tidigare poäng: 33.63",
+          "historicalTeam": {
+            "key": "PRK-Phyo Yong Myong / Jong Yong Hyok",
+            "noc": "PRK",
+            "name": "Phyo Yong Myong / Jong Yong Hyok"
+          }
+        }
+      ],
+      "resultLabel": "Poäng"
+    },
+    {
+      "event": "Figure Skating Men's Singles",
+      "title": "Singel, herrar",
+      "date": "2006-02-16",
+      "resultType": "score",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62062/download#page=34",
+      "resultProfile": "turin-2006-verified",
+      "rows": [
+        {
+          "id": "95546",
+          "name": "Evgeni Plushenko",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 258.33
+        },
+        {
+          "id": "66172",
+          "name": "Stéphane Lambiel",
+          "noc": "SUI",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 231.21
+        },
+        {
+          "id": "16963",
+          "name": "Jeffrey Buttle",
+          "noc": "CAN",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 227.59
+        },
+        {
+          "id": "72671",
+          "name": "Evan Lysacek",
+          "noc": "USA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 220.13
+        },
+        {
+          "id": "129407",
+          "name": "Johnny Weir",
+          "noc": "USA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 216.63
+        },
+        {
+          "id": "56004",
+          "name": "Brian Joubert",
+          "noc": "FRA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 212.89
+        },
+        {
+          "id": "106291",
+          "name": "Matthew Savoie",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 206.67
+        },
+        {
+          "id": "117911",
+          "name": "Takahashi Daisuke",
+          "noc": "JPN",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 204.89
+        },
+        {
+          "id": "124430",
+          "name": "Kevin Van Der Perren",
+          "noc": "BEL",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 197.39
+        },
+        {
+          "id": "134519",
+          "name": "Zhang Min",
+          "noc": "CHN",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 196.27
+        },
+        {
+          "id": "61258",
+          "name": "Ilia Klimkin",
+          "noc": "RUS",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 191.8
+        },
+        {
+          "id": "106352",
+          "name": "Shawn Sawyer",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 190.83
+        },
+        {
+          "id": "105343",
+          "name": "Emanuel Sandhu",
+          "noc": "CAN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 190.24
+        },
+        {
+          "id": "20813",
+          "name": "Gheorghe Chiper",
+          "noc": "ROU",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 186.19
+        },
+        {
+          "id": "25758",
+          "name": "Sergei Davydov",
+          "noc": "BLR",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 184.59
+        },
+        {
+          "id": "69315",
+          "name": "Li Chengjiang",
+          "noc": "CHN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 182.21
+        },
+        {
+          "id": "28654",
+          "name": "Ivan Dinev",
+          "noc": "BUL",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 180.11
+        },
+        {
+          "id": "126087",
+          "name": "Tomas Verner",
+          "noc": "CZE",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 180.07
+        },
+        {
+          "id": "25079",
+          "name": "Frédéric Dambier",
+          "noc": "FRA",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 177.59
+        },
+        {
+          "id": "63451",
+          "name": "Anton Kovalevski",
+          "noc": "UKR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "score": 172.84
+        },
+        {
+          "id": "70118",
+          "name": "Stefan Lindemann",
+          "noc": "GER",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "score": 172.57
+        },
+        {
+          "id": "94346",
+          "name": "Viktor Pfeifer",
+          "noc": "AUT",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "score": 163.87
+        },
+        {
+          "id": "10772",
+          "name": "Kristoffer Berntsson",
+          "noc": "SWE",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "score": 161.95
+        },
+        {
+          "id": "121421",
+          "name": "Zoltán Tóth",
+          "noc": "HUN",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "score": 145.47
+        },
+        {
+          "id": "134270",
+          "name": "Karel Zelenka",
+          "noc": "ITA",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 53.46"
+        },
+        {
+          "id": "135128",
+          "name": "Trifun Živanović",
+          "noc": "SCG",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 53.40"
+        },
+        {
+          "id": "89957",
+          "name": "Jamal Othman",
+          "noc": "SUI",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 52.18"
+        },
+        {
+          "id": "83625",
+          "name": "Vakhtang Murvanidze",
+          "noc": "GEO",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 49.68"
+        },
+        {
+          "id": "123455",
+          "name": "Gregor Urbas",
+          "noc": "SLO",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 46.48"
+        },
+        {
+          "id": "45456",
+          "name": "Han Jong In",
+          "noc": "PRK",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 42.11"
+        }
+      ],
+      "resultLabel": "Poäng"
+    },
+    {
+      "event": "Figure Skating Mixed Ice Dancing",
+      "title": "Isdans",
+      "date": "2006-02-20",
+      "resultType": "score",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62062/download#page=68",
+      "resultProfile": "turin-2006-verified",
+      "rows": [
+        {
+          "id": "84796",
+          "name": "Tatiana Navka",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 200.64,
+          "historicalTeam": {
+            "key": "RUS-1",
+            "noc": "RUS",
+            "name": "Tatiana Navka / Roman Kostomarov"
+          }
+        },
+        {
+          "id": "63132",
+          "name": "Roman Kostomarov",
+          "noc": "RUS",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 200.64,
+          "historicalTeam": {
+            "key": "RUS-1",
+            "noc": "RUS",
+            "name": "Tatiana Navka / Roman Kostomarov"
+          }
+        },
+        {
+          "id": "9561",
+          "name": "Tanith Belbin",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 196.06,
+          "historicalTeam": {
+            "key": "USA-2",
+            "noc": "USA",
+            "name": "Tanith Belbin / Benjamin Agosto"
+          }
+        },
+        {
+          "id": "1188",
+          "name": "Benjamin Agosto",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 196.06,
+          "historicalTeam": {
+            "key": "USA-2",
+            "noc": "USA",
+            "name": "Tanith Belbin / Benjamin Agosto"
+          }
+        },
+        {
+          "id": "50501",
+          "name": "Elena Grushina",
+          "noc": "UKR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 195.85,
+          "historicalTeam": {
+            "key": "UKR-3",
+            "noc": "UKR",
+            "name": "Elena Grushina / Ruslan Goncharov"
+          }
+        },
+        {
+          "id": "49684",
+          "name": "Ruslan Goncharov",
+          "noc": "UKR",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 195.85,
+          "historicalTeam": {
+            "key": "UKR-3",
+            "noc": "UKR",
+            "name": "Elena Grushina / Ruslan Goncharov"
+          }
+        },
+        {
+          "id": "27382",
+          "name": "Isabelle Delobel",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 194.28,
+          "historicalTeam": {
+            "key": "FRA-4",
+            "noc": "FRA",
+            "name": "Isabelle Delobel / Olivier Schoenfelder"
+          }
+        },
+        {
+          "id": "107358",
+          "name": "Olivier Schoenfelder",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 194.28,
+          "historicalTeam": {
+            "key": "FRA-4",
+            "noc": "FRA",
+            "name": "Isabelle Delobel / Olivier Schoenfelder"
+          }
+        },
+        {
+          "id": "27614",
+          "name": "Albena Denkova",
+          "noc": "BUL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 189.53,
+          "historicalTeam": {
+            "key": "BUL-5",
+            "noc": "BUL",
+            "name": "Albena Denkova / Maxim Staviski"
+          }
+        },
+        {
+          "id": "114537",
+          "name": "Maxim Staviski",
+          "noc": "BUL",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 189.53,
+          "historicalTeam": {
+            "key": "BUL-5",
+            "noc": "BUL",
+            "name": "Albena Denkova / Maxim Staviski"
+          }
+        },
+        {
+          "id": "37719",
+          "name": "Barbara Fusar Poli",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 183.46,
+          "historicalTeam": {
+            "key": "ITA-6",
+            "noc": "ITA",
+            "name": "Barbara Fusar Poli / Maurizio Margaglio"
+          }
+        },
+        {
+          "id": "74945",
+          "name": "Maurizio Margaglio",
+          "noc": "ITA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 183.46,
+          "historicalTeam": {
+            "key": "ITA-6",
+            "noc": "ITA",
+            "name": "Barbara Fusar Poli / Maurizio Margaglio"
+          }
+        },
+        {
+          "id": "30054",
+          "name": "Margarita Drobiazko",
+          "noc": "LTU",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 183.21,
+          "historicalTeam": {
+            "key": "LTU-7",
+            "noc": "LTU",
+            "name": "Margarita Drobiazko / Povilas Vanagas"
+          }
+        },
+        {
+          "id": "125031",
+          "name": "Povilas Vanagas",
+          "noc": "LTU",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 183.21,
+          "historicalTeam": {
+            "key": "LTU-7",
+            "noc": "LTU",
+            "name": "Margarita Drobiazko / Povilas Vanagas"
+          }
+        },
+        {
+          "id": "19573",
+          "name": "Galit Chait",
+          "noc": "ISR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 181.16,
+          "historicalTeam": {
+            "key": "ISR-8",
+            "noc": "ISR",
+            "name": "Galit Chait / Sergei Sakhnovski"
+          }
+        },
+        {
+          "id": "104541",
+          "name": "Sergei Sakhnovski",
+          "noc": "ISR",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 181.16,
+          "historicalTeam": {
+            "key": "ISR-8",
+            "noc": "ISR",
+            "name": "Galit Chait / Sergei Sakhnovski"
+          }
+        },
+        {
+          "id": "29296",
+          "name": "Oksana Domnina",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 173.76,
+          "historicalTeam": {
+            "key": "RUS-9",
+            "noc": "RUS",
+            "name": "Oksana Domnina / Maxim Shabalin"
+          }
+        },
+        {
+          "id": "109066",
+          "name": "Maxim Shabalin",
+          "noc": "RUS",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 173.76,
+          "historicalTeam": {
+            "key": "RUS-9",
+            "noc": "RUS",
+            "name": "Oksana Domnina / Maxim Shabalin"
+          }
+        },
+        {
+          "id": "58855",
+          "name": "Sinead Kerr",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 167.43,
+          "historicalTeam": {
+            "key": "GBR-10",
+            "noc": "GBR",
+            "name": "Sinead Kerr / John Kerr"
+          }
+        },
+        {
+          "id": "58850",
+          "name": "John Kerr",
+          "noc": "GBR",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 167.43,
+          "historicalTeam": {
+            "key": "GBR-10",
+            "noc": "GBR",
+            "name": "Sinead Kerr / John Kerr"
+          }
+        },
+        {
+          "id": "130976",
+          "name": "Megan Wing",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 166.4,
+          "historicalTeam": {
+            "key": "CAN-11",
+            "noc": "CAN",
+            "name": "Megan Wing / Aaron Lowe"
+          }
+        },
+        {
+          "id": "71784",
+          "name": "Aaron Lowe",
+          "noc": "CAN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 166.4,
+          "historicalTeam": {
+            "key": "CAN-11",
+            "noc": "CAN",
+            "name": "Megan Wing / Aaron Lowe"
+          }
+        },
+        {
+          "id": "59354",
+          "name": "Jana Khokhlova",
+          "noc": "RUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 164.48,
+          "historicalTeam": {
+            "key": "RUS-12",
+            "noc": "RUS",
+            "name": "Jana Khokhlova / Sergei Novitski"
+          }
+        },
+        {
+          "id": "87162",
+          "name": "Sergei Novitski",
+          "noc": "RUS",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 164.48,
+          "historicalTeam": {
+            "key": "RUS-12",
+            "noc": "RUS",
+            "name": "Jana Khokhlova / Sergei Novitski"
+          }
+        },
+        {
+          "id": "33778",
+          "name": "Federica Faiella",
+          "noc": "ITA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 164.37,
+          "historicalTeam": {
+            "key": "ITA-13",
+            "noc": "ITA",
+            "name": "Federica Faiella / Massimo Scali"
+          }
+        },
+        {
+          "id": "106433",
+          "name": "Massimo Scali",
+          "noc": "ITA",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 164.37,
+          "historicalTeam": {
+            "key": "ITA-13",
+            "noc": "ITA",
+            "name": "Federica Faiella / Massimo Scali"
+          }
+        },
+        {
+          "id": "42740",
+          "name": "Melissa Gregory",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 159.15,
+          "historicalTeam": {
+            "key": "USA-14",
+            "noc": "USA",
+            "name": "Melissa Gregory / Denis Petukhov"
+          }
+        },
+        {
+          "id": "94275",
+          "name": "Denis Petukhov",
+          "noc": "USA",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 159.15,
+          "historicalTeam": {
+            "key": "USA-14",
+            "noc": "USA",
+            "name": "Melissa Gregory / Denis Petukhov"
+          }
+        },
+        {
+          "id": "128897",
+          "name": "Watanabe Nozomi",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 153.41,
+          "historicalTeam": {
+            "key": "JPN-15",
+            "noc": "JPN",
+            "name": "Watanabe Nozomi / Kido Akiyuki"
+          }
+        },
+        {
+          "id": "59575",
+          "name": "Kido Akiyuki",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 153.41,
+          "historicalTeam": {
+            "key": "JPN-15",
+            "noc": "JPN",
+            "name": "Watanabe Nozomi / Kido Akiyuki"
+          }
+        },
+        {
+          "id": "110581",
+          "name": "Jamie Silverstein",
+          "noc": "USA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 150.4,
+          "historicalTeam": {
+            "key": "USA-16",
+            "noc": "USA",
+            "name": "Jamie Silverstein / Ryan O'Meara"
+          }
+        },
+        {
+          "id": "89037",
+          "name": "Ryan O'Meara",
+          "noc": "USA",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 150.4,
+          "historicalTeam": {
+            "key": "USA-16",
+            "noc": "USA",
+            "name": "Jamie Silverstein / Ryan O'Meara"
+          }
+        },
+        {
+          "id": "49158",
+          "name": "Nóra Hoffmann",
+          "noc": "HUN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 149.47,
+          "historicalTeam": {
+            "key": "HUN-17",
+            "noc": "HUN",
+            "name": "Nóra Hoffmann / Attila Elek"
+          }
+        },
+        {
+          "id": "32233",
+          "name": "Attila Elek",
+          "noc": "HUN",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 149.47,
+          "historicalTeam": {
+            "key": "HUN-17",
+            "noc": "HUN",
+            "name": "Nóra Hoffmann / Attila Elek"
+          }
+        },
+        {
+          "id": "92549",
+          "name": "Nathalie Péchalat",
+          "noc": "FRA",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 149.31,
+          "historicalTeam": {
+            "key": "FRA-18",
+            "noc": "FRA",
+            "name": "Nathalie Péchalat / Fabian Bourzat"
+          }
+        },
+        {
+          "id": "14148",
+          "name": "Fabian Bourzat",
+          "noc": "FRA",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 149.31,
+          "historicalTeam": {
+            "key": "FRA-18",
+            "noc": "FRA",
+            "name": "Nathalie Péchalat / Fabian Bourzat"
+          }
+        },
+        {
+          "id": "36857",
+          "name": "Kristin Fraser",
+          "noc": "AZE",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 148.24,
+          "historicalTeam": {
+            "key": "AZE-19",
+            "noc": "AZE",
+            "name": "Kristin Fraser / Igor Lukanin"
+          }
+        },
+        {
+          "id": "72172",
+          "name": "Igor Lukanin",
+          "noc": "AZE",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 148.24,
+          "historicalTeam": {
+            "key": "AZE-19",
+            "noc": "AZE",
+            "name": "Kristin Fraser / Igor Lukanin"
+          }
+        },
+        {
+          "id": "42576",
+          "name": "Anastasia Grebenkina",
+          "noc": "ARM",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "score": 137.99,
+          "historicalTeam": {
+            "key": "ARM-20",
+            "noc": "ARM",
+            "name": "Anastasia Grebenkina / Vazgen Azrojan"
+          }
+        },
+        {
+          "id": "6351",
+          "name": "Vazgen Azrojan",
+          "noc": "ARM",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "score": 137.99,
+          "historicalTeam": {
+            "key": "ARM-20",
+            "noc": "ARM",
+            "name": "Anastasia Grebenkina / Vazgen Azrojan"
+          }
+        },
+        {
+          "id": "58054",
+          "name": "Alexandra Kauc",
+          "noc": "POL",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "score": 136.6,
+          "historicalTeam": {
+            "key": "POL-21",
+            "noc": "POL",
+            "name": "Alexandra Kauc / Michal Zych"
+          }
+        },
+        {
+          "id": "135555",
+          "name": "Michal Zych",
+          "noc": "POL",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "score": 136.6,
+          "historicalTeam": {
+            "key": "POL-21",
+            "noc": "POL",
+            "name": "Alexandra Kauc / Michal Zych"
+          }
+        },
+        {
+          "id": "134018",
+          "name": "Alexandra Zaretski",
+          "noc": "ISR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "score": 135.8,
+          "historicalTeam": {
+            "key": "ISR-22",
+            "noc": "ISR",
+            "name": "Alexandra Zaretski / Roman Zaretski"
+          }
+        },
+        {
+          "id": "134019",
+          "name": "Roman Zaretski",
+          "noc": "ISR",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "score": 135.8,
+          "historicalTeam": {
+            "key": "ISR-22",
+            "noc": "ISR",
+            "name": "Alexandra Zaretski / Roman Zaretski"
+          }
+        },
+        {
+          "id": "49548",
+          "name": "Julia Golovina",
+          "noc": "UKR",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "score": 128.49,
+          "historicalTeam": {
+            "key": "UKR-23",
+            "noc": "UKR",
+            "name": "Julia Golovina / Oleg Voiko"
+          }
+        },
+        {
+          "id": "127115",
+          "name": "Oleg Voiko",
+          "noc": "UKR",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "score": 128.49,
+          "historicalTeam": {
+            "key": "UKR-23",
+            "noc": "UKR",
+            "name": "Julia Golovina / Oleg Voiko"
+          }
+        },
+        {
+          "id": "30310",
+          "name": "Marie-France Dubreuil",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Drog sig ur; tidigare poäng: 91.80",
+          "historicalTeam": {
+            "key": "CAN-Marie-France Dubreuil / Patrice Lauzon",
+            "noc": "CAN",
+            "name": "Marie-France Dubreuil / Patrice Lauzon"
+          }
+        },
+        {
+          "id": "67188",
+          "name": "Patrice Lauzon",
+          "noc": "CAN",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "historicalDetail": "Drog sig ur; tidigare poäng: 91.80",
+          "historicalTeam": {
+            "key": "CAN-Marie-France Dubreuil / Patrice Lauzon",
+            "noc": "CAN",
+            "name": "Marie-France Dubreuil / Patrice Lauzon"
+          }
+        }
+      ],
+      "resultLabel": "Poäng"
+    },
+    {
+      "event": "Figure Skating Women's Singles",
+      "title": "Singel, damer",
+      "date": "2006-02-23",
+      "resultType": "score",
+      "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62062/download#page=112",
+      "resultProfile": "turin-2006-verified",
+      "rows": [
+        {
+          "id": "4799",
+          "name": "Arakawa Shizuka",
+          "noc": "JPN",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "score": 191.34
+        },
+        {
+          "id": "22270",
+          "name": "Sasha Cohen",
+          "noc": "USA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "score": 183.36
+        },
+        {
+          "id": "112015",
+          "name": "Irina Slutskaya",
+          "noc": "RUS",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "score": 181.44
+        },
+        {
+          "id": "116245",
+          "name": "Suguri Fumie",
+          "noc": "JPN",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "score": 175.23
+        },
+        {
+          "id": "101569",
+          "name": "Joannie Rochette",
+          "noc": "CAN",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "score": 167.27
+        },
+        {
+          "id": "78305",
+          "name": "Kimmie Meissner",
+          "noc": "USA",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "score": 165.71
+        },
+        {
+          "id": "50864",
+          "name": "Emily Hughes",
+          "noc": "USA",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "score": 160.87
+        },
+        {
+          "id": "78238",
+          "name": "Sarah Meier",
+          "noc": "SUI",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "score": 156.13
+        },
+        {
+          "id": "63125",
+          "name": "Carolina Kostner",
+          "noc": "ITA",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "score": 153.5
+        },
+        {
+          "id": "39305",
+          "name": "Elene Gedevanishvili",
+          "noc": "GEO",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "score": 151.46
+        },
+        {
+          "id": "70673",
+          "name": "Liu Yan",
+          "noc": "CHN",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "score": 145.3
+        },
+        {
+          "id": "69082",
+          "name": "Mira Leung",
+          "noc": "CAN",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "score": 145.16
+        },
+        {
+          "id": "96663",
+          "name": "Susanna Pöykiö",
+          "noc": "FIN",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "score": 143.22
+        },
+        {
+          "id": "112816",
+          "name": "Elena Sokolova",
+          "noc": "RUS",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "score": 142.35
+        },
+        {
+          "id": "4016",
+          "name": "Ando Miki",
+          "noc": "JPN",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "score": 140.2
+        },
+        {
+          "id": "62894",
+          "name": "Kiira Korpi",
+          "noc": "FIN",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "score": 137.2
+        },
+        {
+          "id": "69641",
+          "name": "Elena Liashenko",
+          "noc": "UKR",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "score": 134.08
+        },
+        {
+          "id": "108115",
+          "name": "Julia Sebestyen",
+          "noc": "HUN",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "score": 129.26
+        },
+        {
+          "id": "47156",
+          "name": "Idora Hegel",
+          "noc": "CRO",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "score": 127.07
+        },
+        {
+          "id": "74451",
+          "name": "Galina Efremenko",
+          "noc": "UKR",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "score": 125.37
+        },
+        {
+          "id": "57406",
+          "name": "Tugba Karademir",
+          "noc": "TUR",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "score": 123.64
+        },
+        {
+          "id": "36159",
+          "name": "Silvia Fontana",
+          "noc": "ITA",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "score": 120.37
+        },
+        {
+          "id": "92363",
+          "name": "Viktória Pavuk",
+          "noc": "HUN",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "score": 119.85
+        },
+        {
+          "id": "76911",
+          "name": "Fleur Maxwell",
+          "noc": "LUX",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "score": 109.57
+        },
+        {
+          "id": "18646",
+          "name": "Joanne Carter",
+          "noc": "AUS",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 40.86"
+        },
+        {
+          "id": "71977",
+          "name": "Roxana Luca",
+          "noc": "ROU",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 39.37"
+        },
+        {
+          "id": "60367",
+          "name": "Kim Yong Suk",
+          "noc": "PRK",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 39.16"
+        },
+        {
+          "id": "40748",
+          "name": "Elena Glebova",
+          "noc": "EST",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 38.47"
+        },
+        {
+          "id": "40413",
+          "name": "Anastasia Gimazetdinova",
+          "noc": "UZB",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "historicalDetail": "Ej kvalificerad till friåkning, kortprogram: 38.44"
+        }
+      ],
+      "resultLabel": "Poäng"
+    }
+  ]
+}
