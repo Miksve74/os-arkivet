@@ -404,6 +404,174 @@
     "alt": "Tre kvinnliga seglare kappseglar i en mindre Yngling-kölbåt.",
     "width": 1200,
     "height": 800
+  },
+  "Segling – Europejolle": {
+    "file": "segling-europejolle.webp",
+    "alt": "Seglare i en Europejolle på öppet vatten.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Finnjolle": {
+    "file": "segling-finnjolle.webp",
+    "alt": "Seglare i en äldre Finnjolle av trä under segling.",
+    "width": 1200,
+    "height": 800
+  },
+  "Rullskridskohockey": {
+    "file": "rullskridskohockey.webp",
+    "alt": "Två rullskridskoåkare kämpar om bollen på en inomhusrink.",
+    "width": 1200,
+    "height": 800
+  },
+  "Pesäpallo – finsk boboll": {
+    "file": "pesapallo.webp",
+    "alt": "En slagman förbereder sig att slå en boll som kastas lodrätt uppåt.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bowling": {
+    "file": "bowling.webp",
+    "alt": "Bowlare släpper klotet mot käglorna på en inomhusbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Glima – isländsk brottning": {
+    "file": "glima.webp",
+    "alt": "Två brottare i glímabälten försöker fälla varandra på en gräsplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Savate – fransk boxning": {
+    "file": "savate.webp",
+    "alt": "Två savateboxare i en ring, där den ene utför en låg spark.",
+    "width": 1200,
+    "height": 800
+  },
+  "Canne de combat": {
+    "file": "canne-de-combat.webp",
+    "alt": "Två maskerade utövare fäktas med käppar i en gymnastiksal.",
+    "width": 1200,
+    "height": 800
+  },
+  "Isstock (Eisstockschießen)": {
+    "file": "isstock.webp",
+    "alt": "En spelare skjuter en isstock mot målet på en frusen bana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Korfball": {
+    "file": "korfball.webp",
+    "alt": "En korfballspelare skjuter mot en hög flätad korg utan planka.",
+    "width": 1200,
+    "height": 800
+  },
+  "Australisk fotboll": {
+    "file": "australisk-fotboll.webp",
+    "alt": "Spelare hoppar för att fånga den ovala bollen i australisk fotboll.",
+    "width": 1200,
+    "height": 800
+  },
+  "Vattenskidor": {
+    "file": "vattenskidor.webp",
+    "alt": "Vattenskidåkare på en slalomskida rundar en boj efter en motorbåt.",
+    "width": 1200,
+    "height": 800
+  },
+  "Pärkspel": {
+    "file": "parkspel.webp",
+    "alt": "Pärkspelare på en gräsplan spelar bollen med handen.",
+    "width": 1200,
+    "height": 800
+  },
+  "Varpa": {
+    "file": "varpa.webp",
+    "alt": "En utövare kastar en flat varpa mot en målpinna.",
+    "width": 1200,
+    "height": 800
+  },
+  "Stångstörtning": {
+    "file": "stangstortning.webp",
+    "alt": "En utövare balanserar en lång trästång med den grova änden uppåt före kastet.",
+    "width": 1200,
+    "height": 800
+  },
+  "Voltige – akrobatik till häst": {
+    "file": "voltige.webp",
+    "alt": "En voltigeutövare knästår med utsträckta armar på en häst i rörelse.",
+    "width": 1200,
+    "height": 800
+  },
+  "Florett för fäktmästare": {
+    "file": "florett-faktmastare.webp",
+    "alt": "Två fäktmästare möts med florett inför åskådare i en äldre fäktsal.",
+    "width": 1200,
+    "height": 800
+  },
+  "Sabel för fäktmästare": {
+    "file": "sabel-faktmastare.webp",
+    "alt": "Två fäktmästare möts i en sabelduell i en historisk fäktsal.",
+    "width": 1200,
+    "height": 800
+  },
+  "500 meter frisim": {
+    "file": "frisim-500m.webp",
+    "alt": "Tre simmare i tidstypiska dräkter simmar i öppet hav utanför en kust.",
+    "width": 1200,
+    "height": 800
+  },
+  "1 200 meter frisim": {
+    "file": "frisim-1200m.webp",
+    "alt": "En långdistanssimmare i öppet hav med en ångbåt i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "1 000 meter frisim": {
+    "file": "frisim-1000m.webp",
+    "alt": "Två simmare tävlar i en flod med åskådare längs stranden.",
+    "width": 1200,
+    "height": 800
+  },
+  "4 000 meter frisim": {
+    "file": "frisim-4000m.webp",
+    "alt": "Långdistanssimmare i Seine med en följebåt och bro i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "Raka höga hopp – herrar": {
+    "file": "raka-hoga-hopp-herrar.webp",
+    "alt": "En manlig simhoppare gör ett rakt huvudhopp från ett högt trätorn.",
+    "width": 1200,
+    "height": 800
+  },
+  "Raka höga hopp – damer": {
+    "file": "raka-hoga-hopp-damer.webp",
+    "alt": "En simhoppare gör ett rakt huvudhopp från ett högt hopptorn.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hinderlöpning 4 000 meter": {
+    "file": "hinderlopning-4000m.webp",
+    "alt": "Löpare tar sig över ett stadigt trähinder på en tidig löparbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hinderlöpning 2 590 meter": {
+    "file": "hinderlopning-2590m.webp",
+    "alt": "En löpare passerar ett träbomshinder medan övriga tävlande följer efter.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hinderlöpning 3 200 meter": {
+    "file": "hinderlopning-3200m.webp",
+    "alt": "Hinderlöpare passerar ett träbomshinder och landar i en vattengrav.",
+    "width": 1200,
+    "height": 800
+  },
+  "Viktkastning – 56 pund": {
+    "file": "viktkastning-56-pund.webp",
+    "alt": "En viktkastare med båda händerna på handtaget till en tung järnvikt i kastcirkeln.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
