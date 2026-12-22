@@ -178,5 +178,149 @@
     "label": null,
     "rows": 30,
     "digest": "d476d18d1cab70a2c2b97da55c68a72fc1c628a99772cada7c95d6c919ba8a5f"
+  },
+  "Ski Jumping Men's Normal Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/63682/download#page=9",
+    "date": "2006-02-12",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 69,
+    "digest": "d0f4d8f583aad0e8cb9e53e1b4f21a23f79989055af05ac48f71ca280c99944f"
+  },
+  "Ski Jumping Men's Large Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/63682/download#page=18",
+    "date": "2006-02-18",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 69,
+    "digest": "93ead63b9395bdaca1347c51752492552cfba6cef9319119b006032e8cd02d6d"
+  },
+  "Ski Jumping Men's Large Hill, Team": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/63682/download#page=20",
+    "date": "2006-02-20",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 64,
+    "digest": "2de089a4e77ac16de9d32275471b03d3ab5ef70815ec5d6fb3cb448ef8eeb1a4"
+  },
+  "Nordic Combined Men's Individual": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62787/download#page=19",
+    "date": "2006-02-11",
+    "type": "rank",
+    "label": null,
+    "rows": 50,
+    "digest": "d290a9c048b01bed35fd4926caa056f1eee76aa37f15d60e9845996317034128"
+  },
+  "Nordic Combined Men's Sprint": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62787/download#page=65",
+    "date": "2006-02-21",
+    "type": "rank",
+    "label": null,
+    "rows": 48,
+    "digest": "30898f1126a679e805856e345d82a13bea3c7dd50c6546ca0c77080f279db0c5"
+  },
+  "Nordic Combined Men's Team": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/62787/download#page=43",
+    "date": "2006-02-16",
+    "type": "rank",
+    "label": null,
+    "rows": 44,
+    "digest": "171872f977976fa905f342b77159c930905defc2fb906405634e1e58f1661620"
+  },
+  "Biathlon Men's 20 kilometres": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SMIN",
+    "date": "2006-02-11",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 89,
+    "digest": "07d9371c8e150a4267cefe1b1fd7822e393c18e175f05358acf7528c9e703b22"
+  },
+  "Biathlon Women's 15 kilometres": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SWIN",
+    "date": "2006-02-13",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 82,
+    "digest": "227e1f03377ef37d5a6bb60ba6bca4f8265aedb1bfe0c368fcea37cbf7d0db0c"
+  },
+  "Biathlon Men's 10 kilometres Sprint": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SMSP",
+    "date": "2006-02-14",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 90,
+    "digest": "9a9ff393eb47e3cb4ffd144c70b9e6d562690a1d2c68145aa06cbd16d22e40fd"
+  },
+  "Biathlon Women's 7.5 kilometres Sprint": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SWSP",
+    "date": "2006-02-16",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 84,
+    "digest": "f529ce6b9551bb911c7d59ce8d8e53e7b5733d21c91f0bf038e1da2d27df7fbc"
+  },
+  "Biathlon Men's 12.5 kilometres Pursuit": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SMPU",
+    "date": "2006-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 60,
+    "digest": "5aa2920a7ea86ec8c20b912417c2ef3476a20fd77dc06a497adb94d4e8c0fbc6"
+  },
+  "Biathlon Women's 10 kilometres Pursuit": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SWPU",
+    "date": "2006-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 60,
+    "digest": "20cb44e5edcba940f2133c69aa1b25b53edadfc00c5f24a459710cb60f77cda4"
+  },
+  "Biathlon Men's 4 x 7.5 kilometres Relay": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SMRL",
+    "date": "2006-02-21",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 68,
+    "digest": "8e65e19ca66d1cac8a74489db7960c43ccac87ffdc569a89c0b48bcdc150fb02"
+  },
+  "Biathlon Women's 4 x 6 kilometres Relay": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SWRL",
+    "date": "2006-02-23",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 72,
+    "digest": "043358f165575e886b5a3756f345fa9cd509286aee3be98c4e100bdd24be38b5"
+  },
+  "Biathlon Men's 15 kilometres Mass Start": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SMMS",
+    "date": "2006-02-25",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 30,
+    "digest": "22b5aa0c246ed706012f7e3065fbf8c88deccb1b678d000ecf31a47480653c1c"
+  },
+  "Biathlon Women's 12.5 kilometres Mass Start": {
+    "sport": "Biathlon",
+    "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0506SWRLOG__SWMS",
+    "date": "2006-02-25",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 30,
+    "digest": "3a9bb480fb742f8b7c51d3d29008854bacbec22d55c5e640e68ad8e72372381d"
   }
 }
