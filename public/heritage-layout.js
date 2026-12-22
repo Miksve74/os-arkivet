@@ -224,6 +224,186 @@
     "alt": "Sprinters accelererar från start på en äldre utomhusbana.",
     "width": 1200,
     "height": 800
+  },
+  "Sjömanssimning – 100 meter": {
+    "file": "sjoemanssimning-100-meter.webp",
+    "alt": "En simmare i tidstypisk baddräkt simmar i öppet hav, med en roddbåt i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "200 meter häck": {
+    "file": "200-meter-hack.webp",
+    "alt": "En löpare passerar en låg trähäck på en grusbana omkring 1904.",
+    "width": 1200,
+    "height": 800
+  },
+  "Fält­handboll (elvamannahandboll)": {
+    "file": "falthandboll.webp",
+    "alt": "Utespelare försöker stoppa ett kast mot målet på en stor gräsplan omkring 1936.",
+    "width": 1200,
+    "height": 800
+  },
+  "Stångbågskytte – fågelmål": {
+    "file": "stangbagskytte.webp",
+    "alt": "En bågskytt siktar uppåt mot små fågelformade mål på en hög stång.",
+    "width": 1200,
+    "height": 800
+  },
+  "Rodd med styrman – tvåa": {
+    "file": "rodd-tvaa-styrman.webp",
+    "alt": "Två roddare med varsin svepåra och en styrman i en smal tävlingsbåt sedda ovanifrån.",
+    "width": 1200,
+    "height": 800
+  },
+  "Rodd med styrman – fyra": {
+    "file": "rodd-fyra-styrman.webp",
+    "alt": "Fyra roddare med växelvis placerade svepåror och en styrman, sedda ovanifrån.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bandy": {
+    "file": "bandy.webp",
+    "alt": "Tre bandyspelare med klubbor och en liten boll på en vidsträckt isplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Skidåkning efter häst (skijoring)": {
+    "file": "skijoring.webp",
+    "alt": "En skidåkare dras av en ryttarlös galopperande häst över en frusen sjö.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hundspann": {
+    "file": "hundspann.webp",
+    "alt": "En hundspannsförare står på en äldre träsläde som dras av sju hundar.",
+    "width": 1200,
+    "height": 800
+  },
+  "Vinterfemkamp": {
+    "file": "vinterfemkamp.webp",
+    "alt": "En deltagare åker längdskidor i en alpmiljö med ryttare i bakgrunden.",
+    "width": 1200,
+    "height": 800
+  },
+  "Tyngdlyftning med en hand": {
+    "file": "tyngdlyftning-en-hand.webp",
+    "alt": "En tyngdlyftare håller en äldre klotformad hantel ovanför huvudet med en hand.",
+    "width": 1200,
+    "height": 800
+  },
+  "Tyngdlyftning – fri viktklass med två händer": {
+    "file": "tyngdlyftning-tva-hander.webp",
+    "alt": "En tyngdlyftare lyfter en äldre skivstång med två händer ovanför huvudet.",
+    "width": 1200,
+    "height": 800
+  },
+  "Friidrottens femkamp för herrar": {
+    "file": "friidrott-femkamp-herrar.webp",
+    "alt": "En mångkampare står i diskusringen med spjut och längdhoppsgrop i omgivningen.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 3 500 meter": {
+    "file": "gang-3500-meter.webp",
+    "alt": "Tre gångare tävlar på en grusbana i tidig 1900-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 10 engelska mil": {
+    "file": "gang-10-engelska-mil.webp",
+    "alt": "Ett utdraget fält av tävlingsgångare passerar tidtagare på en äldre arena.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 3 000 meter": {
+    "file": "gang-3000-meter.webp",
+    "alt": "Två gångare tävlar på en grusbana omkring 1920.",
+    "width": 1200,
+    "height": 800
+  },
+  "Gång 10 kilometer": {
+    "file": "gang-10-km.webp",
+    "alt": "Två gångare med utsträckta steg på en friidrottsbana i 1950-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Individuell förföljelse – herrar": {
+    "file": "individuell-forfoljelse-herrar.webp",
+    "alt": "En bancyklist tävlar i individuell förföljelse på en velodrom i 1960-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Individuell förföljelse – damer": {
+    "file": "individuell-forfoljelse-damer.webp",
+    "alt": "En kvinnlig bancyklist i aerodynamisk position på en velodrom i 1990-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Rugby med 15 spelare": {
+    "file": "rugby-15.webp",
+    "alt": "En rugbyspelare med oval boll tacklas av en motståndare på en gräsplan omkring 1924.",
+    "width": 1200,
+    "height": 800
+  },
+  "Löpande hjort – enkelskott": {
+    "file": "lopande-hjort-enkelskott.webp",
+    "alt": "En sportskytt på en skjutbana siktar mot en hjortformad tavla på en räls.",
+    "width": 1200,
+    "height": 800
+  },
+  "Löpande hjort – kombinerad enkel- och dubbelskottstävling": {
+    "file": "lopande-hjort-kombinerad.webp",
+    "alt": "En sportskytt i 1950-talskläder siktar mot en rörlig hjortformad måltavla.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 12-metersklassen": {
+    "file": "segling-12-meter.webp",
+    "alt": "En stor tidig mätregelbåt med gaffelsegel och besättning under kappsegling.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 8-metersklassen": {
+    "file": "segling-8-meter.webp",
+    "alt": "En klassisk smäcker kölbåt under segel med besättningen längs relingen.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 6-metersklassen": {
+    "file": "segling-6-meter.webp",
+    "alt": "En klassisk träbyggd kölbåt seglar med besättningen ombord i 1950-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 5,5-metersklassen": {
+    "file": "segling-55-meter.webp",
+    "alt": "En tremannabesättning kappseglar i en smäcker 5,5-metersbåt.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Drake": {
+    "file": "segling-drake.webp",
+    "alt": "Tre seglare kappseglar i en klassisk träbyggd Drake.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Flying Dutchman": {
+    "file": "segling-flying-dutchman.webp",
+    "alt": "Två seglare kappseglar i en snabb Flying Dutchman-jolle.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Soling": {
+    "file": "segling-soling.webp",
+    "alt": "Tre seglare i en Soling på öppet vatten i 1980-talsstil.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – Yngling": {
+    "file": "segling-yngling.webp",
+    "alt": "Tre kvinnliga seglare kappseglar i en mindre Yngling-kölbåt.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
