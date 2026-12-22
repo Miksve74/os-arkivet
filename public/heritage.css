@@ -87,3 +87,13 @@ main :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(max-width:760px){main>header{display:block;padding:18px 0 24px}main>header>a{display:inline-block;margin-bottom:32px}main>header h1{margin:9px 0 17px;font-size:clamp(48px,10vw,76px)}main>header>p:last-of-type{max-width:63ch}main .odd-view-nav button{font-size:12px;min-height:48px;margin:0;flex:1;padding:13px 5px 11px;text-align:center}main nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}main article{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "media" "copy" "steps";gap:20px;padding:25px 0}main article h2{font-size:clamp(32px,7vw,50px)}main .copy{max-width:100%;font-size:16px}main .history-save{padding:8px 10px;min-height:40px}main article figure img,main article figure .diagram{max-height:370px}main .history-step button{font-size:12px;padding:8px}main #sportLinks{max-height:210px;overflow-y:auto}main .history-shelf span{font-size:11px}}
 @media(max-width:400px){main{padding-inline:16px}main .heritage-article-head{gap:6px 9px}main .heritage-article-head .meta{font-size:10px}main article h2{font-size:33px}main .history-save{font-size:12px}main .history-step{font-size:11px}main .sport-chip{font-size:11px}}
 @media print{body{background:white;color:black}main{padding:0}main>header{display:block;border-bottom:1px solid black}main>header>a,main .odd-view-nav,main nav,main .history-shelf,main .history-save,main .history-step,main .sport-index{display:none!important}main article{display:block;break-inside:avoid}main article[hidden]{display:none!important}main .heritage-media{position:static;max-height:none;overflow:visible;margin:10px 0}main article figure img,main article figure .diagram{max-height:250px;object-fit:contain}}
+
+/* A generated illustration is visually and semantically distinct from the original archive. */
+main .heritage-media .heritage-illustration{margin:0}
+main .heritage-illustration img{width:100%;height:auto;max-height:none;aspect-ratio:16/10;object-fit:cover;background:var(--sand)}
+main .heritage-illustration figcaption{color:var(--muted);font:11px/1.5 var(--sans);margin-top:7px;letter-spacing:0}
+main .heritage-archive{border-top:1px solid var(--line);padding-top:16px;min-width:0}
+main .heritage-archive-heading{display:block;color:var(--navy);font:650 13px/1.5 var(--sans);margin:0 0 12px}
+main .heritage-original-art{border-top:1px solid var(--line);padding-top:12px}
+main .heritage-original-art summary{color:var(--navy);font:650 12px/1.5 var(--sans);cursor:pointer}
+main .heritage-original-art[open] summary{margin-bottom:12px}
