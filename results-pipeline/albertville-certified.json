@@ -1,4 +1,94 @@
 {
+  "Alpine Skiing Men's Downhill": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22568/download",
+    "date": "1992-02-09",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 56,
+    "digest": "695fb5a506904f66f8ad48eeff86ec63cb9f01498691b9540462c174bc64a1e5"
+  },
+  "Alpine Skiing Men's Super G": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22572/download",
+    "date": "1992-02-16",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 119,
+    "digest": "7bd45691ad23f62041c27d2467f5da139bbc00ac95ce00f527e114eccb77bf04"
+  },
+  "Alpine Skiing Men's Giant Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22574/download",
+    "date": "1992-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 133,
+    "digest": "38b5586cc2b3d70cf86c3cf3cba2e360fb0268a34fff0c2922ecc372595e6985"
+  },
+  "Alpine Skiing Men's Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22576/download",
+    "date": "1992-02-22",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 123,
+    "digest": "2dc18a1b06f190ff5ea2face1d6d7a027ccf9e1b9798181e6fe3b68e55a564ff"
+  },
+  "Alpine Skiing Men's Combined": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22571/download",
+    "date": "1992-02-11",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 67,
+    "digest": "a0616a7123e8706ce55434a2cfa015e7bbf21d99edd5422f190ff1113d9f7b62"
+  },
+  "Alpine Skiing Women's Downhill": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22581/download",
+    "date": "1992-02-15",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 31,
+    "digest": "f50362c5e35ad6f68d8f27860606715f41d54531fa4302f7754548f4ded2ae86"
+  },
+  "Alpine Skiing Women's Super G": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22582/download",
+    "date": "1992-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 60,
+    "digest": "0721cd105ccb9aeae238207cc8371257f4eac2e2c1c7ff0029ea1b6056f17842"
+  },
+  "Alpine Skiing Women's Giant Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22583/download",
+    "date": "1992-02-19",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 71,
+    "digest": "b219e1fa0112648a2d722c81aba7512e683d4691a407cf24560f06b0c924aa70"
+  },
+  "Alpine Skiing Women's Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22584/download",
+    "date": "1992-02-20",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 65,
+    "digest": "49218771cc731fd1d1c464293fb6f7ad063f426ab6a94d0a0de9dada09eaca85"
+  },
+  "Alpine Skiing Women's Combined": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22580/download",
+    "date": "1992-02-13",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 42,
+    "digest": "4baeedb63b19693c05ecbb17ff8ab78e8074579ab829c22db4b2a97e0abee551"
+  },
   "Biathlon Men's 20 kilometres": {
     "sport": "Biathlon",
     "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9192SWRLOG__SMIN",
@@ -52,5 +142,113 @@
     "label": "Sluttid",
     "rows": 48,
     "digest": "810370ca40712481759b47f30b52c9d75bd8dd774de97749b124a67016783a18"
+  },
+  "Freestyle Skiing Women's Moguls": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22587/download",
+    "date": "1992-02-13",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 24,
+    "digest": "b3340cfd4dfdd08e7e921bc62c36da8195e83e0448e412d4f2176b8f5c5829cd"
+  },
+  "Freestyle Skiing Men's Moguls": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22588/download",
+    "date": "1992-02-13",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 47,
+    "digest": "ea7e15f3e0d3491a5317f35249754c30b82da0267682d8d7d447225caafe48bd"
+  },
+  "Speed Skating Women's 3,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22637/download",
+    "date": "1992-02-09",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 26,
+    "digest": "2ebcfc26c533a19279e8e5ac36791df12ea283ab00c4016c3ef2ea3ca7674355"
+  },
+  "Speed Skating Women's 500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22638/download",
+    "date": "1992-02-10",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 34,
+    "digest": "1584450bc0e07cbf255b85a6f567ce874b91df73c9ba1a54dfb5401b666548c6"
+  },
+  "Speed Skating Women's 1,500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22639/download",
+    "date": "1992-02-12",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 34,
+    "digest": "3a593a7a1a6aa7cf3a7319c6b13b5e2aa597063e308a33b81dab85b084293daf"
+  },
+  "Speed Skating Women's 1,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22640/download",
+    "date": "1992-02-14",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 36,
+    "digest": "92c0ace2388b2c62c6183398f818b1aac82a8f66d4c2c1e1800ba887b7838bf1"
+  },
+  "Speed Skating Women's 5,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22641/download",
+    "date": "1992-02-17",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 27,
+    "digest": "0aeb46d09990c6b6050b67662cf376e0ec83134fafbc069c75ab7fcb84d25741"
+  },
+  "Speed Skating Men's 5,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22642/download",
+    "date": "1992-02-13",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 36,
+    "digest": "86a10a179ec97c25af40e582317b8e5fc92ca463554c20f9cacd95e4372572fd"
+  },
+  "Speed Skating Men's 500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22643/download",
+    "date": "1992-02-15",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 44,
+    "digest": "dcfd975d231bac4ed2b7e9e177df032c686474ee13c26110783a05f23568cb0b"
+  },
+  "Speed Skating Men's 1,500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22644/download",
+    "date": "1992-02-16",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 46,
+    "digest": "00d0e0889679ab1b655cb38e0f0a5061f7b057f12f21a03c6a7b2ebb4017851c"
+  },
+  "Speed Skating Men's 1,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22645/download",
+    "date": "1992-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 46,
+    "digest": "e8b6c42961e9af277306d907d6311a70237aad10a5bcab70f8a27d920f8cac83"
+  },
+  "Speed Skating Men's 10,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22646/download",
+    "date": "1992-02-20",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 30,
+    "digest": "019bac702c9c5eadcc9a2faa0bded65eb6e6d7c97b67dcf376e64739c775b93c"
   }
 }
