@@ -10,6 +10,19 @@ export function editionsFor(records, games){
   })
   return [...groups.values()].sort((a,b)=>a.year-b.year||a.season.localeCompare(b.season))
 }
+// Join only on a verified athlete ID and the exact Olympic edition, sport and event.
+export function matchProfileResults(records,datasets){
+  const key=(year,season,sport,event,id)=>JSON.stringify([String(year),season,sport,event,String(id)]);
+  const matches=new Map();
+  for(const d of datasets||[])for(const e of d.events||[])for(const r of e.rows||[]){
+    if(!r.id)continue;
+    const k=key(d.year,d.season,d.sport,e.event,r.id);
+    // Ambiguous source keys are not safe to enrich.
+    if(matches.has(k)){matches.set(k,null);continue;}
+    matches.set(k,{title:e.title,row:r,phases:!!e.phaseFormat});
+  }
+  return records.map(r=>r.id?matches.get(key(r.year,r.season,r.sport,r.event,r.id))||null:null);
+}
 function element(tag,cls,text){
   const node=document.createElement(tag)
   node.className=cls
@@ -24,7 +37,7 @@ function wrapTable(table){
   table.before(region)
   region.append(table)
 }
-function profile(body,{records,games,name,summarize,city,seasonName}){
+function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,badge,medalBadge,formatResult}){
   const intro=body.querySelector('#athleteEnrichment')
   const metrics=body.querySelector('.profileMetrics'),facts=body.querySelector('.profileFacts')
   const tables=body.querySelectorAll(':scope > table')
@@ -33,7 +46,6 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
   const rows=Array.from(events.tBodies[0].rows)
   if(rows.length!==records.length)return
   const historyTitle=history.previousElementSibling,eventsTitle=events.previousElementSibling
-  const full=body.querySelector(':scope > .gamePanel')
   const bio=intro.querySelector('[data-bio-details]'),credits=intro.querySelector('[data-bio-credits]')
   // Keep the original bio root intact: the asynchronous enrichment uses its descendants.
   if(facts)intro.querySelector('.athleteBioHead').append(facts)
@@ -59,21 +71,50 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
   resultFilters.append(all,medals);resultTools.append(resultFilters,resultCount)
   eventsTitle.textContent='Tävlingsresultat'
   eventsTitle.after(resultTools)
-  events.classList.add('os-athlete-results')
-  const headings=[...events.tHead.rows[0].cells].map(cell=>cell.textContent)
-  const medalIndex=headings.indexOf('Medalj'),eventIndex=headings.indexOf('Gren')
-  rows.forEach((row,i)=>{
-    const r=records[i],cell=row.cells[eventIndex]
-    row.classList.toggle('os-edition-start',i===0||r.year!==records[i-1].year||r.season!==records[i-1].season)
-    if(cell){
-      const label=element('span','os-event-label',cell.textContent)
-      const metadata=element('span','os-event-meta',[row.cells[0].textContent,row.cells[1].textContent,row.cells[2].textContent].join(' · '))
-      cell.replaceChildren(label,metadata)
-    }
-    const award=row.cells[medalIndex],type={Gold:'gold',Silver:'silver',Bronze:'bronze'}[r.medal]
-    if(award&&type){const chip=element('span','os-award-chip '+type,{Gold:'Guld',Silver:'Silver',Bronze:'Brons'}[r.medal]);award.replaceChildren(chip)}
-    if(award&&!award.textContent.trim())award.textContent='–'
-  })
+  events.classList.add('os-athlete-results','fullResultTable','competition-result-table','profile-result-table');
+  const headings=[...events.tHead.rows[0].cells].map(cell=>cell.textContent);
+  const eventIndex=headings.indexOf('Gren');
+  const originals=rows.map((row,i)=>({label:row.cells[eventIndex]?.textContent||records[i].event,sport:row.cells[2]?.textContent||records[i].sport,season:row.cells[1]?.textContent||seasonName(records[i].season)}));
+  const header=events.tHead.rows[0];
+  header.replaceChildren(...['OS','Gren','Plats','Resultat'].map(label=>{const th=element('th','',label);th.scope='col';return th;}));
+  const missing=element('p','profile-result-note','');
+  missing.hidden=true;
+  const hasMedal=r=>['Gold','Silver','Bronze'].includes(r.medal);
+  let detailed=records.map(()=>null);
+  function paintRows(){
+    let missingValues=false, inferred=false;
+    rows.forEach((row,i)=>{
+      const r=records[i],original=originals[i],match=detailed[i],detail=match?.row;
+      const main=detail&&(match.phases&&detail.stage!=='final'?{...detail,...detail.qualification,stage:'qualification',medal:''}:detail);
+      const isQualifier=!!(match?.phases&&detail?.stage!=='final');
+      const place=main?{...main,rank:isQualifier&&hasMedal(r)?null:main.rank,medal:r.medal}:{
+        rank:r.rank!=null&&String(r.rank).trim()&&Number(r.rank)>0?r.rank:null,
+        medal:r.medal
+      };
+      // The medal belongs to the archive's verified athlete record; detailed results add rank/time.
+      const year=element('td','profile-result-year',String(r.year));
+      year.append(element('span','profile-year-season',original.season));
+      const event=element('td','profile-result-event');
+      event.append(element('span','os-event-label',match?.title||original.label),element('span','profile-event-sport',original.sport),element('span','os-event-meta',r.year+' · '+original.season+' · '+original.sport));
+      const position=element('td','fullResultPlace');
+      if(place.rank==null&&hasMedal(r)&&typeof medalBadge==='function')position.innerHTML=medalBadge(r.medal);
+      else if(typeof badge==='function')position.innerHTML=badge(place);
+      else position.textContent=place.rank??(hasMedal(r)?{Gold:'🥇',Silver:'🥈',Bronze:'🥉'}[r.medal]:'–');
+      const result=element('td','profile-result-value',main&&formatResult?formatResult(main):'–');
+      if(isQualifier)result.append(element('span','profile-phase','Kval'));
+      else if(match?.phases&&detail.qualification){
+        const q=detail.qualification,qValue=formatResult?formatResult(q):'–';
+        if(q.rank!=null||qValue!=='–')result.append(element('span','profile-phase','Kval: '+[q.rank!=null?'plats '+q.rank:'',qValue!=='–'?qValue:''].filter(Boolean).join(' · ')));
+      }
+      if(!main||result.firstChild?.textContent==='–'||place.rank==null&&!hasMedal(r))missingValues=true;
+      if(place.inferredRank)inferred=true;
+      row.classList.toggle('os-edition-start',i===0||r.year!==records[i-1].year||r.season!==records[i-1].season);
+      row.replaceChildren(year,event,position,result);
+    });
+    missing.textContent=[missingValues?'– = uppgift saknas i arkivet.':'',inferred?'* Placering beräknad från sluttid.':''].filter(Boolean).join(' ');
+    missing.hidden=!missing.textContent;
+  }
+  paintRows();
   function updateResults(){
     const keep=selected?new Set(selected.indices):null
     let count=0
@@ -89,22 +130,13 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
   all.onclick=()=>{medalsOnly=false;updateResults()}
   medals.onclick=()=>{medalsOnly=true;updateResults()}
   const empty=element('p','os-empty-results','Inga medaljer i det här urvalet.')
-  empty.hidden=true;events.after(empty)
+  empty.hidden=true;events.after(empty,missing)
   function add(label,group){
     const button=element('button','os-edition')
     button.type='button'
     const result=group?group.result:summarize({id:records[0]?.id||'',name},records)
-    if(group){
-      group.label=label
-      const graphic=heroGames.find(g=>g.id===group.year+'-'+group.season)
-      if(graphic){
-        const picture=element('span','os-edition-picture')
-        const image=element('img','','');image.src='./'+graphic.image;image.alt='';image.loading='lazy';image.decoding='async'
-        image.onerror=()=>picture.classList.add('missing')
-        picture.append(image,element('span','os-edition-ai','AI-illustration'))
-        button.append(picture)
-      }
-    }else button.classList.add('os-edition-all')
+    if(group)group.label=label;
+    else button.classList.add('os-edition-all');
     const content=element('span','os-edition-content')
     content.append(element('strong','os-edition-name',label))
     const count=element('span','os-edition-total',String(result.total))
@@ -186,15 +218,22 @@ function profile(body,{records,games,name,summarize,city,seasonName}){
     }
   }
   timeline.append(heading,milestones,rail,info)
-  // The graph and game selector replace the duplicate default table; accessible
-  // exact figures are still available in the expandable medal table.
-  const historyDetails=element('details','os-medal-history')
-  historyDetails.append(element('summary','','Medaljhistorik i tabell'))
-  historyTitle.before(timeline,historyDetails)
-  historyTitle.remove()
-  wrapTable(history);history.parentElement.setAttribute('aria-label','Medaljhistorik per OS');historyDetails.append(history.parentElement)
-  wrapTable(events);events.parentElement.setAttribute('aria-label','Tävlingsresultat')
-  if(full)empty.after(full)
+  // Medal totals remain visible without an accordion; all starts share one results table.
+  const historySection=element('section','os-medal-history');
+  historyTitle.before(timeline,historySection);
+  historyTitle.textContent='Medaljhistorik';
+  historySection.append(historyTitle);
+  wrapTable(history);history.parentElement.setAttribute('aria-label','Medaljhistorik per OS');historySection.append(history.parentElement);
+  const historyHeads=history.tHead?.rows[0]?.cells;
+  if(historyHeads)for(let i=1;i<=3;i++)historyHeads[i].textContent=['Guld','Silver','Brons'][i-1];
+  wrapTable(events);events.parentElement.setAttribute('aria-label','Tävlingsresultat');
+  if(typeof loadDetails==='function')Promise.resolve().then(loadDetails).then(datasets=>{
+    if(!events.isConnected)return;
+    detailed=matchProfileResults(records,datasets);
+    events.dataset.enriched='true';
+    paintRows();
+    updateResults();
+  }).catch(()=>{});
   cards[0].click()
   function jump(label,target,open=false){
     const b=element('button','',label);b.type='button'

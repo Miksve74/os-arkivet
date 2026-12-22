@@ -314,7 +314,7 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
  .v2 #details .os-profile-actions{padding:6px 9px;gap:1px}
  .v2 #details .os-profile-actions>button{padding:8px 7px;font-size:13px}
  .v2 #details .os-profile-actions .os-share button{font-size:12px;padding:7px 8px}
- .v2 #details .os-athlete-results :is(th,td):nth-child(-n+3){display:none}
+
  .v2 #details .os-athlete-results td{padding:10px 5px}
  .v2 #details .os-athlete-results .os-event-meta{display:block;color:#546a81;font-size:11.5px;line-height:1.4;margin-top:4px}
  .v2 #details .os-athlete-results .os-event-label{font-size:14px;font-weight:700;overflow-wrap:anywhere}
@@ -892,4 +892,43 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 :is(#results,#detailBody) .fullResultNation .flag img{width:20px;height:14px}
 .v2 :is(#results,#detailBody) .competition-result-table .fullResultTime{font-size:12px}
 .v2 :is(#results,#detailBody) .sportMedalLine>.team-rank:first-child{font-size:20px}
+}
+
+/* Athlete archive — one compact result ledger, without duplicated panels or image-heavy selectors. */
+.v2 #details:has(.os-athlete-intro) .os-rail{gap:8px;padding:4px 2px 8px}
+.v2 #details:has(.os-athlete-intro) .os-edition{flex-basis:clamp(128px,20vw,180px);min-height:110px;border-radius:8px;justify-content:stretch;box-shadow:none}
+.v2 #details:has(.os-athlete-intro) .os-edition-all{flex-basis:clamp(115px,17vw,152px);min-height:110px}
+.v2 #details:has(.os-athlete-intro) .os-edition-content{justify-content:flex-start;padding:12px;gap:7px}
+.v2 #details:has(.os-athlete-intro) .os-edition-name{font:700 15px/1.3 Arial,sans-serif}
+.v2 #details:has(.os-athlete-intro) .os-edition-total{font:750 27px/1.15 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.v2 #details:has(.os-athlete-intro) .os-edition-unit{font:13px/1.25 Arial,sans-serif;letter-spacing:normal}
+.v2 #details:has(.os-athlete-intro) .os-selection{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0;border:0}
+.v2 #details .os-medal-history{margin:18px 0 23px;padding:0 0 17px;border-bottom:1px solid #dce5ef}
+.v2 #details .os-medal-history h3{margin:0 0 11px;font-size:clamp(18px,2.4vw,25px);letter-spacing:-.025em}
+.v2 #details .os-medal-history .os-scroll{margin:0}
+.v2 #details .os-medal-history th{font-size:13px}
+.v2 #details .os-medal-history :is(th,td):not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.v2 #details .os-athlete-results.profile-result-table{min-width:0;width:100%;border-collapse:separate;border-spacing:0;font:15px/1.4 Arial,sans-serif;table-layout:auto}
+.v2 #details .os-athlete-results.profile-result-table th{background:#071b39;color:#fff;padding:11px 9px;border:0;white-space:normal}
+.v2 #details .os-athlete-results.profile-result-table th:nth-child(3){text-align:center}
+.v2 #details .os-athlete-results.profile-result-table th:last-child{text-align:right}
+.v2 #details .os-athlete-results.profile-result-table td{padding:10px 9px;border-bottom:1px solid #dce5ef;vertical-align:middle}
+.v2 #details .os-athlete-results.profile-result-table tr:nth-child(even) td{background:#f7f9fc}
+.v2 #details .os-athlete-results.profile-result-table .fullResultPlace{position:static;width:70px;min-width:60px;text-align:center}
+.v2 #details .os-athlete-results.profile-result-table .profile-result-year{font-size:15px;font-weight:700;white-space:nowrap;min-width:75px}
+.v2 #details .profile-year-season,.v2 #details .profile-event-sport,.v2 #details .profile-phase{display:block;color:#52677e;font:12px/1.35 Arial,sans-serif;margin-top:3px}
+.v2 #details .profile-result-event{min-width:0;overflow-wrap:anywhere}
+.v2 #details .profile-result-event .os-event-label{font-size:15px;font-weight:650;line-height:1.35}
+.v2 #details .profile-result-value{text-align:right;white-space:normal;font-variant-numeric:tabular-nums;min-width:70px}
+.v2 #details .profile-result-value .profile-phase{font-size:11px}
+.v2 #details .profile-result-note{font-size:12px;color:#52677e;line-height:1.5;margin:9px 0 0}
+.v2 #details .os-athlete-results.profile-result-table tr[hidden]{display:none!important}
+@media(max-width:600px){
+ .v2 #details .os-athlete-results.profile-result-table :is(th,td):first-child{display:none}
+ .v2 #details .os-athlete-results.profile-result-table td,.v2 #details .os-athlete-results.profile-result-table th{padding:9px 5px}
+ .v2 #details .os-athlete-results.profile-result-table .fullResultPlace{width:55px;min-width:50px}
+ .v2 #details .profile-result-event .os-event-label{font-size:14px}
+ .v2 #details .profile-event-sport{display:none}
+ .v2 #details .profile-result-value{font-size:13px;min-width:62px}
+ .v2 #details .os-medal-history :is(th,td){padding:8px 4px;font-size:12px;white-space:normal}
 }

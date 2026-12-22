@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import {editionsFor} from '../public/dossiers.mjs'
+import {editionsFor,matchProfileResults} from '../public/dossiers.mjs'
 const winter={year:'1952',season:'Winter',city:'Oslo'}
 const summer={year:'1952',season:'Summer',city:'Helsingfors'}
 const records=[{year:'1956',season:'Summer'},summer,winter,summer]
@@ -22,3 +22,16 @@ const totals=groups.map(group=>summarize({},group.indices.map(i=>rows[i])))
 assert.equal(totals.reduce((n,r)=>n+r.total,0),summarize({},rows).total)
 assert.equal(totals.find(t=>t.g===1).s,1)
 assert.equal(summarize({},rows).total,2)
+
+const start={year:'2024',season:'Summer',sport:'Swimming',event:'Final',id:'17',medal:'Gold'}
+const missing={...start,event:'Other'}
+const source={year:2024,season:'Summer',sport:'Swimming',events:[{event:'Final',title:'Final, herrar',rows:[{id:'17',rank:1,time:'42.10'},{id:'99',rank:2}]}]}
+const matched=matchProfileResults([start,missing,{...start,id:'99'},{...start,year:'2020'}],[source])
+assert.equal(matched[0].row.rank,1)
+assert.equal(matched[0].title,'Final, herrar')
+assert.equal(matched[1],null)
+assert.equal(matched[2].row.rank,2)
+assert.equal(matched[3],null)
+assert.equal(matchProfileResults([start],[source,source])[0],null)
+assert.deepEqual(matchProfileResults([start,missing],[]),[null,null])
+console.log('PROFILE RESULT JOIN PASS')

@@ -168,13 +168,21 @@ with sync_playwright() as pw:
     expect(page.locator('#athleteEnrichment a[href^="http"]')).to_have_count(0)
     assert page.evaluate("Array.from(document.links).every(a=>a.origin===location.origin)")
     page.locator('#athleteEnrichment [data-bio-details] summary').click()
-    expect(page.locator('.os-medal-history')).not_to_have_attribute('open','')
-    assert page.locator('.os-edition-picture img').count() >= 1
+    expect(page.locator('.os-medal-history table')).to_be_visible()
+    expect(page.locator('.os-medal-history summary')).to_have_count(0)
+    expect(page.locator('.os-edition-picture img')).to_have_count(0)
+    expect(page.locator('.os-athlete-results')).to_have_count(1)
+    expect(page.get_by_text('Fullständiga tävlingsresultat',exact=True)).to_have_count(0)
+    expect(page.locator('.os-athlete-results th')).to_have_text(['OS','Gren','Plats','Resultat'])
+    all_starts=page.locator('.os-athlete-results tbody tr').count()
     button('Endast medaljer').click()
-    assert page.locator('.os-athlete-results tbody tr:visible').count()>0
-    assert page.locator('.os-athlete-results tbody tr:visible').count() == page.locator('.os-athlete-results tbody tr:visible .os-award-chip').count()
+    visible_medals=page.locator('.os-athlete-results tbody tr:visible .team-rank:is(.gold,.silver,.bronze)')
+    assert visible_medals.count()>0
+    assert page.locator('.os-athlete-results tbody tr:visible').count() == visible_medals.count()
     button('Alla starter').click()
-    page.locator('.os-medal-history summary').click()
+    assert page.locator('.os-athlete-results tbody tr:visible').count()==all_starts
+    expect(page.locator('.os-athlete-results')).to_have_attribute('data-enriched','true',timeout=30000)
+    assert page.locator('.os-athlete-results .profile-result-value').evaluate_all("cells=>cells.some(c=>c.textContent.trim()!=='–')")
     expect(page.locator('.os-medal-history table')).to_be_visible()
     assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
     page.locator('#closeDetails').click()

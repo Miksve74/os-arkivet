@@ -2,7 +2,7 @@ import {verifiedTopProfile} from './top-profiles.mjs'
 import {attachResults} from './results-view.mjs'
 import {mountInsights} from './insights.mjs'
 import {countryStars,attachCountries,historyRows} from './countries.mjs'
-import {attachDossiers} from './dossiers.mjs'
+import {attachDossiers} from './dossiers.mjs?v=profile-ledger-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import {heroGames,stepHero,lookupHero} from './hero-games.mjs'
 import {decorateSport,sportVisual,sportPhoto} from './sport-cards.mjs'
@@ -108,7 +108,7 @@ attachDossiers($('detailBody'))
 window.osDossiersReady=true
 const theme=document.createElement('link')
 theme.rel='stylesheet'
-theme.href='./olympic.css'
+theme.href='./olympic.css?v=profile-ledger-1'
 document.head.append(theme)
 const topbar=document.createElement('div')
 topbar.id='sectionTop'
