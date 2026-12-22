@@ -752,6 +752,180 @@
     "alt": "Manliga tävlingsgångare under ett långt lopp på landsväg.",
     "width": 1200,
     "height": 800
+  },
+  "Individuellt tempolopp på cykelbana": {
+    "file": "bancykel-tempolopp.webp",
+    "alt": "En ensam bancyklist kör ett individuellt tempolopp på velodrom.",
+    "width": 1200,
+    "height": 800
+  },
+  "10 kilometer bancykling": {
+    "file": "bancykel-10km.webp",
+    "alt": "En grupp cyklister på en tidig utomhusvelodrom.",
+    "width": 1200,
+    "height": 800
+  },
+  "5 kilometer bancykling": {
+    "file": "bancykel-5km.webp",
+    "alt": "Cyklister tävlar i klunga på en lång tidig cykelbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "20 kilometer bancykling med motorfarthållare": {
+    "file": "bancykel-motorfarthallare-20km.webp",
+    "alt": "En bancyklist följer efter en tidig motoriserad farthållare.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bansprint 660 yards": {
+    "file": "bansprint-660-yards.webp",
+    "alt": "Två bancyklister spurtar sida vid sida på en utomhusbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Poänglopp i bancykling": {
+    "file": "bancykel-poanglopp.webp",
+    "alt": "En tävlingscyklist leder en klunga i ett poänglopp på velodrom.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kajakstafett 4 × 500 meter": {
+    "file": "kajakstafett-4x500.webp",
+    "alt": "Två enmanskajaker vid en växling i en historisk kajakstafett.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kanadensare C1 – 10 000 meter": {
+    "file": "kanadensare-c1-10000m.webp",
+    "alt": "En knästående ensam kanotist paddlar en öppen tävlingskanot.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kanadensare C2 – 500 meter, herrar": {
+    "file": "kanadensare-c2-500m-herrar.webp",
+    "alt": "Två knästående kanotister tävlar i en öppen sprintkanot.",
+    "width": 1200,
+    "height": 800
+  },
+  "Kanadensare C1 – 500 meter, herrar": {
+    "file": "kanadensare-c1-500m-herrar.webp",
+    "alt": "En ensam kanotist i en öppen C1-sprintkanot med enkelbladig paddel.",
+    "width": 1200,
+    "height": 800
+  },
+  "Livräddning i vatten": {
+    "file": "livraddning-vatten.webp",
+    "alt": "En simmare bogserar en räddningsdocka mot en roddbåt.",
+    "width": 1200,
+    "height": 800
+  },
+  "Dubbelfyra med styrman – damer": {
+    "file": "rodd-dubbelfyra-styrman-damer.webp",
+    "alt": "Fyra kvinnliga roddare med två åror var och en styrman.",
+    "width": 1200,
+    "height": 800
+  },
+  "Lättviktsfyra utan styrman – herrar": {
+    "file": "rodd-lattviktsfyra-herrar.webp",
+    "alt": "Fyra roddare i en lättviktsfyra utan styrman.",
+    "width": 1200,
+    "height": 800
+  },
+  "Lättviktsdubbelsculler – damer och herrar": {
+    "file": "rodd-lattviktsdubbelsculler.webp",
+    "alt": "Två roddare i en dubbelsculler med två åror var.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – 12-fotsjolle": {
+    "file": "segling-12-fotsjolle.webp",
+    "alt": "En ensam seglare i en traditionell klinkbyggd 12-fotsjolle.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – olympisk entypsjolle 1924": {
+    "file": "segling-entypsjolle-1924.webp",
+    "alt": "En ensam seglare i en tidstypisk olympisk entypsjolle på en flod.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segling – öppen klass i Paris": {
+    "file": "segling-oppen-klass-paris.webp",
+    "alt": "Segelbåtar i olika storlekar kappseglar på en flod.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bågskytte – Double York Round": {
+    "file": "bagskytte-double-york.webp",
+    "alt": "Manliga bågskyttar använder traditionella långbågar mot tavlor på långt håll.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bågskytte – Double National Round": {
+    "file": "bagskytte-double-national.webp",
+    "alt": "Kvinnliga bågskyttar i tidstypiska kläder skjuter med långbåge mot tavlor.",
+    "width": 1200,
+    "height": 800
+  },
+  "Bågskytte – kontinental stil": {
+    "file": "bagskytte-kontinental-stil.webp",
+    "alt": "En bågskytt skjuter en pil mot en rund tavla på en gräsplan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Segelflyg": {
+    "file": "segelflyg.webp",
+    "alt": "Ett tidigt motorlöst segelflygplan på låg höjd vid ett flygfält.",
+    "width": 1200,
+    "height": 800
+  },
+  "Ballongflygning": {
+    "file": "ballongflygning.webp",
+    "alt": "En tidig gasballong med flätad korg stiger från ett öppet fält.",
+    "width": 1200,
+    "height": 800
+  },
+  "Boule – jeu lyonnais": {
+    "file": "boule-jeu-lyonnais.webp",
+    "alt": "En boule-spelare kastar klot mot en liten målkula på en grusbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Längdskidor – 18 kilometer, herrar": {
+    "file": "langdskidor-18km-herrar.webp",
+    "alt": "En längdskidåkare använder klassisk diagonalåkning i ett snöigt skogslandskap.",
+    "width": 1200,
+    "height": 800
+  },
+  "Längdskidor – 20 kilometer, damer": {
+    "file": "langdskidor-20km-damer.webp",
+    "alt": "En längdskidåkare använder fri stil på en preparerad snöbana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Hastighetsåkning på skridskor – allround": {
+    "file": "skridsko-allround.webp",
+    "alt": "Två hastighetsåkare på en historisk utomhusbana, som illustration av en allrounddistans.",
+    "width": 1200,
+    "height": 800
+  },
+  "Friidrottens femkamp för damer": {
+    "file": "friidrott-femkamp-damer.webp",
+    "alt": "En kvinnlig mångkampare passerar höjdhoppsribban med en tidstypisk teknik.",
+    "width": 1200,
+    "height": 800
+  },
+  "3 000 meter löpning – damer": {
+    "file": "lopning-3000m-damer.webp",
+    "alt": "Kvinnliga löpare i ett slätt 3 000-meterslopp på bana.",
+    "width": 1200,
+    "height": 800
+  },
+  "Laggymnastik i barr och räck – Aten 1896": {
+    "file": "laggymnastik-barr-rack-1896.webp",
+    "alt": "Ett lag gymnaster utför samordnade övningar i barr på en utomhusplats.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};
