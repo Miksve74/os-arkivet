@@ -1,4 +1,94 @@
 {
+  "Alpine Skiing Women's Super G": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37087/download",
+    "date": "1994-02-15",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 57,
+    "digest": "e668130f21c7f28807cae13d4ac511fb1368ab55bd2f939615aa6467d573b946"
+  },
+  "Alpine Skiing Women's Downhill": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37089/download",
+    "date": "1994-02-19",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 48,
+    "digest": "51cdeac5140cde5cd21772bba2741cbaaad9450d696a106abbb49a8560e1891c"
+  },
+  "Alpine Skiing Women's Combined": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37091/download",
+    "date": "1994-02-21",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 41,
+    "digest": "cca1ce35be3e087d01c4763090dfc623176651e7db926217d67cbcdbc1d023b3"
+  },
+  "Alpine Skiing Women's Giant Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37095/download",
+    "date": "1994-02-24",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 52,
+    "digest": "76023613f023cd1aaad42a0049bb709bc06e89c7dbcd8a3621efa2d96fee3441"
+  },
+  "Alpine Skiing Women's Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37097/download",
+    "date": "1994-02-26",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 56,
+    "digest": "2a4012a927d9bc3dd476ce733749be8fa2ed66daa8ff00e7f431730d8deae4b7"
+  },
+  "Alpine Skiing Men's Downhill": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37099/download",
+    "date": "1994-02-13",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 55,
+    "digest": "143968f37b82cabf4b174e319dacdaa3d9d8e38a373007bf3f3d901a36244fd4"
+  },
+  "Alpine Skiing Men's Super G": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37101/download",
+    "date": "1994-02-17",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 69,
+    "digest": "f3d4990983f779fea4435615b9cba1a3143f1390c55fd231bc17a3883e0c1aaa"
+  },
+  "Alpine Skiing Men's Giant Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37103/download",
+    "date": "1994-02-23",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 61,
+    "digest": "2241f4c2536c3cec6deade71e9d5a41b498fe1efd51a606c8c0da452007db91c"
+  },
+  "Alpine Skiing Men's Combined": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37105/download",
+    "date": "1994-02-25",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 56,
+    "digest": "ed7d32320315d04d1472b36ac9257f201f06397296a27f9c9ff9943d70baf2a3"
+  },
+  "Alpine Skiing Men's Slalom": {
+    "sport": "Alpine Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37109/download",
+    "date": "1994-02-27",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 60,
+    "digest": "a2a904fc3dfec1cbe03d11e17b8edff4d4343270b7d68c2b0838c9fe058db8b8"
+  },
   "Biathlon Men's 20 kilometres": {
     "sport": "Biathlon",
     "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT9394SWRLOG__SMIN",
@@ -52,5 +142,131 @@
     "label": "Sluttid",
     "rows": 68,
     "digest": "1e61329daf0bb449b75eca3d60160e83d4f1fc555197f23070b53bf09214c539"
+  },
+  "Freestyle Skiing Women's Moguls": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37117/download",
+    "date": "1994-02-16",
+    "type": "score",
+    "label": "Finalpoäng",
+    "rows": 24,
+    "digest": "111dad68494292e3b825f67db7fd5e2a72adfc28e00971879ea263a7ef2dfb4b"
+  },
+  "Freestyle Skiing Women's Aerials": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37118/download",
+    "date": "1994-02-24",
+    "type": "score",
+    "label": "Finalpoäng",
+    "rows": 22,
+    "digest": "75bdd514df23176cff53f8293cac2dfe9ebd049810871565bfaae3505795e876"
+  },
+  "Freestyle Skiing Men's Moguls": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37119/download",
+    "date": "1994-02-16",
+    "type": "score",
+    "label": "Finalpoäng",
+    "rows": 29,
+    "digest": "3b6790ec8ddffbe63a2f8da70d6aa739037307ce77044c2333a3fc72b34aff0c"
+  },
+  "Freestyle Skiing Men's Aerials": {
+    "sport": "Freestyle Skiing",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37120/download",
+    "date": "1994-02-24",
+    "type": "score",
+    "label": "Finalpoäng",
+    "rows": 24,
+    "digest": "f23ab45c14e272fd835f08b995b2b27bed176c75eb2a31349db3ba1675a1fcdf"
+  },
+  "Speed Skating Women's 3,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37129/download",
+    "date": "1994-02-17",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 27,
+    "digest": "5833f11bdd856fd31b8335acf5b545a9bc75665bc7cf7350e505a02228e0f8c5"
+  },
+  "Speed Skating Women's 500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37130/download",
+    "date": "1994-02-19",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 34,
+    "digest": "ce9bd3b1476fd504e5e49a6c06008ae17129e06a64f00d7829b1dc65bedcb5e0"
+  },
+  "Speed Skating Women's 1,500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37131/download",
+    "date": "1994-02-21",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 30,
+    "digest": "fd96e68578e9483268a211d0cd09d5a7a355db0cfd264f4628d53285c7f32a8d"
+  },
+  "Speed Skating Women's 1,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37132/download",
+    "date": "1994-02-23",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 36,
+    "digest": "713c4fc7a0fa3c704ba1ce30306e9eac7c55e9080c1893d4628b45c1a708c1cb"
+  },
+  "Speed Skating Women's 5,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37133/download",
+    "date": "1994-02-25",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 16,
+    "digest": "edd9ba6d0e4ac4dcc7ab2bceadb0bc619d0867bccd80377c4edf8fca55027b78"
+  },
+  "Speed Skating Men's 5,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37134/download",
+    "date": "1994-02-13",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 32,
+    "digest": "83bc560490aae63e87a4aa6eaa6048fd5c583dbd7a728080c04831dcded56f84"
+  },
+  "Speed Skating Men's 500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37135/download",
+    "date": "1994-02-14",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 40,
+    "digest": "f25fbc050c3bf2a3a5348ac76f555d44229e3174690b1e6b557796e0aa02f625"
+  },
+  "Speed Skating Men's 1,500 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37136/download",
+    "date": "1994-02-16",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 44,
+    "digest": "336809080d166c520e54fd5ba3dedb402d257fdee5112c5497ed725c1215f0d3"
+  },
+  "Speed Skating Men's 1,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37138/download",
+    "date": "1994-02-18",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 43,
+    "digest": "b8c51006d4f308bb04491f146d436772c02760dad9696d022e330da4eeca5bd9"
+  },
+  "Speed Skating Men's 10,000 metres": {
+    "sport": "Speed Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37140/download",
+    "date": "1994-02-20",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 16,
+    "digest": "e318036b09507f07aad55dfffbda042adbba93569ff60fb93c7a3355a8b048c7"
   }
 }
