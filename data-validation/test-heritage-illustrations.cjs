@@ -16,6 +16,7 @@ const inventory=JSON.parse(source.match(/const illustrations=(\{[\s\S]*?\n\});/)
 const html=fs.readFileSync(path.join(publicDir,'udda-os-grenar.html'),'utf8');
 const items=[...html.matchAll(/<article\b([^>]*)>[\s\S]*?<h2[^>]*>([^<]+)<\/h2>[\s\S]*?<\/article>/g)].map(([,attrs,title])=>[title.trim(),attrs.match(/data-photo="([^"]+)"/)?.[1]]);
 assert.equal(items.length,173);
+assert.equal(Object.keys(inventory).length,173);
 assert.equal(new Set(items.map(([title])=>title)).size,173);
 const titles=new Set(items.map(([title])=>title));
 const files=new Set();
@@ -53,14 +54,22 @@ for(const [title,photo] of items){
  assert(fig);
  assert.equal(media.children[0],fig);
  assert.equal(fig.querySelector('figcaption').textContent,'AI-genererad historisk illustration · inte ett arkivfoto.');
- const archive=media.querySelector(photo==='pending'?'.heritage-original-art':'.heritage-archive');
- assert(archive);
- assert.equal(archive.querySelector('figure'),original.get(title));
- assert.equal(archive.querySelector('figcaption').textContent,'Original source caption');
+ assert.equal(media.querySelector('.heritage-original-art'),null);
  if(photo==='pending'){
+  assert.equal(media.children.length,1);
+  assert.equal(original.get(title).parent,null);
+  assert.equal(media.querySelector('.heritage-archive'),null);
   fig.querySelector('img').events.error();
-  assert.equal(media.children[0],original.get(title));
+  assert.equal(media.querySelector('figure'),null);
+  assert.match(media.children[0].textContent,/Illustrationen kunde inte hämtas/);
+ }else{
+  const archive=media.querySelector('.heritage-archive');
+  assert(archive);
+  assert.equal(archive.querySelector('figure'),original.get(title));
+  assert.equal(archive.querySelector('figcaption').textContent,'Original source caption');
+  fig.querySelector('img').events.error();
+  assert.equal(media.children[0],archive);
  }
 }
 assert.equal(added,Object.keys(inventory).length);
-console.log('Verified '+added+' unique mapped WebP illustrations, separate source material, unaffected articles and fallbacks.');
+console.log('Verified '+added+' unique mapped WebP illustrations, preserved archive material, removed obsolete placeholders and safe error handling.');

@@ -13,7 +13,7 @@ inventory=json.loads(re.search(r"const illustrations=(\{[\s\S]*?\n\});",source).
 markup=(public_dir/"udda-os-grenar.html").read_text()
 photo_by_title={html.unescape(title.strip()):re.search(r'data-photo="([^"]+)"',attrs).group(1) for attrs,title in re.findall(r'<article\b([^>]*)>[\s\S]*?<h2[^>]*>([^<]+)</h2>[\s\S]*?</article>',markup)}
 assert len(photo_by_title)==173
-assert set(inventory).issubset(photo_by_title)
+assert set(inventory)==set(photo_by_title)
 assert len({art["file"] for art in inventory.values()})==len(inventory)
 # Full inventory checked for existence and decode. Exercise latest batch plus early regression samples on each viewport.
 all_art=[(title,art["file"].removesuffix(".webp"),photo_by_title[title]!="pending") for title,art in inventory.items()]
@@ -44,6 +44,9 @@ with sync_playwright() as pw:
         assert page.locator(".heritage-article-head").count()==173
         assert page.locator("article:not([hidden])").count()==173
         assert page.locator(".heritage-illustration").count()==len(all_art)
+        assert page.locator(".heritage-original-art").count()==0
+        assert page.locator(".heritage-archive").count()==sum(photo!="pending" for photo in photo_by_title.values())
+        assert page.locator('article[data-photo="pending"] figure').count()==sum(photo=="pending" for photo in photo_by_title.values())
         assert page.evaluate("!document.querySelector('#sportIndex').open")
         assert page.evaluate("getComputedStyle(document.querySelector('h1')).fontWeight === '700'")
         verify_width(page,name+" landing")
@@ -60,7 +63,10 @@ with sync_playwright() as pw:
             page.wait_for_function("(img)=>img.complete && img.naturalWidth>0", arg=hero.element_handle(), timeout=15000)
             assert card.locator(".heritage-illustration figcaption").inner_text()=="AI-genererad historisk illustration · inte ett arkivfoto."
             assert card.locator(".heritage-media > :first-child").get_attribute("class")=="heritage-illustration"
-            assert card.locator(".heritage-archive figure" if archival else ".heritage-original-art figure").count()==1
+            assert card.locator(".heritage-archive figure").count()==int(archival)
+            assert card.locator(".heritage-original-art").count()==0
+            if not archival:
+                assert card.locator(".heritage-media figure").count()==1
             header=card.locator(".heritage-article-head").bounding_box()
             media=card.locator(".heritage-media").bounding_box()
             copy=card.locator(".copy").bounding_box()

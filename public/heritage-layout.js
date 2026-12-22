@@ -1067,7 +1067,8 @@
       caption.textContent='AI-genererad historisk illustration · inte ett arkivfoto.';
       fig.append(img,caption);
       media.append(fig);
-      // The original figure and all gallery controls, source credits and captions are retained.
+      // Keep genuine archive/context material, including period illustrations.
+      // Schematic placeholders are superseded by the new individual illustrations.
       const archival=article.dataset.photo!=='pending';
       if(archival){
         const archive=document.createElement('div');
@@ -1078,19 +1079,13 @@
         archive.append(label,originalFigure);
         media.append(archive);
       }else{
-        const details=document.createElement('details');
-        details.className='heritage-original-art';
-        const label=document.createElement('summary');
-        label.textContent='Tidigare illustration och bildstatus';
-        details.append(label,originalFigure);
-        media.append(details);
+        originalFigure.remove();
       }
       img.addEventListener('error',()=>{
+        const notice=document.createElement('p');
+        notice.textContent='Illustrationen kunde inte hämtas. Ladda om sidan för att försöka igen.';
         fig.remove();
-        if(!archival){
-          media.append(originalFigure);
-          media.querySelector('.heritage-original-art')?.remove();
-        }
+        if(!archival)media.prepend(notice);
       },{once:true});
     }else media.append(originalFigure);
     article.prepend(head,media);
