@@ -143,6 +143,60 @@
     "rows": 68,
     "digest": "939023dd98339752ec473e63c2130d45f5006500cb8b784e769e3b573651e82b"
   },
+  "Bobsleigh Men's Two": {
+    "sport": "Bobsleigh",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=185",
+    "date": "1998-02-15",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 78,
+    "digest": "d7de716621adf697c7d75e64fcb1e50a6a87db9e0a96d59a5696844683aa3f38"
+  },
+  "Bobsleigh Men's Four": {
+    "sport": "Bobsleigh",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=191",
+    "date": "1998-02-21",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 128,
+    "digest": "a6b3b818459e405e05131100501625ebb4da0264883c15e9aaebeb8e1e90db82"
+  },
+  "Figure Skating Men's Singles": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=147",
+    "date": "1998-02-14",
+    "type": "score",
+    "label": "Placeringspoäng (TFP; lägre är bättre)",
+    "rows": 29,
+    "digest": "80c43c78825ecc12010c87534e6f221fb041dcdd62f0aa8a069164bd35a60eac"
+  },
+  "Figure Skating Women's Singles": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=149",
+    "date": "1998-02-20",
+    "type": "score",
+    "label": "Placeringspoäng (TFP; lägre är bättre)",
+    "rows": 28,
+    "digest": "f069dce49cf4fb10516098930c7daa355dd3953f7800716760572ee2596a5383"
+  },
+  "Figure Skating Mixed Pairs": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=151",
+    "date": "1998-02-10",
+    "type": "score",
+    "label": "Placeringspoäng (TFP; lägre är bättre)",
+    "rows": 40,
+    "digest": "37110a0c76471fca6e4f6cf09c93017af2f24a96a65b9ad1e9ba3a85efa3efb7"
+  },
+  "Figure Skating Mixed Ice Dancing": {
+    "sport": "Figure Skating",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=153",
+    "date": "1998-02-16",
+    "type": "score",
+    "label": "Placeringspoäng (TFP; lägre är bättre)",
+    "rows": 48,
+    "digest": "d15022a6f95abb711ac5567526e89a5eb51669bace81a6dfa4968efbd608b09c"
+  },
   "Freestyle Skiing Men's Moguls": {
     "sport": "Freestyle Skiing",
     "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=110",
@@ -178,6 +232,78 @@
     "label": "Poäng",
     "rows": 24,
     "digest": "191eb9daea8098ae5cdda18b7932d72f91c770569de6c9881791a3f06a0010e4"
+  },
+  "Luge Men's Singles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=196",
+    "date": "1998-02-09",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 34,
+    "digest": "506201ef1a76f785787b4b9e7194219bce7c53b5e693507cbd4616db53548a75"
+  },
+  "Luge Women's Singles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=200",
+    "date": "1998-02-11",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 29,
+    "digest": "d6b5753a14d70d770c897d135fbd382d7626a3e00f89fda9ae0b54c8964576f6"
+  },
+  "Luge Mixed (Men)'s Doubles": {
+    "sport": "Luge",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=204",
+    "date": "1998-02-13",
+    "type": "time",
+    "label": "Sluttid",
+    "rows": 34,
+    "digest": "dbec3a91b034ae62aa8207f24d67ef468f785527c29f1e9231d2335acc097871"
+  },
+  "Nordic Combined Men's Individual": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=102",
+    "date": "1998-02-14",
+    "type": "time",
+    "label": "Längdtid",
+    "rows": 48,
+    "digest": "f8bba76df773f3835997805fb89af220012f5dbff92f2dcd68d2e2171affc47e"
+  },
+  "Nordic Combined Men's Team": {
+    "sport": "Nordic Combined",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=108",
+    "date": "1998-02-20",
+    "type": "time",
+    "label": "Måltid",
+    "rows": 44,
+    "digest": "575c31548cd8706e5241eb3510d6d0eeaec5fd4c7a863df4a377f1085905f751"
+  },
+  "Ski Jumping Men's Normal Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=86",
+    "date": "1998-02-11",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 62,
+    "digest": "dae96c4866c46855030b158b30933e7724c369c315c591bd7b6311864afc332b"
+  },
+  "Ski Jumping Men's Large Hill, Individual": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=90",
+    "date": "1998-02-15",
+    "type": "score",
+    "label": "Poäng",
+    "rows": 62,
+    "digest": "5688cf8172921db38c71b5dee878e3124afce0cb084900b6443b79e5abd9d0ca"
+  },
+  "Ski Jumping Men's Large Hill, Team": {
+    "sport": "Ski Jumping",
+    "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=94",
+    "date": "1998-02-17",
+    "type": "score",
+    "label": "Lagpoäng",
+    "rows": 52,
+    "digest": "c16b7b1aa5cf6e21892e124b67364c344eea0125277d2fa8e7787e31685ca3bb"
   },
   "Snowboarding Men's Giant Slalom": {
     "sport": "Snowboarding",
