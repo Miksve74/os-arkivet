@@ -1,3 +1,4 @@
+const {validateVancouver}=require("../results-pipeline/vancouver-certified.cjs");
 const {validateSochiFinal}=require("../results-pipeline/sochi-final-certified.cjs");
 // Small reusable supplement check. Source/identity validation must also be performed before import.
 const fs=require('node:fs'),assert=require('node:assert/strict');
@@ -25,13 +26,14 @@ for(const [scope,url] of Object.entries(files)){
  for(const e of d.events){
   assert(!seenEvents.has(e.event),'duplicate event');seenEvents.add(e.event);events++;
   validatePhases(e);
-  const milano=validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
+  const vancouver=validateVancouver(d,e);
+  const milano=vancouver||validateSochiFinal(d,e)||validateSochiSlidingJumping(d,e)||validateSochiSkating(d,e)||validateSochiFigure(d,e)||validateSochiBiathlon(d,e)||validateMilanoCortina(d,e)||validateBeijing(d,e)||validatePyeongchang(d,e);
   if(!milano&&!["tokyo-2020-mountain-bike","tokyo-2020-triathlon"].includes(e.resultProfile)&&!(e.resultProfile==="paris-2024-verified"&&["Triathlon","Cycling"].includes(d.sport)))validateMassStart(d,e);
   validateTeam(d,e);
   const athens=milano||validateParis2024(d,e)||validateTokyo(d,e)||validateParis(d,e)||validateAthensRemaining(d,e)||validateAthens(d,e);
   const ids=new Set();
   for(const r of e.rows){
-   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)),'invalid row/status');
+   assert(r.name&&r.noc&&(['OK','DNF','DNS','DSQ','LAP'].includes(r.status)||(athens&&r.status==='AC')||certifiedNQ(d,e,r)||(vancouver&&r.status==='NQ')),'invalid row/status');
    if(r.id){assert(!ids.has(r.id),'duplicate participant ID');ids.add(r.id);}
    assert(r.rank==null||Number.isSafeInteger(r.rank)&&r.rank>0,'invalid rank');
    if(!['OK','LAP'].includes(r.status)&&!rankedSochiPenalty(d,e,r))assert(r.rank==null,'non-finisher has rank');
