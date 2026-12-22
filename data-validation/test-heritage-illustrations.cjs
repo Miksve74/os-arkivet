@@ -9,7 +9,29 @@ class Node {
  querySelector(s){let direct=s.startsWith(':scope > ');let v=direct?s.slice(9):s;for(const child of this.children){if(child.matches(v))return child;if(!direct){let n=child.querySelector(v);if(n)return n;}}return null;}
  addEventListener(name, fn){this.events[name]=fn;}
 }
-const items=[['Amerikansk fotboll – Los Angeles 1932','pending'],['Roque','checked'],['Repklättring','checked'],['Militärpatrull','checked'],['Skidbalett','pending'],["Dragkamp",'checked'],["Krocket",'checked'],["Längddykning",'checked'],["Polo",'checked'],["Hindersimning",'checked'],['Racquets (rackets)','checked']];
+const path=require('node:path');
+const publicDir=path.join(__dirname,'../public');
+const source=fs.readFileSync(path.join(publicDir,'heritage-layout.js'),'utf8');
+const inventory=JSON.parse(source.match(/const illustrations=(\{[\s\S]*?\n\});/)[1]);
+const html=fs.readFileSync(path.join(publicDir,'udda-os-grenar.html'),'utf8');
+const items=[...html.matchAll(/<article\b([^>]*)>[\s\S]*?<h2[^>]*>([^<]+)<\/h2>[\s\S]*?<\/article>/g)].map(([,attrs,title])=>[title.trim(),attrs.match(/data-photo="([^"]+)"/)?.[1]]);
+assert.equal(items.length,173);
+assert.equal(new Set(items.map(([title])=>title)).size,173);
+const titles=new Set(items.map(([title])=>title));
+const files=new Set();
+const hashes=new Set();
+for(const [title,art] of Object.entries(inventory)){
+ assert(titles.has(title),'Unknown title '+title);
+ assert(/^[a-z0-9-]+\.webp$/.test(art.file),'Invalid file '+art.file);
+ assert(!files.has(art.file),'Duplicate illustration '+art.file); files.add(art.file);
+ assert(art.alt?.trim(),'Missing alt text '+title);
+ const data=fs.readFileSync(path.join(publicDir,'heritage-illustrations',art.file));
+ assert(data.length>10000,'Invalid image length '+art.file);
+ assert.equal(data.toString('ascii',0,4),'RIFF');
+ assert.equal(data.toString('ascii',8,12),'WEBP');
+ const digest=require('node:crypto').createHash('sha256').update(data).digest('hex');
+ assert(!hashes.has(digest),'Duplicate image contents '+art.file); hashes.add(digest);
+}
 const original=new Map();
 const articles=items.map(([title,photo])=>{
  const article=new Node('article'),fig=new Node('figure'),copy=new Node('div','copy');
@@ -18,14 +40,14 @@ const articles=items.map(([title,photo])=>{
  fig.append(new Node('figcaption','','Original source caption'));original.set(title,fig);article.append(fig,copy);return article;
 });
 global.document={createElement:t=>new Node(t),getElementById:()=>null,querySelectorAll:()=>articles,documentElement:{classList:{add(){}}}};
-eval(fs.readFileSync(require('node:path').join(__dirname,'../public/heritage-layout.js'),'utf8'));
+eval(source);
 let added=0;
 for(const [title,photo] of items){
  const article=articles.find(a=>a.querySelector('h2').textContent===title);
  const media=article.querySelector('.heritage-media');
  assert(media);
  const fig=media.querySelector('.heritage-illustration');
- if(title==='Racquets (rackets)'){assert(!fig);assert.equal(media.children[0],original.get(title));continue;}
+ if(!Object.hasOwn(inventory,title)){assert(!fig);assert.equal(media.children[0],original.get(title));continue;}
  added++;
  assert(fig);
  assert.equal(media.children[0],fig);
@@ -39,5 +61,5 @@ for(const [title,photo] of items){
   assert.equal(media.children[0],original.get(title));
  }
 }
-assert.equal(added,10);
-console.log('Verified ten illustrated articles, separate source material and missing-image fallback; unaffected control article.');
+assert.equal(added,Object.keys(inventory).length);
+console.log('Verified '+added+' unique mapped WebP illustrations, separate source material, unaffected articles and fallbacks.');

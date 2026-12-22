@@ -50,6 +50,54 @@
     "alt": "Historisk tolkning av hindersimning på Seine omkring år 1900, där en simmare passerar en båt.",
     "width": 1200,
     "height": 800
+  },
+  "Stående höjdhopp": {
+    "file": "standing-high-jump-1908.webp",
+    "alt": "Historisk tolkning av stående höjdhopp vid sekelskiftet 1900.",
+    "width": 1200,
+    "height": 800
+  },
+  "Jeu de paume": {
+    "file": "jeu-de-paume-1908.webp",
+    "alt": "Historisk tolkning av jeu de paume på en inomhusbana omkring 1908.",
+    "width": 1200,
+    "height": 800
+  },
+  "Undervattenssimning": {
+    "file": "underwater-swimming-1900.webp",
+    "alt": "Historisk tolkning av undervattenssimning omkring 1900, sedd genom en genomskärning av vattenytan.",
+    "width": 1200,
+    "height": 800
+  },
+  "Motorbåtsracing": {
+    "file": "motorboat-racing-1908.webp",
+    "alt": "Historisk tolkning av en tidig motorbåt under ett lopp omkring 1908.",
+    "width": 1200,
+    "height": 800
+  },
+  "Racquets (rackets)": {
+    "file": "racquets-1908.webp",
+    "alt": "Historisk tolkning av racquets på en stor inomhusbana omkring 1908.",
+    "width": 1200,
+    "height": 800
+  },
+  "Baskisk pelota": {
+    "file": "basque-pelota-1900.webp",
+    "alt": "Historisk tolkning av baskisk pelota med cesta omkring år 1900, som visar sporten snarare än en OS-match.",
+    "width": 1200,
+    "height": 800
+  },
+  "Stående längdhopp": {
+    "file": "standing-long-jump-1904.webp",
+    "alt": "Historisk tolkning av ett stående längdhopp omkring 1904.",
+    "width": 1200,
+    "height": 800
+  },
+  "Stående tresteg": {
+    "file": "standing-triple-jump-1904.webp",
+    "alt": "Historisk tolkning av ett av de stående hoppen i trestegsgrenen omkring 1904.",
+    "width": 1200,
+    "height": 800
   }
 };
   const viewLabels={oddBookView:'Uppslagsverk',oddTimelineView:'Historisk tidslinje',oddSwedenView:'Svenska medaljer'};

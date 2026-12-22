@@ -1,5 +1,5 @@
 """Visual and functional QA for the standalone historical encyclopedia."""
-import json, os, re, sys, urllib.parse
+import json, os, re, sys, urllib.parse, html
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -7,18 +7,17 @@ url = os.environ.get("HERITAGE_URL", "http://127.0.0.1:8765/udda-os-grenar.html"
 out = Path(os.environ.get("HERITAGE_QA_DIR", "/tmp/heritage-qa"))
 out.mkdir(parents=True, exist_ok=True)
 origin = urllib.parse.urlsplit(url)
-pilot = [
-    ("Amerikansk fotboll – Los Angeles 1932", "american-football-1932", False),
-    ("Roque", "roque-1904", True),
-    ("Repklättring", "rope-climbing-1896", True),
-    ("Militärpatrull", "military-patrol-1924", True),
-    ("Skidbalett", "ski-ballet-1988", False),
-    ("Dragkamp", "tug-of-war-1912", True),
-    ("Krocket", "croquet-1900", True),
-    ("Längddykning", "plunge-for-distance-1904", True),
-    ("Polo", "polo-1936", True),
-    ("Hindersimning", "obstacle-swimming-1900", True),
-]
+public_dir=Path(__file__).resolve().parents[1]/"public"
+source=(public_dir/"heritage-layout.js").read_text()
+inventory=json.loads(re.search(r"const illustrations=(\{[\s\S]*?\n\});",source).group(1))
+markup=(public_dir/"udda-os-grenar.html").read_text()
+photo_by_title={html.unescape(title.strip()):re.search(r'data-photo="([^"]+)"',attrs).group(1) for attrs,title in re.findall(r'<article\b([^>]*)>[\s\S]*?<h2[^>]*>([^<]+)</h2>[\s\S]*?</article>',markup)}
+assert len(photo_by_title)==173
+assert set(inventory).issubset(photo_by_title)
+assert len({art["file"] for art in inventory.values()})==len(inventory)
+# Full inventory checked for existence and decode. Exercise latest batch plus early regression samples on each viewport.
+all_art=[(title,art["file"].removesuffix(".webp"),photo_by_title[title]!="pending") for title,art in inventory.items()]
+pilot=list(dict.fromkeys(all_art[:3]+all_art[-10:]))
 checks = []
 def verify_width(page, name):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"{name}: global horizontal overflow"
@@ -44,10 +43,13 @@ with sync_playwright() as pw:
         page.locator("html.heritage-edition").wait_for()
         assert page.locator(".heritage-article-head").count()==173
         assert page.locator("article:not([hidden])").count()==173
-        assert page.locator(".heritage-illustration").count()==len(pilot)
+        assert page.locator(".heritage-illustration").count()==len(all_art)
         assert page.evaluate("!document.querySelector('#sportIndex').open")
         assert page.evaluate("getComputedStyle(document.querySelector('h1')).fontWeight === '700'")
         verify_width(page,name+" landing")
+        if name=="desktop":
+            # Decode every generated image in fresh groups, including lazy/offscreen content.
+            assert page.evaluate("""async (files) => { for(let i=0;i<files.length;i+=8){ const ok=await Promise.all(files.slice(i,i+8).map(url=>new Promise(resolve=>{const img=new Image();img.onload=()=>resolve(img.naturalWidth>0);img.onerror=()=>resolve(false);img.src=url;})));if(ok.some(x=>!x))return false;}return true;}""",["./heritage-illustrations/"+art["file"] for art in inventory.values()])
         page.screenshot(path=str(out/f"{name}-home.png"),animations="disabled")
         for title,slug,archival in pilot:
             card=show_article(page,title)
@@ -100,7 +102,7 @@ with sync_playwright() as pw:
         page.locator("#oddBookView").click()
         assert page.locator("article:not([hidden])").count()==173
         assert not errors,errors
-        checks.append({"device":name,"width":width,"status":"PASS","articles":173,"illustrations":len(pilot),"checks":"layout, images, archive figures, result panels, search, bookmarks, filters, timeline, medals"})
+        checks.append({"device":name,"width":width,"status":"PASS","articles":173,"illustrations":len(all_art),"checks":"layout, images, archive figures, result panels, search, bookmarks, filters, timeline, medals"})
         print(json.dumps(checks[-1],ensure_ascii=False),flush=True)
         context.close()
     browser.close()
