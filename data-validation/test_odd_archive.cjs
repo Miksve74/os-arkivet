@@ -14,7 +14,14 @@ for (const title of gapTitles){
  assert(c.includes('class="historical-results"')&&c.includes('Källor och avgränsning'));
  assert(c.includes('class="years"')&&c.includes('Historik och ursprung'));
 }
-assert.equal(additions.filter(c=>c.includes('data-photo="checked"')).length,4);
+// Preserve the original four reviewed photographs and allow new sourced additions.
+const originalReviewedPhotos=['Längdskidor – 18 kilometer, herrar','Hastighetsåkning på skridskor – allround','Laggymnastik i barr och räck – Aten 1896','Lacrosse – St. Louis och London'];
+for(const title of originalReviewedPhotos)assert(additions.some(c=>c.includes('<h2>'+title+'</h2>')&&c.includes('data-photo="checked"')),title+' lost its archival photograph');
+for(const c of cards.filter(c=>c.includes('data-photo="checked"'))){
+ const title=c.match(/<h2>(.*?)<\/h2>/)[1];
+ const fig=c.match(/<figure>[\s\S]*?<\/figure>/)?.[0];
+ assert(fig&&/<img\b[^>]*\bsrc="[^"]+"[^>]*>/.test(fig)&&fig.includes('Bildkälla och rättigheter'),title+' missing archival image or credit');
+}
 assert(!/<a\b[^>]*href\s*=\s*["']https?:\/\//i.test(html),'External source link');
 const scopes=JSON.parse(html.match(/const archiveScopes=(\{[^\n]*\});/)[1]);
 for(const c of cards){const panel=c.match(/class="archive" data-entry="([^"]+)"/);if(c.includes('data-type="Medaljgrenar"'))assert(panel,'Missing ordinary event panel');if(panel)assert(scopes[panel[1]],'Missing exact scope');}
