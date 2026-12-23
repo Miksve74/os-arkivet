@@ -1,0 +1,36 @@
+name: Biography translation - MADLAD quality pilot
+on:
+  push:
+    branches: [biography-stage7-pilot]
+    paths:
+      - '.github/workflows/biography-madlad-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: biography-madlad-pilot
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local CPU translation dependencies
+        run: python -m pip install ctranslate2==4.6.0 transformers==4.56.2 sentencepiece==0.2.1
+      - name: Compare eight source excerpts with reviewed Swedish
+        env:
+          HF_HUB_DISABLE_XET: '1'
+        run: python data-validation/biography_madlad_benchmark.py /tmp/madlad-review
+      - name: Upload review artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: biography-madlad-review
+          path: /tmp/madlad-review
+          retention-days: 7
+
+# Retry with direct downloads and file integrity verification.

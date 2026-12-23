@@ -1,0 +1,62 @@
+name: Biography translation - Qwen3 quality pilot
+on:
+  push:
+    branches: [biography-stage7-pilot]
+    paths:
+      - '.github/workflows/biography-qwen-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: biography-qwen-pilot
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download pinned local CPU runner
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 2 https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13604 -o /tmp/llama-release.json
+          python3 - <<'PY'
+          import json, re
+          data=json.load(open('/tmp/llama-release.json'))
+          candidates=[a for a in data['assets'] if re.search(r'bin-ubuntu-x64\.(tar\.gz|zip)$',a['name'])]
+          assert len(candidates)==1, [a['name'] for a in data['assets']]
+          a=candidates[0]; assert a.get('digest','').startswith('sha256:')
+          open('/tmp/llama-url','w').write(a['browser_download_url'])
+          open('/tmp/llama-digest','w').write(a['digest'].split(':',1)[1])
+          PY
+          curl --fail --location --retry 2 "$(cat /tmp/llama-url)" -o /tmp/llama.tar.gz
+          echo "$(cat /tmp/llama-digest)  /tmp/llama.tar.gz" | sha256sum -c
+          mkdir /tmp/llama
+          if file /tmp/llama.tar.gz | grep -q 'Zip archive'; then unzip -q /tmp/llama.tar.gz -d /tmp/llama; else tar -xzf /tmp/llama.tar.gz -C /tmp/llama; fi
+          find /tmp/llama -type f -name llama-server -print | head -1 > /tmp/llama-server-path
+          test -s /tmp/llama-server-path
+      - name: Download and verify official quantized model
+        run: |
+          curl --fail --location --retry 2 'https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf' -o /tmp/qwen.gguf
+          echo '7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /tmp/qwen.gguf' | sha256sum -c
+      - name: Run local translation benchmark
+        run: |
+          set -euo pipefail
+          server="$(cat /tmp/llama-server-path)"
+          chmod +x "$server"
+          export LD_LIBRARY_PATH="$(dirname "$server"):${LD_LIBRARY_PATH:-}"
+          "$server" -m /tmp/qwen.gguf --host 127.0.0.1 --port 8080 -c 2048 -t 4 --jinja --reasoning off >/tmp/llama.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          for i in $(seq 1 80); do
+            if curl -fsS http://127.0.0.1:8080/health >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          if ! curl -fsS http://127.0.0.1:8080/health; then tail -100 /tmp/llama.log; exit 1; fi
+          python3 data-validation/biography_qwen_benchmark.py /tmp/qwen-review
+      - name: Upload review artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: biography-qwen-review
+          path: /tmp/qwen-review
+          retention-days: 7
