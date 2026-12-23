@@ -11,6 +11,10 @@ def words(x):
     x=unicodedata.normalize('NFKD',str(x).casefold().translate(TRANS))
     return re.findall(r'[^\W\d_]+',''.join(c for c in x if not unicodedata.combining(c)),re.UNICODE)
 def norm(x):return ' '.join(words(x))
+def event_key(x):
+    # Distinguish distances and numbered events; name normalization drops digits.
+    x=unicodedata.normalize('NFKD',str(x).casefold().translate(TRANS))
+    return ' '.join(re.findall(r'[^\W_]+',''.join(c for c in x if not unicodedata.combining(c)),re.UNICODE))
 def forms(x):
     # Alternate family names, initials, quotes, and missing non-ASCII letters are hypotheses only.
     a=norm(x);b=norm(re.sub(r'\([^)]*\)',' ',x));c=norm(''.join(i for i in x if ord(i)<128))
@@ -36,8 +40,8 @@ def read_profiles(base,root,prepared=None):
         if not id or not name or not year:return
         p=people.setdefault(id,dict(id=id,names=set(),sex=set(),nocs=set(),sports=set(),editions=set(),scopes=set(),ages=[],births=set(),medals=set(),events=set()))
         p['names'].add(name);p['sex'].update([sex] if sex else []);p['nocs'].update([noc] if noc else []);p['sports'].add(sport(sp));p['editions'].add((year,season));p['scopes'].add((year,season,noc,sport(sp)))
-        p['events'].add((year,season,noc,sport(sp),norm(event)))
-        if medal in MEDALS:p['medals'].add((year,season,sport(sp),norm(event),medal))
+        p['events'].add((year,season,noc,sport(sp),event_key(event)))
+        if medal in MEDALS:p['medals'].add((year,season,sport(sp),event_key(event),medal))
         b=birth_range(year,age)
         if b:p['ages'].append(b)
         if birth:p['births'].add(birth)

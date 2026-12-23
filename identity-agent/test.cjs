@@ -21,7 +21,7 @@ if(process.argv[2]){
  const baseline=rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]);
  const audit=applyVerifiedIdentityMerges(rows,reg,api.verifiedProfileIds);assert.deepEqual(audit.held,[]);assert.equal(audit.applied.length,reg.merges.length);
  assert.deepEqual(rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]),baseline);
- for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2]]){
+ for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2],['34551',11],['139632',5],['152502',4],['152506',4],['152510',4],['152511',4],['137332',3]]){
   const rr=rows.filter(r=>r.canonicalAthleteId===id);const s=api.summarizePerson({id:'id:'+id,records:rr},rr);assert.equal(s.total,total,id);
  }
  console.log('Verified groups applied safely:',audit.applied.length);
