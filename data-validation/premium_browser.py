@@ -185,6 +185,34 @@ with sync_playwright() as pw:
     assert page.locator('.os-athlete-results .profile-result-value').evaluate_all("cells=>cells.some(c=>c.textContent.trim()!=='–')")
     expect(page.locator('.os-medal-history table')).to_be_visible()
     assert page.locator('#details').evaluate('el=>el.scrollWidth <= el.clientWidth+1')
+    # An event result opens above the existing athlete, and dismissing restores its scroll/filter.
+    button('Endast medaljer').click()
+    race=page.locator('.os-athlete-results tbody tr:visible .profile-event-link').first
+    race.scroll_into_view_if_needed()
+    saved_scroll=page.locator('#details').evaluate('el=>el.scrollTop')
+    original_name=page.locator('#athleteEnrichment h2').inner_text()
+    race.click()
+    popup=page.locator('#profile-event-dialog')
+    expect(popup).to_be_visible()
+    expect(popup.locator('.competition-result-table').first).to_be_visible(timeout=30000)
+    expect(page.locator('#athleteEnrichment h2')).to_have_text(original_name)
+    popup.get_by_role('button',name='Stäng ×').click()
+    expect(popup).to_have_count(0)
+    expect(page.locator('#athleteEnrichment h2')).to_have_text(original_name)
+    expect(button('Endast medaljer')).to_have_attribute('aria-pressed','true')
+    assert abs(page.locator('#details').evaluate('el=>el.scrollTop')-saved_scroll)<10
+    # Relay results use the same national team and roster renderer.
+    relay=page.locator('.os-athlete-results tbody tr:visible .profile-event-link').filter(has_text='stafett').first
+    relay.click()
+    expect(popup.locator('.team-result-table').first).to_be_visible(timeout=30000)
+    popup.get_by_role('button',name='Stäng ×').click()
+    race.click()
+    other=popup.locator('button[data-result-person]:not([aria-current="true"])').first
+    expect(other).to_be_visible(timeout=30000)
+    other_name=other.evaluate('el=>personIndex.get(el.dataset.resultPerson).name')
+    other.click()
+    expect(popup).to_have_count(0)
+    expect(page.locator('#athleteEnrichment h2')).to_have_text(other_name)
     page.locator('#closeDetails').click()
     page.locator('#top-profiles button').filter(has_text='Takashi Ono').click()
     button('Biografi').click()

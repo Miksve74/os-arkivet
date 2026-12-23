@@ -37,7 +37,7 @@ function wrapTable(table){
   table.before(region)
   region.append(table)
 }
-function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,badge,medalBadge,formatResult}){
+function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,badge,medalBadge,formatResult,openEvent}){
   const intro=body.querySelector('#athleteEnrichment')
   const metrics=body.querySelector('.profileMetrics'),facts=body.querySelector('.profileFacts')
   const tables=body.querySelectorAll(':scope > table')
@@ -95,7 +95,15 @@ function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,
       const year=element('td','profile-result-year',String(r.year));
       year.append(element('span','profile-year-season',original.season));
       const event=element('td','profile-result-event');
-      event.append(element('span','os-event-label',match?.title||original.label),element('span','profile-event-sport',original.sport),element('span','os-event-meta',r.year+' · '+original.season+' · '+original.sport));
+      const eventLabel=match?.title||original.label;
+      const link=typeof openEvent==='function'?element('button','profile-event-link',eventLabel):element('span','os-event-label',eventLabel);
+      if(typeof openEvent==='function'){
+        link.type='button';link.setAttribute('aria-haspopup','dialog');link.setAttribute('aria-label','Visa resultatlista: '+eventLabel+', '+r.year);
+        link.onclick=()=>openEvent(r,link,eventLabel);
+        row.classList.add('profile-event-clickable');
+        row.onclick=e=>{if(!e.target.closest('button,a,input,select,summary'))openEvent(r,link,eventLabel)};
+      }
+      event.append(link,element('span','profile-event-sport',original.sport),element('span','os-event-meta',r.year+' · '+original.season+' · '+original.sport));
       const position=element('td','fullResultPlace');
       if(place.rank==null&&hasMedal(r)&&typeof medalBadge==='function')position.innerHTML=medalBadge(r.medal);
       else if(typeof badge==='function')position.innerHTML=badge(place);

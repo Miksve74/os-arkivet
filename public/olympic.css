@@ -767,9 +767,9 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 }
 
 /* Archive results */
-.v2 :is(#results,#detailBody) .result-grid{width:100%;border:0;border-collapse:collapse;min-width:0;background:#fff;color:#0b223e;font:16px/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums}
-.v2 :is(#results,#detailBody) .result-grid :is(th,td){padding:11px 9px;border:0;border-bottom:1px solid #dfe6ee;vertical-align:middle;background:white}
-.v2 :is(#results,#detailBody) .result-grid th{font:700 14px/1.25 Arial,sans-serif;color:white;background:#0b2444;padding-block:4px;height:46px;white-space:normal}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-grid{width:100%;border:0;border-collapse:collapse;min-width:0;background:#fff;color:#0b223e;font:16px/1.35 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-grid :is(th,td){padding:11px 9px;border:0;border-bottom:1px solid #dfe6ee;vertical-align:middle;background:white}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-grid th{font:700 14px/1.25 Arial,sans-serif;color:white;background:#0b2444;padding-block:4px;height:46px;white-space:normal}
 .v2 #results .result-grid :is(.sorthead,.drill,.result-country){border:0;border-radius:0;background:none;color:#004eaa;padding:0;margin:0;font:inherit;min-height:42px}
 .v2 #results .result-grid .sorthead{color:white;white-space:nowrap;min-width:32px}
 .v2 #results .result-grid th[aria-sort=ascending] .sorthead:after{content:" ↑"}
@@ -790,19 +790,19 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 #results .result-people tbody tr{cursor:pointer}
 .v2 #results .result-people td{white-space:normal;text-align:left}
 .v2 #results .rankingTable.result-grid tr>:first-child{width:44px;text-align:center}
-.v2 :is(#results,#detailBody) .result-metal:before{content:"";display:inline-block;width:10px;height:10px;vertical-align:middle;margin:0 6px 2px 0;border-radius:50%;background:#e8bc50}
-.v2 :is(#results,#detailBody) .metal-1:before{background:#bfccdb}
-.v2 :is(#results,#detailBody) .metal-2:before{background:#d6905b}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-metal:before{content:"";display:inline-block;width:10px;height:10px;vertical-align:middle;margin:0 6px 2px 0;border-radius:50%;background:#e8bc50}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .metal-1:before{background:#bfccdb}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .metal-2:before{background:#d6905b}
 .v2 #results .sportResult{padding:16px 0;border:0;border-top:2px solid #102944;border-radius:0;background:white;box-shadow:none}
 .v2 #results .sportMedalLine{grid-template-columns:68px minmax(0,1fr);padding:13px 0;gap:10px;align-items:start}
 .v2 #results .sportMedalLine>span:first-child{font:700 13px/1.7 Arial,sans-serif}
-.v2 :is(#results,#detailBody) .result-award{font:700 13px/1.5 Arial,sans-serif;color:#142d46;white-space:nowrap}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-award{font:700 13px/1.5 Arial,sans-serif;color:#142d46;white-space:nowrap}
 .v2 #detailBody .award{padding:14px 0;border:0;border-bottom:1px solid #d9e3ed;border-radius:0;background:white}
 .v2 #detailBody .award h3{margin:0 0 7px;font:700 17px/1.35 Arial,sans-serif}
 .v2 #detailBody .award h3 .result-award{display:inline-block;min-width:70px}
-.v2 :is(#results,#detailBody) .fullResultScroll{overflow:auto}
-.v2 :is(#results,#detailBody) .fullResultTable.result-grid{min-width:540px;font-size:14px}
-.v2 :is(#results,#detailBody) .fullResultTable .fullResultPlace{position:sticky;left:0;background:white;text-align:center}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultScroll{overflow:auto}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultTable.result-grid{min-width:540px;font-size:14px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultTable .fullResultPlace{position:sticky;left:0;background:white;text-align:center}
 .v2 #more{display:block;margin:20px auto;background:#fff;border:1px solid #aebfd1;color:#004da8;padding:12px 25px;font-weight:700}
 .v2 #more[hidden]{display:none}
 @media(max-width:760px){
@@ -825,73 +825,73 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 }
 
 /* Shared competition results presentation, including teams, individuals and profile results. */
-.v2 :is(#results,#detailBody) .competition-result-table{width:100%;font-size:16px;table-layout:auto;border-collapse:separate;border-spacing:0}
-.v2 :is(#results,#detailBody) .competition-result-table th{padding:10px 8px;white-space:normal}
-.v2 :is(#results,#detailBody) .competition-result-table td{vertical-align:middle;padding:13px 8px;border-bottom:1px solid #dce5ef}
-.v2 :is(#results,#detailBody) .competition-result-table tr:nth-child(even) td{background:#f7f9fc}
-.v2 :is(#results,#detailBody) .competition-result-table .fullResultPlace{width:70px;min-width:60px;text-align:center;vertical-align:middle}
-.v2 :is(#results,#detailBody) .team-rank{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 6px;border-radius:12px;font-size:22px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;background:#eaf0f6;color:#233c55}
-.v2 :is(#results,#detailBody) .team-rank.gold,.v2 :is(#results,#detailBody) .team-rank.silver,.v2 :is(#results,#detailBody) .team-rank.bronze{border:1px solid #0002;border-radius:50%;box-shadow:inset 0 1px 3px #fff9,0 2px 4px #17283a22}
-.v2 :is(#results,#detailBody) .team-rank.gold{background:linear-gradient(145deg,#fff1ad,#e6b94a 60%,#c88a20);color:#614100}
-.v2 :is(#results,#detailBody) .team-rank.silver{background:linear-gradient(145deg,#f3f6fa,#bac8d6 60%,#8c9fb4);color:#34485d}
-.v2 :is(#results,#detailBody) .team-rank.bronze{background:linear-gradient(145deg,#ffe1c1,#d89a6d 60%,#b77a4a);color:#663812}
-.v2 :is(#results,#detailBody) .team-status{font-size:12px;font-weight:650;white-space:normal;display:inline-block;max-width:100px}
-.v2 :is(#results,#detailBody) .team-nation{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:750;line-height:1.3}
-.v2 :is(#results,#detailBody) .team-nation .flag{flex:none;display:inline-flex;align-items:center}
-.v2 :is(#results,#detailBody) .team-nation .flag img{width:24px;height:17px;object-fit:contain;display:block;margin:0}
-.v2 :is(#results,#detailBody) .team-nation>span:last-child{min-width:0;overflow-wrap:anywhere}
-.v2 :is(#results,#detailBody) .team-subtitle{display:block;margin-top:5px;font-size:12px;color:#526174;line-height:1.4;overflow-wrap:anywhere}
-.v2 :is(#results,#detailBody) .team-roster-list{display:grid;gap:8px;min-width:0}
-.v2 :is(#results,#detailBody) .team-member{display:flex;gap:6px;align-items:baseline;line-height:1.35;font-size:15px;overflow-wrap:anywhere}
-.v2 :is(#results,#detailBody) .team-member>span:last-child{min-width:0}
-.v2 :is(#results,#detailBody) .team-member .drill{font-size:inherit;text-align:left;white-space:normal;line-height:inherit;min-height:0;padding:4px 0}
-.v2 :is(#results,#detailBody) .team-member-detail,.v2 :is(#results,#detailBody) .team-member-noc{display:block;font-size:12px;color:#526174}
-.v2 :is(#results,#detailBody) .team-order{color:#63768a;font-size:13px;flex:none}
-.v2 :is(#results,#detailBody) .team-roster{border:1px solid #cbd9e8;border-radius:10px;background:#f7f9fc;min-width:0}
-.v2 :is(#results,#detailBody) .team-roster summary{cursor:pointer;list-style:none;padding:10px 9px;font-size:14px;font-weight:700;display:flex;gap:5px;align-items:center;justify-content:space-between;color:#23486e;min-height:44px}
-.v2 :is(#results,#detailBody) .team-roster summary::-webkit-details-marker{display:none}
-.v2 :is(#results,#detailBody) .team-roster summary::marker{content:''}
-.v2 :is(#results,#detailBody) .team-roster-action{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e5edf6;color:#365b83}
-.v2 :is(#results,#detailBody) .team-roster-action:after{content:'';width:7px;height:7px;transform:rotate(45deg);border-right:2px solid currentColor;border-bottom:2px solid currentColor;margin-top:-3px}
-.v2 :is(#results,#detailBody) .team-roster[open] .team-roster-action:after{transform:rotate(225deg);margin-top:3px}
-.v2 :is(#results,#detailBody) .team-roster .team-roster-list{border-top:1px solid #d6e0e9;padding:10px;max-height:250px;overflow:auto;overscroll-behavior:contain}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table{width:100%;font-size:16px;table-layout:auto;border-collapse:separate;border-spacing:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table th{padding:10px 8px;white-space:normal}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table td{vertical-align:middle;padding:13px 8px;border-bottom:1px solid #dce5ef}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table tr:nth-child(even) td{background:#f7f9fc}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .fullResultPlace{width:70px;min-width:60px;text-align:center;vertical-align:middle}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 6px;border-radius:12px;font-size:22px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;background:#eaf0f6;color:#233c55}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.gold,.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.silver,.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.bronze{border:1px solid #0002;border-radius:50%;box-shadow:inset 0 1px 3px #fff9,0 2px 4px #17283a22}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.gold{background:linear-gradient(145deg,#fff1ad,#e6b94a 60%,#c88a20);color:#614100}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.silver{background:linear-gradient(145deg,#f3f6fa,#bac8d6 60%,#8c9fb4);color:#34485d}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank.bronze{background:linear-gradient(145deg,#ffe1c1,#d89a6d 60%,#b77a4a);color:#663812}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-status{font-size:12px;font-weight:650;white-space:normal;display:inline-block;max-width:100px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:750;line-height:1.3}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation .flag{flex:none;display:inline-flex;align-items:center}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation .flag img{width:24px;height:17px;object-fit:contain;display:block;margin:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation>span:last-child{min-width:0;overflow-wrap:anywhere}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-subtitle{display:block;margin-top:5px;font-size:12px;color:#526174;line-height:1.4;overflow-wrap:anywhere}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster-list{display:grid;gap:8px;min-width:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member{display:flex;gap:6px;align-items:baseline;line-height:1.35;font-size:15px;overflow-wrap:anywhere}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member>span:last-child{min-width:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member .drill{font-size:inherit;text-align:left;white-space:normal;line-height:inherit;min-height:0;padding:4px 0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member-detail,.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member-noc{display:block;font-size:12px;color:#526174}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-order{color:#63768a;font-size:13px;flex:none}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster{border:1px solid #cbd9e8;border-radius:10px;background:#f7f9fc;min-width:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster summary{cursor:pointer;list-style:none;padding:10px 9px;font-size:14px;font-weight:700;display:flex;gap:5px;align-items:center;justify-content:space-between;color:#23486e;min-height:44px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster summary::-webkit-details-marker{display:none}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster summary::marker{content:''}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster-action{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e5edf6;color:#365b83}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster-action:after{content:'';width:7px;height:7px;transform:rotate(45deg);border-right:2px solid currentColor;border-bottom:2px solid currentColor;margin-top:-3px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster[open] .team-roster-action:after{transform:rotate(225deg);margin-top:3px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster .team-roster-list{border-top:1px solid #d6e0e9;padding:10px;max-height:250px;overflow:auto;overscroll-behavior:contain}
 @media(max-width:600px){
-.v2 :is(#results,#detailBody) .competition-result-table{font-size:14px;min-width:0}
-.v2 :is(#results,#detailBody) .competition-result-table th,.v2 :is(#results,#detailBody) .competition-result-table td{padding:9px 5px}
-.v2 :is(#results,#detailBody) .competition-result-table .fullResultPlace{width:55px;min-width:50px}
-.v2 :is(#results,#detailBody) .team-rank{min-width:39px;height:39px;font-size:20px}
-.v2 :is(#results,#detailBody) .team-nation{font-size:14px;gap:5px}
-.v2 :is(#results,#detailBody) .team-nation .flag img{width:20px;height:14px}
-.v2 :is(#results,#detailBody) .team-roster summary{font-size:12px;padding:8px 6px;gap:4px}
-.v2 :is(#results,#detailBody) .team-roster-action{width:18px;height:18px}
-.v2 :is(#results,#detailBody) .team-roster .team-roster-list{padding:8px}
-.v2 :is(#results,#detailBody) .team-member{font-size:13px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table{font-size:14px;min-width:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table th,.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table td{padding:9px 5px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .fullResultPlace{width:55px;min-width:50px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank{min-width:39px;height:39px;font-size:20px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation{font-size:14px;gap:5px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-nation .flag img{width:20px;height:14px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster summary{font-size:12px;padding:8px 6px;gap:4px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster-action{width:18px;height:18px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-roster .team-roster-list{padding:8px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-member{font-size:13px}
 }
 
-.v2 :is(#results,#detailBody) .competition-result-table.result-grid{min-width:0;font-size:16px}
-.v2 :is(#results,#detailBody) .competition-result-table .fullResultPlace{position:static;background:#fff}
-.v2 :is(#results,#detailBody) .competition-result-table tr:nth-child(even) .fullResultPlace{background:#f7f9fc}
-.v2 :is(#results,#detailBody) .competition-result-table th:first-child{text-align:center}
-.v2 :is(#results,#detailBody) .profile-result-table th:first-child{text-align:left}
-.v2 :is(#results,#detailBody) .profile-result-table th:nth-child(3){text-align:center}
-.v2 :is(#results,#detailBody) .result-athlete{font-size:16px;font-weight:750;line-height:1.35;overflow-wrap:anywhere}
-.v2 :is(#results,#detailBody) .result-athlete .drill{font:inherit;color:#004ead;text-align:left;white-space:normal;overflow-wrap:anywhere;min-height:0;padding:4px 0}
-.v2 :is(#results,#detailBody) .result-nation-cell{white-space:nowrap;font-weight:650}
-.v2 :is(#results,#detailBody) .fullResultNation{display:inline-flex;align-items:center;gap:5px}
-.v2 :is(#results,#detailBody) .fullResultNation .flag{display:inline-flex;align-items:center;flex:none}
-.v2 :is(#results,#detailBody) .fullResultNation .flag img{width:24px;height:17px;object-fit:contain;display:block;margin:0}
-.v2 :is(#results,#detailBody) .competition-result-table .fullResultTime{white-space:nowrap;font-variant-numeric:tabular-nums}
-.v2 :is(#results,#detailBody) .competition-result-table .team-status{overflow-wrap:anywhere;line-height:1.2}
-.v2 :is(#results,#detailBody) .sportMedalLine>.team-rank:first-child{font-size:22px;line-height:1;align-self:start;justify-self:start}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table.result-grid{min-width:0;font-size:16px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .fullResultPlace{position:static;background:#fff}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table tr:nth-child(even) .fullResultPlace{background:#f7f9fc}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table th:first-child{text-align:center}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .profile-result-table th:first-child{text-align:left}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .profile-result-table th:nth-child(3){text-align:center}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-athlete{font-size:16px;font-weight:750;line-height:1.35;overflow-wrap:anywhere}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-athlete .drill{font:inherit;color:#004ead;text-align:left;white-space:normal;overflow-wrap:anywhere;min-height:0;padding:4px 0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-nation-cell{white-space:nowrap;font-weight:650}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultNation{display:inline-flex;align-items:center;gap:5px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultNation .flag{display:inline-flex;align-items:center;flex:none}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultNation .flag img{width:24px;height:17px;object-fit:contain;display:block;margin:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .fullResultTime{white-space:nowrap;font-variant-numeric:tabular-nums}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .team-status{overflow-wrap:anywhere;line-height:1.2}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .sportMedalLine>.team-rank:first-child{font-size:22px;line-height:1;align-self:start;justify-self:start}
 @media(max-width:600px){
-.v2 :is(#results,#detailBody) .competition-result-table.result-grid{min-width:0;font-size:14px}
-.v2 :is(#results,#detailBody) .competition-result-table.individual-result-table td,.v2 :is(#results,#detailBody) .competition-result-table.individual-result-table th{padding:9px 4px}
-.v2 :is(#results,#detailBody) .result-athlete{font-size:14px}
-.v2 :is(#results,#detailBody) .result-nation-cell{font-size:12px}
-.v2 :is(#results,#detailBody) .fullResultNation{gap:4px}
-.v2 :is(#results,#detailBody) .fullResultNation .flag img{width:20px;height:14px}
-.v2 :is(#results,#detailBody) .competition-result-table .fullResultTime{font-size:12px}
-.v2 :is(#results,#detailBody) .sportMedalLine>.team-rank:first-child{font-size:20px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table.result-grid{min-width:0;font-size:14px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table.individual-result-table td,.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table.individual-result-table th{padding:9px 4px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-athlete{font-size:14px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-nation-cell{font-size:12px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultNation{gap:4px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .fullResultNation .flag img{width:20px;height:14px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .competition-result-table .fullResultTime{font-size:12px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .sportMedalLine>.team-rank:first-child{font-size:20px}
 }
 
 /* Athlete archive — one compact result ledger, without duplicated panels or image-heavy selectors. */
@@ -931,4 +931,37 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
  .v2 #details .profile-event-sport{display:none}
  .v2 #details .profile-result-value{font-size:13px;min-width:62px}
  .v2 #details .os-medal-history :is(th,td){padding:8px 4px;font-size:12px;white-space:normal}
+}
+
+/* In-profile event results: a second, independent modal, not a navigation. */
+.v2 #details .profile-event-clickable{cursor:pointer}
+.v2 #details .profile-event-clickable:hover td,.v2 #details .profile-event-clickable:focus-within td{background:#eaf3ff}
+.v2 #details .profile-event-link{float:none;display:inline;font:650 15px/1.35 Arial,sans-serif;color:#07539e;text-align:left;background:none;border:0;border-radius:4px;padding:4px 0;white-space:normal;overflow-wrap:anywhere;min-height:0;cursor:pointer}
+.v2 #details .profile-event-link::after{content:' ›';color:#426c94;font-weight:700;white-space:nowrap}
+.v2 #details .profile-event-link:hover{text-decoration:underline;text-underline-offset:3px}
+.v2 #profile-event-dialog{position:fixed;inset:0;margin:auto;width:min(94vw,1150px);max-width:94vw;max-height:89dvh;padding:0;border:1px solid #d1dce9;border-radius:14px;background:white;color:#112942;box-shadow:0 16px 70px #071b3955;overflow:hidden;font:16px/1.4 Arial,sans-serif}
+.v2 #profile-event-dialog[open]{display:flex;flex-direction:column}
+.v2 #profile-event-dialog::backdrop{background:#081b36a3}
+.v2 #profile-event-dialog .profile-event-header{flex:none;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:clamp(15px,3vw,26px);border-bottom:1px solid #dce5ef;border-radius:0;color:#0b2949;background:#fff;margin:0}
+.v2 #profile-event-dialog .profile-event-heading{min-width:0}
+.v2 #profile-event-dialog .profile-event-meta{font-size:13px;font-weight:650;color:#52677e;margin:0 0 5px}
+.v2 #profile-event-dialog h2{margin:0;font:750 clamp(20px,3vw,30px)/1.2 Arial,sans-serif;letter-spacing:-.025em;overflow-wrap:anywhere}
+.v2 #profile-event-dialog .profile-event-close{flex:none;min-height:44px;padding:10px 15px;border:1px solid #c1d0e0;border-radius:8px;background:#102d4c;color:white;font:700 14px Arial,sans-serif;cursor:pointer}
+.v2 #profile-event-dialog .profile-event-content{min-height:0;overflow:auto;overscroll-behavior:contain;padding:14px clamp(12px,3vw,26px) 25px}
+.v2 #profile-event-dialog .profile-event-content .sportResult{border:0;padding:0;margin:0 0 15px;background:white;box-shadow:none}
+.v2 #profile-event-dialog .profile-event-content .note{font-size:13px;color:#52677e;overflow-wrap:anywhere}
+.v2 #profile-event-dialog .competition-result-table th{background:#071b39;color:#fff;text-align:left;font-size:13px}
+.v2 #profile-event-dialog .competition-result-table th:first-child{text-align:center}
+.v2 #profile-event-dialog .competition-result-table .drill{border:0;background:none;color:#0054ad;font-weight:700;text-decoration:none;padding:4px 0;cursor:pointer;white-space:normal}
+.v2 #profile-event-dialog .competition-result-table .drill:hover{text-decoration:underline}
+.v2 #profile-event-dialog .competition-result-table .profile-event-current td{background:#e6f1ff}
+.v2 #profile-event-dialog .competition-result-table .profile-event-current td:first-child{box-shadow:inset 3px 0 #0054ad}
+.v2 #profile-event-dialog .fullResultScroll{max-height:none;overflow:auto}
+.v2 #profile-event-dialog .fullResultTime{white-space:nowrap}
+@media(max-width:600px){
+ .v2 #details .profile-event-link{font-size:14px}
+ .v2 #profile-event-dialog{width:calc(100vw - 12px);max-width:calc(100vw - 12px);max-height:92dvh;border-radius:10px}
+ .v2 #profile-event-dialog .profile-event-header{padding:14px 12px;gap:8px}
+ .v2 #profile-event-dialog .profile-event-close{padding:9px 10px;font-size:13px}
+ .v2 #profile-event-dialog .profile-event-content{padding:10px 10px 18px}
 }
