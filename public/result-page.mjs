@@ -4,8 +4,13 @@ import {sportPhoto} from './sport-cards.mjs'
 const raceReplays=new Map()
 const editionsWithReplay={1928:'S:t Moritz 1928',1948:'S:t Moritz 1948',1960:'Squaw Valley 1960',1988:'Calgary 1988',1994:'Lillehammer 1994',1998:'Nagano 1998',2002:'Salt Lake City 2002',2006:'Turin 2006',2014:'Sotji 2014',2018:'Pyeongchang 2018',2022:'Peking 2022',2026:'Milano Cortina 2026'}
 const isCrossCountry=row=>row.season==='Winter'&&row.sport==='Cross Country Skiing'
-const addReplay=(event,key,id,title,description,source,start,end,year=2026)=>{
- raceReplays.set(year+'|'+event,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year]})
+// Exact edition, season, sport and source event identity; existing XC keys stay stable.
+const replayScope=(year,season,sport,event)=>JSON.stringify([Number(year),season,sport,event])
+const addReplay=(event,key,id,title,description,source,start,end,year=2026,scope={})=>{
+ const {season='Winter',sport='Cross Country Skiing',...extra}=scope
+ const scopeKey=replayScope(year,season,sport,event)
+ if(raceReplays.has(scopeKey))throw Error('Duplicate replay scope '+scopeKey)
+ raceReplays.set(scopeKey,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year],year,season,sport,event,...extra})
 }
 const klaeboBestOf='po56zWBC0As'
 const men=(event,key,title,start,end)=>addReplay('Cross Country Skiing '+event+', Men',key+'-herrar',klaeboBestOf,title,'Ur sammandraget av Klæbos sex OS-guld','Eurosport France',start,end)
@@ -77,8 +82,10 @@ historical(1960,"Men's 50 kilometres",'50-km-herrar','E7LHqLowjIU','Herrarnas fe
 historical(1928,"Men's 50 kilometres",'50-km-herrar','xuA0I-WF3B8','Femmilen i S:t Moritz 1928','Loppbilder ur den officiella OS-filmen The White Stadium','Florian C. Reithner / The White Stadium',1959,2560)
 historical(1948,"Men's 50 kilometres",'50-km-herrar','0CWl0cnV6vQ','Mora-Nisses OS-femmil','Loppbilder från herrarnas 50 km','PeriscopeFilm II',820,972)
 historical(1948,"Men's 18 kilometres",'18-km-herrar','0Xeellto4NE','Martin Lundströms OS-guld på 18 km','Loppbilder ur den italienska journalfilmen','Archivio Luce Cinecittà',34,91)
-export function listRaceReplays(){return [...raceReplays.entries()].map(([key,clip])=>({...clip,year:Number(key.split('|')[0]),event:key.slice(key.indexOf('|')+1),sport:'Cross Country Skiing',kind:'clip'}))}
-const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
+// The official Olympic Games upload was verified on the existing iPhone QA player.
+addReplay("Biathlon Men's 10 kilometres Sprint",'skidskytte-sprint-herrar','bN7l1ztW-wI','Bjørndalen vinner 10 km sprint i Sotji','Höjdpunkter från herrarnas OS-sprint i skidskytte','Olympic Games',0,undefined,2014,{season:'Winter',sport:'Biathlon',athleteId:'11951',athlete:'Ole Einar Bjørndalen',language:'Engelska',duration:'3 min'})
+export function listRaceReplays(){return [...raceReplays.values()].map(clip=>({...clip,kind:'clip'}))}
+export const getReplay=row=>raceReplays.get(replayScope(row.year,row.season,row.sport,row.event))
 
 let playerAPI
 function loadPlayerAPI(){

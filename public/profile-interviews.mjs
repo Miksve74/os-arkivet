@@ -1,6 +1,10 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q216256: Object.freeze({id:'g8EuVJCGQag',title:'Marit Bjørgen på hemmaplan i Holmenkollen',source:'FIS Cross Country',language:'Engelska',duration:'3 min'}),
+  Q189408: Object.freeze({id:'C3zBMRdbFVQ',title:'Ole Einar Bjørndalen om sina bästa minnen från skidskyttet',source:'International Biathlon Union',language:'Engelska',duration:'7 min'}),
+  Q201517: Object.freeze({id:'aTsXdA2g36M',title:'Ryan Lochte inför OS i Rio 2016',source:'USA Swimming',language:'Engelska',duration:'1 min 25 s',year:2016,edition:'Rio de Janeiro 2016'}),
+  Q19376368: Object.freeze({id:'HxiBy506h5k',title:'Johannes Klæbo om framgång och balans i livet',source:'NBC Sports',language:'Engelska',duration:'19 min'}),
   Q241722: Object.freeze({id:'anette-norberg-guldhjaltarna',type:'audio',title:'Anette Norberg om curlingguldet i Vancouver 2010',source:'Guldhjältarna · Acast',language:'Svenska',duration:'77 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/aa9402c8-a792-41a9-a509-7453ffbb737f?bgColor=81603f&accentColor=F0F2F5',year:2010,edition:'Vancouver 2010'}),
   Q532204: Object.freeze({id:'lars-frolander-guldhjaltarna',type:'audio',title:'Lars Frölander om OS-guldet i Sydney 2000',source:'Guldhjältarna · Acast',language:'Svenska',duration:'96 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/9e829f14-2e3f-440c-bcc2-c80c9a34dcde?bgColor=81603f&accentColor=F0F2F5',year:2000,edition:'Sydney 2000'}),
   Q1342524: Object.freeze({id:'jorgen-jonsson-guldhjaltarna',type:'audio',title:'Jörgen Jönsson om Tre Kronors OS-guld i Turin 2006',source:'Guldhjältarna · Acast',language:'Svenska',duration:'120 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/3e915a8c-64ab-4991-854d-5a28d0b4762d?bgColor=81603f&accentColor=F0F2F5',year:2006,edition:'Turin 2006'}),
