@@ -1,7 +1,7 @@
 // Local, identity-checked top profiles; other athletes retain lazy enrichment.
 import {verifiedTopProfile} from './top-profiles.mjs';
 import {mountProfileInterview} from './profile-interviews.mjs';
-import {biographyPages,verifiedBiography,selectBiography} from './biography-sources.mjs';
+import {biographyPages,verifiedBiography,selectBiography,extractBiography,omitDuplicateBirth,BIOGRAPHY_SOURCE_VERSION} from './biography-sources.mjs';
 const WD='https://www.wikidata.org/w/api.php',WC='https://commons.wikimedia.org/w/api.php';
 const CACHE='os.profile.v5', TTL=7*86400000, MAX=80;
 const known={'94406':{name:'Michael Fred Phelps, II',qid:'Q39562'},'136452':{name:'Johannes Høsflot Klæbo',qid:'Q19376368'}};
@@ -29,7 +29,6 @@ function safeImage(url){return /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wik
 const klaeboFallback={"qid":"Q19376368","birth":{"iso":"1996-10-22","precision":11},"death":null,"place":"Oslo","placeId":"","wiki":[{"lang":"sv","title":"Johannes Høsflot Klæbo"},{"lang":"no","title":"Johannes Høsflot Klæbo"},{"lang":"en","title":"Johannes Høsflot Klæbo"}],"article":null};const klaeboBiography={"intro":"Klæbo växte upp i Trondheim. Han fick sina första skidor av morfadern Kåre Høsflot som tvååring; morfadern blev senare hans tränare. Klæbo började tävla i världscupen 2016 och tog VM-brons i sprint i Lahtis 2017.","career":"Vid OS-debuten i Pyeongchang 2018 vann han tre guld. I Peking 2022 följde ytterligare två guld. På hemmaplan vid skid-VM i Trondheim 2025 vann han samtliga sex längdgrenar för herrar. Vid vinter-OS 2026 vann han återigen sex guld, från sprint till femmil.","source":"FIS: From Trondheim trails to the Olympic throne; FIS Athlete Biography, competitor 184205; Olympedia, athlete 137724."};
 function knownPhoto(qid){if(qid==='Q104346771')return {src:"https://upload.wikimedia.org/wikipedia/commons/7/78/Franjo_von_Allmen_%28SUI%29_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_13_%28cropped%29.jpg",file:"Franjo von Allmen (SUI) - Bormio - Alpine skiing at the 2026 Winter Olympics – Men's downhill - 13 (cropped).jpg",author:"Dispe",short:"CC0 1.0",url:"https://creativecommons.org/publicdomain/zero/1.0/",source:"https://commons.wikimedia.org/wiki/File:Franjo_von_Allmen_(SUI)_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_–_Men%27s_downhill_-_13_(cropped).jpg",credit:"Wikimedia Commons · beskuren bild från störtloppet 7 februari 2026"};if(qid!=='Q19376368')return null;return {src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg/250px-Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',file:'Johannes Høsflot Klæbo 0736.jpg',author:'Stein Langørgen',short:'CC BY 4.0',url:'https://creativecommons.org/licenses/by/4.0/',source:'https://commons.wikimedia.org/wiki/File:Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',credit:'Wikimedia Commons · förminskad bild'};}
 function wikiPages(e){return ['sv','no','en'].map(lang=>({lang,title:e.sitelinks?.[lang+'wiki']?.title})).filter(p=>p.title);}
-function boundArticle(text){text=text.trim();if(text.length<=3800)return text;const i=text.lastIndexOf('. ',3800);return text.slice(0,i>500?i+1:3800)+' …';}
 async function biography(info,records,signal){
  if(!/^Q\d+$/.test(info.qid||''))return null;
  let sitelinks={};
@@ -41,7 +40,9 @@ async function biography(info,records,signal){
    return verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,info.qid);
   }catch(err){if(signal.aborted)throw err;return null;}
  }));
- const winner=selectBiography(candidates);return winner?{...winner,text:boundArticle(winner.text),sourceVersion:1}:null;
+ const winner=selectBiography(candidates);if(!winner)return null;
+ const {text,...source}=winner;const content=extractBiography(text,{lang:source.lang});
+ return content.sections.length?{...source,...content,sourceVersion:BIOGRAPHY_SOURCE_VERSION}:null;
 }
 async function portrait(file,signal,width=330){if(!file||!/\.(jpe?g|png|webp)$/i.test(file))return null;const j=await api(WC,{action:'query',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata|mime|size',iiurlwidth:width,formatversion:2},signal);const i=j.query?.pages?.[0]?.imageinfo?.[0];if(!i)return null;const src=safeImage(i.url)&&i.width<=500&&i.size<=1000000?i.url:i.thumburl;if(!safeImage(src))return null;const lic=license(i.extmetadata);if(!lic)return null;return {...lic,src,file,source:i.descriptionurl||'Wikimedia Commons, File:'+file};}
 // Only use a lead image from an identity-verified article, or a filename
@@ -87,8 +88,20 @@ let articleLoading=false,articleAttempted=false;
  function renderArticle(){if(!details.open||!info||!alive())return;
  const section=document.createElement('section');section.className='bioArticle';const title=document.createElement('h3');title.textContent='Biografi och karriär';section.append(title);if(root.classList.contains('os-athlete-intro'))body.append(section);else body.prepend(section);
  if(info.article){const a=info.article;if(a.lang!=='sv'){const lang=document.createElement('p');lang.className='note';let language=a.lang;try{language=new Intl.DisplayNames(['sv'],{type:'language'}).of(a.lang)||a.lang;}catch{}lang.textContent='Originalspråk: '+language;section.append(lang);}
- for(const paragraph of a.text.replace(/^[^.!?\n]{0,130}?\b(?:född|born|født)\b[^.!?\n]*[.!?]\s*/iu,'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
- const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning','Artikelutdrag, återgivet som ren text och vid behov förkortat.');section.append(src);if(a.sourceVersion===1)return;}
+ if(Array.isArray(a.sections)){
+  let previousPath=[],first=true;
+  for(const entry of a.sections){
+   const path=entry.path||[];let common=0;
+   while(common<path.length&&common<previousPath.length&&path[common].title===previousPath[common].title&&path[common].level===previousPath[common].level)common++;
+   for(const heading of path.slice(common)){const h=document.createElement('h4');h.textContent=heading.title;section.append(h);}
+   for(const paragraph of entry.paragraphs||[]){const p=document.createElement('p');p.textContent=first?omitDuplicateBirth(paragraph,info.birth,a.lang):paragraph;first=false;section.append(p);}
+   previousPath=path;
+  }
+ }else{
+  // Preserve an older cached biography during refresh or offline use.
+  for(const paragraph of String(a.text||'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
+ }
+ const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning',a.sourceVersion===BIOGRAPHY_SOURCE_VERSION?'Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.'+(a.truncated?' Texten har kortats vid meningsgränser.':''):'Artikelutdrag, återgivet som ren text och vid behov förkortat.');section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
  if(!info.article&&info.curated){
    const {heading,paragraphs}=info.curated.story
    title.textContent=heading

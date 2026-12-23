@@ -29,17 +29,74 @@ export function biographyPages(sitelinks,records=[],seed=[]){
  const candidates=(preferred.length>=2?preferred:[...preferred,...remaining.slice(0,3)]).slice(0,5);
  return candidates.map(lang=>({lang,title:available.get(lang)}));
 }
-const auxiliary=/^(?:references|sources|notes|external links|see also|bibliography|further reading|results|career statistics|medal record|olympic results|world cup results|källor|referenser|noter|externa länkar|se även|resultat|meriter|statistik|referanser|eksterne lenker|resultater|web links|weblinks|einzelnachweise|literatur|quellen|ergebnisse|références|liens externes|palmarès|résultats|notas|referencias|enlaces externos|risultati|note|collegamenti esterni)$/iu;
-// Score prose, not inflated results tables, references, or formatted section headings.
+// Keep original narrative and headings. Auxiliary sections (including all their
+// subheadings) are not biographical prose; never synthesize or infer new facts.
+const auxiliary=/^(?:references|sources|notes|citations|footnotes|external links|see also|bibliography|further reading|results|career statistics|medal record|olympic results|world cup results|competitive record|competition record|record|statistics|personal bests|career best times|personal best times|season standings|individual podiums|season titles|records and achievements|källor|referenser|noter|fotnoter|externa länkar|se även|resultat|meriter|statistik|personliga rekord|referanser|eksterne lenker|se også|resultater|meritter|statistikk|web links|weblinks|einzelnachweise|literatur|quellen|ergebnisse|statistik|bestleistungen|références|sources|liens externes|voir aussi|palmarès|résultats|statistiques|notas|referencias|enlaces externos|véase también|resultados|estadísticas|risultati|note|collegamenti esterni|palmarès|statistiche|przypisy|linki zewnętrzne|wyniki|ссылки|примечания|результаты|литература|脚注|出典|外部リンク|関連項目|成績|参考资料|参考文献|外部链接|比赛成绩|각주|외부 링크|경력 통계)$/iu;
+const auxiliaryPattern=/(?:\b(?:results|standings|statistics|medal table|medal record|resultat|resultater|placeringar|plasseringer|statistik|statistikk|resultados|estadísticas|résultats|statistiques|ergebnisse|platzierungen|risultati|statistiche)\s*$|^(?:results|resultat|resultater|sammenlagtplasseringer|sammanlagda placeringar|statistics|statistik|medal record)\b)/iu;
+const headingLine=/^(={2,6})\s*(.*?)\s*\1$/;
+function isAuxiliary(title){
+ const t=title.normalize('NFKC').trim().replace(/\s+/g,' ');
+ return auxiliary.test(t)||auxiliaryPattern.test(t);
+}
+function prose(line){
+ if(line.length<20||/^(?:[*#|•;]|https?:\/\/|www\.|\[\d+\]|\(\w{2,3}\)\s)/iu.test(line))return false;
+ if(/^(?:all results are sourced|all results are taken|results sourced|alle resultater er hentet|alla resultat är hämtade)/iu.test(line))return false;
+ const letters=(line.match(/\p{L}/gu)||[]).length;
+ return letters>=line.length*.48&&(/[.!?。！？…]/u.test(line)||line.length>=100);
+}
+function parseNarrative(text){
+ let path=[],paragraphs=[],sections=[],skipLevel=0;const seen=new Set();
+ const flush=()=>{if(paragraphs.length){sections.push({path:path.map(p=>({...p})),paragraphs});paragraphs=[];}};
+ for(const raw of String(text||'').replace(/\r\n?/g,'\n').split(/\n+/)){
+  const line=raw.trim();const h=line.match(headingLine);
+  if(h){
+   flush();const level=h[1].length,title=h[2].trim();
+   if(skipLevel&&level<=skipLevel)skipLevel=0;
+   while(path.length&&path.at(-1).level>=level)path.pop();
+   if(skipLevel)continue;
+   if(isAuxiliary(title)){skipLevel=level;continue;}
+   if(title)path.push({title,level});continue;
+  }
+  if(skipLevel||!prose(line))continue;
+  const key=line.normalize('NFC').replace(/\s+/g,' ').toLowerCase();
+  if(seen.has(key))continue;seen.add(key);paragraphs.push(line);
+ }
+ flush();return sections;
+}
+// Cap the display by complete sentences, never cut a word in half.
+function fitParagraph(paragraph,budget,lang){
+ if(paragraph.length<=budget)return paragraph;
+ if(budget<100)return '';
+ let sentences=[];
+ try{sentences=[...new Intl.Segmenter(lang,{granularity:'sentence'}).segment(paragraph)].map(s=>s.segment);}catch{sentences=paragraph.match(/[^.!?。！？]+[.!?。！？]+(?:\s+|$)/gu)||[];}
+ let text='';for(const sentence of sentences){if((text+sentence).length>budget)break;text+=sentence;}
+ return text.trim();
+}
+export const BIOGRAPHY_SOURCE_VERSION=2;
+export function extractBiography(text,{lang='en',maxChars=16000}={}){
+ const original=parseNarrative(text);
+ const total=original.reduce((n,s)=>n+s.paragraphs.reduce((sum,p)=>sum+p.length,0),0);
+ let remaining=maxChars,sections=[],characterCount=0;
+ // Reserve a share for later parts of longer careers rather than taking the
+ // first N characters and losing retirement / later Olympics entirely.
+ for(let i=0;i<original.length&&remaining>=100;i++){
+  const section=original[i];const rest=original.length-i;
+  let quota=total<=maxChars?remaining:Math.min(remaining,Math.max(300,Math.floor(remaining/rest)));
+  const kept=[];
+  for(const p of section.paragraphs){
+   const fitted=fitParagraph(p,quota,lang);if(!fitted)continue;
+   kept.push(fitted);quota-=fitted.length;remaining-=fitted.length;characterCount+=fitted.length;
+   if(quota<100)break;
+  }
+  if(kept.length)sections.push({path:section.path,paragraphs:kept});
+ }
+ return {sections,characterCount,truncated:characterCount<total};
+}
+// Score the same relevant narrative that the importer can display.
 export function biographyScore(text){
- let skipLevel=0,score=0,paragraphs=0;
- for(const raw of String(text||'').slice(0,40000).split(/\n+/)){
-  const line=raw.trim();const heading=line.match(/^(={2,6})\s*(.*?)\s*\1$/);
-  if(heading){const level=heading[1].length;if(skipLevel&&level<=skipLevel)skipLevel=0;if(auxiliary.test(heading[2]))skipLevel=level;continue;}
-  if(skipLevel||line.length<50||/^[*#|•]/.test(line))continue;
-  const letters=(line.match(/\p{L}/gu)||[]).length;
-  if(letters<line.length*.48||!/[.!?。！？]/u.test(line))continue;
-  score+=Math.min(letters,1800);paragraphs++;
+ let score=0,paragraphs=0;
+ for(const section of parseNarrative(String(text||'').slice(0,120000))){
+  for(const line of section.paragraphs){const letters=(line.match(/\p{L}/gu)||[]).length;score+=Math.min(letters,1800);paragraphs++;}
  }
  return Math.min(score,12000)+Math.min(paragraphs,15)*30;
 }
@@ -55,4 +112,19 @@ export function selectBiography(candidates){
  if(!ranked.length)return null;
  // Prefer Swedish only when its substantive prose is nearly as rich.
  const sv=ranked.find(a=>a.lang==='sv');return sv&&sv.score>=ranked[0].score*.85?sv:ranked[0];
+}
+
+ // De-duplicate only an isolated birth-date clause matching the verified profile.
+ // Never remove the complete opening sentence: it can contain unique career facts.
+export function omitDuplicateBirth(text,birth,lang){
+ if(!birth?.iso||!['sv','en','no','nb','nn','da'].includes(lang))return text;
+ const [year,month,day]=birth.iso.split('-').map(Number);
+ if(!year)return text;
+ const normalize=s=>s.toLowerCase().replace(/\./g,'').trim().replace(/\s+/g,' ');
+ const forms=new Set([String(year)]);
+ if(birth.precision>=11&&month&&day){
+  try{const date=new Date(Date.UTC(year,month-1,day));const monthName=new Intl.DateTimeFormat(lang,{month:'long',timeZone:'UTC'}).format(date);forms.add(normalize(day+' '+monthName+' '+year));forms.add(normalize(monthName+' '+day+', '+year));}catch{}
+ }
+ const isDuplicate=raw=>forms.has(normalize(raw));
+ return text.replace(/\s*\((?:born|född|født)\s+([^()]+)\)|,\s*(?:born|född|født)\s+([^,]+),/iu,(full,paren,comma)=>isDuplicate(paren||comma)?'':full);
 }
