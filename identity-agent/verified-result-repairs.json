@@ -76,5 +76,31 @@
     "action": "add",
     "source": "https://olympic.ca/2026/02/20/maltais-wins-1500m-bronze-for-third-medal-of-milano-cortina-2026/",
     "resultFile": "2022-winter-speed-skating-v2.json"
+  },
+  {
+    "id": "143020",
+    "name": "Chloé Dygert",
+    "year": "2020",
+    "season": "Summer",
+    "sport": "Cycling",
+    "event": "Cycling Track Team Pursuit (4,000 metres), Women",
+    "noc": "USA",
+    "medal": "Bronze",
+    "action": "update",
+    "source": "https://www.teamusa.com/news/2021/august/04/womens-team-pursuit-wins-third-consecutive-olympic-medal",
+    "resultFile": "2020-summer-cycling-v1.json"
+  },
+  {
+    "id": "136050",
+    "name": "Anaïs Bescond",
+    "year": "2018",
+    "season": "Winter",
+    "sport": "Biathlon",
+    "event": "Biathlon Relay (2 × 6 kilometres and 2 × 7.5 kilometres), Mixed",
+    "noc": "FRA",
+    "medal": "Gold",
+    "action": "update",
+    "source": "https://www.equipedefrance.com/athlete/anais-bescond",
+    "resultFile": "2018-winter-biathlon-v1.json"
   }
 ]
