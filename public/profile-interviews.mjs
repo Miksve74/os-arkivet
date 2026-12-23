@@ -1,6 +1,9 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q5799: Object.freeze({id:'felix-to-dine-for',type:'audio',title:'Allyson Felix om OS-karriären och livet efter elitidrotten',source:'To Dine For · Acast',language:'Engelska',duration:'27 min',embed:'https://embed.acast.com/625837a1508fc9001240a785/6839ecc6b2e4c2434b13f5e2'}),
+  Q270686: Object.freeze({id:'leisel-jones-shaped',type:'audio',title:'Leisel Jones om medaljerna och pressen som olympisk simmare',source:'Shaped by Trent Cotchin · Acast',language:'Engelska',duration:'63 min',embed:'https://embed.acast.com/670c97e24973799246a97357/693cc55d2bda36b3537c3fe5'}),
+  Q353966: Object.freeze({id:'gary-hall-d-talk',type:'audio',title:'Gary Hall Jr. om sin OS-karriär med typ 1-diabetes',source:'International Diabetes Federation · D-Talk · Acast',language:'Engelska',duration:'53 min',embed:'https://embed.acast.com/6214f04174d82e00145af407/676270836ba7599e645da1ab'}),
   Q131237: Object.freeze({id:"39XnuKZQA70",title:"Carl Lewis ser tillbaka på sina OS-ögonblick",source:"LA28",language:'Engelska',duration:"5 min"}),
   Q1189: Object.freeze({id:"vPEvXbD1Ncg",title:"Usain Bolt om sina tre guld i London",source:"Olympic Games",language:'Engelska',duration:"6 min"}),
   Q185044: Object.freeze({id:"vFDNXpdV5-U",title:"Ian Thorpe om karriären och vad som drev honom",source:"Amazon Prime Video Sport",language:'Engelska',duration:"2 min"}),
