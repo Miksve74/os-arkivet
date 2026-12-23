@@ -103,26 +103,6 @@ jobs:
           git diff --cached --quiet -- public/index.html public/results || changed_public=1
           git fetch origin main
           test "$(git rev-parse origin/main)" = "$base"
-          if [ "$changed_public" = 1 ]; then
-          # Query the runs collection directly rather than resolving workflow by filename.
-          # Fail closed after retries; the committed inbox remains intact.
-          active=""
-          for attempt in 1 2 3; do
-            if active=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?branch=main&per_page=50" --jq '[.workflow_runs[] | select(.name == "Deploy OS-arkivet" and .status != "completed")] | length'); then break; fi
-            active=""
-            sleep 2
-          done
-          test -n "$active"
-          # A UI/schema change in the same push can start hosting. Never cancel it.
-          for attempt in $(seq 1 36); do
-            if [ "$active" = 0 ]; then break; fi
-            sleep 10
-            active=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?branch=main&per_page=50" --jq '[.workflow_runs[] | select(.name == "Deploy OS-arkivet" and .status != "completed")] | length')
-          done
-          test "$active" = 0
-          fi
-          git fetch origin main
-          test "$(git rev-parse origin/main)" = "$base"
           git config user.name "OS Result Import"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "Import validated Olympic result batches"
@@ -135,8 +115,6 @@ jobs:
           name: result-batch-reports
           path: /tmp/os-batch-reports
           if-no-files-found: ignore
-      - name: Trigger existing Firebase deployment
+      - name: Report Cloudflare publication
         if: steps.import.outputs.published_commit != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run firebase-hosting.yml --ref main
+        run: echo "Validated results committed to main; Cloudflare Pages publishes automatically"

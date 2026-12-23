@@ -1,22 +1,7 @@
 name: Deploy OS-arkivet
+# Cloudflare Pages is production; Firebase remains a manual fallback only.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'public/**'
-      - 'name-quality/**'
-      - 'results-pipeline/import.cjs'
-      - 'results-pipeline/reviewed-aliases.json'
-      - 'firebase.json'
-      - 'data-validation/**'
-      - 'identity-agent/verified-merges.json'
-      - 'identity-agent/verified-result-repairs.json'
-      - 'identity-agent/merge-core.cjs'
-      - 'identity-agent/repairs.cjs'
-      - '.firebaserc'
-      - '.github/workflows/firebase-hosting.yml'
   workflow_dispatch:
-  workflow_call:
 concurrency:
   group: os-arkivet-live
   cancel-in-progress: false

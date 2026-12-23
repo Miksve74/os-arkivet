@@ -9,4 +9,4 @@ The initial migration successfully served 55 editions, 7,021 event lists and 310
 
 Biographies: public read-only Worker `os-kollen-api` with D1 binding `DB` to `os-kollen-biographies`. Both source languages were verified via the Pages origin.
 
-The first-build migration fallback is no longer needed after a successful Cloudflare release; set OS_KOLLEN_INITIAL_MIGRATION=0 (or remove it). Never reset the production baseline during routine builds.
+The first-build fallback is permitted only on the historical migration branch, never main. Firebase hosting is manual-only; the name and result agents commit verified changes to main for Cloudflare Pages to publish. Never reset the production baseline during routine builds.

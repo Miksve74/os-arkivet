@@ -21,8 +21,6 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 18
-    outputs:
-      deploy: ${{ steps.publish.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -82,15 +80,15 @@ jobs:
             done
             test "$pushed" = true
           fi
-          # Retry publishing an earlier committed batch if Firebase deployment failed.
-          if curl --fail --silent --show-error --retry 2 -L https://os-arkivet.web.app/index.html -o /tmp/live-index.html; then
+          # Review production lag; Cloudflare Pages publishes main automatically.
+          if curl --fail --silent --show-error --retry 2 -L https://os-kollen.pages.dev/index.html -o /tmp/live-index.html; then
             if python3 -c 'import re,json,pathlib; rx=r"const verifiedResultNames=(\[[\s\S]*?\]);"; a=json.loads(re.search(rx,pathlib.Path("public/index.html").read_text()).group(1)); b=json.loads(re.search(rx,pathlib.Path("/tmp/live-index.html").read_text()).group(1)); print("Registry entries: repo",len(a),"live",len(b)); print("Unique corrected IDs: repo",len({str(p["id"]) for p in a if p.get("id") and p.get("name")!=p.get("original")}),"live",len({str(p["id"]) for p in b if p.get("id") and p.get("name")!=p.get("original")})); assert a==b'; then
-              echo "deploy=false" >> "$GITHUB_OUTPUT"
+              echo "Cloudflare production name registry is current"
             else
-              echo "deploy=true" >> "$GITHUB_OUTPUT"
+              echo "::notice::Cloudflare production has not yet caught up to the name registry"
             fi
           else
-            echo "deploy=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::Cloudflare production has not yet caught up to the name registry"
           fi
       - uses: actions/upload-artifact@v4
         if: always() && steps.countries.outputs.nocs != ''
@@ -99,11 +97,3 @@ jobs:
           path: |
             /tmp/name-audit-report.json
             /tmp/name-review.json
-  deploy:
-    needs: audit
-    if: needs.audit.outputs.deploy == 'true'
-    permissions:
-      contents: read
-      actions: read
-    uses: ./.github/workflows/firebase-hosting.yml
-    secrets: inherit
