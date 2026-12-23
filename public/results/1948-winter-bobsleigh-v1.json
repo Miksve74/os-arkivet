@@ -1,0 +1,1320 @@
+{
+  "schema": 1,
+  "year": "1948",
+  "season": "Winter",
+  "sport": "Bobsleigh",
+  "source": "St Moritz 1948 Organising Committee official report (https://digital.la84.org/digital/api/collection/p17103coll8/id/6161/download); Olympedia classifications and archive register.",
+  "events": [
+    {
+      "event": "Bobsleigh Men's Two",
+      "title": "Tvåmansbob, herrar",
+      "date": "1948-01-31",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 63–63; Olympedia result 267; Czech NOC https://www.olympijskytym.cz/olympic/svaty-moric-1948?page=results",
+      "resultProfile": "stmoritz-1948-verified",
+      "rows": [
+        {
+          "name": "Felix Endrich",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "SUI",
+          "time": "5:29.2",
+          "historicalTeam": {
+            "key": "SUI-row1",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "32586"
+        },
+        {
+          "name": "Fritz Waller",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "SUI",
+          "time": "5:29.2",
+          "historicalTeam": {
+            "key": "SUI-row1",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "128202"
+        },
+        {
+          "name": "Fritz Feierabend",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "SUI",
+          "time": "5:30.4",
+          "historicalTeam": {
+            "key": "SUI-row2",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "34465"
+        },
+        {
+          "name": "Paul Eberhard",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "SUI",
+          "time": "5:30.4",
+          "historicalTeam": {
+            "key": "SUI-row2",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "31233"
+        },
+        {
+          "name": "Fred Fortune, Jr.",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:35.3",
+          "historicalTeam": {
+            "key": "USA-row3",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "36396"
+        },
+        {
+          "name": "Sky Carron",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:35.3",
+          "historicalTeam": {
+            "key": "USA-row3",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "18595"
+        },
+        {
+          "name": "Max Houben",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "BEL",
+          "time": "5:37.5",
+          "historicalTeam": {
+            "key": "BEL-row4",
+            "name": "BEL",
+            "noc": "BEL"
+          },
+          "id": "50209"
+        },
+        {
+          "name": "Jacques Mouvet",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "BEL",
+          "time": "5:37.5",
+          "historicalTeam": {
+            "key": "BEL-row4",
+            "name": "BEL",
+            "noc": "BEL"
+          },
+          "id": "82684"
+        },
+        {
+          "name": "William Coles",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:37.9",
+          "historicalTeam": {
+            "key": "GBR-row5",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "22366"
+        },
+        {
+          "name": "Pennington Collings",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:37.9",
+          "historicalTeam": {
+            "key": "GBR-row5",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "22452"
+        },
+        {
+          "name": "Mario Vitali",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:38.0",
+          "historicalTeam": {
+            "key": "ITA-row6",
+            "name": "ITA",
+            "noc": "ITA"
+          },
+          "id": "126870"
+        },
+        {
+          "name": "Dario Poggi",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:38.0",
+          "historicalTeam": {
+            "key": "ITA-row6",
+            "name": "ITA",
+            "noc": "ITA"
+          },
+          "id": "95651"
+        },
+        {
+          "name": "Arne Holst",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:38.2",
+          "historicalTeam": {
+            "key": "NOR-row7",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "49563"
+        },
+        {
+          "name": "Ivar Johansen",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:38.2",
+          "historicalTeam": {
+            "key": "NOR-row7",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "55115"
+        },
+        {
+          "name": "Nino Bibbia",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:38.6",
+          "historicalTeam": {
+            "key": "ITA-row8",
+            "name": "ITA",
+            "noc": "ITA"
+          },
+          "id": "11292"
+        },
+        {
+          "name": "Edilberto Campadese",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:38.6",
+          "historicalTeam": {
+            "key": "ITA-row8",
+            "name": "ITA",
+            "noc": "ITA"
+          },
+          "id": "17664"
+        },
+        {
+          "name": "Tuffy Latour",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "time": "5:39.2",
+          "historicalTeam": {
+            "key": "USA-row9",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "67025"
+        },
+        {
+          "name": "Leo Martin",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "time": "5:39.2",
+          "historicalTeam": {
+            "key": "USA-row9",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "75591"
+        },
+        {
+          "name": "Marcel Leclef",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "BEL",
+          "time": "5:39.8",
+          "historicalTeam": {
+            "key": "BEL-row10",
+            "name": "BEL",
+            "noc": "BEL"
+          },
+          "id": "67703"
+        },
+        {
+          "name": "George Niels",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "BEL",
+          "time": "5:39.8",
+          "historicalTeam": {
+            "key": "BEL-row10",
+            "name": "BEL",
+            "noc": "BEL"
+          },
+          "id": "85946"
+        },
+        {
+          "name": "Henri Achille Fould",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:40.4",
+          "historicalTeam": {
+            "key": "FRA-row11",
+            "name": "FRA",
+            "noc": "FRA"
+          },
+          "id": "36497"
+        },
+        {
+          "name": "Henri Evrot",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:40.4",
+          "historicalTeam": {
+            "key": "FRA-row11",
+            "name": "FRA",
+            "noc": "FRA"
+          },
+          "id": "33540"
+        },
+        {
+          "name": "Marcel Gayraud-Hirigoyen",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:40.5",
+          "historicalTeam": {
+            "key": "FRA-row12",
+            "name": "FRA",
+            "noc": "FRA"
+          },
+          "id": "39214"
+        },
+        {
+          "name": "Louis Saint Calbre",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:40.5",
+          "historicalTeam": {
+            "key": "FRA-row12",
+            "name": "FRA",
+            "noc": "FRA"
+          },
+          "id": "104394"
+        },
+        {
+          "name": "Bjarne Schrøen",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:46.5",
+          "historicalTeam": {
+            "key": "NOR-row13",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "107577"
+        },
+        {
+          "name": "Gunnar Thoresen",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:46.5",
+          "historicalTeam": {
+            "key": "NOR-row13",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "120045"
+        },
+        {
+          "name": "Max Ippen",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:46.6",
+          "historicalTeam": {
+            "key": "TCH-row14",
+            "name": "TCH",
+            "noc": "TCH"
+          },
+          "id": "52319"
+        },
+        {
+          "name": "Eduard Novotný",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:46.6",
+          "historicalTeam": {
+            "key": "TCH-row14",
+            "name": "TCH",
+            "noc": "TCH"
+          },
+          "id": "87181",
+          "historicalDetail": "Tjeckiens olympiska kommitté anger Eduard Novotný (född 2 april 1921), Olympedia använder Jiří."
+        },
+        {
+          "name": "Marcelo de Ridder",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:52.8",
+          "historicalTeam": {
+            "key": "ARG-row15",
+            "name": "ARG",
+            "noc": "ARG"
+          },
+          "id": "26587"
+        },
+        {
+          "name": "Héctor Tomasi",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:52.8",
+          "historicalTeam": {
+            "key": "ARG-row15",
+            "name": "ARG",
+            "noc": "ARG"
+          },
+          "id": "120896"
+        },
+        {
+          "name": "Tony Gadd",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "noc": "GBR",
+          "historicalTeam": {
+            "key": "GBR-row16",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "37841"
+        },
+        {
+          "name": "Basil Wellicome",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "noc": "GBR",
+          "historicalTeam": {
+            "key": "GBR-row16",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "129510"
+        }
+      ]
+    },
+    {
+      "event": "Bobsleigh Men's Four",
+      "title": "Fyrmansbob, herrar",
+      "date": "1948-02-07",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 64–65; Olympedia result 274; Czech NOC https://www.olympijskytym.cz/olympic/svaty-moric-1948?page=results",
+      "resultProfile": "stmoritz-1948-verified",
+      "rows": [
+        {
+          "name": "Frank Tyler",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "5:20.1",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "United States 2",
+            "noc": "USA"
+          },
+          "id": "122940"
+        },
+        {
+          "name": "Pat Martin",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "5:20.1",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "United States 2",
+            "noc": "USA"
+          },
+          "id": "75616"
+        },
+        {
+          "name": "Ed Rimkus",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "5:20.1",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "United States 2",
+            "noc": "USA"
+          },
+          "id": "100881"
+        },
+        {
+          "name": "Bill D'Amico",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "5:20.1",
+          "historicalTeam": {
+            "key": "USA-1",
+            "name": "United States 2",
+            "noc": "USA"
+          },
+          "id": "24599"
+        },
+        {
+          "name": "Max Houben",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "BEL",
+          "time": "5:21.3",
+          "historicalTeam": {
+            "key": "BEL-3",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "id": "50209"
+        },
+        {
+          "name": "Freddy Mansvelt",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "BEL",
+          "time": "5:21.3",
+          "historicalTeam": {
+            "key": "BEL-3",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "id": "74600"
+        },
+        {
+          "name": "George Niels",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "BEL",
+          "time": "5:21.3",
+          "historicalTeam": {
+            "key": "BEL-3",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "id": "85946"
+        },
+        {
+          "name": "Jacques Mouvet",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "BEL",
+          "time": "5:21.3",
+          "historicalTeam": {
+            "key": "BEL-3",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "id": "82684"
+        },
+        {
+          "name": "Jim Bickford, Jr.",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:21.5",
+          "historicalTeam": {
+            "key": "USA-5",
+            "name": "United States 1",
+            "noc": "USA"
+          },
+          "id": "11313"
+        },
+        {
+          "name": "Tom Hicks",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:21.5",
+          "historicalTeam": {
+            "key": "USA-5",
+            "name": "United States 1",
+            "noc": "USA"
+          },
+          "id": "48425"
+        },
+        {
+          "name": "Don Dupree, Sr.",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:21.5",
+          "historicalTeam": {
+            "key": "USA-5",
+            "name": "United States 1",
+            "noc": "USA"
+          },
+          "id": "30757"
+        },
+        {
+          "name": "Bill Dupree",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "time": "5:21.5",
+          "historicalTeam": {
+            "key": "USA-5",
+            "name": "United States 1",
+            "noc": "USA"
+          },
+          "id": "30754"
+        },
+        {
+          "name": "Fritz Feierabend",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:22.1",
+          "historicalTeam": {
+            "key": "SUI-7",
+            "name": "Switzerland 1",
+            "noc": "SUI"
+          },
+          "id": "34465"
+        },
+        {
+          "name": "Fritz Waller",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:22.1",
+          "historicalTeam": {
+            "key": "SUI-7",
+            "name": "Switzerland 1",
+            "noc": "SUI"
+          },
+          "id": "128202"
+        },
+        {
+          "name": "Felix Endrich",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:22.1",
+          "historicalTeam": {
+            "key": "SUI-7",
+            "name": "Switzerland 1",
+            "noc": "SUI"
+          },
+          "id": "32586"
+        },
+        {
+          "name": "Heiri Angst",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:22.1",
+          "historicalTeam": {
+            "key": "SUI-7",
+            "name": "Switzerland 1",
+            "noc": "SUI"
+          },
+          "id": "4348"
+        },
+        {
+          "name": "Arne Holst",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:22.5",
+          "historicalTeam": {
+            "key": "NOR-9",
+            "name": "Norway 1",
+            "noc": "NOR"
+          },
+          "id": "49563"
+        },
+        {
+          "name": "Ivar Johansen",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:22.5",
+          "historicalTeam": {
+            "key": "NOR-9",
+            "name": "Norway 1",
+            "noc": "NOR"
+          },
+          "id": "55115"
+        },
+        {
+          "name": "Reidar Berg",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:22.5",
+          "historicalTeam": {
+            "key": "NOR-9",
+            "name": "Norway 1",
+            "noc": "NOR"
+          },
+          "id": "10398"
+        },
+        {
+          "name": "Alf Large",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:22.5",
+          "historicalTeam": {
+            "key": "NOR-9",
+            "name": "Norway 1",
+            "noc": "NOR"
+          },
+          "id": "66694"
+        },
+        {
+          "name": "Nino Bibbia",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:23.0",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Italy 1",
+            "noc": "ITA"
+          },
+          "id": "11292"
+        },
+        {
+          "name": "Gian Carlo Ronchetti",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:23.0",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Italy 1",
+            "noc": "ITA"
+          },
+          "id": "102390"
+        },
+        {
+          "name": "Edilberto Campadese",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:23.0",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Italy 1",
+            "noc": "ITA"
+          },
+          "id": "17664"
+        },
+        {
+          "name": "Luigi Cavalieri",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:23.0",
+          "historicalTeam": {
+            "key": "ITA-11",
+            "name": "Italy 1",
+            "noc": "ITA"
+          },
+          "id": "19127"
+        },
+        {
+          "name": "William Coles",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:23.9",
+          "historicalTeam": {
+            "key": "GBR-13",
+            "name": "Great Britain 1",
+            "noc": "GBR"
+          },
+          "id": "22366"
+        },
+        {
+          "name": "Jack McLean",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:23.9",
+          "historicalTeam": {
+            "key": "GBR-13",
+            "name": "Great Britain 1",
+            "noc": "GBR"
+          },
+          "id": "77794"
+        },
+        {
+          "name": "Pennington Collings",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:23.9",
+          "historicalTeam": {
+            "key": "GBR-13",
+            "name": "Great Britain 1",
+            "noc": "GBR"
+          },
+          "id": "22452"
+        },
+        {
+          "name": "Mike Holliday",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:23.9",
+          "historicalTeam": {
+            "key": "GBR-13",
+            "name": "Great Britain 1",
+            "noc": "GBR"
+          },
+          "id": "49395"
+        },
+        {
+          "name": "Franz Kapus",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:25.4",
+          "historicalTeam": {
+            "key": "SUI-15",
+            "name": "Switzerland 2",
+            "noc": "SUI"
+          },
+          "id": "57371"
+        },
+        {
+          "name": "Bernhard Schilter",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:25.4",
+          "historicalTeam": {
+            "key": "SUI-15",
+            "name": "Switzerland 2",
+            "noc": "SUI"
+          },
+          "id": "106886"
+        },
+        {
+          "name": "Paul Eberhard",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:25.4",
+          "historicalTeam": {
+            "key": "SUI-15",
+            "name": "Switzerland 2",
+            "noc": "SUI"
+          },
+          "id": "31233"
+        },
+        {
+          "name": "Werner Spring",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "time": "5:25.4",
+          "historicalTeam": {
+            "key": "SUI-15",
+            "name": "Switzerland 2",
+            "noc": "SUI"
+          },
+          "id": "113978"
+        },
+        {
+          "name": "René Charlet",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:29.4",
+          "historicalTeam": {
+            "key": "FRA-17",
+            "name": "France 1",
+            "noc": "FRA"
+          },
+          "id": "19912"
+        },
+        {
+          "name": "Jean Morin",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:29.4",
+          "historicalTeam": {
+            "key": "FRA-17",
+            "name": "France 1",
+            "noc": "FRA"
+          },
+          "id": "82122"
+        },
+        {
+          "name": "Jacques Descatoire",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:29.4",
+          "historicalTeam": {
+            "key": "FRA-17",
+            "name": "France 1",
+            "noc": "FRA"
+          },
+          "id": "27775"
+        },
+        {
+          "name": "Amédée Ronzel",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:29.4",
+          "historicalTeam": {
+            "key": "FRA-17",
+            "name": "France 1",
+            "noc": "FRA"
+          },
+          "id": "102426"
+        },
+        {
+          "name": "Bjarne Schrøen",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:29.7",
+          "historicalTeam": {
+            "key": "NOR-19",
+            "name": "Norway 2",
+            "noc": "NOR"
+          },
+          "id": "107577"
+        },
+        {
+          "name": "Gunnar Thoresen",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:29.7",
+          "historicalTeam": {
+            "key": "NOR-19",
+            "name": "Norway 2",
+            "noc": "NOR"
+          },
+          "id": "120045"
+        },
+        {
+          "name": "Arnold Dyrdahl",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:29.7",
+          "historicalTeam": {
+            "key": "NOR-19",
+            "name": "Norway 2",
+            "noc": "NOR"
+          },
+          "id": "31077"
+        },
+        {
+          "name": "Benn Johan Valsø",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "time": "5:29.7",
+          "historicalTeam": {
+            "key": "NOR-19",
+            "name": "Norway 2",
+            "noc": "NOR"
+          },
+          "id": "124110"
+        },
+        {
+          "name": "Nino Rovelli",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:30.2",
+          "historicalTeam": {
+            "key": "ITA-21",
+            "name": "Italy 2",
+            "noc": "ITA"
+          },
+          "id": "103014"
+        },
+        {
+          "name": "Enrico Airoldi",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:30.2",
+          "historicalTeam": {
+            "key": "ITA-21",
+            "name": "Italy 2",
+            "noc": "ITA"
+          },
+          "id": "1508"
+        },
+        {
+          "name": "Vittorio Folonari",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:30.2",
+          "historicalTeam": {
+            "key": "ITA-21",
+            "name": "Italy 2",
+            "noc": "ITA"
+          },
+          "id": "36090"
+        },
+        {
+          "name": "Remo Airoldi",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "time": "5:30.2",
+          "historicalTeam": {
+            "key": "ITA-21",
+            "name": "Italy 2",
+            "noc": "ITA"
+          },
+          "id": "1509"
+        },
+        {
+          "name": "Justo del Carril",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:32.9",
+          "historicalTeam": {
+            "key": "ARG-23",
+            "name": "Argentina",
+            "noc": "ARG"
+          },
+          "id": "27107"
+        },
+        {
+          "name": "Salvador Correa",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:32.9",
+          "historicalTeam": {
+            "key": "ARG-23",
+            "name": "Argentina",
+            "noc": "ARG"
+          },
+          "id": "23165"
+        },
+        {
+          "name": "Marcelo de Ridder",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:32.9",
+          "historicalTeam": {
+            "key": "ARG-23",
+            "name": "Argentina",
+            "noc": "ARG"
+          },
+          "id": "26587"
+        },
+        {
+          "name": "Héctor Tomasi",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "ARG",
+          "time": "5:32.9",
+          "historicalTeam": {
+            "key": "ARG-23",
+            "name": "Argentina",
+            "noc": "ARG"
+          },
+          "id": "120896"
+        },
+        {
+          "name": "Gilbert Achard-Picard",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:35.4",
+          "historicalTeam": {
+            "key": "FRA-25",
+            "name": "France 2",
+            "noc": "FRA"
+          },
+          "id": "665"
+        },
+        {
+          "name": "Félix Bonnat",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:35.4",
+          "historicalTeam": {
+            "key": "FRA-25",
+            "name": "France 2",
+            "noc": "FRA"
+          },
+          "id": "13239"
+        },
+        {
+          "name": "Louis Saint Calbre",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:35.4",
+          "historicalTeam": {
+            "key": "FRA-25",
+            "name": "France 2",
+            "noc": "FRA"
+          },
+          "id": "104394"
+        },
+        {
+          "name": "Henri Evrot",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "time": "5:35.4",
+          "historicalTeam": {
+            "key": "FRA-25",
+            "name": "France 2",
+            "noc": "FRA"
+          },
+          "id": "33540"
+        },
+        {
+          "name": "Max Ippen",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:35.5",
+          "historicalTeam": {
+            "key": "TCH-27",
+            "name": "Czechoslovakia",
+            "noc": "TCH"
+          },
+          "id": "52319"
+        },
+        {
+          "name": "František Zajíček",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:35.5",
+          "historicalTeam": {
+            "key": "TCH-27",
+            "name": "Czechoslovakia",
+            "noc": "TCH"
+          },
+          "id": "133744"
+        },
+        {
+          "name": "Ivan Šipajdlo",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:35.5",
+          "historicalTeam": {
+            "key": "TCH-27",
+            "name": "Czechoslovakia",
+            "noc": "TCH"
+          },
+          "id": "111341",
+          "historicalDetail": "Tjeckiens olympiska kommitté anger Ivan Šipajdlo i fyrmansbob."
+        },
+        {
+          "name": "Eduard Novotný",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "TCH",
+          "time": "5:35.5",
+          "historicalTeam": {
+            "key": "TCH-27",
+            "name": "Czechoslovakia",
+            "noc": "TCH"
+          },
+          "id": "87181",
+          "historicalDetail": "Tjeckiens olympiska kommitté anger Eduard Novotný (född 2 april 1921), Olympedia använder Jiří."
+        },
+        {
+          "name": "Richard Jeffery",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:41.1",
+          "historicalTeam": {
+            "key": "GBR-29",
+            "name": "Great Britain 2",
+            "noc": "GBR"
+          },
+          "id": "54172"
+        },
+        {
+          "name": "Ed Meddings",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:41.1",
+          "historicalTeam": {
+            "key": "GBR-29",
+            "name": "Great Britain 2",
+            "noc": "GBR"
+          },
+          "id": "78032"
+        },
+        {
+          "name": "George Powell-Shedden",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:41.1",
+          "historicalTeam": {
+            "key": "GBR-29",
+            "name": "Great Britain 2",
+            "noc": "GBR"
+          },
+          "id": "96638"
+        },
+        {
+          "name": "James Iremonger",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "time": "5:41.1",
+          "historicalTeam": {
+            "key": "GBR-29",
+            "name": "Great Britain 2",
+            "noc": "GBR"
+          },
+          "id": "52348"
+        }
+      ]
+    }
+  ]
+}
