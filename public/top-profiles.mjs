@@ -2581,6 +2581,125 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/109824"
     },
     "photo": null
+  },
+  "86841": {
+    "name": "Anette Norberg",
+    "sport": "Curling",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q241722",
+    "birth": {
+      "iso": "1966-11-12",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Anette Charlotte Norberg"
+    ],
+    "curated": {
+      "title": "Anette Norberg",
+      "text": "",
+      "story": {
+        "heading": "Två raka OS-guld",
+        "paragraphs": [
+          "Anette Norberg förde Sverige till OS-guld i curling i Turin 2006 och Vancouver 2010."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/110184"
+    },
+    "photo": null
+  },
+  "37301": {
+    "name": "Lars Frölander",
+    "sport": "Swimming",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q532204",
+    "birth": {
+      "iso": "1974-05-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lars Arne Frlander",
+      "Lars Arne Frölander"
+    ],
+    "curated": {
+      "title": "Lars Frölander",
+      "text": "",
+      "story": {
+        "heading": "OS-guld på 100 meter fjäril",
+        "paragraphs": [
+          "Lars Frölander vann 100 meter fjärilsim i Sydney 2000 och tog också silver i lagkappen 4 × 200 meter frisim 1992 och 1996. Han deltog i sex OS."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/50387"
+    },
+    "photo": null
+  },
+  "55827": {
+    "name": "Jörgen Jönsson",
+    "sport": "Ice Hockey",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q1342524",
+    "birth": {
+      "iso": "1972-09-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Ulf Peter Jrgen Jnsson",
+      "Ulf Peter Jörgen Jönsson"
+    ],
+    "curated": {
+      "title": "Jörgen Jönsson",
+      "text": "",
+      "story": {
+        "heading": "OS-guld i Lillehammer och Turin",
+        "paragraphs": [
+          "Jörgen Jönsson spelade i fyra olympiska turneringar och vann guld med Tre Kronor 1994 och 2006."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/87707"
+    },
+    "photo": null
+  },
+  "128223": {
+    "name": "Magdalena Forsberg",
+    "sport": "Biathlon",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q240731",
+    "birth": {
+      "iso": "1967-07-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Maria Magdalena Wallin-Forsberg",
+      "Magdalena Wallin"
+    ],
+    "curated": {
+      "title": "Magdalena Forsberg",
+      "text": "",
+      "story": {
+        "heading": "Två OS-brons i Salt Lake City",
+        "paragraphs": [
+          "Magdalena Forsberg tävlade i både längdskidor och skidskytte. I Salt Lake City 2002 tog hon två brons i skidskytte."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/82982"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){

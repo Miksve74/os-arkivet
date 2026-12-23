@@ -1,5 +1,5 @@
 import {listRaceReplays} from './result-page.mjs'
-import {listProfileInterviews} from './profile-interviews.mjs'
+import {listProfileInterviews,validAcastEmbed} from './profile-interviews.mjs'
 import {topProfiles} from './top-profiles.mjs'
 const labels={clip:'OS-klipp',interview:'Intervju',podcast:'Podd'}
 const normalized=value=>String(value||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o')
@@ -53,7 +53,7 @@ export function mountMedia(host,{home,sportLabel,profile,event}){
  function play(item,button){
   opener=button;title.textContent=item.title;credit.textContent=[item.source,item.language,item.duration,item.edition].filter(Boolean).join(' · ')
   const frame=el('iframe');frame.title=item.title;frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true
-  if(item.type==='audio'&&/^https:\/\/embed\.acast\.com\/[a-z0-9]+\/[a-z0-9]+$/i.test(item.embed||'')){frame.src=item.embed;frame.className='media-audio'}
+  if(item.type==='audio'&&validAcastEmbed(item.embed)){frame.src=item.embed;frame.className='media-audio'}
   else if(/^[A-Za-z0-9_-]{11}$/.test(item.id)){
    const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',hl:'sv'})
    if(item.start>0)params.set('start',String(item.start))
@@ -73,7 +73,7 @@ export function mountMedia(host,{home,sportLabel,profile,event}){
    const card=el('article','media-card'),button=el('button','media-play');button.type='button';button.setAttribute('aria-label','Öppna: '+item.title)
    const image=el('div','media-image'),icon=el('span','media-play-icon',item.type==='audio'?'♫':'▶');icon.setAttribute('aria-hidden','true')
    if(item.type!=='audio'&&/^[A-Za-z0-9_-]{11}$/.test(item.id)){const img=el('img');img.src='https://i.ytimg.com/vi/'+item.id+'/hqdefault.jpg';img.loading='lazy';img.alt='';img.onerror=()=>img.remove();image.append(img)}
-   image.append(icon);const info=el('div','media-info');info.append(el('small','media-kind',labels[item.kind]),el('h3','',item.title),el('p','',[item.edition||item.athlete,item.sportLabel,item.duration].filter(Boolean).join(' · ')))
+   image.append(icon);const info=el('div','media-info');info.append(el('small','media-kind',labels[item.kind]),el('h3','',item.title),el('p','',[item.athlete,item.edition,item.sportLabel,item.duration].filter(Boolean).join(' · ')))
    button.append(image,info);button.onclick=()=>play(item,button);card.append(button);frag.append(card)
   }
   if(!visible.length)frag.append(el('p','media-empty','Inga inslag matchar dina filter.'))

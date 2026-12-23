@@ -1,6 +1,10 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q241722: Object.freeze({id:'anette-norberg-guldhjaltarna',type:'audio',title:'Anette Norberg om curlingguldet i Vancouver 2010',source:'Guldhjältarna · Acast',language:'Svenska',duration:'77 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/aa9402c8-a792-41a9-a509-7453ffbb737f?bgColor=81603f&accentColor=F0F2F5',year:2010,edition:'Vancouver 2010'}),
+  Q532204: Object.freeze({id:'lars-frolander-guldhjaltarna',type:'audio',title:'Lars Frölander om OS-guldet i Sydney 2000',source:'Guldhjältarna · Acast',language:'Svenska',duration:'96 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/9e829f14-2e3f-440c-bcc2-c80c9a34dcde?bgColor=81603f&accentColor=F0F2F5',year:2000,edition:'Sydney 2000'}),
+  Q1342524: Object.freeze({id:'jorgen-jonsson-guldhjaltarna',type:'audio',title:'Jörgen Jönsson om Tre Kronors OS-guld i Turin 2006',source:'Guldhjältarna · Acast',language:'Svenska',duration:'120 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/3e915a8c-64ab-4991-854d-5a28d0b4762d?bgColor=81603f&accentColor=F0F2F5',year:2006,edition:'Turin 2006'}),
+  Q240731: Object.freeze({id:'magdalena-forsberg-guldhjaltarna',type:'audio',title:'Magdalena Forsberg om VM-gulden och skidskyttekarriären',source:'Guldhjältarna · Acast',language:'Svenska',duration:'89 min',embed:'https://embed.acast.com/$/69476301-e2e6-4b66-a605-20882e6e854d/12e0d2fa-565a-458d-84a4-5fa557fded54?bgColor=81603f&accentColor=F0F2F5'}),
   Q1933: Object.freeze({id:'anja-parson-framgangspodden',type:'audio',title:'Anja Pärson om skidkarriären och att bli bäst i världen',source:'Framgångspodden · Acast',language:'Svenska',duration:'86 min',embed:'https://embed.acast.com/61d557da47aaaf00131bbbb2/61d557e62994e50012e159e9'}),
   Q223672: Object.freeze({id:'carolina-kluft-vintersportpodden',type:'audio',title:'Carolina Klüft om sjukampskarriären och livet efter elitidrotten',source:'Vintersportpodden · Acast',language:'Svenska',duration:'68 min',embed:'https://embed.acast.com/601da530e4726669fb0152b9/614c847cca9d7100123f2608'}),
   Q460392: Object.freeze({id:'johan-olsson-vintersportpodden',type:'audio',title:'Johan Olsson om mental styrka och mästerskapen',source:'Vintersportpodden · Acast',language:'Svenska',duration:'77 min',embed:'https://embed.acast.com/601da530e4726669fb0152b9/60afe20cbcce600012cebccc'}),
@@ -17,6 +21,18 @@ const interviews = Object.freeze({
   Q33228: Object.freeze({id:'P4L1hLgJNIM',title:'Nadia Comăneci om sin historiska tia i Montréal',source:'CityNews',language:'Engelska',duration:'3 min'}),
   Q39562: Object.freeze({id:'9PWcKFUbefs',title:'Michael Phelps om karriären inför OS i Rio',source:'USA Swimming',language:'Engelska',duration:'4 min'}),
 });
+
+
+// Official Acast embeds use either 24-digit ObjectIds or UUIDs.
+// Accept the publisher's optional $ route and color-only query parameters.
+const acastId='(?:[a-f0-9]{24}|[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12})';
+const acastPath=new RegExp('^/(?:\\$/)?'+acastId+'/'+acastId+'$','i');
+export function validAcastEmbed(value){
+ try{
+  const u=new URL(value);
+  return u.origin==='https://embed.acast.com'&&!u.username&&!u.password&&!u.hash&&acastPath.test(u.pathname)&&[...u.searchParams].every(([k,v])=>['bgColor','accentColor'].includes(k)&&/^[a-f0-9]{6}$/i.test(v));
+ }catch{return false}
+}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
 
@@ -70,7 +86,7 @@ function element(tag,cls,content){
 
 export function mountProfileInterview(before,qid,signal){
  const clip=profileInterview(qid);
- if(!clip||!before?.isConnected||signal.aborted)return null;
+ if(!clip||!before?.isConnected||signal.aborted||(clip.type==='audio'&&!validAcastEmbed(clip.embed)))return null;
  if(!document.getElementById('os-interview-styles')){
   const sheet=document.createElement('style');sheet.id='os-interview-styles';sheet.textContent=style;document.head.append(sheet);
  }
