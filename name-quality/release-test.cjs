@@ -31,3 +31,22 @@ assert.equal(nameApi.applyResultNameCorrections(sampleRows,norSeeds).corrected,2
 for(const r of sampleRows){const p=norSeeds.find(x=>x.original===r.originalName);assert.equal(r.name,p.name);assert.equal(r.originalName,p.original);}
 const collision=[{...seedRows[0],name:norSeeds[0].original},{...seedRows[0],id:'999',name:norSeeds[0].original}];
 assert.equal(nameApi.applyResultNameCorrections(collision,[norSeeds[0]]).corrected,0);
+
+ 
+// Rio and Tokyo supplements use different archive IDs for the same verified Hungarian swimmer.
+const identityCode=html.slice(html.indexOf('const verifiedProfileIds='),html.indexOf('const archiveLoadPromise='));
+const identityApi=new Function(identityCode+'return {linkKenderesiRecords,verifiedProfileIds};')();
+const kenderesiRows=['2016','2020'].map(year=>{
+ const data=JSON.parse(fs.readFileSync('public/results/'+year+'-summer-swimming-v1.json','utf8'));
+ const row=data.events.flatMap(e=>e.rows).find(r=>r.id===(year==='2016'?'58684':'140234'));
+ assert.ok(row,'Missing verified Kenderesi result');
+ return {...row,year,season:'Summer',sport:'Swimming'};
+});
+const unrelated={...kenderesiRows[0],noc:'AUT'};
+identityApi.linkKenderesiRecords([...kenderesiRows,unrelated]);
+assert.deepEqual(kenderesiRows.map(r=>r.canonicalAthleteId),['140234','140234']);
+assert.deepEqual(kenderesiRows.map(r=>r.name),['Tamás Kenderesi','Tamás Kenderesi']);
+assert.deepEqual(kenderesiRows.map(r=>r.rank),[3,4]);
+assert.equal(kenderesiRows.filter(r=>r.medal==='Bronze').length,1);
+assert.equal(identityApi.verifiedProfileIds.get('58684'),'140234');
+assert.equal(unrelated.canonicalAthleteId,undefined);
