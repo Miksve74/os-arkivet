@@ -1,6 +1,7 @@
 // Local, identity-checked top profiles; other athletes retain lazy enrichment.
 import {verifiedTopProfile} from './top-profiles.mjs';
 import {mountProfileInterview} from './profile-interviews.mjs';
+import {biographyPages,verifiedBiography,selectBiography} from './biography-sources.mjs';
 const WD='https://www.wikidata.org/w/api.php',WC='https://commons.wikimedia.org/w/api.php';
 const CACHE='os.profile.v5', TTL=7*86400000, MAX=80;
 const known={'94406':{name:'Michael Fred Phelps, II',qid:'Q39562'},'136452':{name:'Johannes Høsflot Klæbo',qid:'Q19376368'}};
@@ -29,7 +30,19 @@ const klaeboFallback={"qid":"Q19376368","birth":{"iso":"1996-10-22","precision":
 function knownPhoto(qid){if(qid==='Q104346771')return {src:"https://upload.wikimedia.org/wikipedia/commons/7/78/Franjo_von_Allmen_%28SUI%29_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_13_%28cropped%29.jpg",file:"Franjo von Allmen (SUI) - Bormio - Alpine skiing at the 2026 Winter Olympics – Men's downhill - 13 (cropped).jpg",author:"Dispe",short:"CC0 1.0",url:"https://creativecommons.org/publicdomain/zero/1.0/",source:"https://commons.wikimedia.org/wiki/File:Franjo_von_Allmen_(SUI)_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_–_Men%27s_downhill_-_13_(cropped).jpg",credit:"Wikimedia Commons · beskuren bild från störtloppet 7 februari 2026"};if(qid!=='Q19376368')return null;return {src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg/250px-Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',file:'Johannes Høsflot Klæbo 0736.jpg',author:'Stein Langørgen',short:'CC BY 4.0',url:'https://creativecommons.org/licenses/by/4.0/',source:'https://commons.wikimedia.org/wiki/File:Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',credit:'Wikimedia Commons · förminskad bild'};}
 function wikiPages(e){return ['sv','no','en'].map(lang=>({lang,title:e.sitelinks?.[lang+'wiki']?.title})).filter(p=>p.title);}
 function boundArticle(text){text=text.trim();if(text.length<=3800)return text;const i=text.lastIndexOf('. ',3800);return text.slice(0,i>500?i+1:3800)+' …';}
-async function biography(info,signal){for(const p of info.wiki||[]){try{const params={action:'query',titles:p.title,prop:'extracts|pageprops|info',inprop:'url',exintro:1,explaintext:1,formatversion:2,meta:'siteinfo',siprop:'rightsinfo'};const j=await api('https://'+p.lang+'.wikipedia.org/w/api.php',params,signal);let page=j.query?.pages?.[0];const rights=j.query?.rightsinfo;if(page?.pageprops?.wikibase_item!==info.qid||!page.extract||!rights?.url||!/^https?:\/\/creativecommons\.org\/licenses\/by-sa\//.test(rights.url))continue;let txt=page.extract.trim();if(txt.length<450){const {exintro,...full}=params;try{const more=await api('https://'+p.lang+'.wikipedia.org/w/api.php',{...full,exsentences:10},signal);const m=more.query?.pages?.[0];if(m?.pageprops?.wikibase_item===info.qid&&m.extract?.length>txt.length)txt=m.extract.trim();}catch(e){if(signal.aborted)throw e;}}if(txt.length<120)continue;return {text:boundArticle(txt),lang:p.lang,title:page.title,url:page.fullurl||('https://'+p.lang+'.wikipedia.org/wiki/'+encodeURIComponent(page.title.replace(/ /g,'_'))),license:rights.text||'CC BY-SA',licenseUrl:rights.url};}catch(e){if(signal.aborted)throw e;}}return null;}
+async function biography(info,records,signal){
+ if(!/^Q\d+$/.test(info.qid||''))return null;
+ let sitelinks={};
+ try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};}catch(err){if(signal.aborted)throw err;}
+ const pages=biographyPages(sitelinks,records,info.wiki||[]);
+ const candidates=await Promise.all(pages.map(async p=>{
+  try{
+   const j=await api('https://'+p.lang+'.wikipedia.org/w/api.php',{action:'query',titles:p.title,prop:'extracts|pageprops|info',inprop:'url',explaintext:1,exsectionformat:'wiki',formatversion:2,meta:'siteinfo',siprop:'rightsinfo'},signal);
+   return verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,info.qid);
+  }catch(err){if(signal.aborted)throw err;return null;}
+ }));
+ const winner=selectBiography(candidates);return winner?{...winner,text:boundArticle(winner.text),sourceVersion:1}:null;
+}
 async function portrait(file,signal,width=330){if(!file||!/\.(jpe?g|png|webp)$/i.test(file))return null;const j=await api(WC,{action:'query',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata|mime|size',iiurlwidth:width,formatversion:2},signal);const i=j.query?.pages?.[0]?.imageinfo?.[0];if(!i)return null;const src=safeImage(i.url)&&i.width<=500&&i.size<=1000000?i.url:i.thumburl;if(!safeImage(src))return null;const lic=license(i.extmetadata);if(!lic)return null;return {...lic,src,file,source:i.descriptionurl||'Wikimedia Commons, File:'+file};}
 // Only use a lead image from an identity-verified article, or a filename
 // inside the person's own Commons category that begins with their full name.
@@ -73,7 +86,10 @@ export function mount(root,context){active?.abort();const controller=new AbortCo
 let articleLoading=false,articleAttempted=false;
  function renderArticle(){if(!details.open||!info||!alive())return;
  const section=document.createElement('section');section.className='bioArticle';const title=document.createElement('h3');title.textContent='Biografi och karriär';section.append(title);if(root.classList.contains('os-athlete-intro'))body.append(section);else body.prepend(section);
- if(info.curated){
+ if(info.article){const a=info.article;if(a.lang!=='sv'){const lang=document.createElement('p');lang.className='note';let language=a.lang;try{language=new Intl.DisplayNames(['sv'],{type:'language'}).of(a.lang)||a.lang;}catch{}lang.textContent='Originalspråk: '+language;section.append(lang);}
+ for(const paragraph of a.text.replace(/^[^.!?\n]{0,130}?\b(?:född|born|født)\b[^.!?\n]*[.!?]\s*/iu,'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
+ const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning','Artikelutdrag, återgivet som ren text och vid behov förkortat.');section.append(src);if(a.sourceVersion===1)return;}
+ if(!info.article&&info.curated){
    const {heading,paragraphs}=info.curated.story
    title.textContent=heading
    for(const text of paragraphs){
@@ -82,18 +98,15 @@ let articleLoading=false,articleAttempted=false;
      section.append(paragraph)
    }
    if(info.curated.source)addLine(section,'Källa','Olympedia · '+info.curated.source)
-   return
  }
- if(info.qid==='Q19376368'&&!info.article){for(const txt of [klaeboBiography.intro,klaeboBiography.career]){const p=document.createElement('p');p.textContent=txt;section.append(p);}const src=document.createElement('p');src.className='note';src.textContent='Källor: '+klaeboBiography.source;section.append(src);return;}
- if(info.article){const a=info.article;if(a.lang!=='sv'){const lang=document.createElement('p');lang.className='note';lang.textContent=a.lang==='no'?'Biografi på norska':'Biografi på engelska';section.append(lang);}
- for(const paragraph of a.text.replace(/^[^.!?\n]{0,130}?\b(?:född|born|født)\b[^.!?\n]*[.!?]\s*/iu,'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
- const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning','Artikelutdrag, återgivet som ren text och vid behov förkortat.');section.append(src);return;}
- const status=document.createElement('p');status.className='note';status.textContent=articleAttempted&&!articleLoading?'Ingen längre verifierad biografi tillgänglig.':'Hämtar biografi…';section.append(status);
+ if(info.qid==='Q19376368'&&!info.article&&!info.curated){for(const txt of [klaeboBiography.intro,klaeboBiography.career]){const p=document.createElement('p');p.textContent=txt;section.append(p);}const src=document.createElement('p');src.className='note';src.textContent='Källor: '+klaeboBiography.source;section.append(src);}
+ const status=document.createElement('p');status.className='note';status.textContent=articleAttempted&&!articleLoading?'Ingen ytterligare verifierad biografi tillgänglig.':'Hämtar biografi…';section.append(status);
  if(articleLoading||articleAttempted)return;articleLoading=true;articleAttempted=true;
- biography(info,signal).then(a=>{if(!alive())return;if(a){info.article=a;writeCache(key,{...info,placeRequested:false});}}).catch(()=>{}).finally(()=>{articleLoading=false;if(alive()&&details.open)renderFacts();});}
+ biography(info,records,signal).then(a=>{if(!alive())return;if(a){info.article=a;writeCache(key,{...info,placeRequested:false});}}).catch(()=>{}).finally(()=>{articleLoading=false;if(alive()&&details.open)renderFacts();});}
  function renderFacts(){if(!alive())return;body.replaceChildren();const premium=root.classList.contains('os-athlete-intro');const factsRoot=premium?document.createElement('div'):body;if(premium){factsRoot.className='os-bio-facts';body.append(factsRoot);}addLine(factsRoot,'Födelseort',info?.place);addLine(factsRoot,'Längd',height);if(info){renderArticle();}else{const p=document.createElement('p');p.className='note';p.textContent=request?'Fler personuppgifter hämtas om identiteten kan bekräftas.':'Inga ytterligare verifierade personuppgifter tillgängliga.';body.append(p);}if(info?.placeId&&!info.place&&!info.placeRequested){info.placeRequested=true;entities([info.placeId],signal,'labels').then(([e])=>{if(!alive())return;info.place=label(e);writeCache(key,{...info,placeRequested:false});renderFacts();}).catch(()=>{});}}
  details.addEventListener('toggle',()=>{if(details.open)renderFacts();});root.closest('dialog')?.addEventListener('close',()=>controller.abort(),{once:true});
  info=verifiedTopProfile(records);if(info){
+  const cached=readCache(key);if(cached?.qid===info.qid&&cached.article)info.article=cached.article;
   mountProfileInterview(details,info.qid,signal);
   render();
   if(!info.photo){
@@ -125,5 +138,5 @@ export async function homePortrait(person,signal=new AbortController().signal){
  if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');
  const entity=await resolve(name,records,signal);if(!entity)return null;
  const info={qid:entity.id,birth:dateValue(entity,'P569'),death:dateValue(entity,'P570'),placeId:vals(entity,'P19').length===1?vals(entity,'P19')[0].id:'',place:'',wiki:wikiPages(entity),article:null};
- info.photo=knownPhoto(entity.id)||await resolvePortrait(entity,info,name,signal);if(info.photo)writeCache(key,{...info,placeRequested:false});return info.photo;
+ info.photo=knownPhoto(entity.id)||await resolvePortrait(entity,info,name,signal);if(info.photo)writeCache(key,{...info,article:cached?.qid===info.qid?cached.article:null,placeRequested:false});return info.photo;
 }

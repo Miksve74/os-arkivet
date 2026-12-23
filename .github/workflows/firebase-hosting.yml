@@ -48,6 +48,8 @@ jobs:
           python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
           node --check /tmp/os-arkivet.js
           node --check public/sw.js
+          node --input-type=module --check < public/athlete-profile.js
+          node data-validation/test_biography_sources.mjs
           node data-validation/test_odd_archive.cjs
           node --check public/world-map.mjs
           node data-validation/test_world_map.mjs
