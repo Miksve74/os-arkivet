@@ -39,16 +39,18 @@ function applyVerifiedIdentityMerges(rows,registry,profileIds=new Map()){
  }
  return result
 }
-function injectIdentityRegistry(html,registry,repairs=[]){
+function injectIdentityRegistry(html,registry,repairs=[],reallocations=[]){
+ const {applyVerifiedEventReallocations}=require("./reallocations.cjs");
  const before='const archiveLoadPromise=';
  if(html.split(before).length!==2)throw Error('Archive load marker changed');
  const source=applyVerifiedIdentityMerges.toString();
  const data=JSON.stringify(registry).replace(/</g,'\\u003c');
+ const reallocationData=JSON.stringify(reallocations).replace(/</g,'\\u003c');
  const repairData=JSON.stringify(repairs).replace(/</g,'\\u003c');
- html=html.replace(before,'const reviewedIdentityRegistry='+data+';\nconst reviewedIdentityResultRepairs='+repairData+';\n'+source+'\n'+before);
+ html=html.replace(before,'const reviewedIdentityRegistry='+data+';\nconst reviewedIdentityResultRepairs='+repairData+';\nconst reviewedEventReallocations='+reallocationData+';\n'+applyVerifiedEventReallocations.toString()+'\n'+source+'\n'+before);
  const repairPoint='const nameAudit=correctParisGymnastNames(athletes);';
  if(html.split(repairPoint).length!==2)throw Error('Result repair integration marker changed');
- html=html.replace(repairPoint,"const identityRepairAudit=applyVerifiedMedals(athletes,reviewedIdentityResultRepairs);if(identityRepairAudit.unresolved.length)console.warn('Held result repairs',identityRepairAudit.unresolved);"+repairPoint);
+ html=html.replace(repairPoint,"const eventReallocationAudit=applyVerifiedEventReallocations(athletes,reviewedEventReallocations);if(eventReallocationAudit.unresolved.length)console.warn('Held event reallocations',eventReallocationAudit.unresolved);const identityRepairAudit=applyVerifiedMedals(athletes,reviewedIdentityResultRepairs);if(identityRepairAudit.unresolved.length)console.warn('Held result repairs',identityRepairAudit.unresolved);"+repairPoint);
  const merge='linkKallaRecords(athletes);linkKenderesiRecords(athletes);';
  if(html.split(merge).length!==2)throw Error('Archive identity integration marker changed');
  html=html.replace(merge,merge+"const identityAudit=applyVerifiedIdentityMerges(athletes,reviewedIdentityRegistry,verifiedProfileIds);if(identityAudit.held.length)console.warn('Held verified identity mappings',identityAudit.held);");

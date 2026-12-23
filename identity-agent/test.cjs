@@ -24,12 +24,25 @@ assert.equal(applyVerifiedIdentityMerges(anchored,anchoredReg).held.length,0);
 assert.equal(anchored[2].noc,'');
 const noAnchor=clone(anchoredReg);noAnchor.merges[0].members[1].scopes.shift();
 assert.throws(()=>applyVerifiedIdentityMerges(clone(pair),noAnchor));
+// Validate complete event-scope medal replacement and rollback on any conflict.
+const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('./reallocations.cjs');
+const eventGroups=loadVerifiedReallocations(),eventGroup=eventGroups[0];
+const eventRows=eventGroup.rows.map(p=>({id:p.id,name:p.name,noc:p.noc,year:eventGroup.year,season:eventGroup.season,sport:eventGroup.sport,event:eventGroup.event,medal:p.previousMedal}));
+const eventOriginal=clone(eventRows),eventAudit=applyVerifiedEventReallocations(eventRows,eventGroups);
+assert.equal(eventAudit.updated,12);assert.deepEqual(eventAudit.unresolved,[]);
+for(const r of eventRows)assert.equal(r.medal,eventGroup.rows.find(p=>p.id===r.id).medal);
+assert.equal(applyVerifiedEventReallocations(eventRows,eventGroups).already,12);
+const corruptEvent=clone(eventOriginal);corruptEvent[0].medal='Gold';const beforeEvent=clone(corruptEvent);
+assert.equal(applyVerifiedEventReallocations(corruptEvent,eventGroups).updated,0);assert.deepEqual(corruptEvent,beforeEvent);
+const incomplete=clone(eventOriginal);incomplete.pop();assert.equal(applyVerifiedEventReallocations(incomplete,eventGroups).updated,0);
 if(process.argv[2]){
  const {prepare,api}=require('./prepare.cjs'),rows=prepare(process.argv[2],process.argv[3]),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
+ const sochi=rows.filter(r=>r.year==='2014'&&r.event===eventGroup.event&&['RUS','NOR','CZE'].includes(r.noc));
+ assert.equal(sochi.length,12);for(const r of sochi)assert.equal(r.medal,{NOR:'Silver',CZE:'Bronze',RUS:''}[r.noc]);
  const baseline=rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]);
  const audit=applyVerifiedIdentityMerges(rows,reg,api.verifiedProfileIds);assert.deepEqual(audit.held,[]);assert.equal(audit.applied.length,reg.merges.length);
  assert.deepEqual(rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]),baseline);
- for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2],['34551',11],['139632',5],['152502',4],['152506',4],['152510',4],['152511',4],['137332',3],['135951',5],['140522',4],['136907',4],['139538',3],['135741',3],['135976',3],['136705',3],['136732',3],['137755',3],['139661',3],['142712',3],['142796',3],['150086',3],['151558',3],['151742',3],['152501',3],['152504',3],['152508',3],['152509',3],['152512',3],['143020',4],['152556',3],['151927',2],['149269',3],['136050',3],['142784',2],['152553',2],['143164',2],['152244',2],['150099',2],['140890',2],['136643',2],['141936',2],['137047',2],['136106',2],['136804',2],['137190',2],['137270',2],['137447',2],['152406',2]]){
+ for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2],['34551',11],['139632',5],['152502',4],['152506',4],['152510',4],['152511',4],['137332',3],['135951',5],['140522',4],['136907',4],['139538',3],['135741',3],['135976',3],['136705',3],['136732',3],['137755',3],['139661',3],['142712',3],['142796',3],['150086',3],['151558',3],['151742',3],['152501',3],['152504',3],['152508',3],['152509',3],['152512',3],['143020',4],['152556',3],['151927',2],['149269',3],['136050',3],['142784',2],['152553',2],['143164',2],['152244',2],['150099',2],['140890',2],['136643',2],['141936',2],['137047',2],['136106',2],['136804',2],['137190',2],['137270',2],['137447',2],['152406',2],['136037',3],['136592',3],['138734',2],['138799',2],['138903',2],['140931',2],['141026',2],['141534',2],['142668',2],['142736',2]]){
   const rr=rows.filter(r=>r.canonicalAthleteId===id);const s=api.summarizePerson({id:'id:'+id,records:rr},rr);assert.equal(s.total,total,id);
  }
  console.log('Verified groups applied safely:',audit.applied.length);

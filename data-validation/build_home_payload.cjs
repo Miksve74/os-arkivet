@@ -2,7 +2,8 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {applyVerifiedIdentityMerges,injectIdentityRegistry}=require('../identity-agent/merge-core.cjs');
 const {loadVerifiedRepairs}=require('../identity-agent/repairs.cjs');
-const registry=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8')),repairs=loadVerifiedRepairs();
+const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('../identity-agent/reallocations.cjs');
+const registry=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8')),repairs=loadVerifiedRepairs(),reallocations=loadVerifiedReallocations();
 const html=fs.readFileSync('public/index.html','utf8');
 function slice(start,end){
  const a=html.indexOf(start),b=html.indexOf(end,a+start.length);
@@ -36,6 +37,7 @@ for(const [fn,args] of [
  // Name patches can describe names in other source editions; match the browser's behaviour.
  if(fn!=='applyResultNameCorrections')assert.equal(result.unresolved.length,0,`Failed ${fn}`);
 }
+const reallocationAudit=applyVerifiedEventReallocations(records,reallocations);assert.deepEqual(reallocationAudit.unresolved,[]);
 const profilesSource=fs.readFileSync('public/top-profiles.mjs','utf8');
 const profiles=new Function(profilesSource.replaceAll('export ','')+';return topProfiles;')();
 const {frontProfilePatches}=require('./front_profile_patches.cjs');
@@ -84,7 +86,7 @@ assert(Buffer.byteLength(noInline)<500000);
 fs.writeFileSync('public/athlete-name-patches.json',JSON.stringify(effectivePatches)+'\n');
 fs.writeFileSync('public/home-profiles.json',JSON.stringify(output)+'\n');
 const {versionResultAssets}=require('./version_result_assets.cjs');
-const versioned=versionResultAssets(injectIdentityRegistry(noInline,registry,repairs),fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
+const versioned=versionResultAssets(injectIdentityRegistry(noInline,registry,repairs,reallocations),fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
 fs.writeFileSync('public/premium.js',versioned.premium);
 fs.writeFileSync('public/index.html',versioned.html);
 console.log('HOME_PAYLOAD',JSON.stringify({namePatches:effectivePatches.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));

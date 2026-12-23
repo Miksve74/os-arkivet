@@ -20,6 +20,7 @@ function prepare(base,corrections){
  for(const [fn,args] of [['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...extras]]],['applyVerifiedVancouverBiathlonMedals',[]],['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]]]) {
   const result=api[fn](records,...args);assert.equal(result.unresolved.length,0,'Failed '+fn);
  }
+ const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('./reallocations.cjs');const reallocationAudit=applyVerifiedEventReallocations(records,loadVerifiedReallocations());assert.deepEqual(reallocationAudit.unresolved,[]);
  const repairs=require('./repairs.cjs').loadVerifiedRepairs();const repairAudit=api.applyVerifiedMedals(records,repairs);assert.equal(repairAudit.unresolved.length,0,'Identity-related result repairs failed');
  const profiles=new Function(fs.readFileSync('public/top-profiles.mjs','utf8').replaceAll('export ','')+';return topProfiles;')();
  const nameData=JSON.parse(slice('const verifiedResultNames=','\nfunction applyResultNameCorrections(').slice('const verifiedResultNames='.length).trim().replace(/;$/,''));
