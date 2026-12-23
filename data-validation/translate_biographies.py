@@ -69,7 +69,7 @@ def main():
                 report.append({'qid':qid,'status':'review','numericDifferences':0,'model':'Swedish original'})
                 continue
             name,tok,model,extra=model_for(a['lang'])
-            headings={};sections=[];warnings=0
+            headings={};sections=[];warnings=0;numeric_flags=[]
             for section in a['sections']:
                 path=[]
                 for h in section['path']:
@@ -78,12 +78,14 @@ def main():
                 paragraphs=[]
                 for p in section['paragraphs']:
                     value=translated(p,tok,model,extra)
-                    if Counter(re.findall(r'\d+',p))!=Counter(re.findall(r'\d+',value)):warnings+=1
+                    if Counter(re.findall(r'\d+',p))!=Counter(re.findall(r'\d+',value)):
+                        warnings+=1
+                        numeric_flags.append({'section':len(sections),'paragraph':len(paragraphs),'sourceDigits':re.findall(r'\d+',p),'translatedDigits':re.findall(r'\d+',value)})
                     paragraphs.append(value)
                 sections.append({'path':path,'paragraphs':paragraphs})
             a['translation']={'version':1,'lang':'sv','sourceLang':a['lang'],'sourceRevision':a['revision'],'method':'Maskinöversättning – '+name,'sections':sections}
             (out/(qid+'.json')).write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
-            report.append({'qid':qid,'status':'review','numericDifferences':warnings,'model':name})
+            report.append({'qid':qid,'status':'review','numericDifferences':warnings,'numericFlags':numeric_flags,'model':name})
         except Exception as e:
             report.append({'qid':qid,'status':'failed','error':str(e)})
     (out/'review-report.json').write_text(json.dumps(report,indent=2)+'\n')

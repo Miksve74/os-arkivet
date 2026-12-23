@@ -26,6 +26,15 @@ for(const approval of approvals){
  if(digest(bytes)!==sha256)throw Error('Candidate changed since review: '+qid);
  const a=publishedArticle(JSON.parse(bytes),qid);
  if(!a)throw Error('Invalid candidate: '+qid);
+ // A successful engine run is not an editorial review. Reject untouched output.
+ const method=a.translation?.method||'';
+ if(/^Maskinöversättning\s+[–-]/i.test(method))throw Error('Unreviewed machine translation: '+qid);
+ if(/^Maskinöversättning/i.test(method)){
+  if(approval.editorialReview!==true)throw Error('Explicit editorial review required: '+qid);
+  const numberTokens=text=>(String(text).match(/\d+/g)||[]).sort().join('|');
+  const differences=a.sections.some((section,i)=>section.paragraphs.some((text,j)=>numberTokens(text)!==numberTokens(a.translation.sections[i].paragraphs[j])));
+  if(differences&&(typeof approval.numericReview!=='string'||!approval.numericReview.trim()))throw Error('Explain all numeric differences: '+qid);
+ }
  const old=entries[qid];
  if(old?.lang===a.lang&&old.revision>a.revision)throw Error('Cannot downgrade: '+qid);
  entries[qid]={lang:a.lang,revision:a.revision,sourceVersion:a.sourceVersion,reviewer,sha256,reviewedAt:new Date().toISOString()};
