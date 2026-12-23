@@ -16,12 +16,20 @@ for(const corrupt of [r=>r[1].age='40',r=>r[1].name='Other Name',r=>r[1].sex='M'
 const coll=clone(pair);coll[1].year='2010';coll[1].age='20';const collReg=clone(reg);collReg.merges[0].members[1].scopes[0][0]='2010';assert.equal(applyVerifiedIdentityMerges(coll,collReg).held[0].reason,'same event across two IDs');
 assert.throws(()=>applyVerifiedIdentityMerges(clone(pair),{schema:1,merges:[group,group]}));
 const bad=clone(reg);bad.merges[0].sources.pop();assert.throws(()=>applyVerifiedIdentityMerges(clone(pair),bad));
+// A known blank country row is safe only when the reviewed same-edition/sport
+// country scope is anchored. Its original NOC remains blank after linkage.
+const anchored=clone(pair);anchored.push({...anchored[1],event:'Team',noc:''});
+const anchoredReg=clone(reg);anchoredReg.merges[0].members[1].scopes.push(['2014','Winter','','Skiing']);
+assert.equal(applyVerifiedIdentityMerges(anchored,anchoredReg).held.length,0);
+assert.equal(anchored[2].noc,'');
+const noAnchor=clone(anchoredReg);noAnchor.merges[0].members[1].scopes.shift();
+assert.throws(()=>applyVerifiedIdentityMerges(clone(pair),noAnchor));
 if(process.argv[2]){
  const {prepare,api}=require('./prepare.cjs'),rows=prepare(process.argv[2],process.argv[3]),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
  const baseline=rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]);
  const audit=applyVerifiedIdentityMerges(rows,reg,api.verifiedProfileIds);assert.deepEqual(audit.held,[]);assert.equal(audit.applied.length,reg.merges.length);
  assert.deepEqual(rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]),baseline);
- for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2],['34551',11],['139632',5],['152502',4],['152506',4],['152510',4],['152511',4],['137332',3]]){
+ for(const [id,total] of [['11943',15],['135978',8],['137056',7],['136118',5],['140250',6],['139506',3],['150889',2],['34551',11],['139632',5],['152502',4],['152506',4],['152510',4],['152511',4],['137332',3],['135951',5],['140522',4],['136907',4],['139538',3],['135741',3],['135976',3],['136705',3],['136732',3],['137755',3],['139661',3]]){
   const rr=rows.filter(r=>r.canonicalAthleteId===id);const s=api.summarizePerson({id:'id:'+id,records:rr},rr);assert.equal(s.total,total,id);
  }
  console.log('Verified groups applied safely:',audit.applied.length);
