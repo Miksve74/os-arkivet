@@ -1,0 +1,43 @@
+name: Biography translation - bounded quality pilot
+on:
+  push:
+    branches: [biography-stage6-pilot]
+    paths:
+      - '.github/workflows/biography-translation-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: biography-translation-pilot
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install CPU translation engine
+        run: |
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.56.2 sentencepiece==0.2.1 sacremoses==0.1.1
+      - name: Compare six samples with reviewed Swedish references
+        run: python data-validation/biography_translation_benchmark.py /tmp/biography-pilot
+      - name: Fetch next verified identity in priority queue
+        run: |
+          node data-validation/prepare_biography_translations.mjs 1 /tmp/biography-next.json 0
+          node -e "const a=require('/tmp/biography-next.json'); if(a.length!==1)process.exit(1); console.log(a[0].qid,a[0].article.lang,a[0].article.characterCount)"
+      - name: Translate next candidate for review only
+        run: python data-validation/translate_biographies.py /tmp/biography-next.json /tmp/biography-pilot/next
+      - name: Upload pilot and candidate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: biography-pilot-review
+          path: /tmp/biography-pilot
+          retention-days: 7
