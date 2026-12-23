@@ -1,0 +1,763 @@
+{
+  "schema": 1,
+  "year": "1952",
+  "season": "Winter",
+  "sport": "Figure Skating",
+  "source": "Oslo 1952 Organising Committee official report (https://digital.la84.org/digital/api/collection/p17103coll8/id/6082/download); Olympedia classifications and archive register.",
+  "events": [
+    {
+      "event": "Figure Skating Men's Singles",
+      "title": "Singel, herrar",
+      "date": "1952-02-21",
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "sourcePage": "Official report PDF pp. 336–337; Olympedia result 12898",
+      "resultProfile": "oslo-1952-verified",
+      "rows": [
+        {
+          "name": "Dick Button",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "score": 1730.3,
+          "id": "16969"
+        },
+        {
+          "name": "Helmut Seibt",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "AUT",
+          "score": 1621.3,
+          "id": "108304"
+        },
+        {
+          "name": "Jim Grogan",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "USA",
+          "score": 1627.4,
+          "id": "43083"
+        },
+        {
+          "name": "Hayes Jenkins",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "score": 1571.3,
+          "id": "54276"
+        },
+        {
+          "name": "Peter Firstbrook",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 1558.1,
+          "id": "35484"
+        },
+        {
+          "name": "Carlo Fassi",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "ITA",
+          "score": 1528.4,
+          "id": "34199"
+        },
+        {
+          "name": "Alain Giletti",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "FRA",
+          "score": 1469.1,
+          "id": "40296"
+        },
+        {
+          "name": "Freimut Stein",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "score": 1403.6,
+          "id": "114757"
+        },
+        {
+          "name": "François Pache",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "score": 1259.3,
+          "id": "90406"
+        },
+        {
+          "name": "Adrian Swan",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUS",
+          "score": 1248.2,
+          "id": "117057"
+        },
+        {
+          "name": "Kurt Oppelt",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUT",
+          "score": 1233.3,
+          "id": "89288"
+        },
+        {
+          "name": "György Czakó",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "HUN",
+          "score": 1191.0,
+          "id": "24521"
+        },
+        {
+          "name": "Kalle Tuulos",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "FIN",
+          "score": 1180.9,
+          "id": "122874"
+        },
+        {
+          "name": "Per Cock-Clausen",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "DEN",
+          "score": 1203.5,
+          "id": "22172"
+        }
+      ],
+      "note": "Officiell slutplacering enligt dåtidens domarröstning (ordinaler); visade poäng avgör inte alltid ordningen."
+    },
+    {
+      "event": "Figure Skating Women's Singles",
+      "title": "Singel, damer",
+      "date": "1952-02-20",
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "sourcePage": "Official report PDF pp. 333–336; Olympedia result 12928",
+      "resultProfile": "oslo-1952-verified",
+      "rows": [
+        {
+          "name": "Jeannette Altwegg",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "GBR",
+          "score": 1455.8,
+          "id": "3118"
+        },
+        {
+          "name": "Tenley Albright",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "USA",
+          "score": 1432.2,
+          "id": "2386"
+        },
+        {
+          "name": "Jacqueline du Bief",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "FRA",
+          "score": 1422.0,
+          "id": "30186"
+        },
+        {
+          "name": "Sonya Klopfer",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "score": 1391.7,
+          "id": "61352"
+        },
+        {
+          "name": "Ginny Baxter",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "score": 1369.9,
+          "id": "8860"
+        },
+        {
+          "name": "Suzi Morrow",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 1344.0,
+          "id": "82309"
+        },
+        {
+          "name": "Barbara Wyatt",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 1335.4,
+          "id": "131908"
+        },
+        {
+          "name": "Gundi Busch",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "score": 1316.6,
+          "id": "16803"
+        },
+        {
+          "name": "Marlene Smith",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 1289.6,
+          "id": "112349"
+        },
+        {
+          "name": "Erika Kraft",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "score": 1293.9,
+          "id": "63661"
+        },
+        {
+          "name": "Valda Osborn",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 1302.9,
+          "id": "89699"
+        },
+        {
+          "name": "Helga Dudzinski",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "score": 1284.9,
+          "id": "30403"
+        },
+        {
+          "name": "Vera Smith",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 1244.0,
+          "id": "112432"
+        },
+        {
+          "name": "Nancy Burley",
+          "rank": 14,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUS",
+          "score": 1220.7,
+          "id": "16642"
+        },
+        {
+          "name": "Susi Wirz",
+          "rank": 15,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "score": 1220.2,
+          "id": "131106"
+        },
+        {
+          "name": "Annelies Schilhan",
+          "rank": 16,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUT",
+          "score": 1212.7,
+          "id": "106867"
+        },
+        {
+          "name": "Patricia Devries",
+          "rank": 17,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 1195.3,
+          "id": "27973"
+        },
+        {
+          "name": "Yolande Jobin",
+          "rank": 18,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "score": 1192.3,
+          "id": "55037"
+        },
+        {
+          "name": "Sissy Schwarz",
+          "rank": 19,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUT",
+          "score": 1141.9,
+          "id": "107873"
+        },
+        {
+          "name": "Leena Pietilä",
+          "rank": 20,
+          "status": "OK",
+          "medal": "",
+          "noc": "FIN",
+          "score": 1122.6,
+          "id": "94754"
+        },
+        {
+          "name": "Gweneth Molony",
+          "rank": 21,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUS",
+          "score": 1119.1,
+          "id": "81264"
+        },
+        {
+          "name": "Lidy Stoppelman",
+          "rank": 22,
+          "status": "OK",
+          "medal": "",
+          "noc": "NED",
+          "score": 1111.9,
+          "id": "115484"
+        },
+        {
+          "name": "Eszter Jurek",
+          "rank": 23,
+          "status": "OK",
+          "medal": "",
+          "noc": "HUN",
+          "score": 1093.3,
+          "id": "56371"
+        },
+        {
+          "name": "Ingeborg Nilsson",
+          "rank": 24,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "score": 1019.9,
+          "id": "86393"
+        },
+        {
+          "name": "Bjørg Løhnner Øien",
+          "rank": null,
+          "status": "DNF",
+          "medal": "",
+          "noc": "NOR",
+          "id": "88341"
+        }
+      ],
+      "note": "Officiell slutplacering enligt dåtidens domarröstning (ordinaler); visade poäng avgör inte alltid ordningen."
+    },
+    {
+      "event": "Figure Skating Mixed Pairs",
+      "title": "Paråkning",
+      "date": "1952-02-22",
+      "resultType": "score",
+      "resultLabel": "Poäng",
+      "sourcePage": "Official report PDF pp. 338–339; Olympedia result 12958",
+      "resultProfile": "oslo-1952-verified",
+      "rows": [
+        {
+          "name": "Ria Falk",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "GER",
+          "historicalDetail": "Poängsumma av de nio domarnas delpoäng i arrangörens rapport; tryckt totalsumma har ett sifferfel.",
+          "score": 102.6,
+          "historicalTeam": {
+            "key": "GER-row1",
+            "name": "GER",
+            "noc": "GER"
+          },
+          "id": "33882"
+        },
+        {
+          "name": "Paul Falk",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "GER",
+          "historicalDetail": "Poängsumma av de nio domarnas delpoäng i arrangörens rapport; tryckt totalsumma har ett sifferfel.",
+          "score": 102.6,
+          "historicalTeam": {
+            "key": "GER-row1",
+            "name": "GER",
+            "noc": "GER"
+          },
+          "id": "33881"
+        },
+        {
+          "name": "Karol Kennedy",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "USA",
+          "score": 100.6,
+          "historicalTeam": {
+            "key": "USA-row2",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "58721"
+        },
+        {
+          "name": "Peter Kennedy",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "USA",
+          "score": 100.6,
+          "historicalTeam": {
+            "key": "USA-row2",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "58728"
+        },
+        {
+          "name": "Marianna Nagy",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "HUN",
+          "score": 97.4,
+          "historicalTeam": {
+            "key": "HUN-row3",
+            "name": "HUN",
+            "noc": "HUN"
+          },
+          "id": "84181"
+        },
+        {
+          "name": "László Nagy",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "HUN",
+          "score": 97.4,
+          "historicalTeam": {
+            "key": "HUN-row3",
+            "name": "HUN",
+            "noc": "HUN"
+          },
+          "id": "84179"
+        },
+        {
+          "name": "Jennifer Nicks",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 95.4,
+          "historicalTeam": {
+            "key": "GBR-row4",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "85854"
+        },
+        {
+          "name": "John Nicks",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 95.4,
+          "historicalTeam": {
+            "key": "GBR-row4",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "85855"
+        },
+        {
+          "name": "Frances Dafoe",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 94.4,
+          "historicalTeam": {
+            "key": "CAN-row5",
+            "name": "CAN",
+            "noc": "CAN"
+          },
+          "id": "24807"
+        },
+        {
+          "name": "Norris Bowden",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "score": 94.4,
+          "historicalTeam": {
+            "key": "CAN-row5",
+            "name": "CAN",
+            "noc": "CAN"
+          },
+          "id": "14242"
+        },
+        {
+          "name": "Janet Gerhauser",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "score": 92.6,
+          "historicalTeam": {
+            "key": "USA-row6",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "39747"
+        },
+        {
+          "name": "John Nightingale",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "score": 92.6,
+          "historicalTeam": {
+            "key": "USA-row6",
+            "name": "USA",
+            "noc": "USA"
+          },
+          "id": "86152"
+        },
+        {
+          "name": "Silvia Grandjean",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "score": 92.7,
+          "historicalTeam": {
+            "key": "SUI-row7",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "42371"
+        },
+        {
+          "name": "Michel Grandjean",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "SUI",
+          "score": 92.7,
+          "historicalTeam": {
+            "key": "SUI-row7",
+            "name": "SUI",
+            "noc": "SUI"
+          },
+          "id": "42369"
+        },
+        {
+          "name": "Inge Minor",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "historicalDetail": "Poängsumma av de nio domarnas delpoäng i arrangörens rapport; tryckt totalsumma har ett sifferfel.",
+          "score": 88.1,
+          "historicalTeam": {
+            "key": "GER-row8",
+            "name": "GER",
+            "noc": "GER"
+          },
+          "id": "80187"
+        },
+        {
+          "name": "Hermann Braun",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "GER",
+          "historicalDetail": "Poängsumma av de nio domarnas delpoäng i arrangörens rapport; tryckt totalsumma har ett sifferfel.",
+          "score": 88.1,
+          "historicalTeam": {
+            "key": "GER-row8",
+            "name": "GER",
+            "noc": "GER"
+          },
+          "id": "14761"
+        },
+        {
+          "name": "Sissy Schwarz",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUT",
+          "score": 85.2,
+          "historicalTeam": {
+            "key": "AUT-row9",
+            "name": "AUT",
+            "noc": "AUT"
+          },
+          "id": "107873"
+        },
+        {
+          "name": "Kurt Oppelt",
+          "rank": 9,
+          "status": "OK",
+          "medal": "",
+          "noc": "AUT",
+          "score": 85.2,
+          "historicalTeam": {
+            "key": "AUT-row9",
+            "name": "AUT",
+            "noc": "AUT"
+          },
+          "id": "89288"
+        },
+        {
+          "name": "Éva Szöllősi",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "HUN",
+          "score": 83.2,
+          "historicalTeam": {
+            "key": "HUN-row10",
+            "name": "HUN",
+            "noc": "HUN"
+          },
+          "id": "117575"
+        },
+        {
+          "name": "Gábor Vida",
+          "rank": 10,
+          "status": "OK",
+          "medal": "",
+          "noc": "HUN",
+          "score": 83.2,
+          "historicalTeam": {
+            "key": "HUN-row10",
+            "name": "HUN",
+            "noc": "HUN"
+          },
+          "id": "126352"
+        },
+        {
+          "name": "Peri Horne",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 82.2,
+          "historicalTeam": {
+            "key": "GBR-row11",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "49977"
+        },
+        {
+          "name": "Ray Lockwood",
+          "rank": 11,
+          "status": "OK",
+          "medal": "",
+          "noc": "GBR",
+          "score": 82.2,
+          "historicalTeam": {
+            "key": "GBR-row11",
+            "name": "GBR",
+            "noc": "GBR"
+          },
+          "id": "70977"
+        },
+        {
+          "name": "Britta Lindmark",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "SWE",
+          "score": 78.8,
+          "historicalTeam": {
+            "key": "SWE-row12",
+            "name": "SWE",
+            "noc": "SWE"
+          },
+          "id": "70196"
+        },
+        {
+          "name": "Ulf Berendt",
+          "rank": 12,
+          "status": "OK",
+          "medal": "",
+          "noc": "SWE",
+          "score": 78.8,
+          "historicalTeam": {
+            "key": "SWE-row12",
+            "name": "SWE",
+            "noc": "SWE"
+          },
+          "id": "10336"
+        },
+        {
+          "name": "Bjørg Skjælaaen",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "score": 75.2,
+          "historicalTeam": {
+            "key": "NOR-row13",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "111684"
+        },
+        {
+          "name": "Reidar Børjeson",
+          "rank": 13,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "score": 75.2,
+          "historicalTeam": {
+            "key": "NOR-row13",
+            "name": "NOR",
+            "noc": "NOR"
+          },
+          "id": "14445"
+        }
+      ],
+      "note": "Officiell slutplacering enligt dåtidens domarröstning (ordinaler); visade poäng avgör inte alltid ordningen."
+    }
+  ]
+}
