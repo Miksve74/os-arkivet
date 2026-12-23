@@ -19,19 +19,18 @@ the old source during transient failures. No per-click network request on
 language change. Browser storage may be evicted. No database or paid API
 is enabled by this change.
 
-## Shared on-demand cache (not yet enabled)
-Firebase Hosting is static; no Functions or Firestore configuration exists in
-the current project. A safe shared cache must use a server-side endpoint,
-not a public client-write rule. Suggested interface:
-- GET /api/biographies/Q123: returns vetted public source articles and approved
-  translations only; server verifies QID, revision, licence and source language.
-- Server authenticates/rate-limits requests, deduplicates in-flight work,
-  enforces payload limits and a daily fetch quota; private admin writes only.
-- Store by QID + language + revision; cache dates and provenance; keep previous
-  approved Swedish revision until new version reviewed. No write-back of raw
-  browser translation to the public archive. Never record visitor identity
-  or browsing history in the public document.
-- Shared cache miss falls back to existing local fetch until explicit server
-  rollout, account/configuration and budget review. Central verified archive
-  can continue to be published via stage 6. No Firebase billing-plan change
-  or unauthenticated write permissions are made in stage 8.
+## Shared on-demand cache (stage 9)
+Cloudflare Worker `os-kollen-api` and D1 `os-kollen-biographies` are manually
+provisioned on the free plan. The browser requests the fixed HTTPS endpoint
+only when an identity-verified biography is opened; it sends the Wikidata QID,
+not athlete names or visitor identifiers. The server returns verified
+Swedish and English original articles with source URL, revision and licence.
+The browser validates the response, extracts narrative using the existing
+parser and keeps approved static biographies and local translations intact.
+If the shared endpoint fails, times out, is incomplete or has a missing
+language, direct Wikimedia lookup and other-language fallback still work.
+Local shared-check timestamps prevent unnecessary requests. The Worker has
+a 300-fetch-attempt/day limit and a 30-day source TTL. Public requests cannot
+submit article text. This is not full abuse protection; usage is bounded
+by the free-plan limits. No unreviewed translation is written centrally.
+The Cloudflare dashboard remains the deployment mechanism for the Worker.
