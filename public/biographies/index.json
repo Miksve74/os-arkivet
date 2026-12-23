@@ -1,6 +1,9 @@
 {
   "version": 2,
   "ids": [
+    "Q39562",
+    "Q254946",
+    "Q353966",
     "Q47478268"
   ],
   "entries": {
@@ -8,6 +11,30 @@
       "lang": "no",
       "revision": 25658984,
       "sourceVersion": 2
+    },
+    "Q254946": {
+      "lang": "en",
+      "revision": 1385097858,
+      "sourceVersion": 2,
+      "reviewer": "ChatGPT – redaktionell pilotgranskning",
+      "sha256": "c33df14aa74a9c2252e583b8aba9f3f30389514c432d221e4bda288bdc96a7f3",
+      "reviewedAt": "2026-12-23T06:27:42.165Z"
+    },
+    "Q353966": {
+      "lang": "en",
+      "revision": 1392518089,
+      "sourceVersion": 2,
+      "reviewer": "ChatGPT – redaktionell pilotgranskning",
+      "sha256": "b546d621a00b424c8c406ec07a5a5c4244bbcb5f14626e05ebce106b85556cb8",
+      "reviewedAt": "2026-12-23T06:27:42.167Z"
+    },
+    "Q39562": {
+      "lang": "en",
+      "revision": 1392071850,
+      "sourceVersion": 2,
+      "reviewer": "ChatGPT – redaktionell pilotgranskning",
+      "sha256": "0b4965cdd56ec5041b0ad08698ee4e9ea79bb8e8a68c692eafb0085d9266bbe3",
+      "reviewedAt": "2026-12-23T06:27:42.168Z"
     }
   }
 }
