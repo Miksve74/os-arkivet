@@ -8,17 +8,38 @@ export function validTranslation(article,translation=article?.translation){
 }
 export function publishedArticle(payload,qid){
  const a=payload?.article;
- if(!qidOK(qid)||payload?.qid!==qid||!a||!supportedLanguage(a.lang)||!Number.isSafeInteger(a.revision)||a.revision<=0||typeof a.title!=='string'||!/^https:\/\/creativecommons\.org\/licenses\/by-sa\//.test(a.licenseUrl||'')||!a.url?.startsWith('https://'+a.lang+'.wikipedia.org/wiki/')||!validTranslation(a))return null;
+ if(!qidOK(qid)||payload?.qid!==qid||!a||!supportedLanguage(a.lang)||!Number.isSafeInteger(a.revision)||a.revision<=0||typeof a.title!=='string'||!/^https:\/\/creativecommons\.org\/licenses\/by-sa\//.test(a.licenseUrl||'')||!a.url?.startsWith('https://'+a.lang+'.wikipedia.org/wiki/')||a.sourceVersion!==BIOGRAPHY_SOURCE_VERSION||!validSections(a.sections)||(a.lang!=='sv'&&!validTranslation(a)))return null;
  return a;
 }
-let manifestPromise;
+// A separate browser cache survives ordinary service-worker upgrades.
+const localCacheName='os-biography-local-v1';
+const localKey=qid=>new URL('./biographies/local/'+qid+'.json',globalThis.location.href).href;
+export async function readLocalBiography(qid,{maxAge=30*86400000}={}){
+ if(!qidOK(qid)||!globalThis.caches||!globalThis.location)return null;
+ try{const c=await caches.open(localCacheName),r=await c.match(localKey(qid));if(!r)return null;
+ const x=await r.json();if(x.qid!==qid||Date.now()-x.savedAt>maxAge)return null;
+ const a=x.article;return validSource(a)?a:null;}catch{return null;}
+}
+function validSource(a){return a?.sourceVersion===BIOGRAPHY_SOURCE_VERSION&&supportedLanguage(a.lang)&&Number.isSafeInteger(a.revision)&&a.revision>0&&validSections(a.sections)&&a.url?.startsWith('https://'+a.lang+'.wikipedia.org/wiki/')&&/^https:\/\/creativecommons\.org\/licenses\/by-sa\//.test(a.licenseUrl||'');}
+export async function saveLocalBiography(qid,article){
+ if(!qidOK(qid)||!validSource(article)||!globalThis.caches||!globalThis.location)return;
+ try{const c=await caches.open(localCacheName);await c.put(localKey(qid),new Response(JSON.stringify({qid,article,savedAt:Date.now()}),{headers:{'Content-Type':'application/json'}}));}catch{}
+}
+let manifestPromise,manifestAt=0,manifestFetcher;
 async function manifest(fetcher){
- if(!manifestPromise)manifestPromise=fetcher('./biographies/index.json',{cache:'no-cache'}).then(async r=>{if(!r.ok)throw Error('Missing translation index');const j=await r.json();return new Set((j.ids||[]).filter(qidOK));}).catch(()=>{manifestPromise=null;return new Set();});
+ if(!manifestPromise||manifestFetcher!==fetcher||Date.now()-manifestAt>300000){
+  manifestAt=Date.now();manifestFetcher=fetcher;
+  manifestPromise=fetcher('./biographies/index.json',{cache:'no-cache'}).then(async r=>{if(!r.ok)throw Error('Missing translation index');const j=await r.json();return j;}).catch(()=>{manifestPromise=null;return null;});
+ }
  return manifestPromise;
 }
 export async function loadPublishedBiography(qid,signal,fetcher=globalThis.fetch){
  if(!qidOK(qid)||signal?.aborted)return null;
- try{const ids=await manifest(fetcher);if(!ids.has(qid)||signal?.aborted)return null;const res=await fetcher('./biographies/'+qid+'.json',{signal,cache:'no-cache'});return res.ok?publishedArticle(await res.json(),qid):null;}catch{return null;}
+ try{const j=await manifest(fetcher);if(!j?.ids?.includes(qid)||signal?.aborted)return null;
+ const meta=j.entries?.[qid],res=await fetcher('./biographies/'+qid+'.json',{signal,cache:'no-cache'});
+ const a=res.ok?publishedArticle(await res.json(),qid):null;
+ if(!a||meta&&(meta.lang!==a.lang||meta.revision!==a.revision||meta.sourceVersion!==a.sourceVersion))return null;
+ return a;}catch{return null;}
 }
 function options(lang){return {sourceLanguage:({nb:'no',nn:'no','zh-hant':'zh-Hant'}[lang]||lang),targetLanguage:'sv'};}
 export async function nativeAvailability(article,Translator=globalThis.Translator){

@@ -10,8 +10,13 @@ async function query(host,params){
  const res=await fetch(u,{headers:{'User-Agent':'OS-arkivet biography preparation (https://os-arkivet.web.app)'},signal:AbortSignal.timeout(20000)});
  if(!res.ok)throw Error('HTTP '+res.status);const j=await res.json();if(j.error)throw Error(j.error.code);return j;
 }
+const archive=new URL('../public/biographies/',import.meta.url);
+const index=JSON.parse(await fs.readFile(new URL('index.json',archive)));
+const refresh=process.argv.includes('--refresh');
+const offset=Math.max(0,Math.floor(Number(process.argv[4])||0));
+const eligible=queue.filter(p=>refresh||!index.ids.includes(p.qid));
 const results=[];
-for(const person of queue.slice(0,limit)){
+for(const person of eligible.slice(offset,offset+limit)){
  try{
   if(!/^Q\d+$/.test(person.qid))throw Error('Invalid reviewed QID');
   const j=await query('www.wikidata.org',{action:'wbgetentities',ids:person.qid,props:'sitelinks'});
@@ -22,7 +27,10 @@ for(const person of queue.slice(0,limit)){
    return verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,person.qid);
   }catch{return null;}}));
   const winner=selectBiography(candidates);if(!winner||!Number.isSafeInteger(winner.revision))throw Error('No licensed biography revision');
-  if(winner.lang==='sv'){console.log(person.qid,'already Swedish');continue;}
+  if(index.ids.includes(person.qid)){
+   const existing=JSON.parse(await fs.readFile(new URL(person.qid+'.json',archive))).article;
+   if(existing.lang===winner.lang&&existing.revision===winner.revision&&existing.sourceVersion===BIOGRAPHY_SOURCE_VERSION){console.log(person.qid,'unchanged');continue;}
+  }
   const {text,...source}=winner;const content=extractBiography(text,{lang:source.lang});
   if(!content.sections.length)throw Error('No narrative');
   results.push({qid:person.qid,article:{...source,...content,sourceVersion:BIOGRAPHY_SOURCE_VERSION}});

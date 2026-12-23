@@ -23,3 +23,13 @@ let fetchCount=0;const fetcher=async url=>{fetchCount++;return {ok:true,json:asy
 assert.deepEqual(await loadPublishedBiography(seed.qid,undefined,fetcher),seed.article);
 assert.equal(await loadPublishedBiography('Q123',undefined,fetcher),null);assert.equal(fetchCount,2);
 console.log('Swedish biography translation, identity, revision and fallbacks passed');
+const mismatch=async url=>({ok:true,json:async()=>url.endsWith('index.json')?{ids:[seed.qid],entries:{[seed.qid]:{lang:seed.article.lang,revision:1,sourceVersion:2}}}:seed});
+assert.equal(await loadPublishedBiography(seed.qid,undefined,mismatch),null);
+const swedish=structuredClone(seed);swedish.article.lang='sv';swedish.article.url='https://sv.wikipedia.org/wiki/Test';delete swedish.article.translation;
+assert.ok(publishedArticle(swedish,seed.qid));
+const archiveIndex=JSON.parse(await fs.readFile(new URL('../public/biographies/index.json',import.meta.url)));
+for(const qid of archiveIndex.ids){
+ const a=publishedArticle(JSON.parse(await fs.readFile(new URL('../public/biographies/'+qid+'.json',import.meta.url))),qid);
+ assert.ok(a);assert.equal(archiveIndex.entries[qid].revision,a.revision);assert.equal(archiveIndex.entries[qid].lang,a.lang);
+}
+console.log('Archive metadata and Swedish original validation passed');

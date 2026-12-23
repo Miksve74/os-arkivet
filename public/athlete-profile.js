@@ -2,7 +2,7 @@
 import {verifiedTopProfile} from './top-profiles.mjs';
 import {mountProfileInterview} from './profile-interviews.mjs';
 import {biographyPages,verifiedBiography,selectBiography,extractBiography,omitDuplicateBirth,BIOGRAPHY_SOURCE_VERSION} from './biography-sources.mjs';
-import {validTranslation,loadPublishedBiography,nativeAvailability,translateNative} from './biography-translation.mjs';
+import {validTranslation,loadPublishedBiography,nativeAvailability,translateNative,readLocalBiography,saveLocalBiography} from './biography-translation.mjs';
 const WD='https://www.wikidata.org/w/api.php',WC='https://commons.wikimedia.org/w/api.php';
 const CACHE='os.profile.v5', TTL=7*86400000, MAX=80;
 const known={'94406':{name:'Michael Fred Phelps, II',qid:'Q39562'},'136452':{name:'Johannes Høsflot Klæbo',qid:'Q19376368'}};
@@ -33,6 +33,7 @@ function wikiPages(e){return ['sv','no','en'].map(lang=>({lang,title:e.sitelinks
 async function biography(info,records,signal){
  if(!/^Q\d+$/.test(info.qid||''))return null;
  const published=await loadPublishedBiography(info.qid,signal);if(published)return published;
+ const local=await readLocalBiography(info.qid);if(local)return local;
  let sitelinks={};
  try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};}catch(err){if(signal.aborted)throw err;}
  const pages=biographyPages(sitelinks,records,info.wiki||[]);
@@ -44,7 +45,8 @@ async function biography(info,records,signal){
  }));
  const winner=selectBiography(candidates);if(!winner)return null;
  const {text,...source}=winner;const content=extractBiography(text,{lang:source.lang});
- return content.sections.length?{...source,...content,sourceVersion:BIOGRAPHY_SOURCE_VERSION}:null;
+ const article=content.sections.length?{...source,...content,sourceVersion:BIOGRAPHY_SOURCE_VERSION}:null;
+ if(article)await saveLocalBiography(info.qid,article);return article;
 }
 async function portrait(file,signal,width=330){if(!file||!/\.(jpe?g|png|webp)$/i.test(file))return null;const j=await api(WC,{action:'query',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata|mime|size',iiurlwidth:width,formatversion:2},signal);const i=j.query?.pages?.[0]?.imageinfo?.[0];if(!i)return null;const src=safeImage(i.url)&&i.width<=500&&i.size<=1000000?i.url:i.thumburl;if(!safeImage(src))return null;const lic=license(i.extmetadata);if(!lic)return null;return {...lic,src,file,source:i.descriptionurl||'Wikimedia Commons, File:'+file};}
 // Only use a lead image from an identity-verified article, or a filename
@@ -86,7 +88,7 @@ function uniqueHeight(records){
 let active;
 export function mount(root,context){active?.abort();const controller=new AbortController();active=controller;const signal=controller.signal;const {name,records}=context;const birth=root.querySelector('[data-bio-dates]'),img=root.querySelector('[data-bio-image]'),placeholder=root.querySelector('[data-bio-placeholder]'),body=root.querySelector('[data-bio-body]'),details=root.querySelector('[data-bio-details]'),credits=root.querySelector('[data-bio-credits]');const alive=()=>root.isConnected&&!signal.aborted;const key=records[0]?.id+'|'+name;const height=uniqueHeight(records);let info=null;let request=null;
  function render(){if(!alive())return;birth.textContent=info?.birth?('Född '+formatDate(info.birth)+(info.death?' · Död '+formatDate(info.death):'')):'';if(info?.photo&&!img.getAttribute('src')){const p=info.photo;const frame=img.closest('.athletePortrait');img.alt=p.caption||name;if(p.illustration&&!frame.querySelector('.os-profile-photo-note')){const note=document.createElement('span');note.className='os-profile-photo-note';note.textContent='Sportbild';note.title=p.caption;frame.append(note);}const showPhoto=()=>{if(alive()&&img.naturalWidth>0){placeholder.setAttribute('hidden','');img.hidden=false;frame.classList.add('has-photo');}};img.onload=showPhoto;img.onerror=()=>{img.hidden=true;placeholder.removeAttribute('hidden');frame.classList.remove('has-photo');invalidatePhoto(key);credits.hidden=true;console.warn('OS-arkivet portrait request failed',p.src);if(!img.dataset.retried){img.dataset.retried='1';portrait(p.file,signal,250).then(other=>{if(alive()&&other&&other.src!==p.src){info.photo=other;img.removeAttribute('src');render();}}).catch(()=>{});}};img.referrerPolicy='no-referrer';img.src=p.src;if(img.complete&&img.naturalWidth>0)showPhoto();const heading=document.createElement('summary');heading.textContent='Bildkälla och licens · '+p.short;credits.replaceChildren(heading);addLine(credits,'Bild',p.file);addLine(credits,'Fotograf',p.attribution||p.author||'Ej angiven (public domain)');addLine(credits,'Kreditering',p.credit);addLine(credits,'Licens',p.short);addLine(credits,'Licensadress',p.url);addLine(credits,'Källa',p.source);addLine(credits,'Copyright',p.notice);addLine(credits,'Villkor',p.terms);addLine(credits,'Bearbetning',p.edit);addLine(credits,'Bildtyp',p.caption);credits.hidden=false;}if(details.open)renderFacts();}
-let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,showOriginal=false;
+let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,showOriginal=false,publishedChecked=false;
  async function translateCurrent(a,allowDownload=false){
   if(translationState==='translating'||!alive())return;
   translationState='translating';translationChecked=a;
@@ -94,7 +96,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
    // Call the browser immediately from the click, preserving user activation.
    const translated=await translateNative(a,{signal,allowDownload:true});
    if(!alive()||info.article!==a)return;
-   if(translated){a.translation=translated;writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
+   if(translated){a.translation=translated;void saveLocalBiography(info.qid,a);writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
   }else{
    const published=await loadPublishedBiography(info.qid,signal);
    if(!alive()||info.article!==a)return;
@@ -105,7 +107,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
     if(availability==='available'){
      const translated=await translateNative(a,{signal});
      if(!alive()||info.article!==a)return;
-     if(translated){a.translation=translated;writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
+     if(translated){a.translation=translated;void saveLocalBiography(info.qid,a);writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
     }else translationState=availability==='downloadable'||availability==='downloading'?'download':'unavailable';
    }
   }
@@ -113,6 +115,13 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  }
  function renderArticle(){if(!details.open||!info||!alive())return;
  const section=document.createElement('section');section.className='bioArticle';const title=document.createElement('h3');title.textContent='Biografi och karriär';section.append(title);if(root.classList.contains('os-athlete-intro'))body.append(section);else body.prepend(section);
+ if(info.article&&!publishedChecked){publishedChecked=true;const qid=info.qid;
+  loadPublishedBiography(qid,signal).then(published=>{if(!alive()||!published||info.qid!==qid)return;const previous=info.article;
+   if(previous&&previous.lang===published.lang&&previous.revision>published.revision)return;
+   if(previous&&JSON.stringify(previous)===JSON.stringify(published))return;
+   info.article=published;translationState='done';translationChecked=published;writeCache(key,{...info,placeRequested:false});if(details.open)renderFacts();
+  }).catch(()=>{});
+ }
  if(info.article){const a=info.article,translated=validTranslation(a),useTranslation=translated&&!showOriginal;
  if(a.lang!=='sv'){
   const lang=document.createElement('p');lang.className='note';let language=a.lang;try{language=new Intl.DisplayNames(['sv'],{type:'language'}).of(a.lang)||a.lang;}catch{}

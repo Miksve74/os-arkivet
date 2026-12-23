@@ -64,6 +64,10 @@ def main():
         qid=item['qid'];a=item['article']
         if not re.fullmatch(r'Q\d+',qid):continue
         try:
+            if a['lang']=='sv':
+                (out/(qid+'.json')).write_text(json.dumps(item,ensure_ascii=False,indent=2)+'\n')
+                report.append({'qid':qid,'status':'review','numericDifferences':0,'model':'Swedish original'})
+                continue
             name,tok,model,extra=model_for(a['lang'])
             headings={};sections=[];warnings=0
             for section in a['sections']:
