@@ -1,0 +1,959 @@
+{
+  "schema": 1,
+  "year": "1932",
+  "season": "Winter",
+  "sport": "Speed Skating",
+  "source": "Lake Placid 1932 Organising Committee official report (https://digital.la84.org/digital/api/collection/p17103coll8/id/10233/download); Olympedia classifications and archive register.",
+  "events": [
+    {
+      "event": "Speed Skating Men's 500 metres",
+      "title": "500 m, herrar",
+      "date": "1932-02-04",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 209–209; Olympedia result 965",
+      "resultProfile": "lakeplacid32-1932-verified",
+      "rows": [
+        {
+          "name": "Jack Shea",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "43.4",
+          "id": "109429"
+        },
+        {
+          "name": "Bernt Evensen",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "NOR",
+          "id": "33492"
+        },
+        {
+          "name": "Alex Hurd",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "CAN",
+          "id": "51118"
+        },
+        {
+          "name": "Frank Stack",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "114130"
+        },
+        {
+          "name": "Willy Logan",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "71041"
+        },
+        {
+          "name": "John O'Neil Farrell",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "34144"
+        },
+        {
+          "name": "Shozo Ishihara",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "52496"
+        },
+        {
+          "name": "Ray Murray",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "USA",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "83590"
+        },
+        {
+          "name": "Allan Potts",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "USA",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "96509"
+        },
+        {
+          "name": "Erling Lindboe",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "70097"
+        },
+        {
+          "name": "Tokuo Kitani",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "60906"
+        },
+        {
+          "name": "Haakon Pedersen",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "92632"
+        },
+        {
+          "name": "Yasuo Kawamura",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "58186"
+        },
+        {
+          "name": "Leo Sylvestre",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "CAN",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "117240"
+        },
+        {
+          "name": "Hans Engnestangen",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "32687"
+        },
+        {
+          "name": "Tomeju Uruma",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 6, ej kvalificerad till final.",
+          "id": "123526"
+        },
+        {
+          "name": "Herb Flack",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Marion McCarthy",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Harry Smyth",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Ossi Blomqvist",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "FIN",
+          "id": null
+        },
+        {
+          "name": "Ivar Ballangrud",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Michael Staksrud",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Ingvar Lindberg",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "SWE",
+          "id": null
+        },
+        {
+          "name": "Milford Deitz, Jr.",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Lloyd Guenther",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Herb Taylor",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Edwin Wedge",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        }
+      ],
+      "note": "1932 tävlades i masstart med försöksheat och final. Endast finalens vinnartid registrerades i resultatlistan; utslagna åkare har ingen slutplacering."
+    },
+    {
+      "event": "Speed Skating Men's 1,500 metres",
+      "title": "1 500 m, herrar",
+      "date": "1932-02-05",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 210–210; Olympedia result 971",
+      "resultProfile": "lakeplacid32-1932-verified",
+      "rows": [
+        {
+          "name": "Jack Shea",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "2:57.5",
+          "id": "109429"
+        },
+        {
+          "name": "Alex Hurd",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "CAN",
+          "id": "51118"
+        },
+        {
+          "name": "Willy Logan",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "CAN",
+          "id": "71041"
+        },
+        {
+          "name": "Frank Stack",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "114130"
+        },
+        {
+          "name": "Ray Murray",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "83590"
+        },
+        {
+          "name": "Herb Taylor",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "118891"
+        },
+        {
+          "name": "Bernt Evensen",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "33492"
+        },
+        {
+          "name": "Hans Engnestangen",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "32687"
+        },
+        {
+          "name": "Ossi Blomqvist",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "FIN",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "12341"
+        },
+        {
+          "name": "Tomeju Uruma",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 6, ej kvalificerad till final.",
+          "id": "123526"
+        },
+        {
+          "name": "Ivar Ballangrud",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "7304"
+        },
+        {
+          "name": "Herb Flack",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "CAN",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "35696"
+        },
+        {
+          "name": "Shozo Ishihara",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "52496"
+        },
+        {
+          "name": "Lloyd Guenther",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "USA",
+          "historicalDetail": "Försöksheat: placering 6, ej kvalificerad till final.",
+          "id": "43552"
+        },
+        {
+          "name": "Michael Staksrud",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat: placering 3, ej kvalificerad till final.",
+          "id": "114211"
+        },
+        {
+          "name": "Yasuo Kawamura",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 4, ej kvalificerad till final.",
+          "id": "58186"
+        },
+        {
+          "name": "Tokuo Kitani",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat: placering 5, ej kvalificerad till final.",
+          "id": "60906"
+        },
+        {
+          "name": "Ingvar Lindberg",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "SWE",
+          "historicalDetail": "Försöksheat: placering 6, ej kvalificerad till final.",
+          "id": "70068"
+        },
+        {
+          "name": "Marion McCarthy",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Harry Smyth",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Leo Sylvestre",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Erling Lindboe",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Haakon Pedersen",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "John O'Neil Farrell",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Irving Jaffee",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Eddie Murphy",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Allan Potts",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        }
+      ],
+      "note": "1932 tävlades i masstart med försöksheat och final. Endast finalens vinnartid registrerades i resultatlistan; utslagna åkare har ingen slutplacering."
+    },
+    {
+      "event": "Speed Skating Men's 5,000 metres",
+      "title": "5 000 m, herrar",
+      "date": "1932-02-04",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 211–211; Olympedia result 977",
+      "resultProfile": "lakeplacid32-1932-verified",
+      "rows": [
+        {
+          "name": "Irving Jaffee",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "9:40.8",
+          "id": "53293"
+        },
+        {
+          "name": "Eddie Murphy",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "USA",
+          "id": "83519"
+        },
+        {
+          "name": "Willy Logan",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "CAN",
+          "id": "71041"
+        },
+        {
+          "name": "Herb Taylor",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "118891"
+        },
+        {
+          "name": "Ivar Ballangrud",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "id": "7304"
+        },
+        {
+          "name": "Bernt Evensen",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "id": "33492"
+        },
+        {
+          "name": "Frank Stack",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "114130"
+        },
+        {
+          "name": "Harry Smyth",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "112520"
+        },
+        {
+          "name": "Ossi Blomqvist",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "FIN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "12341"
+        },
+        {
+          "name": "Erling Lindboe",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "70097"
+        },
+        {
+          "name": "Michael Staksrud",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "114211"
+        },
+        {
+          "name": "Carl Springer",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "USA",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "113980"
+        },
+        {
+          "name": "Alex Hurd",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "CAN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "51118"
+        },
+        {
+          "name": "Yasuo Kawamura",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "58186"
+        },
+        {
+          "name": "Shozo Ishihara",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "52496"
+        },
+        {
+          "name": "Tokuo Kitani",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "60906"
+        },
+        {
+          "name": "Tomeju Uruma",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "123526"
+        },
+        {
+          "name": "Ingvar Lindberg",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "SWE",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "70068"
+        },
+        {
+          "name": "Herb Flack",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Marion McCarthy",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Leo Sylvestre",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Hans Engnestangen",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Haakon Pedersen",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Valentine Bialas",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Eddie Schroeder",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Jack Shea",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Edwin Wedge",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        }
+      ],
+      "note": "1932 tävlades i masstart med försöksheat och final. Endast finalens vinnartid registrerades i resultatlistan; utslagna åkare har ingen slutplacering."
+    },
+    {
+      "event": "Speed Skating Men's 10,000 metres",
+      "title": "10 000 m, herrar",
+      "date": "1932-02-08",
+      "resultType": "time",
+      "resultLabel": "Tid",
+      "sourcePage": "Official report PDF pp. 212–212; Olympedia result 982",
+      "resultProfile": "lakeplacid32-1932-verified",
+      "rows": [
+        {
+          "name": "Irving Jaffee",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "noc": "USA",
+          "time": "19:13.6",
+          "id": "53293"
+        },
+        {
+          "name": "Ivar Ballangrud",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "noc": "NOR",
+          "id": "7304"
+        },
+        {
+          "name": "Frank Stack",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "noc": "CAN",
+          "id": "114130"
+        },
+        {
+          "name": "Edwin Wedge",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "129214"
+        },
+        {
+          "name": "Valentine Bialas",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "11235"
+        },
+        {
+          "name": "Bernt Evensen",
+          "rank": 6,
+          "status": "OK",
+          "medal": "",
+          "noc": "NOR",
+          "id": "33492"
+        },
+        {
+          "name": "Alex Hurd",
+          "rank": 7,
+          "status": "OK",
+          "medal": "",
+          "noc": "CAN",
+          "id": "51118"
+        },
+        {
+          "name": "Eddie Schroeder",
+          "rank": 8,
+          "status": "OK",
+          "medal": "",
+          "noc": "USA",
+          "id": "107549"
+        },
+        {
+          "name": "Ossi Blomqvist",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "FIN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "12341"
+        },
+        {
+          "name": "Willy Logan",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "CAN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "71041"
+        },
+        {
+          "name": "Hans Engnestangen",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "32687"
+        },
+        {
+          "name": "Shozo Ishihara",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "52496"
+        },
+        {
+          "name": "Marion McCarthy",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "CAN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "77308"
+        },
+        {
+          "name": "Michael Staksrud",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "NOR",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "114211"
+        },
+        {
+          "name": "Tomeju Uruma",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "123526"
+        },
+        {
+          "name": "Yasuo Kawamura",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "58186"
+        },
+        {
+          "name": "Tokuo Kitani",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "JPN",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "60906"
+        },
+        {
+          "name": "Ingvar Lindberg",
+          "rank": null,
+          "status": "NQ",
+          "medal": "",
+          "noc": "SWE",
+          "historicalDetail": "Försöksheat; ingen slutplacering. I vissa heat registrerades inte hela placeringsordningen.",
+          "id": "70068"
+        },
+        {
+          "name": "Herb Flack",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Harry Smyth",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Leo Sylvestre",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "CAN",
+          "id": null
+        },
+        {
+          "name": "Erling Lindboe",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Haakon Pedersen",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "NOR",
+          "id": null
+        },
+        {
+          "name": "Milford Deitz, Jr.",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Carl Springer",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        },
+        {
+          "name": "Herb Taylor",
+          "rank": null,
+          "status": "DNS",
+          "medal": "",
+          "noc": "USA",
+          "id": null
+        }
+      ],
+      "note": "1932 tävlades i masstart med försöksheat och final. Endast finalens vinnartid registrerades i resultatlistan; utslagna åkare har ingen slutplacering. Försöksheaten kördes om efter protest."
+    }
+  ]
+}
