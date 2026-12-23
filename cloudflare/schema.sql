@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS biographies (qid TEXT NOT NULL, language TEXT NOT NULL, payload TEXT NOT NULL, fetched_at INTEGER NOT NULL, PRIMARY KEY (qid, language));
+CREATE TABLE IF NOT EXISTS daily_usage (day TEXT PRIMARY KEY, requests INTEGER NOT NULL DEFAULT 0);

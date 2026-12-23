@@ -3,7 +3,7 @@ import {verifiedTopProfile} from './top-profiles.mjs';
 import {mountProfileInterview} from './profile-interviews.mjs';
 import {biographyPages,verifiedBiography,omitDuplicateBirth,BIOGRAPHY_SOURCE_VERSION} from './biography-sources.mjs';
 import {validTranslation,validSource,loadPublishedBiography,nativeAvailability,translateNative,readLocalBiography,saveLocalBiography} from './biography-translation.mjs';
-import {mergeLanguages,fromCandidates,needsLanguages,biographyViews,selectView,languageLabel} from './biography-languages.mjs';
+import {mergeLanguages,fromCandidates,needsLanguages,needsSharedBiography,fetchSharedBiography,biographyViews,selectView,languageLabel} from './biography-languages.mjs';
 const WD='https://www.wikidata.org/w/api.php',WC='https://commons.wikimedia.org/w/api.php';
 const CACHE='os.profile.v5', TTL=7*86400000, MAX=80;
 const known={'94406':{name:'Michael Fred Phelps, II',qid:'Q39562'},'136452':{name:'Johannes Høsflot Klæbo',qid:'Q19376368'}};
@@ -36,19 +36,39 @@ async function biography(info,records,signal){
  const [published,local]=await Promise.all([loadPublishedBiography(info.qid,signal),readLocalBiography(info.qid,{maxAge:Infinity})]);
  const cached=validSource(local)?local:validSource(info.article)?info.article:null;
  const primary=published||cached;
- const previous=primary?mergeLanguages(primary,cached):null;
- if(previous&&!needsLanguages(previous))return previous;
- let sitelinks={},checked=true;
- try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
- const pages=biographyPages(sitelinks,records,info.wiki||[]).filter(p=>!published||p.lang!==published.lang&&['sv','en'].includes(p.lang));
- const candidates=await Promise.all(pages.map(async p=>{
-  try{
-   const j=await api('https://'+p.lang+'.wikipedia.org/w/api.php',{action:'query',titles:p.title,prop:'extracts|pageprops|info',inprop:'url',explaintext:1,exsectionformat:'wiki',formatversion:2,meta:'siteinfo',siprop:'rightsinfo'},signal);
-   return verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,info.qid);
-  }catch(err){if(signal.aborted)throw err;checked=false;return null;}
- }));
- const article=fromCandidates(candidates,previous,{checked,preservePrimary:!!published});
- if(article)await saveLocalBiography(info.qid,article);return article;
+ const previous=primary?{...mergeLanguages(primary,cached),sharedCheckedAt:cached?.sharedCheckedAt,sharedAttemptAt:cached?.sharedAttemptAt}:null;
+ const localFresh=previous&&!needsLanguages(previous);
+ if(localFresh&&!needsSharedBiography(previous))return previous;
+ let shared=null,attempted=false;
+ if(needsSharedBiography(previous)||!localFresh){
+  attempted=true;
+  shared=await fetchSharedBiography(info.qid,signal);
+  if(signal.aborted)return previous;
+ }
+ const candidates=shared?.candidates||[];
+ const served=new Set(candidates.map(a=>a.lang));
+ let checked=shared?.complete===true&&served.size===2;
+ // Both verified editions are available: avoid duplicate Wikimedia calls.
+ // Otherwise retain the existing direct lookup, including other languages.
+ if(!checked&&!(localFresh&&!shared?.candidates.length)){
+  let sitelinks={};checked=true;
+  try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
+  const pages=biographyPages(sitelinks,records,info.wiki||[]).filter(p=>!served.has(p.lang)&&(!published||p.lang!==published.lang&&['sv','en'].includes(p.lang)));
+  const direct=await Promise.all(pages.map(async p=>{
+   try{
+    const j=await api('https://'+p.lang+'.wikipedia.org/w/api.php',{action:'query',titles:p.title,prop:'extracts|pageprops|info',inprop:'url',explaintext:1,exsectionformat:'wiki',formatversion:2,meta:'siteinfo',siprop:'rightsinfo'},signal);
+    return verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,info.qid);
+   }catch(err){if(signal.aborted)throw err;checked=false;return null;}
+  }));
+  candidates.push(...direct);
+ }
+ const article=fromCandidates(published?candidates.filter(a=>a?.lang!==published.lang):candidates,previous,{checked,preservePrimary:!!published});
+ if(article){
+  article.sharedCheckedAt=shared?.complete?Date.now():previous?.sharedCheckedAt;
+  article.sharedAttemptAt=attempted?Date.now():previous?.sharedAttemptAt;
+  await saveLocalBiography(info.qid,article);
+ }
+ return article;
 }
 async function portrait(file,signal,width=330){if(!file||!/\.(jpe?g|png|webp)$/i.test(file))return null;const j=await api(WC,{action:'query',titles:'File:'+file,prop:'imageinfo',iiprop:'url|extmetadata|mime|size',iiurlwidth:width,formatversion:2},signal);const i=j.query?.pages?.[0]?.imageinfo?.[0];if(!i)return null;const src=safeImage(i.url)&&i.width<=500&&i.size<=1000000?i.url:i.thumburl;if(!safeImage(src))return null;const lic=license(i.extmetadata);if(!lic)return null;return {...lic,src,file,source:i.descriptionurl||'Wikimedia Commons, File:'+file};}
 // Only use a lead image from an identity-verified article, or a filename
