@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>OS-kollen – mediatest</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 16px}form{display:flex;flex-wrap:wrap;gap:8px;align-items:end}label{display:grid}input,button{font:inherit;padding:8px}iframe{width:100%;aspect-ratio:16/9;border:0;background:#111}#status{min-height:1.5em}</style>
+<h1>OS-kollen – mediatest</h1>
+<p>För redaktionell kontroll före publicering. Inga klipp i detta test läggs till i arkivet.</p>
+<form id="test"><label>Youtube-ID<input id="video" required pattern="[A-Za-z0-9_-]{11}" autocomplete="off"></label><label>Start (sekunder)<input id="start" type="number" min="0" max="86400" value="0"></label><button>Testa klipp</button></form>
+<p id="status" role="status"></p><div id="player"></div>
+<script>
+const form=document.querySelector('#test'),id=document.querySelector('#video'),start=document.querySelector('#start'),status=document.querySelector('#status'),host=document.querySelector('#player');
+function show(){
+ if(!/^[A-Za-z0-9_-]{11}$/.test(id.value))return;
+ const t=Number(start.value);if(!Number.isInteger(t)||t<0||t>86400)return;
+ const q=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',hl:'sv',start:String(t)});
+ const frame=document.createElement('iframe');frame.title='YouTube testvideo';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.src='https://www.youtube-nocookie.com/embed/'+id.value+'?'+q;
+ host.replaceChildren(frame);status.textContent='Testar '+id.value+' från '+t+' sekunder. Bekräfta faktisk uppspelning i spelaren.';
+}
+form.addEventListener('submit',e=>{e.preventDefault();show()});const q=new URLSearchParams(location.search);id.value=q.get('id')||'';start.value=q.get('start')||'0';if(form.checkValidity())show();
+</script></html>
