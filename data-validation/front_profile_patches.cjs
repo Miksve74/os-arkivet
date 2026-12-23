@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 // Keep source spellings and earlier corrections as lookup forms. The archive's
 // original athlete ID and the exact source record are the identity anchor.
 function frontProfilePatches(records,patches,profiles,resolve){
- const reviewed=new Map(Object.entries(profiles).filter(([id,p])=>p.frontPage===true&&/^\d+$/.test(id)));
+ const reviewed=new Map(Object.entries(profiles).filter(([id,p])=>(p.frontPage===true||p.verifiedName===true)&&/^\d+$/.test(id)));
  const current=new Map(resolve(records,patches).patches.map(p=>[p.id,p]));
  const anchors=new Map();
  for(const r of records){
@@ -16,7 +16,7 @@ function frontProfilePatches(records,patches,profiles,resolve){
  const updates=[];
  for(const [id,p] of reviewed){
   const candidate=anchors.get(id),previous=current.get(id);
-  assert(candidate,'No matching archive row for front profile '+id);
+  assert(candidate,'No matching archive row for reviewed profile '+id);
   const a=candidate.first,name=p.curated.title;
   const aliases=[...new Set([...candidate.aliases,previous?.name,previous?.original,...(previous?.aliases||[]),...(p.aliases||[])].filter(n=>n&&n!==name))];
   if(a.name===name&&!aliases.length&&!previous)continue;

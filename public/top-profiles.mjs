@@ -2505,6 +2505,7 @@ export const topProfiles={
       "precision": 11
     },
     "frontPage": false,
+    "verifiedName": true,
     "aliases": [
       "Anja Sofia Tess Prson",
       "Anja Sofia Tess Pärson"
@@ -2534,6 +2535,7 @@ export const topProfiles={
       "precision": 11
     },
     "frontPage": false,
+    "verifiedName": true,
     "aliases": [
       "Carolina Evelyn Klft",
       "Carolina Evelyn Klüft"
@@ -2563,6 +2565,7 @@ export const topProfiles={
       "precision": 11
     },
     "frontPage": false,
+    "verifiedName": true,
     "aliases": [
       "Johan Arne Olsson"
     ],

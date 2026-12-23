@@ -44,8 +44,8 @@ const {frontProfilePatches}=require('./front_profile_patches.cjs');
 const effectivePatches=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
 const nameAudit=api.applyResultNameCorrections(records,effectivePatches);
 for(const [id,p] of Object.entries(profiles)){
- if(p.frontPage&&/^\d+$/.test(id)){
-  assert(!nameAudit.unresolved.includes(id),'Unresolved front profile '+id);
+ if((p.frontPage||p.verifiedName===true)&&/^\d+$/.test(id)){
+  assert(!nameAudit.unresolved.includes(id),'Unresolved reviewed profile '+id);
   assert(records.some(r=>r.id===id&&r.name===p.curated.title),'Name not applied '+id);
  }
 }
