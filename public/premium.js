@@ -251,7 +251,7 @@ async function go(key,term=''){
    if(!startMedia){
      const {mountMedia}=await import('./media-page.mjs')
      if(id!==request)return
-     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,profile:openRankedProfile,event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
+     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,profile:id=>openRankedProfile('id:'+(verifiedProfileIds.get(id)||id)),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
    }
    main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
    history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
