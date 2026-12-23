@@ -1,5 +1,8 @@
 "use strict";
 const fs=require('node:fs'),assert=require('node:assert/strict');
+const {applyVerifiedIdentityMerges,injectIdentityRegistry}=require('../identity-agent/merge-core.cjs');
+const {loadVerifiedRepairs}=require('../identity-agent/repairs.cjs');
+const registry=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8')),repairs=loadVerifiedRepairs();
 const html=fs.readFileSync('public/index.html','utf8');
 function slice(start,end){
  const a=html.indexOf(start),b=html.indexOf(end,a+start.length);
@@ -21,13 +24,13 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords};')();
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,verifiedProfileIds,applyVerifiedVancouverBiathlonMedals};')();
 const records=api.csv(fs.readFileSync(process.argv[2],'utf8'));
 assert(records.length>300000);
 const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
 for(const [fn,args] of [
  ['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...corrections]]],
- ['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
+ ['applyVerifiedVancouverBiathlonMedals',[]],['applyVerifiedMedals',[repairs]],['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
 ]){
  const result=api[fn](records,...args);
  // Name patches can describe names in other source editions; match the browser's behaviour.
@@ -44,7 +47,9 @@ for(const [id,p] of Object.entries(profiles)){
   assert(records.some(r=>r.id===id&&r.name===p.curated.title),'Name not applied '+id);
  }
 }
-api.linkKallaRecords(records);
+api.linkKallaRecords(records);api.linkKenderesiRecords(records);
+const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedProfileIds);
+assert.deepEqual(identityAudit.held,[]);console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:1,lists:{}};
 for(const r of records){
  if(!r.name)continue;
@@ -65,7 +70,8 @@ for(const season of ['all','Summer','Winter']){
  assert.equal(output.lists[season].length,60);
  assert.equal(new Set(output.lists[season].map(r=>r.id)).size,60);
 }
-assert.deepEqual(['all','Summer','Winter'].map(k=>[output.lists[k][0].id,output.lists[k][0].total]),[['id:94406',28],['id:94406',28],['id:136452',13]]);
+assert.deepEqual(['all','Summer'].map(k=>[output.lists[k][0].id,output.lists[k][0].total]),[['id:94406',28],['id:94406',28]]);
+assert(output.lists.Winter.some(p=>p.id==='id:11943'&&p.total===15),'Verified Bjørgen career must have 15 medals');
 const patchLoad="fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()})";
 const noInline=html.replace(names,'let verifiedResultNames=[];')
  .replace('<meta charset="utf-8">','<meta charset="utf-8"><link rel="preload" href="./home-profiles.json" as="fetch" crossorigin fetchpriority="high">')
@@ -78,7 +84,7 @@ assert(Buffer.byteLength(noInline)<500000);
 fs.writeFileSync('public/athlete-name-patches.json',JSON.stringify(effectivePatches)+'\n');
 fs.writeFileSync('public/home-profiles.json',JSON.stringify(output)+'\n');
 const {versionResultAssets}=require('./version_result_assets.cjs');
-const versioned=versionResultAssets(noInline,fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
+const versioned=versionResultAssets(injectIdentityRegistry(noInline,registry,repairs),fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
 fs.writeFileSync('public/premium.js',versioned.premium);
 fs.writeFileSync('public/index.html',versioned.html);
 console.log('HOME_PAYLOAD',JSON.stringify({namePatches:effectivePatches.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));

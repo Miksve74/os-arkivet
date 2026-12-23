@@ -1,0 +1,49 @@
+name: OS identity agent
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'identity-agent/**'
+      - '.github/workflows/identity-agent.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: os-identity-agent
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate and scan corrected athlete archive
+        run: |
+          set -euo pipefail
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 -L 'https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv' -o /tmp/base.csv
+          curl --fail --retry 2 --max-time 120 --max-filesize 100000000 -L 'https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/3ead732224293bd4ab9a8280fe01867243a54970/clean-data/results.csv' -o /tmp/source.csv
+          curl --fail --retry 2 --max-time 120 -L 'https://os-arkivet.web.app/medal-corrections.json' -o /tmp/corrections.json
+          python3 identity-agent/scan.py --selftest
+          node identity-agent/test.cjs /tmp/base.csv /tmp/corrections.json
+          node identity-agent/prepare.cjs /tmp/base.csv /tmp/corrections.json /tmp/prepared.json
+          python3 identity-agent/scan.py --base /tmp/base.csv --source /tmp/source.csv --prepared /tmp/prepared.json --out /tmp/identity-candidates.json --summary identity-agent/progress.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-review-queue
+          path: /tmp/identity-candidates.json
+          retention-days: 7
+      - name: Save review progress without touching live data
+        run: |
+          git add identity-agent/progress.json
+          if git diff --cached --quiet; then exit 0; fi
+          base=$(git rev-parse HEAD)
+          git fetch origin main
+          if [ "$(git rev-parse origin/main)" != "$base" ]; then echo "Main changed; retain queue artifact and defer summary"; exit 0; fi
+          git config user.name "OS Identity Agent"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update athlete identity review queue"
+          git push origin HEAD:main

@@ -9,6 +9,10 @@ on:
       - 'results-pipeline/reviewed-aliases.json'
       - 'firebase.json'
       - 'data-validation/**'
+      - 'identity-agent/verified-merges.json'
+      - 'identity-agent/verified-result-repairs.json'
+      - 'identity-agent/merge-core.cjs'
+      - 'identity-agent/repairs.cjs'
       - '.firebaserc'
       - '.github/workflows/firebase-hosting.yml'
   workflow_dispatch:
@@ -61,6 +65,7 @@ jobs:
           node name-quality/match.cjs
           node name-quality/release-test.cjs
           node results-pipeline/import.cjs --selftest
+          node identity-agent/test.cjs
       - name: Select deployment path
         id: path
         env:
