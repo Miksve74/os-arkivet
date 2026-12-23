@@ -52,10 +52,7 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
   const details=document.createElement('small')
   const n=Number(game.participants)
   details.textContent=futureGame?'Kommande spel':cancelled?'Inställt OS':String(game.year)==='1906'?'Extraspelen':Number.isFinite(n)&&n>0?n.toLocaleString('sv-SE')+' deltagare':game.country||'Olympiska spel'
-  const arrow=document.createElement('span')
-  arrow.className='os-game-arrow'
-  arrow.textContent='↗';arrow.setAttribute('aria-hidden','true')
-  copy.append(name,details,arrow)
+  copy.append(name,details)
   b.append(visual,copy)
   b.onclick=()=>open(game)
   return b
