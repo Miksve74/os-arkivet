@@ -10,9 +10,9 @@ CASES=[
     ("Q39562", 5,0,["Phelps"],["guld","medley"]),
     ("Q39562", 7,0,["Phelps","Mark Spitz","Brendan Hansen","Aaron Peirsol","Jason Lezak"],["guld","medley"]),
     ("Q254946",5,0,["Cseh","Phelps","Lochte"],["brons","medley"]),
-    ("Q254946",6,1,["Cseh","Phelps","Chad le Clos","Joseph Schooling"],["fjäril","silver"]),
+    ("Q254946",6,1,["Cseh","Phelps","Chad le Clos","Joseph Schooling"],["fjärilsim","silver","olympiskt rekord"]),
     ("Q353966",4,0,["Hall","Anthony Ervin"],["frisim","guld","silver","brons"]),
-    ("Q47478268",1,2,["Oftebro"],["guld","silver"]),
+    ("Q47478268",1,2,[],["guld","silver","stor backe"]),
 ]
 NUM=re.compile(r"\d+")
 def fold(text):
