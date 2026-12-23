@@ -435,6 +435,13 @@ function teamSortRow(rows){
   const compare=(a,b)=>medal(a)-medal(b)||rank(a)-rank(b)||0;
   return rows.slice().sort(compare)[0];
  }
+ function resultSortRank(r){
+  if(r.finalDns&&r.stage!=='qualification')return Infinity;
+  const rank=Number(r.rank);
+  if(r.rank!=null&&String(r.rank).trim()&&Number.isFinite(rank)&&rank>0)return rank;
+  return ({Gold:1,Silver:2,Bronze:3})[r.medal]??Infinity;
+ }
+ function compareResultRows(a,b){return resultSortRank(a)-resultSortRank(b)||0;}
  function compareTeamRows(a,b){
   const medal=r=>({Gold:0,Silver:1,Bronze:2})[r.medal]??3;
   const rank=r=>r.rank!=null&&Number.isFinite(Number(r.rank))&&Number(r.rank)>0?Number(r.rank):Infinity;
@@ -485,7 +492,7 @@ function fullResultsHTML(d,country='',event=''){
   if(e.resultProfile==='cross-country-team')return teamResultsHTML(e,country);
   const parisHistorical=e.resultProfile==='paris-1900-results'||e.resultProfile==='stlouis-1904-results'||e.resultProfile==='london-1908-results'||e.resultProfile==='stockholm-1912-results'||e.resultProfile==='antwerp-1920-results'||e.resultProfile==='paris-1924-results'||e.resultProfile==='amsterdam-1928-results'||e.resultProfile==='los-angeles-1932-results'||e.resultProfile==='berlin-1936-results'||e.resultProfile==='london-1948-results'||e.resultProfile==='helsinki-1952-results'||e.resultProfile==='melbourne-1956-results'||e.resultProfile==='rome-1960-results'||e.resultProfile==='tokyo-1964-results'||e.resultProfile==='mexico-1968-results'||e.resultProfile==='munich-1972-results'||e.resultProfile==='montreal-1976-results'||e.resultProfile==='moscow-1980-results'||e.resultProfile==='los-angeles-1984-results'||e.resultProfile==='seoul-1988-results'||e.resultProfile==='barcelona-1992-results'||e.resultProfile==='atlanta-1996-results'||e.resultProfile==='sydney-2000-results'||e.resultProfile==='athens-2004-results'||e.resultProfile==='beijing-2008-results'||e.resultProfile==='london-2012-results'||e.resultProfile==='rio-2016-results';
    if(e.rows.some(r=>r.historicalTeam?.key))return historicAthensTeams(e,country);
-  const all=e.rows,rows=all.filter(r=>!country||r.noc===country);
+  const all=e.rows,rows=all.filter(r=>!country||r.noc===country).sort(compareResultRows);
   const athens=parisHistorical||e.resultProfile==='athens-1896-athletics'||e.resultProfile==='athens-1896-results',withHeats=athens&&all.some(r=>r.heat),withDetails=(parisHistorical||e.resultProfile==='athens-1896-results'||(e.resultProfile?.startsWith('tokyo-2020-')||e.resultProfile==='paris-2024-verified'||e.resultProfile==='milano-cortina-2026-verified'||e.resultProfile==='beijing-2022-verified'||e.resultProfile==='pyeongchang-2018-verified'||e.resultProfile==='vancouver-2010-verified'||e.resultProfile==='sochi-2014-sliding-jumping-verified'||e.resultProfile==='sochi-2014-final-verified'))&&all.some(r=>r.historicalDetail);
   function heatLabel(r){if(!r.heat)return '–';const h=r.heat;return 'Heat '+h.number+(h.rank?' · plats '+h.rank:'')+(h.time?' · '+String(h.time).replace('.',','):'');}
   const started=all.filter(r=>r.status!=='DNS').length,finished=all.filter(r=>r.status==='OK').length;const rankOnly=e.detailLevel==='classification'||e.resultType==='rank';
@@ -518,7 +525,7 @@ async function profileResultData(records){
 function profileEventFallback(record){
  const rows=athletes.filter(r=>String(r.year)===String(record.year)&&r.season===record.season&&r.sport===record.sport&&r.event===record.event);
  const normalized=rows.map(r=>({...r,rank:r.rank!=null&&String(r.rank).trim()&&Number(r.rank)>0?Number(r.rank):null}));
- normalized.sort((a,b)=>compareTeamRows(a,b)||collator.compare(a.name,b.name));
+ normalized.sort((a,b)=>compareResultRows(a,b)||collator.compare(a.name,b.name));
  if(!normalized.length)return '<p class="note">Inga deltagaruppgifter för grenen finns i arkivet.</p>';
  return '<p class="note">Registrerade deltagare. Fullständiga tävlingsresultat saknas i arkivet.</p><div class="fullResultScroll"><table class="fullResultTable competition-result-table individual-result-table"><thead><tr><th>Plats</th><th>Idrottare</th><th>Nation</th></tr></thead><tbody>'+normalized.map(r=>'<tr><td class="fullResultPlace">'+(r.rank==null&&['Gold','Silver','Bronze'].includes(r.medal)?medalOnlyBadgeHTML(r.medal):resultBadgeHTML(r))+'</td><td class="result-athlete">'+resultPerson(r)+'</td><td class="result-nation-cell"><span class="fullResultNation">'+flagHTML(r.noc)+esc(r.noc)+'</span></td></tr>').join('')+'</tbody></table></div>';
 }

@@ -195,6 +195,11 @@ with sync_playwright() as pw:
     popup=page.locator('#profile-event-dialog')
     expect(popup).to_be_visible()
     expect(popup.locator('.competition-result-table').first).to_be_visible(timeout=30000)
+    # Rio 2016 men's 100 m butterfly has three tied silver medallists.
+    # Known ranks must precede the archive's unranked participant records.
+    race_places=popup.locator('.individual-result-table tbody .fullResultPlace')
+    expect(race_places.locator('.team-rank').first).to_have_text('1')
+    assert race_places.evaluate_all("cells=>{const ranks=cells.map(c=>{const b=c.querySelector('.team-rank');return b?parseInt(b.textContent,10):Infinity});return ranks.slice(0,8).join(',')==='1,2,2,2,5,6,7,8' && ranks.every((r,i)=>!i||r>=ranks[i-1])}")
     expect(page.locator('#athleteEnrichment h2')).to_have_text(original_name)
     popup.get_by_role('button',name='Stäng ×').click()
     expect(popup).to_have_count(0)
