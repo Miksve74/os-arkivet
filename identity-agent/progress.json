@@ -3,16 +3,16 @@
   "summary": {
     "archive_ids": 157378,
     "medalist_ids": 32203,
-    "candidate_pairs": 4850,
-    "medalist_candidate_pairs": 1867,
-    "strong_medalist_pairs": 208,
+    "candidate_pairs": 4840,
+    "medalist_candidate_pairs": 1857,
+    "strong_medalist_pairs": 198,
     "conflict_pairs": 735,
-    "candidate_ids": 8409,
+    "candidate_ids": 8389,
     "external_anchor_ids": 76815,
     "ambiguous_external_anchor_ids": 92,
     "oversize_blocks_skipped": 0,
     "oversize_memberships_skipped": 0,
-    "registry_verified_groups": 44,
+    "registry_verified_groups": 54,
     "previously_reviewed_rejections": 0
   },
   "source_sha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
@@ -40,168 +40,8 @@
     },
     {
       "ids": [
-        "12740",
-        "140890"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "12813",
-        "136643"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "133659",
-        "141936"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "135163",
-        "137047"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "136106",
-        "96905"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
         "136592",
         "89896"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "136804",
-        "45337"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137190",
-        "48966"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137270",
-        "63091"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137447",
-        "17318"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "13753",
-        "152406"
       ],
       "score": 130,
       "signals": [
@@ -1610,6 +1450,166 @@
       "ids": [
         "139642",
         "4693"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "139650",
+        "26949"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "140169",
+        "27842"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "140410",
+        "61983"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "140489",
+        "57315"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "140774",
+        "29440"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "141047",
+        "21583"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "141101",
+        "65461"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "141435",
+        "89632"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "141555",
+        "81376"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "141563",
+        "24111"
       ],
       "score": 130,
       "signals": [
