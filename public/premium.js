@@ -1,3 +1,4 @@
+import {mountGameDirectory} from './game-cards.mjs'
 import {verifiedTopProfile} from './top-profiles.mjs'
 import {attachResults} from './results-view.mjs'
 import {mountInsights} from './insights.mjs'
@@ -721,6 +722,14 @@ document.body.addEventListener('os-sport',()=>{
  if(active)sportNav.scrollLeft=active.getBoundingClientRect().left-sportNav.getBoundingClientRect().left-sportNav.clientWidth/2+active.clientWidth/2
 })
 
+mountGameDirectory({
+ main,search:$('q'),searchWrap:$('searchwrap'),season:$('season'),results:$('results'),future:$('futureGames'),count:$('count'),more:$('more'),
+ getGames:()=>visibleGames(),upcoming:()=>upcomingGames,city:gameCity,isCancelled,open:openGame,getMode:()=>mode,render:()=>show(),ready:archiveLoadPromise
+})
+const gameTheme=document.createElement('link')
+gameTheme.rel='stylesheet'
+gameTheme.href='./game-cards.css'
+document.head.append(gameTheme)
 window.osCountriesReady=true
 
 mountInsights({

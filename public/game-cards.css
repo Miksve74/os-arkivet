@@ -1,0 +1,25 @@
+.v2 main[data-game-view=directory] #sectionTop{border-top:0;border-bottom:1px solid var(--line);margin-bottom:18px;padding:12px 0 18px}
+.v2 main[data-game-view=directory] .panel{margin-top:0}
+.v2 main[data-game-view=directory] .os-game-seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;margin:0 0 12px;border:1px solid #dfe7ef;background:#edf2f7;border-radius:8px;overflow:visible}
+.v2 .os-game-seasons[hidden]{display:none!important}
+.v2 main[data-game-view=directory] .os-game-seasons button{min-width:0;min-height:44px;padding:9px 5px;border:0;border-radius:5px;font:700 14px/1.2 Arial,sans-serif;background:transparent;color:#243b5a;white-space:normal}
+.v2 main[data-game-view=directory] .os-game-seasons button[aria-pressed=true]{background:#004cad;color:#fff;box-shadow:0 2px 6px #06418430}
+.v2 main[data-game-view=directory] #season{display:none}
+.v2 main[data-game-view=directory] #gameTools>p.note{display:none}
+.v2 main[data-game-view=directory] #count{margin:12px 0;font:700 14px/1.4 Arial,sans-serif;color:#52647c}
+.v2 main[data-game-view=directory] .os-game-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%}
+.v2 main[data-game-view=directory] #futureGames{display:block;padding:12px 0 4px}
+.v2 main[data-game-view=directory] button.os-game-card{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #d6e0ec;border-radius:9px;background:#fff;color:#071733;text-align:left;transition:box-shadow .16s,transform .16s;width:100%;font:inherit}
+.v2 main[data-game-view=directory] button.os-game-card:hover{background:#fff;box-shadow:0 7px 20px #173a5718;transform:translateY(-2px);border-color:#85aedb}
+.v2 main[data-game-view=directory] button.os-game-card:focus-visible{outline:3px solid #2382ef;outline-offset:3px}
+.v2 .os-game-picture{display:block;position:relative;aspect-ratio:3/2;background-color:#19344f;background-repeat:no-repeat;overflow:hidden;width:100%}
+.v2 .os-game-season,.v2 .os-game-credit{position:absolute;background:#071b30dc;color:white;border:1px solid #ffffff44;font:700 11px/1.2 Arial,sans-serif;padding:4px 6px;border-radius:3px}
+.v2 .os-game-season{top:9px;left:9px}
+.v2 .os-game-credit{bottom:6px;right:6px;font-weight:400;font-size:10px}
+.v2 .os-game-copy{display:grid;grid-template-columns:minmax(0,1fr) 24px;align-content:center;align-items:center;gap:5px 5px;flex:1;padding:13px 12px;min-height:76px}
+.v2 .os-game-copy strong{font:700 18px/1.25 Arial,sans-serif;grid-column:1;overflow-wrap:anywhere}
+.v2 .os-game-copy small{color:#52647c;font:400 13px/1.3 Arial,sans-serif;grid-column:1}
+.v2 .os-game-arrow{grid-column:2;grid-row:1/3;justify-self:end;color:#235a87;font:bold 20px Arial}
+@media(max-width:950px){.v2 main[data-game-view=directory] .os-game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:630px){.v2 main[data-game-view=directory] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-game-view=directory] .os-game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-game-copy{padding:10px;min-height:75px}.v2 .os-game-copy strong{font-size:15px}.v2 .os-game-copy small{font-size:11.5px}.v2 .os-game-arrow{font-size:17px}.v2 .os-game-season{font-size:9px;top:6px;left:6px}.v2 .os-game-credit{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.v2 main[data-game-view=directory] button.os-game-card{transition:none}}
