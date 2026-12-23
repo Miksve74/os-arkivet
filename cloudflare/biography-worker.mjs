@@ -5,7 +5,7 @@ const running = new Map();
 
 function json(data, status = 200) {
   return Response.json(data, {status, headers: {
-    "Access-Control-Allow-Origin": "https://os-arkivet.web.app",
+    "Access-Control-Allow-Origin": "*",
     "Cache-Control": "no-store"
   }});
 }

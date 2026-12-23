@@ -2,7 +2,7 @@
 import {mkdir,readFile,writeFile,rename} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {hostPhotoTitles} from '../public/world-map.mjs';
-const ROOT='public/world-photos', LIVE='https://os-arkivet.web.app/', MAX=8_000_000;
+const ROOT='public/world-photos', LIVE=(process.env.OS_KOLLEN_PRODUCTION_URL||'https://os-arkivet.web.app').replace(/\/$/,'')+'/', MAX=8_000_000;
 const UA='OS-arkivet/1.0 (https://os-arkivet.web.app; city photography and attribution)';
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
