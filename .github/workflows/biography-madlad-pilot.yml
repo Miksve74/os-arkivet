@@ -32,3 +32,5 @@ jobs:
           name: biography-madlad-review
           path: /tmp/madlad-review
           retention-days: 7
+
+# Retry with direct downloads and file integrity verification.
