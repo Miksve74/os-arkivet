@@ -52,7 +52,7 @@ if curl -fsSL --retry 2 "$base/medal-corrections.json" -o "$tmp/prior-medals.jso
    curl -fsSL --retry 2 "$base/results-coverage.json" -o "$tmp/prior-coverage.json" &&
    python3 -c 'import json,sys; assert isinstance(json.load(open(sys.argv[1])),list); assert json.load(open(sys.argv[2]))["schema"]==1' "$tmp/prior-medals.json" "$tmp/prior-coverage.json"; then
   echo "Using previous Cloudflare production baseline"
-elif [[ "${OS_KOLLEN_INITIAL_MIGRATION:-0}" == 1 ]]; then
+elif [[ "${OS_KOLLEN_INITIAL_MIGRATION:-0}" == 1 && "${CF_PAGES_BRANCH:-}" == cloudflare-migration ]]; then
   if curl -fsSL --retry 2 https://os-arkivet.web.app/medal-corrections.json -o "$tmp/prior-medals.json" &&
      curl -fsSL --retry 2 https://os-arkivet.web.app/results-coverage.json -o "$tmp/prior-coverage.json"; then
     echo "Using previous Firebase production baseline"

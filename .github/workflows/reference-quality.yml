@@ -24,8 +24,8 @@ jobs:
       - name: Fetch released app and identify data version
         id: fingerprint
         run: |
-          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-arkivet.web.app/index.html?quality=${GITHUB_RUN_ID}" -o /tmp/live-index.html
-          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-arkivet.web.app/medal-corrections.json?quality=${GITHUB_RUN_ID}" -o /tmp/live-medals.json
+          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-kollen.pages.dev/index.html?quality=${GITHUB_RUN_ID}" -o /tmp/live-index.html
+          curl --fail --retry 2 -sSL -H 'Cache-Control: no-cache' "https://os-kollen.pages.dev/medal-corrections.json?quality=${GITHUB_RUN_ID}" -o /tmp/live-medals.json
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import hashlib,pathlib,re
           h=hashlib.sha256()
