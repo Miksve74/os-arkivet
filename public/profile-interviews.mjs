@@ -12,6 +12,8 @@ const interviews = Object.freeze({
   Q39562: Object.freeze({id:'9PWcKFUbefs',title:'Michael Phelps om karriären inför OS i Rio',source:'USA Swimming',language:'Engelska',duration:'4 min'}),
 });
 
+export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
+
 export function profileInterview(qid){
  return Object.hasOwn(interviews,qid) ? interviews[qid] : null;
 }
@@ -135,3 +137,4 @@ export function mountProfileInterview(before,qid,signal){
  });
  return section;
 }
+

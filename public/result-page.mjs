@@ -77,6 +77,7 @@ historical(1960,"Men's 50 kilometres",'50-km-herrar','E7LHqLowjIU','Herrarnas fe
 historical(1928,"Men's 50 kilometres",'50-km-herrar','xuA0I-WF3B8','Femmilen i S:t Moritz 1928','Loppbilder ur den officiella OS-filmen The White Stadium','Florian C. Reithner / The White Stadium',1959,2560)
 historical(1948,"Men's 50 kilometres",'50-km-herrar','0CWl0cnV6vQ','Mora-Nisses OS-femmil','Loppbilder från herrarnas 50 km','PeriscopeFilm II',820,972)
 historical(1948,"Men's 18 kilometres",'18-km-herrar','0Xeellto4NE','Martin Lundströms OS-guld på 18 km','Loppbilder ur den italienska journalfilmen','Archivio Luce Cinecittà',34,91)
+export function listRaceReplays(){return [...raceReplays.entries()].map(([key,clip])=>({...clip,year:Number(key.split('|')[0]),event:key.slice(key.indexOf('|')+1),sport:'Cross Country Skiing',kind:'clip'}))}
 const getReplay=row=>isCrossCountry(row)?raceReplays.get(Number(row.year)+'|'+row.event):undefined
 
 let playerAPI
@@ -446,6 +447,19 @@ export function mountResults(host,home){
    if(b.getAttribute('aria-expanded')==='false')b.click()
    b.focus({preventScroll:true});b.scrollIntoView({block:'start'})
  }
+ function openLinkedReplay(){
+     const key=new URLSearchParams(location.search).get('lopp')
+     if(key){
+       const replay=all.find(row=>getReplay(row)?.key===key)
+       const edition=/^langdskidor-(\d{4})$/.exec(key)?.[1]
+       const target=replay||(editionsWithReplay[edition]?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
+       if(target){
+         sport.value='';games.value='';refresh();sport.value=target.sport;games.value=target.id;refresh()
+         const ix=replay?visible.indexOf(replay):-1
+         if(ix>=0){if(ix>=limit){limit=ix+1;more()}list.children[ix]?.querySelector('.open')?.click()}
+       }
+     }
+ }
  async function init(){
    try{
      const response=await fetch('./result-index.json',{cache:'no-store'})
@@ -454,17 +468,7 @@ export function mountResults(host,home){
      for(const r of all)if(country[r.winner])r.winner=country[r.winner]
      if(!Array.isArray(all)||!all.length)throw Error()
      refresh()
-     const key=new URLSearchParams(location.search).get('lopp')
-     if(key){
-       const replay=all.find(row=>getReplay(row)?.key===key)
-       const edition=/^langdskidor-(\d{4})$/.exec(key)?.[1]
-       const target=replay||(editionsWithReplay[edition]?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
-       if(target){
-         sport.value=target.sport;games.value=target.id;refresh()
-         const ix=replay?visible.indexOf(replay):-1
-         if(ix>=0){if(ix>=limit){limit=ix+1;more()}list.children[ix]?.querySelector('.open')?.click()}
-       }
-     }
+     openLinkedReplay()
    }catch{
      pending=null;all=[];q('#total').textContent='Resultaten kunde inte hämtas'
      const retry=text('button','','Försök igen')
@@ -472,5 +476,6 @@ export function mountResults(host,home){
      list.replaceChildren(retry)
    }
  }
- return ()=>{if(!pending)pending=init();else if(highlights.length){pos=(pos+1)%highlights.length;banner()}}
+ return ()=>{if(!pending)pending=init();else if(all.length){if(new URLSearchParams(location.search).has('lopp'))openLinkedReplay();else if(highlights.length){pos=(pos+1)%highlights.length;banner()}}}
 }
+

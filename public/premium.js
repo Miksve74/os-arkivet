@@ -15,7 +15,7 @@ const sheet=document.createElement('style')
 sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{background:white}main .archiveHero{display:none}main .panel,main button{border-radius:4px}main #status{font-size:14px}'
 document.head.append(sheet)
 const people=['Charlotte Kalla','Usain Bolt','Sarah Sjöström','Johannes Høsflot Klæbo','Simone Biles']
-const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat',stats:'Statistik'}
+const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat',stats:'Statistik',media:'Media'}
 const slides=heroGames
 ui.innerHTML=`
 <style>
@@ -122,9 +122,17 @@ get('#credits').style.overflowWrap='anywhere'
 main.querySelector('footer').before($('coveragePanel'),$('status'))
 const resultPage=document.createElement('div')
 resultPage.hidden=true;resultPage.id='result-page';resultPage.setAttribute('role','main')
-root.after(resultPage)
-let startResults
+const mediaPage=document.createElement('div')
+mediaPage.hidden=true;mediaPage.id='media-page';mediaPage.setAttribute('role','main')
+root.after(resultPage,mediaPage)
+let startResults,startMedia
+function hideMedia(){
+ mediaPage.hidden=true;startMedia?.close()
+ const url=new URL(location.href)
+ if(url.searchParams.get('view')==='media'){url.searchParams.delete('view');history.replaceState(null,'',url)}
+}
 function hideResults(){
+ resultPage.querySelectorAll('.panel').forEach(panel=>panel.dispatchEvent(new Event('os-close-replay')))
  resultPage.hidden=true
  const url=new URL(location.href)
  if(url.searchParams.get('view')==='results'){
@@ -134,7 +142,7 @@ function hideResults(){
  }
 }
 function updateSection(){
- const current=!resultPage.hidden?'results':document.querySelector('#nav .active')?.dataset.mode
+ const current=!mediaPage.hidden?'media':!resultPage.hidden?'results':document.querySelector('#nav .active')?.dataset.mode
  topbar.hidden=worldMapActive
  $('favbox').hidden=current!=='sweden'
  ui.querySelectorAll('nav button').forEach(b=>{
@@ -219,7 +227,7 @@ get('article').addEventListener('keydown',e=>{
 })
 function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
 function showArchive(){
- hideResults()
+ hideResults();hideMedia()
  get('#home').hidden=true
  main.hidden=false
  updateSection()
@@ -238,6 +246,18 @@ async function go(key,term=''){
  if(id!==request)return
  notice.textContent=''
  if(worldMapActive)closeWorldMap()
+ if(key==='media'){
+   hideResults()
+   if(!startMedia){
+     const {mountMedia}=await import('./media-page.mjs')
+     if(id!==request)return
+     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,profile:openRankedProfile,event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
+   }
+   main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
+   history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
+   return
+ }
+ hideMedia()
  if(key==='results'){
    if(!startResults){
      const {mountResults}=await import('./result-page.mjs')
@@ -283,7 +303,7 @@ ui.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  const d=b.dataset
- if(b.id==='logo'){hideResults();closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
+ if(b.id==='logo'){hideResults();hideMedia();closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
  else if(d.go)go(d.go)
  else if(d.person!==undefined)go('people',people[d.person])
@@ -436,6 +456,7 @@ archiveLoadPromise.then(()=>{
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
  refresh()
+ if(request===0&&new URL(location.href).searchParams.get('view')==='media')return go('media')
  if(request===0&&new URL(location.href).searchParams.get('view')==='results')return go('results')
  if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('stats')
  const params=new URL(location.href).searchParams
@@ -809,3 +830,4 @@ $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
  addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
 })
+
