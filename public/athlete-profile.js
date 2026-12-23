@@ -2,6 +2,7 @@
 import {verifiedTopProfile} from './top-profiles.mjs';
 import {mountProfileInterview} from './profile-interviews.mjs';
 import {biographyPages,verifiedBiography,selectBiography,extractBiography,omitDuplicateBirth,BIOGRAPHY_SOURCE_VERSION} from './biography-sources.mjs';
+import {validTranslation,loadPublishedBiography,nativeAvailability,translateNative} from './biography-translation.mjs';
 const WD='https://www.wikidata.org/w/api.php',WC='https://commons.wikimedia.org/w/api.php';
 const CACHE='os.profile.v5', TTL=7*86400000, MAX=80;
 const known={'94406':{name:'Michael Fred Phelps, II',qid:'Q39562'},'136452':{name:'Johannes Høsflot Klæbo',qid:'Q19376368'}};
@@ -31,6 +32,7 @@ function knownPhoto(qid){if(qid==='Q104346771')return {src:"https://upload.wikim
 function wikiPages(e){return ['sv','no','en'].map(lang=>({lang,title:e.sitelinks?.[lang+'wiki']?.title})).filter(p=>p.title);}
 async function biography(info,records,signal){
  if(!/^Q\d+$/.test(info.qid||''))return null;
+ const published=await loadPublishedBiography(info.qid,signal);if(published)return published;
  let sitelinks={};
  try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};}catch(err){if(signal.aborted)throw err;}
  const pages=biographyPages(sitelinks,records,info.wiki||[]);
@@ -84,24 +86,56 @@ function uniqueHeight(records){
 let active;
 export function mount(root,context){active?.abort();const controller=new AbortController();active=controller;const signal=controller.signal;const {name,records}=context;const birth=root.querySelector('[data-bio-dates]'),img=root.querySelector('[data-bio-image]'),placeholder=root.querySelector('[data-bio-placeholder]'),body=root.querySelector('[data-bio-body]'),details=root.querySelector('[data-bio-details]'),credits=root.querySelector('[data-bio-credits]');const alive=()=>root.isConnected&&!signal.aborted;const key=records[0]?.id+'|'+name;const height=uniqueHeight(records);let info=null;let request=null;
  function render(){if(!alive())return;birth.textContent=info?.birth?('Född '+formatDate(info.birth)+(info.death?' · Död '+formatDate(info.death):'')):'';if(info?.photo&&!img.getAttribute('src')){const p=info.photo;const frame=img.closest('.athletePortrait');img.alt=p.caption||name;if(p.illustration&&!frame.querySelector('.os-profile-photo-note')){const note=document.createElement('span');note.className='os-profile-photo-note';note.textContent='Sportbild';note.title=p.caption;frame.append(note);}const showPhoto=()=>{if(alive()&&img.naturalWidth>0){placeholder.setAttribute('hidden','');img.hidden=false;frame.classList.add('has-photo');}};img.onload=showPhoto;img.onerror=()=>{img.hidden=true;placeholder.removeAttribute('hidden');frame.classList.remove('has-photo');invalidatePhoto(key);credits.hidden=true;console.warn('OS-arkivet portrait request failed',p.src);if(!img.dataset.retried){img.dataset.retried='1';portrait(p.file,signal,250).then(other=>{if(alive()&&other&&other.src!==p.src){info.photo=other;img.removeAttribute('src');render();}}).catch(()=>{});}};img.referrerPolicy='no-referrer';img.src=p.src;if(img.complete&&img.naturalWidth>0)showPhoto();const heading=document.createElement('summary');heading.textContent='Bildkälla och licens · '+p.short;credits.replaceChildren(heading);addLine(credits,'Bild',p.file);addLine(credits,'Fotograf',p.attribution||p.author||'Ej angiven (public domain)');addLine(credits,'Kreditering',p.credit);addLine(credits,'Licens',p.short);addLine(credits,'Licensadress',p.url);addLine(credits,'Källa',p.source);addLine(credits,'Copyright',p.notice);addLine(credits,'Villkor',p.terms);addLine(credits,'Bearbetning',p.edit);addLine(credits,'Bildtyp',p.caption);credits.hidden=false;}if(details.open)renderFacts();}
-let articleLoading=false,articleAttempted=false;
+let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,showOriginal=false;
+ async function translateCurrent(a,allowDownload=false){
+  if(translationState==='translating'||!alive())return;
+  translationState='translating';translationChecked=a;
+  if(allowDownload){
+   // Call the browser immediately from the click, preserving user activation.
+   const translated=await translateNative(a,{signal,allowDownload:true});
+   if(!alive()||info.article!==a)return;
+   if(translated){a.translation=translated;writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
+  }else{
+   const published=await loadPublishedBiography(info.qid,signal);
+   if(!alive()||info.article!==a)return;
+   if(published&&(published.lang!==a.lang||published.revision>=a.revision)){info.article=published;writeCache(key,{...info,placeRequested:false});translationState='done';}
+   else{
+    const availability=await nativeAvailability(a);
+    if(!alive()||info.article!==a)return;
+    if(availability==='available'){
+     const translated=await translateNative(a,{signal});
+     if(!alive()||info.article!==a)return;
+     if(translated){a.translation=translated;writeCache(key,{...info,placeRequested:false});translationState='done';}else translationState='failed';
+    }else translationState=availability==='downloadable'||availability==='downloading'?'download':'unavailable';
+   }
+  }
+  if(details.open)renderFacts();
+ }
  function renderArticle(){if(!details.open||!info||!alive())return;
  const section=document.createElement('section');section.className='bioArticle';const title=document.createElement('h3');title.textContent='Biografi och karriär';section.append(title);if(root.classList.contains('os-athlete-intro'))body.append(section);else body.prepend(section);
- if(info.article){const a=info.article;if(a.lang!=='sv'){const lang=document.createElement('p');lang.className='note';let language=a.lang;try{language=new Intl.DisplayNames(['sv'],{type:'language'}).of(a.lang)||a.lang;}catch{}lang.textContent='Originalspråk: '+language;section.append(lang);}
- if(Array.isArray(a.sections)){
+ if(info.article){const a=info.article,translated=validTranslation(a),useTranslation=translated&&!showOriginal;
+ if(a.lang!=='sv'){
+  const lang=document.createElement('p');lang.className='note';let language=a.lang;try{language=new Intl.DisplayNames(['sv'],{type:'language'}).of(a.lang)||a.lang;}catch{}
+  lang.textContent=useTranslation?'Översatt till svenska från '+language:'Originalspråk: '+language+(translationState==='translating'?' · Översätter…':translationState==='unavailable'||translationState==='failed'?' · Svensk översättning saknas ännu':'');section.append(lang);
+  if(translated){const toggle=document.createElement('button');toggle.type='button';toggle.className='os-profile-copy';toggle.textContent=showOriginal?'Visa svenska':'Visa original';toggle.addEventListener('click',()=>{showOriginal=!showOriginal;renderFacts();});section.append(toggle);}
+  else if(translationState==='download'||translationState==='failed'){const button=document.createElement('button');button.type='button';button.className='os-profile-copy';button.textContent='Översätt till svenska';button.addEventListener('click',()=>{translateCurrent(a,true);button.disabled=true;button.textContent='Översätter…';});section.append(button);}
+  if(!translated&&a.sourceVersion===BIOGRAPHY_SOURCE_VERSION&&translationChecked!==a&&translationState!=='translating')translateCurrent(a).catch(()=>{translationState='failed';if(alive()&&details.open)renderFacts();});
+ }
+ const displayedSections=useTranslation?a.translation.sections:a.sections;
+ if(Array.isArray(displayedSections)){
   let previousPath=[],first=true;
-  for(const entry of a.sections){
+  for(const entry of displayedSections){
    const path=entry.path||[];let common=0;
    while(common<path.length&&common<previousPath.length&&path[common].title===previousPath[common].title&&path[common].level===previousPath[common].level)common++;
    for(const heading of path.slice(common)){const h=document.createElement('h4');h.textContent=heading.title;section.append(h);}
-   for(const paragraph of entry.paragraphs||[]){const p=document.createElement('p');p.textContent=first?omitDuplicateBirth(paragraph,info.birth,a.lang):paragraph;first=false;section.append(p);}
+   for(const paragraph of entry.paragraphs||[]){const p=document.createElement('p');p.textContent=first?omitDuplicateBirth(paragraph,info.birth,useTranslation?'sv':a.lang):paragraph;first=false;section.append(p);}
    previousPath=path;
   }
  }else{
   // Preserve an older cached biography during refresh or offline use.
   for(const paragraph of String(a.text||'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
  }
- const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning',a.sourceVersion===BIOGRAPHY_SOURCE_VERSION?'Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.'+(a.truncated?' Texten har kortats vid meningsgränser.':''):'Artikelutdrag, återgivet som ren text och vid behov förkortat.');section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
+ const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+a.title+' · '+a.url);addLine(src,'Licens',a.license+' · '+a.licenseUrl);addLine(src,'Bearbetning',a.sourceVersion===BIOGRAPHY_SOURCE_VERSION?'Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.'+(a.truncated?' Texten har kortats vid meningsgränser.':''):'Artikelutdrag, återgivet som ren text och vid behov förkortat.');if(translated){addLine(src,'Översättning',a.translation.method+' · svenska · CC BY-SA enligt originalets licens.');}section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
  if(!info.article&&info.curated){
    const {heading,paragraphs}=info.curated.story
    title.textContent=heading

@@ -1,0 +1,37 @@
+name: Prepare Swedish athlete biographies (review only)
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Number of reviewed athlete identities (1-10)
+        default: '3'
+        required: true
+permissions:
+  contents: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch and verify source revisions
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: node data-validation/prepare_biography_translations.mjs "$LIMIT" /tmp/os-biography-sources.json
+      - name: Install local model dependencies (CPU)
+        run: |
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.56.2 sentencepiece==0.2.1 sacremoses==0.1.1
+      - name: Translate without a hosted API
+        run: python data-validation/translate_biographies.py /tmp/os-biography-sources.json /tmp/biography-review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biography-translation-review
+          path: /tmp/biography-review
+          retention-days: 7
