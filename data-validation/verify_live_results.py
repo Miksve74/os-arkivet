@@ -24,11 +24,12 @@ if photo_manifest.exists():
     paths.extend(sorted({entry["path"] for entry in manifest["photos"].values()}))
     print(f"Host city photo coverage: {manifest['available']}/{manifest['expected']}; missing: {manifest['missing']}")
 release = os.environ.get("GITHUB_SHA", "local")
+base = os.environ.get("OS_KOLLEN_PRODUCTION_URL", "https://os-arkivet.web.app").rstrip("/")
 for name in paths:
     expected = hashlib.sha256((root / name).read_bytes()).hexdigest()
     for attempt in range(5):
         try:
-            url = f"https://os-arkivet.web.app/{name}?release={release}"
+            url = f"{base}/{name}?release={release}"
             request = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "OS-arkivet-release-check"})
             with urllib.request.urlopen(request, timeout=20) as response:
                 actual = hashlib.sha256(response.read()).hexdigest()
