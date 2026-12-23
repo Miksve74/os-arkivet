@@ -2492,6 +2492,92 @@ export const topProfiles={
       "attribution": "9EkieraM1",
       "edit": "Beskuren, förminskad och konverterad till WebP"
     }
+  },
+  "91797": {
+    "name": "Anja Pärson",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q1933",
+    "birth": {
+      "iso": "1981-04-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "aliases": [
+      "Anja Sofia Tess Prson",
+      "Anja Sofia Tess Pärson"
+    ],
+    "curated": {
+      "title": "Anja Pärson",
+      "text": "",
+      "story": {
+        "heading": "Sex olympiska medaljer",
+        "paragraphs": [
+          "Anja Pärson vann OS-guld i slalom i Turin 2006. Hon tog sammanlagt sex olympiska medaljer vid spelen 2002, 2006 och 2010."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/101719"
+    },
+    "photo": null
+  },
+  "61371": {
+    "name": "Carolina Klüft",
+    "sport": "Athletics",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q223672",
+    "birth": {
+      "iso": "1983-02-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "aliases": [
+      "Carolina Evelyn Klft",
+      "Carolina Evelyn Klüft"
+    ],
+    "curated": {
+      "title": "Carolina Klüft",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i sjukamp",
+        "paragraphs": [
+          "Carolina Klüft vann OS-guld i sjukamp i Aten 2004 och deltog även i Peking 2008."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/104868"
+    },
+    "photo": null
+  },
+  "88969": {
+    "name": "Johan Olsson",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q460392",
+    "birth": {
+      "iso": "1980-03-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "aliases": [
+      "Johan Arne Olsson"
+    ],
+    "curated": {
+      "title": "Johan Olsson",
+      "text": "",
+      "story": {
+        "heading": "Två olympiska guld",
+        "paragraphs": [
+          "Johan Olsson deltog i OS 2006, 2010 och 2014 och vann sammanlagt sex medaljer, bland annat stafettguld i Vancouver och Sotji."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/109824"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){

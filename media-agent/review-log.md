@@ -14,3 +14,16 @@ The approved three are podcasts, not race clips. Existing registry unchanged exc
 YouTube: FIS Marit Bjørgen g8EuVJCGQag second test on app QA still returned currentTime=0, readyState=0; hold. First run IBU Bjørndalen C3zBMRdbFVQ and Allyson Felix NRfIGY4AVho similarly stalled; existing Phelps player also stalled. Do not mark links broken based on cloud player. Prioritize podcasts pending YouTube recovery. Next: find authorized English/Swedish podcast for Lochte, Natalie Coughlin, Mark Spitz, Bjørndalen or Bjørgen. No Norwegian-language podcast additions under current language selection.
 
 **Production playback check:** commit 9535f8c77517055e64416867c8ad79ff4f714d49, 23 Dec 2026. All three played INSIDE the OS-kollen Media dialog (Felix 00:01→00:04, Jones 00:02→00:06, Hall 00:03→00:07); 75 items, five podcast items, proper athlete filters. Existing media-to-profile link used raw ID rather than archive's canonical prefixed ID; fix applied separately. Coverage 7,021 event lists and 310,343 result rows.
+
+## 2026-12-23, hourly run 22:30 CET
+Three Swedish publisher-operated Acast episodes tested with actual time progression; RSS languages sv and nominal runtimes confirmed.
+
+| Athlete / verified archive ID / QID | Publisher episode | Nominal runtime | Embed playback test |
+| --- | --- | --- | --- |
+| Anja Pärson / 91797 / Q1933 | [Framgångspodden](https://shows.acast.com/framgangspodden/episodes/61d557e62994e50012e159e9) | 1:25:32 | 00:08→00:20 |
+| Carolina Klüft / 61371 / Q223672 | [Vintersportpodden](https://shows.acast.com/vintersportpodden/episodes/carolina-kluft-varldens-basta-7-kampare-om-karriaren-personl) | 1:07:54 | 00:10→00:15 |
+| Johan Olsson / 88969 / Q460392 | [Vintersportpodden](https://shows.acast.com/vintersportpodden/episodes/johan-olsson-vilja-mental-styrka-och-formagan-att-toppa-form) | 1:17:24 | 00:04→00:08 |
+
+RSS: https://feeds.acast.com/public/shows/framgangspodden and https://feeds.acast.com/public/shows/vintersportpodden. Identity exact date of birth / SWE / sport / edition against Olympedia and [SOK Pärson](https://sok.se/idrottare/idrottare/a/anja-parson.html), [SOK Klüft](https://sok.se/idrottare/idrottare/c/carolina-kluft.html), [SOK Olsson](https://sok.se/idrottare/idrottare/j/johan-olsson.html). Added three verified non-front-page profile entries to connect the media to the exact athlete, without changing medal results or the curated home selection. Test confirmed all three filter and match. Production verification pending.
+
+Ryan Lochte USA Swimming 2016, aTsXdA2g36M (85 seconds): same-origin QA player showed correct title and source, but actual time 0 and readyState 0; hold (not classified as broken).

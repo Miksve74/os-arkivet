@@ -1,6 +1,9 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q1933: Object.freeze({id:'anja-parson-framgangspodden',type:'audio',title:'Anja Pärson om skidkarriären och att bli bäst i världen',source:'Framgångspodden · Acast',language:'Svenska',duration:'86 min',embed:'https://embed.acast.com/61d557da47aaaf00131bbbb2/61d557e62994e50012e159e9'}),
+  Q223672: Object.freeze({id:'carolina-kluft-vintersportpodden',type:'audio',title:'Carolina Klüft om sjukampskarriären och livet efter elitidrotten',source:'Vintersportpodden · Acast',language:'Svenska',duration:'68 min',embed:'https://embed.acast.com/601da530e4726669fb0152b9/614c847cca9d7100123f2608'}),
+  Q460392: Object.freeze({id:'johan-olsson-vintersportpodden',type:'audio',title:'Johan Olsson om mental styrka och mästerskapen',source:'Vintersportpodden · Acast',language:'Svenska',duration:'77 min',embed:'https://embed.acast.com/601da530e4726669fb0152b9/60afe20cbcce600012cebccc'}),
   Q5799: Object.freeze({id:'felix-to-dine-for',type:'audio',title:'Allyson Felix om OS-karriären och livet efter elitidrotten',source:'To Dine For · Acast',language:'Engelska',duration:'27 min',embed:'https://embed.acast.com/625837a1508fc9001240a785/6839ecc6b2e4c2434b13f5e2'}),
   Q270686: Object.freeze({id:'leisel-jones-shaped',type:'audio',title:'Leisel Jones om medaljerna och pressen som olympisk simmare',source:'Shaped by Trent Cotchin · Acast',language:'Engelska',duration:'63 min',embed:'https://embed.acast.com/670c97e24973799246a97357/693cc55d2bda36b3537c3fe5'}),
   Q353966: Object.freeze({id:'gary-hall-d-talk',type:'audio',title:'Gary Hall Jr. om sin OS-karriär med typ 1-diabetes',source:'International Diabetes Federation · D-Talk · Acast',language:'Engelska',duration:'53 min',embed:'https://embed.acast.com/6214f04174d82e00145af407/676270836ba7599e645da1ab'}),
