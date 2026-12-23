@@ -20,7 +20,7 @@ export async function readLocalBiography(qid,{maxAge=30*86400000}={}){
  const x=await r.json();if(x.qid!==qid||Date.now()-x.savedAt>maxAge)return null;
  const a=x.article;return validSource(a)?a:null;}catch{return null;}
 }
-function validSource(a){return a?.sourceVersion===BIOGRAPHY_SOURCE_VERSION&&supportedLanguage(a.lang)&&Number.isSafeInteger(a.revision)&&a.revision>0&&validSections(a.sections)&&a.url?.startsWith('https://'+a.lang+'.wikipedia.org/wiki/')&&/^https:\/\/creativecommons\.org\/licenses\/by-sa\//.test(a.licenseUrl||'');}
+export function validSource(a){return a?.sourceVersion===BIOGRAPHY_SOURCE_VERSION&&supportedLanguage(a.lang)&&Number.isSafeInteger(a.revision)&&a.revision>0&&validSections(a.sections)&&a.url?.startsWith('https://'+a.lang+'.wikipedia.org/wiki/')&&/^https:\/\/creativecommons\.org\/licenses\/by-sa\//.test(a.licenseUrl||'');}
 export async function saveLocalBiography(qid,article){
  if(!qidOK(qid)||!validSource(article)||!globalThis.caches||!globalThis.location)return;
  try{const c=await caches.open(localCacheName);await c.put(localKey(qid),new Response(JSON.stringify({qid,article,savedAt:Date.now()}),{headers:{'Content-Type':'application/json'}}));}catch{}
@@ -67,6 +67,8 @@ export async function translateNative(article,{signal,allowDownload=false,Transl
   // Download creation is invoked directly in the button gesture when required.
   engine=await Translator.create({...options(article.lang),signal});
   const sections=await translateSections(article,text=>engine.translate(text,{signal}),signal);
+  const digits=text=>(text.match(/\d+/g)||[]).sort().join('|');
+  if(article.sections.some((s,i)=>s.paragraphs.some((p,j)=>digits(p)!==digits(sections[i].paragraphs[j]))))return null;
   const t={version:TRANSLATION_VERSION,lang:'sv',sourceLang:article.lang,sourceRevision:article.revision,method:'Webbläsarens maskinöversättning',sections};
   return validTranslation(article,t)?t:null;
  }catch{return null;}finally{try{engine?.destroy();}catch{}}
