@@ -2180,7 +2180,19 @@ export const topProfiles={
       },
       "source": "https://www.olympedia.org/athletes/29216"
     },
-    "photo": null
+    "photo": {
+      "src": "./athlete-portraits/front-122726.webp",
+      "file": "Tourischeva cortada.JPG",
+      "author": "Ulrich Kohls / Bundesarchiv",
+      "short": "CC BY-SA 3.0 DE",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tourischeva_cortada.JPG",
+      "credit": "Bundesarchiv, Bild 183-L0830-0217 / Kohls, Ulrich / CC-BY-SA 3.0",
+      "attribution": "Bundesarchiv, Bild 183-L0830-0217 / Kohls, Ulrich / CC-BY-SA 3.0",
+      "notice": "",
+      "terms": "Creative Commons Attribution-ShareAlike 3.0 Germany",
+      "edit": "Beskuret till porträtt och konverterat till WebP; samma licens"
+    }
   },
   "6430": {
     "name": "Shirley Babashoff",
