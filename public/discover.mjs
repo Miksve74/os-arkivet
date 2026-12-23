@@ -63,6 +63,6 @@ export function readShareTarget(href){
   const params=new URL(href).searchParams
   const person=params.get('person'),edition=params.get('edition')
   if(person&&/^(id:|name:).{1,250}$/u.test(person))return {person}
-  if(edition&&/^\d{4}-(Summer|Winter)$/.test(edition))return {edition}
+  if(edition&&(/^(?:\d{4}-(?:Summer|Winter)|1956-Equestrian)$/.test(edition)))return {edition}
   return null
 }

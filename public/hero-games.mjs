@@ -228,7 +228,10 @@ export const heroGames = [
 export function stepHero(index,step,length=heroGames.length){
   return Math.max(0,Math.min(length-1,index+step))
 }
+export function editionKey(game){
+  if(String(game.year)==='1956'&&game.season==='Summer'&&(String(game.edition_id)==='48'||/stockholm/i.test(game.city||game.host_city||game.city_english||'')))return '1956-Equestrian'
+  return String(game.year)+'-'+game.season
+}
 export function lookupHero(id,editions){
-  const [year,season]=id.split('-')
-  return editions.find(game=>String(game.year)===year&&game.season===season)
+  return editions.find(game=>editionKey(game)===id)
 }

@@ -1,5 +1,6 @@
 import {verifiedTopProfile} from './top-profiles.mjs'
-import {heroGames} from './hero-games.mjs'
+import {heroGames,editionKey} from './hero-games.mjs'
+import {gameImages} from './game-images.mjs'
 export function editionsFor(records, games){
   const groups=new Map()
   records.forEach((r,i)=>{
@@ -261,9 +262,17 @@ function edition(body,{game,city,coordinates}){
   text.append(heading)
   while(hero.nextElementSibling?.tagName==='P'&&!hero.nextElementSibling.classList.contains('note'))text.append(hero.nextElementSibling)
   hero.append(text)
-  const cover=heroGames.find(g=>g.id===game.year+'-'+game.season)
+  const key=editionKey(game)
+  const cover=heroGames.find(g=>g.id===key)
   const venue=body.querySelector(':scope > h3:last-of-type')
-  if(cover&&!game.future){
+  if(key==='1956-Equestrian'&&gameImages[key]){
+    const [sheet,tile]=gameImages[key]
+    const img=element('span','edition-cover')
+    img.setAttribute('aria-hidden','true')
+    img.style.cssText=`display:block;background-image:url('./olympic-cities/${sheet}.webp');background-size:300% 300%;background-position:${tile%3*50}% ${Math.floor(tile/3)*50}%`
+    hero.prepend(img)
+    hero.append(element('span','edition-credit','Historisk AI-bild'))
+  }else if(cover&&!game.future){
     const img=element('img','edition-cover')
     img.alt=''
     img.fetchPriority='high'

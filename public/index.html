@@ -644,7 +644,8 @@ const upcomingGames=[
 {year:'2034',season:'Winter',city:'Salt Lake City–Utah',country:'USA',future:true}];
 const gameCity=r=>r.city||r.host_city||r.city_english||'';
 const isCancelled=r=>/cancelled/i.test(r.notes||'');
-const isExtra=r=>r.year==='1906'||r.edition_id==='48';
+const isStockholm1956=r=>String(r.year)==='1956'&&r.season==='Summer'&&(String(r.edition_id)==='48'||/stockholm/i.test(gameCity(r)));
+const isExtra=r=>r.year==='1906'||isStockholm1956(r);
 function gameHostMap(r){
  const city=gameCity(r),p=gameCoordinates[city];if(!p)return '<p>Kartposition saknas.</p>';
  const points=[p];if(city==="Milano-Cortina d'Ampezzo")points.push(gameCoordinates["Cortina d'Ampezzo"]);
@@ -654,10 +655,11 @@ const gameHistory={"1896|Summer":["De moderna spelens födelse","Panathinaikosta
 const gameArchivePhotos={"1896|Summer":[["Panathenaic Stadium 1896 oppening.jpg","Panathinaikostadion vid de första moderna spelen."]],"1900|Summer":[["Tug of war.jpg","Dragkamp vid Paris 1900."]],"1906|Summer":[["1906 Athens stadium.jpg","Stadion under extraspelen i Aten."]],"1908|Summer":[["London 1908 Opening GBR2.jpg","Den brittiska delegationen vid invigningen i London."]],"1912|Summer":[["Nations at 1912 Olympics.jpg","Nationerna samlade på Stockholms stadion vid invigningen."],["Opening Day, Stockholm Olympic Games LCCN2014691564.jpg","Fotografi från OS i Stockholm, ur Library of Congress samling."]],"1920|Summer":[["La cérémonie d'ouverture des JO de 1920 à Anvers.jpg","Invigningen i Antwerpen."]],"1924|Winter":[["French Olympic team during Chamonix Opening ceremony, photo by Kadel & Herbert.jpg","Den franska truppen vid invigningen i Chamonix."],["1924 Olympics Curling a.jpg","Curling vid de första vinterspelen."]],"1936|Winter":[["1936 Winter Olympics opening ceremony.jpg","Invigningen i Garmisch-Partenkirchen."]],"1936|Summer":[["Berliinin olympialaiset.jpg","Olympiastadion i Berlin under 1936 års spel."]],"1952|Summer":[["Paavo Nurmi enters the Olympic Stadium in 1952.jpg","Paavo Nurmi för in den olympiska elden på stadion i Helsingfors."],["Paavo Nurmi sytyttää olympiatulen 1952.jpg","Paavo Nurmi tänder den olympiska elden."]]};
 const gameOverviewCache=new Map();
 function gameOverview(r){
- const key=r.year+'|'+r.season;if(gameOverviewCache.has(key))return gameOverviewCache.get(key);
+ const stockholm=isStockholm1956(r),key=r.year+'|'+r.season+(stockholm?'|Stockholm':'');if(gameOverviewCache.has(key))return gameOverviewCache.get(key);
  const editionMedals=new Map(),people=new Map(),sportRows=new Map();
- for(const m of medals){if(m.year!==r.year||m.season!==r.season||!m.noc)continue;const x=editionMedals.get(m.noc)||{noc:m.noc,g:0,s:0,b:0,total:0};x.g+=Number(m.gold)||0;x.s+=Number(m.silver)||0;x.b+=Number(m.bronze)||0;x.total=x.g+x.s+x.b;editionMedals.set(m.noc,x);}
- for(const a of athletes){if(a.year!==r.year||a.season!==r.season)continue;
+ if(stockholm){const scoped=athletes.filter(a=>a.year===r.year&&a.season===r.season&&/^Equestrian(?:ism)?$/i.test(a.sport));for(const row of aggregateSportAwards(sportMedalAwards(scoped),{byNation:true}))editionMedals.set(row.noc,row);}
+ else for(const m of medals){if(m.year!==r.year||m.season!==r.season||!m.noc)continue;const x=editionMedals.get(m.noc)||{noc:m.noc,g:0,s:0,b:0,total:0};x.g+=Number(m.gold)||0;x.s+=Number(m.silver)||0;x.b+=Number(m.bronze)||0;x.total=x.g+x.s+x.b;editionMedals.set(m.noc,x);}
+ for(const a of athletes){if(a.year!==r.year||a.season!==r.season||(stockholm&&!/^Equestrian(?:ism)?$/i.test(a.sport)))continue;
   if(a.sport){let x=sportRows.get(a.sport);if(!x){x={sport:a.sport,events:new Set(),people:new Set()};sportRows.set(a.sport,x);}if(a.event&&['Gold','Silver','Bronze'].includes(a.medal))x.events.add(a.event);if(a.id||a.name)x.people.add(athleteKey(a));}
   if(!a.name||!['Gold','Silver','Bronze'].includes(a.medal))continue;
   const id=athleteKey(a);let p=people.get(id);if(!p){p={id,name:a.name,records:[]};people.set(id,p);}p.records.push(a);
@@ -670,7 +672,7 @@ function gameOverview(r){
  const result={nations,athletesTop,sports,sweden:nations.find(x=>x.noc==='SWE')};gameOverviewCache.set(key,result);if(gameOverviewCache.size>12)gameOverviewCache.delete(gameOverviewCache.keys().next().value);return result;
 }
 function gameHistoryHTML(r){
- const entry=gameHistory[r.year+'|'+r.season],images=gameArchivePhotos[r.year+'|'+r.season]||[];
+ const entry=isStockholm1956(r)?['Ryttarspelen i Stockholm','Ridsporten vid 1956 års sommar-OS arrangerades i Stockholm i juni på grund av Australiens karantänregler för hästar. Övriga tävlingar hölls i Melbourne.','Stockholms stadion.']:gameHistory[r.year+'|'+r.season],images=gameArchivePhotos[r.year+'|'+r.season]||[];
  if(!entry&&!images.length)return '';
  return '<section class="gameHistoryIntro">'+(entry?'<span class="gameEyebrow">OLYMPISK HISTORIA</span><h3>'+esc(entry[0])+'</h3><p>'+esc(entry[1])+'</p>':'')+(images.length?'<div class="historyMedia gameArchiveMedia" id="gameArchiveMedia" hidden></div>':'')+(entry?.[2]?'<div class="gameVenue"><strong>Utvalda arenor och tävlingsorter</strong><p>'+esc(entry[2])+'</p></div>':'')+'<p class="note">Historisk översikt: Olympedia och IOK:s historik. Arenalistan är ett urval.</p></section>';
 }
@@ -691,13 +693,13 @@ async function loadGameArchivePhotos(root,r){
 }
 function openGame(r){
  if(!r)return;drillState=null;
- const city=gameCity(r),cancelled=isCancelled(r),shared=r.year==='1956'&&r.season==='Summer';
+ const city=gameCity(r),cancelled=isCancelled(r),shared=r.year==='1956'&&r.season==='Summer',stockholm=isStockholm1956(r);
  const facts=[['Deltagare',r.participants],['Nationer / NOC',r.nocs],['Medaljgrenar',r.medal_events],['Discipliner',r.disciplines]].filter(([,v])=>v!==undefined&&v!==null&&String(v).trim()!==''&&Number.isFinite(Number(v)));
  const dates=[r.opening_ceremony,r.closing_ceremony].filter(Boolean).join(' – ');
- const note=r.future?'Tilldelad värd. Resultat och deltagarantal finns först efter spelen.':cancelled?'Spelen ställdes in och har inga resultat.':r.year==='1906'?'Extraspelen 1906 erkänns inte som officiella olympiska spel av IOC.':shared?'Ridsporten avgjordes i Stockholm. Resultatdatabasen samlar Stockholm och Melbourne under samma OS-år och säsong.':r.year==='2020'?'Tokyo 2020 hölls 2021.':'';
+ const note=r.future?'Tilldelad värd. Resultat och deltagarantal finns först efter spelen.':cancelled?'Spelen ställdes in och har inga resultat.':r.year==='1906'?'Extraspelen 1906 erkänns inte som officiella olympiska spel av IOC.':stockholm?'Separat historisk post för de olympiska ridsporttävlingarna 1956.':shared?'Ridsporten avgjordes i Stockholm. Resultatdatabasen samlar Stockholm och Melbourne under samma OS-år och säsong.':r.year==='2020'?'Tokyo 2020 hölls 2021.':'';
  $('detailBody').innerHTML='<h2>'+esc(city+' '+r.year)+'</h2><p>'+esc(t(r.season)+'-OS · '+(r.country||''))+(r.future?' · Kommande':cancelled?' · Inställt':'')+'</p>'+(dates?'<p>'+esc(dates)+'</p>':'')+(facts.length?'<div class="gameFacts">'+facts.map(([label,value])=>'<div><strong>'+esc(Number(value).toLocaleString('sv-SE'))+'</strong><span>'+esc(label)+'</span></div>').join('')+'</div>':'')+(note?'<p class="note">'+esc(note)+'</p>':'')+gameHistoryHTML(r)+(!r.future&&!cancelled?'<div class="gameActions"><button type="button" data-game-target="nations">🏆 Medaljliga</button><button type="button" data-game-target="winners">🥇 Medaljörer</button><button type="button" data-game-target="people">Deltagare</button><button type="button" data-game-target="rankings">Topplista</button></div><p class="note">Filtrera vidare på sport och nation i respektive vy.</p>'+gameMedalOverviewHTML(r,gameOverview(r)):'')+'<h3>Värdplats</h3>'+gameHostMap(r);
  for(const b of $('detailBody').querySelectorAll('[data-game-person]'))b.onclick=()=>{openPersonById(b.dataset.gamePerson);const back=document.createElement('button');back.className='back';back.textContent='← Tillbaka till '+city+' '+r.year;back.onclick=()=>openGame(r);$('detailBody').prepend(back);};loadGameArchivePhotos($('detailBody'),r);if(window.osDossiersReady)$('detailBody').dispatchEvent(new CustomEvent('os-edition',{detail:{game:r,city:gameCity,coordinates:gameCoordinates}}));
- for(const b of $('detailBody').querySelectorAll('[data-game-target]'))b.onclick=()=>{mode=b.dataset.gameTarget;$('q').value='';setCountrySelection(b.dataset.gameCountry||'');$('sport').value=b.dataset.gameSport||'';$('season').value=r.season;syncYears(r.year);sportEditionChoice='';sportEventChoice='';limit=60;$('details').close();show()};
+ for(const b of $('detailBody').querySelectorAll('[data-game-target]'))b.onclick=()=>{mode=b.dataset.gameTarget;$('q').value='';setCountrySelection(b.dataset.gameCountry||'');$('sport').value=b.dataset.gameSport||(stockholm?(athletes.find(a=>a.year===r.year&&a.season===r.season&&/^Equestrian(?:ism)?$/i.test(a.sport))?.sport||'Equestrianism'):'');$('season').value=r.season;syncYears(r.year);sportEditionChoice='';sportEventChoice='';limit=60;$('details').close();show()};
  if(!$('details').open)$('details').showModal();$('details').scrollTop=0;
 }
 function participationSeries(list,season){return list.filter(r=>!isCancelled(r)&&(!season||r.season===season)&&String(r.participants||'').trim()!==''&&Number.isFinite(Number(r.participants))&&Number(r.participants)>0).sort((a,b)=>Number(a.year)-Number(b.year))}

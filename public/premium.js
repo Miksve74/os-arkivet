@@ -5,7 +5,7 @@ import {mountInsights} from './insights.mjs'
 import {countryStars,attachCountries,historyRows} from './countries.mjs'
 import {attachDossiers} from './dossiers.mjs?v=profile-event-popup-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
-import {heroGames,stepHero,lookupHero} from './hero-games.mjs'
+import {heroGames,stepHero,lookupHero,editionKey} from './hero-games.mjs'
 import {decorateSport,sportVisual,sportPhoto} from './sport-cards.mjs'
 const root=document.createElement('div')
 document.body.prepend(root)
@@ -323,7 +323,7 @@ function searchArt(row){
   src=sportPhoto(row.sport)
   box.textContent=row.label.slice(0,2).toUpperCase()
  }else if(row.game){
-  src=heroGames.find(g=>g.id===row.game.year+'-'+row.game.season)?.image
+  src=heroGames.find(g=>g.id===editionKey(row.game))?.image
   box.textContent=row.game.year
  }
  if(src){
@@ -431,7 +431,7 @@ document.addEventListener('pointerdown',e=>{
 })
 archiveLoadPromise.then(()=>{
  search=searchIndex({
-  games:[...editions,...upcomingGames.filter(g=>!editions.some(e=>String(e.year)===String(g.year)&&e.season===g.season))].map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english,extra:[gameCity(game)+' '+game.year,heroGames.find(x=>x.id===game.year+'-'+game.season)?.city,[game.country,game.year].filter(Boolean).join(' ')]})),
+  games:[...editions,...upcomingGames.filter(g=>!editions.some(e=>String(e.year)===String(g.year)&&e.season===g.season))].map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english,extra:[gameCity(game)+' '+game.year,heroGames.find(x=>x.id===editionKey(game))?.city,[game.country,game.year].filter(Boolean).join(' ')]})),
   countries:Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
   sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
  })
@@ -453,7 +453,7 @@ archiveLoadPromise.then(()=>{
    const id=target.person.startsWith('id:')?'id:'+(verifiedProfileIds.get(target.person.slice(3))||target.person.slice(3)):target.person
    if(personIndex.has(id)){openPersonById(id);return}
   }else if(target.edition){
-   const game=[...editions,...upcomingGames].find(g=>g.year+'-'+g.season===target.edition)
+   const game=lookupHero(target.edition,[...editions,...upcomingGames])
    if(game){openGame(game);return}
   }
   get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt profil eller spel.'
@@ -807,5 +807,5 @@ $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
  if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment').querySelector('.os-profile-actions')||$('athleteEnrichment'),{person:[...ids][0]})
 })
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
- addShare($('detailBody').querySelector('.os-host'),{edition:game.year+'-'+game.season})
+ addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
 })
