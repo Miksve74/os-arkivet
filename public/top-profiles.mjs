@@ -4328,6 +4328,116 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/130228"
     },
     "photo": null
+  },
+  "53180": {
+    "name": "Joe Jacobi",
+    "sport": "Canoeing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q3305002",
+    "birth": {
+      "iso": "1969-09-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Joseph Bennet \"Joe\" Jacobi"
+    ],
+    "curated": {
+      "title": "Joe Jacobi",
+      "text": "",
+      "story": {
+        "heading": "OS-guld i kanotslalom",
+        "paragraphs": [
+          "Jacobi och Scott Strausbaugh vann OS-guld i tvåmanskanot, C2-slalom, i Barcelona 1992. Jacobi återkom till OS i Aten 2004."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/11106"
+    },
+    "photo": null
+  },
+  "120111": {
+    "name": "Nicola Thost",
+    "sport": "Snowboarding",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q69830",
+    "birth": {
+      "iso": "1977-05-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Nicola Thost",
+      "text": "",
+      "story": {
+        "heading": "Den första olympiska mästarinnan i halfpipe",
+        "paragraphs": [
+          "Thost vann guld i damernas halfpipe i Nagano 1998 när snowboard gjorde OS-debut. Hon deltog även i Salt Lake City 2002."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/99716"
+    },
+    "photo": null
+  },
+  "117787": {
+    "name": "Matteo Tagliariol",
+    "sport": "Fencing",
+    "nocs": [
+      "ITA"
+    ],
+    "qid": "Q523477",
+    "birth": {
+      "iso": "1983-01-07",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Matteo Tagliariol",
+      "text": "",
+      "story": {
+        "heading": "Två medaljer i Peking",
+        "paragraphs": [
+          "Tagliariol vann individuellt OS-guld i värja i Peking 2008 och tog även brons med det italienska laget."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/118208"
+    },
+    "photo": null
+  },
+  "111660": {
+    "name": "Callum Skinner",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1027353",
+    "birth": {
+      "iso": "1992-08-20",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Callum Skinner",
+      "text": "",
+      "story": {
+        "heading": "Guld och silver på cykelbanan",
+        "paragraphs": [
+          "Skinner vann lag­sprint med Jason Kenny och Philip Hindes i Rio 2016, samt ett individuellt silver i sprint."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/134000"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
