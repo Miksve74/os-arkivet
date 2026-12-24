@@ -12,7 +12,10 @@ const verifiedFilms=[
  [['1976-Summer','1976-Winter'],'ZgYdEHiz30E','Montréal & Innsbruck 1976 – den gemensamma OS-filmen','Hela den officiella filmen om både sommarspelen i Montréal och vinterspelen i Innsbruck.'],
  ['1964-Summer','WHt0eAdCCns','Tokyo 1964 – den officiella OS-filmen','Hela den officiella filmen om sommarspelen i Tokyo.'],
  ['1956-Summer','EDA5BvvtDsM','Melbourne 1956 – den officiella OS-filmen','Den restaurerade officiella filmen om spelen i Melbourne.'],
- ['1948-Winter','WfaFnZ6sEnY','S:t Moritz 1948 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i S:t Moritz.']
+ ['1948-Winter','WfaFnZ6sEnY','S:t Moritz 1948 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i S:t Moritz.'],
+ ['1912-Summer','CvN6DD8fMJ4','Stockholm 1912 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i Stockholm.','Historisk återblick'],
+ ['1908-Summer','1A7IxdhuzhU','London 1908 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i London.','Historisk återblick'],
+ ['1904-Summer','VMLTQIfvehE','St Louis 1904 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i St Louis.','Historisk återblick']
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})
