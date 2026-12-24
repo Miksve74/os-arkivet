@@ -3501,6 +3501,128 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/112288"
     },
     "photo": null
+  },
+  "137006": {
+    "name": "Jorrit Bergsma",
+    "sport": "Speed Skating",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q4084036",
+    "birth": {
+      "iso": "1986-02-01",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jacob Jorrit Bergsma",
+      "Jorrit Bergsma"
+    ],
+    "curated": {
+      "title": "Jorrit Bergsma",
+      "text": "",
+      "story": {
+        "heading": "Fem medaljer i hastighetsåkning",
+        "paragraphs": [
+          "Bergsma vann 10 000 meter i Sotji 2014 och tog brons på 5 000 meter. Efter silvret på 10 000 meter 2018 tog han brons på samma distans och guld i massstart vid Milano Cortina 2026."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/128171"
+    },
+    "photo": null
+  },
+  "73175": {
+    "name": "Beezie Madden",
+    "sport": "Equestrianism",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q449891",
+    "birth": {
+      "iso": "1963-11-20",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Elizabeth \"Beezie\" Madden (Patton-)",
+      "Elizabeth Madden",
+      "Elizabeth Patton",
+      "Beezie Madden"
+    ],
+    "curated": {
+      "title": "Beezie Madden",
+      "text": "",
+      "story": {
+        "heading": "Fyra olympiska medaljer i banhoppning",
+        "paragraphs": [
+          "Madden vann lagguld i Aten 2004 och Peking 2008, där hon också tog individuellt brons. Hon deltog i London 2012 och tog lagsilver i Rio de Janeiro 2016."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/107020"
+    },
+    "photo": null
+  },
+  "30156": {
+    "name": "Mahé Drysdale",
+    "sport": "Rowing",
+    "nocs": [
+      "NZL"
+    ],
+    "qid": "Q372735",
+    "birth": {
+      "iso": "1978-11-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Alexander Mah Owens Drysdale",
+      "Alexander Mahé Owens Drysdale",
+      "Mahe Drysdale"
+    ],
+    "curated": {
+      "title": "Mahé Drysdale",
+      "text": "",
+      "story": {
+        "heading": "Två raka OS-guld i singelsculler",
+        "paragraphs": [
+          "Drysdale tog brons i singelsculler i Peking 2008 och vann därefter guld både i London 2012 och Rio de Janeiro 2016. Han debuterade på OS i Aten 2004."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/104358"
+    },
+    "photo": null
+  },
+  "114085": {
+    "name": "Kim St-Pierre",
+    "sport": "Ice Hockey",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q2666315",
+    "birth": {
+      "iso": "1978-12-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kim St-Pierre"
+    ],
+    "curated": {
+      "title": "Kim St-Pierre",
+      "text": "",
+      "story": {
+        "heading": "Tre olympiska guld som ishockeymålvakt",
+        "paragraphs": [
+          "St-Pierre tog guld med Kanada i Salt Lake City 2002, Turin 2006 och Vancouver 2010. Hon vann även fem VM-guld med Kanada."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/102085"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
