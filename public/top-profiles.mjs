@@ -4554,6 +4554,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/123233"
     },
     "photo": null
+  },
+  "142250": {
+    "name": "Connor Fields",
+    "sport": "Cycling",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q2993488",
+    "birth": {
+      "iso": "1992-09-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Connor Evan Fields"
+    ],
+    "curated": {
+      "title": "Connor Fields",
+      "text": "",
+      "story": {
+        "heading": "OS-guld i BMX i Rio",
+        "paragraphs": [
+          "Connor Fields vann OS-guld i BMX i Rio 2016 och representerade USA i London 2012, Rio 2016 och Tokyo 2020."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/126607"
+    },
+    "photo": null
+  },
+  "140206": {
+    "name": "Tom Shields",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q1027224",
+    "birth": {
+      "iso": "1991-07-11",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Thomas Allen \"Tom\" Shields",
+      "Thomas Allen Shields"
+    ],
+    "curated": {
+      "title": "Tom Shields",
+      "text": "",
+      "story": {
+        "heading": "Dubbla OS-guld i medleystafett",
+        "paragraphs": [
+          "Tom Shields vann guld med USA i herrarnas 4 × 100 meter medley både i Rio 2016 och Tokyo 2020."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/136369"
+    },
+    "photo": null
+  },
+  "122634": {
+    "name": "Anna Tunnicliffe",
+    "sport": "Sailing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q452577",
+    "birth": {
+      "iso": "1982-10-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Anna Tunnicliffe (-Funk)",
+      "Anna Tunnicliffe Funk"
+    ],
+    "curated": {
+      "title": "Anna Tunnicliffe",
+      "text": "",
+      "story": {
+        "heading": "Seglingsguld i Peking",
+        "paragraphs": [
+          "Anna Tunnicliffe vann OS-guld i Laser Radial i Peking 2008 och deltog även i London 2012."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/117767"
+    },
+    "photo": null
+  },
+  "64936": {
+    "name": "Patrizia Kummer",
+    "sport": "Snowboarding",
+    "nocs": [
+      "SUI"
+    ],
+    "qid": "Q458745",
+    "birth": {
+      "iso": "1987-10-16",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Patrizia Kummer",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i parallellstorslalom",
+        "paragraphs": [
+          "Patrizia Kummer vann OS-guld i snowboardens parallellstorslalom i Sotji 2014 och deltog även 2018 och 2022."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/128534"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){

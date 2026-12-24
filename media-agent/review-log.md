@@ -302,3 +302,16 @@ Mikael tested all six numbered production QA links and confirmed "Alla fungerar 
 - q_3q0Cj2nkM Olympic Games: Alberto Tomba (120913) Calgary 1988 slalom and giant slalom gold (1:39.47 and 2:06.37), one clip linked to slalom as primary event; both wins described.
 - Bwa5Bf656As Olympic Games: Kerri Strug Atlanta 1996 women's team all-around gold (115870). Existing exact 1996 Summer Gymnastics Women's Team All-Around clip already in catalog and retained without duplicate; actual user playback reconfirmed.
 Expected 197 unique media items (89 clips, 76 podcasts, 11 interviews, 21 documentaries across 23 edition dossiers). No publication of untested alternative _IDS5DxBC9Y or earlier rejected IDs.
+
+
+## 2026-12-24, hourly run 21:00 CET
+Four original Richard Parr Acast episodes; English publisher RSS (https://feeds.acast.com/public/shows/best), exact actual source iframe observed, advancing time, Pause confirmed. Identity mapping verified in batch39 source ledger for Fields and Shields; other two exact single archive IDs, DOB, NOC and Olympic event history matched against Olympedia and national federation/Team USA (QID exact P8286).
+
+| Athlete / canonical archive ID / QID | Original source | RSS duration | Playback |
+|---|---|---|---|
+| Connor Fields / 142250 (alias 35194) / Q2993488 | [Acast](https://shows.acast.com/best/episodes/58connorfields-bmxolympicchampion) | 41:48 | 00:01→00:04, paused |
+| Tom Shields / 140206 (alias 109727) / Q1027224 | [Acast](https://shows.acast.com/best/episodes/35-tom-shields--olympic-swimming-champion) | 34:58 | 00:01→00:03, paused |
+| Anna Tunnicliffe / 122634 / Q452577 | [Acast](https://shows.acast.com/best/episodes/38-anna-tunniclife--olympic-sailing-champion) | 27:13 | 00:00→00:03, paused |
+| Patrizia Kummer / 64936 / Q458745 | [Acast](https://shows.acast.com/best/episodes/90patriziakummer-snowboardolympicchampion) | 36:58 | 00:02→00:05, paused |
+
+Verification: [USA Cycling](https://usacycling.org/athlete/connor-fields), [Team USA Shields](https://www.teamusa.com/profiles/tom-shields), [Team USA Tunnicliffe](https://www.teamusa.com/profiles/anna-tunnicliffe), [FIS Olympic result](https://www.fis-ski.com/DB/general/results.html?raceid=11150&sectorcode=SB). No competition result changes. Phil Dalhausser remains held pending identity verification.
