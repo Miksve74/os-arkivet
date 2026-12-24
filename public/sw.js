@@ -1,4 +1,4 @@
-const C='os-arkivet-premium-46';
+const C='os-arkivet-premium-47';
 const shell=['./','./index.html','./premium.js','./result-page.mjs','./media-page.mjs','./media-page.css','./edition-films.mjs','./edition-films.css','./media-banner.webp','./profile-interviews.mjs','./result-index.json','./results-view.mjs','./athlete-profile.js','./biography-sources.mjs','./biography-translation.mjs','./biography-languages.mjs','./biographies/index.json','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.mjs','./game-images.mjs','./game-cards.css','./discover.mjs','./dossiers.mjs','./countries.mjs','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

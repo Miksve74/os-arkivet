@@ -177,3 +177,14 @@ Mikael requested a documentary section on each Games dossier and the same catalo
 - Lillehammer 1994 O7KofJh_bp4, full official winter film: https://www.youtube.com/watch?v=O7KofJh_bp4.
 - Athens 2004 gapat6kMlBU, full official film: https://www.youtube.com/watch?v=gapat6kMlBU.
 All are provider embeds only. Exact language and duration not inferred. Shared edition-films.mjs catalog; same item in Media and exact year-season game dossier, lazy player. Tests check prior 128 entries preserved (77 clips/40 podcasts/11 interviews), five unique films, 133 total, no year/season collision, no Stockholm/Melbourne collision, and lazy player lifecycle.
+
+**Production check, commit af16ebca (24 Dec 08:00 CET):** result coverage remained 7,021 event lists / 310,343 rows, 253 identity groups unchanged. All new public files exact, premium.js exact after result-asset versioning. Media UI showed 133 total and five documentaries, Lillehammer filter exactly one; edition=1994-Winter opened correct game dossier with a visible documentary navigation button and matching film, initially no player loaded. Mikael notified at 133, next 15-item routine increment at 148. Second five documentary QA candidates sent 07:56, not yet confirmed, see next-edition-films.md; staged multi-edition support in media-agent/next-films but not live. Do not claim 11 editions until confirmed and deployed.
+
+## 24 December 2026 08:01 CET — five more full films
+Mikael confirmed the exact second batch of production QA players: “De fem ovan funkar också som du bad mig testa”.
+- S:t Moritz 1948 WfaFnZ6sEnY official complete film: https://www.youtube.com/watch?v=WfaFnZ6sEnY.
+- Tokyo 1964 WHt0eAdCCns complete official film: https://www.youtube.com/watch?v=WHt0eAdCCns.
+- Montréal & Innsbruck 1976 ZgYdEHiz30E complete combined official film: https://www.youtube.com/watch?v=ZgYdEHiz30E. ONE film with two exact edition IDs and two filter options; both game dossiers.
+- Sydney 2000 7xHMsL6sSLQ full retrospective from Olympic Games channel: https://www.youtube.com/watch?v=7xHMsL6sSLQ (label retrospective, not another commissioned film).
+- Turin 2006 nUs1NMiO_sU complete official film: https://www.youtube.com/watch?v=nUs1NMiO_sU. Existing men's XC relay segment from 4319 to 4583 is preserved; distinct full-length film starts at zero.
+Label alignment S:t Moritz 1948, no duplicate filter label. Exact provider player tests only, no downloading/rehosting. No durations/languages guessed. Total 138 entries and 10 films across 11 editions pending production check.

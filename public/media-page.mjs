@@ -10,7 +10,7 @@ export function mediaEntries(){
 }
 export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='',query=''}={}){
  const q=normalized(query).trim().split(/\s+/).filter(Boolean)
- return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition)&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language].join(' ')).includes(word)))
+ return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition||item.editionLabels?.includes(edition))&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language].join(' ')).includes(word)))
 }
 const el=(tag,cls='',value='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;return node}
 export function mountMedia(host,{home,sportLabel,profile,event,game}){
@@ -34,7 +34,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   select.onchange=render;filters.append(wrapper);return select
  }
  filters.append(search)
- const year=makeSelect('OS','Alla spel',[...new Map(items.filter(i=>i.year&&i.edition).sort((a,b)=>b.year-a.year).map(i=>[i.edition,i.edition])).entries()])
+ const year=makeSelect('OS','Alla spel',[...new Map(items.filter(i=>i.year&&i.edition).sort((a,b)=>b.year-a.year).flatMap(i=>(i.editionLabels||[i.edition]).map(label=>[label,label]))).entries()])
  const sortNames=(a,b)=>a[1].localeCompare(b[1],'sv')
  const sport=makeSelect('Sport','Alla sporter',[...new Map(items.filter(i=>i.sport).map(i=>[i.sport,i.sportLabel])).entries()].sort(sortNames))
  const athlete=makeSelect('Idrottare','Alla idrottare',[...new Map(items.filter(i=>i.athleteId).map(i=>[i.athleteId,i.athlete])).entries()].sort(sortNames))
@@ -45,8 +45,8 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  const dialog=el('dialog','media-dialog');dialog.setAttribute('aria-labelledby','media-dialog-title')
  const close=el('button','media-close','Stäng ×');close.type='button';close.onclick=()=>dialog.close()
  const dialogHeader=el('div','media-dialog-header'),title=el('h2');title.id='media-dialog-title';dialogHeader.append(title,close)
- const player=el('div','media-player'),credit=el('p','media-credit'),related=el('button','media-related')
- related.type='button';dialog.append(dialogHeader,player,credit,related)
+ const player=el('div','media-player'),credit=el('p','media-credit'),related=el('div','media-related-links')
+ dialog.append(dialogHeader,player,credit,related)
  let opener=null
  dialog.addEventListener('close',()=>{player.replaceChildren();if(opener?.isConnected&&!host.hidden)opener.focus();opener=null})
  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
@@ -62,8 +62,15 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
    frame.src='https://www.youtube-nocookie.com/embed/'+item.id+'?'+params
   }
   player.replaceChildren();if(frame.hasAttribute('src'))player.append(frame);else player.append(el('p','','Inslaget kan inte spelas just nu.'))
-  related.hidden=!(item.key||item.athleteId||(item.editionId&&game));related.textContent=item.key?'Visa tävlingsresultat':item.editionId?'Visa OS-sidan':'Visa idrottarprofil'
-  related.onclick=()=>{dialog.close();if(item.key)event(item.key);else if(item.editionId&&game)game(item.editionId);else if(item.athleteId)profile(item.athleteId)}
+  related.replaceChildren()
+  function relatedButton(label,action){
+   const b=el('button','media-related',label);b.type='button';b.onclick=()=>{dialog.close();action()};related.append(b)
+  }
+  if(item.key)relatedButton('Visa tävlingsresultat',()=>event(item.key))
+  else if(item.editionId&&game){
+   const ids=item.editionIds||[item.editionId]
+   ids.forEach((id,i)=>relatedButton(ids.length>1?'Visa '+item.editionLabels[i]:'Visa OS-sidan',()=>game(id)))
+  }else if(item.athleteId)relatedButton('Visa idrottarprofil',()=>profile(item.athleteId))
   dialog.showModal();close.focus()
  }
  function render(){

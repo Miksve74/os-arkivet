@@ -3,22 +3,30 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ ['2006-Winter','nUs1NMiO_sU','Turin 2006 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i Turin.'],
  ['2004-Summer','gapat6kMlBU','Aten 2004 – den officiella OS-filmen','Hela den officiella filmen om sommarspelen i Aten.'],
+ ['2000-Summer','7xHMsL6sSLQ','Sydney 2000 – en olympisk återblick','En dokumentär om sommarspelen i Sydney med simning, cykling, ridsport, baseboll och friidrott.','Olympisk återblick'],
  ['1994-Winter','O7KofJh_bp4','Lillehammer 1994 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i Lillehammer.'],
  ['1992-Summer','ck2jpaLoOMA','Barcelona 1992 – den officiella OS-filmen','En längre återblick på sommarspelen, med flera av de stora olympiska profilerna.'],
  ['1988-Winter','Ddaw1TeQOfw','Calgary 1988 – den officiella OS-filmen','Den kompletta filmen med berättelser från idrottare och tränare vid vinterspelen.'],
- ['1956-Summer','EDA5BvvtDsM','Melbourne 1956 – den officiella OS-filmen','Den restaurerade officiella filmen om spelen i Melbourne.']
+ [['1976-Summer','1976-Winter'],'ZgYdEHiz30E','Montréal & Innsbruck 1976 – den gemensamma OS-filmen','Hela den officiella filmen om både sommarspelen i Montréal och vinterspelen i Innsbruck.'],
+ ['1964-Summer','WHt0eAdCCns','Tokyo 1964 – den officiella OS-filmen','Hela den officiella filmen om sommarspelen i Tokyo.'],
+ ['1956-Summer','EDA5BvvtDsM','Melbourne 1956 – den officiella OS-filmen','Den restaurerade officiella filmen om spelen i Melbourne.'],
+ ['1948-Winter','WfaFnZ6sEnY','S:t Moritz 1948 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i S:t Moritz.']
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})
+const editionLabel=game=>(game.city==='St Moritz'?'S:t Moritz':game.city)+' '+game.year
 export function listEditionFilms(){
- return verifiedFilms.map(([editionId,id,title,description])=>{
-  const game=editions.get(editionId)
-  if(!game||!/^[A-Za-z0-9_-]{11}$/.test(id))throw Error('Invalid edition film: '+editionId)
-  return {kind:'documentary',type:'video',editionId,year:Number(game.year),season:game.season,edition:game.city+' '+game.year,id,title,description,source:'Olympic Games · YouTube',start:0}
+ return verifiedFilms.map(([scope,id,title,description,label='Officiell OS-film',source='Olympic Games · YouTube'])=>{
+  const editionIds=Array.isArray(scope)?scope:[scope]
+  const games=editionIds.map(key=>editions.get(key))
+  if(games.some(g=>!g)||new Set(editionIds).size!==editionIds.length||!editionIds.length||!/^[A-Za-z0-9_-]{11}$/.test(id))throw Error('Invalid edition film: '+scope)
+  const editionLabels=games.map(editionLabel),game=games[0]
+  return {kind:'documentary',type:'video',editionId:editionIds[0],editionIds,editionLabels,year:Number(game.year),season:games.length===1?game.season:'',edition:editionLabels.join(' / '),id,title,description,label,source,start:0}
  })
 }
-export function filmsForEdition(id){return listEditionFilms().filter(f=>f.editionId===id)}
+export function filmsForEdition(id){return listEditionFilms().filter(f=>f.editionIds.includes(id))}
 const el=(tag,cls='',value='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=value;return n}
 export function mountEditionFilms(root,editionId){
  const items=filmsForEdition(editionId)
@@ -42,7 +50,7 @@ export function mountEditionFilms(root,editionId){
   button.setAttribute('aria-label','Spela: '+item.title)
   const visual=el('span','edition-film-visual'),img=el('img');img.src='https://i.ytimg.com/vi/'+item.id+'/hqdefault.jpg';img.alt='';img.loading='lazy';img.onerror=()=>img.remove()
   const icon=el('span','edition-film-icon','▶');icon.setAttribute('aria-hidden','true');visual.append(img,icon)
-  const copy=el('span','edition-film-copy');copy.append(el('span','edition-film-label','Officiell OS-film'),el('strong','',item.title),el('span','edition-film-description',item.description));button.append(visual,copy)
+  const copy=el('span','edition-film-copy');copy.append(el('span','edition-film-label',item.label),el('strong','',item.title),el('span','edition-film-description',item.description));button.append(visual,copy)
   button.onclick=()=>{
    if(active===button){close(true);return}
    close();active=button;button.setAttribute('aria-expanded','true')
