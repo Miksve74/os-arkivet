@@ -4760,6 +4760,98 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/114026"
     },
     "photo": null
+  },
+  "47578": {
+    "name": "Jeff Henderson",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q16209823",
+    "birth": {
+      "iso": "1989-02-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jeffrey \"Jeff\" Henderson"
+    ],
+    "curated": {
+      "title": "Jeff Henderson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/136249"
+    },
+    "photo": null
+  },
+  "96490": {
+    "name": "Jon Potter",
+    "sport": "Hockey",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q6271400",
+    "birth": {
+      "iso": "1963-11-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jonathan Nicholas Mark \"Jon\" Potter"
+    ],
+    "curated": {
+      "title": "Jon Potter",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/18841"
+    },
+    "photo": null
+  },
+  "92413": {
+    "name": "Keri-Anne Payne",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q444896",
+    "birth": {
+      "iso": "1987-12-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Keri-Anne Payne (-Carry)"
+    ],
+    "curated": {
+      "title": "Keri-Anne Payne",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/112295"
+    },
+    "photo": null
+  },
+  "100032": {
+    "name": "Robbie Renwick",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q924475",
+    "birth": {
+      "iso": "1988-07-21",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Robert Peter \"Robbie\" Renwick"
+    ],
+    "curated": {
+      "title": "Robbie Renwick",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/115571"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
