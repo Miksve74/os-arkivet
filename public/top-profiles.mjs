@@ -3979,6 +3979,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/51773"
     },
     "photo": null
+  },
+  "35653": {
+    "name": "Casey FitzRandolph",
+    "sport": "Speed Skating",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q1047201",
+    "birth": {
+      "iso": "1975-01-21",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Casey J. FitzRandolph"
+    ],
+    "curated": {
+      "title": "Casey FitzRandolph",
+      "text": "",
+      "story": {
+        "heading": "Olympisk sprintmästare",
+        "paragraphs": [
+          "FitzRandolph vann 500 meter i Salt Lake City 2002 på olympiskt rekord, 34,42 sekunder. Han deltog i tre vinter-OS från 1998 till 2006."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/99344"
+    },
+    "photo": null
+  },
+  "43139": {
+    "name": "Stefan Groothuis",
+    "sport": "Speed Skating",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q94374",
+    "birth": {
+      "iso": "1981-11-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Stefan Groothuis",
+      "text": "",
+      "story": {
+        "heading": "Guld på 1 000 meter",
+        "paragraphs": [
+          "Groothuis representerade Nederländerna vid tre vinter-OS. I Sotji 2014 vann han 1 000 meter och blev olympisk mästare."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/110740"
+    },
+    "photo": null
+  },
+  "38795": {
+    "name": "Denis Gargaud Chanut",
+    "sport": "Canoeing",
+    "nocs": [
+      "FRA"
+    ],
+    "qid": "Q3022693",
+    "birth": {
+      "iso": "1987-07-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Denis Gargaud",
+      "Denis Gargaud-Chanut"
+    ],
+    "curated": {
+      "title": "Denis Gargaud Chanut",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i kanotslalom",
+        "paragraphs": [
+          "Gargaud Chanut vann VM i C1-slalom 2011 och OS-guld i samma gren i Rio 2016."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/133830"
+    },
+    "photo": null
+  },
+  "51444": {
+    "name": "Misty Hyman",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q446833",
+    "birth": {
+      "iso": "1979-03-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Misty Dawn Marie Hyman",
+      "Misty Dawn Hyman Hovey"
+    ],
+    "curated": {
+      "title": "Misty Hyman",
+      "text": "",
+      "story": {
+        "heading": "Guld i fjärilsim",
+        "paragraphs": [
+          "Hyman vann 200 meter fjärilsim vid OS i Sydney 2000. Senare blev hon simtränare."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/93873"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
