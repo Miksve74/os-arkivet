@@ -3383,6 +3383,124 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/126527"
     },
     "photo": null
+  },
+  "150363": {
+    "name": "Cat Osterman",
+    "sport": "Softball",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q2941581",
+    "birth": {
+      "iso": "1983-04-16",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Cat Osterman",
+      "Catherine Leigh \"Cat\" Osterman"
+    ],
+    "curated": {
+      "title": "Cat Osterman",
+      "text": "",
+      "story": {
+        "heading": "Tre olympiska medaljer i softboll",
+        "paragraphs": [
+          "Osterman tog guld med USA i Aten 2004 och silver i Peking 2008. Hon återvände till OS i Tokyo 2020 och vann ytterligare ett silver."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/109144"
+    },
+    "photo": null
+  },
+  "139382": {
+    "name": "Katerina Stefanidi",
+    "sport": "Athletics",
+    "nocs": [
+      "GRE"
+    ],
+    "qid": "Q4696918",
+    "birth": {
+      "iso": "1990-02-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Aikaterini Stefanidi",
+      "Aikaterini \"Ekaterini\" Stefanidi"
+    ],
+    "curated": {
+      "title": "Katerina Stefanidi",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i stavhopp",
+        "paragraphs": [
+          "Stefanidi vann OS-guld i stavhopp i Rio 2016 med 4,85 meter. Hon blev världsmästare i London året därpå och tävlade även i OS 2012, 2020 och 2024."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/124669"
+    },
+    "photo": null
+  },
+  "113169": {
+    "name": "Rebecca Soni",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q230858",
+    "birth": {
+      "iso": "1987-03-18",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Rebecca Soni"
+    ],
+    "curated": {
+      "title": "Rebecca Soni",
+      "text": "",
+      "story": {
+        "heading": "Sex medaljer i bröstsim och medley",
+        "paragraphs": [
+          "Soni vann två raka OS-guld på 200 meter bröstsim, i Peking 2008 och London 2012, och tog ytterligare fyra medaljer inklusive guld i medleystafetten i London."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/115676"
+    },
+    "photo": null
+  },
+  "100455": {
+    "name": "Stephanie Rice",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q228660",
+    "birth": {
+      "iso": "1988-06-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Stephanie Louise \"Steph\" Rice"
+    ],
+    "curated": {
+      "title": "Stephanie Rice",
+      "text": "",
+      "story": {
+        "heading": "Tre OS-guld i Peking",
+        "paragraphs": [
+          "Rice vann 200 och 400 meter medley samt 4 × 200 meter frisim i Peking 2008. Alla tre segrarna hade världsrekordtid. Hon deltog även i London 2012."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/112288"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
