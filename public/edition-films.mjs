@@ -3,6 +3,9 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Mikael confirmed exact uploads on 24 December 2026 18:27 CET.
+ [['1932-Winter','1980-Winter'],'a2Nn1oYeJ3g','Lake Placid 1932 & 1980 – det olympiska arvet','Olympic Games och Jonathan Edwards berättar om Lake Placids olympiska arv efter de två vinterspelen.','Olympisk återblick'],
+ ['1952-Winter','0GH0OSgEVmM','Oslo 1952 – den historiska invigningen','Ett samtida nyhetsinslag från British Movietone om invigningen, förrättad av prinsessan Ragnhild.','Historisk journalfilm','British Movietone / AP Archive · YouTube'],
  // Verified by Mikael in the production QA player on 24 December 2026.
  ['1968-Summer','pVsQYRZgb10','Mexico City 1968 – den officiella OS-filmen','Hela den officiella filmen från sommarspelen i Mexico City.'],
  ['1968-Winter','PnwAYJWygYY','Grenoble 1968 – den officiella OS-filmen','Hela den officiella filmen från vinterspelen i Grenoble.'],
