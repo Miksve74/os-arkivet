@@ -1,5 +1,95 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "36935": {
+    "name": "Lucinda Fredericks",
+    "sport": "Equestrianism",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q441133",
+    "birth": {
+      "iso": "1965-09-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lucinda Fredericks (Murray-)"
+    ],
+    "curated": {
+      "title": "Lucinda Fredericks",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/111881"
+    },
+    "photo": null
+  },
+  "17697": {
+    "name": "Darren Campbell",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q549013",
+    "birth": {
+      "iso": "1973-09-12",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Darren Andrew Campbell"
+    ],
+    "curated": {
+      "title": "Darren Campbell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68938"
+    },
+    "photo": null
+  },
+  "35890": {
+    "name": "David Florence",
+    "sport": "Canoeing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1174439",
+    "birth": {
+      "iso": "1982-08-08",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "David Florence",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/116471"
+    },
+    "photo": null
+  },
+  "40368": {
+    "name": "Nick Gillingham",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1134364",
+    "birth": {
+      "iso": "1967-01-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Nicholas \"Nick\" Gillingham"
+    ],
+    "curated": {
+      "title": "Nick Gillingham",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/47268"
+    },
+    "photo": null
+  },
   "94406": {
     "name": "Michael Fred Phelps, II",
     "sport": "Swimming",
