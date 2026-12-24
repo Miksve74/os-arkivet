@@ -17,7 +17,7 @@ function loadVerifiedRepairs(){
    The 2024/2026 rules in applyVerifiedMedals remain unchanged.  This helper
    is also embedded verbatim into the generated production app. */
 function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
- const historical=patches.filter(c=>c.country_recovery===true&&c.year==='2020'&&c.season==='Summer');
+ const historical=patches.filter(c=>c.country_recovery===true&&((c.year==='2020'&&c.season==='Summer')||(['2018','2022'].includes(c.year)&&c.season==='Winter')));
  const ordinary=patches.filter(c=>!historical.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
@@ -56,15 +56,16 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const volleyballScopes=[["Beach Volleyball Beach Volleyball, Men", "https://digital.la84.org/digital/api/collection/p17103coll8/id/97767/download"], ["Beach Volleyball Beach Volleyball, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/97767/download"]];
  const tabletennisScopes=[["Table Tennis Doubles, Mixed", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"], ["Table Tennis Team, Men", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"], ["Table Tennis Team, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"]];
  const edits=[],seen=new Set(),targetCountries=new Map();
- const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
+ const edition=rows.filter(r=>(r.year==='2020'&&r.season==='Summer')||(['2018','2022'].includes(r.year)&&r.season==='Winter'));
+ const editionKey=(r,v)=>JSON.stringify([r.year,r.season,v]);
  const byId=new Map(),byName=new Map();
  for(const r of edition){
-  if(!byId.has(r.id))byId.set(r.id,[]);byId.get(r.id).push(r);
-  if(!byName.has(r.name))byName.set(r.name,new Set());byName.get(r.name).add(r.id);
+  if(!byId.has(editionKey(r,r.id)))byId.set(editionKey(r,r.id),[]);byId.get(editionKey(r,r.id)).push(r);
+  if(!byName.has(editionKey(r,r.name)))byName.set(editionKey(r,r.name),new Set());byName.get(editionKey(r,r.name)).add(r.id);
  }
  for(const c of historical){
-  const key=JSON.stringify([c.id,c.event]);
-  const person=byId.get(c.id)||[],nocs=new Set(person.map(r=>r.noc).filter(Boolean));
+  const key=JSON.stringify([c.year,c.season,c.id,c.event]);
+  const person=byId.get(editionKey(c,c.id))||[],nocs=new Set(person.map(r=>r.noc).filter(Boolean));
   const matches=person.filter(r=>r.name===c.name&&r.sport===c.sport&&r.event===c.event);
   const target=matches[0];
   const reject=reason=>result.unresolved.push({correction:c,reason});
@@ -84,13 +85,15 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const canoeScope=c.sport==='Canoeing'&&c.resultFile==='2020-summer-canoeing-v1.json'&&canoeScopes.some(([event,source])=>c.event===event&&c.source===source);
  const volleyballScope=c.sport==='Volleyball'&&c.resultFile==='2020-summer-volleyball-v1.json'&&volleyballScopes.some(([event,source])=>c.event===event&&c.source===source);
  const tabletennisScope=c.sport==='Table Tennis'&&c.resultFile==='2020-summer-table-tennis-v1.json'&&tabletennisScopes.some(([event,source])=>c.event===event&&c.source===source);
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope||divingScope||badmintonScope||tennisScope||gymnasticsScope||canoeScope||volleyballScope||tabletennisScope)||
+  const winterFigureScope=c.season==='Winter'&&c.sport==='Figure Skating'&&c.resultFile===c.year+'-winter-figure-skating-v1.json'&&[["2018", "Figure Skating Ice Dance, Mixed", "https://results.isu.org/results/season1718/owg2018/OWG2018_protocol.pdf#page=180"], ["2018", "Figure Skating Pairs, Mixed", "https://results.isu.org/results/season1718/owg2018/OWG2018_protocol.pdf#page=104"], ["2018", "Figure Skating Team, Mixed", "https://results.isu.org/results/season1718/owg2018/OWG2018_protocol.pdf#page=75"], ["2022", "Figure Skating Ice Dance, Mixed", "https://results.isu.org/results/season2122/owg2022/owg2022_protocol.pdf#page=128"], ["2022", "Figure Skating Pairs, Mixed", "https://results.isu.org/results/season2122/owg2022/owg2022_protocol.pdf#page=103"], ["2022", "Figure Skating Team, Mixed", "https://results.isu.org/results/season2122/owg2022/TEC001RS.htm"]].some(([year,event,source])=>c.year===year&&c.event===event&&c.source===source);
+  const tokyoScope=c.year==='2020'&&c.season==='Summer'&&(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope||divingScope||badmintonScope||tennisScope||gymnasticsScope||canoeScope||volleyballScope||tabletennisScope);
+  if(c.action!=='update'||!(tokyoScope||winterFigureScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
-    seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
-    (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){
+    seen.has(key)||matches.length!==1||byName.get(editionKey(c,c.name))?.size!==1||
+    (targetCountries.has(editionKey(c,c.id))&&targetCountries.get(editionKey(c,c.id))!==c.noc)){
     reject('unverified historical relay identity or scope');continue
   }
-  seen.add(key);targetCountries.set(c.id,c.noc);
+  seen.add(key);targetCountries.set(editionKey(c,c.id),c.noc);
   if(target.noc===c.noc&&target.medal===c.medal&&nocs.size===1&&nocs.has(c.noc)){result.already++;continue}
   if(nocs.size!==0||target.noc||target.medal||target.team&&target.team!==c.noc){
     reject('historical relay country or medal conflict');continue
