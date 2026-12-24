@@ -30,3 +30,7 @@ repeat a name-only merge. Audit the result supplements and source rows first.
 * Cheryl Bernard (10680 / 150285): resolved in batch 21. Canadian NOC
   confirms 2018 alternate with no game action, 2010 silver. Preserve raw
   records and keep the non-start distinction in result presentation.
+
+### Batch 22 – 2026-12-24
+Ten verified identities with complete career medal totals: Marte Olsbu Røiseland (7), Tiril Eckhoff (8), Inès Boubakri (1), Jovana Stevanović (1), Olli Määttä (2), Diana Taurasi (6), Max Whitlock (6), Sue Bird (5), Sarah Sjöström (6), Jin Jong-Oh (6). Sarah's existing curated profile ID is retained. Exact dates and independent NOC/federation records in registry. Lower-score medalist candidates with exact career totals prioritised while higher-scoring medal inconsistencies remain held.
+Repaired all 21 missing individual medals in the 2018 and 2022 biathlon mixed relays using the two IBU official results PDFs and matching preserved result-supplement IDs, NOC, names and medal valours. All 24 podium entries (12 per edition) now accounted for, including previously verified three entries. No supplementary result rows modified. The 2022 ROC bronze is corroborated by the IBU's official race report. Other medal-count discrepancies are not assumed corrected: e.g. Anaïs Chevalier-Bouchet (three IDs), Tarjei Bø, Jason Kenny (9 official vs 8 archive), Emily Seebohm (7 vs 6), Michael Mørkøv (3 vs 2), Sándor Tótka (Paris silver missing or separate ID), and Biles (two curated profile IDs).
