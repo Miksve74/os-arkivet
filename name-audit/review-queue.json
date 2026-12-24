@@ -469,17 +469,17 @@
         "raw_name_collision"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "date": "2026-12-24",
-        "candidate": "Chloé Dufour-Lapointe",
         "birth_date": "1991-12-02",
+        "candidate": "Chloé Dufour-Lapointe",
+        "date": "2026-12-24",
+        "decision": "Keep open: external name and CAN freestyle skiing 2010 scope confirmed; raw ID collision unresolved; no registry promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/118955",
           "https://olympique.ca/team-canada/chloe-dufour-lapointe/"
-        ],
-        "decision": "Keep open: external name and CAN freestyle skiing 2010 scope confirmed; raw ID collision unresolved; no registry promotion."
-      }
+        ]
+      },
+      "status": "open"
     },
     "CAN:66089": {
       "candidates": [
@@ -12494,5 +12494,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-24T13:27:20.637105+00:00"
+  "updated": "2026-12-24T15:27:29.784432+00:00"
 }
