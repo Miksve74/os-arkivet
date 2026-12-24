@@ -2822,6 +2822,130 @@ export const topProfiles={
       "iso": "2016-06-03",
       "precision": 11
     }
+  },
+  "1673": {
+    "name": "John Akii-Bua",
+    "sport": "Athletics",
+    "nocs": [
+      "UGA"
+    ],
+    "qid": "Q372259",
+    "birth": {
+      "iso": "1949-12-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "John Akii-Bua"
+    ],
+    "curated": {
+      "title": "John Akii-Bua",
+      "text": "",
+      "story": {
+        "heading": "Ugandas första OS-guld",
+        "paragraphs": [
+          "Akii-Bua vann 400 meter häck i München 1972 på världsrekordtiden 47,82. Han blev därmed Ugandas första olympiska mästare."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/77062"
+    },
+    "photo": null,
+    "death": {
+      "iso": "1997-06-20",
+      "precision": 11
+    }
+  },
+  "39332": {
+    "name": "Anton Geesink",
+    "sport": "Judo",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q536992",
+    "birth": {
+      "iso": "1934-04-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Antonius Johannes \"Anton\" Geesink"
+    ],
+    "curated": {
+      "title": "Anton Geesink",
+      "text": "",
+      "story": {
+        "heading": "Judo i Tokyo 1964",
+        "paragraphs": [
+          "Geesink vann herrarnas öppna viktklass när judo för första gången stod på det olympiska programmet. I finalen besegrade han japanen Akio Kaminaga."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/33766"
+    },
+    "photo": null,
+    "death": {
+      "iso": "2010-08-27",
+      "precision": 11
+    }
+  },
+  "6890": {
+    "name": "Donovan Bailey",
+    "sport": "Athletics",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q311048",
+    "birth": {
+      "iso": "1967-12-16",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Donovan Bailey"
+    ],
+    "curated": {
+      "title": "Donovan Bailey",
+      "text": "",
+      "story": {
+        "heading": "9,84 sekunder i Atlanta",
+        "paragraphs": [
+          "Bailey vann 100 meter i Atlanta 1996 på dåvarande världsrekordet 9,84 sekunder. Han ingick också i Kanadas segrande lag i 4 × 100 meter."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/65955"
+    },
+    "photo": null
+  },
+  "115870": {
+    "name": "Kerri Strug",
+    "sport": "Gymnastics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q465671",
+    "birth": {
+      "iso": "1977-11-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kerri Allyson Strug (-Fischer)"
+    ],
+    "curated": {
+      "title": "Kerri Strug",
+      "text": "",
+      "story": {
+        "heading": "Det amerikanska lagguldet i Atlanta",
+        "paragraphs": [
+          "Strug tog lagbrons i Barcelona 1992. Fyra år senare ingick hon i det amerikanska laget som vann lagmångkampen i Atlanta, där hennes sista hopp blev särskilt uppmärksammat."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/29291"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
