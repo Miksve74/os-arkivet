@@ -6,3 +6,27 @@
   The result supplement already reflected the IOC decision.
 * Ingvild Flugstad Østberg (136592 / 89896): three career medals,
   missing 2018 relay gold restored from the verified FIS supplement.
+
+## 2026-12-24: still held for separate result/role review
+These are plausible same-person pairs, not rejected identity matches. Do not
+repeat a name-only merge. Audit the result supplements and source rows first.
+
+* Elīza Tīruma-Cauce (120492 / 136714): 2014 bronze exists, but
+  2022 mixed relay medal is blank in archive. [Latvian NOC](https://tokija2020.olimpiade.lv/olimpietis/605)
+  confirms Beijing bronze, same identity and birth date. Review exact relay
+  result and all team members before merging.
+* Ramon Zenhäusern (134347 / 135693): archive only has 2018 slalom
+  silver. [Olympedia](https://www.olympedia.org/athletes/128464)
+  confirms 2018 mixed team gold as well; verify and repair this event first.
+* Marte Olsbu Røiseland (136036 / 143568): archive medal total five,
+  official [IBU retirement report](https://www.biathlonworld.com/news/olsbu-roeiseland-announces-retirement/3Wekf2bawDTTBGI0W6CDUL)
+  and [Beijing athlete profile](https://stacy.olympics.com/beijing-2022/olympic-games/en/results/biathlon/athlete-profile-n1031950-marte-olsbu-roeiseland.htm)
+  confirm 2018 mixed relay silver and 2022 mixed relay gold; each archive
+  team row is blank. Repair verified result rows before the identity merge.
+* Dejan Savić (106231 / 152514): 2020 archive row carries athlete gold,
+  but [Olympedia](https://www.olympedia.org/athletes/55049) distinguishes
+  competitive career from Olympic coaching. Do not count coach's medal in
+  athlete ranking; check official Tokyo roster and coach role before any merge.
+* Cheryl Bernard (10680 / 150285): resolved in batch 21. Canadian NOC
+  confirms 2018 alternate with no game action, 2010 silver. Preserve raw
+  records and keep the non-start distinction in result presentation.
