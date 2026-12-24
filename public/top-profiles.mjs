@@ -3151,6 +3151,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/115617"
     },
     "photo": null
+  },
+  "14462": {
+    "name": "Tim Brabants",
+    "sport": "Canoeing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2521890",
+    "birth": {
+      "iso": "1977-01-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jules Timothy \"Tim\" Brabants"
+    ],
+    "curated": {
+      "title": "Tim Brabants",
+      "text": "",
+      "story": {
+        "heading": "Storbritanniens första OS-guld i kanot",
+        "paragraphs": [
+          "Brabants vann K1 1000 meter i Peking 2008, där han även tog brons på 500 meter. Han hade tidigare tagit OS-brons på 1000 meter i Sydney 2000."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/90177"
+    },
+    "photo": null
+  },
+  "34819": {
+    "name": "Gigi Fernández",
+    "sport": "Tennis",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q233332",
+    "birth": {
+      "iso": "1964-02-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Beatriz Cristina \"Gigi\" Fernandez"
+    ],
+    "curated": {
+      "title": "Gigi Fernández",
+      "text": "",
+      "story": {
+        "heading": "Dubbla OS-guld i tennis",
+        "paragraphs": [
+          "Fernández vann damdubbel vid OS i Barcelona 1992 och Atlanta 1996 tillsammans med Mary Joe Fernández. Under karriären vann hon dessutom 17 Grand Slam-titlar i dubbel."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/2727"
+    },
+    "photo": null
+  },
+  "36650": {
+    "name": "Susan Francia",
+    "sport": "Rowing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q227400",
+    "birth": {
+      "iso": "1982-11-08",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Zsuzsanna \"Susan\" Francia"
+    ],
+    "curated": {
+      "title": "Susan Francia",
+      "text": "",
+      "story": {
+        "heading": "Två raka OS-guld i åttan",
+        "paragraphs": [
+          "Francia var medlem i USA:s segrande damåtta vid OS i Peking 2008 och London 2012. Hon vann även fem VM-guld under karriären."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/117999"
+    },
+    "photo": null
+  },
+  "106981": {
+    "name": "Gregor Schlierenzauer",
+    "sport": "Ski Jumping",
+    "nocs": [
+      "AUT"
+    ],
+    "qid": "Q217522",
+    "birth": {
+      "iso": "1990-01-07",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Gregor Schlierenzauer"
+    ],
+    "curated": {
+      "title": "Gregor Schlierenzauer",
+      "text": "",
+      "story": {
+        "heading": "Fyra OS-medaljer i backhoppning",
+        "paragraphs": [
+          "Schlierenzauer vann lagguld och två individuella brons i Vancouver 2010 samt lagsilver i Sotji 2014. Han vann 53 individuella världscuptävlingar under karriären."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/119523"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
