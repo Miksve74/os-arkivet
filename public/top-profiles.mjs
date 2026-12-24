@@ -4670,6 +4670,96 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/128534"
     },
     "photo": null
+  },
+  "126103": {
+    "name": "Annie Vernon",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q452883",
+    "birth": {
+      "iso": "1982-09-01",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Annabel Morwenna \"Annie\" Vernon"
+    ],
+    "curated": {
+      "title": "Annie Vernon",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/117936"
+    },
+    "photo": null
+  },
+  "77349": {
+    "name": "Liz McColgan",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q261792",
+    "birth": {
+      "iso": "1964-05-24",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Elizabeth \"Liz\" McColgan (Lynch-, -Nuttall)"
+    ],
+    "curated": {
+      "title": "Liz McColgan",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68715"
+    },
+    "photo": null
+  },
+  "115534": {
+    "name": "Etienne Stott",
+    "sport": "Canoeing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2521923",
+    "birth": {
+      "iso": "1979-06-30",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Etienne Stott",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/123204"
+    },
+    "photo": null
+  },
+  "49791": {
+    "name": "Ellen Hoog",
+    "sport": "Hockey",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q433155",
+    "birth": {
+      "iso": "1986-03-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Ellen Marijn Hoog"
+    ],
+    "curated": {
+      "title": "Ellen Hoog",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/114026"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
