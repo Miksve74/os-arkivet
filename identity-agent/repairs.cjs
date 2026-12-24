@@ -12,4 +12,60 @@ function loadVerifiedRepairs(){
  }
  return patches;
 }
-module.exports={loadVerifiedRepairs};
+/* The exact official Tokyo relay roster is permitted to recover a missing
+   country anchor only on an existing, unique, previously verified medal row.
+   The 2024/2026 rules in applyVerifiedMedals remain unchanged.  This helper
+   is also embedded verbatim into the generated production app. */
+function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
+ const historical=patches.filter(c=>c.country_recovery===true&&c.year==='2020'&&c.season==='Summer');
+ const ordinary=patches.filter(c=>!historical.includes(c));
+ const result={updated:0,added:0,already:0,unresolved:[]};
+ const events=new Set([
+  'Swimming 4 × 100 metres Freestyle Relay, Men',
+  'Swimming 4 × 200 metres Freestyle Relay, Men',
+  'Swimming 4 × 100 metres Medley Relay, Men',
+  'Swimming 4 × 100 metres Freestyle Relay, Women',
+  'Swimming 4 × 200 metres Freestyle Relay, Women',
+  'Swimming 4 × 100 metres Medley Relay, Women',
+  'Swimming 4 × 100 metres Medley Relay, Mixed'
+ ]);
+ const edits=[],seen=new Set(),targetCountries=new Map();
+ const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
+ const byId=new Map(),byName=new Map();
+ for(const r of edition){
+  if(!byId.has(r.id))byId.set(r.id,[]);byId.get(r.id).push(r);
+  if(!byName.has(r.name))byName.set(r.name,new Set());byName.get(r.name).add(r.id);
+ }
+ for(const c of historical){
+  const key=JSON.stringify([c.id,c.event]);
+  const person=byId.get(c.id)||[],nocs=new Set(person.map(r=>r.noc).filter(Boolean));
+  const matches=person.filter(r=>r.name===c.name&&r.sport===c.sport&&r.event===c.event);
+  const target=matches[0];
+  const reject=reason=>result.unresolved.push({correction:c,reason});
+  // Every source/location/identity/event requirement must match exactly.
+  if(c.action!=='update'||c.sport!=='Swimming'||!events.has(c.event)||
+    c.resultFile!=='2020-summer-swimming-v1.json'||
+    c.source!=='https://digital.la84.org/digital/collection/p17103coll8/id/87056/'||
+    !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
+    seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
+    (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){
+    reject('unverified historical relay identity or scope');continue
+  }
+  seen.add(key);targetCountries.set(c.id,c.noc);
+  if(target.noc===c.noc&&target.medal===c.medal&&nocs.size===1&&nocs.has(c.noc)){result.already++;continue}
+  if(nocs.size!==0||target.noc||target.medal||target.team&&target.team!==c.noc){
+    reject('historical relay country or medal conflict');continue
+  }
+  edits.push([target,c]);
+ }
+ // Apply the historical country-recovery set atomically, on exact original
+ // blank-NOC/blank-medal rows only. Never partly apply a conflicting roster.
+ if(!result.unresolved.length){
+  for(const [r,c] of edits){r.noc=c.noc;r.medal=c.medal;if(!r.team)r.team=c.noc;result.updated++}
+ }
+ const regular=applyVerifiedMedals(rows,ordinary);
+ result.updated+=regular.updated;result.added+=regular.added;result.already+=regular.already;
+ result.unresolved.push(...regular.unresolved);
+ return result;
+}
+module.exports={loadVerifiedRepairs,applyVerifiedIdentityRepairs};

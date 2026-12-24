@@ -21,7 +21,7 @@ function prepare(base,corrections){
   const result=api[fn](records,...args);assert.equal(result.unresolved.length,0,'Failed '+fn);
  }
  const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('./reallocations.cjs');const reallocationAudit=applyVerifiedEventReallocations(records,loadVerifiedReallocations());assert.deepEqual(reallocationAudit.unresolved,[]);
- const repairs=require('./repairs.cjs').loadVerifiedRepairs();const repairAudit=api.applyVerifiedMedals(records,repairs);assert.equal(repairAudit.unresolved.length,0,'Identity-related result repairs failed');
+ const {loadVerifiedRepairs,applyVerifiedIdentityRepairs}=require('./repairs.cjs');const repairs=loadVerifiedRepairs();const repairAudit=applyVerifiedIdentityRepairs(records,repairs,api.applyVerifiedMedals);assert.equal(repairAudit.unresolved.length,0,'Identity-related result repairs failed');
  const profiles=new Function(fs.readFileSync('public/top-profiles.mjs','utf8').replaceAll('export ','')+';return topProfiles;')();
  const nameData=JSON.parse(slice('const verifiedResultNames=','\nfunction applyResultNameCorrections(').slice('const verifiedResultNames='.length).trim().replace(/;$/,''));
  const {frontProfilePatches}=require('../data-validation/front_profile_patches.cjs');

@@ -1,7 +1,7 @@
 "use strict";
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {applyVerifiedIdentityMerges,injectIdentityRegistry}=require('../identity-agent/merge-core.cjs');
-const {loadVerifiedRepairs}=require('../identity-agent/repairs.cjs');
+const {loadVerifiedRepairs,applyVerifiedIdentityRepairs}=require('../identity-agent/repairs.cjs');
 const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('../identity-agent/reallocations.cjs');
 const registry=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8')),repairs=loadVerifiedRepairs(),reallocations=loadVerifiedReallocations();
 const html=fs.readFileSync('public/index.html','utf8');
@@ -31,13 +31,14 @@ assert(records.length>300000);
 const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
 for(const [fn,args] of [
  ['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...corrections]]],
- ['applyVerifiedVancouverBiathlonMedals',[]],['applyVerifiedMedals',[repairs]],['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
+ ['applyVerifiedVancouverBiathlonMedals',[]],['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
 ]){
  const result=api[fn](records,...args);
  // Name patches can describe names in other source editions; match the browser's behaviour.
  if(fn!=='applyResultNameCorrections')assert.equal(result.unresolved.length,0,`Failed ${fn}`);
 }
 const reallocationAudit=applyVerifiedEventReallocations(records,reallocations);assert.deepEqual(reallocationAudit.unresolved,[]);
+const repairAudit=applyVerifiedIdentityRepairs(records,repairs,api.applyVerifiedMedals);assert.deepEqual(repairAudit.unresolved,[]);
 const profilesSource=fs.readFileSync('public/top-profiles.mjs','utf8');
 const profiles=new Function(profilesSource.replaceAll('export ','')+';return topProfiles;')();
 const {frontProfilePatches}=require('./front_profile_patches.cjs');
