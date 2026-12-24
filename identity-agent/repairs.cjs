@@ -37,6 +37,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const athleticsBook="https://digital.la84.org/digital/api/collection/p17103coll8/id/88278/download";
  const athleticsMensRelay="Athletics 4 × 100 metres Relay, Men";
  const athleticsMensSource="https://worldathletics.org/competition/calendar-results/results/7132391?eventId=204593&gender=M";
+ const equestrianEvents=new Set(["Equestrian Dressage Team, Open", "Equestrian Eventing Team, Open", "Equestrian Jumping Team, Open"]);
+ const equestrianSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/89698/download";
  const edits=[],seen=new Set(),targetCountries=new Map();
  const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
  const byId=new Map(),byName=new Map();
@@ -55,7 +57,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   const trackScope=c.sport==='Cycling'&&trackEvents.has(c.event)&&c.resultFile==='2020-summer-cycling-v1.json'&&c.source===trackSource;
   const rowingScope=c.sport==='Rowing'&&rowingEvents.has(c.event)&&c.resultFile==='2020-summer-rowing-v1.json'&&c.source===rowingSource;
   const athleticsScope=c.sport==='Athletics'&&c.resultFile==='2020-summer-athletics-v1.json'&&((athleticsEvents.has(c.event)&&c.source===athleticsBook)||(c.event===athleticsMensRelay&&c.source===athleticsMensSource));
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope)||
+  const equestrianScope=c.sport==='Equestrianism'&&equestrianEvents.has(c.event)&&c.resultFile==='2020-summer-equestrianism-v1.json'&&c.source===equestrianSource;
+  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
     seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
     (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){
