@@ -3744,6 +3744,123 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/69416"
     },
     "photo": null
+  },
+  "37179": {
+    "name": "Tanja Frieden",
+    "sport": "Snowboarding",
+    "nocs": [
+      "SUI"
+    ],
+    "qid": "Q435769",
+    "birth": {
+      "iso": "1976-02-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Tanja Frieden"
+    ],
+    "curated": {
+      "title": "Tanja Frieden",
+      "text": "",
+      "story": {
+        "heading": "OS-guld i snowboardcross",
+        "paragraphs": [
+          "Frieden blev olympisk mästare i damernas snowboardcross när grenen debuterade på OS i Turin 2006."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/110949"
+    },
+    "photo": null
+  },
+  "40586": {
+    "name": "Dominique Gisin",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "SUI"
+    ],
+    "qid": "Q240846",
+    "birth": {
+      "iso": "1985-06-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Dominique Gisin"
+    ],
+    "curated": {
+      "title": "Dominique Gisin",
+      "text": "",
+      "story": {
+        "heading": "Delat OS-guld i störtlopp",
+        "paragraphs": [
+          "Gisin delade OS-guldet med Tina Maze i damernas störtlopp i Sotji 2014 efter att ha fått exakt samma sluttid. Hon tävlade även i Vancouver 2010."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/118351"
+    },
+    "photo": null
+  },
+  "111923": {
+    "name": "Brandon Slay",
+    "sport": "Wrestling",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q4957070",
+    "birth": {
+      "iso": "1975-10-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Brandon Douglas Slay",
+      "Brandon Slay"
+    ],
+    "curated": {
+      "title": "Brandon Slay",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i fristilsbrottning",
+        "paragraphs": [
+          "Slay tog OS-guld i fristil 76 kg i Sydney 2000 efter att den ursprunglige segraren Alexander Leipold diskvalificerats för dopning. Slay fortsatte därefter som tränare."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/95180"
+    },
+    "photo": null
+  },
+  "76635": {
+    "name": "Mario Matt",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "AUT"
+    ],
+    "qid": "Q550685",
+    "birth": {
+      "iso": "1979-04-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Mario Matt"
+    ],
+    "curated": {
+      "title": "Mario Matt",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i slalom",
+        "paragraphs": [
+          "Matt vann OS-guld i herrarnas slalom i Sotji 2014. Han hade tidigare tävlat vid Turin 2006 och vunnit två individuella VM-guld i slalom."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/110092"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
