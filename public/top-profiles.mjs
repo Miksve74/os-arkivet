@@ -3267,6 +3267,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/119523"
     },
     "photo": null
+  },
+  "123671": {
+    "name": "Jochem Uytdehaage",
+    "sport": "Speed Skating",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q497747",
+    "birth": {
+      "iso": "1976-07-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jochem Simon Uytdehaage"
+    ],
+    "curated": {
+      "title": "Jochem Uytdehaage",
+      "text": "",
+      "story": {
+        "heading": "Två världsrekord och två OS-guld",
+        "paragraphs": [
+          "Uytdehaage satte världsrekord på både 5 000 och 10 000 meter när han tog guld i Salt Lake City 2002. Han vann också silver på 1 500 meter."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/100951"
+    },
+    "photo": null
+  },
+  "82932": {
+    "name": "Eve Muirhead",
+    "sport": "Curling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q442730",
+    "birth": {
+      "iso": "1990-04-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Eve Muirhead"
+    ],
+    "curated": {
+      "title": "Eve Muirhead",
+      "text": "",
+      "story": {
+        "heading": "Från OS-brons till OS-guld",
+        "paragraphs": [
+          "Muirhead var skipper för Storbritanniens lag som tog brons i Sotji 2014 och guld i Peking 2022. Hon tävlade i fyra vinter-OS."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/118887"
+    },
+    "photo": null
+  },
+  "69883": {
+    "name": "Kristine Lilly",
+    "sport": "Football",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q166207",
+    "birth": {
+      "iso": "1971-07-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kristine Marie Lilly (-Heavey)"
+    ],
+    "curated": {
+      "title": "Kristine Lilly",
+      "text": "",
+      "story": {
+        "heading": "Två OS-guld och två VM-titlar",
+        "paragraphs": [
+          "Lilly vann OS-guld med USA i Atlanta 1996 och Aten 2004 samt silver i Sydney 2000. Hon gjorde 130 landslagsmål och spelade 354 landskamper."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/27679"
+    },
+    "photo": null
+  },
+  "73221": {
+    "name": "Tianna Bartoletta",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q256571",
+    "birth": {
+      "iso": "1985-08-30",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Tianna Madison-Bartoletta"
+    ],
+    "curated": {
+      "title": "Tianna Bartoletta",
+      "text": "",
+      "story": {
+        "heading": "Tre olympiska guld",
+        "paragraphs": [
+          "Bartoletta vann 4 × 100 meter med USA i London 2012 och Rio 2016, där hon också blev olympisk mästare i längdhopp med 7,17 meter."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/126527"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
