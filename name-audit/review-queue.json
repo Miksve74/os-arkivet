@@ -403,6 +403,34 @@
       "registry_present": false,
       "status": "open"
     },
+    "CAF:90053": {
+      "candidates": [
+        {
+          "birthYear": 1962,
+          "evidence": "exact dropped-non-ASCII signature, compatible age, NOC and sport",
+          "id": "90053",
+          "medalist": false,
+          "name": "Joseph Dieudonné Ouagon",
+          "noc": "CAF",
+          "olympediaId": "6790",
+          "original": "Joseph-Dieudonn Ouagon",
+          "reason": "punctuation_or_order_change",
+          "season": "Summer",
+          "source": "http://www.wikidata.org/entity/Q16194740",
+          "sport": "Basketball",
+          "year": "1988"
+        }
+      ],
+      "first_seen": "2026-12-24T09:18:37.084143+00:00",
+      "id": "90053",
+      "last_seen": "2026-12-24T09:18:37.084143+00:00",
+      "noc": "CAF",
+      "reasons": [
+        "punctuation_or_order_change"
+      ],
+      "registry_present": false,
+      "status": "open"
+    },
     "CAN:30453": {
       "candidates": [
         {
@@ -12434,5 +12462,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-24T02:31:18.844281+00:00"
+  "updated": "2026-12-24T09:18:37.084143+00:00"
 }
