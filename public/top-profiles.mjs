@@ -3035,6 +3035,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/29266"
     },
     "photo": null
+  },
+  "17857": {
+    "name": "Fabian Cancellara",
+    "sport": "Cycling",
+    "nocs": [
+      "SUI"
+    ],
+    "qid": "Q188197",
+    "birth": {
+      "iso": "1981-03-18",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Fabian Cancellara"
+    ],
+    "curated": {
+      "title": "Fabian Cancellara",
+      "text": "",
+      "story": {
+        "heading": "Två olympiska tempoguld",
+        "paragraphs": [
+          "Cancellara vann tempo i Peking 2008 och Rio 2016, samt silver i linjeloppet i Peking. Han tog dessutom fyra VM-guld i tempo."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/103662"
+    },
+    "photo": null
+  },
+  "74318": {
+    "name": "Julia Mancuso",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q10089",
+    "birth": {
+      "iso": "1984-03-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Julia Marie Mancuso (-Fish)"
+    ],
+    "curated": {
+      "title": "Julia Mancuso",
+      "text": "",
+      "story": {
+        "heading": "Guld i storslalom i Turin",
+        "paragraphs": [
+          "Mancuso vann storslalom i Turin 2006 och tog två silver i Vancouver 2010. Vid OS i Sotji 2014 tog hon brons i superkombination."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/101440"
+    },
+    "photo": null
+  },
+  "21814": {
+    "name": "Kelly Clark",
+    "sport": "Snowboarding",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q270331",
+    "birth": {
+      "iso": "1983-07-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kelly Clark"
+    ],
+    "curated": {
+      "title": "Kelly Clark",
+      "text": "",
+      "story": {
+        "heading": "Fem vinter-OS i halfpipe",
+        "paragraphs": [
+          "Clark vann halfpipe i Salt Lake City 2002 och tog OS-brons i Vancouver 2010 och Sotji 2014. Hon tävlade i fem vinter-OS."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/101100"
+    },
+    "photo": null
+  },
+  "1017": {
+    "name": "Nathan Adrian",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q285240",
+    "birth": {
+      "iso": "1988-12-07",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Nathan Ghar-Jun Adrian"
+    ],
+    "curated": {
+      "title": "Nathan Adrian",
+      "text": "",
+      "story": {
+        "heading": "Åtta OS-medaljer i simning",
+        "paragraphs": [
+          "Adrian vann 100 meter frisim i London 2012. Han tog åtta olympiska medaljer från Peking 2008 till Rio 2016, varav fem guld."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/115617"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
