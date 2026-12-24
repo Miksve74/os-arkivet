@@ -3,6 +3,10 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Mikael verified these exact embeds on 24 December 2026 19:55 CET.
+ ['1960-Winter','Dk-W8ZEnlwA','Squaw Valley 1960 – historiska bilder från vinterspelen','Originalmaterial från den lokala TV-stationen KCRA, bevarat av Center for Sacramento History. Invigning, tävlingar och folkliv från vinterspelen.','Historisk journalfilm','Center for Sacramento History · YouTube'],
+ ['1972-Winter','y-G2G61loOo','Sapporo 1972 – den historiska invigningen','Ett samtida nyhetsinslag från British Movietone om invigningen av de elfte olympiska vinterspelen.','Historisk journalfilm','British Movietone / AP Archive · YouTube'],
+ ['1960-Summer','89VCuVYRSKw','Rom 1960 – invigningen och de första tävlingarna','Ett samtida nyhetsinslag från British Movietone om invigningen, simning och simhopp i Rom.','Historisk journalfilm','British Movietone / AP Archive · YouTube'],
  // Mikael confirmed exact uploads on 24 December 2026 18:27 CET.
  [['1932-Winter','1980-Winter'],'a2Nn1oYeJ3g','Lake Placid 1932 & 1980 – det olympiska arvet','Olympic Games och Jonathan Edwards berättar om Lake Placids olympiska arv efter de två vinterspelen.','Olympisk återblick'],
  ['1952-Winter','0GH0OSgEVmM','Oslo 1952 – den historiska invigningen','Ett samtida nyhetsinslag från British Movietone om invigningen, förrättad av prinsessan Ragnhild.','Historisk journalfilm','British Movietone / AP Archive · YouTube'],

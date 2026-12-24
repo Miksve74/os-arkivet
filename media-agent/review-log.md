@@ -292,3 +292,13 @@ Original Acast episode source and RSS metadata verified, exact player UUID and p
 - Matt Langridge (66517/Q738858), [publisher](https://shows.acast.com/best/episodes/47-matt-langridge--rowing-olympic-champion) 42:31; a9dd8df6-810c-40e6-99c9-c79b0f61f068 00:00→00:03. [Olympedia 104324](https://www.olympedia.org/athletes/104324), [British Rowing](https://www.britishrowing.org/athlete/matt-langridge/), DOB 1983-05-20, GBR rowing, men's eight 2008 silver, 2012 bronze, 2016 gold.
 - Heather Stanning (114367/Q2039836), [publisher](https://shows.acast.com/best/episodes/36-heather-stanning--olympic-rowing-champion) 40:14; 5bab5e7f-84f0-43fa-99be-17bc1fd8deca 00:00→00:02. [Olympedia 123233](https://www.olympedia.org/athletes/123233), [British Rowing](https://www.britishrowing.org/athlete/heather-stanning/), DOB 1985-01-26, GBR rowing, gold 2012 and 2016 in coxless pair.
 Wikidata P8286 and dates independently verified for all. Held pending identity investigation: Connor Fields (35194/142250), Tom Shields (109727/140206), Phil Dalhausser (24981/140959). Expected 192 media (87 clips, 76 podcasts, 11 interviews, 18 documentaries).
+
+### 2026-12-24 19:55 CET — six exact user playback approvals, five new unique media items
+Mikael tested all six numbered production QA links and confirmed "Alla fungerar 🤩". All start 0; exact rights-holder metadata. No guessed duration/language, no audio/video download or rehosting.
+- Dk-W8ZEnlwA Center for Sacramento History original KCRA-TV news footage from Squaw Valley 1960, opening and sporting events, historical journalfilm, 1960 Winter dossier.
+- y-G2G61loOo British Movietone/AP Archive Sapporo 1972 opening newsreel, 1972 Winter dossier. Distinct from previously rejected Ard Schenk video; that failure stays excluded.
+- 89VCuVYRSKw British Movietone/AP Archive Rome 1960 opening and initial sporting highlights, historical journalfilm, 1960 Summer dossier.
+- -E-6AJ5mvKE British Pathé: Tony Nash (84608) and Robin Dixon (28833) gold in Innsbruck 1964 men's two-man bobsleigh, GBR, exact official result 4:21.90; no single athlete tag for shared crew.
+- q_3q0Cj2nkM Olympic Games: Alberto Tomba (120913) Calgary 1988 slalom and giant slalom gold (1:39.47 and 2:06.37), one clip linked to slalom as primary event; both wins described.
+- Bwa5Bf656As Olympic Games: Kerri Strug Atlanta 1996 women's team all-around gold (115870). Existing exact 1996 Summer Gymnastics Women's Team All-Around clip already in catalog and retained without duplicate; actual user playback reconfirmed.
+Expected 197 unique media items (89 clips, 76 podcasts, 11 interviews, 21 documentaries across 23 edition dossiers). No publication of untested alternative _IDS5DxBC9Y or earlier rejected IDs.
