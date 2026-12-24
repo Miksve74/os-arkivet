@@ -1,32 +1,33 @@
 import {listRaceReplays} from './result-page.mjs'
 import {listProfileInterviews,validAcastEmbed} from './profile-interviews.mjs'
 import {topProfiles} from './top-profiles.mjs'
-const labels={clip:'OS-klipp',interview:'Intervju',podcast:'Podd'}
+import {listEditionFilms} from './edition-films.mjs'
+const labels={clip:'OS-klipp',interview:'Intervju',podcast:'Podd',documentary:'Dokumentär'}
 const normalized=value=>String(value||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o')
 export function mediaEntries(){
  const profiles=new Map(Object.entries(topProfiles).map(([id,p])=>[p.qid,{athleteId:id,athlete:p.curated?.title||p.name,sport:p.sport}]))
- return [...listRaceReplays().sort((a,b)=>b.year-a.year),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
+ return [...listRaceReplays().sort((a,b)=>b.year-a.year),...listEditionFilms(),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
 }
 export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='',query=''}={}){
  const q=normalized(query).trim().split(/\s+/).filter(Boolean)
  return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition)&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language].join(' ')).includes(word)))
 }
 const el=(tag,cls='',value='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;return node}
-export function mountMedia(host,{home,sportLabel,profile,event}){
+export function mountMedia(host,{home,sportLabel,profile,event,game}){
  if(!document.getElementById('os-media-css')){
   const css=document.createElement('link');css.id='os-media-css';css.rel='stylesheet';css.href='./media-page.css';document.head.append(css)
  }
  const items=mediaEntries().map(item=>({...item,sportLabel:item.sport?sportLabel(item.sport):''}))
- const hero=el('header','media-hero'),heading=el('h1','','Media'),subtitle=el('p','','Olympiska ögonblick, intervjuer och poddar')
+ const hero=el('header','media-hero'),heading=el('h1','','Media'),subtitle=el('p','','Olympiska ögonblick, dokumentärer, intervjuer och poddar')
  const heroCopy=el('div','media-hero-copy');heroCopy.append(heading,subtitle);hero.append(heroCopy,el('small','media-ai','AI-illustration'))
  const content=el('section','media-content')
  const header=el('div','media-toolbar'),tabs=el('div','media-tabs'),homeButton=el('button','media-back','← Startsidan')
  homeButton.type='button';homeButton.onclick=home;header.append(tabs,homeButton)
  let kind=''
- const types=[['','Allt'],['clip','OS-klipp'],['interview','Intervjuer'],['podcast','Poddar']]
+ const types=[['','Allt'],['clip','OS-klipp'],['documentary','Dokumentärer'],['interview','Intervjuer'],['podcast','Poddar']]
  for(const [key,name] of types){const b=el('button','',name);b.type='button';b.dataset.kind=key;b.setAttribute('aria-pressed',String(!key));b.onclick=()=>{kind=key;for(const tab of tabs.children)tab.setAttribute('aria-pressed',String(tab===b));render()};tabs.append(b)}
  const filters=el('div','media-filters')
- const search=el('input');search.type='search';search.placeholder='Sök klipp, idrottare eller värdstad';search.setAttribute('aria-label','Sök i media')
+ const search=el('input');search.type='search';search.placeholder='Sök filmer, klipp, idrottare eller värdstad';search.setAttribute('aria-label','Sök i media')
  function makeSelect(label,placeholder,values){
   const wrapper=el('label','media-select'),select=el('select');wrapper.append(el('span','',label),select)
   for(const [value,name] of [['',placeholder],...values]){let option=el('option','',name);option.value=value;select.append(option)}
@@ -61,8 +62,8 @@ export function mountMedia(host,{home,sportLabel,profile,event}){
    frame.src='https://www.youtube-nocookie.com/embed/'+item.id+'?'+params
   }
   player.replaceChildren();if(frame.hasAttribute('src'))player.append(frame);else player.append(el('p','','Inslaget kan inte spelas just nu.'))
-  related.hidden=!(item.key||item.athleteId);related.textContent=item.key?'Visa tävlingsresultat':'Visa idrottarprofil'
-  related.onclick=()=>{dialog.close();if(item.key)event(item.key);else profile(item.athleteId)}
+  related.hidden=!(item.key||item.athleteId||(item.editionId&&game));related.textContent=item.key?'Visa tävlingsresultat':item.editionId?'Visa OS-sidan':'Visa idrottarprofil'
+  related.onclick=()=>{dialog.close();if(item.key)event(item.key);else if(item.editionId&&game)game(item.editionId);else if(item.athleteId)profile(item.athleteId)}
   dialog.showModal();close.focus()
  }
  function render(){

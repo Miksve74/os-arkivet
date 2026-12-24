@@ -1,3 +1,4 @@
+import {mountEditionFilms} from './edition-films.mjs'
 import {mountGameDirectory} from './game-cards.mjs'
 import {verifiedTopProfile} from './top-profiles.mjs'
 import {attachResults} from './results-view.mjs'
@@ -251,7 +252,7 @@ async function go(key,term=''){
    if(!startMedia){
      const {mountMedia}=await import('./media-page.mjs')
      if(id!==request)return
-     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,profile:id=>openRankedProfile('id:'+(verifiedProfileIds.get(id)||id)),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
+     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,game:id=>{const edition=lookupHero(id,editions);if(edition)openGame(edition)},profile:id=>openRankedProfile('id:'+(verifiedProfileIds.get(id)||id)),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
    }
    main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
    history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
@@ -272,7 +273,7 @@ async function go(key,term=''){
    updateSection();startResults();window.scrollTo(0,0)
    return
  }
- if(/^\d{4}-(Summer|Winter)$/.test(key)){
+ if(/^\d{4}-(Summer|Winter|Equestrian)$/.test(key)){
  const game=lookupHero(key,editions)
  if(game)openGame(game)
  else notice.textContent='Hittade inga spel för det året.'
@@ -827,7 +828,12 @@ $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
  const ids=new Set(records.map(athleteKey))
  if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment').querySelector('.os-profile-actions')||$('athleteEnrichment'),{person:[...ids][0]})
 })
+let editionFilmPlayer=null
+$('details').addEventListener('close',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
+ editionFilmPlayer?.close();editionFilmPlayer=null
  addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
+ if(!game.future&&!isCancelled(game))editionFilmPlayer=mountEditionFilms($('detailBody'),editionKey(game))
 })
+$('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
 

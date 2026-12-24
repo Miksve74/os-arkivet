@@ -11,7 +11,7 @@
 #media-page button{cursor:pointer}
 #media-page button:focus-visible,#media-page select:focus-visible,#media-page input:focus-visible{outline:3px solid #1976cf;outline-offset:3px}
 #media-page .media-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
-#media-page .media-tabs{display:flex;gap:4px;padding:4px;background:#eaf0f6;border:1px solid #dfe6ef;border-radius:8px;flex:1}
+#media-page .media-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:#eaf0f6;border:1px solid #dfe6ef;border-radius:8px;flex:1}
 #media-page .media-tabs button{border:0;background:transparent;flex:1;padding:12px 8px;white-space:nowrap;font-weight:700;color:#35495f;border-radius:5px}
 #media-page .media-tabs button[aria-pressed=true]{background:#004cad;color:white}
 #media-page .media-back,#media-page .media-reset{border:0;background:none;color:#004cad;font-weight:700;padding:10px 4px;white-space:nowrap}
@@ -42,5 +42,5 @@
 #media-page .media-player iframe.media-audio{aspect-ratio:auto;height:200px;background:#fff}
 #media-page .media-credit{color:#53667a;font-size:13px;margin:10px 0 16px}
 @media(max-width:950px){#media-page .media-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:650px){#media-page .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#media-page .media-toolbar{flex-wrap:wrap}#media-page .media-tabs{width:100%}#media-page .media-back{margin-left:auto}#media-page .media-tabs button{font-size:13px}#media-page .media-info{padding:10px}#media-page .media-info h3{font-size:15px}#media-page .media-hero{background-position:66% center}}
+@media(max-width:650px){#media-page .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#media-page .media-toolbar{flex-wrap:wrap}#media-page .media-tabs{width:100%}#media-page .media-back{margin-left:auto}#media-page .media-tabs button{font-size:13px;flex:1 1 27%}#media-page .media-info{padding:10px}#media-page .media-info h3{font-size:15px}#media-page .media-hero{background-position:66% center}}
 @media(max-width:340px){#media-page .media-grid{grid-template-columns:1fr}}

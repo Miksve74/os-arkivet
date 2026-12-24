@@ -1,0 +1,19 @@
+#detailBody .edition-films{margin:18px 0;padding:clamp(14px,2.4vw,25px);background:white;border:1px solid #d6dfe8;border-radius:8px;scroll-margin-top:12px}
+#detailBody .edition-films h3{margin:0 0 16px;color:#0b203b;font-size:clamp(21px,3vw,27px);line-height:1.2}
+#detailBody .edition-film-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+#detailBody .edition-film-card{display:grid;grid-template-columns:minmax(104px,30%) minmax(0,1fr);align-items:center;text-align:left;width:100%;padding:0;gap:14px;background:#f5f8fc;border:1px solid #d6dfe8;border-radius:7px;overflow:hidden;color:#0b203b;min-height:110px}
+#detailBody .edition-film-card:hover,#detailBody .edition-film-card:focus-visible{border-color:#0052ae;outline:2px solid #0052ae;outline-offset:2px}
+#detailBody .edition-film-visual{position:relative;display:grid;place-items:center;aspect-ratio:16/9;background:#102d4e;overflow:hidden;width:100%}
+#detailBody .edition-film-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#detailBody .edition-film-icon{z-index:1;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#071e36d9;border:1px solid #ffffffab;color:#fff}
+#detailBody .edition-film-copy{display:grid;gap:5px;padding:13px 10px 13px 0;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+#detailBody .edition-film-label{font-size:11px;font-weight:700;color:#0052ae;text-transform:uppercase;letter-spacing:.05em}
+#detailBody .edition-film-copy strong{font-size:17px}
+#detailBody .edition-film-description{font-size:13px;font-weight:400;color:#53667a}
+#detailBody .edition-film-player{margin-top:16px}
+#detailBody .edition-film-player[hidden]{display:none}
+#detailBody .edition-film-player-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+#detailBody .edition-film-player-header button{background:#004cad;color:white;border:0;padding:10px;white-space:nowrap;border-radius:5px}
+#detailBody .edition-film-player iframe{border:0;width:100%;display:block;aspect-ratio:16/9;background:#07192d}
+#detailBody .edition-film-credit{font-size:13px;color:#53667a;margin:8px 0 0}
+@media(max-width:500px){#detailBody .edition-film-card{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:10px}#detailBody .edition-film-copy strong{font-size:15px}#detailBody .edition-film-description{font-size:12px}}
