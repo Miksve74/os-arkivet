@@ -84,6 +84,10 @@ historical(1948,"Men's 50 kilometres",'50-km-herrar','0CWl0cnV6vQ','Mora-Nisses 
 historical(1948,"Men's 18 kilometres",'18-km-herrar','0Xeellto4NE','Martin Lundströms OS-guld på 18 km','Loppbilder ur den italienska journalfilmen','Archivio Luce Cinecittà',34,91)
 // The official Olympic Games upload was verified on the existing iPhone QA player.
 addReplay("Biathlon Men's 10 kilometres Sprint",'skidskytte-sprint-herrar','bN7l1ztW-wI','Bjørndalen vinner 10 km sprint i Sotji','Höjdpunkter från herrarnas OS-sprint i skidskytte','Olympic Games',0,undefined,2014,{season:'Winter',sport:'Biathlon',athleteId:'11951',athlete:'Ole Einar Bjørndalen',language:'Engelska',duration:'3 min'})
+// Official Olympic Games uploads: actual playback confirmed by Mikael on iPhone, 24 Dec 2026.
+addReplay("Gymnastics Women's Team All-Around",'gymnastik-lagmangkamp-damer','Bwa5Bf656As','Kerri Strugs avgörande hopp i Atlanta','Hoppet i damernas lagmångkamp där USA tog OS-guld','Olympic Games',0,undefined,1996,{season:'Summer',sport:'Gymnastics',edition:'Atlanta 1996',athleteId:'115870',athlete:'Kerri Strug',duration:'1 min'})
+addReplay("Judo Men's Open Class",'judo-oppen-klass-herrar','vhUBGcf1XII','Anton Geesink tar guld i Tokyo','Höjdpunkter från finalen i judons öppna klass','Olympic Games',0,undefined,1964,{season:'Summer',sport:'Judo',edition:'Tokyo 1964',athleteId:'39332',athlete:'Anton Geesink',duration:'3 min'})
+addReplay("Athletics Women's 400 metres",'friidrott-400-m-damer','KOVhDUkmIvk','Cathy Freeman vinner 400 meter i Sydney','Australiens OS-guld på 400 meter, 49,11 sekunder','Olympic Games',0,undefined,2000,{season:'Summer',sport:'Athletics',edition:'Sydney 2000',athleteId:'36975',athlete:'Cathy Freeman',duration:'1 min'})
 export function listRaceReplays(){return [...raceReplays.values()].map(clip=>({...clip,kind:'clip'}))}
 export const getReplay=row=>raceReplays.get(replayScope(row.year,row.season,row.sport,row.event))
 
