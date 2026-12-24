@@ -3,6 +3,14 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Mikael verified these seven exact uploads in production QA on 24 December 2026 21:33 CET.
+ ["1948-Summer","t0mms8hGwIc","London 1948 – den officiella OS-filmen, del 1","Invigningsceremonin och de första friidrottstävlingarna, ur den officiella OS-filmen.","Officiell OS-film · del 1","Olympic Games · YouTube"],
+ ["1948-Summer","MfjqytWixxk","London 1948 – den officiella OS-filmen, del 2","Fortsättningen på den officiella OS-filmen med friidrottstävlingar från Londonspelen.","Officiell OS-film · del 2","Olympic Games · YouTube"],
+ ["1920-Summer","no8-2XTpTrU","Antwerpen 1920 – historisk Pathé-journalfilm","En samtida Pathé-journalfilm från de olympiska spelen, bevarad av belgiska CINEMATEK.","Historisk journalfilm","CINEMATEK · YouTube"],
+ ["1920-Summer","CNTu99tunuc","Antwerpen 1920 – en historisk återblick","CHRONOS-MEDIA:s historiska återblick på sommarspelen i Antwerpen.","Historisk återblick","CHRONOS-MEDIA History · YouTube"],
+ ["1936-Winter","9uHnrPuQ5b8","Garmisch-Partenkirchen 1936 – historisk amatörfilm","Historiska bilder från de olympiska vinterspelen i Garmisch-Partenkirchen, bevarade av det nederländska institutet för bild och ljud.","Historisk amatörfilm","Nederlands Instituut voor Beeld & Geluid · YouTube"],
+ ["1924-Summer","kh1cwTKv68w","Paris 1924 – Eric Liddell och Harold Abrahams","Olympic Games visar historiska bilder från de två brittiska löparnas OS-framgångar, restaurerade och färglagda med AI-teknik.","Historisk återblick","Olympic Games · YouTube"],
+ ["1956-Equestrian","2cAq8Ifq5Jk","Stockholm 1956 – Ryttar-OS","Per Wiléns historiska dokumentär om ryttartävlingarna i Stockholm, arrangerade separat från övriga sommarspelen i Melbourne.","Dokumentär","Per Wilén · YouTube"],
  // Mikael verified these exact embeds on 24 December 2026 19:55 CET.
  ['1960-Winter','Dk-W8ZEnlwA','Squaw Valley 1960 – historiska bilder från vinterspelen','Originalmaterial från den lokala TV-stationen KCRA, bevarat av Center for Sacramento History. Invigning, tävlingar och folkliv från vinterspelen.','Historisk journalfilm','Center for Sacramento History · YouTube'],
  ['1972-Winter','y-G2G61loOo','Sapporo 1972 – den historiska invigningen','Ett samtida nyhetsinslag från British Movietone om invigningen av de elfte olympiska vinterspelen.','Historisk journalfilm','British Movietone / AP Archive · YouTube'],

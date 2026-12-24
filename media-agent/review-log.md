@@ -315,3 +315,19 @@ Four original Richard Parr Acast episodes; English publisher RSS (https://feeds.
 | Patrizia Kummer / 64936 / Q458745 | [Acast](https://shows.acast.com/best/episodes/90patriziakummer-snowboardolympicchampion) | 36:58 | 00:02→00:05, paused |
 
 Verification: [USA Cycling](https://usacycling.org/athlete/connor-fields), [Team USA Shields](https://www.teamusa.com/profiles/tom-shields), [Team USA Tunnicliffe](https://www.teamusa.com/profiles/anna-tunnicliffe), [FIS Olympic result](https://www.fis-ski.com/DB/general/results.html?raceid=11150&sectorcode=SB). No competition result changes. Phil Dalhausser remains held pending identity verification.
+
+
+## 2026-12-24, manual QA 21:33 CET
+Mikael confirmed all seven specific production QA embeds played. Each YouTube oEmbed returned HTTP 200 and publisher/title metadata; none already in the 201-entry media catalog. All start at 0. No video files copied.
+
+| Exact ID | Edition(s) | Scope and original publisher |
+|---|---|---|
+| t0mms8hGwIc | 1948-Summer | Official Olympic Games film part 1: opening ceremony and beginning of athletics |
+| MfjqytWixxk | 1948-Summer | Official Olympic Games film part 2: athletics continuation, distinct upload |
+| no8-2XTpTrU | 1920-Summer | Original Pathé newsreel, CINEMATEK |
+| CNTu99tunuc | 1920-Summer | CHRONOS-MEDIA History retrospective; linked by [Historiek](https://historiek.net/olympische-spelen-antwerpen-1920/135752/) |
+| 9uHnrPuQ5b8 | 1936-Winter | Netherlands Institute for Sound & Vision archival amateur film |
+| kh1cwTKv68w | 1924-Summer | Olympic Games, Liddell and Abrahams restored colourised archival footage; edition-level story, not single race |
+| 2cAq8Ifq5Jk | 1956-Equestrian | Per Wilén creator upload; [Tidningen Ridsport](https://www.tidningenridsport.se/skapade-film-om-ryttar-os-i-stockholm/) embeds the exact film, separate Stockholm dossier only |
+
+Previous failed Paris 1924 candidate njM_SF7PLbY remains excluded. Both Antwerp and London titles are different catalog items with exact distinct uploads and explicitly different publisher/part scope.
