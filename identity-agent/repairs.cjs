@@ -33,6 +33,10 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const trackSource="https://downloads.ctfassets.net/761l7gh5x5an/367zzq3cwgHovtbjnPkMrK/3165702398682b1b78751c8c3dc1b6d1/OG2020_CTR_ResultsBook.pdf";
  const rowingEvents=new Set(["Rowing Coxless Fours, Men", "Rowing Coxless Fours, Women", "Rowing Coxless Pairs, Men", "Rowing Coxless Pairs, Women", "Rowing Double Sculls, Men", "Rowing Double Sculls, Women", "Rowing Eights, Men", "Rowing Eights, Women", "Rowing Lightweight Double Sculls, Men", "Rowing Lightweight Double Sculls, Women", "Rowing Quadruple Sculls, Men", "Rowing Quadruple Sculls, Women"]);
  const rowingSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/93414/download";
+ const athleticsEvents=new Set(["Athletics 4 × 100 metres Relay, Women", "Athletics 4 × 400 metres Relay, Men", "Athletics 4 × 400 metres Relay, Mixed", "Athletics 4 × 400 metres Relay, Women"]);
+ const athleticsBook="https://digital.la84.org/digital/api/collection/p17103coll8/id/88278/download";
+ const athleticsMensRelay="Athletics 4 × 100 metres Relay, Men";
+ const athleticsMensSource="https://worldathletics.org/competition/calendar-results/results/7132391?eventId=204593&gender=M";
  const edits=[],seen=new Set(),targetCountries=new Map();
  const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
  const byId=new Map(),byName=new Map();
@@ -50,7 +54,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   const swimScope=c.sport==='Swimming'&&events.has(c.event)&&c.resultFile==='2020-summer-swimming-v1.json'&&c.source==='https://digital.la84.org/digital/collection/p17103coll8/id/87056/';
   const trackScope=c.sport==='Cycling'&&trackEvents.has(c.event)&&c.resultFile==='2020-summer-cycling-v1.json'&&c.source===trackSource;
   const rowingScope=c.sport==='Rowing'&&rowingEvents.has(c.event)&&c.resultFile==='2020-summer-rowing-v1.json'&&c.source===rowingSource;
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope)||
+  const athleticsScope=c.sport==='Athletics'&&c.resultFile==='2020-summer-athletics-v1.json'&&((athleticsEvents.has(c.event)&&c.source===athleticsBook)||(c.event===athleticsMensRelay&&c.source===athleticsMensSource));
+  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
     seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
     (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){
