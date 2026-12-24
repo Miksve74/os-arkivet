@@ -3623,6 +3623,127 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/102085"
     },
     "photo": null
+  },
+  "63912": {
+    "name": "Lenny Krayzelburg",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q360527",
+    "birth": {
+      "iso": "1975-09-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lenny Krayzelburg",
+      "Leonid Krayzelburg"
+    ],
+    "curated": {
+      "title": "Lenny Krayzelburg",
+      "text": "",
+      "story": {
+        "heading": "Fyra OS-guld i ryggsim och medley",
+        "paragraphs": [
+          "Krayzelburg tog guld på både 100 och 200 meter ryggsim samt medley­stafetten i Sydney 2000. I Aten 2004 vann han ytterligare ett stafettguld efter att ha simmat i försöken."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/93856"
+    },
+    "photo": null
+  },
+  "21947": {
+    "name": "Bryan Clay",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q316156",
+    "birth": {
+      "iso": "1980-01-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Bryan Ezra Tsumoru Clay",
+      "Bryan Clay"
+    ],
+    "curated": {
+      "title": "Bryan Clay",
+      "text": "",
+      "story": {
+        "heading": "OS-guld och silver i tiokamp",
+        "paragraphs": [
+          "Clay tog silver i tiokamp i Aten 2004 och vann fyra år senare i Peking. Han var också världsmästare i tiokamp 2005."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/105765"
+    },
+    "photo": null
+  },
+  "112588": {
+    "name": "Emma Snowsill",
+    "sport": "Triathlon",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q257049",
+    "birth": {
+      "iso": "1981-06-15",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Emma Laura Snowsill (-Frodeno)",
+      "Emma Laura Snowsill",
+      "Emma Frodeno"
+    ],
+    "curated": {
+      "title": "Emma Snowsill",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i triathlon",
+        "paragraphs": [
+          "Snowsill vann damernas triathlon vid OS i Peking 2008. Hon blev även världsmästare tre gånger."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/116173"
+    },
+    "photo": null
+  },
+  "99493": {
+    "name": "Derek Redmond",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1200109",
+    "birth": {
+      "iso": "1965-09-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Derek Anthony Redmond",
+      "Derek Redmond"
+    ],
+    "curated": {
+      "title": "Derek Redmond",
+      "text": "",
+      "story": {
+        "heading": "Ett oförglömligt ögonblick i Barcelona",
+        "paragraphs": [
+          "Redmond skadade sig i semifinalen på 400 meter i Barcelona 1992 och tog sig mot mållinjen med hjälp av sin far. Han vann VM-guld på 4 × 400 meter 1991, men tog ingen olympisk medalj."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/69416"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
