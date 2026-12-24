@@ -3861,6 +3861,124 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/110092"
     },
     "photo": null
+  },
+  "10160": {
+    "name": "Brooke Bennett",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q235784",
+    "birth": {
+      "iso": "1980-05-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Brooke Marie Bennett",
+      "Brooke Marie Bennett (-Frioud)"
+    ],
+    "curated": {
+      "title": "Brooke Bennett",
+      "text": "",
+      "story": {
+        "heading": "Tre OS-guld på distans",
+        "paragraphs": [
+          "Bennett vann 800 meter frisim i Atlanta 1996 som 16-åring. I Sydney 2000 tog hon ytterligare två guld, på 400 och 800 meter frisim."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/50965"
+    },
+    "photo": null
+  },
+  "47106": {
+    "name": "Chad Hedrick",
+    "sport": "Speed Skating",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q434352",
+    "birth": {
+      "iso": "1977-04-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Chad Paul Hedrick"
+    ],
+    "curated": {
+      "title": "Chad Hedrick",
+      "text": "",
+      "story": {
+        "heading": "Fem OS-medaljer",
+        "paragraphs": [
+          "Efter framgångar på inlines bytte Hedrick till skridsko på is. I Turin 2006 vann han guld på 5 000 meter och tog totalt tre medaljer; i Vancouver 2010 följde ytterligare två."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/109682"
+    },
+    "photo": null
+  },
+  "3824": {
+    "name": "Jasey-Jay Anderson",
+    "sport": "Snowboarding",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q944455",
+    "birth": {
+      "iso": "1975-04-13",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jasey Jay Anderson"
+    ],
+    "curated": {
+      "title": "Jasey-Jay Anderson",
+      "text": "",
+      "story": {
+        "heading": "OS-guld på hemmaplan",
+        "paragraphs": [
+          "Anderson vann parallellstorslalom i Vancouver 2010. Han deltog i sex vinter-OS från snowboardens OS-debut i Nagano 1998 till Pyeongchang 2018."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/99664"
+    },
+    "photo": null
+  },
+  "96497": {
+    "name": "Kerri Pottharst",
+    "sport": "Volleyball",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q442605",
+    "birth": {
+      "iso": "1965-06-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kerri-Ann Pottharst",
+      "Kerri Ann Pottharst"
+    ],
+    "curated": {
+      "title": "Kerri Pottharst",
+      "text": "",
+      "story": {
+        "heading": "Från brons till guld på Bondi Beach",
+        "paragraphs": [
+          "Pottharst och Natalie Cook vann brons när beachvolleyboll gjorde OS-debut i Atlanta 1996. Fyra år senare vann de guld tillsammans inför hemmapubliken i Sydney."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/51773"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
