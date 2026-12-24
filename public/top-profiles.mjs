@@ -736,7 +736,9 @@ export const topProfiles={
     "frontPage": true
   },
   "23426": {
-    "name": "Natalie Anne Coughlin (-Hall)",
+    "name": "Natalie Coughlin",
+    "verifiedName": true,
+    "aliases": ["Natalie Anne Coughlin (-Hall)", "Natalie Hall"],
     "sport": "Swimming",
     "nocs": [
       "USA"
@@ -2944,6 +2946,93 @@ export const topProfiles={
         ]
       },
       "source": "https://www.olympedia.org/athletes/29291"
+    },
+    "photo": null
+  },
+  "130148": {
+    "name": "Hayley Wickenheiser",
+    "sport": "Ice Hockey",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q235029",
+    "birth": {
+      "iso": "1978-08-12",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Hayley Marie Wickenheiser"
+    ],
+    "curated": {
+      "title": "Hayley Wickenheiser",
+      "text": "",
+      "story": {
+        "heading": "Fyra OS-guld i ishockey",
+        "paragraphs": [
+          "Wickenheiser vann fyra raka olympiska guld med Kanada från 2002 till 2014 efter silvret 1998. Hon tävlade även i softball vid sommar-OS i Sydney 2000."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/100370"
+    },
+    "photo": null
+  },
+  "17755": {
+    "name": "Veronica Campbell-Brown",
+    "sport": "Athletics",
+    "nocs": [
+      "JAM"
+    ],
+    "qid": "Q5796",
+    "birth": {
+      "iso": "1982-05-15",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Veronica Angella Campbell-Brown"
+    ],
+    "curated": {
+      "title": "Veronica Campbell-Brown",
+      "text": "",
+      "story": {
+        "heading": "Dubbla guld på 200 meter",
+        "paragraphs": [
+          "Campbell-Brown vann 200 meter i Aten 2004 och Peking 2008. Hon tog sammanlagt åtta OS-medaljer från Sydney 2000 till Rio 2016, inklusive stafettguldet i Aten."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/87116"
+    },
+    "photo": null
+  },
+  "79937": {
+    "name": "Shannon Miller",
+    "sport": "Gymnastics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q257672",
+    "birth": {
+      "iso": "1977-03-10",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Shannon Lee Miller (-Phillips, -Falconetti)"
+    ],
+    "curated": {
+      "title": "Shannon Miller",
+      "text": "",
+      "story": {
+        "heading": "Guld på hemmaplan i Atlanta",
+        "paragraphs": [
+          "Miller tog fem medaljer vid OS i Barcelona 1992. I Atlanta 1996 vann hon både bomfinalen och lagmångkampen tillsammans med det amerikanska laget."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/29266"
     },
     "photo": null
   }
