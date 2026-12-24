@@ -71,3 +71,11 @@ Independently compared official Medallists by Event reports: fencing LA84 91396 
 **Hold Aldo Montano ID 81455:** same archive ID includes the grandfather (born 1910, 1936/1948 silver) and grandson (born 1978, 2020 team silver), while ID 81456 contains grandson 2004–2016. Sources Olympedia 22690/106021 and CONI 1233. Do not merge; leave Tokyo medal blank until separately guarded exact-row identity split.
 
 Five independently verified ID groups: Fredrik Bergström, Thomas Plößel, Benoît Schwarz-van Berkel, Ramon Zenhäusern, Eşref Apak. Unique Olympedia athlete, DOB, Olympic history, independently verified NOC/federation, exact scope and test. Zenhäusern has only one medal in existing data; 2018 mixed-team gold absent from raw archive. Separate repair required rather than guessed or added.
+
+### Batch 33 — Tokyo five doubles/team sports, Paris Swedish sailing and Daley
+
+Verified official Tokyo medal tables against supplements: archery LA84 86516 lines 294–343 (24); shooting 95168 lines 1258–1327 (18); diving 89799 lines 342–388 (12); badminton 88660 lines 281–318 (17); tennis 96712 lines 218–257 (15). Checked exact source, name, ID, same-edition country anchor or historical scoped recovery, NOC and all inferred ages across each ID. No collisions or confirmed medal reallocations.
+
+SOK article 2024-08-08-os-brons-i-470-mixed confirms Anton Dahlberg/Lovisa Karlsson exact Paris bronze anchors. Team GB confirms Tom Daley's Paris silver; partner Noah Williams supplement has a source-local ID without exact raw anchor, held. All 89 existing row diffs strictly country/medal; no added or dropped raw rows.
+
+Eight independently corroborated identities (Olympedia plus NOC/federation, exact DOB and events) restored: Svetlana Romashina 7 gold, Svetlana Kolesnichenko 3 gold, Vlada Chigiryova 2 gold, Anton Dahlberg 2 medals, Alla Shishkina 3 gold, Aleksandra Patskevich 3 gold, Mariya Shurochkina 2 gold, Tom Daley 5 medals (1G1S3B). RUS/ROC scopes retained individually; no country reassignment.

@@ -45,6 +45,12 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const sailingSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/95051/download";
  const artisticEvents=new Set(["Artistic Swimming Duet, Women", "Artistic Swimming Team, Women"]);
  const artisticSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/87090/download";
+ const divingEvents=new Set(["Diving Synchronized Platform, Women", "Diving Synchronized Springboard, Women"]);
+ const divingSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/89799/download";
+ const badmintonEvents=new Set(["Badminton Doubles, Men", "Badminton Doubles, Mixed", "Badminton Doubles, Women"]);
+ const badmintonSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/88660/download";
+ const tennisEvents=new Set(["Tennis Doubles, Men", "Tennis Doubles, Mixed", "Tennis Doubles, Women"]);
+ const tennisSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/96712/download";
  const edits=[],seen=new Set(),targetCountries=new Map();
  const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
  const byId=new Map(),byName=new Map();
@@ -67,7 +73,10 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const fencingScope=c.sport==='Fencing'&&fencingEvents.has(c.event)&&c.resultFile==='2020-summer-fencing-v1.json'&&c.source===fencingSource;
  const sailingScope=c.sport==='Sailing'&&sailingEvents.has(c.event)&&c.resultFile==='2020-summer-sailing-v1.json'&&c.source===sailingSource;
  const artisticScope=c.sport==='Synchronized Swimming'&&artisticEvents.has(c.event)&&c.resultFile==='2020-summer-synchronized-swimming-v1.json'&&c.source===artisticSource;
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope)||
+ const divingScope=c.sport==='Diving'&&divingEvents.has(c.event)&&c.resultFile==='2020-summer-diving-v1.json'&&c.source===divingSource;
+ const badmintonScope=c.sport==='Badminton'&&badmintonEvents.has(c.event)&&c.resultFile==='2020-summer-badminton-v1.json'&&c.source===badmintonSource;
+ const tennisScope=c.sport==='Tennis'&&tennisEvents.has(c.event)&&c.resultFile==='2020-summer-tennis-v1.json'&&c.source===tennisSource;
+  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope||divingScope||badmintonScope||tennisScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
     seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
     (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){
