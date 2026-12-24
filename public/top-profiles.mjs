@@ -4214,6 +4214,120 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/99771"
     },
     "photo": null
+  },
+  "133593": {
+    "name": "Theresa Zabell",
+    "sport": "Sailing",
+    "nocs": [
+      "ESP"
+    ],
+    "qid": "Q3503797",
+    "birth": {
+      "iso": "1965-05-22",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Theresa Zabell Lucas"
+    ],
+    "curated": {
+      "title": "Theresa Zabell",
+      "text": "",
+      "story": {
+        "heading": "Två OS-guld i 470-klassen",
+        "paragraphs": [
+          "Zabell vann OS-guld i seglingens 470-klass i Barcelona 1992 och Atlanta 1996. Efter tävlingskarriären har hon arbetat med segling och miljöfrågor."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/61086"
+    },
+    "photo": null
+  },
+  "18653": {
+    "name": "Michelle Carter",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q439129",
+    "birth": {
+      "iso": "1985-10-12",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Michelle Denee Carter"
+    ],
+    "curated": {
+      "title": "Michelle Carter",
+      "text": "",
+      "story": {
+        "heading": "OS-guld med sista stöten",
+        "paragraphs": [
+          "Carter vann OS-guld i kulstötning i Rio 2016 med 20,63 meter i sin sista stöt. Hennes far och tränare Michael Carter tog OS-silver i Los Angeles 1984."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/114783"
+    },
+    "photo": null
+  },
+  "12317": {
+    "name": "Jan Blokhuijsen",
+    "sport": "Speed Skating",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q2565215",
+    "birth": {
+      "iso": "1989-04-01",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Jan Blokhuijsen",
+      "text": "",
+      "story": {
+        "heading": "Guld i lagtempo",
+        "paragraphs": [
+          "Blokhuijsen vann OS-guld i lagtempo och silver på 5 000 meter i Sotji 2014. Han hade tidigare tagit brons i lagtempo i Vancouver 2010."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/119645"
+    },
+    "photo": null
+  },
+  "143128": {
+    "name": "Katie Archibald",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q15623158",
+    "birth": {
+      "iso": "1994-03-12",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Katie Louise Archibald"
+    ],
+    "curated": {
+      "title": "Katie Archibald",
+      "text": "",
+      "story": {
+        "heading": "OS-guld på cykelbanan",
+        "paragraphs": [
+          "Archibald vann lagförföljelse i Rio 2016, följt av guld i madison och silver i lagförföljelse i Tokyo 2020."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/130228"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
