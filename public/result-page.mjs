@@ -106,6 +106,8 @@ addReplay('Swimming 50 metres Freestyle, Women','simning-50-m-frisim-damer','Uwv
 addReplay('Athletics Pole Vault, Men','friidrott-stavhopp-herrar','P0HLeKJBqJk','Mondo Duplantis sätter världsrekord på 6,25 meter','OS-guldet och världsrekordhoppet i stavhopp i Paris','Olympic Games',0,undefined,2024,{season:'Summer',sport:'Athletics',edition:'Paris 2024',athleteId:'138816',athlete:'Mondo Duplantis',duration:'3 min'})
 addReplay('Table Tennis Singles, Men','bordtennis-singel-herrar','tSINU_6au8s','Truls Möregårdh mot Fan Zhendong i OS-finalen','Hela herrarnas singelfinal: Fan tar guld och Möregårdh silver','Olympic Games',0,undefined,2024,{season:'Summer',sport:'Table Tennis',edition:'Paris 2024',athleteId:'146994',athlete:'Truls Möregårdh',duration:'1 tim'})
 addReplay('Swimming 4 × 100 metres Medley Relay, Mixed','simning-medleystafett-mixed','yq07qk27LbA','Storbritannien tar guld i mixed medleystafett','Storbritanniens OS-guld på 4 × 100 meter mixed medley i Tokyo, 3:37,58','Team GB',0,undefined,2020,{season:'Summer',sport:'Swimming',edition:'Tokyo 2020',duration:'2 min 28 sek'})
+// Verified original historical story; Mikael confirmed actual playback 11:53 CET, 24 Dec 2026.
+addReplay("Athletics Men's 1,500 metres",'friidrott-1500-m-herrar','vW3NKCy3BMQ','Josy Barthels sensationella OS-guld på 1 500 meter','En historisk återblick ur Olympic Games On The Record om Luxemburgs guld i Helsingfors 1952','Olympic Games',0,undefined,1952,{season:'Summer',sport:'Athletics',edition:'Helsingfors 1952',athleteId:'8267',athlete:'Josy Barthel'})
 export function listRaceReplays(){return [...raceReplays.values()].map(clip=>({...clip,kind:'clip'}))}
 export const getReplay=row=>raceReplays.get(replayScope(row.year,row.season,row.sport,row.event))
 

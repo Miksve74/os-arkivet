@@ -3,6 +3,10 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Verified by Mikael in the production QA player on 24 December 2026.
+ ['1968-Summer','pVsQYRZgb10','Mexico City 1968 – den officiella OS-filmen','Hela den officiella filmen från sommarspelen i Mexico City.'],
+ ['1968-Winter','PnwAYJWygYY','Grenoble 1968 – den officiella OS-filmen','Hela den officiella filmen från vinterspelen i Grenoble.'],
+ ['1928-Summer','4D_ReG_XnEM','Amsterdam 1928 – en historisk återblick','Olympic Games berättar om nymodigheterna under sommarspelen i Amsterdam.','Historisk återblick'],
  ['2006-Winter','nUs1NMiO_sU','Turin 2006 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i Turin.'],
  ['2004-Summer','gapat6kMlBU','Aten 2004 – den officiella OS-filmen','Hela den officiella filmen om sommarspelen i Aten.'],
  ['2000-Summer','7xHMsL6sSLQ','Sydney 2000 – en olympisk återblick','En dokumentär om sommarspelen i Sydney med simning, cykling, ridsport, baseboll och friidrott.','Olympisk återblick'],

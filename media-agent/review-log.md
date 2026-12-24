@@ -215,3 +215,13 @@ English creator episodes, Best in the World with Richard Parr; actual Acast play
 - Emma Snowsill (112588/Q257049), [publisher](https://shows.acast.com/best/episodes/62emmasnowsill-triathlonolympicchampion), 47:08, 8ff3fe6b-28ec-48d7-8ca5-d522c921f404, 00:01→00:06. [Olympedia 116173](https://www.olympedia.org/athletes/116173) and [AOC](https://www.olympics.com.au/olympians/emma-snowsill/) confirm triathlon Olympic gold Peking 2008.
 - Derek Redmond (99493/Q1200109), [publisher](https://shows.acast.com/best/episodes/107derekredmond-4x400mrelayworldchampion), 57:06, eec02b81-75ab-420c-bfe6-eb042f084637, 00:01→00:04. [Olympedia 69416](https://www.olympedia.org/athletes/69416), [Team GB](https://www.teamgb.com/athlete/derek-redmond/tvKMlOyYUcIFdOANLMK55) and World Athletics verify GBR athletics; no Olympic medal, explicit Barcelona 1992 focus. Distinct from existing verified race clip.
 Exact QID Olympedia identifiers checked. Expected 154: 82 clips, 48 podcasts, 11 interviews, 13 edition documentaries. Historic candidates held until actual verified playback: Chamonix retrospective GNkQMvuEIEA, Grenoble PnwAYJWygYY (metadata incomplete). Athens 1896 and Paris 1900 failed uploads remain excluded; BFI 1zYWazcdwco likely 1906, not 1896.
+
+### 2026-12-24 11:53 CET — three additional Games films and one historical event story
+Mikael confirmed the exact test links 3–6 play on his iPhone; 1–2 did not.
+- Amsterdam 1928 4D_ReG_XnEM: original Olympic Games historical retrospective “Many Debuts at the Amsterdam Games”. Not labelled a commissioned film; linked to the exact 1928 Summer Games dossier.
+- Helsingfors 1952 vW3NKCy3BMQ: Olympic Games On The Record “The Olympic Gold Medal that Surprised Even the Organizers”, specifically Josy Barthel's men's 1500m gold (archive 8267, LUX, 3:45.2). Historical event feature on the precise result and Media; not claimed as a full-race replay or a documentary about the whole Games.
+- Grenoble 1968 PnwAYJWygYY: verified Olympic Games official channel, “The Full Grenoble 1968 Winter Olympic Film”. Exact Winter edition.
+- Mexico City 1968 pVsQYRZgb10: verified Olympic Games official channel, “Full Olympic Film - Mexico City 1968 Olympic Games”. Exact Summer edition.
+All start 0; no downloaded media, guessed language or runtime. Exclude confirmed nonworking Chamonix 1924 GNkQMvuEIEA and Paris 1924 njM_SF7PLbY. Previous failed Athens/Paris1900 exact uploads remain excluded.
+Next candidates held: Andy Murray–Roger Federer London 2012 pQQrifqFycc, Emil Zátopek Helsinki 1952 qINaVe0oyx0, start 0 but awaiting actual playback.
+Expected 158 total (83 clips, 48 podcasts, 11 interviews, 16 documentaries across 17 edition dossiers).
