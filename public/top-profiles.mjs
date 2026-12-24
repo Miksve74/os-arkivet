@@ -4095,6 +4095,125 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/93873"
     },
     "photo": null
+  },
+  "155908": {
+    "name": "Brad Jacobs",
+    "sport": "Curling",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q4954028",
+    "birth": {
+      "iso": "1985-06-11",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Bradley Robert Jacobs",
+      "Bradley \"Brad\" Jacobs"
+    ],
+    "curated": {
+      "title": "Brad Jacobs",
+      "text": "",
+      "story": {
+        "heading": "Två OS-guld som skipper",
+        "paragraphs": [
+          "Jacobs ledde Kanadas herrlag till OS-guld i Sotji 2014 och Milano Cortina 2026. Han blev den förste manlige skippern med två olympiska guld."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/127455"
+    },
+    "photo": null
+  },
+  "51062": {
+    "name": "Ben Hunt-Davis",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q4885882",
+    "birth": {
+      "iso": "1972-03-15",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Benjamin \"Ben\" Hunt-Davis",
+      "Francis Benedict Hunt-Davis"
+    ],
+    "curated": {
+      "title": "Ben Hunt-Davis",
+      "text": "",
+      "story": {
+        "heading": "Den brittiska åttans OS-guld",
+        "paragraphs": [
+          "Hunt-Davis deltog i tre sommar-OS och vann guld med den brittiska åttan i Sydney 2000, Storbritanniens första seger i grenen sedan 1912."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/37334"
+    },
+    "photo": null
+  },
+  "128941": {
+    "name": "Natasha Watley",
+    "sport": "Softball",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q3130743",
+    "birth": {
+      "iso": "1981-11-27",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Natasha Renee Watley"
+    ],
+    "curated": {
+      "title": "Natasha Watley",
+      "text": "",
+      "story": {
+        "heading": "Två olympiska medaljer",
+        "paragraphs": [
+          "Watley vann OS-guld med USA i softboll i Aten 2004 och silver i Peking 2008. Hon fortsatte även sin karriär i Japan."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/109146"
+    },
+    "photo": null
+  },
+  "82388": {
+    "name": "Jonny Moseley",
+    "sport": "Freestyle Skiing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q2975753",
+    "birth": {
+      "iso": "1975-08-27",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jonathan \"Jonny\" Moseley",
+      "Jonathan Moseley"
+    ],
+    "curated": {
+      "title": "Jonny Moseley",
+      "text": "",
+      "story": {
+        "heading": "Olympisk mästare i puckelpist",
+        "paragraphs": [
+          "Moseley vann OS-guld i puckelpist i Nagano 1998. Han återkom vid OS i Salt Lake City 2002 och slutade fyra."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/99771"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
