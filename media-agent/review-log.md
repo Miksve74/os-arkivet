@@ -143,3 +143,15 @@ Mikael explicitly confirmed playback on iPhone of all three OS-kollen QA candida
 - Nadia Comăneci Yi_5xbd5xdE (191s), Montreal 1976 women's gymnastics team all-around (not individual apparatus final), first perfect 10 in uneven bars team routine; Romania wins silver. Exact archive 22570; IOC confirmation in preceding QA notes. Not duplicate of profile interview.
 - Derek Redmond t2G8KVzTwfw (156s), Barcelona 1992 men's athletics 400m semifinal, injury and assistance from father. No medal/official finish claimed. Exact archive 99493.
 117 unique items (70 clips, 36 podcasts, 11 interviews), all previous items unchanged. Live verification pending.
+**Production check, commit b654a6f0ee265f4231ff7bef4ab73a17bbfff049 at 06:56 CET:** result-page.mjs published byte-identical; 117 total, 70 race clips, 36 podcasts, 11 interviews. Coverage 7021 event lists, 310343 rows; all old clips preserved. Exact iPhone playback of all three verified before publishing. Next seven QA links sent to Mikael at 06:53 CET, pending user confirmation; source scope details in local QA note.
+
+### 2026-12-24 06:58 CET — seven new original Olympic Games videos
+Mikael confirmed actual playback of all seven exact production QA links on iPhone. Exact player title and duration had been checked; no duplicates. All start at 0, whole official upload, no downloaded media. Distinguish highlights, retrospective, and full replay. Seven exact competition scopes matched against results index:
+- Gik85qKTyh8 (95s) David Rudisha, London 2012 men's 800m highlights, world record 1:40.91; archive ID 103274.
+- flflusBYttk (185s) Serena Williams, London 2012 women's tennis singles finals highlights, gold; archive 130667.
+- A9vv38T521E (3121s) Czech Republic vs Russia, Nagano 1998 men's ice hockey gold medal final replay; no single athlete attached.
+- LCddweIlUaI (34s) Sidney Crosby's golden goal, Vancouver 2010 men's ice hockey; Canada gold, archive 23930.
+- lssO92BNsJc (487s) Matthias Steiner Olympic Rewind, Peking 2008 men's super-heavyweight weightlifting, gold; athlete retrospect, archive 114810.
+- -Mw_XY3_caQ (2081s) Paris 2024 women's team recurve final, South Korea gold, no single athlete attached.
+- W6r9UpYVnpo (8032s) Milano Cortina 2026 men's downhill full replay, Franjo von Allmen gold, archive 148617.
+Total 124 unique media (77 competition clips, 36 podcasts, 11 interviews). Exact event routing and filter tests passed, all previous media preserved. Production verification pending. Do not send further candidates until Mikael requests another batch or a later suitable time; he has tested ten within an hour.
