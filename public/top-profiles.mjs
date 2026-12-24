@@ -4438,6 +4438,122 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/134000"
     },
     "photo": null
+  },
+  "152090": {
+    "name": "Maddie Hinch",
+    "sport": "Hockey",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q16225961",
+    "birth": {
+      "iso": "1988-10-08",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Madeline Clare Hinch",
+      "Madeleine Clare Hinch"
+    ],
+    "curated": {
+      "title": "Maddie Hinch",
+      "text": "",
+      "story": {
+        "heading": "Målvakten som säkrade det första guldet",
+        "paragraphs": [
+          "Maddie Hinch räddade samtliga fyra nederländska straffar i straffläggningen i Rio 2016, när Storbritannien vann sitt första OS-guld i damhockey. Hon tog också brons i Tokyo 2020."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/130250"
+    },
+    "photo": null
+  },
+  "70035": {
+    "name": "Caroline Lind",
+    "sport": "Rowing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q288379",
+    "birth": {
+      "iso": "1982-10-11",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Caroline Lind",
+      "text": "",
+      "story": {
+        "heading": "Två OS-guld med den amerikanska åttan",
+        "paragraphs": [
+          "Caroline Lind vann guld i damernas åtta i Peking 2008 och London 2012."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/118000"
+    },
+    "photo": null
+  },
+  "66517": {
+    "name": "Matt Langridge",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q738858",
+    "birth": {
+      "iso": "1983-05-20",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Matthew Keir Langridge",
+      "Matthew Langridge"
+    ],
+    "curated": {
+      "title": "Matt Langridge",
+      "text": "",
+      "story": {
+        "heading": "Från silver och brons till OS-guld",
+        "paragraphs": [
+          "Matt Langridge tog silver i herrarnas åtta i Peking 2008 och brons i London 2012 innan han vann OS-guld i samma gren i Rio 2016."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/104324"
+    },
+    "photo": null
+  },
+  "114367": {
+    "name": "Heather Stanning",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2039836",
+    "birth": {
+      "iso": "1985-01-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Heather Mary Stanning"
+    ],
+    "curated": {
+      "title": "Heather Stanning",
+      "text": "",
+      "story": {
+        "heading": "Försvarade OS-titeln i damernas tvåa",
+        "paragraphs": [
+          "Heather Stanning och Helen Glover vann damernas tvåa utan styrman i London 2012 och Rio 2016."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/123233"
+    },
+    "photo": null
   }
 };
 export function verifiedTopProfile(records){
