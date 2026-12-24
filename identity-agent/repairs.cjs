@@ -39,6 +39,12 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const athleticsMensSource="https://worldathletics.org/competition/calendar-results/results/7132391?eventId=204593&gender=M";
  const equestrianEvents=new Set(["Equestrian Dressage Team, Open", "Equestrian Eventing Team, Open", "Equestrian Jumping Team, Open"]);
  const equestrianSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/89698/download";
+ const fencingEvents=new Set(["Fencing Foil, Team, Men", "Fencing Foil, Team, Women", "Fencing Sabre, Team, Men", "Fencing Sabre, Team, Women", "Fencing Épée, Team, Men", "Fencing Épée, Team, Women"]);
+ const fencingSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/91396/download";
+ const sailingEvents=new Set(["Sailing Multihull (Nacra 17), Mixed", "Sailing Skiff (49er FX), Women", "Sailing Skiff (49er), Men", "Sailing Two-Person Dinghy (470), Men", "Sailing Two-Person Dinghy (470), Women"]);
+ const sailingSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/95051/download";
+ const artisticEvents=new Set(["Artistic Swimming Duet, Women", "Artistic Swimming Team, Women"]);
+ const artisticSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/87090/download";
  const edits=[],seen=new Set(),targetCountries=new Map();
  const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
  const byId=new Map(),byName=new Map();
@@ -58,7 +64,10 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   const rowingScope=c.sport==='Rowing'&&rowingEvents.has(c.event)&&c.resultFile==='2020-summer-rowing-v1.json'&&c.source===rowingSource;
   const athleticsScope=c.sport==='Athletics'&&c.resultFile==='2020-summer-athletics-v1.json'&&((athleticsEvents.has(c.event)&&c.source===athleticsBook)||(c.event===athleticsMensRelay&&c.source===athleticsMensSource));
   const equestrianScope=c.sport==='Equestrianism'&&equestrianEvents.has(c.event)&&c.resultFile==='2020-summer-equestrianism-v1.json'&&c.source===equestrianSource;
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope)||
+ const fencingScope=c.sport==='Fencing'&&fencingEvents.has(c.event)&&c.resultFile==='2020-summer-fencing-v1.json'&&c.source===fencingSource;
+ const sailingScope=c.sport==='Sailing'&&sailingEvents.has(c.event)&&c.resultFile==='2020-summer-sailing-v1.json'&&c.source===sailingSource;
+ const artisticScope=c.sport==='Synchronized Swimming'&&artisticEvents.has(c.event)&&c.resultFile==='2020-summer-synchronized-swimming-v1.json'&&c.source===artisticSource;
+  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
     seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
     (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){

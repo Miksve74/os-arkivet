@@ -2,17 +2,17 @@
   "schema": 1,
   "summary": {
     "archive_ids": 157378,
-    "medalist_ids": 32445,
-    "candidate_pairs": 4611,
-    "medalist_candidate_pairs": 1642,
-    "strong_medalist_pairs": 41,
+    "medalist_ids": 32510,
+    "candidate_pairs": 4617,
+    "medalist_candidate_pairs": 1651,
+    "strong_medalist_pairs": 39,
     "conflict_pairs": 735,
-    "candidate_ids": 7933,
-    "external_anchor_ids": 77006,
-    "ambiguous_external_anchor_ids": 92,
+    "candidate_ids": 7947,
+    "external_anchor_ids": 77054,
+    "ambiguous_external_anchor_ids": 93,
     "oversize_blocks_skipped": 0,
     "oversize_memberships_skipped": 0,
-    "registry_verified_groups": 299,
+    "registry_verified_groups": 304,
     "previously_reviewed_rejections": 0
   },
   "source_sha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
@@ -22,38 +22,6 @@
     "Large ambiguous blocks are reported but not exhaustively paired. No source athlete row or ranking changed."
   ],
   "next_medalist_pairs": [
-    {
-      "ids": [
-        "107854",
-        "150220"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "134347",
-        "135693"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
     {
       "ids": [
         "136069",
@@ -74,22 +42,6 @@
       "ids": [
         "137002",
         "14440"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "138752",
-        "4674"
       ],
       "score": 130,
       "signals": [
@@ -186,6 +138,22 @@
       "ids": [
         "156300",
         "71924"
+      ],
+      "score": 130,
+      "signals": [
+        "exact_or_reordered_name",
+        "shared_name_tokens",
+        "surname_initial",
+        "shared_sport",
+        "shared_noc",
+        "compatible_estimated_birth_year",
+        "same_external_candidate_id"
+      ]
+    },
+    {
+      "ids": [
+        "157152",
+        "32480"
       ],
       "score": 130,
       "signals": [
