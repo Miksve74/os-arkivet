@@ -2700,6 +2700,128 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/82982"
     },
     "photo": null
+  },
+  "36840": {
+    "name": "Dawn Fraser",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q229040",
+    "birth": {
+      "iso": "1937-09-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Dawn Lorraine Fraser"
+    ],
+    "curated": {
+      "title": "Dawn Fraser",
+      "text": "",
+      "story": {
+        "heading": "Tre raka OS-guld på 100 meter frisim",
+        "paragraphs": [
+          "Fraser vann 100 meter frisim i Melbourne 1956, Rom 1960 och Tokyo 1964. Sammanlagt tog hon fyra guld och fyra silver på tre olympiska spel."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/45044"
+    },
+    "photo": null
+  },
+  "71665": {
+    "name": "Greg Louganis",
+    "sport": "Diving",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q311332",
+    "birth": {
+      "iso": "1960-01-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Gregory Efthimios \"Greg\" Louganis"
+    ],
+    "curated": {
+      "title": "Greg Louganis",
+      "text": "",
+      "story": {
+        "heading": "Fyra olympiska guld i simhopp",
+        "paragraphs": [
+          "Efter ett silver i Montréal 1976 vann Louganis både svikt och höga hopp i Los Angeles 1984 och Seoul 1988."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/51468"
+    },
+    "photo": null
+  },
+  "9026": {
+    "name": "Bob Beamon",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q52604",
+    "birth": {
+      "iso": "1946-08-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Robert \"Bob\" Beamon"
+    ],
+    "curated": {
+      "title": "Bob Beamon",
+      "text": "",
+      "story": {
+        "heading": "8,90 meter i Mexico City",
+        "paragraphs": [
+          "Beamon vann längdhoppet i Mexico City 1968 med världsrekordet 8,90 meter. Rekordet stod sig fram till VM 1991."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/78091"
+    },
+    "photo": null
+  },
+  "21948": {
+    "name": "Muhammad Ali",
+    "sport": "Boxing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q36107",
+    "birth": {
+      "iso": "1942-01-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Cassius Marcellus Clay, Jr.",
+      "Cassius Clay",
+      "Cassius Marcellus Clay Jr."
+    ],
+    "curated": {
+      "title": "Muhammad Ali",
+      "text": "",
+      "story": {
+        "heading": "Från Rom till Atlanta",
+        "paragraphs": [
+          "Under namnet Cassius Clay vann Ali OS-guld i lätt tungvikt i Rom 1960. År 1996 tände han den olympiska elden i Atlanta."
+        ]
+      },
+      "source": "https://www.olympedia.org/athletes/8643"
+    },
+    "photo": null,
+    "death": {
+      "iso": "2016-06-03",
+      "precision": 11
+    }
   }
 };
 export function verifiedTopProfile(records){

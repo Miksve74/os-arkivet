@@ -7,9 +7,9 @@ export function mediaEntries(){
  const profiles=new Map(Object.entries(topProfiles).map(([id,p])=>[p.qid,{athleteId:id,athlete:p.curated?.title||p.name,sport:p.sport}]))
  return [...listRaceReplays().sort((a,b)=>b.year-a.year),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
 }
-export function filterMedia(items,{kind='',year='',sport='',athlete='',query=''}={}){
+export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='',query=''}={}){
  const q=normalized(query).trim().split(/\s+/).filter(Boolean)
- return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language].join(' ')).includes(word)))
+ return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition)&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language].join(' ')).includes(word)))
 }
 const el=(tag,cls='',value='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;return node}
 export function mountMedia(host,{home,sportLabel,profile,event}){
@@ -33,7 +33,7 @@ export function mountMedia(host,{home,sportLabel,profile,event}){
   select.onchange=render;filters.append(wrapper);return select
  }
  filters.append(search)
- const year=makeSelect('OS','Alla spel',[...new Set(items.filter(i=>i.year).map(i=>i.year))].sort((a,b)=>b-a).map(y=>[String(y),items.find(i=>i.year===y).edition]))
+ const year=makeSelect('OS','Alla spel',[...new Map(items.filter(i=>i.year&&i.edition).sort((a,b)=>b.year-a.year).map(i=>[i.edition,i.edition])).entries()])
  const sortNames=(a,b)=>a[1].localeCompare(b[1],'sv')
  const sport=makeSelect('Sport','Alla sporter',[...new Map(items.filter(i=>i.sport).map(i=>[i.sport,i.sportLabel])).entries()].sort(sortNames))
  const athlete=makeSelect('Idrottare','Alla idrottare',[...new Map(items.filter(i=>i.athleteId).map(i=>[i.athleteId,i.athlete])).entries()].sort(sortNames))
@@ -66,7 +66,7 @@ export function mountMedia(host,{home,sportLabel,profile,event}){
   dialog.showModal();close.focus()
  }
  function render(){
-  const visible=filterMedia(items,{kind,year:year.value,sport:sport.value,athlete:athlete.value,query:search.value})
+  const visible=filterMedia(items,{kind,edition:year.value,sport:sport.value,athlete:athlete.value,query:search.value})
   count.textContent=visible.length+' inslag'
   const frag=document.createDocumentFragment()
   for(const item of visible){
