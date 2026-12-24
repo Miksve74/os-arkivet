@@ -51,6 +51,10 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const badmintonSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/88660/download";
  const tennisEvents=new Set(["Tennis Doubles, Men", "Tennis Doubles, Mixed", "Tennis Doubles, Women"]);
  const tennisSource="https://digital.la84.org/digital/api/collection/p17103coll8/id/96712/download";
+ const gymnasticsScopes=[["Rhythmic Gymnastics Group, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/86790/download"]];
+ const canoeScopes=[["Canoe Sprint Kayak Fours (K4), 500 metres, Men", "https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download"], ["Canoe Sprint Kayak Fours (K4), 500 metres, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download"]];
+ const volleyballScopes=[["Beach Volleyball Beach Volleyball, Men", "https://digital.la84.org/digital/api/collection/p17103coll8/id/97767/download"], ["Beach Volleyball Beach Volleyball, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/97767/download"]];
+ const tabletennisScopes=[["Table Tennis Doubles, Mixed", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"], ["Table Tennis Team, Men", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"], ["Table Tennis Team, Women", "https://digital.la84.org/digital/api/collection/p17103coll8/id/95882/download"]];
  const edits=[],seen=new Set(),targetCountries=new Map();
  const edition=rows.filter(r=>r.year==='2020'&&r.season==='Summer');
  const byId=new Map(),byName=new Map();
@@ -76,7 +80,11 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const divingScope=c.sport==='Diving'&&divingEvents.has(c.event)&&c.resultFile==='2020-summer-diving-v1.json'&&c.source===divingSource;
  const badmintonScope=c.sport==='Badminton'&&badmintonEvents.has(c.event)&&c.resultFile==='2020-summer-badminton-v1.json'&&c.source===badmintonSource;
  const tennisScope=c.sport==='Tennis'&&tennisEvents.has(c.event)&&c.resultFile==='2020-summer-tennis-v1.json'&&c.source===tennisSource;
-  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope||divingScope||badmintonScope||tennisScope)||
+ const gymnasticsScope=c.sport==='Gymnastics'&&c.resultFile==='2020-summer-gymnastics-v1.json'&&gymnasticsScopes.some(([event,source])=>c.event===event&&c.source===source);
+ const canoeScope=c.sport==='Canoeing'&&c.resultFile==='2020-summer-canoeing-v1.json'&&canoeScopes.some(([event,source])=>c.event===event&&c.source===source);
+ const volleyballScope=c.sport==='Volleyball'&&c.resultFile==='2020-summer-volleyball-v1.json'&&volleyballScopes.some(([event,source])=>c.event===event&&c.source===source);
+ const tabletennisScope=c.sport==='Table Tennis'&&c.resultFile==='2020-summer-table-tennis-v1.json'&&tabletennisScopes.some(([event,source])=>c.event===event&&c.source===source);
+  if(c.action!=='update'||!(swimScope||trackScope||rowingScope||athleticsScope||equestrianScope||fencingScope||sailingScope||artisticScope||divingScope||badmintonScope||tennisScope||gymnasticsScope||canoeScope||volleyballScope||tabletennisScope)||
     !/^\d+$/.test(c.id)||!['Gold','Silver','Bronze'].includes(c.medal)||!c.noc||
     seen.has(key)||matches.length!==1||byName.get(c.name)?.size!==1||
     (targetCountries.has(c.id)&&targetCountries.get(c.id)!==c.noc)){

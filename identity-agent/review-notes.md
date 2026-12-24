@@ -79,3 +79,11 @@ Verified official Tokyo medal tables against supplements: archery LA84 86516 lin
 SOK article 2024-08-08-os-brons-i-470-mixed confirms Anton Dahlberg/Lovisa Karlsson exact Paris bronze anchors. Team GB confirms Tom Daley's Paris silver; partner Noah Williams supplement has a source-local ID without exact raw anchor, held. All 89 existing row diffs strictly country/medal; no added or dropped raw rows.
 
 Eight independently corroborated identities (Olympedia plus NOC/federation, exact DOB and events) restored: Svetlana Romashina 7 gold, Svetlana Kolesnichenko 3 gold, Vlada Chigiryova 2 gold, Anton Dahlberg 2 medals, Alla Shishkina 3 gold, Aleksandra Patskevich 3 gold, Mariya Shurochkina 2 gold, Tom Daley 5 medals (1G1S3B). RUS/ROC scopes retained individually; no country reassignment.
+
+### Batch 34 — Tokyo 2020 and Paris 2024 team medals; IOC wrestling reallocation
+
+87 exact existing-row medal restores independently corroborated: Tokyo artistic gymnastics LA84 86727 lines413–495, rhythmic 86790 lines242–270 (26 total; Sun Wei 116496 held because ID has incompatible 1977/1996 birth windows); canoe sprint 88973 lines1347/1420 (6); beach volleyball 97767 lines238–270 (12); table tennis 95882 lines544–580 (14). Paris archery official IANSEO book page 3 (7); 22 Paris sailing from World Sailing event APIs, corroborated by official final race reports 2/8 Aug and SOK 470 complete final. No added rows, no other identity changes.
+
+IOC Executive Board December 2026 confirmed Greco-Roman ≤87kg Tokyo medal reallocation: UWW updated result book page64 confirms Zurabi Datunashvili DSQ and Ivan Huklek bronze, Denis Kudla remains bronze, Beleniuk gold and Lőrincz silver remain. Existing atomic ledger repairs exactly 2 medal fields; raw IDs and source result order retained.
+
+Ten source-verified merges: Brad Jacobs 2 gold (2014/2026, CAN); Olena Kostevych 4; Kseniya Perova 2; Sergey Kamensky 3 (not Aleksey); Oh Jin-Hyeok 3; Kim Woo-jin 5 gold; Saúl Craviotto 6; Denis Ablyazin 7; Anastasiya Bliznyuk 3; David Belyavsky 3. Yelena Vesnina held: unanchored 2024 scope and ROC DOB inconsistent with Olympedia by one day; do not guess.
