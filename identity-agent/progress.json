@@ -3,16 +3,16 @@
   "summary": {
     "archive_ids": 157378,
     "medalist_ids": 32204,
-    "candidate_pairs": 4711,
-    "medalist_candidate_pairs": 1729,
-    "strong_medalist_pairs": 70,
+    "candidate_pairs": 4701,
+    "medalist_candidate_pairs": 1719,
+    "strong_medalist_pairs": 60,
     "conflict_pairs": 735,
-    "candidate_ids": 8131,
+    "candidate_ids": 8111,
     "external_anchor_ids": 76822,
     "ambiguous_external_anchor_ids": 92,
     "oversize_blocks_skipped": 0,
     "oversize_memberships_skipped": 0,
-    "registry_verified_groups": 183,
+    "registry_verified_groups": 193,
     "previously_reviewed_rejections": 0
   },
   "source_sha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
@@ -152,88 +152,8 @@
     },
     {
       "ids": [
-        "136524",
-        "53420"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
         "137002",
         "14440"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137324",
-        "5406"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137331",
-        "89970"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137386",
-        "92783"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "137757",
-        "5056"
       ],
       "score": 130,
       "signals": [
@@ -282,54 +202,6 @@
       "ids": [
         "13908",
         "139692"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "140169",
-        "27842"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "140489",
-        "57315"
-      ],
-      "score": 130,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
-      ]
-    },
-    {
-      "ids": [
-        "140774",
-        "29440"
       ],
       "score": 130,
       "signals": [
@@ -735,20 +607,6 @@
     },
     {
       "ids": [
-        "155068",
-        "24247"
-      ],
-      "score": 90,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year"
-      ]
-    },
-    {
-      "ids": [
         "155521",
         "72798"
       ],
@@ -901,21 +759,6 @@
       "ids": [
         "137966",
         "68878"
-      ],
-      "score": 90,
-      "signals": [
-        "exact_or_reordered_name",
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year"
-      ]
-    },
-    {
-      "ids": [
-        "146941",
-        "78271"
       ],
       "score": 90,
       "signals": [
