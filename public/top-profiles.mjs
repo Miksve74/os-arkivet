@@ -1,5 +1,100 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "105246": {
+    "name": "Samuel Sánchez",
+    "sport": "Cycling",
+    "nocs": [
+      "ESP"
+    ],
+    "qid": "Q298185",
+    "birth": {
+      "iso": "1978-02-05",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Samuel Sánchez González",
+      "Samuel Snchez Gonzlez"
+    ],
+    "curated": {
+      "title": "Samuel Sánchez",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/111579"
+    },
+    "photo": null
+  },
+  "141891": {
+    "name": "Alex Yee",
+    "sport": "Triathlon",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q98808937",
+    "birth": {
+      "iso": "1998-02-18",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Alexander Amos \"Alex\" Yee",
+      "Alexander Amos Yee"
+    ],
+    "curated": {
+      "title": "Alex Yee",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143206"
+    },
+    "photo": null
+  },
+  "15627": {
+    "name": "Alistair Brownlee",
+    "sport": "Triathlon",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q716308",
+    "birth": {
+      "iso": "1988-04-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Alistair Edward Brownlee"
+    ],
+    "curated": {
+      "title": "Alistair Brownlee",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/116219"
+    },
+    "photo": null
+  },
+  "147527": {
+    "name": "Phil Wizard",
+    "sport": "Breaking",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q123115702",
+    "birth": {
+      "iso": "1997-01-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Philip Kim",
+      "Philip \"Phil Wizard\" Kim"
+    ],
+    "curated": {
+      "title": "Phil Wizard",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/150977"
+    },
+    "photo": null
+  },
   "139381": {
     "name": "Holly Bradshaw",
     "sport": "Athletics",
