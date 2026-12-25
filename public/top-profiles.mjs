@@ -1,5 +1,72 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "50383": {
+    "name": "Chris Hoy",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q310383",
+    "birth": {
+      "iso": "1976-03-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Christopher Andrew \"Chris\" Hoy"
+    ],
+    "curated": {
+      "title": "Chris Hoy",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/90388"
+    },
+    "photo": null
+  },
+  "980": {
+    "name": "Rebecca Adlington",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q49287",
+    "birth": {
+      "iso": "1989-02-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Rebecca \"Becky\" Adlington"
+    ],
+    "curated": {
+      "title": "Rebecca Adlington",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/115710"
+    },
+    "photo": null
+  },
+  "140117": {
+    "name": "Luke Greenbank",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q20631136",
+    "birth": {
+      "iso": "1997-09-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Luke Greenbank",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/2103455"
+    },
+    "photo": null
+  },
   "19155": {
     "name": "Mark Cavendish",
     "sport": "Cycling",
