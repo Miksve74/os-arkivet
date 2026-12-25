@@ -1,11 +1,14 @@
-const C='os-arkivet-premium-47';
+const C='os-arkivet-premium-48';
 const shell=['./','./index.html','./premium.js','./result-page.mjs','./media-page.mjs','./media-page.css','./edition-films.mjs','./edition-films.css','./media-banner.webp','./profile-interviews.mjs','./result-index.json','./results-view.mjs','./athlete-profile.js','./biography-sources.mjs','./biography-translation.mjs','./biography-languages.mjs','./biographies/index.json','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.mjs','./game-images.mjs','./game-cards.css','./discover.mjs','./dossiers.mjs','./countries.mjs','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(shell.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
+// The first visit gets only the small home shell; archive/results/biography assets are cached when opened.
+const homeShell=['./index.html','./premium.js','./edition-films.mjs','./game-cards.mjs','./game-images.mjs','./top-profiles.mjs','./results-view.mjs','./insights.mjs','./countries.mjs','./dossiers.mjs','./discover.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.css','./olympic.css','./home-profiles.json','./ski.webp','./os.ttf','./manifest.json','./icon.svg'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(homeShell.map(url=>new Request(url,{cache:'default'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==location.origin)return;
- if(u.pathname.endsWith('/results-coverage.json'))return;
+ // Content-addressed archive files use the browser HTTP cache, not a second large service-worker copy.
+ if(u.pathname.endsWith('/results-coverage.json')||u.pathname.startsWith('/archive-data/'))return;
  const biography=u.pathname.startsWith('/biographies/');
  const cacheName=biography?'os-biography-published-v1':C;
  const fresh=biography||shell.some(path=>u.pathname===path.slice(1))||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||['/medal-corrections.json','/home-profiles.json','/athlete-name-patches.json'].includes(u.pathname);

@@ -78,7 +78,11 @@ node data-validation/validate_result_supplements.cjs
 node data-validation/historical-gap-results.cjs "$tmp/athletes.csv"
 node data-validation/build_result_coverage.cjs "$tmp/prior-coverage.json"
 OS_KOLLEN_PRODUCTION_URL="$base" node data-validation/build_world_photos.mjs
-node data-validation/build_home_payload.cjs "$tmp/athletes.csv"
+node data-validation/prepared_archive.cjs
+# Use the same immutable dataset revision for all three source tables.
+curl --fail --retry 2 -L "${csv_url%/*}/medal_table_summary.csv" -o "$tmp/medals.csv"
+curl --fail --retry 2 -L "${csv_url%/*}/edition_metadata.csv" -o "$tmp/editions.csv"
+node data-validation/build_home_payload.cjs "$tmp/athletes.csv" "$tmp/medals.csv" "$tmp/editions.csv"
 python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet-fast.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
 node --check /tmp/os-arkivet-fast.js
 python3 - <<'PY'
@@ -95,6 +99,7 @@ for item in cfg["hosting"]["headers"]:
         rules[route] = item["headers"][0]["value"]
 for route in ["/index", "/udda-os-grenar", "/medal-corrections.json", "/result-index.json", "/world-photos/manifest.json"]:
     rules[route] = "no-cache, max-age=0, must-revalidate"
+rules["/archive-data/*"] = "public, max-age=31536000, immutable"
 (root / "_headers").write_text("".join(f"{route}\n  Cache-Control: {value}\n\n" for route,value in rules.items()))
 files = [p for p in root.rglob("*") if p.is_file()]
 assert len(files) <= 20000, f"Pages file limit: {len(files)}"

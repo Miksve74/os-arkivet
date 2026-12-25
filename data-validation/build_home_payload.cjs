@@ -25,13 +25,13 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,verifiedProfileIds,applyVerifiedVancouverBiathlonMedals};')();
+const api=new Function('const unique=a=>[...new Set(a)];\n'+src+'return {nameSearchForms,personNameForms,nameQueryTerms,csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,verifiedProfileIds,applyVerifiedVancouverBiathlonMedals};')();
 const records=api.csv(fs.readFileSync(process.argv[2],'utf8'));
 assert(records.length>300000);
 const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
 for(const [fn,args] of [
  ['applyVerifiedBeijingTeamRows',[]],['applyVerifiedMedals',[[...api.verifiedCorrections,...corrections]]],
- ['applyVerifiedVancouverBiathlonMedals',[]],['removeVerifiedNonAthleteRows',[]],['correctParisGymnastNames',[]],['applyVerifiedMissingAthletes',[]],
+ ['applyVerifiedVancouverBiathlonMedals',[]],['removeVerifiedNonAthleteRows',[]],
 ]){
  const result=api[fn](records,...args);
  // Name patches can describe names in other source editions; match the browser's behaviour.
@@ -39,6 +39,7 @@ for(const [fn,args] of [
 }
 const reallocationAudit=applyVerifiedEventReallocations(records,reallocations);assert.deepEqual(reallocationAudit.unresolved,[]);
 const repairAudit=applyVerifiedIdentityRepairs(records,repairs,api.applyVerifiedMedals);assert.deepEqual(repairAudit.unresolved,[]);
+for(const fn of ['correctParisGymnastNames','applyVerifiedMissingAthletes'])assert.deepEqual(api[fn](records).unresolved,[]); // Same correction order as the browser fallback.
 const profilesSource=fs.readFileSync('public/top-profiles.mjs','utf8');
 const profiles=new Function(profilesSource.replaceAll('export ','')+';return topProfiles;')();
 const {frontProfilePatches}=require('./front_profile_patches.cjs');
@@ -76,10 +77,11 @@ for(const season of ['all','Summer','Winter']){
   .filter(x=>x.summary.total>0)
   .sort((a,b)=>b.summary.total-a.summary.total||b.summary.g-a.summary.g||b.summary.s-a.summary.s||a.p.name.localeCompare(b.p.name,'sv'))
   .slice(0,60).map(({p,summary})=>{
-   const preferred=r=>({id:r.id,...(r.canonicalAthleteId?{canonicalAthleteId:r.canonicalAthleteId}:{}),sport:r.sport,noc:r.noc});
-   const types=[...new Map(p.records.map(r=>[`${r.sport}|${r.noc}`,r])).values()];
+   const preferred=r=>({id:r.id,...(r.canonicalAthleteId?{canonicalAthleteId:r.canonicalAthleteId}:{}),sport:r.sport,noc:r.noc,year:r.year,age:r.age});
+   // Preserve the same birth-year/sport evidence used by safe portrait lookup without loading the complete archive.
+   const types=[...new Map(p.records.map(r=>[JSON.stringify([r.id,r.sport,r.noc,r.year,r.age,r.canonicalAthleteId]),r])).values()];
    const sports=[...new Set(p.records.filter(r=>(season==='all'||r.season===season)&&['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.sport))];
-   return {id:p.id,name:p.name,total:summary.total,sports,countries:summary.nocs,records:[preferred(p.records[0]),...types.slice(0,12).map(preferred)]};
+   return {id:p.id,name:p.name,total:summary.total,sports,countries:summary.nocs,records:[preferred(p.records[0]),...types.map(preferred)]};
   });
  assert.equal(output.lists[season].length,60);
  assert.equal(new Set(output.lists[season].map(r=>r.id)).size,60);
@@ -128,10 +130,11 @@ console.log('HOME MULTI NOC',multi.p?.name||multi.name,multi.id,multiCountries,m
 assert(output.lists.all.find(x=>x.id==='id:67046').countries.includes('URS'));
 assert(output.countries.some(x=>x.noc==='SWE')&&output.countries.some(x=>x.noc==='NOR')&&output.countries.some(x=>x.noc==='URS'));
 
-const patchLoad="fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()})";
+const patchLoad="(preparedFallback?Promise.resolve(preparedFallback.names):fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()}))";
 const noInline=html.replace(names,'let verifiedResultNames=[];')
- .replace('<meta charset="utf-8">','<meta charset="utf-8"><link rel="preload" href="./home-profiles.json" as="fetch" crossorigin fetchpriority="high">')
+ .replace('<meta charset="utf-8">','<meta charset="utf-8"><link rel="preload" href="./ski.webp" as="image" fetchpriority="high"><link rel="preload" href="./home-profiles.json" as="fetch" crossorigin fetchpriority="high">')
  .replace("return x})]).then(r=>","return x}),"+patchLoad+"]).then(r=>")
+ .replace("return r[0]?.status==='fulfilled'&&r[3]?.status==='fulfilled'","return r[0]?.status==='fulfilled'&&r[3]?.status==='fulfilled'&&r[4]?.status==='fulfilled'")
  .replace('const resultNameAudit=applyResultNameCorrections(athletes);',"if(r[4]?.status==='fulfilled'&&Array.isArray(r[4].value))verifiedResultNames=r[4].value;else console.warn('Verified name patches unavailable');const resultNameAudit=applyResultNameCorrections(athletes);");
 assert.notEqual(noInline,html);
 assert(noInline.includes(patchLoad));
@@ -140,7 +143,26 @@ assert(Buffer.byteLength(noInline)<500000);
 fs.writeFileSync('public/athlete-name-patches.json',JSON.stringify(effectivePatches)+'\n');
 fs.writeFileSync('public/home-profiles.json',JSON.stringify(output)+'\n');
 const {versionResultAssets}=require('./version_result_assets.cjs');
-const versioned=versionResultAssets(injectIdentityRegistry(noInline,registry,repairs,reallocations),fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
+const {prepareArchive}=require('./prepared_archive.cjs');
+const medals=api.csv(fs.readFileSync(process.argv[3],'utf8')),editions=api.csv(fs.readFileSync(process.argv[4],'utf8'));
+// The compact search files use the exact same aliases, normalization and ranking as the full archive.
+const namesSource=slice('function nameSearchForms(','function nameSearchText(');
+const slowNameSearch=new Function(namesSource.split('\n').filter(line=>!line.includes('const folded=raw.replace')).join('\n')+'return nameSearchForms;')();
+const examples=['Zou Shiming','JOHN O’NEIL','M. J. Smith, II','Jose Alvarez','Östberg','Klaebo','Klæbo','Kläbo','Łukasz','中文','A B','   ','A-B','A\tB','ß'];
+for(const example of examples)assert.deepEqual(api.nameSearchForms(example),slowNameSearch(example));
+const prepared=prepareArchive({records,medals,editions,registry,repairs,reallocations,corrections,names:effectivePatches,identityMap:api.verifiedProfileIds,people:[...index.values()],nameForms:api.personNameForms,nameTerms:api.nameQueryTerms,summarize:api.summarizePerson});
+let built=injectIdentityRegistry(noInline,registry,repairs,reallocations);
+// Evidence is still published for the exact-version fallback, but no longer parsed on the home screen.
+const evidenceFrom=built.indexOf('const reviewedIdentityRegistry='),evidenceTo=built.indexOf('\nfunction applyVerifiedEventReallocations',evidenceFrom);
+assert(evidenceFrom>=0&&evidenceTo>evidenceFrom);
+built=built.slice(0,evidenceFrom)+'let reviewedIdentityRegistry,reviewedIdentityResultRepairs,reviewedEventReallocations;'+built.slice(evidenceTo);
+const fallbackCheck="if(preparedFallback.schema!==1)throw Error('Ogiltiga arkivkorrigeringar');";
+assert.equal(built.split(fallbackCheck).length,2);
+built=built.replace(fallbackCheck,fallbackCheck+'reviewedIdentityRegistry=preparedFallback.registry;reviewedIdentityResultRepairs=preparedFallback.repairs;reviewedEventReallocations=preparedFallback.reallocations;');
+assert.equal(built.split('const preparedArchive=null;').length,2);
+built=built.replace('const preparedArchive=null;','const preparedArchive='+JSON.stringify(prepared)+';');
+const versioned=versionResultAssets(built,fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
+assert(Buffer.byteLength(versioned.html)<500000,'Home HTML must not contain identity evidence data');
 fs.writeFileSync('public/premium.js',versioned.premium);
 fs.writeFileSync('public/index.html',versioned.html);
 console.log('HOME_PAYLOAD',JSON.stringify({namePatches:effectivePatches.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));

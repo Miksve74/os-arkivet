@@ -29,7 +29,7 @@ header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
 #menu{background:#004cad;color:white;width:48px;font-size:25px;border-radius:3px}
 nav{gap:3vw;min-height:55px}input{min-width:0;width:33%;margin-left:auto;border:1px solid #bbc1ca;padding:9px;border-radius:5px;font-size:16px}
 #drawer{padding:12px var(--pad);background:#eff5fc}#drawer button{margin-right:24px}
-article{background:#061a30 url(ski.webp) center 32%/cover;color:white;position:relative;padding:0 calc(var(--pad) + 2vw) 44px;height:clamp(350px,57vw,740px);display:flex;justify-content:center;flex-direction:column;align-items:start;touch-action:pan-y;isolation:isolate}article:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06162ccc,transparent 76%),linear-gradient(0deg,#06162cb3,transparent 26%);pointer-events:none}
+article{background:#061a30 center 32%/cover;color:white;position:relative;padding:0 calc(var(--pad) + 2vw) 44px;height:clamp(350px,57vw,740px);display:flex;justify-content:center;flex-direction:column;align-items:start;touch-action:pan-y;isolation:isolate}article:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06162ccc,transparent 76%),linear-gradient(0deg,#06162cb3,transparent 26%);pointer-events:none}
 h1{font-size:clamp(42px,10.5vw,145px);margin:0 0 3vw;line-height:.88;max-width:90%;overflow-wrap:normal;text-shadow:0 2px 12px #0006}h1[data-long=true]{font-size:clamp(34px,7vw,100px)}.hero-year{display:block}
 #cta{background:white;color:black;border-radius:60px;padding:12px 22px;font-size:clamp(16px,2vw,24px)}
 .arrows{position:absolute;bottom:1%;left:var(--pad);right:var(--pad);gap:10px}
@@ -220,9 +220,9 @@ function slide(n){
   article.dataset.imageReady='false'
  }
  article.dataset.imageReady='false'
- img.src=s.image
- warmImage(slides[index+1])
- warmImage(slides[index-1])
+ img.fetchPriority='high';img.src=s.image
+ // Do not download the next hero until the visitor actually uses the carousel.
+ if(token>1){warmImage(slides[index+1]);warmImage(slides[index-1])}
 }
 slide(0)
 get('article').ontouchstart=e=>{
@@ -256,7 +256,7 @@ async function go(key,term=''){
  const notice=get('#notice')
  notice.textContent='Läser in arkivet…'
  try{
- await archiveLoadPromise
+ if(!['media','results'].includes(key))await archiveLoadPromise()
  if(id!==request)return
  notice.textContent=''
  if(worldMapActive)closeWorldMap()
@@ -265,7 +265,7 @@ async function go(key,term=''){
    if(!startMedia){
      const {mountMedia}=await import('./media-page.mjs')
      if(id!==request)return
-     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,game:id=>{const edition=lookupHero(id,editions);if(edition)openGame(edition)},profile:id=>openRankedProfile('id:'+(verifiedProfileIds.get(id)||id)),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
+     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,game:async id=>{const pending=++request,notice=get('#notice');notice.textContent='Läser in spelen…';try{await archiveLoadPromise();if(pending!==request)return;notice.textContent='';const edition=lookupHero(id,editions);if(edition)openGame(edition)}catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in.'}},profile:id=>openRankedProfile('id:'+id),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
    }
    main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
    history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
@@ -300,7 +300,7 @@ async function go(key,term=''){
  }
  if(term){
  const matches=profileMatches(term)
- const exact=matches.filter(p=>personNameForms(p).includes(nameQueryTerms(term).join(' ')))
+ const exact=matches.filter(p=>searchForms(p).includes(nameQueryTerms(term).join(' ')))
  if(exact.length===1){openPersonById(exact[0].id);return}
  if(matches.length===1){openPersonById(matches[0].id);return}
  }
@@ -325,11 +325,60 @@ ui.addEventListener('click',e=>{
  else if(d.slide)slide(Number(d.slide))
 })
 const field=get('input'), list=get('#matches')
-let search, rows=[], active=-1
+let search, rows=[], active=-1,archiveSearchFailed=false
+let quickSearch,quickMetaPromise,quickPrefix=null,quickPeople=[],quickPeopleById=new Map(),quickPending=null,quickToken=0,quickFailed=false
+const quickShardCache=new Map()
+function queryTerms(value){return nameQueryTerms(value.replace(/kläbo/gi,'klaebo'))}
+function queryPrefix(value){return queryTerms(value)[0]?.slice(0,2)||''}
+function searchForms(p){return p.forms||indexedNameForms(p)}
 function profileMatches(value){
- const terms=nameQueryTerms(value.replace(/kläbo/gi,'klaebo'))
- return rankPeople(prefixIndex.get(terms[0]?.slice(0,2))||[],terms,personNameForms)
+ const terms=queryTerms(value)
+ if(!terms.length||terms[0].length<2)return []
+ buildSuggestionIndex()
+ return rankPeople(prefixIndex.get(terms[0]?.slice(0,2))||[],terms,searchForms)
 }
+function makeSearchIndex(gameRows,countries,sports){
+ return searchIndex({
+  games:[...gameRows,...upcomingGames.filter(g=>!gameRows.some(e=>String(e.year)===String(g.year)&&e.season===g.season))].map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english,extra:[gameCity(game)+' '+game.year,heroGames.find(x=>x.id===editionKey(game))?.city,[game.country,game.year].filter(Boolean).join(' ')]})),
+  countries,sports
+ })
+}
+function readQuickMeta(){
+ if(!quickMetaPromise)quickMetaPromise=readArchivePart(preparedArchive.search).then(meta=>{
+  if(meta.schema!==1||!Array.isArray(meta.editions)||!Array.isArray(meta.countries)||!Array.isArray(meta.sports)||!meta.prefixes||!Number.isSafeInteger(meta.persons))throw Error('Ogiltigt sökregister')
+  for(const [code,name] of meta.countries)if(!nationNames.has(code))nationNames.set(code,name)
+  const countries=meta.countries.map(([code])=>({country:code,kind:'Land',label:countryName(code),alias:code})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
+  const sports=meta.sports.map(sport=>({sport,kind:'Sport',label:t(sport),alias:sport})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
+  quickSearch=makeSearchIndex(meta.editions,countries,sports)
+  return meta
+ })
+ return quickMetaPromise
+}
+function quickBucket(prefix){
+ if(!quickShardCache.has(prefix)){
+  const load=readQuickMeta().then(async meta=>{
+   if(!Object.hasOwn(meta.prefixes,prefix))return []
+   const entry=meta.prefixes[prefix],shard=await readArchivePart(entry.url)
+   if(shard.schema!==1||shard.prefix!==prefix||!Array.isArray(shard.people)||shard.people.length!==entry.count||!shard.people.every(p=>typeof p.id==='string'&&typeof p.name==='string'&&Array.isArray(p.forms)&&Array.isArray(p.tokens)&&Array.isArray(p.summary?.nocs)&&Array.isArray(p.sports)&&Array.isArray(p.records)))throw Error('Ofullständigt sökregister')
+   return shard.people
+  })
+  quickShardCache.set(prefix,load)
+  if(quickShardCache.size>6)quickShardCache.delete(quickShardCache.keys().next().value)
+ }
+ return quickShardCache.get(prefix)
+}
+function requestQuick(prefix){
+ if(quickPending===prefix||quickPrefix===prefix)return
+ const token=++quickToken;quickPending=prefix
+ quickBucket(prefix).then(people=>{
+  if(token!==quickToken)return
+  quickPending=null
+  if(queryPrefix(field.value)!==prefix)return
+  quickPrefix=prefix;quickPeople=people;quickPeopleById=new Map(people.map(p=>[p.id,p]));refresh()
+ }).catch(()=>{if(token!==quickToken)return;quickFailed=true;quickPending=null;if(!search)archiveLoadPromise().catch(()=>{});refresh()})
+}
+function useQuickSearch(){return !!preparedArchive?.search&&typeof DecompressionStream==='function'&&!quickFailed&&!suggestionsReady}
+function quickMatches(value){return rankPeople(quickPeople,queryTerms(value),searchForms)}
 function closeList(){
  list.hidden=true
  active=-1
@@ -343,7 +392,7 @@ function searchArt(row){
  let src
  if(row.person){
   box.classList.add('hit-person')
-  const person=personIndex.get(row.person)
+  const person=personIndex.get(row.person)||quickPeopleById.get(row.person)
   const photo=person&&verifiedTopProfile(person.records)?.photo
   if(photo&&!photo.illustration)src=photo.src
   const parts=(row.label.replace(/\([^)]*\)/g,'').trim()||row.label||'–').split(/\s+/)
@@ -368,17 +417,20 @@ function searchArt(row){
 function refresh(){
  const value=field.value.trim()
  if(value.length<2||ui.activeElement!==field)return closeList()
+ const quick=useQuickSearch(),prefix=queryPrefix(value)
+ if(quick){if(quickPrefix!==prefix)requestQuick(prefix)}else if(!search&&!archiveSearchFailed)archiveLoadPromise().catch(()=>{})
+ const indexer=quick?(quickPrefix===prefix?quickSearch:null):search
  active=-1
  field.removeAttribute('aria-activedescendant')
  list.replaceChildren()
- rows=search?search(value,profileMatches(value).map(p=>({
-   kind:'Idrottare',label:p.name,alias:[p.summary.nocs.map(countryName).join('/'),...new Set(p.records.map(r=>t(r.sport)))].filter(Boolean).join(' · '),person:p.id,
-   exact:personNameForms(p).includes(nameQueryTerms(value).join(' '))
+ rows=indexer?indexer(value,(quick?quickMatches(value):profileMatches(value)).map(p=>({
+   kind:'Idrottare',label:p.name,alias:[p.summary.nocs.map(countryName).join('/'),...new Set((p.sports||p.records.map(r=>r.sport)).map(t))].filter(Boolean).join(' · '),person:p.id,
+   exact:searchForms(p).includes(nameQueryTerms(value).join(' '))
  }))):[]
  if(!rows.length){
   const status=document.createElement('div')
   status.className='hit-status';status.setAttribute('role','status')
-  status.textContent=search?'Inga träffar. Prova ett annat namn eller år.':'Läser in arkivet…'
+  status.textContent=indexer?'Inga träffar. Prova ett annat namn eller år.':archiveSearchFailed?'Arkivet kunde inte läsas in. Ladda om sidan.':'Söker i hela arkivet…'
   list.append(status)
  }
  const titles={Spel:'Olympiska spel',Idrottare:'Idrottare',Land:'Länder',Sport:'Sporter'}
@@ -402,7 +454,7 @@ function refresh(){
   const label=document.createElement('strong')
   label.textContent=row.label
   copy.append(label)
-  const person=row.person&&personIndex.get(row.person)
+  const person=row.person&&(personIndex.get(row.person)||quickPeopleById.get(row.person))
   const info=person?[row.alias,person.summary.total?person.summary.total+(person.summary.total===1?' medalj':' medaljer'):''].filter(Boolean).join(' · '):row.game?[row.game.country,row.game.future?'Kommande':isCancelled(row.game)?'Inställt':''].filter(Boolean).join(' · '):row.country||''
   if(info){
    const tag=document.createElement('span')
@@ -423,9 +475,14 @@ async function selectRow(row){
  field.blur()
  drawer(false)
  if(worldMapActive)closeWorldMap()
- if(row.game){openGame(row.game);return}
- if(row.person!=null){openPersonById(row.person);return}
- await go(row.sport?'sports':'nations')
+ if(row.game){
+  const pending=++request,notice=get('#notice');notice.textContent='Läser in spelen…'
+  try{await archiveLoadPromise();if(pending!==request)return;notice.textContent='';openGame(row.game)}catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in.'}
+  return
+ }
+ if(row.person!=null){openRankedProfile(row.person);return}
+ const pending=request+1;await go(row.sport?'sports':'nations')
+ if(pending!==request||!profilesReady)return
  $('year').value=''
  $('season').value=''
  $('sport').value=''
@@ -462,12 +519,10 @@ document.addEventListener('pointerdown',e=>{
  if(!path.includes(list)&&!path.includes(field))closeList()
  if(!path.includes(get('#menu'))&&!path.includes(get('#drawer')))drawer(false)
 })
-archiveLoadPromise.then(()=>{
- search=searchIndex({
-  games:[...editions,...upcomingGames.filter(g=>!editions.some(e=>String(e.year)===String(g.year)&&e.season===g.season))].map(game=>({game,kind:'Spel',label:gameCity(game)+' '+game.year+' · '+t(game.season),alias:game.city_english,extra:[gameCity(game)+' '+game.year,heroGames.find(x=>x.id===editionKey(game))?.city,[game.country,game.year].filter(Boolean).join(' ')]})),
-  countries:Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
-  sports:Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value}))
- })
+archiveReady.then(()=>{
+ search=makeSearchIndex(editions,
+  Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
+  Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value})))
  refresh()
  if(request===0&&new URL(location.href).searchParams.get('view')==='media')return go('media')
  if(request===0&&new URL(location.href).searchParams.get('view')==='results')return go('results')
@@ -492,7 +547,7 @@ archiveLoadPromise.then(()=>{
   }
   get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt profil eller spel.'
  }
-}).catch(()=>{get('#notice').textContent='Det gick inte att läsa in sökregistret.'})
+}).catch(()=>{archiveSearchFailed=true;get('#notice').textContent='Det gick inte att läsa in arkivet.';refresh()})
 const topRail=get('#top-profiles'),sportSelect=get('#profile-sport'),countrySelect=get('#profile-country')
 let profileSeason='all',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
@@ -505,7 +560,7 @@ function pumpPortraits(){
   const {p,frame}=portraitQueue.shift();if(!frame.isConnected)continue;portraitsRunning++
   ;(async()=>{try{
    let photo=verifiedTopProfile(p.records)?.photo
-   if(!photo){const {homePortrait}=await import('./athlete-profile.js');if(!profilesReady)await archiveLoadPromise;if(!frame.isConnected)return;photo=await homePortrait(personIndex.get(p.id)||p)}
+   if(!photo){const {homePortrait}=await import('./athlete-profile.js');if(!frame.isConnected)return;photo=await homePortrait(personIndex.get(p.id)||p)}
    if(!photo||!frame.isConnected)return
    const img=new Image();img.alt=photo.caption||'';img.decoding='async'
    img.onload=()=>{
@@ -527,13 +582,14 @@ function queuePortrait(card){
 }
 async function openRankedProfile(id){
  closeList();drawer(false);if(worldMapActive)closeWorldMap()
- if(profilesReady&&personIndex.has(id)){openPersonById(id);return}
+ const canonical=()=>id.startsWith('id:')?'id:'+(verifiedProfileIds.get(id.slice(3))||id.slice(3)):id;
+ if(profilesReady&&personIndex.has(canonical())){openPersonById(canonical());return}
  const pending=++request,notice=get('#notice')
  notice.textContent='Läser in idrottarens resultat…'
  try{
-  await archiveLoadPromise
+  await archiveLoadPromise()
   if(pending!==request)return
-  if(personIndex.has(id)){notice.textContent='';openPersonById(id)}
+  if(personIndex.has(canonical())){notice.textContent='';openPersonById(canonical())}
   else notice.textContent='Profilen kunde inte öppnas. Försök igen efter en omladdning.'
  }catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in. Försök igen efter en omladdning.'}
 }
@@ -579,7 +635,7 @@ function profileNocLabel(code){
 function rankedFlagRow(countries){
  const row=document.createElement('span');row.className='profile-flags'
  for(const code of [...new Set(countries||[])].filter(Boolean).sort((a,b)=>profileNocLabel(a).localeCompare(profileNocLabel(b),'sv'))){
-  const flag=document.createElement('span');flag.className='profile-noc';flag.dataset.noc=code;flag.title=profileNocLabel(code)+' ('+code+')';flag.innerHTML=flagHTML(code)
+  const flag=document.createElement('span');flag.className='profile-noc';flag.dataset.noc=code;flag.title=profileNocLabel(code)+' ('+code+')';flag.innerHTML=flagHTML(code);const image=flag.querySelector('img');if(image){image.loading='lazy';image.fetchPriority='low'}
   if(flag.querySelector('img')?.getAttribute('src')?.endsWith('/neutral.svg')){const label=document.createElement('small');label.className='profile-noc-code';label.textContent=code;flag.append(label)}
   row.append(flag)
  }
@@ -615,6 +671,7 @@ function renderRankedProfiles(){
   for(const card of profileCards)portraitTasks.delete(card)
   profileCards=[];topRail.replaceChildren();get('#profile-status').hidden=false
   get('#profile-status').textContent='Läser in medaljligan…';requestAnimationFrame(updateProfileArrows)
+  if(profileSport||profileCountry)archiveLoadPromise().catch(()=>{})
   return
  }
  profileObserver?.disconnect()
@@ -636,7 +693,7 @@ function renderRankedProfiles(){
  topRail.replaceChildren(...profileCards)
  topRail.scrollTo({left:0,behavior:'instant'})
  if('IntersectionObserver' in window){
-  profileObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){profileObserver.unobserve(entry.target);queuePortrait(entry.target)}}},{root:topRail,rootMargin:'0px 120px',threshold:.05})
+  profileObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){profileObserver.unobserve(entry.target);queuePortrait(entry.target)}}},{root:null,rootMargin:'120px',threshold:.05})
   profileCards.forEach(card=>profileObserver.observe(card))
  }else profileCards.forEach(queuePortrait)
  requestAnimationFrame(updateProfileArrows)
@@ -656,17 +713,18 @@ fetch('./home-profiles.json',{priority:'high'}).then(response=>{
  if(!response.ok)throw Error('Profile snapshot unavailable')
  return response.json()
 }).then(data=>{
- if((profilesReady&&profileCards.length)||data?.schema!==3)return
+ if(profilesReady&&profileCards.length)return
+ if(data?.schema!==3)throw Error('Profile snapshot schema')
  const lists=Object.keys(profileLabels)
- if(!lists.every(k=>Array.isArray(data.lists?.[k])&&data.lists[k].length===PROFILE_LIMIT&&data.lists[k].every(p=>typeof p?.id==='string'&&typeof p.name==='string'&&Number.isSafeInteger(p.total)&&p.total>0&&Array.isArray(p.records)&&Array.isArray(p.sports)&&Array.isArray(p.countries)&&p.countries.every(n=>typeof n==='string'))))return
- if(!Array.isArray(data.sports)||!data.sports.every(x=>typeof x.sport==='string'&&Array.isArray(x.seasons)))return
- if(!Array.isArray(data.countries)||!data.countries.every(x=>typeof x.noc==='string'&&Array.isArray(x.seasons)))return
+ if(!lists.every(k=>Array.isArray(data.lists?.[k])&&data.lists[k].length===PROFILE_LIMIT&&data.lists[k].every(p=>typeof p?.id==='string'&&typeof p.name==='string'&&Number.isSafeInteger(p.total)&&p.total>0&&Array.isArray(p.records)&&Array.isArray(p.sports)&&Array.isArray(p.countries)&&p.countries.every(n=>typeof n==='string'))))throw Error('Profile snapshot records')
+ if(!Array.isArray(data.sports)||!data.sports.every(x=>typeof x.sport==='string'&&Array.isArray(x.seasons)))throw Error('Profile snapshot filters')
+ if(!Array.isArray(data.countries)||!data.countries.every(x=>typeof x.noc==='string'&&Array.isArray(x.seasons)))throw Error('Profile snapshot filters')
  for(const k of lists)profileRankings.set(JSON.stringify([k,'','']),data.lists[k].map(p=>({p,summary:{total:p.total},sports:p.sports,countries:p.countries})))
  profileSports=data.sports;profileCountries=data.countries;setProfileSports();setProfileCountries()
  quickProfilesReady=true
  renderRankedProfiles()
-}).catch(()=>{}) // Full archive is the fallback when the snapshot cannot be read.
-archiveLoadPromise.then(()=>{
+}).catch(()=>{archiveLoadPromise().catch(()=>{})}) // Full archive is the fallback when the snapshot cannot be read.
+archiveReady.then(()=>{
  profilesReady=true
  const bySport=new Map(),byCountry=new Map()
  for(const p of personList)for(const r of p.records){
@@ -801,7 +859,7 @@ document.body.addEventListener('os-sport',()=>{
 
 mountGameDirectory({
  main,search:$('q'),searchWrap:$('searchwrap'),season:$('season'),results:$('results'),future:$('futureGames'),count:$('count'),more:$('more'),
- getGames:()=>visibleGames(),upcoming:()=>upcomingGames,city:gameCity,isCancelled,open:openGame,getMode:()=>mode,render:()=>show(),ready:archiveLoadPromise
+ getGames:()=>visibleGames(),upcoming:()=>upcomingGames,city:gameCity,isCancelled,open:openGame,getMode:()=>mode,render:()=>show(),ready:archiveReady
 })
 const gameTheme=document.createElement('link')
 gameTheme.rel='stylesheet'
@@ -892,3 +950,8 @@ $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
 })
 $('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
 
+
+// The home is usable without the large participant archive. User intent or a deep link starts it once.
+const initialRoute=new URL(location.href).searchParams;
+if(['media','results'].includes(initialRoute.get('view')))go(initialRoute.get('view'));
+else if(initialRoute.get('view')==='stats'||['country','person','edition','world'].some(k=>initialRoute.has(k)))archiveLoadPromise().catch(()=>{});

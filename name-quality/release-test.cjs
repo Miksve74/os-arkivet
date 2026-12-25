@@ -4,7 +4,7 @@ const {forms,orthographicMatch}=require('./match.cjs'),{prepare}=require('../res
 const html=fs.readFileSync('public/index.html','utf8');
 const code=html.slice(html.indexOf('function nameSearchForms('),html.indexOf('function buildPersonIndex('));
 const suggest=html.slice(html.indexOf('function nameTokens('),html.indexOf('function closeSuggestions('));
-const browser=new Function("const unique=a=>[...new Set(a)],collator=new Intl.Collator('sv'),prefixIndex=new Map();let personList=[];"+code+suggest+"return {nameSearchForms,search:(people,q)=>{personList=people;for(const p of people)p.search=personNameForms(p).join(' ');buildSuggestionIndex();return findSuggestions(q).map(p=>p.id)}}")();
+const browser=new Function("const unique=a=>[...new Set(a)],collator=new Intl.Collator('sv'),prefixIndex=new Map();let personList=[],suggestionsReady=false;"+code+suggest+"return {nameSearchForms,search:(people,q)=>{personList=people;suggestionsReady=false;for(const p of people){p.search='';delete p.forms;}return findSuggestions(q).map(p=>p.id)}}")();
 const person={id:'136452',name:'Johannes Høsflot Klæbo',records:[{name:'Johannes Høsflot Klæbo'}],summary:{total:13,games:3}};
 for(const q of ['klæbo','kläbo','klaebo','klabo','johann','Hösflot Klaebo','Hoesflot Kläbo','Johannes Kläbo'])assert.deepEqual(browser.search([person],q),[person.id],q);
 for(const n of ['Høsflot Klæbo','Sven Våge Johansson','Müller','Brägger','Štěpán Hevák','Łukasz'])assert.deepEqual(browser.nameSearchForms(n),forms(n));
