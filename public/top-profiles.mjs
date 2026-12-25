@@ -1,5 +1,97 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "77326": {
+    "name": "Rob McClanahan",
+    "sport": "Ice Hockey",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q2156051",
+    "birth": {
+      "iso": "1958-01-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Robert Bruce McClanahan"
+    ],
+    "curated": {
+      "title": "Rob McClanahan",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/95291"
+    },
+    "photo": null
+  },
+  "25646": {
+    "name": "Sharron Davies",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1158904",
+    "birth": {
+      "iso": "1962-11-01",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Sharron Elizabeth Davies"
+    ],
+    "curated": {
+      "title": "Sharron Davies",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/47006"
+    },
+    "photo": null
+  },
+  "45043": {
+    "name": "Ian Hallam",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1655526",
+    "birth": {
+      "iso": "1948-11-24",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Ian Hallam"
+    ],
+    "curated": {
+      "title": "Ian Hallam",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/14628"
+    },
+    "photo": null
+  },
+  "79812": {
+    "name": "Hannah Miley",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q443809",
+    "birth": {
+      "iso": "1989-08-08",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Hannah Louise Miley"
+    ],
+    "curated": {
+      "title": "Hannah Miley",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/112290"
+    },
+    "photo": null
+  },
   "27193": {
     "name": "Ronnie Delany",
     "sport": "Athletics",
