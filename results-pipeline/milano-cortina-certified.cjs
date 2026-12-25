@@ -10,7 +10,17 @@ function validateMilanoCortina(d,e){
  if(e.resultProfile!==profile)return false;
  const a=evidence[e.event],elig=d.year==='2026'&&d.season==='Winter'&&d.sport!=='Cross Country Skiing'&&a?.sport===d.sport;
  A(elig,'Milan certification scope: '+e.event);
- A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(e.rows)],
+ // The independently reviewed Gestblom profile link restores only a null
+ // athlete ID. Preserve the originally certified sporting-result digest by
+ // reversing that one exact link for the comparison; all other fields and
+ // every other participant must still match the original certification.
+ let certifiedRows=e.rows;
+ if(d.sport==='Biathlon'&&e.event==='Biathlon Relay (4 × 6 kilometres), Women'){
+  const links=e.rows.filter(r=>r.id==='149044'&&r.name==='Linn Gestblom'&&r.noc==='SWE'&&r.rank===2&&r.status==='OK'&&r.medal==='Silver'&&r.time==='1:11:14.0'&&r.historicalDetail==='Sträcka 1: 17:17.5; straffrundor + extraskott: 0+1, 0+1, 0+2');
+  A.equal(links.length,1,'Exact reviewed Gestblom relay profile link');
+  certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
+ }
+ A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(certifiedRows)],
   [a.sourcePage,a.date,a.type,a.label??null,a.rows,a.digest], 'Milan exact certified result: '+e.event);
  const members=new Set,teams=new Map(),placed=[];
  let isTeam=e.rows.some(r=>r.historicalTeam);

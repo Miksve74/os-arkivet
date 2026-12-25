@@ -142,3 +142,6 @@ Paris official canoe sprint results book pp.150/161 (Croatian canoe federation m
 
 ### Batch 50 — Sandra Elkašević
 Three exact raw IDs 146161/139484/93475 verified independently by Olympedia121287 and World Athletics exact DOB, Olympic named scopes and sex. Two golds London/Rio, Paris bronze. No medal or underlying row changes.
+
+### Batch 51 — Linn Gestblom / Persson
+Olympedia138150 and SOK profile independently confirm DOB 1994-06-27, previous surname Persson (raw Perrson), all three SWE Olympic scopes and relay results. Exact existing blank-medal relay rows 136065 (2018 silver and 2022 gold) and 149044 (2026 silver), all with same-edition SWE individual anchors. SOK 2026 relay report proves first leg and exact team/medal; result supplement already had unique matching SWE silver row, status OK, first leg, null profile ID. Linked only that ID to 149044 (no timing, row count or other result changes). Exact guarded ledger updates restore three medals, raw rows unchanged.

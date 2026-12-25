@@ -151,6 +151,9 @@ if(process.argv[2]){
   const rr=rows.filter(r=>r.canonicalAthleteId===id);const s=api.summarizePerson({id:'id:'+id,records:rr},rr);assert.equal(s.total,total,id);
  }
  for(const [id,total] of [['129611',8],['5117',8],['37191',6],['74969',5],['65246',6]]){const rr=rows.filter(r=>r.id===id);assert.equal(api.summarizePerson({id:'id:'+id,records:rr},rr).total,total,id);}
+ const linn=rows.filter(r=>r.canonicalAthleteId==='149044');assert.equal(linn.length,15);assert.deepEqual([...new Set(linn.map(r=>r.year))].sort(),['2018','2022','2026']);assert.deepEqual(linn.filter(r=>r.medal).map(r=>[r.year,r.noc,r.medal]),[['2018','SWE','Silver'],['2022','SWE','Gold'],['2026','SWE','Silver']]);
+ const linnRelay=JSON.parse(fs.readFileSync('public/results/2026-winter-biathlon-v1.json','utf8')).events.find(e=>e.event==='Biathlon Relay (4 × 6 kilometres), Women').rows.filter(r=>r.name==='Linn Gestblom'&&r.noc==='SWE');
+ assert.equal(linnRelay.length,1);assert.deepEqual([linnRelay[0].id,linnRelay[0].rank,linnRelay[0].status,linnRelay[0].medal,linnRelay[0].time],['149044',2,'OK','Silver','1:11:14.0']);
  console.log('Verified groups applied safely:',audit.applied.length);
 }
 console.log('IDENTITY MERGE TESTS PASS');
