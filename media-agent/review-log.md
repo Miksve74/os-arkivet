@@ -392,3 +392,13 @@ Four original English-language Acast episodes from [publisher RSS](https://feeds
 - Keely Hodgkinson (138960/Q97362400), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/keely-hodgkinsons-insane-year-using-spirituality-to-overcome), 1:16:23, actual player 68f4b6f359323046cae4830f, 00:02→00:05, paused. [Olympedia 142966](https://www.olympedia.org/athletes/142966), GBR Athletics; exact DOB and Wikidata P8286 verified.
 - Adam Peaty (140146/Q17465546), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/adam-peaty-overcoming-my-darkest-moment-nearly-quitting-swim), 1:01:20, actual player 677a5455d83630b6e3554be4, 00:01→00:03, paused. [Olympedia 134063](https://www.olympedia.org/athletes/134063), GBR Swimming; exact DOB and Wikidata P8286 verified. Registry canonical ID 140146, merged alias 92529.
 Expected 236 unique media: 89 competition clips, 108 podcasts, 11 interviews, 28 documentaries. No competition result changes.
+
+
+## 2026-12-25, hourly run 05:00 CET
+Five exact uploads tested and approved by Mikael 05:28 CET: W9pEvCWoOzU, MFkgoDGBtPk, e4EtIqhdLws, _9OWCw919tg, mglwnEG86Xs. Three historical documentaries and two competition highlights.
+Four High Performance podcast creator pages tested with advancing clocks then paused. All four canonical IDs confirmed in identity registry and matching Olympedia Wikidata ID. Original RSS durations 43:33, 1:00:29, 57:41, 1:13:18 respectively.
+- Tom Daley (137097/Q313885), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/['Thomas Robert Daley']), embed tom-daley, clock 1→4s, paused; [Olympedia](https://www.olympedia.org/athletes/116069).
+- Jason Kenny (143059/Q460643), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/['Jason Francis Kenny']), embed olympicsspecial-4-jasonkenny, clock 6→14s, paused; [Olympedia](https://www.olympedia.org/athletes/113166).
+- Laura Kenny (143137/Q272598), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/['Laura Rebecca Trott', 'Laura Trott']), embed laura-kenny-the-price-of-gold-for-britains-most-successful-f, clock 1→4s, paused; [Olympedia](https://www.olympedia.org/athletes/124053).
+- Max Whitlock (137749/Q640193), [publisher](https://shows.acast.com/the-high-performance-podcast/episodes/['Max Antony Whitlock']), embed e158-max-whitlock, clock 1→3s, paused; [Olympedia](https://www.olympedia.org/athletes/123039).
+Expected 245 media entries: 91 clips, 112 podcasts, 11 interviews, 31 documentaries. No competition result changes.

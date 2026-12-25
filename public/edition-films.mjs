@@ -3,6 +3,11 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // User-tested exact playback 25 December 2026 05:28 CET.
+ ["1924-Winter", "W9pEvCWoOzU", "Chamonix 1924 – historiska originalbilder", "Historiskt filmmaterial från de första olympiska vinterspelen, bevarat av Library and Archives Canada.", "Historisk film", "Library and Archives Canada · YouTube"],
+ ["1956-Winter", "MFkgoDGBtPk", "Cortina 1956 – en historisk återblick", "Olympic Games blickar tillbaka på vinterspelen i Cortina d’Ampezzo.", "Historisk återblick", "Olympic Games · YouTube"],
+ ["1932-Summer", "e4EtIqhdLws", "Los Angeles 1932 – Babe Didriksons två OS-guld", "Olympic Games berättar om Babe Didriksons guld på 80 meter häck och i spjutkastning.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+
  // Mikael verified these seven exact uploads in production QA on 24 December 2026 21:33 CET.
  ["1948-Summer","t0mms8hGwIc","London 1948 – den officiella OS-filmen, del 1","Invigningsceremonin och de första friidrottstävlingarna, ur den officiella OS-filmen.","Officiell OS-film · del 1","Olympic Games · YouTube"],
  ["1948-Summer","MfjqytWixxk","London 1948 – den officiella OS-filmen, del 2","Fortsättningen på den officiella OS-filmen med friidrottstävlingar från Londonspelen.","Officiell OS-film · del 2","Olympic Games · YouTube"],

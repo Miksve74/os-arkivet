@@ -1,5 +1,99 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "137097": {
+    "name": "Tom Daley",
+    "sport": "Diving",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q313885",
+    "birth": {
+      "iso": "1994-05-21",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Thomas Robert Daley"
+    ],
+    "curated": {
+      "title": "Tom Daley",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/116069"
+    },
+    "photo": null
+  },
+  "143059": {
+    "name": "Jason Kenny",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q460643",
+    "birth": {
+      "iso": "1988-03-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jason Francis Kenny"
+    ],
+    "curated": {
+      "title": "Jason Kenny",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/113166"
+    },
+    "photo": null
+  },
+  "143137": {
+    "name": "Laura Kenny",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q272598",
+    "birth": {
+      "iso": "1992-04-24",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Laura Rebecca Trott",
+      "Laura Trott"
+    ],
+    "curated": {
+      "title": "Laura Kenny",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/124053"
+    },
+    "photo": null
+  },
+  "137749": {
+    "name": "Max Whitlock",
+    "sport": "Gymnastics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q640193",
+    "birth": {
+      "iso": "1993-01-13",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Max Antony Whitlock"
+    ],
+    "curated": {
+      "title": "Max Whitlock",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/123039"
+    },
+    "photo": null
+  },
+
   "32710": {
     "name": "Jessica Ennis-Hill",
     "sport": "Athletics",

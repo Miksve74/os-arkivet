@@ -116,6 +116,9 @@ addReplay("Alpine Skiing Women's Downhill",'alpint-stortlopp-damer','FAHmZxySlDo
 // Mikael verified these exact embeds on 24 Dec 2026 19:55 CET.
 addReplay("Bobsleigh Men's Two",'bob-tvåmans-herrar','-E-6AJ5mvKE','Tony Nash och Robin Dixon tar OS-guld i tvåmansbob','Historiska tävlingsbilder från Innsbruck 1964. Storbritannien vinner på 4:21,90.','British Pathé',0,undefined,1964,{season:'Winter',sport:'Bobsleigh',edition:'Innsbruck 1964'})
 addReplay("Alpine Skiing Men's Slalom",'alpint-slalom-herrar','q_3q0Cj2nkM','Alberto Tombas dubbla OS-guld i Calgary','Höjdpunkter från den olympiska debuten 1988, då Tomba vann både slalom (1:39,47) och storslalom (2:06,37).','Olympic Games',0,undefined,1988,{season:'Winter',sport:'Alpine Skiing',edition:'Calgary 1988',athleteId:'120913',athlete:'Alberto Tomba'})
+// Mikael confirmed actual playback of both exact uploads 25 Dec 2026 05:28 CET.
+addReplay("Freestyle Skiing Men's Moguls",'puckelpist-herrar','_9OWCw919tg','Edgar Grospiron tar OS-guld i puckelpist','Höjdpunkter från herrarnas puckelpist i Albertville 1992.','Olympic Games',0,undefined,1992,{season:'Winter',sport:'Freestyle Skiing',edition:'Albertville 1992',athleteId:'43174',athlete:'Edgar Grospiron'})
+addReplay("Athletics Men's 10,000 metres",'friidrott-10000-m-herrar','mglwnEG86Xs','Lasse Viréns OS-guld på 10 000 meter','Höjdpunkter från herrarnas 10 000 meter i München 1972.','Olympic Games',0,undefined,1972,{season:'Summer',sport:'Athletics',edition:'München 1972',athleteId:'126777',athlete:'Lasse Virén'})
 export function listRaceReplays(){return [...raceReplays.values()].map(clip=>({...clip,kind:'clip'}))}
 export const getReplay=row=>raceReplays.get(replayScope(row.year,row.season,row.sport,row.event))
 
