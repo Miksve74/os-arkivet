@@ -18,9 +18,10 @@
     "prior_rank_candidates": 92412,
     "extended_rank_candidates": 93051,
     "additional_rank_candidates": 639,
-    "structural_pass_events_excluding_registered": 10,
-    "structural_pass_rows_excluding_registered": 297,
+    "structural_pass_events_excluding_registered": 0,
+    "structural_pass_rows_excluding_registered": 0,
     "held_reasons": {
+      "already_published": 4567,
       "roster_count_mismatch_or_skipped": 1456,
       "incomplete_bijective_roster": 4515,
       "missing_rank_or_unknown_status": 2108,
@@ -29,8 +30,7 @@
       "semantic_label_not_exact": 598,
       "ties_or_noncontiguous_ranks_need_review": 1906,
       "nonstandard_medal_rank_pattern": 671,
-      "duplicate_person_event": 24,
-      "already_published": 4
+      "duplicate_person_event": 24
     }
   },
   "by_edition": {
@@ -265,78 +265,7 @@
       "unique_rank_candidates": 2512
     }
   },
-  "structural_event_queue": [
-    {
-      "year": 2020,
-      "season": "Summer",
-      "sport": "Shooting",
-      "event": "Shooting Air Rifle (10 metres), Women",
-      "rows": 50
-    },
-    {
-      "year": 2020,
-      "season": "Summer",
-      "sport": "Shooting",
-      "event": "Shooting Skeet, Men",
-      "rows": 30
-    },
-    {
-      "year": 2020,
-      "season": "Summer",
-      "sport": "Shooting",
-      "event": "Shooting Trap, Women",
-      "rows": 26
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Biathlon",
-      "event": "Biathlon Mass Start (15 kilometres), Men",
-      "rows": 30
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Biathlon",
-      "event": "Biathlon Pursuit (12.5 kilometres), Men",
-      "rows": 60
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Speed Skating",
-      "event": "Speed Skating 1,000 metres, Women",
-      "rows": 31
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Speed Skating",
-      "event": "Speed Skating 10,000 metres, Men",
-      "rows": 12
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Speed Skating",
-      "event": "Speed Skating 3,000 metres, Women",
-      "rows": 24
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Speed Skating",
-      "event": "Speed Skating 5,000 metres, Men",
-      "rows": 22
-    },
-    {
-      "year": 2018,
-      "season": "Winter",
-      "sport": "Speed Skating",
-      "event": "Speed Skating 5,000 metres, Women",
-      "rows": 12
-    }
-  ],
+  "structural_event_queue": [],
   "limitations": [
     "New identity links are hypotheses. Token reordering can conflate different people. Cross-edition stable IDs are inferred from prior exact matches, not independently verified.",
     "Event hypotheses and shared-source agreement do not establish historic accuracy. No individual names, IDs, ranks or row-level data saved. No production import. No bulk reuse authorization."
