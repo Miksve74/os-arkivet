@@ -171,3 +171,25 @@ for(const id of ["24086", "25025", "29438", "37126", "13079", "27310", "32559", 
  for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
 }
 console.log('Verified batch62 nine name patches');
+
+for(const id of ["17335", "50079", "50103", "56884", "63601", "59551", "74156"]){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Silver',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Silver');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
+}
+
+// Exact two-sport user case. Any missing, duplicate, foreign-country, or wrong-sport row holds entire ID.
+{
+ const p=nameApi.verifiedResultNames.find(x=>x.id==='26469');assert.equal(p.name,'Fernand de Montigny');assert(p.aliases.includes('Fernand Alphonse Marie Frédéric de Montigny'));
+ const rows=p.verifiedScopes.flatMap(([year,season,noc,sport,n])=>Array.from({length:n},(_,i)=>({id:p.id,name:p.original,year,season,noc,sport,event:String(i),medal:'Bronze'})));
+ const clone=()=>structuredClone(rows);const rr=clone();assert.equal(nameApi.applyResultNameCorrections(rr,[p]).corrected,1);assert.equal(rr.length,13);assert(rr.every(r=>r.name===p.name&&r.medal==='Bronze'));assert.equal(nameApi.applyResultNameCorrections(rr,[p]).unresolved.length,0);
+ for(const bad of [clone().slice(1),[...clone(),clone()[0]],clone().map((r,i)=>i===0?{...r,noc:'FRA'}:r),clone().map((r,i)=>i===0?{...r,sport:'Boxing'}:r),clone().map((r,i)=>i===0?{...r,name:'Other'}:r)]){const before=structuredClone(bad);assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);assert.deepEqual(bad,before);}
+ const person={id:p.id,name:p.name,records:rr,summary:{total:5,games:5}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[p.id]);
+}
+console.log('Batch63 eight independently verified name/profile seed cases');

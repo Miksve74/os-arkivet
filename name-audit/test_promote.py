@@ -56,6 +56,15 @@ class PromotionTest(unittest.TestCase):
         self.assertEqual(medalist_queue_gate(q,[],{'merges':[{**m,'canonicalId':'3'}]})[0],{'1'})
         self.assertEqual(medalist_queue_gate(q,[],{'merges':[{**m,'sources':[{'url':'a'}]}]})[0],{'1'})
         with self.assertRaises(ValueError):medalist_queue_gate({**q,'candidateCount':2},[],{})
+    def test_priority_curated_evidence_and_observed_without_promotion(self):
+        cases=[{'id':str(i),'medalCount':n,'status':'unverified_review_required','matches':[{'candidate':'Verified name'}]} for i,n in [(1,4),(2,3),(3,3),(4,1)]]
+        profile={'1':{'verifiedName':True,'qid':'Q1','wiki':[{'lang':'en','title':'Example'}]},'2':{'verifiedName':True,'qid':'Q2','photo':{'src':'x','source':'y'},'wiki':[{'lang':'en','title':'Example'}]}}
+        unresolved,merges,summary=medalist_queue_gate({'schema':1,'candidateCount':4,'candidates':cases},[],{},profile,[{'id':'4','status':'unverified_review_required'}])
+        self.assertEqual(unresolved,{'1','2','3','4'})
+        self.assertEqual(merges,set())
+        self.assertEqual([x['id'] for x in summary['next_priority']],['4','1','3','2'])
+        self.assertFalse(summary['next_priority'][2]['curatedEvidence']['verifiedQid'])
+        self.assertEqual(summary['independently_reviewed'],0)
     def test_batch(self):
         report={'results':[{'candidates':[self.c]}]}
         p,h=promote(report,[],self.ids,self.names)

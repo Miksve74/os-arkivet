@@ -31,3 +31,22 @@ The scheduled name agent publishes read-only total/reviewed/unresolved counts
 and the top ten remaining candidates in `progress.json` and its review report;
 separate manual independent-source batches resolve those candidates in medal
 priority order. No broad automated source matching is inferred from this queue.
+
+### Profile-aware independent review priority (batch 63)
+
+The original 821 strict candidates are unchanged. `observed-name-cases.json`
+records exact user-observed defects separately; `profile-enrichment-queue.json`
+records independently verified external identity seeds and pending portrait review.
+Run `python3 name-audit/profile-priority.py --csv PINNED.csv --out name-audit/profile-priority.json`
+after each independent review batch. It performs a local complete exact scoped
+raw-medal-row/result-supplement comparison and lists bounded top-200 additional
+name-variant candidates and top-200 incomplete curated-evidence profiles.
+The full review populations are counted separately and regenerated to advance
+as cases resolve. These are candidates, not errors. Missing curated verified QID,
+portrait or biography evidence does not establish that the public app lacks it.
+Priority is unresolved observed reports first, then medal count, then fewer
+curated evidence fields, then numeric ID. No external API calls in this scan.
+A name may be corrected only after independent exact DOB and scope verification;
+a biography seed requires exact QID/P8286 and corroborated DOB/NOC/sport, and an
+image requires verified identity, license and credit. The automated matcher
+continues to use its existing strict promotion guard and country rotation.

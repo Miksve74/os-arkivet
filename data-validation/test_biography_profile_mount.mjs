@@ -17,6 +17,11 @@ assert.equal(verifiedTopProfile([{id:'91283',noc:'HUN',sport:'Wrestling'}]),null
 const reviewedBelarus=[{id:'94189',sport:'Canoeing',nocs:['BLR'],qid:'Q2453463',dob:'1980-12-25',name:'Raman Piatrushenka',alias:'Roman Ivanovich Petrushenko'},{id:'59342',sport:'Rowing',nocs:['EUN','BLR'],qid:'Q58494',dob:'1972-06-02',name:'Ekaterina Karsten',alias:'Yekaterina Anatolyevna Khodotovich-Karsten'}];
 for(const c of reviewedBelarus){for(const noc of c.nocs){const info=verifiedTopProfile([{id:c.id,noc,sport:c.sport}]);assert.equal(info.qid,c.qid);assert.equal(info.name,c.name);assert.equal(info.birth.iso,c.dob);assert(info.aliases.includes(c.alias));assert(info.wiki.some(w=>w.lang==='sv')&&info.wiki.some(w=>w.lang==='en'));assert(info.photo.short.startsWith('CC BY-SA'));}assert.equal(verifiedTopProfile([{id:c.id,noc:'USA',sport:c.sport}]),null);assert.equal(verifiedTopProfile([{id:c.id,noc:c.nocs[0],sport:'Boxing'}]),null);}
 
+
+const batch63=[['26469','BEL','Fencing','Q2602555','1885-01-05'],['17335','YUG','Football','Q207180','1923-11-24'],['50079','HUN','Canoeing','Q250348','1971-04-07'],['50103','HUN','Fencing','Q717916','1937-03-12'],['56884','SVK','Canoeing','Q83856','1972-01-19'],['63601','HUN','Wrestling','Q897374','1939-11-27'],['59551','YUG','Basketball','Q928526','1953-08-17'],['74156','SWE','Swimming','Q1440099','1900-11-29']];
+for(const [id,noc,sport,qid,dob] of batch63){const info=verifiedTopProfile([{id,noc,sport}]);assert.equal(info.qid,qid);assert.equal(info.birth.iso,dob);assert(info.wiki.length);assert.equal(verifiedTopProfile([{id,noc:'XXX',sport}]),null);assert.equal(verifiedTopProfile([{id,noc,sport:'Boxing'}]),null);}
+const montigny=verifiedTopProfile([{id:'26469',noc:'BEL',sport:'Hockey'}]);assert.equal(montigny.qid,'Q2602555');assert.equal(montigny.photo.short,'Public domain');assert(montigny.curated.story.paragraphs[0].includes('arkitekt'));
+assert.equal(verifiedTopProfile([{id:'26469',noc:'BEL',sport:'Skating'}]),null);
 class El{
  constructor(tag='div'){this.tag=tag;this.children=[];this.isConnected=true;this.classList={contains:()=>false,add(){},remove(){}};this.attrs=new Map();this.dataset={};this.ownText='';this.listeners={};}
  set textContent(v){this.ownText=String(v);this.children=[];}get textContent(){return this.ownText+this.children.map(n=>n.textContent).join('');}

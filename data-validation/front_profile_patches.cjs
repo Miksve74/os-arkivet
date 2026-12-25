@@ -20,6 +20,7 @@ function frontProfilePatches(records,patches,profiles,resolve){
   const a=candidate.first,name=p.curated.title;
   const aliases=[...new Set([...candidate.aliases,previous?.name,previous?.original,...(previous?.aliases||[]),...(p.aliases||[])].filter(n=>n&&n!==name))];
   if(a.name===name&&!aliases.length&&!previous)continue;
+  if(previous?.validation==='manual_independently_verified_used_name'&&previous.name===name){updates.push({...previous,aliases});continue;}
   updates.push({id,original:a.name,name,noc:a.noc,year:a.year,season:a.season,sport:a.sport,aliases});
  }
  const byId=new Map(updates.map(p=>[p.id,p]));

@@ -57,7 +57,7 @@ def strict_candidate(c,ids,names):
     fold=lambda s:' '.join(unicodedata.normalize('NFC',s).encode('ascii','ignore').decode().casefold().split())
     if fold(original)!=fold(name):return 'punctuation_or_order_change'
     return None
-def medalist_queue_gate(queue,patches,identity_registry):
+def medalist_queue_gate(queue,patches,identity_registry,profiles=None,observed=None):
     # This file is a diagnostic: neither a spelling match nor a status label is
     # authority to publish. Queue IDs require an already committed, independent
     # verified name patch or verified identity registry resolution.
@@ -94,8 +94,14 @@ def medalist_queue_gate(queue,patches,identity_registry):
         else:
             unresolved.add(ident)
     # Priority is informational and does not starve the existing country scan.
-    priority=[{'id':i,'medalCount':by_id[i].get('medalCount',0),'matches':by_id[i].get('matches',[])[:1]}
-        for i in sorted(unresolved,key=lambda x:(-by_id[x].get('medalCount',0),int(x)))[:10]]
+    from importlib.util import spec_from_file_location,module_from_spec
+    spec=spec_from_file_location('profile_priority',Path(__file__).with_name('profile-priority.py'))
+    priority_module=module_from_spec(spec);spec.loader.exec_module(priority_module)
+    profiles=profiles or {}
+    observed_ids={str(c['id']) for c in (observed or []) if c.get('status')!='verified_name_patch'}
+    priority=[{'id':i,'medalCount':by_id[i].get('medalCount',0),'matches':by_id[i].get('matches',[])[:1],
+               'curatedEvidence':priority_module.gaps(profiles.get(i))}
+        for i in sorted(unresolved,key=lambda x:priority_module.priority_key(by_id[x],profiles,observed_ids))[:10]]
     summary={'total':len(cases),'independently_reviewed':len(verified),
              'unresolved':len(unresolved),'next_priority':priority}
     return unresolved,resolved_merge_ids,summary
@@ -144,8 +150,20 @@ def main():
     medalist_queue=load(x.medalist_queue,None)
     identity_registry=load(x.identity_registry,None)
     if medalist_queue is None or identity_registry is None:raise ValueError('missing medalist review or verified identity registry')
-    unresolved_queue_ids,resolved_merge_ids,review_summary=medalist_queue_gate(medalist_queue,patches,identity_registry)
-    added,held=promote({**report,'results':eligible},patches,ids,names,unresolved_queue_ids,resolved_merge_ids)
+    profile_path=x.html.with_name('top-profiles.mjs')
+    profile_registry={}
+    if profile_path.exists():
+        profile_match=re.search(r'export const topProfiles=(\{[\s\S]*?\});',profile_path.read_text(encoding='utf-8'))
+        if not profile_match:raise ValueError('invalid curated profile registry')
+        profile_registry=json.loads(profile_match.group(1))
+    observed=load(x.medalist_queue.with_name('observed-name-cases.json'),{'cases':[]})['cases']
+    unresolved_queue_ids,resolved_merge_ids,review_summary=medalist_queue_gate(medalist_queue,patches,identity_registry,profile_registry,observed)
+    # User-observed defects outside the original strict snapshot are separately held
+    # until an independently verified patch is present; never trust a status alone.
+    observed_verified={str(p.get('id')) for p in patches if p.get('validation')=='manual_independently_verified_used_name'}
+    observed_unresolved={str(c['id']) for c in observed if str(c['id']).isdigit() and not (c.get('status')=='verified_name_patch' and str(c['id']) in observed_verified)}
+    review_summary['observed_outside_strict_unresolved']=len(observed_unresolved-unresolved_queue_ids)
+    added,held=promote({**report,'results':eligible},patches,ids,names,unresolved_queue_ids|observed_unresolved,resolved_merge_ids)
     for r in report['results']:
         if r not in eligible:
             held.extend({**c,'reason':'insufficient_reference_coverage'} for c in r['candidates'])
