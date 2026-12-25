@@ -1,5 +1,93 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "19155": {
+    "name": "Mark Cavendish",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q207713",
+    "birth": {
+      "iso": "1985-05-21",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Mark Simon Cavendish"
+    ],
+    "curated": {
+      "title": "Mark Cavendish",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/113223"
+    },
+    "photo": null
+  },
+  "49498": {
+    "name": "Kelly Holmes",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q230758",
+    "birth": {
+      "iso": "1970-04-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Kelly Holmes",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68679"
+    },
+    "photo": null
+  },
+  "138846": {
+    "name": "Dina Asher-Smith",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q14623252",
+    "birth": {
+      "iso": "1995-12-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Geraldina Rachel Asher-Smith"
+    ],
+    "curated": {
+      "title": "Dina Asher-Smith",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/130204"
+    },
+    "photo": null
+  },
+  "83692": {
+    "name": "Meghan Musnicki",
+    "sport": "Rowing",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q452645",
+    "birth": {
+      "iso": "1983-02-05",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Meghan Musnicki",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/126604"
+    },
+    "photo": null
+  },
   "137097": {
     "name": "Tom Daley",
     "sport": "Diving",
