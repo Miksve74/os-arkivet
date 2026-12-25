@@ -143,7 +143,7 @@ if(process.argv[2]){
  const sochi=rows.filter(r=>r.year==='2014'&&r.event===eventGroup.event&&['RUS','NOR','CZE'].includes(r.noc));
  assert.equal(sochi.length,12);for(const r of sochi)assert.equal(r.medal,{NOR:'Silver',CZE:'Bronze',RUS:''}[r.noc]);
  const scoped45=loadVerifiedRepairs().filter(c=>c.verified_missing_event);assert.equal(scoped45.length,27);for(const c of scoped45)assert.equal(rows.filter(r=>r.id===c.id&&r.name===c.name&&r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event&&r.noc===c.noc&&r.medal===c.medal).length,1);
- const synthetic46=loadVerifiedRepairs().filter(c=>c.verified_synthetic_link);assert.equal(synthetic46.length,11);for(const c of synthetic46)assert.equal(rows.filter(r=>r.id===c.id&&r.name===c.name&&r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event&&r.noc===c.noc&&r.medal===c.medal).length,1);
+ const synthetic46=loadVerifiedRepairs().filter(c=>c.verified_synthetic_link);assert.equal(synthetic46.length,17);for(const c of synthetic46)assert.equal(rows.filter(r=>r.id===c.id&&r.name===c.name&&r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event&&r.noc===c.noc&&r.medal===c.medal).length,1);
  const baseline=rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]);
  const audit=applyVerifiedIdentityMerges(rows,reg,api.verifiedProfileIds);assert.deepEqual(audit.held,[]);assert.equal(audit.applied.length,reg.merges.length);
  assert.deepEqual(rows.map(r=>[r.id,r.year,r.event,r.medal,r.noc]),baseline);
