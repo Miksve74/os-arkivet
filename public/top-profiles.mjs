@@ -1,5 +1,76 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "55298": {
+    "name": "Louise Jöhncke",
+    "sport": "Swimming",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q2527285",
+    "birth": {
+      "iso": "1976-07-31",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Louise Tjernqvist",
+      "Louise Tjärnqvist",
+      "Louise Jhncke Tjrnqvist"
+    ],
+    "curated": {
+      "title": "Louise Jöhncke",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/50265"
+    },
+    "photo": null
+  },
+  "101077": {
+    "name": "Dathan Ritzenhein",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q1172589",
+    "birth": {
+      "iso": "1982-12-30",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Dathan James Ritzenhein"
+    ],
+    "curated": {
+      "title": "Dathan Ritzenhein",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/105703"
+    },
+    "photo": null
+  },
+  "118920": {
+    "name": "Leon Taylor",
+    "sport": "Diving",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q517281",
+    "birth": {
+      "iso": "1977-11-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Leon Roy Taylor"
+    ],
+    "curated": {
+      "title": "Leon Taylor",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/47417"
+    },
+    "photo": null
+  },
   "32973": {
     "name": "Lars-Börje Eriksson",
     "sport": "Alpine Skiing",
