@@ -1,7 +1,7 @@
 name: OS Name Quality Mass Audit
 on:
   push:
-    branches: [main]
+    branches: [agent-staging]
     paths: ['name-audit/**', '.github/workflows/name-mass-audit.yml']
   schedule:
     - cron: '7,22,37,52 * * * *'
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: agent-staging
           fetch-depth: 0
       - name: Run matching and publication safety tests
         run: |
@@ -61,7 +61,7 @@ jobs:
         with:
           path: /tmp/os-name-reference-v2
           key: os-name-ref-v2-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Validate and commit conservative name restorations
+      - name: Validate and stage conservative name restorations
         id: publish
         run: |
           git config user.name "OS-arkivet name pipeline"
@@ -69,26 +69,26 @@ jobs:
           if [ -f /tmp/name-audit-report.json ]; then
             pushed=false
             for attempt in 1 2 3; do
-              git fetch origin main
-              git reset --hard origin/main
+              git fetch origin agent-staging
+              git reset --hard origin/agent-staging
               python3 name-audit/promote.py --csv /tmp/os-athletes.csv --report /tmp/name-audit-report.json
               node name-quality/release-test.cjs
               git add public/index.html name-audit/progress.json name-audit/review-queue.json
               if git diff --cached --quiet; then pushed=true; break; fi
               git commit -m "Name audit: validated letter restorations and country checkpoint"
-              if git push origin HEAD:main; then pushed=true; break; fi
+              if git push origin HEAD:agent-staging; then pushed=true; break; fi
             done
             test "$pushed" = true
           fi
-          # Review production lag; Cloudflare Pages publishes main automatically.
+          # Report expected lag between staged changes and the next scheduled release.
           if curl --fail --silent --show-error --retry 2 -L https://os-kollen.pages.dev/index.html -o /tmp/live-index.html; then
             if python3 -c 'import re,json,pathlib; rx=r"const verifiedResultNames=(\[[\s\S]*?\]);"; a=json.loads(re.search(rx,pathlib.Path("public/index.html").read_text()).group(1)); b=json.loads(re.search(rx,pathlib.Path("/tmp/live-index.html").read_text()).group(1)); print("Registry entries: repo",len(a),"live",len(b)); print("Unique corrected IDs: repo",len({str(p["id"]) for p in a if p.get("id") and p.get("name")!=p.get("original")}),"live",len({str(p["id"]) for p in b if p.get("id") and p.get("name")!=p.get("original")})); assert a==b'; then
               echo "Cloudflare production name registry is current"
             else
-              echo "::notice::Cloudflare production has not yet caught up to the name registry"
+              echo "::notice::Staged name registry awaits the next scheduled production release"
             fi
           else
-            echo "::notice::Cloudflare production has not yet caught up to the name registry"
+            echo "::notice::Staged name registry awaits the next scheduled production release"
           fi
       - uses: actions/upload-artifact@v4
         if: always() && steps.countries.outputs.nocs != ''

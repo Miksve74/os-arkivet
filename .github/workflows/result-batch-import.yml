@@ -1,7 +1,7 @@
 name: OS Result Batch Import
 on:
   push:
-    branches: [main]
+    branches: [agent-staging]
     paths:
       - 'results-inbox/*.json'
       - 'results-pipeline/**'
@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: agent-staging
           fetch-depth: 0
       - name: Select eligible batches without downloading raw data
         id: queue
@@ -101,13 +101,13 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           changed_public=0
           git diff --cached --quiet -- public/index.html public/results || changed_public=1
-          git fetch origin main
-          test "$(git rev-parse origin/main)" = "$base"
+          git fetch origin agent-staging
+          test "$(git rev-parse origin/agent-staging)" = "$base"
           git config user.name "OS Result Import"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "Import validated Olympic result batches"
-          git push origin HEAD:main
-          if [ "$changed_public" = 1 ]; then echo "published_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; fi
+          git push origin HEAD:agent-staging
+          if [ "$changed_public" = 1 ]; then echo "staged_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; fi
       - name: Preserve import reports
         if: always() && steps.queue.outputs.work == 'true'
         uses: actions/upload-artifact@v4
@@ -115,6 +115,6 @@ jobs:
           name: result-batch-reports
           path: /tmp/os-batch-reports
           if-no-files-found: ignore
-      - name: Report Cloudflare publication
-        if: steps.import.outputs.published_commit != ''
-        run: echo "Validated results committed to main; Cloudflare Pages publishes automatically"
+      - name: Report staged batch
+        if: steps.import.outputs.staged_commit != ''
+        run: echo "Validated results committed to agent-staging; production awaits the next pooled release"

@@ -1,0 +1,66 @@
+name: OS pooled production release
+on:
+  schedule:
+    - cron: '0 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: os-production-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: agent-staging
+          fetch-depth: 0
+      - name: Pin reviewed staging candidate
+        id: candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main agent-staging
+          base=$(git rev-parse origin/main)
+          candidate=$(git rev-parse origin/agent-staging)
+          if [ "$candidate" = "$base" ]; then
+            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "No staged changes; no production push" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git merge-base --is-ancestor "$base" "$candidate" || {
+            echo "::error::Production and staging diverged; reconcile explicitly without force push."
+            exit 1
+          }
+          git checkout --detach "$candidate"
+          echo "release=true" >> "$GITHUB_OUTPUT"
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          echo "sha=$candidate" >> "$GITHUB_OUTPUT"
+      - name: Validate full pinned candidate before publication
+        if: steps.candidate.outputs.release == 'true'
+        env:
+          CF_PAGES_COMMIT_SHA: ${{ steps.candidate.outputs.sha }}
+        run: bash cloudflare/build-pages.sh
+      - name: Advance production once, without force
+        if: steps.candidate.outputs.release == 'true'
+        env:
+          BASE: ${{ steps.candidate.outputs.base }}
+          CANDIDATE: ${{ steps.candidate.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main agent-staging
+          test "$(git rev-parse origin/main)" = "$BASE" || {
+            echo "::error::Production changed during validation; no push."
+            exit 1
+          }
+          git merge-base --is-ancestor "$BASE" "$CANDIDATE"
+          git merge-base --is-ancestor "$CANDIDATE" origin/agent-staging || {
+            echo "::error::Staging history changed during validation; no push."
+            exit 1
+          }
+          # Push the tested commit, not any generated working-tree artifacts.
+          git push origin "$CANDIDATE:refs/heads/main"
+          echo "Validated staging commit $CANDIDATE promoted to main; Cloudflare publishes automatically." >> "$GITHUB_STEP_SUMMARY"
