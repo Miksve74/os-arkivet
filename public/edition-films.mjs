@@ -3,6 +3,13 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Mikael confirmed actual playback of all twelve exact uploads 25 Dec 2026 05:56 CET.
+ ["2002-Winter", "BRSl4mAYBSg", "Salt Lake City 2002 – den officiella OS-filmen", "Officiell film från vinterspelen i Salt Lake City 2002.", "Officiell OS-film", "Olympic Games · YouTube"],
+ ["1980-Summer", "ArRYdfWazs8", "Moskva 1980 – olympiska höjdpunkter", "Olympic Games visar höjdpunkter från sommarspelen i Moskva.", "Olympisk återblick", "Olympic Games · YouTube"],
+ ["1988-Summer", "o2MGfxwl3WM", "Seoul 1988 – Florence Griffith Joyners historiska sprintframgångar", "En historisk berättelse om Florence Griffith Joyners sprintframgångar i Seoul.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+ ["1998-Winter", "2Kj-zE-0vNg", "Nagano 1998 – Hermann Maiers dramatiska återkomst", "Olympic Games berättar om Hermann Maiers dramatiska återkomst efter fallet i Nagano.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+ ["1996-Summer", "VfpuHTKgllk", "Atlanta 1996 – en historisk guldstrid i tyngdlyftning", "En historisk olympisk berättelse om guldstriden i tyngdlyftning i Atlanta.", "Historisk återblick", "Olympic Games · YouTube"],
+ ["1948-Summer", "Aezipxdr_9E", "London 1948 – Fanny Blankers-Koens historiska karriär", "Olympic Games berättar om Fanny Blankers-Koens historiska karriär och framgångar i London 1948.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
  // User-tested exact playback 25 December 2026 05:28 CET.
  ["1924-Winter", "W9pEvCWoOzU", "Chamonix 1924 – historiska originalbilder", "Historiskt filmmaterial från de första olympiska vinterspelen, bevarat av Library and Archives Canada.", "Historisk film", "Library and Archives Canada · YouTube"],
  ["1956-Winter", "MFkgoDGBtPk", "Cortina 1956 – en historisk återblick", "Olympic Games blickar tillbaka på vinterspelen i Cortina d’Ampezzo.", "Historisk återblick", "Olympic Games · YouTube"],
