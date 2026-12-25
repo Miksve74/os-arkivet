@@ -8,7 +8,10 @@ function loadVerifiedRepairs(){
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true)assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
+  if(p.verified_country_link===true){
+   assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
+   if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
+  }
   const k=[p.id,p.year,p.season,p.sport,p.event].join('|');assert(!keys.has(k));keys.add(k);
  }
  return patches;
@@ -154,15 +157,19 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  if(!result.unresolved.length){rows.push(...syntheticAdds);result.added+=syntheticAdds.length;}
  // Only these exact independently verified result rows may recover an
  // entirely missing country. No general relaxation for blank non-medal rows.
- const countryScopes=[{"id":"148285","name":"Helen Glover","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Coxless Pairs, Women","noc":"GBR","medal":"","action":"update","source":"https://www.britishrowing.org/athlete/helen-glover/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"34.0"},{"id":"148285","name":"Helen Glover","year":"2024","season":"Summer","sport":"Rowing","event":"Rowing Coxless Fours, Women","noc":"GBR","medal":"Silver","action":"update","source":"https://worldrowing.com/athlete/helen-glover?id=38081","resultFile":"2024-summer-rowing-v1.json","verified_country_link":true,"rank":2,"sex":"F","age":"38.0"},{"id":"156364","name":"Emily Craig","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Lightweight Double Sculls, Women","noc":"GBR","medal":"","action":"update","source":"https://worldrowing.com/2025/07/08/life-after-rowing-2-4-emily-craig/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"27.0"}];
+ const countryScopes=[{"id":"148285","name":"Helen Glover","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Coxless Pairs, Women","noc":"GBR","medal":"","action":"update","source":"https://www.britishrowing.org/athlete/helen-glover/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"34.0"},{"id":"148285","name":"Helen Glover","year":"2024","season":"Summer","sport":"Rowing","event":"Rowing Coxless Fours, Women","noc":"GBR","medal":"Silver","action":"update","source":"https://worldrowing.com/athlete/helen-glover?id=38081","resultFile":"2024-summer-rowing-v1.json","verified_country_link":true,"rank":2,"sex":"F","age":"38.0"},{"id":"156364","name":"Emily Craig","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Lightweight Double Sculls, Women","noc":"GBR","medal":"","action":"update","source":"https://worldrowing.com/2025/07/08/life-after-rowing-2-4-emily-craig/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"27.0"},{"id":"156091","name":"Roman Röösli","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Double Sculls, Men","noc":"SUI","medal":"","action":"update","source":"https://worldrowing.com/2022/03/07/oxford-and-cambridge-universities-announce-2022-boat-race-crews/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":5,"sex":"M","age":"26.0"},{"id":"156300","name":"Lü Yang","year":"2024","season":"Summer","sport":"Rowing","event":"Rowing Quadruple Sculls, Women","noc":"CHN","medal":"","action":"update","source":"https://worldrowing.com/athlete/45373","resultFile":"2024-summer-rowing-v1.json","verified_country_link":true,"rank":6,"sex":"F","age":"30.0"},{"id":"9077","name":"Cassandre Beaugrand","year":"2024","season":"Summer","sport":"Triathlon","event":"Triathlon Relay, Mixed","noc":"FRA","medal":"","action":"update","source":"https://triathlon.org/news/thriller-on-the-seine-as-germany-earn-stunning-olympic-mixed-relay-gold-in-paris","resultFile":"2024-summer-triathlon-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"27.0","anchorEvent":"Triathlon Olympic Distance, Women","anchorMedal":"Gold","anchorRank":1}];
  const countryEdits=[],countryKeys=new Set();
  for(const c of countryLinks){
   const reject=reason=>result.unresolved.push({correction:c,reason});
   if(!countryScopes.some(x=>Object.keys(x).length===Object.keys(c).length&&Object.keys(x).every(k=>x[k]===c[k]))){reject('unverified named country-link scope');continue}
   const person=rows.filter(r=>r.id===c.id&&r.year===c.year&&r.season===c.season);
   const key=[c.id,c.year,c.event].join('|');
-  if(countryKeys.has(key)||person.length!==1||rows.some(r=>r.year===c.year&&r.season===c.season&&r.name===c.name&&r.id!==c.id)){reject('country-link identity ambiguity');continue}
-  countryKeys.add(key);const r=person[0];
+  const target=person.filter(r=>r.event===c.event);
+  // Only an explicitly allowlisted same-edition individual anchor may coexist
+  // with the named target; all other identity/medal/extra-row conflicts stop it.
+  const anchor=c.anchorEvent?person.filter(r=>r.event===c.anchorEvent&&r.noc===c.noc&&r.medal===c.anchorMedal&&['id','name','year','season','sport','sex','age'].every(k=>r[k]===c[k])):[];
+  if(countryKeys.has(key)||target.length!==1||person.length!==(c.anchorEvent?2:1)||(c.anchorEvent&&anchor.length!==1)||rows.some(r=>r.year===c.year&&r.season===c.season&&r.name===c.name&&r.id!==c.id)){reject('country-link identity ambiguity');continue}
+  countryKeys.add(key);const r=target[0];
   if(!['id','name','year','season','sport','event','sex','age'].every(k=>r[k]===c[k])){reject('country-link row scope conflict');continue}
   if(r.noc===c.noc&&r.medal===c.medal&&r.team===c.noc){result.already++;continue}
   if(r.noc||r.medal||r.team){reject('country-link previous country or medal conflict');continue}
