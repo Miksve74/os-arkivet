@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 747,
-    "additionalReviewCandidates": 10955,
+    "strictQueueUnresolved": 740,
+    "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31158,
+    "withoutCuratedQid": 31148,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31252
+    "withoutCuratedBiographyEvidence": 31245
   },
   "observedCases": [
     {
@@ -698,75 +698,6 @@
       ]
     },
     {
-      "id": "58896",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ferenc Keser",
-          "candidate": "Ferenc Keserű",
-          "year": "1928",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Water Polo",
-          "event": "Water Polo Men's Water Polo",
-          "medal": "Silver",
-          "supplement": "public/results/1928-summer-water-polo-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/38095"
-        }
-      ]
-    },
-    {
-      "id": "61042",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Jan Klap",
-          "candidate": "Jan Klapáč",
-          "year": "1964",
-          "season": "Winter",
-          "noc": "TCH",
-          "sport": "Ice Hockey",
-          "event": "Ice Hockey Men's Ice Hockey",
-          "medal": "Bronze",
-          "supplement": "public/results/1964-winter-ice-hockey-v1.json",
-          "sourcePage": "https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/4_sport/g_and_r/2025_iihf_g_and_r_book.pdf#page=198; Olympedia 20280 and official report"
-        }
-      ]
-    },
-    {
-      "id": "62447",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Miroslav Konek",
-          "candidate": "Miroslav Koníček",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Eights",
-          "medal": "Bronze",
-          "supplement": "public/results/1960-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158382"
-        }
-      ]
-    },
-    {
       "id": "63361",
       "medalCount": 2,
       "curatedEvidence": {
@@ -836,29 +767,6 @@
       ]
     },
     {
-      "id": "63607",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Gyrgy Kozmann",
-          "candidate": "György Kozmann",
-          "year": "2004",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Doubles, 1,000 metres",
-          "medal": "Bronze",
-          "supplement": "public/results/2004-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256382"
-        }
-      ]
-    },
-    {
       "id": "64524",
       "medalCount": 2,
       "curatedEvidence": {
@@ -882,29 +790,6 @@
       ]
     },
     {
-      "id": "64831",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Jaroslav Kulhav",
-          "candidate": "Jaroslav Kulhavý",
-          "year": "2012",
-          "season": "Summer",
-          "noc": "CZE",
-          "sport": "Cycling",
-          "event": "Cycling Men's Mountainbike, Cross-Country",
-          "medal": "Gold",
-          "supplement": "public/results/2012-summer-cycling-v1.json",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/81037/download"
-        }
-      ]
-    },
-    {
       "id": "65495",
       "medalCount": 2,
       "curatedEvidence": {
@@ -924,29 +809,6 @@
           "medal": "Bronze",
           "supplement": "public/results/1972-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/127155"
-        }
-      ]
-    },
-    {
-      "id": "67468",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Marek bik",
-          "candidate": "Marek Łbik",
-          "year": "1988",
-          "season": "Summer",
-          "noc": "POL",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Doubles, 500 metres",
-          "medal": "Silver",
-          "supplement": "public/results/1988-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255873"
         }
       ]
     },
@@ -993,29 +855,6 @@
           "medal": "Bronze",
           "supplement": "public/results/2010-winter-ice-hockey-v1.json",
           "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/75342/download#page=286"
-        }
-      ]
-    },
-    {
-      "id": "70398",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Kazimierz Lipie",
-          "candidate": "Kazimierz Lipień",
-          "year": "1972",
-          "season": "Summer",
-          "noc": "POL",
-          "sport": "Wrestling",
-          "event": "Wrestling Men's Featherweight, Greco-Roman",
-          "medal": "Bronze",
-          "supplement": "public/results/1972-summer-wrestling-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/126977"
         }
       ]
     },
@@ -2373,6 +2212,167 @@
           "medal": "Gold",
           "supplement": "public/results/1928-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/121710"
+        }
+      ]
+    },
+    {
+      "id": "125981",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "kos Vereckei",
+          "candidate": "Ákos Vereckei",
+          "year": "2000",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "medal": "Gold",
+          "supplement": "public/results/2000-summer-canoeing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/256241"
+        }
+      ]
+    },
+    {
+      "id": "126390",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Blagoja Vidini",
+          "candidate": "Blagoja Vidinić",
+          "year": "1956",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "supplement": "public/results/1956-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33721"
+        }
+      ]
+    },
+    {
+      "id": "126832",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Erzsbet Viski",
+          "candidate": "Erzsébet Viski",
+          "year": "2000",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Canoeing",
+          "event": "Canoeing Women's Kayak Fours, 500 metres",
+          "medal": "Silver",
+          "supplement": "public/results/2000-summer-canoeing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/256304"
+        }
+      ]
+    },
+    {
+      "id": "127006",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Vclav Vochoska",
+          "candidate": "Václav Vochoska",
+          "year": "1976",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Rowing",
+          "event": "Rowing Men's Quadruple Sculls",
+          "medal": "Bronze",
+          "supplement": "public/results/1976-summer-rowing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/158670"
+        }
+      ]
+    },
+    {
+      "id": "127697",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Veselin Vujovi",
+          "candidate": "Veselin Vujović",
+          "year": "1984",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Handball",
+          "event": "Handball Men's Handball",
+          "medal": "Gold",
+          "supplement": "public/results/1984-summer-handball-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/34684"
+        }
+      ]
+    },
+    {
+      "id": "130216",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Jrgen Wiefel",
+          "candidate": "Jürgen Wiefel",
+          "year": "1980",
+          "season": "Summer",
+          "noc": "GDR",
+          "sport": "Shooting",
+          "event": "Shooting Mixed Rapid-Fire Pistol, 25 metres",
+          "medal": "Silver",
+          "supplement": "public/results/1980-summer-shooting-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/51746"
+        }
+      ]
+    },
+    {
+      "id": "131345",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Ren Wolff",
+          "candidate": "René Wolff",
+          "year": "2004",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Cycling",
+          "event": "Cycling Men's Sprint",
+          "medal": "Bronze",
+          "supplement": "public/results/2004-summer-cycling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/155049"
         }
       ]
     }
