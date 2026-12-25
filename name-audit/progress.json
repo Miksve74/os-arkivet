@@ -611,18 +611,44 @@
       "reference_people": 719,
       "reference_rows": 1365
     },
-    "COR": {
+    "COM": {
       "added": 0,
       "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T14:26:24.766510+00:00",
+      "quality_version": 2,
+      "raw_ids": 22,
+      "reference_people": 22,
+      "reference_rows": 28
+    },
+    "COR": {
+      "added": 0,
+      "attempts": 2,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:22:14.060278+00:00",
+      "last_run": "2026-12-25T14:26:24.766510+00:00",
       "quality_version": 2,
       "raw_ids": 36,
       "reference_people": 0,
       "reference_rows": 0
+    },
+    "CPV": {
+      "added": 2,
+      "attempts": 1,
+      "candidates": 2,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T14:26:24.766510+00:00",
+      "quality_version": 2,
+      "raw_ids": 23,
+      "reference_people": 25,
+      "reference_rows": 46
     },
     "CRC": {
       "added": 4,
@@ -756,12 +782,12 @@
     },
     "EOR": {
       "added": 0,
-      "attempts": 4,
+      "attempts": 5,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:22:14.060278+00:00",
+      "last_run": "2026-12-25T14:26:24.766510+00:00",
       "quality_version": 2,
       "raw_ids": 57,
       "reference_people": 4,
@@ -1989,6 +2015,19 @@
       "reference_people": 31,
       "reference_rows": 52
     },
+    "PLW": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T14:26:24.766510+00:00",
+      "quality_version": 2,
+      "raw_ids": 27,
+      "reference_people": 28,
+      "reference_rows": 41
+    },
     "PNG": {
       "added": 0,
       "attempts": 1,
@@ -2771,212 +2810,212 @@
     }
   },
   "last_batch": {
-    "added": 0,
-    "candidates": 0,
-    "created": "2026-12-25T13:42:18.967083+00:00",
+    "added": 2,
+    "candidates": 2,
+    "created": "2026-12-25T14:26:24.766510+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 19,
+    "independently_reviewed": 29,
     "next_priority": [
       {
-        "id": "57096",
+        "id": "12307",
         "matches": [
           {
-            "candidate": "Zoltán Kammerer",
-            "event": "Canoeing Men's Kayak Doubles, 500 metres",
-            "medal": "Gold",
-            "noc": "HUN",
-            "original": "Zoltn Kammerer",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256226",
-            "sport": "Canoeing",
-            "supplement": "public/results/2000-summer-canoeing-v1.json",
-            "year": "2000"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "62269",
-        "matches": [
-          {
-            "candidate": "György Kolonics",
-            "event": "Canoeing Men's Canadian Doubles, 500 metres",
-            "medal": "Gold",
-            "noc": "HUN",
-            "original": "Gyrgy Kolonics",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256140",
-            "sport": "Canoeing",
-            "supplement": "public/results/1996-summer-canoeing-v1.json",
-            "year": "1996"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "64842",
-        "matches": [
-          {
-            "candidate": "Georgijs Kuļikovs",
-            "event": "Swimming Men's 4 x 100 metres Freestyle Relay",
+            "candidate": "Herbert Blöcker",
+            "event": "Equestrianism Mixed Three-Day Event, Team",
             "medal": "Silver",
-            "noc": "URS",
-            "original": "Georgijs Kuikovs",
+            "noc": "FRG",
+            "original": "Herbert Blcker",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/5975",
-            "sport": "Swimming",
-            "supplement": "public/results/1968-summer-swimming-v1.json",
-            "year": "1968"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "66784",
-        "matches": [
-          {
-            "candidate": "Eirik Verås Larsen",
-            "event": "Canoeing Men's Kayak Singles, 1,000 metres",
-            "medal": "Gold",
-            "noc": "NOR",
-            "original": "Eirik Vers Larsen",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256328",
-            "sport": "Canoeing",
-            "supplement": "public/results/2004-summer-canoeing-v1.json",
-            "year": "2004"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "89913",
-        "matches": [
-          {
-            "candidate": "Ole Østmo",
-            "event": "Shooting Men's Free Rifle, Prone, 300 metres",
-            "medal": "Bronze",
-            "noc": "NOR",
-            "original": "Ole stmo",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/51513",
-            "sport": "Shooting",
-            "supplement": "public/results/1900-summer-shooting-v1.json",
-            "year": "1900"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "95945",
-        "matches": [
-          {
-            "candidate": "Imre Polyák",
-            "event": "Wrestling Men's Featherweight, Greco-Roman",
-            "medal": "Silver",
-            "noc": "HUN",
-            "original": "Imre Polyk",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/123543",
-            "sport": "Wrestling",
-            "supplement": "public/results/1952-summer-wrestling-v1.json",
-            "year": "1952"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "107343",
-        "matches": [
-          {
-            "candidate": "Alwin Schockemöhle",
-            "event": "Equestrianism Mixed Jumping, Team",
-            "medal": "Gold",
-            "noc": "GER",
-            "original": "Alwin Schockemhle",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/185198",
+            "sourcePage": "https://www.olympedia.org/results/185276",
             "sport": "Equestrianism",
-            "supplement": "public/results/1960-summer-equestrianism-v1.json",
-            "year": "1960"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "126993",
-        "matches": [
-          {
-            "candidate": "Erik Vlček",
-            "event": "Canoeing Men's Kayak Fours, 1,000 metres",
-            "medal": "Bronze",
-            "noc": "SVK",
-            "original": "Erik Vlek",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256352",
-            "sport": "Canoeing",
-            "supplement": "public/results/2004-summer-canoeing-v1.json",
-            "year": "2004"
-          }
-        ],
-        "medalCount": 4
-      },
-      {
-        "id": "507",
-        "matches": [
-          {
-            "candidate": "Attila Ábrahám",
-            "event": "Canoeing Men's Kayak Doubles, 500 metres",
-            "medal": "Bronze",
-            "noc": "HUN",
-            "original": "Attila brahm",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/255809",
-            "sport": "Canoeing",
-            "supplement": "public/results/1988-summer-canoeing-v1.json",
-            "year": "1988"
+            "supplement": "public/results/1976-summer-equestrianism-v1.json",
+            "year": "1976"
           }
         ],
         "medalCount": 3
       },
       {
-        "id": "5129",
+        "id": "15406",
         "matches": [
           {
-            "candidate": "Mihaela Armășescu",
-            "event": "Rowing Women's Coxed Eights",
-            "medal": "Silver",
-            "noc": "ROU",
-            "original": "Mihaela Armescu",
+            "candidate": "Kristina Bröring-Sprehe",
+            "event": "Equestrianism Mixed Dressage, Individual",
+            "medal": "Bronze",
+            "noc": "GER",
+            "original": "Kristina Brring-Sprehe",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/159011",
-            "sport": "Rowing",
-            "supplement": "public/results/1984-summer-rowing-v1.json",
-            "year": "1984"
+            "sourcePage": "https://www.olympedia.org/results/358406",
+            "sport": "Equestrianism",
+            "supplement": "public/results/2016-summer-equestrianism-v1.json",
+            "year": "2016"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "15935",
+        "matches": [
+          {
+            "candidate": "Jan Brzák-Felix",
+            "event": "Canoeing Men's Canadian Doubles, 1,000 metres",
+            "medal": "Gold",
+            "noc": "TCH",
+            "original": "Jan Brzk-Felix",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/255017",
+            "sport": "Canoeing",
+            "supplement": "public/results/1936-summer-canoeing-v1.json",
+            "year": "1936"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "18840",
+        "matches": [
+          {
+            "candidate": "Andrea Cassarà",
+            "event": "Fencing Men's Foil, Individual",
+            "medal": "Bronze",
+            "noc": "ITA",
+            "original": "Andrea Cassar",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/116887",
+            "sport": "Fencing",
+            "supplement": "public/results/2004-summer-fencing-v1.json",
+            "year": "2004"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "23251",
+        "matches": [
+          {
+            "candidate": "Krešimir Ćosić",
+            "event": "Basketball Men's Basketball",
+            "medal": "Silver",
+            "noc": "YUG",
+            "original": "Kreimir osi",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/32268",
+            "sport": "Basketball",
+            "supplement": "public/results/1968-summer-basketball-v1.json",
+            "year": "1968"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "24983",
+        "matches": [
+          {
+            "candidate": "Dražen Dalipagić",
+            "event": "Basketball Men's Basketball",
+            "medal": "Silver",
+            "noc": "YUG",
+            "original": "Draen Dalipagi",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/32430",
+            "sport": "Basketball",
+            "supplement": "public/results/1976-summer-basketball-v1.json",
+            "year": "1976"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "26437",
+        "matches": [
+          {
+            "candidate": "Jérôme De Mayer",
+            "event": "Archery Men's Target Archery, 28 metres, Team",
+            "medal": "Silver",
+            "noc": "BEL",
+            "original": "Jrme De Mayer",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/40534",
+            "sport": "Archery",
+            "supplement": "public/results/1920-summer-archery-v1.json",
+            "year": "1920"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "29298",
+        "matches": [
+          {
+            "candidate": "Lídia Dömölky-Sákovics",
+            "event": "Fencing Women's Foil, Team",
+            "medal": "Silver",
+            "noc": "HUN",
+            "original": "Ldia Dmlky-Skovics",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/90185",
+            "sport": "Fencing",
+            "supplement": "public/results/1960-summer-fencing-v1.json",
+            "year": "1960"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "42720",
+        "matches": [
+          {
+            "candidate": "Horst-Günter Gregor",
+            "event": "Swimming Men's 4 x 200 metres Freestyle Relay",
+            "medal": "Silver",
+            "noc": "GER",
+            "original": "Horst-Gnter Gregor",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/5742",
+            "sport": "Swimming",
+            "supplement": "public/results/1964-summer-swimming-v1.json",
+            "year": "1964"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "45336",
+        "matches": [
+          {
+            "candidate": "László Hammerl",
+            "event": "Shooting Mixed Small-Bore Rifle, Prone, 50 metres",
+            "medal": "Silver",
+            "noc": "HUN",
+            "original": "Lszl Hammerl",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/51711",
+            "sport": "Shooting",
+            "supplement": "public/results/1968-summer-shooting-v1.json",
+            "year": "1968"
           }
         ],
         "medalCount": 3
       }
     ],
     "total": 821,
-    "unresolved": 802
+    "unresolved": 792
   },
   "metrics": {
-    "coverage_gated_countries": 206,
+    "coverage_gated_countries": 209,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8938,
-    "registered_correction_entries": 8940,
-    "unique_ids_in_coverage_gated_countries": 153274,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 153274,
-    "unique_ids_not_yet_in_coverage_gated_countries": 4103,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 4103
+    "registered_corrected_unique_raw_ids": 8950,
+    "registered_correction_entries": 8952,
+    "unique_ids_in_coverage_gated_countries": 153346,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 153346,
+    "unique_ids_not_yet_in_coverage_gated_countries": 4031,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 4031
   },
   "schema": 1
 }
