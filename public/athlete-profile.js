@@ -42,7 +42,7 @@ async function biography(info,records,signal){
  let shared=null,attempted=false;
  if(needsSharedBiography(previous)||!localFresh){
   attempted=true;
-  shared=await fetchSharedBiography(info.qid,signal);
+  shared=await fetchSharedBiography(info.qid,signal,globalThis.fetch,{timeout:info.verifiedName===true&&info.wiki?.length?18000:8500});
   if(signal.aborted)return previous;
  }
  const candidates=shared?.candidates||[];
@@ -177,7 +177,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
   for(const paragraph of String(a.text||'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
  }
  const source=view?.source||a;const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+source.title+' · '+source.url);addLine(src,'Licens',source.license+' · '+source.licenseUrl);addLine(src,'Artikelversion',String(source.revision||''));addLine(src,'Bearbetning',source.sourceVersion===BIOGRAPHY_SOURCE_VERSION?'Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.'+(source.truncated?' Texten har kortats vid meningsgränser.':''):'Artikelutdrag, återgivet som ren text och vid behov förkortat.');if(view?.method)addLine(src,'Översättning',view.method+' · svenska · CC BY-SA enligt originalets licens.');section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
- if(!info.article&&info.curated){
+ if(!info.article&&info.curated?.story&&typeof info.curated.story.heading==='string'&&Array.isArray(info.curated.story.paragraphs)){
    const {heading,paragraphs}=info.curated.story
    title.textContent=heading
    for(const text of paragraphs){

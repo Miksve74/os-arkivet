@@ -45,3 +45,5 @@ assert.ok(bounded.characterCount<=650);
 assert.equal(bounded.sections.at(-1).path[0].title,'Final years');
 assert.ok(bounded.sections.flatMap(s=>s.paragraphs).every(p=>p.endsWith('.')));
 console.log('Biography structure, filtering, truncation and birth deduplication tests passed');
+
+await import("./test_biography_profile_mount.mjs");

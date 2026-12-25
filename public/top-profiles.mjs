@@ -1,5 +1,239 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "135270": {
+    "name": "Zou Shiming",
+    "sport": "Boxing",
+    "nocs": [
+      "CHN"
+    ],
+    "qid": "Q198011",
+    "birth": {
+      "iso": "1981-05-18",
+      "precision": 11
+    },
+    "death": null,
+    "place": "Guizhou, Kina",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Shiming Zou",
+      "Zou Shi Ming",
+      "邹市明"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "Zou Shiming"
+      },
+      {
+        "lang": "en",
+        "title": "Zou Shiming"
+      },
+      {
+        "lang": "zh",
+        "title": "邹市明"
+      }
+    ],
+    "curated": {
+      "title": "Zou Shiming",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/106138",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "Zou Shiming vann brons i Aten 2004 i lätt flugvikt. Han följde upp med guld på hemmaplan i Peking 2008 och försvarade OS-titeln i London 2012.",
+          "Han vann även tre VM-guld som amatör, 2005, 2007 och 2011."
+        ]
+      }
+    },
+    "photo": null
+  },
+  "106302": {
+    "name": "Félix Savón",
+    "sport": "Boxing",
+    "nocs": [
+      "CUB"
+    ],
+    "qid": "Q314170",
+    "birth": {
+      "iso": "1967-09-22",
+      "precision": 11
+    },
+    "death": null,
+    "place": "San Vicente, Kuba",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Felix Savon",
+      "Félix Savón Fabre",
+      "Félix Savón Fabré",
+      "Flix Savn Fabr"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "Félix Savón"
+      },
+      {
+        "lang": "en",
+        "title": "Félix Savón"
+      },
+      {
+        "lang": "es",
+        "title": "Félix Savón"
+      }
+    ],
+    "curated": {
+      "title": "Félix Savón",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/1681",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "Félix Savón tävlade för Kuba i tungvikt och vann OS-guld tre gånger i följd: i Barcelona 1992, Atlanta 1996 och Sydney 2000.",
+          "Mellan 1986 och 1997 vann han också sex raka amatör-VM. I Sydney bar han Kubas flagga vid invigningen."
+        ]
+      }
+    },
+    "photo": {
+      "src": "./athlete-portraits/Q314170.webp",
+      "file": "Bundesarchiv Bild 183-1987-0319-022, Michael Ernsz, Felix Savon.jpg",
+      "author": "Thomas Lehmann",
+      "short": "CC BY-SA 3.0 DE",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0319-022%2C_Michael_Ernsz%2C_Felix_Savon.jpg",
+      "credit": "Bundesarchiv, Bild 183-1987-0319-022 / CC-BY-SA 3.0",
+      "attribution": "Bundesarchiv, Bild 183-1987-0319-022 / CC-BY-SA 3.0",
+      "edit": "Beskuren till Félix Savón (till höger i originalbilden) och konverterad till WebP."
+    }
+  },
+  "91282": {
+    "name": "László Papp",
+    "sport": "Boxing",
+    "nocs": [
+      "HUN"
+    ],
+    "qid": "Q296473",
+    "birth": {
+      "iso": "1926-03-25",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2003-10-16",
+      "precision": 11
+    },
+    "place": "Budapest, Ungern",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Laszlo Papp",
+      "Papp László",
+      "Lszl Papp"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "László Papp (boxare)"
+      },
+      {
+        "lang": "en",
+        "title": "László Papp"
+      },
+      {
+        "lang": "hu",
+        "title": "Papp László (ökölvívó)"
+      }
+    ],
+    "curated": {
+      "title": "László Papp",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/3832",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "László Papp blev den första boxaren att vinna tre OS-guld. Han vann i London 1948, Helsingfors 1952 och Melbourne 1956.",
+          "Efter amatörkarriären fortsatte han som professionell boxare och blev europamästare."
+        ]
+      }
+    },
+    "photo": {
+      "src": "./athlete-portraits/Q296473.webp",
+      "file": "Bundesarchiv Bild 183-34311-0002, Laslo Papp.jpg",
+      "author": "Okänd",
+      "short": "CC BY-SA 3.0 DE",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-34311-0002%2C_Laslo_Papp.jpg",
+      "credit": "Bundesarchiv, Bild 183-34311-0002 / CC-BY-SA 3.0",
+      "attribution": "Bundesarchiv, Bild 183-34311-0002 / CC-BY-SA 3.0",
+      "edit": "Beskuren till boxaren i högra delen av bilden och konverterad till WebP."
+    }
+  },
+  "115114": {
+    "name": "Teófilo Stevenson",
+    "sport": "Boxing",
+    "nocs": [
+      "CUB"
+    ],
+    "qid": "Q508514",
+    "birth": {
+      "iso": "1952-03-29",
+      "precision": 11
+    },
+    "death": {
+      "iso": "2012-06-11",
+      "precision": 11
+    },
+    "place": "Las Tunas, Kuba",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Teofilo Stevenson",
+      "Teófilo Stevenson Lawrence",
+      "Teófilo Stevenson Lorenzo",
+      "Tefilo Stevenson Laurence"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "Teófilo Stevenson"
+      },
+      {
+        "lang": "en",
+        "title": "Teófilo Stevenson"
+      },
+      {
+        "lang": "es",
+        "title": "Teófilo Stevenson"
+      }
+    ],
+    "curated": {
+      "title": "Teófilo Stevenson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/1683",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "Teófilo Stevenson vann tungviktsguldet vid tre raka olympiska spel: München 1972, Montréal 1976 och Moskva 1980.",
+          "Han var Kubas flaggbärare vid invigningen i Moskva. Han fortsatte hela sin karriär som amatör och vann dessutom tre VM-guld."
+        ]
+      }
+    },
+    "photo": {
+      "src": "./athlete-portraits/Q508514.webp",
+      "file": "Bundesarchiv Bild 183-1985-1004-023, Teofilo Stevenson cropped.jpg",
+      "author": "Bernd Settnik; beskärning av MachoCarioca",
+      "short": "CC BY-SA 3.0 DE",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1004-023%2C_Teofilo_Stevenson_cropped.jpg",
+      "credit": "Bundesarchiv, Bild 183-1985-1004-023 / Bernd Settnik / CC-BY-SA 3.0; derivative work MachoCarioca",
+      "attribution": "Bundesarchiv, Bild 183-1985-1004-023 / Bernd Settnik / CC-BY-SA 3.0; derivative work MachoCarioca",
+      "edit": "Befintlig beskärning på Commons, förminskad och konverterad till WebP."
+    }
+  },
   "138724": {
     "name": "Simon Pettersson",
     "sport": "Athletics",
