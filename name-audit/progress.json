@@ -741,6 +741,19 @@
       "reference_people": 35,
       "reference_rows": 81
     },
+    "DMA": {
+      "added": 2,
+      "attempts": 1,
+      "candidates": 2,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T15:26:10.983631+00:00",
+      "quality_version": 2,
+      "raw_ids": 20,
+      "reference_people": 22,
+      "reference_rows": 33
+    },
     "DOM": {
       "added": 19,
       "attempts": 1,
@@ -1495,6 +1508,19 @@
       "reference_people": 50,
       "reference_rows": 91
     },
+    "LBN": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T15:26:10.983631+00:00",
+      "quality_version": 2,
+      "raw_ids": 21,
+      "reference_people": 49,
+      "reference_rows": 76
+    },
     "LBR": {
       "added": 0,
       "attempts": 1,
@@ -1536,12 +1562,12 @@
     },
     "LIB": {
       "added": 0,
-      "attempts": 19,
+      "attempts": 20,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:22:14.060278+00:00",
+      "last_run": "2026-12-25T15:26:10.983631+00:00",
       "quality_version": 2,
       "raw_ids": 176,
       "reference_people": 0,
@@ -2353,6 +2379,19 @@
       "reference_people": 108,
       "reference_rows": 226
     },
+    "STP": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T15:26:10.983631+00:00",
+      "quality_version": 2,
+      "raw_ids": 19,
+      "reference_people": 17,
+      "reference_rows": 27
+    },
     "SUD": {
       "added": 0,
       "attempts": 1,
@@ -2745,12 +2784,12 @@
     },
     "VNM": {
       "added": 0,
-      "attempts": 4,
+      "attempts": 5,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:32:57.223031+00:00",
+      "last_run": "2026-12-25T15:26:10.983631+00:00",
       "quality_version": 2,
       "raw_ids": 39,
       "reference_people": 0,
@@ -2812,12 +2851,12 @@
   "last_batch": {
     "added": 2,
     "candidates": 2,
-    "created": "2026-12-25T14:26:24.766510+00:00",
+    "created": "2026-12-25T15:26:10.983631+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 29,
+    "independently_reviewed": 37,
     "next_priority": [
       {
         "id": "12307",
@@ -2833,42 +2872,6 @@
             "sport": "Equestrianism",
             "supplement": "public/results/1976-summer-equestrianism-v1.json",
             "year": "1976"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "15406",
-        "matches": [
-          {
-            "candidate": "Kristina Bröring-Sprehe",
-            "event": "Equestrianism Mixed Dressage, Individual",
-            "medal": "Bronze",
-            "noc": "GER",
-            "original": "Kristina Brring-Sprehe",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/358406",
-            "sport": "Equestrianism",
-            "supplement": "public/results/2016-summer-equestrianism-v1.json",
-            "year": "2016"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "15935",
-        "matches": [
-          {
-            "candidate": "Jan Brzák-Felix",
-            "event": "Canoeing Men's Canadian Doubles, 1,000 metres",
-            "medal": "Gold",
-            "noc": "TCH",
-            "original": "Jan Brzk-Felix",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/255017",
-            "sport": "Canoeing",
-            "supplement": "public/results/1936-summer-canoeing-v1.json",
-            "year": "1936"
           }
         ],
         "medalCount": 3
@@ -2892,42 +2895,6 @@
         "medalCount": 3
       },
       {
-        "id": "23251",
-        "matches": [
-          {
-            "candidate": "Krešimir Ćosić",
-            "event": "Basketball Men's Basketball",
-            "medal": "Silver",
-            "noc": "YUG",
-            "original": "Kreimir osi",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/32268",
-            "sport": "Basketball",
-            "supplement": "public/results/1968-summer-basketball-v1.json",
-            "year": "1968"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "24983",
-        "matches": [
-          {
-            "candidate": "Dražen Dalipagić",
-            "event": "Basketball Men's Basketball",
-            "medal": "Silver",
-            "noc": "YUG",
-            "original": "Draen Dalipagi",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/32430",
-            "sport": "Basketball",
-            "supplement": "public/results/1976-summer-basketball-v1.json",
-            "year": "1976"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
         "id": "26437",
         "matches": [
           {
@@ -2941,24 +2908,6 @@
             "sport": "Archery",
             "supplement": "public/results/1920-summer-archery-v1.json",
             "year": "1920"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "29298",
-        "matches": [
-          {
-            "candidate": "Lídia Dömölky-Sákovics",
-            "event": "Fencing Women's Foil, Team",
-            "medal": "Silver",
-            "noc": "HUN",
-            "original": "Ldia Dmlky-Skovics",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/90185",
-            "sport": "Fencing",
-            "supplement": "public/results/1960-summer-fencing-v1.json",
-            "year": "1960"
           }
         ],
         "medalCount": 3
@@ -2998,24 +2947,114 @@
           }
         ],
         "medalCount": 3
+      },
+      {
+        "id": "79714",
+        "matches": [
+          {
+            "candidate": "Beata Mikołajczyk",
+            "event": "Canoeing Women's Kayak Doubles, 500 metres",
+            "medal": "Silver",
+            "noc": "POL",
+            "original": "Beata Mikoajczyk",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/258849",
+            "sport": "Canoeing",
+            "supplement": "public/results/2008-summer-canoeing-v1.json",
+            "year": "2008"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "87100",
+        "matches": [
+          {
+            "candidate": "Dezső Novák",
+            "event": "Football Men's Football",
+            "medal": "Bronze",
+            "noc": "HUN",
+            "original": "Dezs Novk",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33739",
+            "sport": "Football",
+            "supplement": "public/results/1960-summer-football-v1.json",
+            "year": "1960"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "91828",
+        "matches": [
+          {
+            "candidate": "János Parti",
+            "event": "Canoeing Men's Canadian Singles, 1,000 metres",
+            "medal": "Silver",
+            "noc": "HUN",
+            "original": "Jnos Parti",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/255067",
+            "sport": "Canoeing",
+            "supplement": "public/results/1952-summer-canoeing-v1.json",
+            "year": "1952"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "103665",
+        "matches": [
+          {
+            "candidate": "Ștefan Rusu",
+            "event": "Wrestling Men's Lightweight, Greco-Roman",
+            "medal": "Silver",
+            "noc": "ROU",
+            "original": "tefan Rusu",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/127843",
+            "sport": "Wrestling",
+            "supplement": "public/results/1976-summer-wrestling-v1.json",
+            "year": "1976"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "id": "117353",
+        "matches": [
+          {
+            "candidate": "Szilvia Szabó",
+            "event": "Canoeing Women's Kayak Doubles, 500 metres",
+            "medal": "Silver",
+            "noc": "HUN",
+            "original": "Szilvia Szab",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/256298",
+            "sport": "Canoeing",
+            "supplement": "public/results/2000-summer-canoeing-v1.json",
+            "year": "2000"
+          }
+        ],
+        "medalCount": 3
       }
     ],
     "total": 821,
-    "unresolved": 792
+    "unresolved": 784
   },
   "metrics": {
-    "coverage_gated_countries": 209,
+    "coverage_gated_countries": 212,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8950,
-    "registered_correction_entries": 8952,
-    "unique_ids_in_coverage_gated_countries": 153346,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 153346,
-    "unique_ids_not_yet_in_coverage_gated_countries": 4031,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 4031
+    "registered_corrected_unique_raw_ids": 8960,
+    "registered_correction_entries": 8962,
+    "unique_ids_in_coverage_gated_countries": 153405,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 153405,
+    "unique_ids_not_yet_in_coverage_gated_countries": 3972,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 3972
   },
   "schema": 1
 }
