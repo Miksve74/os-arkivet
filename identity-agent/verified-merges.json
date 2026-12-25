@@ -24435,6 +24435,10 @@
         {
           "url": "https://olimpia.hu/champdata/details/id/497",
           "evidence": "Hungarian NOC confirms DOB, 2016 K2 and 2020 K1 gold"
+        },
+        {
+          "url": "https://www.canoeicf.com/sites/default/files/og2024_csp_b99_csp-.pdf#page=55",
+          "evidence": "Official Paris 2024 Final A confirms Tótka as Hungarian K2 silver medalist."
         }
       ],
       "members": [
@@ -24446,6 +24450,12 @@
           "scopes": [
             [
               "2020",
+              "Summer",
+              "HUN",
+              "Canoeing"
+            ],
+            [
+              "2024",
               "Summer",
               "HUN",
               "Canoeing"
@@ -25190,6 +25200,69 @@
       "aliases": [
         "Leif Kristian Haugen",
         "Leif Kristian Nestvold-Haugen"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "141708",
+      "displayName": "Jasmin Grabowski",
+      "sex": "F",
+      "birthDate": "1991-11-07",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "130389",
+        "url": "https://www.olympedia.org/athletes/130389"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/130389",
+          "evidence": "Exact DOB, both historic names, GER 2016 heavyweight and 2020 heavyweight/team bronze."
+        },
+        {
+          "url": "https://www.teamdeutschland.de/team/details/jasmin-grabowski",
+          "evidence": "German NOC confirms exact date of birth and Tokyo participation, previous name Külbs."
+        },
+        {
+          "url": "https://www.teamdeutschland.de/team/details/jasmin-kuelbs",
+          "evidence": "German NOC old-name profile verifies Rio participation and name change."
+        }
+      ],
+      "members": [
+        {
+          "id": "141708",
+          "names": [
+            "Jasmin Grabowski"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "GER",
+              "Judo"
+            ]
+          ]
+        },
+        {
+          "id": "64803",
+          "names": [
+            "Jasmin Klbs",
+            "Jasmin Külbs"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "GER",
+              "Judo"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Jasmin Külbs",
+        "Jasmin Grabowski",
+        "Jasmin Külbs-Grabowski",
+        "Jasmin Klbs"
       ]
     }
   ]
