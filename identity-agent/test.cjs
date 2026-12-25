@@ -154,6 +154,7 @@ if(process.argv[2]){
  const linn=rows.filter(r=>r.canonicalAthleteId==='149044');assert.equal(linn.length,15);assert.deepEqual([...new Set(linn.map(r=>r.year))].sort(),['2018','2022','2026']);assert.deepEqual(linn.filter(r=>r.medal).map(r=>[r.year,r.noc,r.medal]),[['2018','SWE','Silver'],['2022','SWE','Gold'],['2026','SWE','Silver']]);
  const linnRelay=JSON.parse(fs.readFileSync('public/results/2026-winter-biathlon-v1.json','utf8')).events.find(e=>e.event==='Biathlon Relay (4 × 6 kilometres), Women').rows.filter(r=>r.name==='Linn Gestblom'&&r.noc==='SWE');
  assert.equal(linnRelay.length,1);assert.deepEqual([linnRelay[0].id,linnRelay[0].rank,linnRelay[0].status,linnRelay[0].medal,linnRelay[0].time],['149044',2,'OK','Silver','1:11:14.0']);
+ const holly=rows.filter(r=>r.canonicalAthleteId==='139381');assert.equal(holly.length,4);assert.deepEqual(holly.map(r=>[r.year,r.noc,r.sport,r.medal]),[['2012','GBR','Athletics',''],['2016','GBR','Athletics',''],['2020','GBR','Athletics','Bronze'],['2024','GBR','Athletics','']]);assert(holly.every(r=>r.name==='Holly Bradshaw'&&r.nameAliases.includes('Holly Bleasdale')));
  console.log('Verified groups applied safely:',audit.applied.length);
 }
 console.log('IDENTITY MERGE TESTS PASS');
