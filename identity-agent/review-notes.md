@@ -136,3 +136,6 @@ Teddy Riner raw IDs 100905 and 141536 confirmed independently by Olympedia and F
 
 ### Batch 48 — six independently confirmed K4 medal links and Dina Asher-Smith
 Official Tokyo medal roster ICF results book pp.22/100 and Paris final pp.68/69; ICF reports of Spain Olympic Committee Paris bronze awards and Cooper former Walz name; Olympedia 133657, 133655, 135973, 90261. Exact historical raw name/ID/sex/NOC/age/event anchor, explicit supplement name and ID. Six scoped additions, no competition or raw edits. Dina Asher-Smith 138846/5542, Olympedia 130204 exact full name, World Athletics DOB and Team GB all three medals and edition scope.
+
+### Batch 49 — Jule Hake, Phillip Dutton
+Paris official canoe sprint results book pp.150/161 (Croatian canoe federation mirror), bib126 Jule Marie Hake shared K2 bronze 1:39.46 and K4 silver 1:32.62. Olympedia143273 and Team Deutschland exact full name, DOB and Tokyo scope, ICF athlete confirms both medals. Exact synthetic link guard for numeric142089. Dutton 137873/30918 verified Olympedia11906 and US Equestrian exact DOB, historic AUS and USA scopes; Team USA Tokyo matches same-edition USA anchor and 3 medals, preserve blank-NOC team row. Athens 2004 USA women medley relay heat and final swimmers retained; no unsupported reserve stripping.
