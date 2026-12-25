@@ -158,3 +158,16 @@ console.log('Verified nine next-priority medalist names and existing Tarjei Bø 
 
 
 assert.equal(mq.candidates.find(x=>x.id==='14435').status,'verified_existing_identity_merge');assert.equal(nameApi.verifiedResultNames.filter(p=>p.id==='14435').length,0);
+
+for(const id of ["24086", "25025", "29438", "37126", "13079", "27310", "32559", "36060", "10085"]){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Silver',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Silver');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
+}
+console.log('Verified batch62 nine name patches');

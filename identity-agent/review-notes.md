@@ -185,3 +185,9 @@ Olympedia 137792 and official Beijing 2022 IOC athlete profile confirm Yuliya St
 
 ### Batch 61 — Len Väljas and nine verified names
 Olympedia127447 and Canadian NOC athlete profile confirm Lennard/Len/Lenny Väljas, DOB1988-11-21, 198cm/91kg, five starts in Sochi 2014 and PyeongChang 2018. FIS code3100097 and official 2018 results verify CAN team relay and team sprint; relay current post-disqualification rank8 (Canadian NOC historic rank9), team sprint8, individual sprint7. Existing exact numeric supplement136457 has team ranks8/8, both nonmedals. Require both blank team rows and exact same-edition CAN sprint anchor atomically; preserve all results/medals and raw rows. Canonical136457 merges 124007, old full and corrupted names retained for searching. Nine verified display restores and already merged Tarjei Bø identity review in queue, 58 reviewed of821. Historical source conflicts for José Leandro Andrade and Hüseyin Akbaş remain held pending independent exact DOB.
+
+## 2026-12-25 batch 62
+
+Verified Tom Bosworth (Olympedia 133983, World Athletics 14359851, DOB 1990-01-17, 178cm/54kg) exact two GBR men's 20km race walks: Rio rank6 1:20:13, Tokyo rank25 1:25:57. Merge IDs 13805 and 138548, latter canonical; zero medals, no result field changes. Team GB and both World Athletics results corroborate. 
+
+Nine exact medalist spelling restores from strict deletion queue: József Csatári, Jenő Dalnoki, Éva Dónusz, Oszkár Frey, Ozren Bonačić, Mirza Delibašić, René Enders, Dezső Földes and Rolf-Göran Bengtsson. Each scoped to original numeric ID with independently confirmed birth date and Olympic medals; older Bengtsson name only, unused Tokyo reserve remains held. No historical medal changes. Queue retains every candidate, now 67 reviewed, 754 unresolved.
