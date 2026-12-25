@@ -1,5 +1,103 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "32973": {
+    "name": "Lars-Börje Eriksson",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q1806145",
+    "birth": {
+      "iso": "1966-10-21",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lars-Brje Eriksson",
+      "Lars-Börje Bulan Eriksson"
+    ],
+    "curated": {
+      "title": "Lars-Börje Eriksson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/85551"
+    },
+    "photo": null
+  },
+  "86873": {
+    "name": "Lisa Nordén",
+    "sport": "Triathlon",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q290663",
+    "birth": {
+      "iso": "1984-11-24",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Elina Elisabeth Lisa Nordén",
+      "Elina Elisabeth Lisa Nordn",
+      "Lisa Norden"
+    ],
+    "curated": {
+      "title": "Lisa Nordén",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/116184"
+    },
+    "photo": null
+  },
+  "45219": {
+    "name": "Fabian Hambüchen",
+    "sport": "Gymnastics",
+    "nocs": [
+      "GER"
+    ],
+    "qid": "Q61329",
+    "birth": {
+      "iso": "1987-10-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Fabian Hambchen",
+      "Fabian Hambuchen",
+      "Fabian Hambuechen"
+    ],
+    "curated": {
+      "title": "Fabian Hambüchen",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/107249"
+    },
+    "photo": null
+  },
+  "119438": {
+    "name": "Mark Tewksbury",
+    "sport": "Swimming",
+    "nocs": [
+      "CAN"
+    ],
+    "qid": "Q239586",
+    "birth": {
+      "iso": "1968-02-07",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Marcus Mark Tewksbury",
+      "Marcus Tewksbury"
+    ],
+    "curated": {
+      "title": "Mark Tewksbury",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/46035"
+    },
+    "photo": null
+  },
   "77326": {
     "name": "Rob McClanahan",
     "sport": "Ice Hockey",
