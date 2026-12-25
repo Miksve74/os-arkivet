@@ -54,7 +54,17 @@ const verifiedFilms=[
  ["1984-Summer", "1eBKsE3ahZI", "Los Angeles 1984 – Carl Lewis på väg mot olympisk historia", "Olympic Games visar Lewis segrar på 100 meter, i stafett och i längdhopp i Los Angeles.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
  ["1972-Summer", "TyXhi5I-TWs", "München 1972 – Mark Spitz sju OS-guld", "En olympisk återblick på Mark Spitz historiska simframgångar med sju guld i München.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
  ["1994-Winter", "EfBvv9onC2M", "Lillehammer 1994 – berättelsen om Dan Jansen", "Del 4 ur den officiella OS-filmen, om den amerikanske skridskoåkaren Dan Jansen.", "Ur officiell OS-film · del 4", "Olympic Games · YouTube"],
- ["1996-Summer", "FTa8s2ht7kw", "Atlanta 1996 – Michael Johnsons historiska dubbla guld", "Olympic Games återblick på Johnsons framgångar på 200 och 400 meter i Atlanta.", "Historisk idrottarberättelse", "Olympic Games · YouTube"]
+ ["1996-Summer", "FTa8s2ht7kw", "Atlanta 1996 – Michael Johnsons historiska dubbla guld", "Olympic Games återblick på Johnsons framgångar på 200 och 400 meter i Atlanta.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+ // Mikael confirmed these exact uploads in iPhone QA 25 Dec 2026 18:00–18:04 CET.
+ ["1908-Summer", "es5LLX1uSmk", "London 1908 – historiska tävlingsbilder", "British Pathés arkivbilder från sommarspelen i London.", "Historisk journalfilm", "British Pathé · YouTube"],
+ ["1904-Summer", "OcnW105Jww4", "St Louis 1904 – en kort historisk återblick", "En kortfilm från PBS American Experience om de olympiska spelen i St Louis 1904.", "Historisk återblick", "American Experience | PBS · YouTube"],
+ ["1948-Summer", "kYxaTthAqVc", "London 1948 – historisk film ur BFI:s arkiv", "British Film Institute visar historiska bilder från sommarspelen i London.", "Historisk arkivfilm", "BFI National Archive · YouTube"],
+ ["1932-Winter", "9h0RK6h7h5A", "Lake Placid 1932 – historisk konståkning", "Originalbilder ur Internationella skridskoförbundets arkiv med herrarnas konståkning under vinterspelen i Lake Placid.", "Historisk arkivfilm", "Skating ISU · YouTube"],
+ ["1924-Summer", "IuNCR8REJQs", "Paris 1924 – historiska bilder i färg", "Historiskt olympiskt filmmaterial från Paris 1924, färglagt i efterhand med AI-teknik.", "Historisk arkivfilm · färglagd", "Olympic Games · YouTube"],
+ ["2010-Winter", "RWFsB7irHXg", "Vancouver 2010 – olympiska höjdpunkter", "Olympic Games blickar tillbaka på tävlingarna under vinterspelen i Vancouver inför Sotji 2014.", "Olympisk återblick", "Olympic Games · YouTube"],
+ ["2020-Summer", "KrffI0HjlEE", "Tokyo 2020 – Storbritanniens olympiska höjdpunkter", "TNT Sports sammanfattar Team GB:s framgångar under sommarspelen i Tokyo.", "Nationell OS-återblick", "TNT Sports · YouTube"],
+ ["2016-Summer", "El1_ENLEmKA", "Rio 2016 – olympiska höjdpunkter", "Olympic Games visar en återblick på sommarspelen i Rio de Janeiro.", "Olympisk återblick", "Olympic Games · YouTube"],
+ ["1904-Summer", "VlnsFOA4hEo", "St Louis 1904 – lokalhistorisk berättelse om OS", "St Louis Public Radio berättar om stadens ovanliga olympiska spel 1904.", "Historisk återblick", "St. Louis Public Radio (KWMU) · YouTube"]
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})

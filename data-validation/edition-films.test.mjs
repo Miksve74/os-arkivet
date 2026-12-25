@@ -107,3 +107,35 @@ for(const [year,sport,event,id,athleteId] of approvedRaceClips){
 }
 assert(!all.some(f=>f.id==='0kfdKo6qSDc'))
 console.log('PASS eleven 25 Dec iPhone-approved videos, exact edition and gold-medalist event bindings, failed upload excluded')
+
+const extraApprovedFilms=[
+ ['1908-Summer','es5LLX1uSmk'],['1904-Summer','OcnW105Jww4'],['1948-Summer','kYxaTthAqVc'],
+ ['1932-Winter','9h0RK6h7h5A'],['1924-Summer','IuNCR8REJQs'],['2010-Winter','RWFsB7irHXg'],
+ ['2020-Summer','KrffI0HjlEE'],['2016-Summer','El1_ENLEmKA'],['1904-Summer','VlnsFOA4hEo']
+]
+for (const [editionId,id] of extraApprovedFilms){
+ const film=films.find(f=>f.id===id)
+ assert.deepEqual(film.editionIds,[editionId]);assert.equal(film.start,0)
+ assert.equal(all.filter(f=>f.id===id).length,1);assert.equal(filmsForEdition(editionId).filter(f=>f.id===id).length,1)
+ assert(filterMedia(all,{kind:'documentary',edition:film.edition}).some(f=>f.id===id))
+}
+const extraApprovedClips=[
+ [1992,'Summer','Athletics',"Athletics Women's 10,000 metres",'qwPVaHzxnm4','122584'],
+ [2004,'Summer','Athletics',"Athletics Men's 1,500 metres",'YTF-dde9j_o','31890'],
+ [1992,'Summer','Badminton',"Badminton Men's Singles",'gXSGuj2Jnzg','16152'],
+ [2012,'Summer','Swimming',"Swimming Men's 200 metres Butterfly",'LGMoYB8ORYo','67496'],
+ [1994,'Winter','Short Track Speed Skating',"Short Track Speed Skating Men's 5,000 metres Relay",'FLjTNnaBHr8',null]
+]
+for(const [year,season,sport,event,id,athleteId] of extraApprovedClips){
+ const clip=all.find(f=>f.id===id)
+ assert.equal(clip.kind,'clip');assert.equal(clip.start,0);assert.equal(getReplay({year,season,sport,event}).id,id)
+ assert.equal(getReplay({year,season:season==='Summer'?'Winter':'Summer',sport,event}),undefined)
+ assert.equal(all.filter(f=>f.id===id).length,1)
+ const result=JSON.parse(readFileSync(new URL('../public/results/'+year+'-'+season.toLowerCase()+'-'+sport.toLowerCase().replaceAll(' ','-')+'-v1.json',import.meta.url)))
+ const rows=result.events.find(e=>e.event===event).rows
+ if(athleteId){assert.equal(clip.athleteId,athleteId);assert(rows.some(r=>r.id===athleteId&&r.rank===1&&r.medal==='Gold'));assert(filterMedia(all,{kind:'clip',athlete:athleteId}).some(f=>f.id===id))}
+ else{assert.equal(clip.athleteId,undefined);assert.equal(rows.filter(r=>r.noc==='ITA'&&r.rank===1&&r.medal==='Gold').length,4)}
+}
+assert(!all.some(f=>['0kfdKo6qSDc','zm7kASrwYIs','3IqE2KEqZJI'].includes(f.id)))
+assert(filmsForEdition('1904-Summer').filter(f=>['OcnW105Jww4','VlnsFOA4hEo'].includes(f.id)).length===2)
+console.log('PASS fourteen additional 25 Dec iPhone-approved videos, exact edition and race scope, held alternatives excluded')
