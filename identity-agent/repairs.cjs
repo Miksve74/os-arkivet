@@ -18,7 +18,8 @@ function loadVerifiedRepairs(){
    is also embedded verbatim into the generated production app. */
 function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const historical=patches.filter(c=>c.country_recovery===true&&((c.year==='2020'&&c.season==='Summer')||(['2018','2022'].includes(c.year)&&c.season==='Winter')));
- const ordinary=patches.filter(c=>!historical.includes(c));
+ const scoped=patches.filter(c=>c.verified_missing_event===true);
+ const ordinary=patches.filter(c=>!historical.includes(c)&&!scoped.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -108,6 +109,24 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  if(!result.unresolved.length){
   for(const [r,c] of edits){r.noc=c.noc;r.medal=c.medal;if(!r.team)r.team=c.noc;result.updated++}
  }
+ // The base archive omits these eight doubles events entirely. Only permit the
+ // exact numeric-ID medal anchors independently checked against the complete
+ // official finals and existing result supplement; synthetic/blank NOC IDs remain held.
+ const scopes=[["2020","Canoe Sprint Canoe Doubles (C2), 1,000 metres, Men","https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download#page=133",[["142030","Fernando Jorge","CUB","Gold"],["70581","Liu Hao","CHN","Silver"],["142031","Zheng Pengfei","CHN","Silver"],["14930","Sebastian Brendel","GER","Bronze"]]],["2020","Canoe Sprint Kayak Doubles (K2), 1,000 metres, Men","https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download#page=87",[["142011","Jean van der Westhuyzen","AUS","Gold"],["142008","Tom Green","AUS","Gold"],["142005","Jacob Schopf","GER","Silver"],["142006","Josef Dostál","CZE","Bronze"]]],["2020","Canoe Sprint Canoe Doubles (C2), 500 metres, Women","https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download#page=241",[["142102","Liudmyla Luzan","UKR","Silver"],["142116","Anastasiya Chetverikova","UKR","Silver"],["142101","Laurence Vincent-Lapointe","CAN","Bronze"],["142107","Katie Vincent","CAN","Bronze"]]],["2020","Canoe Sprint Kayak Doubles (K2), 500 metres, Women","https://digital.la84.org/digital/api/collection/p17103coll8/id/88973/download#page=193",[["18563","Lisa Carrington","NZL","Gold"],["142083","Caitlin Regal","NZL","Gold"],["142080","Danuta Kozák","HUN","Bronze"]]],["2024","Canoe Sprint Canoe Doubles (C2), 500 metres, Men","https://www.canoeicf.com/sites/default/files/og2024_csp_b99_csp-.pdf#page=104",[["70581","Liu Hao","CHN","Gold"],["147922","Ji Bowen","CHN","Gold"],["117719","Carlo Tacchini","ITA","Silver"]]],["2024","Canoe Sprint Kayak Doubles (K2), 500 metres, Men","https://www.canoeicf.com/sites/default/files/og2024_csp_b99_csp-.pdf#page=55",[["142008","Tom Green","AUS","Bronze"]]],["2024","Canoe Sprint Canoe Doubles (C2), 500 metres, Women","https://www.canoeicf.com/sites/default/files/og2024_csp_b99_csp-.pdf#page=196",[["142102","Liudmyla Luzan","UKR","Silver"],["147961","Anastasiya Rybachok","UKR","Silver"],["142107","Katie Vincent","CAN","Bronze"]]],["2024","Canoe Sprint Kayak Doubles (K2), 500 metres, Women","https://www.canoeicf.com/sites/default/files/og2024_csp_b99_csp-.pdf#page=150",[["18563","Lisa Carrington","NZL","Gold"],["24125","Tamara Csipes","HUN","Silver"],["147928","Alida Dóra Gazsó","HUN","Silver"],["147949","Paulina Paszek","GER","Bronze"],["147950","Noémi Pupp","HUN","Bronze"]]]];
+ const additions=[];
+ for(const c of scoped){
+  const scope=scopes.find(([year,event,source])=>c.year===year&&c.event===event&&c.source===source);
+  if(!scope||c.season!=='Summer'||c.sport!=='Canoeing'||c.action!=='add'||c.resultFile!==c.year+'-summer-canoeing-v1.json'||!scope[3].some(x=>JSON.stringify(x)===JSON.stringify([c.id,c.name,c.noc,c.medal]))){result.unresolved.push({correction:c,reason:'unverified missing-event scope'});continue}
+  const person=rows.filter(r=>r.id===c.id&&r.year===c.year&&r.season===c.season),nocs=new Set(person.map(r=>r.noc).filter(Boolean));
+  const anchor=person.find(r=>r.name===c.name&&r.sport===c.sport&&r.noc===c.noc);
+  const names=new Set(rows.filter(r=>r.name===c.name&&r.year===c.year&&r.season===c.season).map(r=>r.id));
+  const existing=person.filter(r=>r.event===c.event&&r.sport===c.sport);
+  const eventRows=rows.filter(r=>r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event);
+  if(!anchor||nocs.size!==1||!nocs.has(c.noc)||names.size!==1||existing.length>1||eventRows.some(r=>!scope[3].some(x=>JSON.stringify(x)===JSON.stringify([r.id,r.name,r.noc,r.medal])))||additions.some(r=>r.id===c.id&&r.year===c.year&&r.event===c.event)){result.unresolved.push({correction:c,reason:'missing-event identity/roster conflict'});continue}
+  if(existing.length===1){if(existing[0].medal===c.medal&&existing[0].noc===c.noc){result.already++;continue}result.unresolved.push({correction:c,reason:'missing-event medal conflict'});continue}
+  additions.push({...anchor,event:c.event,medal:c.medal,noc:c.noc,team:c.noc,correction_source:c.source});
+ }
+ if(!result.unresolved.length){rows.push(...additions);result.added+=additions.length;}
  const regular=applyVerifiedMedals(rows,ordinary);
  result.updated+=regular.updated;result.added+=regular.added;result.already+=regular.already;
  result.unresolved.push(...regular.unresolved);

@@ -25129,6 +25129,68 @@
         "Teddy Riner",
         "Teddy Pierre-Marie Riner"
       ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "135634",
+      "displayName": "Leif Kristian Nestvold-Haugen",
+      "sex": "M",
+      "birthDate": "1987-11-29",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "118407",
+        "url": "https://www.olympedia.org/athletes/118407"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/118407",
+          "evidence": "Exact date of birth and both historical competition names, all three NOR Olympic scopes 2010/2014/2018."
+        },
+        {
+          "url": "https://www.fis-ski.com/DB/general/athlete-biography.html?categorycode=OWG&competitorid=81859&position=&sectorcode=AL&type=result",
+          "evidence": "Independent FIS athlete code 421669 lists the same birth year and all three Games with identical Olympic results including team bronze 2018."
+        }
+      ],
+      "members": [
+        {
+          "id": "135634",
+          "names": [
+            "Leif Kristian Nestvold-Haugen"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "NOR",
+              "Alpine Skiing"
+            ]
+          ]
+        },
+        {
+          "id": "46630",
+          "names": [
+            "Leif Kristian Haugen"
+          ],
+          "scopes": [
+            [
+              "2010",
+              "Winter",
+              "NOR",
+              "Alpine Skiing"
+            ],
+            [
+              "2014",
+              "Winter",
+              "NOR",
+              "Alpine Skiing"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Leif Kristian Haugen",
+        "Leif Kristian Nestvold-Haugen"
+      ]
     }
   ]
 }
