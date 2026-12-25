@@ -3899,7 +3899,7 @@
     {
       "id": "41092",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Susann Goksr-Bjerkrheim",
@@ -3913,7 +3913,14 @@
           "supplement": "public/results/2000-summer-handball-v1.json",
           "sourcePage": "https://www.olympedia.org/results/34997"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Susann Goksør-Bjerkrheim",
+        "source": "https://www.olympedia.org/athletes/32473",
+        "independentSource": "https://snl.no/Susann_Goks%C3%B8r_Bjerkrheim",
+        "scope": "NOR Handball 1992 silver, 1996 fourth, 2000 bronze; 1988 unused reserve excluded. SNL exact DOB and independent federation https://www.handball.no/nyheter/2020/04/ti-ol-klassikere-pa-eurosport-norge/ 1992 semifinal name."
+      }
     },
     {
       "id": "41231",
@@ -4189,7 +4196,7 @@
     {
       "id": "53738",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Bohumil Janouek",
@@ -4203,7 +4210,14 @@
           "supplement": "public/results/1960-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/158382"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Bohumil Janoušek",
+        "source": "https://www.olympedia.org/athletes/39993",
+        "independentSource": "https://www.olympijskytym.cz/athlete/bohumil-janousek",
+        "scope": "TCH Rowing 1960 and 1964 eights bronze, NOC exact DOB and both results."
+      }
     },
     {
       "id": "56560",
@@ -4481,7 +4495,7 @@
     {
       "id": "63389",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Kovcs",
@@ -4507,7 +4521,14 @@
           "supplement": "public/results/1996-summer-boxing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/26607"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "István Kovács",
+        "source": "https://www.olympedia.org/athletes/3814",
+        "independentSource": "https://olimpia.hu/champdata/details/id/23567/m/93",
+        "scope": "HUN Boxing 1992 flyweight bronze, 1996 bantamweight gold; NOC exact DOB and results; distinct wrestlers and fencers of same name."
+      }
     },
     {
       "id": "63415",
@@ -4746,7 +4767,7 @@
     {
       "id": "68275",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Fabien Lefvre",
@@ -4772,12 +4793,19 @@
           "supplement": "public/results/2008-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/258816"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Fabien Lefèvre",
+        "source": "https://www.olympedia.org/athletes/105123",
+        "independentSource": "https://www.canoeicf.com/athlete/fabien-lefevre",
+        "scope": "FRA Canoeing K1 slalom 2004 bronze/2008 silver; ICF exact DOB, height/weight, competed for FRA through 2012 and then switched to USA. Preserve historic FRA."
+      }
     },
     {
       "id": "68857",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_existing_identity_merge",
       "matches": [
         {
           "original": "Sami Lepist",
@@ -4791,7 +4819,15 @@
           "supplement": "public/results/2010-winter-ice-hockey-v1.json",
           "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/75342/download#page=286"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Sami Lepistö",
+        "canonicalId": "149903",
+        "source": "https://www.olympedia.org/athletes/119368",
+        "independentSource": "https://www.leijonat.fi/maajoukkueet/a-maajoukkue/2017-18/ok2018/miesten-olympiajoukkueessa-21-ensikertalaista-neljalla-pelaajalla-mitalikokemusta",
+        "scope": "FIN Ice Hockey 2010 and 2014 bronze, 2018 rank6; existing verified merge 68857/149903; official IIHF 2018 roster confirms DOB1984-10-17, local raw 186cm/85kg same."
+      }
     },
     {
       "id": "70398",
@@ -4853,7 +4889,7 @@
     {
       "id": "72922",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Vtzslav Mcha",
@@ -4879,7 +4915,14 @@
           "supplement": "public/results/1976-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/127889"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Vítězslav Mácha",
+        "source": "https://www.olympedia.org/athletes/60210",
+        "independentSource": "https://www.olympijskytym.cz/athlete/vitezslav-macha",
+        "scope": "TCH Wrestling 1968 ninth, 1972 gold and 1976 silver welterweight, 1980 sixth; NOC exact DOB and four Games."
+      }
     },
     {
       "id": "74156",
@@ -4954,7 +4997,7 @@
     {
       "id": "79082",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Erika Mszros",
@@ -4980,12 +5023,19 @@
           "supplement": "public/results/1992-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256057"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Erika Mészáros",
+        "source": "https://www.olympedia.org/athletes/10028",
+        "independentSource": "https://olimpia.hu/champdata/details/id/24220/m/dakar-2026",
+        "scope": "HUN Canoeing 1988 K2 fourth/K4 silver, 1992 K4 gold, 1996 K4 ninth; NOC exact DOB and Olympic results."
+      }
     },
     {
       "id": "79086",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gyrgy Mszros",
@@ -5011,7 +5061,14 @@
           "supplement": "public/results/1960-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255147"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "György Mészáros",
+        "source": "https://www.olympedia.org/athletes/10080",
+        "independentSource": "https://olimpia.hu/champdata/details/id/24232/",
+        "scope": "HUN Canoeing 1960 K2 1000m and relay silver, 1964 K2 fifth and K4 fourth; NOC exact DOB and result scope. Distinct from twin István."
+      }
     },
     {
       "id": "80453",

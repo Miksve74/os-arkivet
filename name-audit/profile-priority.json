@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 740,
+    "strictQueueUnresolved": 732,
     "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31148,
+    "withoutCuratedQid": 31137,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31245
+    "withoutCuratedBiographyEvidence": 31236
   },
   "observedCases": [
     {
@@ -445,29 +445,6 @@
       ]
     },
     {
-      "id": "41092",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Susann Goksr-Bjerkrheim",
-          "candidate": "Susann Goksør-Bjerkrheim",
-          "year": "2000",
-          "season": "Summer",
-          "noc": "NOR",
-          "sport": "Handball",
-          "event": "Handball Women's Handball",
-          "medal": "Bronze",
-          "supplement": "public/results/2000-summer-handball-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/34997"
-        }
-      ]
-    },
-    {
       "id": "41231",
       "medalCount": 2,
       "curatedEvidence": {
@@ -629,29 +606,6 @@
       ]
     },
     {
-      "id": "53738",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Bohumil Janouek",
-          "candidate": "Bohumil Janoušek",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Eights",
-          "medal": "Bronze",
-          "supplement": "public/results/1960-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158382"
-        }
-      ]
-    },
-    {
       "id": "56560",
       "medalCount": 2,
       "curatedEvidence": {
@@ -717,29 +671,6 @@
           "medal": "Silver",
           "supplement": "public/results/1952-summer-water-polo-v1.json",
           "sourcePage": "https://www.olympedia.org/results/38237"
-        }
-      ]
-    },
-    {
-      "id": "63389",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Istvn Kovcs",
-          "candidate": "István Kovács",
-          "year": "1992",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Boxing",
-          "event": "Boxing Men's Flyweight",
-          "medal": "Bronze",
-          "supplement": "public/results/1992-summer-boxing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/26126"
         }
       ]
     },
@@ -813,52 +744,6 @@
       ]
     },
     {
-      "id": "68275",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Fabien Lefvre",
-          "candidate": "Fabien Lefèvre",
-          "year": "2004",
-          "season": "Summer",
-          "noc": "FRA",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Kayak Singles, Slalom",
-          "medal": "Bronze",
-          "supplement": "public/results/2004-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256388"
-        }
-      ]
-    },
-    {
-      "id": "68857",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Sami Lepist",
-          "candidate": "Sami Lepistö",
-          "year": "2010",
-          "season": "Winter",
-          "noc": "FIN",
-          "sport": "Ice Hockey",
-          "event": "Ice Hockey Men's Ice Hockey",
-          "medal": "Bronze",
-          "supplement": "public/results/2010-winter-ice-hockey-v1.json",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/75342/download#page=286"
-        }
-      ]
-    },
-    {
       "id": "72268",
       "medalCount": 2,
       "curatedEvidence": {
@@ -882,29 +767,6 @@
       ]
     },
     {
-      "id": "72922",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Vtzslav Mcha",
-          "candidate": "Vítězslav Mácha",
-          "year": "1972",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Wrestling",
-          "event": "Wrestling Men's Welterweight, Greco-Roman",
-          "medal": "Gold",
-          "supplement": "public/results/1972-summer-wrestling-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/127069"
-        }
-      ]
-    },
-    {
       "id": "76449",
       "medalCount": 2,
       "curatedEvidence": {
@@ -924,52 +786,6 @@
           "medal": "Bronze",
           "supplement": "public/results/1976-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/185295"
-        }
-      ]
-    },
-    {
-      "id": "79082",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Erika Mszros",
-          "candidate": "Erika Mészáros",
-          "year": "1988",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Women's Kayak Fours, 500 metres",
-          "medal": "Silver",
-          "supplement": "public/results/1988-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255919"
-        }
-      ]
-    },
-    {
-      "id": "79086",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Gyrgy Mszros",
-          "candidate": "György Mészáros",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
-          "medal": "Silver",
-          "supplement": "public/results/1960-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255133"
         }
       ]
     },
@@ -2373,6 +2189,190 @@
           "medal": "Bronze",
           "supplement": "public/results/2004-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/155049"
+        }
+      ]
+    },
+    {
+      "id": "133818",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Gyrgy Zala",
+          "candidate": "György Zala",
+          "year": "1992",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Singles, 1,000 metres",
+          "medal": "Bronze",
+          "supplement": "public/results/1992-summer-canoeing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/256002"
+        }
+      ]
+    },
+    {
+      "id": "133986",
+      "medalCount": 2,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Jzef Zapdzki",
+          "candidate": "Józef Zapędzki",
+          "year": "1968",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Shooting",
+          "event": "Shooting Mixed Rapid-Fire Pistol, 25 metres",
+          "medal": "Gold",
+          "supplement": "public/results/1968-summer-shooting-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/51708"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Ann Kristin Aarnes",
+          "candidate": "Ann Kristin Aarønes",
+          "year": "1996",
+          "season": "Summer",
+          "noc": "NOR",
+          "sport": "Football",
+          "event": "Football Women's Football",
+          "medal": "Bronze",
+          "supplement": "public/results/1996-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/34139"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Ren Abadie",
+          "candidate": "René Abadie",
+          "year": "1956",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Cycling",
+          "event": "Cycling Men's Road Race, Team",
+          "medal": "Gold",
+          "supplement": "public/results/1956-summer-cycling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/153770"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Oszkr Abay-Nemes",
+          "candidate": "Oszkár Abay-Nemes",
+          "year": "1936",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Swimming",
+          "event": "Swimming Men's 4 x 200 metres Freestyle Relay",
+          "medal": "Bronze",
+          "supplement": "public/results/1936-summer-swimming-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/5081"
+        }
+      ]
+    },
+    {
+      "id": "1538",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Vladimir Atoff",
+          "candidate": "Vladimir Aïtoff",
+          "year": "1900",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Gold",
+          "supplement": "public/results/1900-summer-rugby-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/31500"
+        }
+      ]
+    },
+    {
+      "id": "1546",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Eirini Andili",
+          "candidate": "Eirini Aϊndili",
+          "year": "2000",
+          "season": "Summer",
+          "noc": "GRE",
+          "sport": "Gymnastics",
+          "event": "Rhythmic Gymnastics Women's Group",
+          "medal": "Bronze",
+          "supplement": "public/results/2000-summer-gymnastics-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/67567"
+        }
+      ]
+    },
+    {
+      "id": "1601",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Vehbi Akda",
+          "candidate": "Vehbi Akdağ",
+          "year": "1972",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Featherweight, Freestyle",
+          "medal": "Silver",
+          "supplement": "public/results/1972-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/126494"
         }
       ]
     }
