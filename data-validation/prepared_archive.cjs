@@ -39,6 +39,16 @@ function prepareArchive({records,medals,editions,registry,repairs,reallocations,
  assert.equal(parts.reduce((n,p)=>n+p.rows,0),records.length);
  console.log('PREPARED_ARCHIVE',JSON.stringify({rows:records.length,parts:parts.length,medals:medals.length,editions:editions.length,compressed,decoded}));
  const archiveBytes=compressed;
+ // Reviewed transliteration fixes may change the display name but never IDs,
+ // competing NOCs or medal scope: Olympedia 105236/35779, ICF London 2012
+ // results book (canoeicf.com), Athens 2004 official rowing book (LA84),
+ // and World Rowing's seven-Games Karsten career article (2017).
+ for(const c of [{id:'94189',name:'Raman Piatrushenka',sport:'Canoeing',years:['2004','2004','2008','2008','2012'],nocs:['BLR'],medals:[3,5,1,1,2,4]},{id:'59342',name:'Ekaterina Karsten',sport:'Rowing',years:['1992','1996','2000','2004','2008','2012','2016'],nocs:['EUN','BLR'],medals:[7,7,2,1,2,5]}]){
+  const p=people.find(p=>p.id==='id:'+c.id);assert(p,c.name+' missing');assert.equal(p.name,c.name);
+  assert.deepEqual(p.records.map(r=>r.year),c.years);assert(p.records.every(r=>r.id===c.id&&r.sport===c.sport));
+  const a=summarize(p,p.records);assert.deepEqual(a.nocs,c.nocs);assert.deepEqual([a.games,a.events,a.g,a.s,a.b,a.total],c.medals);
+ }
+
  // A user only needs the shard for the first two normalized letters of their query.
  // This is the existing full ranked prefix index, generated at release time.
  const unique=xs=>[...new Set(xs)],collator=new Intl.Collator('sv',{sensitivity:'base',numeric:true});
@@ -62,7 +72,7 @@ function prepareArchive({records,medals,editions,registry,repairs,reallocations,
  const searchMeta=put({schema:1,prefixes,countries,sports,editions:editions,persons:indexed.size});
  assert.equal(Object.keys(searchMeta.value.prefixes).length,buckets.size);
  const rankPeople=new Function(fs.readFileSync('public/discover.mjs','utf8').replaceAll('export function','function')+';return rankPeople;')();
- for(const [query,id] of [['Zou Shiming','id:135270'],['Klaebo','id:136452'],['Charlotte Kalla','id:136632'],['Felix Savon','id:106302'],['Laszlo Papp','id:91282'],['Sven Johansson',null],['Zhang Wei',null]]){
+ for(const [query,id] of [['Zou Shiming','id:135270'],['Klaebo','id:136452'],['Charlotte Kalla','id:136632'],['Felix Savon','id:106302'],['Laszlo Papp','id:91282'],['Sven Johansson',null],['Zhang Wei',null],['Raman Piatrushenka','id:94189'],['Roman Petrushenko','id:94189'],['Roman Ivanovich Petrushenko','id:94189'],['Raman Petrusjenka','id:94189'],['Ekaterina Karsten','id:59342'],['Yekaterina Anatolyevna Khodotovich-Karsten','id:59342'],['Katsiaryna Khadatovich-Karsten','id:59342'],['Katya Karsten','id:59342']]){
   const terms=nameTerms(query.replace(/kläbo/gi,'klaebo')),prefix=terms[0].slice(0,2);
   const exact=rankPeople(ranked.filter(p=>p.tokens.some(t=>t.startsWith(prefix))),terms,p=>p.forms),fromShard=rankPeople(buckets.get(prefix)||[],terms,p=>p.forms);
   assert.deepEqual(fromShard.map(p=>p.id),exact.map(p=>p.id));if(id)assert(fromShard.some(p=>p.id===id),query+' missing from exact prefix index');

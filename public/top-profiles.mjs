@@ -7354,6 +7354,136 @@ export const topProfiles={
       "source": "https://www.olympedia.org/athletes/115571"
     },
     "photo": null
+  },
+  "94189": {
+    "name": "Raman Piatrushenka",
+    "sport": "Canoeing",
+    "nocs": [
+      "BLR"
+    ],
+    "qid": "Q2453463",
+    "birth": {
+      "iso": "1980-12-25",
+      "precision": 11
+    },
+    "death": null,
+    "place": "Kalinkavichy, Belarus",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Roman Ivanovich Petrushenko",
+      "Roman Petrushenko",
+      "Raman Ivanavich Piatrushenka",
+      "Raman Pietrushenka",
+      "Raman Petrusjenka",
+      "Raman Ivanavitj Petrusjenka",
+      "Raman Pjatrusjenka",
+      "Раман Іванавіч Пятрушэнка",
+      "Роман Иванович Петрушенко"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "Raman Petrusjenka"
+      },
+      {
+        "lang": "en",
+        "title": "Raman Piatrushenka"
+      }
+    ],
+    "curated": {
+      "title": "Raman Piatrushenka",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/105236",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "Den belarusiske sprintkanotisten Raman Piatrushenka tävlade vid tre OS. Han vann brons i K2 över 500 meter i Aten 2004 och Peking 2008. I Peking tog han dessutom guld i K4 över 1 000 meter.",
+          "I London 2012 vann han silver i K2 över 200 meter och bar Belarus flagga vid avslutningen. Han är också känd under namnet Roman Petrushenko."
+        ]
+      }
+    },
+    "photo": {
+      "src": "./athlete-portraits/Q2453463.webp",
+      "file": "Raman Piatrushenka (BLR).jpg",
+      "author": "Oleg Bkhambri (Voltmetro)",
+      "short": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Raman_Piatrushenka_(BLR).jpg",
+      "caption": "Raman Piatrushenka vid EM i Moskva 2016",
+      "credit": "Oleg Bkhambri (Voltmetro) / Wikimedia Commons",
+      "edit": "Beskuren originalbild enligt Commons; nedskalad och konverterad till WebP."
+    }
+  },
+  "59342": {
+    "name": "Ekaterina Karsten",
+    "sport": "Rowing",
+    "nocs": [
+      "EUN",
+      "BLR"
+    ],
+    "qid": "Q58494",
+    "birth": {
+      "iso": "1972-06-02",
+      "precision": 11
+    },
+    "death": null,
+    "place": "Asechana, Belarus",
+    "placeId": "",
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Yekaterina Anatolyevna Khodotovich-Karsten",
+      "Yekaterina Khodotovich-Karsten",
+      "Ekaterina Anatolyevna Khodotovich-Karsten",
+      "Ekaterina Karsten-Khodotovich",
+      "Ekaterina Khodotovich",
+      "Yekaterina Khodotovich",
+      "Yekaterina Karsten",
+      "Katsiaryna Khadatovich-Karsten",
+      "Katsiaryna Khadatovich",
+      "Katsiaryna Karsten",
+      "Kaciaryna Karsten",
+      "Jekaterina Karsten",
+      "Katya Karsten",
+      "Katia Karsten",
+      "Кацярына Анатолеўна Хадатовіч-Карстэн",
+      "Екатерина Анатольевна Ходотович-Карстен"
+    ],
+    "wiki": [
+      {
+        "lang": "sv",
+        "title": "Ekaterina Karsten"
+      },
+      {
+        "lang": "en",
+        "title": "Ekaterina Karsten"
+      }
+    ],
+    "curated": {
+      "title": "Ekaterina Karsten",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/35779",
+      "story": {
+        "heading": "Olympisk karriär",
+        "paragraphs": [
+          "Ekaterina Karsten debuterade vid OS 1992 i Barcelona och vann brons i scullerfyra för det förenade laget. Hon representerade därefter Belarus och blev olympisk mästare i singelsculler 1996 och 2000.",
+          "Hon tog silver i Aten 2004 och brons i Peking 2008. London 2012 och Rio 2016 blev hennes sjätte respektive sjunde OS. Hon vann även sex VM-titlar i singelsculler. Tidigare tävlade hon under efternamnet Khodotovich."
+        ]
+      }
+    },
+    "photo": {
+      "src": "./athlete-portraits/Q58494.webp",
+      "file": "W1x final (5177766737) Ekaterina Karsten.jpg",
+      "author": "Joanne (Flickr)",
+      "short": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:W1x_final_(5177766737)_Ekaterina_Karsten.jpg",
+      "caption": "Ekaterina Karsten vid VM i rodd 2010 (tävlingsbild)",
+      "credit": "Joanne / Wikimedia Commons",
+      "edit": "Beskuret tävlingsutsnitt från Commons, nedskalat och konverterat till WebP."
+    }
   }
 };
 export function verifiedTopProfile(records){

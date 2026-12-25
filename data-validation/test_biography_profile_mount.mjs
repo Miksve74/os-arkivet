@@ -12,6 +12,11 @@ for(const [id,noc,qid,dob] of expected){
  assert.equal(verifiedTopProfile([{id,noc:'USA',sport:'Boxing'}]),null);
 }
 assert.equal(verifiedTopProfile([{id:'91283',noc:'HUN',sport:'Wrestling'}]),null);
+// Reviewed alternate transliterations: Olympedia 105236 + London 2012 ICF result book;
+// Olympedia 35779 + Athens 2004 official rowing result book + World Rowing athlete 5540.
+const reviewedBelarus=[{id:'94189',sport:'Canoeing',nocs:['BLR'],qid:'Q2453463',dob:'1980-12-25',name:'Raman Piatrushenka',alias:'Roman Ivanovich Petrushenko'},{id:'59342',sport:'Rowing',nocs:['EUN','BLR'],qid:'Q58494',dob:'1972-06-02',name:'Ekaterina Karsten',alias:'Yekaterina Anatolyevna Khodotovich-Karsten'}];
+for(const c of reviewedBelarus){for(const noc of c.nocs){const info=verifiedTopProfile([{id:c.id,noc,sport:c.sport}]);assert.equal(info.qid,c.qid);assert.equal(info.name,c.name);assert.equal(info.birth.iso,c.dob);assert(info.aliases.includes(c.alias));assert(info.wiki.some(w=>w.lang==='sv')&&info.wiki.some(w=>w.lang==='en'));assert(info.photo.short.startsWith('CC BY-SA'));}assert.equal(verifiedTopProfile([{id:c.id,noc:'USA',sport:c.sport}]),null);assert.equal(verifiedTopProfile([{id:c.id,noc:c.nocs[0],sport:'Boxing'}]),null);}
+
 class El{
  constructor(tag='div'){this.tag=tag;this.children=[];this.isConnected=true;this.classList={contains:()=>false,add(){},remove(){}};this.attrs=new Map();this.dataset={};this.ownText='';this.listeners={};}
  set textContent(v){this.ownText=String(v);this.children=[];}get textContent(){return this.ownText+this.children.map(n=>n.textContent).join('');}
@@ -25,11 +30,11 @@ const payload=qid=>({qid,complete:true,candidates:['sv','en'].map((lang,i)=>({la
 globalThis.fetch=async input=>{const url=String(input); requests.push(url); if(url.includes('/api/biographies/'))return new Response(JSON.stringify(payload(currentQid)));return new Response(JSON.stringify({ids:[],search:[]}));};
 function makeRoot(){const root=new El();root.classList.contains=n=>n==='os-athlete-intro';const nodes={};for(const key of ['dates','image','placeholder','body','details','credits'])nodes[key]=new El(key);nodes.details.open=true;root.querySelector=selector=>nodes[selector.slice(10,-1)];return {root,nodes};}
 try{
- for(const c of [{id:'138724',noc:'SWE',sport:'Athletics',name:'Simon Pettersson',qid:'Q34998110'},{id:'135270',noc:'CHN',sport:'Boxing',name:'Zou Shiming',qid:'Q198011'}]){
+ for(const c of [{id:'138724',noc:'SWE',sport:'Athletics',name:'Simon Pettersson',qid:'Q34998110'},{id:'135270',noc:'CHN',sport:'Boxing',name:'Zou Shiming',qid:'Q198011'},...reviewedBelarus.map(({nocs,...c})=>({...c,noc:nocs[0]}))]){
   const {root,nodes}=makeRoot();currentQid=c.qid;mount(root,{name:c.name,records:[c]});
   for(let turn=0;turn<20&&!nodes.body.textContent.includes(example.sv);turn++)await new Promise(r=>setTimeout(r,5));
   assert.ok(requests.some(x=>x.endsWith('/api/biographies/'+c.qid)),`No shared request for ${c.qid}`);
   assert.match(nodes.body.textContent,/Den här påhittade testidrottaren/);assert.match(nodes.body.textContent,/Svenska/);assert.match(nodes.body.textContent,/English/);
  }
- console.log('Verified boxing ID scope and profile mounts: missing curated story does not block bilingual biography fetch');
+ console.log('Verified boxing and Belarus ID scopes and profile mounts: missing curated story does not block bilingual biography fetch');
 } finally {globalThis.document=oldDocument;globalThis.fetch=oldFetch;}
