@@ -71,3 +71,21 @@ for(const [id,noc,name,raw,years,queries] of [
  for(const year of years){const supplement=JSON.parse(fs.readFileSync('public/results/'+year+'-summer-boxing-v1.json','utf8'));const rr=supplement.events.flatMap(e=>e.rows).filter(r=>r.id===id);assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].medal,rr[0].rank],[name,noc,'Gold',1]);}
 }
 console.log('Verified Savón/Papp/Stevenson boxing display, aliases, results and separate identity regression passed');
+
+// Reviewed top-ten deletion-signature candidate queue. No name-only identity merge.
+const mq=JSON.parse(fs.readFileSync('name-audit/medalist-deletion-review-queue.json','utf8'));
+assert.equal(mq.candidates.length,821);
+for(const id of ['63400','130999','47479','61650','114177','115988','44346','73260','75508']){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Gold',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Gold');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
+}
+assert.equal(mq.candidates.find(x=>x.id==='63543').status,'verified_existing_identity_merge');
+assert.equal(nameApi.verifiedResultNames.filter(p=>p.id==='63543').length,0);
+console.log('Verified nine top medalist names; one already verified by existing identity merge');
