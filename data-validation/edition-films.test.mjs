@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {getReplay} from '../public/result-page.mjs'
 import {listEditionFilms,filmsForEdition,mountEditionFilms} from '../public/edition-films.mjs'
 import {mediaEntries,filterMedia,sortDocumentaries,documentaryYear,mountMedia} from '../public/media-page.mjs'
 const all=mediaEntries(),films=listEditionFilms()
@@ -75,3 +77,33 @@ const select=mediaContent.children[1].children[1].children[1];select.value='Lake
 assert.deepEqual(titles(),filterMedia(sorted,{kind:'documentary',edition:'Lake Placid 1980'}).map(f=>f.title))
 assert(titles().length>0)
 console.log('PASS Media documentary descending Olympic year, multi-edition latest, stable ties, unknown last, actual tab card render and edition filtering')
+
+const approvedEditionFilms = [
+  ['1964-Winter','hU6EG3sC3VU'],['1984-Winter','SIH9sQrrsJ0'],['1972-Summer','sqn4_FNiC9s'],
+  ['1984-Summer','1eBKsE3ahZI'],['1972-Summer','TyXhi5I-TWs'],['1994-Winter','EfBvv9onC2M'],['1996-Summer','FTa8s2ht7kw']
+]
+for (const [editionId,id] of approvedEditionFilms) {
+ const film=films.find(f=>f.id===id)
+ assert.deepEqual(film.editionIds,[editionId]);assert.equal(film.start,0)
+ assert.equal(all.filter(f=>f.id===id).length,1)
+ assert.equal(filmsForEdition(editionId).filter(f=>f.id===id).length,1)
+ assert(filterMedia(all,{kind:'documentary',edition:film.edition}).some(f=>f.id===id))
+}
+const approvedRaceClips = [
+ [1968,'Athletics',"Athletics Men's 1,500 metres",'kYzvUhVS-iw','58429'],
+ [1972,'Swimming',"Swimming Men's 200 metres Butterfly",'IF3kIvu7PZM','113912'],
+ [2004,'Athletics',"Athletics Women's Pole Vault",'GVdOB4nA7eI','52554'],
+ [2012,'Gymnastics',"Gymnastics Men's Individual All-Around",'eeNy8Yn5MLI','123056']
+]
+for(const [year,sport,event,id,athleteId] of approvedRaceClips){
+ const clip=all.find(f=>f.id===id)
+ assert.equal(clip.kind,'clip');assert.equal(clip.start,0);assert.equal(clip.athleteId,athleteId)
+ assert.equal(getReplay({year,season:'Summer',sport,event}).id,id)
+ assert.equal(getReplay({year,season:'Winter',sport,event}),undefined)
+ assert.equal(all.filter(f=>f.id===id).length,1)
+ assert(filterMedia(all,{kind:'clip',athlete:athleteId}).some(f=>f.id===id))
+ const result=JSON.parse(readFileSync(new URL('../public/results/'+year+'-summer-'+sport.toLowerCase()+'-v1.json',import.meta.url)))
+ assert(result.events.find(e=>e.event===event).rows.some(r=>r.id===athleteId&&r.rank===1&&r.medal==='Gold'))
+}
+assert(!all.some(f=>f.id==='0kfdKo6qSDc'))
+console.log('PASS eleven 25 Dec iPhone-approved videos, exact edition and gold-medalist event bindings, failed upload excluded')

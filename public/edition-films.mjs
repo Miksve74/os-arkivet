@@ -46,7 +46,15 @@ const verifiedFilms=[
  ['1948-Winter','WfaFnZ6sEnY','S:t Moritz 1948 – den officiella OS-filmen','Hela den officiella filmen om vinterspelen i S:t Moritz.'],
  ['1912-Summer','CvN6DD8fMJ4','Stockholm 1912 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i Stockholm.','Historisk återblick'],
  ['1908-Summer','1A7IxdhuzhU','London 1908 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i London.','Historisk återblick'],
- ['1904-Summer','VMLTQIfvehE','St Louis 1904 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i St Louis.','Historisk återblick']
+ ['1904-Summer','VMLTQIfvehE','St Louis 1904 – en historisk återblick','Olympic Games blickar tillbaka på sommarspelen i St Louis.','Historisk återblick'],
+ // Mikael confirmed actual playback of these exact videos in iPhone QA 25 Dec 2026 17:56–17:57 CET.
+ ["1964-Winter", "hU6EG3sC3VU", "Innsbruck 1964 – historisk journalfilm", "British Movietone blickar tillbaka på vinterspelen i Innsbruck med historiska bilder.", "Historisk journalfilm", "British Movietone / AP Archive · YouTube"],
+ ["1984-Winter", "SIH9sQrrsJ0", "Sarajevo 1984 – det olympiska arvet 40 år senare", "AP Archive:s besök i Sarajevo 2024, med olympiska anläggningar, minnesplatser och Katarina Witt om spelens arv.", "Olympisk återblick", "AP Archive · YouTube"],
+ ["1972-Summer", "sqn4_FNiC9s", "München 1972 – en olympisk återblick", "IOC Media blickar tillbaka på sommarspelen i München och deras historiska betydelse.", "Olympisk återblick", "IOC Media · YouTube"],
+ ["1984-Summer", "1eBKsE3ahZI", "Los Angeles 1984 – Carl Lewis på väg mot olympisk historia", "Olympic Games visar Lewis segrar på 100 meter, i stafett och i längdhopp i Los Angeles.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+ ["1972-Summer", "TyXhi5I-TWs", "München 1972 – Mark Spitz sju OS-guld", "En olympisk återblick på Mark Spitz historiska simframgångar med sju guld i München.", "Historisk idrottarberättelse", "Olympic Games · YouTube"],
+ ["1994-Winter", "EfBvv9onC2M", "Lillehammer 1994 – berättelsen om Dan Jansen", "Del 4 ur den officiella OS-filmen, om den amerikanske skridskoåkaren Dan Jansen.", "Ur officiell OS-film · del 4", "Olympic Games · YouTube"],
+ ["1996-Summer", "FTa8s2ht7kw", "Atlanta 1996 – Michael Johnsons historiska dubbla guld", "Olympic Games återblick på Johnsons framgångar på 200 och 400 meter i Atlanta.", "Historisk idrottarberättelse", "Olympic Games · YouTube"]
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})
