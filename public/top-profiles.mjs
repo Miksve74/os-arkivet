@@ -1,5 +1,76 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "23636": {
+    "name": "James Cracknell",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q1680215",
+    "birth": {
+      "iso": "1972-05-05",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "James Edward Cracknell"
+    ],
+    "curated": {
+      "title": "James Cracknell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/37270"
+    },
+    "photo": null
+  },
+  "99472": {
+    "name": "Steve Redgrave",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q52679",
+    "birth": {
+      "iso": "1962-03-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Stephen Geoffrey Redgrave",
+      "Steven Redgrave"
+    ],
+    "curated": {
+      "title": "Steve Redgrave",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/37440"
+    },
+    "photo": null
+  },
+  "80388": {
+    "name": "Matthew Mitcham",
+    "sport": "Diving",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q280309",
+    "birth": {
+      "iso": "1988-03-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Matthew John Mitcham",
+      "Matt Mitcham"
+    ],
+    "curated": {
+      "title": "Matthew Mitcham",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/116084"
+    },
+    "photo": null
+  },
   "44569": {
     "name": "Grant Hackett",
     "sport": "Swimming",
