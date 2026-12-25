@@ -28,12 +28,12 @@
     },
     "AIN": {
       "added": 0,
-      "attempts": 5,
+      "attempts": 6,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:42:18.967083+00:00",
+      "last_run": "2026-12-25T16:26:44.042967+00:00",
       "quality_version": 2,
       "raw_ids": 50,
       "reference_people": 3,
@@ -873,12 +873,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 20,
+      "attempts": 21,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T13:32:57.223031+00:00",
+      "last_run": "2026-12-25T16:26:44.042967+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -1729,6 +1729,19 @@
       "reference_people": 300,
       "reference_rows": 582
     },
+    "MHL": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T16:26:44.042967+00:00",
+      "quality_version": 2,
+      "raw_ids": 16,
+      "reference_people": 18,
+      "reference_rows": 23
+    },
     "MKD": {
       "added": 2,
       "attempts": 1,
@@ -2379,6 +2392,19 @@
       "reference_people": 108,
       "reference_rows": 226
     },
+    "SSD": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": true,
+      "held": 0,
+      "last_error": null,
+      "last_run": "2026-12-25T16:26:44.042967+00:00",
+      "quality_version": 2,
+      "raw_ids": 18,
+      "reference_people": 28,
+      "reference_rows": 50
+    },
     "STP": {
       "added": 0,
       "attempts": 1,
@@ -2795,6 +2821,19 @@
       "reference_people": 0,
       "reference_rows": 0
     },
+    "WIF": {
+      "added": 0,
+      "attempts": 1,
+      "candidates": 0,
+      "complete": false,
+      "held": 0,
+      "last_error": "insufficient unique reference persons",
+      "last_run": "2026-12-25T16:26:44.042967+00:00",
+      "quality_version": 2,
+      "raw_ids": 13,
+      "reference_people": 0,
+      "reference_rows": 0
+    },
     "YEM": {
       "added": 0,
       "attempts": 1,
@@ -2849,14 +2888,14 @@
     }
   },
   "last_batch": {
-    "added": 2,
-    "candidates": 2,
-    "created": "2026-12-25T15:26:10.983631+00:00",
+    "added": 0,
+    "candidates": 0,
+    "created": "2026-12-25T16:26:44.042967+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 37,
+    "independently_reviewed": 47,
     "next_priority": [
       {
         "id": "12307",
@@ -2931,130 +2970,130 @@
         "medalCount": 3
       },
       {
-        "id": "45336",
+        "id": "1595",
         "matches": [
           {
-            "candidate": "László Hammerl",
-            "event": "Shooting Mixed Small-Bore Rifle, Prone, 50 metres",
-            "medal": "Silver",
-            "noc": "HUN",
-            "original": "Lszl Hammerl",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/51711",
-            "sport": "Shooting",
-            "supplement": "public/results/1968-summer-shooting-v1.json",
-            "year": "1968"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "79714",
-        "matches": [
-          {
-            "candidate": "Beata Mikołajczyk",
-            "event": "Canoeing Women's Kayak Doubles, 500 metres",
-            "medal": "Silver",
-            "noc": "POL",
-            "original": "Beata Mikoajczyk",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/258849",
-            "sport": "Canoeing",
-            "supplement": "public/results/2008-summer-canoeing-v1.json",
-            "year": "2008"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "87100",
-        "matches": [
-          {
-            "candidate": "Dezső Novák",
-            "event": "Football Men's Football",
+            "candidate": "Hüseyin Akbaş",
+            "event": "Wrestling Men's Flyweight, Freestyle",
             "medal": "Bronze",
-            "noc": "HUN",
-            "original": "Dezs Novk",
+            "noc": "TUR",
+            "original": "Hseyin Akba",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/33739",
-            "sport": "Football",
-            "supplement": "public/results/1960-summer-football-v1.json",
-            "year": "1960"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "91828",
-        "matches": [
-          {
-            "candidate": "János Parti",
-            "event": "Canoeing Men's Canadian Singles, 1,000 metres",
-            "medal": "Silver",
-            "noc": "HUN",
-            "original": "Jnos Parti",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/255067",
-            "sport": "Canoeing",
-            "supplement": "public/results/1952-summer-canoeing-v1.json",
-            "year": "1952"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "id": "103665",
-        "matches": [
-          {
-            "candidate": "Ștefan Rusu",
-            "event": "Wrestling Men's Lightweight, Greco-Roman",
-            "medal": "Silver",
-            "noc": "ROU",
-            "original": "tefan Rusu",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/127843",
+            "sourcePage": "https://www.olympedia.org/results/123743",
             "sport": "Wrestling",
-            "supplement": "public/results/1976-summer-wrestling-v1.json",
-            "year": "1976"
+            "supplement": "public/results/1956-summer-wrestling-v1.json",
+            "year": "1956"
           }
         ],
-        "medalCount": 3
+        "medalCount": 2
       },
       {
-        "id": "117353",
+        "id": "2367",
         "matches": [
           {
-            "candidate": "Szilvia Szabó",
-            "event": "Canoeing Women's Kayak Doubles, 500 metres",
-            "medal": "Silver",
-            "noc": "HUN",
-            "original": "Szilvia Szab",
+            "candidate": "Émile Albrecht",
+            "event": "Rowing Men's Coxless Fours",
+            "medal": "Bronze",
+            "noc": "SUI",
+            "original": "mile Albrecht",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256298",
+            "sourcePage": "https://www.olympedia.org/results/157696",
+            "sport": "Rowing",
+            "supplement": "public/results/1924-summer-rowing-v1.json",
+            "year": "1924"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "id": "4042",
+        "matches": [
+          {
+            "candidate": "José Leandro Andrade",
+            "event": "Football Men's Football",
+            "medal": "Gold",
+            "noc": "URU",
+            "original": "Jos Leandro Andrade",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33584",
+            "sport": "Football",
+            "supplement": "public/results/1924-summer-football-v1.json",
+            "year": "1924"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "id": "5935",
+        "matches": [
+          {
+            "candidate": "André Auffray",
+            "event": "Cycling Men's Tandem Sprint, 2,000 metres",
+            "medal": "Gold",
+            "noc": "FRA",
+            "original": "Andr Auffray",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/153181",
+            "sport": "Cycling",
+            "supplement": "public/results/1908-summer-cycling-v1.json",
+            "year": "1908"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "id": "6244",
+        "matches": [
+          {
+            "candidate": "Ahmet Ayık",
+            "event": "Wrestling Men's Light-Heavyweight, Freestyle",
+            "medal": "Silver",
+            "noc": "TUR",
+            "original": "Ahmet Ayk",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/125196",
+            "sport": "Wrestling",
+            "supplement": "public/results/1964-summer-wrestling-v1.json",
+            "year": "1964"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "id": "6505",
+        "matches": [
+          {
+            "candidate": "Björn Bach",
+            "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+            "medal": "Silver",
+            "noc": "GER",
+            "original": "Bjrn Bach",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/256241",
             "sport": "Canoeing",
             "supplement": "public/results/2000-summer-canoeing-v1.json",
             "year": "2000"
           }
         ],
-        "medalCount": 3
+        "medalCount": 2
       }
     ],
     "total": 821,
-    "unresolved": 784
+    "unresolved": 774
   },
   "metrics": {
-    "coverage_gated_countries": 212,
+    "coverage_gated_countries": 214,
     "legacy_provisional_countries": 0,
     "legacy_reported_held_not_yet_recovered": 0,
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 8960,
-    "registered_correction_entries": 8962,
-    "unique_ids_in_coverage_gated_countries": 153405,
-    "unique_ids_in_gated_or_legacy_plausible_countries": 153405,
-    "unique_ids_not_yet_in_coverage_gated_countries": 3972,
-    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 3972
+    "registered_corrected_unique_raw_ids": 8970,
+    "registered_correction_entries": 8972,
+    "unique_ids_in_coverage_gated_countries": 153438,
+    "unique_ids_in_gated_or_legacy_plausible_countries": 153438,
+    "unique_ids_not_yet_in_coverage_gated_countries": 3939,
+    "unique_ids_not_yet_in_gated_or_legacy_plausible_countries": 3939
   },
   "schema": 1
 }
