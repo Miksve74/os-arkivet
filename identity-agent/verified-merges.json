@@ -26375,6 +26375,73 @@
         "Юлия Ступак",
         "Юлия Белорукова"
       ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "136457",
+      "displayName": "Len Väljas",
+      "sex": "M",
+      "birthDate": "1988-11-21",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "127447",
+        "url": "https://www.olympedia.org/athletes/127447"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/127447",
+          "evidence": "Exact DOB, full and used name, 198cm/91kg, five starts at both 2014/2018, no medals."
+        },
+        {
+          "url": "https://olympic.ca/team-canada/lenny-valjas/",
+          "evidence": "Canadian NOC confirms DOB, same height/weight, 2014/2018 all five starts. NOC 2018 relay originally ninth; FIS current post-disqualification results and existing supplement rank eight."
+        },
+        {
+          "url": "https://www.fis-ski.com/DB/general/results.html?raceid=29766&sectorcode=CC",
+          "evidence": "FIS official Canada relay rank8 with athlete Len Valjas, FIS code3100097; 2018 team sprint rank8 at https://www.fis-ski.com/DB/general/results.html?raceid=29768&sectorcode=CC. Both same numeric ID in exact supplement, blank raw country only."
+        }
+      ],
+      "members": [
+        {
+          "id": "136457",
+          "names": [
+            "Len Väljas"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "CAN",
+              "Cross Country Skiing"
+            ]
+          ]
+        },
+        {
+          "id": "124007",
+          "names": [
+            "Lennard \"Len\" Vljas",
+            "Lennard \"Len\" Väljas"
+          ],
+          "scopes": [
+            [
+              "2014",
+              "Winter",
+              "CAN",
+              "Cross Country Skiing"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Len Väljas",
+        "Len Valjas",
+        "Lenny Valjas",
+        "Lenny Väljas",
+        "Lennard Väljas",
+        "Lennard Valjas",
+        "Lennard \"Len\" Väljas",
+        "Lennard \"Len\" Vljas"
+      ]
     }
   ]
 }

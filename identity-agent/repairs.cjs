@@ -3,12 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
@@ -26,7 +26,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const synthetic=patches.filter(c=>c.verified_synthetic_link===true);
  const countryLinks=patches.filter(c=>c.verified_country_link===true);
  const historicalNoc=patches.filter(c=>c.verified_historical_noc===true);
- const ordinary=patches.filter(c=>!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const countryPair=patches.filter(c=>c.verified_country_pair===true);
+ const ordinary=patches.filter(c=>!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -197,6 +198,30 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   }
   if(error)result.unresolved.push({reason:error});
   else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;r.medal=c.medal;result.updated++;}else result.already++;}
+ }
+
+
+ // Exact two non-medal team rows for Len Väljas are independently identified
+ // by FIS, COC and Olympedia. Require both named rows and the exact CAN sprint
+ // anchor in the same edition. No generic multi-row country repair.
+ const countryPairScopes=[{"id":"136457","name":"Len Väljas","year":"2018","season":"Winter","sport":"Cross Country Skiing","event":"Cross Country Skiing Relay (4 × 10 kilometres), Men","noc":"CAN","medal":"","action":"update","source":"https://www.fis-ski.com/DB/general/results.html?raceid=29766&sectorcode=CC","resultFile":"2018-winter-cross-country-skiing-v1.json","verified_country_pair":true,"rank":8,"sex":"M","age":"29.0","anchorEvent":"Cross Country Skiing Sprint (Classical), Men","anchorMedal":"","anchorRank":7},{"id":"136457","name":"Len Väljas","year":"2018","season":"Winter","sport":"Cross Country Skiing","event":"Cross Country Skiing Team Sprint (Freestyle), Men","noc":"CAN","medal":"","action":"update","source":"https://www.fis-ski.com/DB/general/results.html?raceid=29768&sectorcode=CC","resultFile":"2018-winter-cross-country-skiing-v1.json","verified_country_pair":true,"rank":8,"sex":"M","age":"29.0","anchorEvent":"Cross Country Skiing Sprint (Classical), Men","anchorMedal":"","anchorRank":7}];
+ if(countryPair.length){
+  const valid=countryPair.length===2&&countryPairScopes.every(p=>countryPair.filter(c=>Object.keys(p).length===Object.keys(c).length&&Object.keys(p).every(k=>p[k]===c[k])).length===1);
+  const a=countryPairScopes[0],person=rows.filter(r=>r.id===a.id&&r.year===a.year&&r.season===a.season);
+  const same=r=>['id','name','year','season','sport','sex','age'].every(k=>r[k]===a[k]);
+  const anchor=person.filter(r=>same(r)&&r.event===a.anchorEvent&&r.noc==='CAN'&&r.team==='CAN'&&r.medal==='');
+  const pending=[];let error='';
+  if(!valid||person.length!==3||anchor.length!==1||rows.some(r=>r.year===a.year&&r.season===a.season&&r.name===a.name&&r.id!==a.id))error='incomplete or altered Len Väljas verified relay pair';
+  if(!error)for(const c of countryPairScopes){
+   const target=person.filter(r=>same(r)&&r.event===c.event);
+   if(target.length!==1){error='Len Väljas exact team row conflict';break;}
+   const r=target[0];
+   if(r.noc===c.noc&&r.team===c.noc&&r.medal===''){pending.push([r,c,false]);continue;}
+   if(r.noc||r.medal||r.team){error='Len Väljas prior country or medal conflict';break;}
+   pending.push([r,c,true]);
+  }
+  if(error)result.unresolved.push({reason:error});
+  else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;result.updated++;}else result.already++;}
  }
 
  const regular=applyVerifiedMedals(rows,ordinary);

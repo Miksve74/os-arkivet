@@ -2969,7 +2969,7 @@
     {
       "id": "6972",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Kroly Bajk",
@@ -2995,12 +2995,19 @@
           "supplement": "public/results/1972-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/126710"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Károly Bajkó",
+        "source": "https://www.olympedia.org/athletes/58542",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20687",
+        "scope": "HUN wrestling 1964/68/72, Greco-Roman 1968 and freestyle 1972 bronzes; NOC exact DOB and scopes."
+      }
     },
     {
       "id": "7292",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jzsef Balla",
@@ -3026,12 +3033,19 @@
           "supplement": "public/results/1980-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/128414"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "József Balla",
+        "source": "https://www.olympedia.org/athletes/58544",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20745/",
+        "scope": "HUN freestyle wrestling 1976/80, two silvers; NOC confirms exact DOB and both results."
+      }
     },
     {
       "id": "7684",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Brny",
@@ -3057,12 +3071,19 @@
           "supplement": "public/results/1932-summer-swimming-v1.json",
           "sourcePage": "https://www.olympedia.org/results/4988"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "István Bárány",
+        "source": "https://www.olympedia.org/athletes/48153",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20815/m/93",
+        "scope": "HUN swimming 1924/28/32, 1S/1B; Hungarian NOC exact DOB and medals, World Aquatics medals confirm."
+      }
     },
     {
       "id": "8801",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hans-Jrgen Bumler",
@@ -3088,12 +3109,19 @@
           "supplement": "public/results/1964-winter-figure-skating-v1.json",
           "sourcePage": "Official report PDF pp. 130–132; Olympedia result 13172; US Figure Skating 2015 and Canadian Olympic Committee statistics"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Hans-Jürgen Bäumler",
+        "source": "https://www.olympedia.org/athletes/84536",
+        "independentSource": "https://www.hall-of-fame-sport.de/mitglieder/detail/Hans-J%C3%BCrgen-B%C3%A4umler/",
+        "scope": "GER pairs figure skating 1960/64 2S; German sport Hall of Fame exact DOB and both medals, IOC reinstated second silver 1987."
+      }
     },
     {
       "id": "8936",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Rvn Bayramov",
@@ -3119,7 +3147,14 @@
           "supplement": "public/results/2012-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/332000"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Rövşən Bayramov",
+        "source": "https://www.olympedia.org/athletes/117135",
+        "independentSource": "https://www.olympic.az/athlete/rovsen-bayramov",
+        "scope": "AZE wrestling 2008/12/16, two silver medals, national NOC exact DOB, Rio official UWW roster confirms start/DOB https://cdn.uww.org/media/document/event/results/rio_2016_wrestling_results_book_v1.0.pdf#page=19."
+      }
     },
     {
       "id": "10085",
@@ -3248,7 +3283,7 @@
     {
       "id": "14435",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_existing_identity_merge",
       "matches": [
         {
           "original": "Tarjei B",
@@ -3262,7 +3297,14 @@
           "supplement": "public/results/2010-winter-biathlon-v1.json",
           "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0910SWRLOG__SMRL"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Tarjei Bø",
+        "source": "https://www.olympedia.org/athletes/118590",
+        "independentSource": "https://www.biathlonworld.com/athlete/tarjei-boe/BTNOR12907198801?tab=overview",
+        "scope": "Already merged old 14435 into canonical 135967. NOR biathlon, DOB1988-07-29 independently confirmed IBU and Norwegian NOC; both original 2010/14 raw scopes already reviewed. No duplicate patch."
+      }
     },
     {
       "id": "14874",
@@ -3298,7 +3340,7 @@
     {
       "id": "16133",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Tams Buday",
@@ -3324,7 +3366,14 @@
           "supplement": "public/results/1976-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255533"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Tamás Buday",
+        "source": "https://www.olympedia.org/athletes/10045",
+        "independentSource": "https://olimpia.hu/champdata/details/id/21269/",
+        "scope": "HUN canoe 1976/80, 2B Montreal; NOC exact DOB and each event. Not his Canadian Olympic son Tamas Buday Jr."
+      }
     },
     {
       "id": "17335",
@@ -3360,7 +3409,7 @@
     {
       "id": "22103",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Lesaw mikiewicz",
@@ -3386,12 +3435,19 @@
           "supplement": "public/results/1976-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33902"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Lesław Ćmikiewicz",
+        "source": "https://www.olympedia.org/athletes/26923",
+        "independentSource": "https://olimpijski.pl/olimpijczycy/leslaw-cmikiewicz/",
+        "scope": "POL football 1972/76, 1G/1S; Polish NOC exact DOB and both Olympic squads."
+      }
     },
     {
       "id": "24007",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrgen Croy",
@@ -3417,12 +3473,19 @@
           "supplement": "public/results/1976-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33902"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Jürgen Croy",
+        "source": "https://www.olympedia.org/athletes/25306",
+        "independentSource": "https://datencenter.dfb.de/datencenter/personen/juergen-croy/spieler",
+        "scope": "GDR football 1972/76, 1G/1B; DFB exact DOB and medal scope."
+      }
     },
     {
       "id": "24079",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gza Csap",
@@ -3448,7 +3511,14 @@
           "supplement": "public/results/1976-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255454"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-25",
+        "preferredName": "Géza Csapó",
+        "source": "https://www.olympedia.org/athletes/10046",
+        "independentSource": "https://olimpia.hu/champdata/details/id/21373/m/dakar-2026",
+        "scope": "HUN canoe 1972/76 1S/1B, Hungarian NOC exact DOB and national federation confirms both medals."
+      }
     },
     {
       "id": "24086",
@@ -18779,5 +18849,5 @@
       ]
     }
   ],
-  "reviewedCount": 48
+  "reviewedCount": 58
 }
