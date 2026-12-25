@@ -1,5 +1,73 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "58704": {
+    "name": "Peter Kennaugh",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q561361",
+    "birth": {
+      "iso": "1989-06-15",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Pete Kennaugh",
+      "Peter Robert Kennaugh"
+    ],
+    "curated": {
+      "title": "Peter Kennaugh",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/126309"
+    },
+    "photo": null
+  },
+  "138627": {
+    "name": "Hamish Kerr",
+    "sport": "Athletics",
+    "nocs": [
+      "NZL"
+    ],
+    "qid": "Q64828881",
+    "birth": {
+      "iso": "1996-08-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Hamish Kerr",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/145775"
+    },
+    "photo": null
+  },
+  "9077": {
+    "name": "Cassandre Beaugrand",
+    "sport": "Triathlon",
+    "nocs": [
+      "FRA"
+    ],
+    "qid": "Q17485841",
+    "birth": {
+      "iso": "1997-05-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Cassandre Laure Beaugrand"
+    ],
+    "curated": {
+      "title": "Cassandre Beaugrand",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/130190"
+    },
+    "photo": null
+  },
   "136261": {
     "name": "Lydia Lassila",
     "sport": "Freestyle Skiing",
