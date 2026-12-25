@@ -20,6 +20,21 @@ function validateMilanoCortina(d,e){
   A.equal(links.length,1,'Exact reviewed Gestblom relay profile link');
   certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
  }
+ if(d.sport==="Short Track Speed Skating"&&e.event==="Short Track Speed Skating Relay (2,000 metres), Mixed"){
+  const links=e.rows.filter(r=>r.id==="143495"&&r.name==="Florence Brunelle"&&r.noc==="CAN"&&r.rank===2&&r.status==="OK"&&r.medal==="Silver"&&r.time==="2:39.034");
+  A.equal(links.length,1,"Exact reviewed Florence Brunelle profile link");
+  certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
+ }
+ if(d.sport==="Freestyle Skiing"&&e.event==="Freestyle Skiing Team Aerials, Mixed"){
+  const links=e.rows.filter(r=>r.id==="143642"&&r.name==="Chris Lillis"&&r.noc==="USA"&&r.rank===1&&r.status==="OK"&&r.medal==="Gold"&&r.score===325.35&&r.historicalDetail==="Final 2: 117.19 p individuell poäng");
+  A.equal(links.length,1,"Exact reviewed Chris Lillis profile link");
+  certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
+ }
+ if(d.sport==="Alpine Skiing"&&e.event==="Alpine Skiing Combined, Team, Women"){
+  const links=e.rows.filter(r=>r.id==="143320"&&r.name==="Jackie Wiles"&&r.noc==="USA"&&r.rank===3&&r.status==="OK"&&r.medal==="Bronze"&&r.time==="2:21.91"&&r.historicalDetail==="Störtlopp: 1:37.04");
+  A.equal(links.length,1,"Exact reviewed Jackie Wiles profile link");
+  certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
+ }
  A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(certifiedRows)],
   [a.sourcePage,a.date,a.type,a.label??null,a.rows,a.digest], 'Milan exact certified result: '+e.event);
  const members=new Set,teams=new Map(),placed=[];
