@@ -1,5 +1,76 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "100567": {
+    "name": "Kate Richardson-Walsh",
+    "sport": "Hockey",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q40011",
+    "birth": {
+      "iso": "1980-05-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kathrin Louise Richardson-Walsh",
+      "Kathrin Louise \"Kate\" Richardson-Walsh",
+      "Kate Walsh"
+    ],
+    "curated": {
+      "title": "Kate Richardson-Walsh",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/91808"
+    },
+    "photo": null
+  },
+  "11988": {
+    "name": "Roger Black",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q573215",
+    "birth": {
+      "iso": "1966-03-31",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Roger Anthony Black"
+    ],
+    "curated": {
+      "title": "Roger Black",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68892"
+    },
+    "photo": null
+  },
+  "119799": {
+    "name": "Iwan Thomas",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q725530",
+    "birth": {
+      "iso": "1974-01-05",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Iwan Gwyn Thomas"
+    ],
+    "curated": {
+      "title": "Iwan Thomas",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/69528"
+    },
+    "photo": null
+  },
   "136040": {
     "name": "Hanna Öberg",
     "sport": "Biathlon",
