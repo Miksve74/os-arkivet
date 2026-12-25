@@ -1,5 +1,99 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "32710": {
+    "name": "Jessica Ennis-Hill",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q6091",
+    "birth": {
+      "iso": "1986-01-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jessica Phyllis Ennis-Hill",
+      "Jessica Ennis"
+    ],
+    "curated": {
+      "title": "Jessica Ennis-Hill",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/124069"
+    },
+    "photo": null
+  },
+  "55430": {
+    "name": "Michael Johnson",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q190924",
+    "birth": {
+      "iso": "1967-09-13",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Michael Duane Johnson"
+    ],
+    "curated": {
+      "title": "Michael Johnson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/78616"
+    },
+    "photo": null
+  },
+  "138960": {
+    "name": "Keely Hodgkinson",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q97362400",
+    "birth": {
+      "iso": "2002-03-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Keely Nicole Hodgkinson"
+    ],
+    "curated": {
+      "title": "Keely Hodgkinson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/142966"
+    },
+    "photo": null
+  },
+  "140146": {
+    "name": "Adam Peaty",
+    "sport": "Swimming",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q17465546",
+    "birth": {
+      "iso": "1994-12-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Adam George Peaty",
+      "Adam Ramsay-Peaty"
+    ],
+    "curated": {
+      "title": "Adam Peaty",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/134063"
+    },
+    "photo": null
+  },
   "140111": {
     "name": "Hunter Armstrong",
     "sport": "Swimming",
