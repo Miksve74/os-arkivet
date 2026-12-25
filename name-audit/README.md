@@ -20,3 +20,14 @@ of birth with Olympic/NOC/federation records, retain appropriate aliases,
 and apply the existing scoped promotion guards. Do not infer identity equivalence
 or replace legitimate short names from the queue. Already-curated ID/name patches
 are excluded from automatic promotion by the usual registry check.
+
+The automated Wikidata promotion now checks the pinned medalist review queue:
+an unresolved queued ID is retained in the ordinary review queue with
+`medalist_deletion_queue_requires_independent_review` and is not promoted.
+A status label alone never bypasses the guard. Already-curated verified name
+patches and independently verified identity registry resolutions stay intact.
+Unrelated IDs still follow the existing strict matcher and country rotation.
+The scheduled name agent publishes read-only total/reviewed/unresolved counts
+and the top ten remaining candidates in `progress.json` and its review report;
+separate manual independent-source batches resolve those candidates in medal
+priority order. No broad automated source matching is inferred from this queue.

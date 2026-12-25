@@ -57,7 +57,51 @@ def strict_candidate(c,ids,names):
     fold=lambda s:' '.join(unicodedata.normalize('NFC',s).encode('ascii','ignore').decode().casefold().split())
     if fold(original)!=fold(name):return 'punctuation_or_order_change'
     return None
-def promote(report,patches,ids,names):
+def medalist_queue_gate(queue,patches,identity_registry):
+    # This file is a diagnostic: neither a spelling match nor a status label is
+    # authority to publish. Queue IDs require an already committed, independent
+    # verified name patch or verified identity registry resolution.
+    if queue.get('schema')!=1 or not isinstance(queue.get('candidates'),list):
+        raise ValueError('invalid medalist review queue')
+    cases=queue['candidates']
+    if queue.get('candidateCount')!=len(cases):
+        raise ValueError('incomplete medalist review queue')
+    by_id={str(c['id']):c for c in cases}
+    if len(by_id)!=len(cases) or not all(re.fullmatch(r'\d+',i) for i in by_id):
+        raise ValueError('invalid or duplicate medalist review IDs')
+    patch_by_id={str(p.get('id')):p for p in patches if p.get('id')}
+    merge_by_id={}
+    for m in identity_registry.get('merges',[]):
+        if m.get('status')!='verified':continue
+        for member in m.get('members',[]):
+            merge_by_id[str(member['id'])]=m
+    unresolved=set();resolved_merge_ids=set();verified=set()
+    for ident,c in by_id.items():
+        review=c.get('review',{});p=patch_by_id.get(ident,{})
+        names={str(x.get('candidate','')) for x in c.get('matches',[])}
+        m=merge_by_id.get(ident,{})
+        if c.get('status')=='verified_existing_identity_merge' and (
+            m.get('displayName')==review.get('preferredName') in names and
+            str(m.get('canonicalId'))==str(review.get('canonicalId')) and
+            len(m.get('sources',[]))>=2):
+            resolved_merge_ids.add(ident);verified.add(ident)
+        elif c.get('status') in ('verified_name_patch','already_corrected_this_batch') and (
+            p.get('validation')=='manual_independently_verified_used_name' and
+            p.get('name') in names and
+            (c.get('status')=='already_corrected_this_batch' or
+             p.get('name')==review.get('preferredName'))):
+            verified.add(ident)
+        else:
+            unresolved.add(ident)
+    # Priority is informational and does not starve the existing country scan.
+    priority=[{'id':i,'medalCount':by_id[i].get('medalCount',0),'matches':by_id[i].get('matches',[])[:1]}
+        for i in sorted(unresolved,key=lambda x:(-by_id[x].get('medalCount',0),int(x)))[:10]]
+    summary={'total':len(cases),'independently_reviewed':len(verified),
+             'unresolved':len(unresolved),'next_priority':priority}
+    return unresolved,resolved_merge_ids,summary
+def promote(report,patches,ids,names,unresolved_queue_ids=None,resolved_merge_ids=None):
+    unresolved_queue_ids=unresolved_queue_ids or set()
+    resolved_merge_ids=resolved_merge_ids or set()
     existing_ids={str(p['id']) for p in patches if p.get('id')}
     existing_names={(p['original'],p['noc']) for p in patches}
     existing_sources={p.get('source','').replace('http:','https:'):str(p.get('id','')) for p in patches if 'wikidata.org/entity/' in p.get('source','')}
@@ -69,7 +113,9 @@ def promote(report,patches,ids,names):
     held=[];added=[];seen=set()
     for c in all_candidates:
         ident=c['id'];ref=c['source'].replace('http:','https:')
-        if ident in existing_ids or (c['original'],c['noc']) in existing_names or ident in seen:continue
+        if ident in existing_ids or (c['original'],c['noc']) in existing_names or ident in seen or ident in resolved_merge_ids:continue
+        if ident in unresolved_queue_ids:
+            held.append({**c,'reason':'medalist_deletion_queue_requires_independent_review'});continue
         reason=None
         if len(by_id[ident])!=1 or len(by_ref[c['source']])!=1 or (ref in existing_sources and existing_sources[ref]!=ident):reason='cross_country_identity_collision'
         else:reason=strict_candidate(c,ids,names)
@@ -84,6 +130,8 @@ def main():
     a.add_argument('--report',type=Path);a.add_argument('--html',type=Path,default=Path('public/index.html'))
     a.add_argument('--select',action='store_true');a.add_argument('--review',type=Path,default=Path('/tmp/name-review.json'))
     a.add_argument('--queue',type=Path,default=Path('name-audit/review-queue.json'))
+    a.add_argument('--medalist-queue',type=Path,default=Path('name-audit/medalist-deletion-review-queue.json'))
+    a.add_argument('--identity-registry',type=Path,default=Path('identity-agent/verified-merges.json'))
     x=a.parse_args();state=load(x.state,{'schema':1,'countries':{}})
     if x.select:print(','.join(select(x.csv,state)));return
     report=load(x.report,None)
@@ -93,7 +141,11 @@ def main():
     patches=json.loads(m[2]);ids,names=raw_index(x.csv)
     # Fail closed on insufficient reference-person coverage; retain candidates for review.
     eligible=[r for r in report['results'] if sufficient(r.get('raw_ids',0),r.get('reference_people',0))]
-    added,held=promote({**report,'results':eligible},patches,ids,names)
+    medalist_queue=load(x.medalist_queue,None)
+    identity_registry=load(x.identity_registry,None)
+    if medalist_queue is None or identity_registry is None:raise ValueError('missing medalist review or verified identity registry')
+    unresolved_queue_ids,resolved_merge_ids,review_summary=medalist_queue_gate(medalist_queue,patches,identity_registry)
+    added,held=promote({**report,'results':eligible},patches,ids,names,unresolved_queue_ids,resolved_merge_ids)
     for r in report['results']:
         if r not in eligible:
             held.extend({**c,'reason':'insufficient_reference_coverage'} for c in r['candidates'])
@@ -122,8 +174,9 @@ def main():
     queue=update_queue(load(x.queue,{'schema':1,'cases':{}}),report,held,patches+added)
     write(x.queue,queue)
     state['metrics']=metrics(ids,state['countries'],patches+added,queue)
+    state['medalist_deletion_review']=review_summary
     write(x.state,state)
-    write(x.review,{'added':added,'held':held,'ambiguous':[a for r in report['results'] for a in r['ambiguous']]})
+    write(x.review,{'added':added,'held':held,'ambiguous':[a for r in report['results'] for a in r['ambiguous']], 'medalist_deletion_review':review_summary})
     print('PROMOTION',json.dumps(state['last_batch'],ensure_ascii=False))
     print('TOTAL REGISTRY',len(patches)+len(added))
 if __name__=='__main__':main()

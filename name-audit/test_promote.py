@@ -1,5 +1,5 @@
 import unittest
-from promote import promote,strict_candidate
+from promote import promote,strict_candidate,medalist_queue_gate
 from coverage import sufficient,complete_country,legacy_plausible,update_queue,metrics
 class PromotionTest(unittest.TestCase):
     def setUp(self):
@@ -34,6 +34,28 @@ class PromotionTest(unittest.TestCase):
     def test_cross_identity(self):
         report={'results':[{'candidates':[self.c,{**self.c,'id':'2'}]}]}
         self.assertEqual(promote(report,[],self.ids,self.names)[0],[])
+    def test_medalist_queue_guard_only_exact_queued_id(self):
+        report={'results':[{'candidates':[self.c]}]}
+        added,held=promote(report,[],self.ids,self.names,{'1'})
+        self.assertEqual(added,[]);self.assertEqual(held[0]['reason'],'medalist_deletion_queue_requires_independent_review')
+        self.assertEqual(len(promote(report,[],self.ids,self.names,{'2'})[0]),1)
+        self.assertEqual(promote(report,[{'id':'1','original':self.c['original'],'noc':'NOR'}],self.ids,self.names,{'1'}),([],[]))
+        self.assertEqual(promote(report,[],self.ids,self.names,set(),{'1'}),([],[]))
+    def test_medalist_queue_status_alone_never_unlocks(self):
+        c={'id':'1','medalCount':5,'status':'verified_name_patch','matches':[{'candidate':'Marit Bjørgen'}],'review':{'preferredName':'Marit Bjørgen'}}
+        q={'schema':1,'candidateCount':1,'candidates':[c]}
+        p={'id':'1','name':'Marit Bjørgen','validation':'manual_independently_verified_used_name'}
+        self.assertEqual(medalist_queue_gate(q,[],{})[0],{'1'})
+        self.assertEqual(medalist_queue_gate(q,[{**p,'validation':'automatic'}],{})[0],{'1'})
+        self.assertEqual(medalist_queue_gate(q,[p],{})[0],set())
+        self.assertEqual(medalist_queue_gate(q,[{**p,'name':'Other'}],{})[0],{'1'})
+        c['status']='verified_existing_identity_merge';c['review']['canonicalId']='2'
+        m={'status':'verified','displayName':'Marit Bjørgen','canonicalId':'2','sources':[{'url':'a'},{'url':'b'}],'members':[{'id':'1'},{'id':'2'}]}
+        self.assertEqual(medalist_queue_gate(q,[],{})[0],{'1'})
+        self.assertEqual(medalist_queue_gate(q,[],{'merges':[m]})[1],{'1'})
+        self.assertEqual(medalist_queue_gate(q,[],{'merges':[{**m,'canonicalId':'3'}]})[0],{'1'})
+        self.assertEqual(medalist_queue_gate(q,[],{'merges':[{**m,'sources':[{'url':'a'}]}]})[0],{'1'})
+        with self.assertRaises(ValueError):medalist_queue_gate({**q,'candidateCount':2},[],{})
     def test_batch(self):
         report={'results':[{'candidates':[self.c]}]}
         p,h=promote(report,[],self.ids,self.names)

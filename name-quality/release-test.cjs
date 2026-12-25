@@ -89,3 +89,15 @@ for(const id of ['63400','130999','47479','61650','114177','115988','44346','732
 assert.equal(mq.candidates.find(x=>x.id==='63543').status,'verified_existing_identity_merge');
 assert.equal(nameApi.verifiedResultNames.filter(p=>p.id==='63543').length,0);
 console.log('Verified nine top medalist names; one already verified by existing identity merge');
+for(const id of ['89902','115947','121804','9276','12636','28308','54447','55799']){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Silver',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Silver');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases]){if(q==='S. M. Jensen'){assert(browser.nameSearchForms(q).includes('s m jensen'));continue;}assert.deepEqual(browser.search([person],q),[id],q);}
+}
+console.log('Verified eight next-priority medalist names');
