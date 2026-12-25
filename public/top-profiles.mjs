@@ -1,5 +1,76 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "136040": {
+    "name": "Hanna Öberg",
+    "sport": "Biathlon",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q27999595",
+    "birth": {
+      "iso": "1995-11-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Hanna Linnea Öberg"
+    ],
+    "curated": {
+      "title": "Hanna Öberg",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/138149"
+    },
+    "photo": null
+  },
+  "136673": {
+    "name": "Anna Jönsson Haag",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q235055",
+    "birth": {
+      "iso": "1986-06-01",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Anna Haag",
+      "Anna Hansson",
+      "Anna Margret Haag (Hansson-)"
+    ],
+    "curated": {
+      "title": "Anna Jönsson Haag",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/118732"
+    },
+    "photo": null
+  },
+  "24780": {
+    "name": "Andreas Dackell",
+    "sport": "Ice Hockey",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q496746",
+    "birth": {
+      "iso": "1972-12-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lars Andreas Dackell"
+    ],
+    "curated": {
+      "title": "Andreas Dackell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/84969"
+    },
+    "photo": null
+  },
   "135643": {
     "name": "André Myhrer",
     "sport": "Alpine Skiing",

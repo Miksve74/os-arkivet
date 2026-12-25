@@ -58,7 +58,15 @@ for(const [id,sport,noc,video,language] of fixtures){
  controller.abort();assert.equal(body.children.length,0);assert(lastPlayer.destroyed);
 }
 assert.equal(head.children.length,1);
-assert.equal(mountProfileInterview(new Element('details'),'Q19376368',new AbortController().signal),null);
+// Klæbo now has an existing verified NBC interview; the original negative
+// fixture was stale after that catalog entry was added.
+assert.equal(profileInterview('Q19376368')?.id,'HxiBy506h5k');
+const klaeboController=new AbortController();
+const klaeboCard=mountProfileInterview(new Element('details'),'Q19376368',klaeboController.signal);
+assert(klaeboCard); assert.equal(klaeboCard.attributes['aria-label'],'Intervju');
+await klaeboCard.children[0].click(); assert.equal(new URL(klaeboCard.children[1].children[0].src).pathname,'/embed/HxiBy506h5k');
+klaeboController.abort(); assert.equal(klaeboCard.children[1].children.length,0);
+assert.equal(mountProfileInterview(new Element('details'),'__not_in_catalog__',new AbortController().signal),null);
 assert.equal(profileInterview('__proto__'),null);
 console.log('PASS eight identity-bound profile interviews, lazy iframe, controls, retry and cleanup');
 
@@ -79,3 +87,22 @@ assert.equal(lastPlayer,previousPlayer);
 await audioButton.click();assert.equal(audioBody.children.length,0);
 await audioButton.click();audioController.abort();assert.equal(audioBody.children.length,0);
 console.log('PASS optional Swedish podd, official Acast embed and close cleanup');
+
+const newAudioFixtures=[
+ ['136040','Biathlon','SWE','Q27999595','https://embed.acast.com/601da530e4726669fb0152b9/6184078ce09d400012f6f0a2'],
+ ['136673','Cross Country Skiing','SWE','Q235055','https://embed.acast.com/601da530e4726669fb0152b9/63358428559a970014e20648'],
+ ['24780','Ice Hockey','SWE','Q496746','https://embed.acast.com/9881476d-e25f-4b4f-8dfc-dfcc11d27de1/cdbf3efb-afb5-4e96-a9cd-777b276c17a1']
+];
+for(const [id,sport,noc,qid,embed] of newAudioFixtures){
+ const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'BAD'}]),null);
+ const controller=new AbortController();
+ const card=mountProfileInterview(new Element('details'),qid,controller.signal);
+ assert.equal(card.attributes['aria-label'],'Podd');
+ const [button,body]=card.children;
+ assert.equal(body.children.length,0);await button.click();
+ assert.equal(body.children[0].src,embed);assert.equal(body.children[0].allow,'autoplay');
+ await button.click();assert.equal(body.children.length,0);
+ await button.click();controller.abort();assert.equal(body.children.length,0);
+}
+console.log('PASS three new Swedish athlete podcasts, exact scope and embed cleanup');
