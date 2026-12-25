@@ -26,11 +26,10 @@
         "raw_name_collision"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "candidate": "André Matias",
-        "birth_date": "1989-06-22",
         "attested_alternate": "Andre Matias",
+        "birth_date": "1989-06-22",
+        "candidate": "André Matias",
         "date": "2026-12-25",
         "decision": "Keep open: external name, NOC, sport and 2016 scope confirmed; raw ID collision unresolved; no registry promotion.",
         "sources": [
@@ -38,7 +37,8 @@
           "https://worldrowing.com/athlete/33858",
           "https://www.worldrowing.com/2016/08/08/rowing-second-chance-repechage-for-angola/"
         ]
-      }
+      },
+      "status": "open"
     },
     "AUT:123366": {
       "candidates": [
@@ -12506,5 +12506,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-24T21:41:51.166084+00:00"
+  "updated": "2026-12-25T01:27:25.395091+00:00"
 }
