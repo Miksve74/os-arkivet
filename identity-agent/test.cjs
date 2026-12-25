@@ -138,6 +138,16 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
   const rr=[{...rs[0],noc:'',team:'',medal:''}],before=clone(rr);assert.equal(applyVerifiedIdentityRepairs(rr,[mutation],repairApi.applyVerifiedMedals).updated,0);assert.deepEqual(rr,before)
  }
 }
+
+{const cs=loadVerifiedRepairs().filter(c=>c.verified_historical_noc);assert.equal(cs.length,15);
+ const raw=cs.map(c=>Object.fromEntries(['id','name','year','season','sport','event','sex','age'].map(k=>[k,c[k]]))).map((r,i)=>({...r,noc:cs[i].previousNoc,team:cs[i].previousNoc,medal:cs[i].previousMedal}));
+ const rs=clone(raw),unrelated={...raw[0],id:'99999',name:'Other Athlete',year:'2022',noc:'ROC',team:'ROC'};rs.push(clone(unrelated));
+ assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,15);assert.equal(rs.filter(r=>r.year==='2018'&&r.medal==='Bronze').length,5);assert(rs.slice(0,15).every(r=>r.noc==='OAR'));assert.deepEqual(rs[15],unrelated);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,15);
+ for(const i of cs.keys())for(const k of ['id','name','event','year','noc','medal','previousNoc','previousMedal','rank','age','source']){const c=clone(cs);c[i][k]='wrong';const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,c,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
+ for(const rows of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===0?{...r,noc:'RUS'}:r),raw.map((r,i)=>i===0?{...r,medal:'Gold'}:r)]){const rs=clone(rows);assert(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,rows);}
+ {const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,cs.slice(1),repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
+}
+
 if(process.argv[2]){
  const {prepare,api}=require('./prepare.cjs'),rows=prepare(process.argv[2],process.argv[3]),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
  // Two independently verified display restorations change only the display
@@ -194,6 +204,8 @@ if(process.argv[2]){
  const myhrer=rows.filter(r=>r.canonicalAthleteId==='135643');assert.equal(myhrer.length,6);assert.deepEqual(myhrer.map(r=>[r.year,r.noc,r.medal]),[['2006','SWE',''],['2010','SWE',''],['2010','SWE','Bronze'],['2014','SWE',''],['2018','SWE',''],['2018','SWE','Gold']]);assert(myhrer.every(r=>r.name==='André Myhrer'&&r.nameAliases.includes('Per André Myhrer')));
  for(const [id,name,noc,years] of [['106302','Félix Savón','CUB',['1992','1996','2000']],['91282','László Papp','HUN',['1948','1952','1956']],['115114','Teófilo Stevenson','CUB',['1972','1976','1980']]]){const rr=rows.filter(r=>r.id===id);assert.deepEqual(rr.map(r=>[r.year,r.name,r.noc,r.medal,r.sport]),years.map(y=>[y,name,noc,'Gold','Boxing']));assert.equal(api.summarizePerson({id:'id:'+id,records:rr},rr).total,3);}
  const wrestler=rows.filter(r=>r.id==='91283');assert.equal(wrestler.length,1);assert.deepEqual([wrestler[0].name,wrestler[0].year,wrestler[0].sport,wrestler[0].medal],['Lszl Papp','1928','Wrestling','Silver']);
+ const stupak=rows.filter(r=>r.canonicalAthleteId==='143974');assert.equal(stupak.length,9);assert(stupak.every(r=>r.name==='Yuliya Stupak'&&r.noc===(r.year==='2018'?'OAR':'ROC')));assert.equal(stupak.filter(r=>r.medal==='Gold').length,1);assert.equal(stupak.filter(r=>r.medal==='Bronze').length,3);
+ const oar=rows.filter(r=>r.year==='2018'&&['136581','136582','136635','136636'].includes(r.id));assert.equal(oar.length,15);assert(oar.every(r=>r.noc==='OAR'));assert.equal(oar.filter(r=>r.event==='Cross Country Skiing Relay (4 × 5 kilometres), Women'&&r.medal==='Bronze').length,4);
  const gina=rows.filter(r=>r.canonicalAthleteId==='145687');assert.equal(gina.length,5);assert(gina.every(r=>r.noc==='GER'&&r.name==='Gina Lückenkemper'));assert.equal(gina.filter(r=>r.medal==='Bronze').length,1);assert.equal(gina.filter(r=>r.year==='2020'&&r.medal==='').length,1);
  const ziet=rows.filter(r=>r.canonicalAthleteId==='156092');assert.equal(ziet.length,3);assert.deepEqual(ziet.map(r=>[r.year,r.noc,r.medal]),[['2016','POL',''],['2020','POL',''],['2024','POL','Bronze']]);assert(ziet.every(r=>r.name==='Mirosław Ziętarski'&&r.nameAliases.includes('Mirosaw Zitarski')));
  console.log('Verified groups applied safely:',audit.applied.length);
