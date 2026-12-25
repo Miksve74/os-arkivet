@@ -1,5 +1,96 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "136261": {
+    "name": "Lydia Lassila",
+    "sport": "Freestyle Skiing",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q263487",
+    "birth": {
+      "iso": "1982-01-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Lydia Ierodiaconou-Lassila",
+      "Lydia Ierodiaconou"
+    ],
+    "curated": {
+      "title": "Lydia Lassila",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/101581"
+    },
+    "photo": null
+  },
+  "148770": {
+    "name": "Cooper Woods",
+    "sport": "Freestyle Skiing",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q110819802",
+    "birth": {
+      "iso": "2000-09-07",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Cooper Woods-Topalovic"
+    ],
+    "curated": {
+      "title": "Cooper Woods",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/147829"
+    },
+    "photo": null
+  },
+  "156364": {
+    "name": "Emily Craig",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q20991586",
+    "birth": {
+      "iso": "1992-11-30",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Emily Elizabeth Craig"
+    ],
+    "curated": {
+      "title": "Emily Craig",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143050"
+    },
+    "photo": null
+  },
+  "118934": {
+    "name": "Rachael Taylor",
+    "sport": "Rowing",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q532518",
+    "birth": {
+      "iso": "1976-05-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Rachael Taylor",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/88877"
+    },
+    "photo": null
+  },
   "55681": {
     "name": "Jenny Jones",
     "sport": "Snowboarding",
