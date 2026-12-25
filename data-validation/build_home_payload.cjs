@@ -53,7 +53,7 @@ for(const [id,p] of Object.entries(profiles)){
 api.linkKallaRecords(records);api.linkKenderesiRecords(records);
 const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedProfileIds);
 assert.deepEqual(identityAudit.held,[]);console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
-const index=new Map(),output={schema:2,lists:{},sports:[]};
+const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){
  if(!r.name)continue;
  const id=api.athleteKey(r);
@@ -61,13 +61,15 @@ for(const r of records){
  index.get(id).records.push(r);
 }
 const medalists=[...index.values()].filter(p=>p.records.some(r=>['Gold','Silver','Bronze'].includes(r.medal)));
-const bySport=new Map();
+const bySport=new Map(),byCountry=new Map();
 for(const p of medalists)for(const r of p.records){
  if(!['Gold','Silver','Bronze'].includes(r.medal)||!r.sport)continue;
  if(!bySport.has(r.sport))bySport.set(r.sport,new Set());
  bySport.get(r.sport).add(r.season);
+ if(r.noc){if(!byCountry.has(r.noc))byCountry.set(r.noc,new Set());byCountry.get(r.noc).add(r.season)}
 }
 output.sports=[...bySport].map(([sport,seasons])=>({sport,seasons:[...seasons]}));
+output.countries=[...byCountry].map(([noc,seasons])=>({noc,seasons:[...seasons]}));
 
 for(const season of ['all','Summer','Winter']){
  output.lists[season]=medalists.map(p=>({p,summary:api.summarizePerson(p,season==='all'?p.records:p.records.filter(r=>r.season===season))}))
@@ -77,7 +79,7 @@ for(const season of ['all','Summer','Winter']){
    const preferred=r=>({id:r.id,...(r.canonicalAthleteId?{canonicalAthleteId:r.canonicalAthleteId}:{}),sport:r.sport,noc:r.noc});
    const types=[...new Map(p.records.map(r=>[`${r.sport}|${r.noc}`,r])).values()];
    const sports=[...new Set(p.records.filter(r=>(season==='all'||r.season===season)&&['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.sport))];
-   return {id:p.id,name:p.name,total:summary.total,sports,records:[preferred(p.records[0]),...types.slice(0,12).map(preferred)]};
+   return {id:p.id,name:p.name,total:summary.total,sports,countries:summary.nocs,records:[preferred(p.records[0]),...types.slice(0,12).map(preferred)]};
   });
  assert.equal(output.lists[season].length,60);
  assert.equal(new Set(output.lists[season].map(r=>r.id)).size,60);
@@ -86,16 +88,45 @@ assert.deepEqual(['all','Summer'].map(k=>[output.lists[k][0].id,output.lists[k][
 assert(output.lists.Winter.some(p=>p.id==='id:11943'&&p.total===15),'Verified Bjørgen career must have 15 medals');
 const premium=fs.readFileSync('public/premium.js','utf8');
 const rankingSource=premium.slice(premium.indexOf('function rankHomeScope(){'),premium.indexOf('function renderRankedProfiles(){'));
-for(const [sport,season,id,total] of [['Cross Country Skiing','Winter','id:11943',15],['Gymnastics','Summer','id:67046',18]]){
- const run=new Function('personList','summarizePerson','profileSeason','profileSport','profileRankings','profilesReady','PROFILE_LIMIT',rankingSource+'return rankHomeScope();');
- const ranked=run(medalists.map(p=>({...p,summary:api.summarizePerson(p,p.records)})),api.summarizePerson,season,sport,new Map(),true,60);
+const rankedPeople=medalists.map(p=>({...p,summary:api.summarizePerson(p,p.records)}));
+const run=new Function('personList','summarizePerson','profileSeason','profileSport','profileCountry','profileRankings','profilesReady','PROFILE_LIMIT',rankingSource+'return rankHomeScope();');
+for(const [sport,season,country,id,total] of [['Cross Country Skiing','Winter','','id:11943',15],['Gymnastics','Summer','','id:67046',18],['Cross Country Skiing','Winter','NOR','id:11943',15]]){
+ const ranked=run(rankedPeople,api.summarizePerson,season,sport,country,new Map(),true,60);
  assert.equal(ranked.length,60);
  assert.equal(ranked[0].summary.total,total,sport);
  assert.equal(ranked[0].p.id,id,sport);
- assert(ranked[0].p.name.includes(sport==='Gymnastics'?'Latynina':'Bjørgen'),ranked[0].p.name);
  assert(ranked.every(x=>x.sports.length===1&&x.sports[0]===sport));
- console.log('HOME SPORT RANK',sport,ranked[0].p.name,ranked[0].summary.total,ranked.length);
+ if(country)assert(ranked.every(x=>x.countries.length===1&&x.countries[0]===country));
+ console.log('HOME SPORT RANK',sport,ranked[0].p.name,ranked[0].summary.total,ranked.length,country);
 }
+// Verify exact country/sport/season combinations using the full corrected archive,
+// not the homepage's global top 60. Compare independent medal sets for every card.
+function independentRank(season,sport,noc){
+ const a=[];
+ for(const p of rankedPeople){
+  const scoped=p.records.filter(r=>(season==='all'||r.season===season)&&(!sport||r.sport===sport)&&(!noc||r.noc===noc));
+  const keys=new Set(),m={Gold:0,Silver:0,Bronze:0};
+  for(const r of scoped){if(!Object.hasOwn(m,r.medal))continue;const key=[r.year,r.season,r.sport,r.event,r.medal].join('|');if(keys.has(key))continue;keys.add(key);m[r.medal]++}
+  if(keys.size)a.push({id:p.id,name:p.name,total:keys.size,g:m.Gold,s:m.Silver,nocs:[...new Set(scoped.map(r=>r.noc).filter(Boolean))]})
+ }
+ return a.sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,'sv')).slice(0,60)
+}
+for(const [season,sport,noc] of [['all','','SWE'],['Summer','','SWE'],['Winter','','SWE'],['all','','NOR'],['Winter','Cross Country Skiing','SWE'],['Summer','Gymnastics','URS'],['all','','URS'],['Winter','Swimming','SWE']]){
+ const actual=run(rankedPeople,api.summarizePerson,season,sport,noc,new Map(),true,60),expected=independentRank(season,sport,noc)
+ assert.deepEqual(actual.map(x=>[x.p.id,x.summary.total]),expected.map(x=>[x.id,x.total]));
+ assert(actual.every(x=>x.countries.length===1&&x.countries[0]===noc));
+ if(noc==='URS'&&sport==='Gymnastics')assert.equal(actual[0].p.id,'id:67046');
+ console.log('HOME COUNTRY RANK',season,sport||'all',noc,actual[0]?.p?.name||'empty',actual[0]?.summary?.total||0,actual.length)
+}
+const multi=rankedPeople.find(p=>new Set(p.records.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.noc).filter(Boolean)).size>1);
+assert(multi,'Need multi-NOC medalist regression');
+const multiCountries=[...new Set(multi.records.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.noc).filter(Boolean))];
+const multiFull=run([multi],api.summarizePerson,'all','','',new Map(),true,60)[0];
+assert(multiCountries.every(n=>multiFull.countries.includes(n)));
+for(const noc of multiCountries){const r=run([multi],api.summarizePerson,'all','',noc,new Map(),true,60)[0];assert.deepEqual(r.countries,[noc]);assert.equal(r.summary.total,api.summarizePerson(multi,multi.records.filter(x=>x.noc===noc)).total);assert(r.summary.total<multiFull.summary.total)}
+console.log('HOME MULTI NOC',multi.p?.name||multi.name,multi.id,multiCountries,multiFull.summary.total);
+assert(output.lists.all.find(x=>x.id==='id:67046').countries.includes('URS'));
+assert(output.countries.some(x=>x.noc==='SWE')&&output.countries.some(x=>x.noc==='NOR')&&output.countries.some(x=>x.noc==='URS'));
 
 const patchLoad="fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()})";
 const noInline=html.replace(names,'let verifiedResultNames=[];')
