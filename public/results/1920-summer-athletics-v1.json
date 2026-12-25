@@ -8207,6 +8207,536 @@
       "resultLabel": "Poäng",
       "date": "1920-08-23",
       "note": "Finland vann på 10 poäng, Storbritannien tog silver på 21 och Sverige brons på 23. De tre bäst placerade löparna i varje lag räknades. Alla dokumenterade lagdeltagare står med; medaljikonen avser lagets resultat, inte ett självständigt belägg för att löparen fick en egen medalj. SOK namnger Backman, Mattsson och Ekman som svenska bronsmedaljörer."
+    },
+    {
+      "event": "Athletics Men's 3,000 metres, Team",
+      "title": "3 000 m lag, herrar",
+      "sourcePage": "https://www.olympedia.org/results/57186",
+      "source": "Historiskt verifierade resultat och kompletterande källor (se granskningslogg)",
+      "resultType": "score",
+      "rows": [
+        {
+          "id": "15529",
+          "name": "Hal Brown",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvalpoäng: 14",
+          "score": 10,
+          "sourceAthleteId": "78161"
+        },
+        {
+          "id": "106602",
+          "name": "Arlie Schardt",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvalpoäng: 14",
+          "score": 10,
+          "sourceAthleteId": "78997"
+        },
+        {
+          "id": "29992",
+          "name": "Ivan Dresser",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvalpoäng: 14",
+          "score": 10,
+          "sourceAthleteId": "78338"
+        },
+        {
+          "id": "109725",
+          "name": "Larry Shields",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvalpoäng: 14",
+          "score": 10,
+          "sourceAthleteId": "79035"
+        },
+        {
+          "id": "27926",
+          "name": "Mike Devaney",
+          "noc": "USA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "historicalTeam": {
+            "key": "team-1",
+            "name": "United States",
+            "noc": "USA"
+          },
+          "historicalDetail": "Kvalpoäng: 14",
+          "score": 10,
+          "sourceAthleteId": "78321"
+        },
+        {
+          "id": "12260",
+          "name": "Joe Blewitt",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kvalpoäng: 11",
+          "score": 20,
+          "sourceAthleteId": "68897"
+        },
+        {
+          "id": "48552",
+          "name": "Albert Hill",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kvalpoäng: 11",
+          "score": 20,
+          "sourceAthleteId": "69148"
+        },
+        {
+          "id": "108073",
+          "name": "William Seagrove",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kvalpoäng: 11",
+          "score": 20,
+          "sourceAthleteId": "69470"
+        },
+        {
+          "id": "46595",
+          "name": "James Hatton",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kvalpoäng: 11",
+          "score": 20,
+          "sourceAthleteId": "69122"
+        },
+        {
+          "id": "77934",
+          "name": "Duncan McPhee",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Kvalpoäng: 11",
+          "score": 20,
+          "sourceAthleteId": "69301"
+        },
+        {
+          "id": "6602",
+          "name": "Eric Backman",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-5",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Kvalpoäng: 12",
+          "score": 24,
+          "sourceAthleteId": "76057"
+        },
+        {
+          "id": "72314",
+          "name": "Sven Emil Lundgren",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-5",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Kvalpoäng: 12",
+          "score": 24,
+          "sourceAthleteId": "76286"
+        },
+        {
+          "id": "130165",
+          "name": "Edvin Wide",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-5",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Kvalpoäng: 12",
+          "score": 24,
+          "sourceAthleteId": "76449"
+        },
+        {
+          "id": "49561",
+          "name": "Josef Holsner",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-5",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Kvalpoäng: 12",
+          "score": 24,
+          "sourceAthleteId": "76196"
+        },
+        {
+          "id": "133916",
+          "name": "John Zander",
+          "noc": "SWE",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalTeam": {
+            "key": "team-5",
+            "name": "Sweden",
+            "noc": "SWE"
+          },
+          "historicalDetail": "Kvalpoäng: 12",
+          "score": 24,
+          "sourceAthleteId": "76459"
+        },
+        {
+          "id": "16751",
+          "name": "Armand Burtin",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kvalpoäng: 7",
+          "score": 30,
+          "sourceAthleteId": "68105"
+        },
+        {
+          "id": "48313",
+          "name": "Gaston Heuet",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kvalpoäng: 7",
+          "score": 30,
+          "sourceAthleteId": "68294"
+        },
+        {
+          "id": "15417",
+          "name": "Edmond Brossard",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kvalpoäng: 7",
+          "score": 30,
+          "sourceAthleteId": "68099"
+        },
+        {
+          "id": "30775",
+          "name": "Lucien Duquesne",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Kvalpoäng: 7",
+          "score": 30,
+          "sourceAthleteId": "68212"
+        },
+        {
+          "id": null,
+          "name": "René Vignaud",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Anmäld, ej startande enligt Olympedia (DNS); lagets resultat.",
+          "score": 30,
+          "sourceAthleteId": "68551"
+        },
+        {
+          "id": null,
+          "name": "Joseph Guillemot",
+          "noc": "FRA",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-7",
+            "name": "France",
+            "noc": "FRA"
+          },
+          "historicalDetail": "Anmäld, ej startande enligt Olympedia (DNS); lagets resultat.",
+          "score": 30,
+          "sourceAthleteId": "68279"
+        },
+        {
+          "id": "3365",
+          "name": "Ernesto Ambrosini",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-9",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kvalpoäng: 25 · Finalpoängen anges olika (34 i officiell rapport, 36 i Olympedia)",
+          "sourceAthleteId": "71834"
+        },
+        {
+          "id": "72849",
+          "name": "Augusto Maccario",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-9",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kvalpoäng: 25 · Finalpoängen anges olika (34 i officiell rapport, 36 i Olympedia)",
+          "sourceAthleteId": "72029"
+        },
+        {
+          "id": "113811",
+          "name": "Carlo Speroni",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-9",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kvalpoäng: 25 · Finalpoängen anges olika (34 i officiell rapport, 36 i Olympedia)",
+          "sourceAthleteId": "72145"
+        },
+        {
+          "id": "75675",
+          "name": "Carlo Martinenghi",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-9",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Kvalpoäng: 25 · Finalpoängen anges olika (34 i officiell rapport, 36 i Olympedia)",
+          "sourceAthleteId": "72040"
+        },
+        {
+          "id": null,
+          "name": "Arturo Porro",
+          "noc": "ITA",
+          "rank": 5,
+          "status": "OK",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-9",
+            "name": "Italy",
+            "noc": "ITA"
+          },
+          "historicalDetail": "Anmäld, ej startande enligt Olympedia (DNS); lagets resultat.",
+          "sourceAthleteId": "72099"
+        },
+        {
+          "id": "124224",
+          "name": "Julien Van Campenhout",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Kvalpoäng: 30",
+          "sourceAthleteId": "65303"
+        },
+        {
+          "id": null,
+          "name": "Joseph Otterbeen",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Kvalpoäng: 30",
+          "sourceAthleteId": "65261"
+        },
+        {
+          "id": "7508",
+          "name": "Lucien Bangels",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Kvalpoäng: 30",
+          "sourceAthleteId": "65143"
+        },
+        {
+          "id": "127758",
+          "name": "François Vyncke",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Kvalpoäng: 30",
+          "sourceAthleteId": "65327"
+        },
+        {
+          "id": "122114",
+          "name": "Pierre Trullemans",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Kvalpoäng: 30",
+          "sourceAthleteId": "65300"
+        },
+        {
+          "id": null,
+          "name": "Henri Smets",
+          "noc": "BEL",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "historicalTeam": {
+            "key": "team-11",
+            "name": "Belgium",
+            "noc": "BEL"
+          },
+          "historicalDetail": "Anmäld, ej startande enligt Olympedia (DNS); lagets resultat.",
+          "sourceAthleteId": "65291"
+        },
+        {
+          "id": "49033",
+          "name": "Percy Hodge",
+          "noc": "GBR",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "historicalTeam": {
+            "key": "team-3",
+            "name": "Great Britain",
+            "noc": "GBR"
+          },
+          "historicalDetail": "Startade i kvalet enligt officiella rapporten; ersattes av Albert Hill i finalen.",
+          "score": 20,
+          "sourceAthleteId": "69149"
+        }
+      ],
+      "resultProfile": "antwerp-1920-results",
+      "date": "1920-08-22",
+      "historicalEntryList": true,
+      "note": "Lagplacering och poäng; fem löpare i varje heat, tre räknades. Percy Hodge sprang i kvalet. Italiens finalpoäng anges olika i källorna; värdet lämnas tomt."
     }
   ]
 }

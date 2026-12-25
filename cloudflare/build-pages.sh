@@ -75,6 +75,7 @@ else
 fi
 PREVIOUS_PATCHES="$tmp/prior-medals.json" node data-validation/test_app_medals.cjs "$tmp/athletes.csv"
 node data-validation/validate_result_supplements.cjs
+node data-validation/historical-gap-results.cjs "$tmp/athletes.csv"
 node data-validation/build_result_coverage.cjs "$tmp/prior-coverage.json"
 OS_KOLLEN_PRODUCTION_URL="$base" node data-validation/build_world_photos.mjs
 node data-validation/build_home_payload.cjs "$tmp/athletes.csv"

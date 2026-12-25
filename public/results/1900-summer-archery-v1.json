@@ -220,6 +220,157 @@
       "resultProfile": "paris-1900-results",
       "date": "1900-07-15",
       "note": "Medaljörerna visas. Den historiska källan listar fler namngivna deltagare; övriga väntar på identitetskontroll. Kända placeringar och belagda poäng. Saknade poäng anges inte."
+    },
+    {
+      "event": "Archery Men's Au Chapelet, 50 metres",
+      "title": "Au Chapelet, 50 m, herrar",
+      "sourcePage": "https://www.olympedia.org/results/40502",
+      "source": "Historiskt verifierade resultat och kompletterande källor (se granskningslogg)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "82573",
+          "name": "Eugène Mougin",
+          "noc": "FRA",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "sourceAthleteId": "489"
+        },
+        {
+          "id": "47421",
+          "name": "Henri Helle",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "sourceAthleteId": "478"
+        },
+        {
+          "id": null,
+          "name": "Augustin Mercier",
+          "noc": "FRA",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "historicalDetail": "Förnamn omtvistat; World Archery anger Émile Mercier.",
+          "sourceAthleteId": "488"
+        },
+        {
+          "id": "124694",
+          "name": "Hubert Van Innis",
+          "noc": "BEL",
+          "rank": 4,
+          "status": "OK",
+          "medal": "",
+          "sourceAthleteId": "333"
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "date": "1900-08-13",
+      "note": "Internationella bågskytteförbundet anger bronsmedaljören som Émile Mercier; Olympedia anger Augustin Mercier. Ingen osäker profilkoppling."
+    },
+    {
+      "event": "Archery Men's Sur La Perche a La Herse",
+      "title": "Sur la Perche à la Herse, herrar",
+      "sourcePage": "https://www.olympedia.org/results/40505",
+      "source": "Historiskt verifierade resultat och kompletterande källor (se granskningslogg)",
+      "resultType": "rank",
+      "rows": [
+        {
+          "id": "36505",
+          "name": "Emmanuel Foulon",
+          "noc": "BEL",
+          "rank": 1,
+          "status": "OK",
+          "medal": "Gold",
+          "sourceAthleteId": "326"
+        },
+        {
+          "id": "108898",
+          "name": "Auguste Serrurier",
+          "noc": "FRA",
+          "rank": 2,
+          "status": "OK",
+          "medal": "Silver",
+          "sourceAthleteId": "496"
+        },
+        {
+          "id": "30112",
+          "name": "Druart, Jr.",
+          "noc": "BEL",
+          "rank": 3,
+          "status": "OK",
+          "medal": "Bronze",
+          "sourceAthleteId": "323"
+        },
+        {
+          "id": null,
+          "name": "Désiré Navez",
+          "noc": "FRA",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "138445"
+        },
+        {
+          "id": null,
+          "name": "Johannes van Gastel",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102608"
+        },
+        {
+          "id": null,
+          "name": "Josephus Heerkens",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102609"
+        },
+        {
+          "id": null,
+          "name": "Franciscus Hexspoor",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102610"
+        },
+        {
+          "id": null,
+          "name": "Henricus Mansvelt",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102611"
+        },
+        {
+          "id": null,
+          "name": "Petrus Nouwens",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102612"
+        },
+        {
+          "id": null,
+          "name": "Johannes Stovers",
+          "noc": "NED",
+          "rank": null,
+          "status": "AC",
+          "medal": "",
+          "sourceAthleteId": "102613"
+        }
+      ],
+      "resultProfile": "paris-1900-results",
+      "date": "1900-07-16",
+      "note": "Brons för Druart Jr. enligt Olympedia och World Archery; grundarkivet anger silver. Inga ändringar av arkivets medaljtabell i denna resultatimport."
     }
   ]
 }
