@@ -1,5 +1,98 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "135643": {
+    "name": "André Myhrer",
+    "sport": "Alpine Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q142993",
+    "birth": {
+      "iso": "1983-01-11",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Per André Myhrer",
+      "Per Andr Myhrer"
+    ],
+    "curated": {
+      "title": "André Myhrer",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/111031"
+    },
+    "photo": null
+  },
+  "49448": {
+    "name": "Stefan Holm",
+    "sport": "Athletics",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q311360",
+    "birth": {
+      "iso": "1976-05-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Stefan Christian Holm"
+    ],
+    "curated": {
+      "title": "Stefan Holm",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/88999"
+    },
+    "photo": null
+  },
+  "143966": {
+    "name": "Jonna Sundling",
+    "sport": "Cross Country Skiing",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q21694564",
+    "birth": {
+      "iso": "1994-12-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jonna Patricia Marie Sundling"
+    ],
+    "curated": {
+      "title": "Jonna Sundling",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/2300905"
+    },
+    "photo": null
+  },
+  "101026": {
+    "name": "Jenny Rissveds",
+    "sport": "Cycling",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q16562637",
+    "birth": {
+      "iso": "1994-06-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jenny Klara Kristina Rissveds"
+    ],
+    "curated": {
+      "title": "Jenny Rissveds",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/131772"
+    },
+    "photo": null
+  },
   "135270": {
     "name": "Zou Shiming",
     "sport": "Boxing",
