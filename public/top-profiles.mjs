@@ -1,5 +1,91 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "140111": {
+    "name": "Hunter Armstrong",
+    "sport": "Swimming",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q107257608",
+    "birth": {
+      "iso": "2001-01-24",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Hunter Armstrong",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/147471"
+    },
+    "photo": null
+  },
+  "152692": {
+    "name": "Elle Armit",
+    "sport": "Water Polo",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q96463632",
+    "birth": {
+      "iso": "1991-08-20",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Elle Armit",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/140707"
+    },
+    "photo": null
+  },
+  "140165": {
+    "name": "Zac Stubblety-Cook",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q65933961",
+    "birth": {
+      "iso": "1999-01-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Zac Stubblety-Cook",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/140834"
+    },
+    "photo": null
+  },
+  "147618": {
+    "name": "Noémie Fox",
+    "sport": "Canoeing",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q41103755",
+    "birth": {
+      "iso": "1997-03-19",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Noemie Fox"
+    ],
+    "curated": {
+      "title": "Noémie Fox",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/151176"
+    },
+    "photo": null
+  },
   "29310": {
     "name": "Tim Don",
     "sport": "Triathlon",
