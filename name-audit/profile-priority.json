@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 732,
+    "strictQueueUnresolved": 726,
     "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31137,
+    "withoutCuratedQid": 31128,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31236
+    "withoutCuratedBiographyEvidence": 31229
   },
   "observedCases": [
     {
@@ -376,52 +376,6 @@
       ]
     },
     {
-      "id": "29115",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Gottfried Dhn",
-          "candidate": "Gottfried Döhn",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "GDR",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Eights",
-          "medal": "Gold",
-          "supplement": "public/results/1976-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158723"
-        }
-      ]
-    },
-    {
-      "id": "34022",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Hans-Johann Frber",
-          "candidate": "Hans-Johann Färber",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "FRG",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Fours",
-          "medal": "Bronze",
-          "supplement": "public/results/1976-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158712"
-        }
-      ]
-    },
-    {
       "id": "39849",
       "medalCount": 2,
       "curatedEvidence": {
@@ -698,29 +652,6 @@
       ]
     },
     {
-      "id": "64524",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Jna Kubikov-Posnerov",
-          "candidate": "Jána Kubičková-Posnerová",
-          "year": "1968",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Gymnastics",
-          "event": "Gymnastics Women's Team All-Around",
-          "medal": "Silver",
-          "supplement": "public/results/1968-summer-gymnastics-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/70322"
-        }
-      ]
-    },
-    {
       "id": "65495",
       "medalCount": 2,
       "curatedEvidence": {
@@ -740,52 +671,6 @@
           "medal": "Bronze",
           "supplement": "public/results/1972-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/127155"
-        }
-      ]
-    },
-    {
-      "id": "72268",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ji Lundk",
-          "candidate": "Jiří Lundák",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Eights",
-          "medal": "Bronze",
-          "supplement": "public/results/1960-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158382"
-        }
-      ]
-    },
-    {
-      "id": "76449",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Franois Mathy",
-          "candidate": "François Mathy",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "BEL",
-          "sport": "Equestrianism",
-          "event": "Equestrianism Mixed Jumping, Individual",
-          "medal": "Bronze",
-          "supplement": "public/results/1976-summer-equestrianism-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/185295"
         }
       ]
     },
@@ -901,29 +786,6 @@
           "medal": "Gold",
           "supplement": "public/results/1980-summer-basketball-v1.json",
           "sourcePage": "https://www.olympedia.org/results/32497"
-        }
-      ]
-    },
-    {
-      "id": "85255",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ferenc Nmeth",
-          "candidate": "Ferenc Németh",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Modern Pentathlon",
-          "event": "Modern Pentathlon Men's Individual",
-          "medal": "Gold",
-          "supplement": "public/results/1960-summer-modern-pentathlon-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/50099"
         }
       ]
     },
@@ -2373,6 +2235,144 @@
           "medal": "Silver",
           "supplement": "public/results/1972-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/126494"
+        }
+      ]
+    },
+    {
+      "id": "1634",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Taha Akgl",
+          "candidate": "Taha Akgül",
+          "year": "2016",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Super-Heavyweight, Freestyle",
+          "medal": "Gold",
+          "supplement": "public/results/2016-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/355450"
+        }
+      ]
+    },
+    {
+      "id": "2322",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Flrin Albert",
+          "candidate": "Flórián Albert",
+          "year": "1960",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Bronze",
+          "supplement": "public/results/1960-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33739"
+        }
+      ]
+    },
+    {
+      "id": "2715",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "mile Ali Khan",
+          "candidate": "Émile Ali Khan",
+          "year": "1920",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Athletics",
+          "event": "Athletics Men's 4 x 100 metres Relay",
+          "medal": "Silver",
+          "supplement": "public/results/1920-summer-athletics-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/57175"
+        }
+      ]
+    },
+    {
+      "id": "4410",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Andrija Ankovi",
+          "candidate": "Andrija Anković",
+          "year": "1960",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "supplement": "public/results/1960-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33739"
+        }
+      ]
+    },
+    {
+      "id": "4519",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Sava Anti",
+          "candidate": "Sava Antić",
+          "year": "1956",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "supplement": "public/results/1956-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33721"
+        }
+      ]
+    },
+    {
+      "id": "4564",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Edvard Antonijevi",
+          "candidate": "Edvard Antonijevič",
+          "year": "1928",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Team All-Around",
+          "medal": "Bronze",
+          "supplement": "public/results/1928-summer-gymnastics-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/70075"
         }
       ]
     }
