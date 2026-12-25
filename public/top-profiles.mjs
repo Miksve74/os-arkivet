@@ -1,5 +1,97 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "148285": {
+    "name": "Helen Glover",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2040115",
+    "birth": {
+      "iso": "1986-06-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Helen Rachel M. Glover",
+      "Helen Rachel Mary Glover",
+      "Helen Glover-Backshall"
+    ],
+    "curated": {
+      "title": "Helen Glover",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/124338"
+    },
+    "photo": null
+  },
+  "156650": {
+    "name": "Eilidh McIntyre",
+    "sport": "Sailing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q85867690",
+    "birth": {
+      "iso": "1994-06-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Eilidh Jane McIntyre"
+    ],
+    "curated": {
+      "title": "Eilidh McIntyre",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143063"
+    },
+    "photo": null
+  },
+  "122550": {
+    "name": "Mark Tuitert",
+    "sport": "Speed Skating",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q470221",
+    "birth": {
+      "iso": "1980-04-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Mark Jan Hendrik Tuitert"
+    ],
+    "curated": {
+      "title": "Mark Tuitert",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/110382"
+    },
+    "photo": null
+  },
+  "136182": {
+    "name": "Nico Porteous",
+    "sport": "Freestyle Skiing",
+    "nocs": [
+      "NZL"
+    ],
+    "qid": "Q47132886",
+    "birth": {
+      "iso": "2001-11-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Nico Porteous",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/137766"
+    },
+    "photo": null
+  },
   "105246": {
     "name": "Samuel Sánchez",
     "sport": "Cycling",
