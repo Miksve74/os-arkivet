@@ -36,6 +36,7 @@ node data-validation/test_odd_archive.cjs
 node --check public/world-map.mjs
 node data-validation/test_world_map.mjs
 node data-validation/edition-films.test.mjs
+node data-validation/test_profile_flag_layout.cjs
 node --check data-validation/build_world_photos.mjs
 node data-validation/build_world_photos.mjs --selftest
 

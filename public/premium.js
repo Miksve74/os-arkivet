@@ -38,7 +38,8 @@ small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#000
 h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
 .row{gap:1.6vw}.row button{flex:1;min-width:0;font-size:clamp(14px,2.4vw,29px)}
 .portrait-caption{position:absolute;bottom:0;left:0;right:0;background:#081d37d9;color:white;font:600 10px/1.6 system-ui;text-align:center;padding:1px 3px;z-index:2}.portrait{aspect-ratio:1;border-radius:50%;background:#06366b;color:white;display:grid;place-items:center;position:relative;overflow:hidden;font:clamp(25px,6vw,78px) OSDisplay;margin-bottom:8px}
-img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+/* Only image layers that actually overlay a positioned box are absolute. */
+.portrait img,.features img,#matches .hit-art img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 25%}
 svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 .features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin:clamp(18px,3vw,40px) 0}
 .features>*{position:relative;isolation:isolate;overflow:hidden;background:#081d37;color:white;text-align:left;display:flex;align-items:end;justify-content:space-between;padding:clamp(18px,2.4vw,36px);min-height:clamp(180px,23vw,320px);font:clamp(30px,3.8vw,54px)/1 OSDisplay,Impact,sans-serif;text-transform:uppercase}
@@ -87,7 +88,8 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 .profiles .profile-flags{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px;min-height:19px;margin:3px auto 0;max-width:100%}
 .profiles .profile-noc{display:inline-flex;align-items:center;justify-content:center;gap:2px;max-width:100%;line-height:1}
 .profiles .profile-noc .flag{display:inline-flex;align-items:center;justify-content:center;min-width:0;margin:0;vertical-align:middle}
-.profiles .profile-noc img{display:block;width:24px;height:18px;object-fit:contain;filter:drop-shadow(0 1px 1px #0002);border-radius:2px}
+/* Flags must move with their flex card, including during partial touch scrolling. */
+.profiles .profile-noc img{position:static;flex:0 0 auto;display:block;width:24px;height:18px;object-fit:contain;object-position:center;filter:drop-shadow(0 1px 1px #0002);border-radius:2px}
 .profiles .profile-noc-code{font-size:9px;font-weight:650;color:#516278;line-height:1;letter-spacing:.01em}
 .profiles .profile-sport{display:block;color:#516278;font-size:clamp(11px,1.35vw,15px);font-weight:500;line-height:1.3;margin-top:3px;text-wrap:balance}
 #profile-seasons[hidden]{display:none}
