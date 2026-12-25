@@ -1,5 +1,70 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "17684": {
+    "name": "Bronte Campbell",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q510525",
+    "birth": {
+      "iso": "1994-05-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Bronte Campbell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/126183"
+    },
+    "photo": null
+  },
+  "120124": {
+    "name": "Brianna Throssell",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q9179297",
+    "birth": {
+      "iso": "1996-02-10",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Brianna Throssell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/129059"
+    },
+    "photo": null
+  },
+  "21313": {
+    "name": "Linford Christie",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q310019",
+    "birth": {
+      "iso": "1960-04-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Linford Ecerio Christie"
+    ],
+    "curated": {
+      "title": "Linford Christie",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68957"
+    },
+    "photo": null
+  },
   "50383": {
     "name": "Chris Hoy",
     "sport": "Cycling",
