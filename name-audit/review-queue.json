@@ -1785,16 +1785,16 @@
         "punctuation_or_order_change"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "candidate": "Jonas Høgh Christensen",
         "birth_date": "1981-05-21",
+        "candidate": "Jonas Høgh Christensen",
         "date": "2026-12-25",
         "decision": "Olympedia used name without hyphen; candidate hyphenation not established by this source. NOC, sport and Olympic year match queue scope. Keep open pending direct raw verification; no promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/104036"
         ]
-      }
+      },
+      "status": "open"
     },
     "DEN:56101": {
       "candidates": [
@@ -1822,16 +1822,16 @@
         "punctuation_or_order_change"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "candidate": "Ann Jørgensen",
         "birth_date": "1973-10-01",
+        "candidate": "Ann Jørgensen",
         "date": "2026-12-25",
         "decision": "Olympedia used name Ann Jørgensen; full name includes (-Nielsen). NOC, sport and Olympic year match queue scope. Keep open pending direct raw verification; no promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/2362"
         ]
-      }
+      },
+      "status": "open"
     },
     "DEN:89916": {
       "candidates": [
@@ -1872,16 +1872,16 @@
         "ambiguous_reference"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "candidate": "Kjeld Østrøm",
         "birth_date": "1933-01-08",
+        "candidate": "Kjeld Østrøm",
         "date": "2026-12-25",
         "decision": "Both candidate labels refer to same external person; Olympedia supports Østrøm. NOC, sport and Olympic year match queue scope. Keep open pending direct raw verification; no promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/36625"
         ]
-      }
+      },
+      "status": "open"
     },
     "ECU:19587": {
       "candidates": [
@@ -12533,5 +12533,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-25T01:56:41.402893+00:00"
+  "updated": "2026-12-25T03:27:38.937015+00:00"
 }
