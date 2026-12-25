@@ -1,5 +1,95 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "142970": {
+    "name": "Geraint Thomas",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q356327",
+    "birth": {
+      "iso": "1986-05-25",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Geraint Howell Thomas"
+    ],
+    "curated": {
+      "title": "Geraint Thomas",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/113194"
+    },
+    "photo": null
+  },
+  "44085": {
+    "name": "Tomas Gustafson",
+    "sport": "Speed Skating",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q636419",
+    "birth": {
+      "iso": "1959-12-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Sven Tomas Gustafson"
+    ],
+    "curated": {
+      "title": "Tomas Gustafson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/86323"
+    },
+    "photo": null
+  },
+  "147581": {
+    "name": "Finn Butcher",
+    "sport": "Canoeing",
+    "nocs": [
+      "NZL"
+    ],
+    "qid": "Q107332874",
+    "birth": {
+      "iso": "1995-03-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Finn Butcher",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/151282"
+    },
+    "photo": null
+  },
+  "16733": {
+    "name": "Jordan Burroughs",
+    "sport": "Wrestling",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q252667",
+    "birth": {
+      "iso": "1988-07-08",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jordan Ernest Burroughs"
+    ],
+    "curated": {
+      "title": "Jordan Burroughs",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/126810"
+    },
+    "photo": null
+  },
   "58704": {
     "name": "Peter Kennaugh",
     "sport": "Cycling",
