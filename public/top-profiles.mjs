@@ -1,5 +1,97 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "14266": {
+    "name": "Tori Bowie",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q16208694",
+    "birth": {
+      "iso": "1990-08-27",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Frentorish \"Tori\" Bowie"
+    ],
+    "curated": {
+      "title": "Tori Bowie",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/132052"
+    },
+    "photo": null
+  },
+  "12250": {
+    "name": "Gretchen Bleiler",
+    "sport": "Snowboarding",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q465764",
+    "birth": {
+      "iso": "1981-04-10",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Gretchen Elisabeth Bleiler"
+    ],
+    "curated": {
+      "title": "Gretchen Bleiler",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/109965"
+    },
+    "photo": null
+  },
+  "40279": {
+    "name": "Kaleigh Gilchrist",
+    "sport": "Water Polo",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q21064356",
+    "birth": {
+      "iso": "1992-05-16",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Kaleigh Drew Gilchrist"
+    ],
+    "curated": {
+      "title": "Kaleigh Gilchrist",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/132183"
+    },
+    "photo": null
+  },
+  "32402": {
+    "name": "Guillaume Elmont",
+    "sport": "Judo",
+    "nocs": [
+      "NED"
+    ],
+    "qid": "Q2155138",
+    "birth": {
+      "iso": "1981-08-10",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Guillaume Ricaldo Elmont"
+    ],
+    "curated": {
+      "title": "Guillaume Elmont",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/106711"
+    },
+    "photo": null
+  },
   "36935": {
     "name": "Lucinda Fredericks",
     "sport": "Equestrianism",
