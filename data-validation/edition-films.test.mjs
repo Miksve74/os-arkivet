@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import {listEditionFilms,filmsForEdition,mountEditionFilms} from '../public/edition-films.mjs'
-import {mediaEntries,filterMedia} from '../public/media-page.mjs'
+import {mediaEntries,filterMedia,sortDocumentaries,documentaryYear,mountMedia} from '../public/media-page.mjs'
 const all=mediaEntries(),films=listEditionFilms()
 assert(films.length>=10)
 assert.equal(all.filter(x=>x.kind==='documentary').length,films.length)
 assert.equal(new Set(films.map(f=>f.id)).size,films.length)
-assert.deepEqual(filterMedia(all,{kind:'documentary'}),films)
+assert.deepEqual(filterMedia(all,{kind:'documentary'}),sortDocumentaries(films))
 for(const f of films){
  for(const id of f.editionIds)assert(filmsForEdition(id).some(x=>x.id===f.id))
  for(const label of f.editionLabels)assert(filterMedia(all,{kind:'documentary',edition:label}).some(x=>x.id===f.id))
@@ -46,3 +46,32 @@ assert.equal(frame.allowFullscreen,true)
 ui.close();assert(player.hidden);assert.equal(player.children.length,0);assert.equal(button.attributes['aria-expanded'],'false')
 assert.equal(mountEditionFilms(new Element('div'),'9999-Summer'),null)
 console.log('PASS edition films: shared catalog, precise edition scope, lazy iframe, closure cleanup')
+
+// Media documentary ordering, including dual-edition cross-year records and stable ties.
+const fixture=[{id:'unknown',year:null},{id:'old',year:1932},{id:'part1',year:2008},{id:'multi',year:1932,editionIds:['1932-Winter','1980-Winter']},{id:'part2',year:2008},{id:'invalid',year:'n/a'},{id:'new',editionId:'2024-Summer'}]
+assert.deepEqual(sortDocumentaries(fixture).map(f=>f.id),['new','part1','part2','multi','old','unknown','invalid'])
+assert.deepEqual(fixture.map(f=>f.id),['unknown','old','part1','multi','part2','invalid','new'])
+assert.equal(documentaryYear(fixture[3]),1980)
+assert.equal(documentaryYear({year:2026,editionIds:['1932-Winter','1980-Winter']}),1980)
+assert.equal(documentaryYear(films.find(f=>f.id==='a2Nn1oYeJ3g')),1980)
+const sorted=filterMedia(all,{kind:'documentary'})
+assert(sorted.every((f,i)=>i===0||documentaryYear(sorted[i-1])>=documentaryYear(f)))
+assert.deepEqual(sorted.filter(f=>f.year===1948).map(f=>f.id),films.filter(f=>f.year===1948).map(f=>f.id))
+// Exercise the actual Media component's Documentary tab rendering with the same DOM contract.
+class MediaElement extends Element {
+ constructor(tag){super(tag);this.dataset={};this.value='';this.listeners={}}
+ addEventListener(name,fn){this.listeners[name]=fn}
+ get firstElementChild(){return this.children[0]}
+ append(...nodes){for(const node of nodes)node.tagName==='#fragment'?super.append(...node.children):super.append(node)}
+ click(){this.onclick?.()}
+}
+const mediaHead=new MediaElement('head');globalThis.document={head:mediaHead,createElement:t=>new MediaElement(t),createDocumentFragment:()=>new MediaElement('#fragment'),getElementById:id=>mediaHead.children.find(n=>n.id===id)}
+const mediaHost=new MediaElement('main');mountMedia(mediaHost,{home(){},sportLabel:v=>v,profile(){},event(){},game(){}})
+const mediaContent=mediaHost.children[1],tabs=mediaContent.children[0].children[0],gridMedia=mediaContent.children[3];tabs.children.find(t=>t.dataset.kind==='documentary').click();
+const titles=()=>gridMedia.children.map(c=>c.children[0].children[1].children[1].textContent)
+assert.deepEqual(titles(),sorted.map(f=>f.title))
+assert.equal(mediaContent.children[2].textContent,sorted.length+' inslag')
+const select=mediaContent.children[1].children[1].children[1];select.value='Lake Placid 1980';select.onchange();
+assert.deepEqual(titles(),filterMedia(sorted,{kind:'documentary',edition:'Lake Placid 1980'}).map(f=>f.title))
+assert(titles().length>0)
+console.log('PASS Media documentary descending Olympic year, multi-edition latest, stable ties, unknown last, actual tab card render and edition filtering')

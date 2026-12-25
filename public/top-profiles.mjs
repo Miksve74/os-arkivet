@@ -1,5 +1,97 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "44569": {
+    "name": "Grant Hackett",
+    "sport": "Swimming",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q318982",
+    "birth": {
+      "iso": "1980-05-09",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Grant George Hackett"
+    ],
+    "curated": {
+      "title": "Grant Hackett",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/93263"
+    },
+    "photo": null
+  },
+  "130546": {
+    "name": "Amy Williams",
+    "sport": "Skeleton",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q10105",
+    "birth": {
+      "iso": "1982-09-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Amy Joy Williams"
+    ],
+    "curated": {
+      "title": "Amy Williams",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/119490"
+    },
+    "photo": null
+  },
+  "99523": {
+    "name": "Pete Reed",
+    "sport": "Rowing",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2061517",
+    "birth": {
+      "iso": "1981-07-27",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Peter Reed"
+    ],
+    "curated": {
+      "title": "Pete Reed",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/112404"
+    },
+    "photo": null
+  },
+  "40449": {
+    "name": "Drew Ginn",
+    "sport": "Rowing",
+    "nocs": [
+      "AUS"
+    ],
+    "qid": "Q1258722",
+    "birth": {
+      "iso": "1974-11-20",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Drew Cameron Ginn"
+    ],
+    "curated": {
+      "title": "Drew Ginn",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/35421"
+    },
+    "photo": null
+  },
   "17684": {
     "name": "Bronte Campbell",
     "sport": "Swimming",

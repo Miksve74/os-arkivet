@@ -4,9 +4,21 @@ import {topProfiles} from './top-profiles.mjs'
 import {listEditionFilms} from './edition-films.mjs'
 const labels={clip:'OS-klipp',interview:'Intervju',podcast:'Podd',documentary:'Dokumentär'}
 const normalized=value=>String(value||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o')
+// Prefer the most recent explicitly associated Olympic edition, not the upload date.
+export function documentaryYear(item){
+ const ids=item.editionIds?.length?item.editionIds:[item.editionId]
+ const years=ids.map(id=>typeof id==='string'?id.match(/^(\d{4})-(?:Summer|Winter|Equestrian)$/)?.[1]:null).filter(Boolean).map(Number)
+ const fallback=Number(item.year)
+ if(!years.length&&Number.isInteger(fallback)&&fallback>0&&fallback<10000)years.push(fallback)
+ return Math.max(0,...years)
+}
+export function sortDocumentaries(items){
+ // ECMAScript stable sort preserves catalogue order for films of the same year.
+ return [...items].sort((a,b)=>documentaryYear(b)-documentaryYear(a))
+}
 export function mediaEntries(){
  const profiles=new Map(Object.entries(topProfiles).map(([id,p])=>[p.qid,{athleteId:id,athlete:p.curated?.title||p.name,sport:p.sport}]))
- return [...listRaceReplays().sort((a,b)=>b.year-a.year),...listEditionFilms(),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
+ return [...listRaceReplays().sort((a,b)=>b.year-a.year),...sortDocumentaries(listEditionFilms()),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
 }
 export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='',query=''}={}){
  const q=normalized(query).trim().split(/\s+/).filter(Boolean)
