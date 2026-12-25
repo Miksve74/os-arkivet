@@ -2,17 +2,17 @@
   "schema": 1,
   "summary": {
     "archive_ids": 157378,
-    "medalist_ids": 32857,
-    "candidate_pairs": 4575,
+    "medalist_ids": 32867,
+    "candidate_pairs": 4574,
     "medalist_candidate_pairs": 1629,
-    "strong_medalist_pairs": 19,
+    "strong_medalist_pairs": 18,
     "conflict_pairs": 735,
-    "candidate_ids": 7866,
-    "external_anchor_ids": 77137,
+    "candidate_ids": 7864,
+    "external_anchor_ids": 77139,
     "ambiguous_external_anchor_ids": 94,
     "oversize_blocks_skipped": 0,
     "oversize_memberships_skipped": 0,
-    "registry_verified_groups": 368,
+    "registry_verified_groups": 369,
     "previously_reviewed_rejections": 0
   },
   "source_sha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
@@ -84,21 +84,6 @@
         "shared_noc",
         "same_external_candidate_id",
         "overlapping_edition"
-      ]
-    },
-    {
-      "ids": [
-        "135634",
-        "46630"
-      ],
-      "score": 95,
-      "signals": [
-        "shared_name_tokens",
-        "surname_initial",
-        "shared_sport",
-        "shared_noc",
-        "compatible_estimated_birth_year",
-        "same_external_candidate_id"
       ]
     },
     {
