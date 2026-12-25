@@ -1,5 +1,95 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "138724": {
+    "name": "Simon Pettersson",
+    "sport": "Athletics",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q34998110",
+    "birth": {
+      "iso": "1994-01-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Simon Erik Pettersson"
+    ],
+    "curated": {
+      "title": "Simon Pettersson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/146750"
+    },
+    "photo": null
+  },
+  "8005": {
+    "name": "Bengt Baron",
+    "sport": "Swimming",
+    "nocs": [
+      "SWE"
+    ],
+    "qid": "Q817213",
+    "birth": {
+      "iso": "1962-03-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Bengt Baron",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/50350"
+    },
+    "photo": null
+  },
+  "32518": {
+    "name": "Gail Emms",
+    "sport": "Badminton",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q164622",
+    "birth": {
+      "iso": "1977-07-23",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Gail Elizabeth Emms"
+    ],
+    "curated": {
+      "title": "Gail Emms",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/105923"
+    },
+    "photo": null
+  },
+  "23500": {
+    "name": "Robin Cousins",
+    "sport": "Figure Skating",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q2159796",
+    "birth": {
+      "iso": "1957-08-17",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Robin John Cousins"
+    ],
+    "curated": {
+      "title": "Robin Cousins",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/84878"
+    },
+    "photo": null
+  },
   "142970": {
     "name": "Geraint Thomas",
     "sport": "Cycling",
