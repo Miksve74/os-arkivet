@@ -200,3 +200,6 @@ USA Volleyball beach doubles 2008 gold, 2012 rank9, 2016 rank5, 2020 rank9; O112
 
 ## Batch 66 — Aimee Fuller, Flora Duffy and strict medalist name review
 Aimee Fuller raw37598/136860 canonical136860, O127793/Q15711664 DOB1991-07-21, FIS1229985, TeamGB exact three GBR starts 2014/18 ranks17/17/25. Flora Duffy raw30437/141934 canonical141934, O116209/Q5460287 DOB1987-09-30 original Tokyo start list, World Triathlon7776 exact five BER starts 2008 DNF/2012 45/2016 8/2020 Gold/2024 5. All raw NOCs already correct; no medal or competition rows changed. Six exact name patches and eight verified QID profile seeds. 95 reviewed/821, 726 unresolved. Zdravko-Ćiro Kovačić remains held, HOO book date5 July1925 differs from Olympedia6 July; no guesses.
+
+## Batch 67 — six medalist spelling restores
+Klára Rajnai, Éva Rakusz, Ákos Vereckei, Erzsébet Viski, Ondřej Štěpánek and Jon Rønningen verified exact P8286, DOB and sporting identity against independent NOC/IF sources. 101/821 reviewed and 720 unresolved. No medal or competition rows changed.

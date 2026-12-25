@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 726,
+    "strictQueueUnresolved": 720,
     "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31128,
+    "withoutCuratedQid": 31120,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31229
+    "withoutCuratedBiographyEvidence": 31223
   },
   "observedCases": [
     {
@@ -1112,52 +1112,6 @@
       ]
     },
     {
-      "id": "98481",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Klra Rajnai",
-          "candidate": "Klára Rajnai",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Women's Kayak Singles, 500 metres",
-          "medal": "Bronze",
-          "supplement": "public/results/1976-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255557"
-        }
-      ]
-    },
-    {
-      "id": "98532",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "va Rakusz",
-          "candidate": "Éva Rakusz",
-          "year": "1980",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Women's Kayak Doubles, 500 metres",
-          "medal": "Bronze",
-          "supplement": "public/results/1980-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255669"
-        }
-      ]
-    },
-    {
       "id": "99335",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1246,29 +1200,6 @@
           "medal": "Gold",
           "supplement": "public/results/1896-summer-gymnastics-v1.json",
           "sourcePage": "Slutställning: https://www.olympedia.org/results/70000; jämförelse med officiell rapport när resultatet finns där."
-        }
-      ]
-    },
-    {
-      "id": "103141",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Jon Rnningen",
-          "candidate": "Jon Rønningen",
-          "year": "1988",
-          "season": "Summer",
-          "noc": "NOR",
-          "sport": "Wrestling",
-          "event": "Wrestling Men's Flyweight, Greco-Roman",
-          "medal": "Gold",
-          "supplement": "public/results/1988-summer-wrestling-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/130312"
         }
       ]
     },
@@ -1522,29 +1453,6 @@
           "medal": "Silver",
           "supplement": "public/results/1988-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255783"
-        }
-      ]
-    },
-    {
-      "id": "114946",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ondej tpnek",
-          "candidate": "Ondřej Štěpánek",
-          "year": "2004",
-          "season": "Summer",
-          "noc": "CZE",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Doubles, Slalom",
-          "medal": "Bronze",
-          "supplement": "public/results/2004-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256402"
         }
       ]
     },
@@ -1894,29 +1802,6 @@
       ]
     },
     {
-      "id": "125981",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "kos Vereckei",
-          "candidate": "Ákos Vereckei",
-          "year": "2000",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
-          "medal": "Gold",
-          "supplement": "public/results/2000-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256241"
-        }
-      ]
-    },
-    {
       "id": "126390",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1936,29 +1821,6 @@
           "medal": "Silver",
           "supplement": "public/results/1956-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33721"
-        }
-      ]
-    },
-    {
-      "id": "126832",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Erzsbet Viski",
-          "candidate": "Erzsébet Viski",
-          "year": "2000",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Women's Kayak Fours, 500 metres",
-          "medal": "Silver",
-          "supplement": "public/results/2000-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256304"
         }
       ]
     },
@@ -2373,6 +2235,144 @@
           "medal": "Bronze",
           "supplement": "public/results/1928-summer-gymnastics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/70075"
+        }
+      ]
+    },
+    {
+      "id": "4842",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Ren Araou",
+          "candidate": "René Araou",
+          "year": "1924",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Silver",
+          "supplement": "public/results/1924-summer-rugby-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/31513"
+        }
+      ]
+    },
+    {
+      "id": "5128",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Dumitru Armel",
+          "candidate": "Dumitru Armășel",
+          "year": "1924",
+          "season": "Summer",
+          "noc": "ROU",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Bronze",
+          "supplement": "public/results/1924-summer-rugby-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/31513"
+        }
+      ]
+    },
+    {
+      "id": "5286",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Juan Pedro Arremn",
+          "candidate": "Juan Pedro Arremón",
+          "year": "1928",
+          "season": "Summer",
+          "noc": "URU",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "supplement": "public/results/1928-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33615"
+        }
+      ]
+    },
+    {
+      "id": "5342",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Abas Arslanagi",
+          "candidate": "Abas Arslanagić",
+          "year": "1972",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Handball",
+          "event": "Handball Men's Handball",
+          "medal": "Gold",
+          "supplement": "public/results/1972-summer-handball-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/34518"
+        }
+      ]
+    },
+    {
+      "id": "5746",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Aleksandar Atanackovi",
+          "candidate": "Aleksandar Atanacković",
+          "year": "1948",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "supplement": "public/results/1948-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33663"
+        }
+      ]
+    },
+    {
+      "id": "5795",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Mikul Athanasov",
+          "candidate": "Mikuláš Athanasov",
+          "year": "1952",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Lightweight, Greco-Roman",
+          "medal": "Bronze",
+          "supplement": "public/results/1952-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/123581"
         }
       ]
     }
