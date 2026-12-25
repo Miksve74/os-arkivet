@@ -64,7 +64,9 @@ const verifiedFilms=[
  ["2010-Winter", "RWFsB7irHXg", "Vancouver 2010 – olympiska höjdpunkter", "Olympic Games blickar tillbaka på tävlingarna under vinterspelen i Vancouver inför Sotji 2014.", "Olympisk återblick", "Olympic Games · YouTube"],
  ["2020-Summer", "KrffI0HjlEE", "Tokyo 2020 – Storbritanniens olympiska höjdpunkter", "TNT Sports sammanfattar Team GB:s framgångar under sommarspelen i Tokyo.", "Nationell OS-återblick", "TNT Sports · YouTube"],
  ["2016-Summer", "El1_ENLEmKA", "Rio 2016 – olympiska höjdpunkter", "Olympic Games visar en återblick på sommarspelen i Rio de Janeiro.", "Olympisk återblick", "Olympic Games · YouTube"],
- ["1904-Summer", "VlnsFOA4hEo", "St Louis 1904 – lokalhistorisk berättelse om OS", "St Louis Public Radio berättar om stadens ovanliga olympiska spel 1904.", "Historisk återblick", "St. Louis Public Radio (KWMU) · YouTube"]
+ ["1904-Summer", "VlnsFOA4hEo", "St Louis 1904 – lokalhistorisk berättelse om OS", "St Louis Public Radio berättar om stadens ovanliga olympiska spel 1904.", "Historisk återblick", "St. Louis Public Radio (KWMU) · YouTube"],
+ // Mikael confirmed actual playback of this exact upload in iPhone QA 25 Dec 2026 19:32 CET.
+ ["1952-Summer","3c4Z8cbcIiA","Helsingfors 1952 – Emil Zátopeks historiska trippel","Olympic Games visar historiska tävlingsbilder från Zátopeks tre OS-guld på 5 000 meter, 10 000 meter och i maraton.","Historisk idrottarberättelse","Olympic Games · YouTube"]
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})

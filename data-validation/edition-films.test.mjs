@@ -139,3 +139,26 @@ for(const [year,season,sport,event,id,athleteId] of extraApprovedClips){
 assert(!all.some(f=>['0kfdKo6qSDc','zm7kASrwYIs','3IqE2KEqZJI'].includes(f.id)))
 assert(filmsForEdition('1904-Summer').filter(f=>['OcnW105Jww4','VlnsFOA4hEo'].includes(f.id)).length===2)
 console.log('PASS fourteen additional 25 Dec iPhone-approved videos, exact edition and race scope, held alternatives excluded')
+
+const approved1932Film=films.find(f=>f.id==='3c4Z8cbcIiA')
+assert.deepEqual(approved1932Film.editionIds,['1952-Summer'])
+assert.equal(approved1932Film.start,0)
+assert.equal(all.filter(f=>f.id==='3c4Z8cbcIiA').length,1)
+assert(filmsForEdition('1952-Summer').some(f=>f.id==='3c4Z8cbcIiA'))
+for(const [year,season,sport,event,id,athleteId] of [
+ [1988,'Summer','Diving',"Diving Men's Springboard",'qP20D5vQsmM','71665'],
+ [1952,'Summer','Athletics',"Athletics Women's 100 metres",'MlWPWTkP5Ug','53136'],
+ [1998,'Winter','Figure Skating',"Figure Skating Women's Singles",'fOIqIXNbOoM','70400'],
+ [1952,'Summer','Athletics',"Athletics Men's 5,000 metres",'TARoxICJUPE','134080'],
+ [1952,'Summer','Athletics',"Athletics Men's 10,000 metres",'qINaVe0oyx0','134080']
+]){
+ const clip=getReplay({year,season,sport,event})
+ assert.equal(clip.id,id);assert.equal(clip.athleteId,athleteId);assert.equal(clip.start,0)
+ assert.equal(all.filter(f=>f.id===id).length,1)
+ assert.equal(getReplay({year,season:season==='Summer'?'Winter':'Summer',sport,event}),undefined)
+ const result=JSON.parse(readFileSync(new URL('../public/results/'+year+'-'+season.toLowerCase()+'-'+sport.toLowerCase().replaceAll(' ','-')+'-v1.json',import.meta.url)))
+ assert(result.events.find(e=>e.event===event).rows.some(r=>r.id===athleteId&&r.rank===1&&r.medal==='Gold'))
+ assert(filterMedia(all,{kind:'clip',athlete:athleteId}).some(f=>f.id===id))
+}
+assert(!all.some(f=>['YBYtfiG_NXI','gUF2ptVA-eE','ue11XBp2l-M','WAyJJgWcszk','coM7vkwh3js','3o7I0FxFNeQ'].includes(f.id)))
+console.log('PASS five further 25 Dec iPhone-confirmed videos, exact medal rows and both distinct Helsinki Zátopek race scopes; six pending excluded')
