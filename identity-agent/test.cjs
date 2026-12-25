@@ -174,6 +174,9 @@ if(process.argv[2]){
  const roman=rows.filter(r=>r.canonicalAthleteId==='156091');assert.equal(roman.length,3);assert.deepEqual(roman.map(r=>[r.year,r.noc,r.medal]),[['2016','SUI',''],['2020','SUI',''],['2024','SUI','Bronze']]);
  const lyu=rows.filter(r=>r.canonicalAthleteId==='156300');assert.equal(lyu.length,3);assert.deepEqual(lyu.map(r=>[r.year,r.noc,r.medal]),[['2016','CHN',''],['2020','CHN','Gold'],['2024','CHN','']]);
  const beaugrand=rows.filter(r=>r.id==='9077');assert.equal(beaugrand.length,5);assert.deepEqual(beaugrand.map(r=>[r.year,r.noc,r.medal]),[['2016','FRA',''],['2020','FRA',''],['2020','FRA','Bronze'],['2024','FRA','Gold'],['2024','FRA','']]);
+ const myhrer=rows.filter(r=>r.canonicalAthleteId==='135643');assert.equal(myhrer.length,6);assert.deepEqual(myhrer.map(r=>[r.year,r.noc,r.medal]),[['2006','SWE',''],['2010','SWE',''],['2010','SWE','Bronze'],['2014','SWE',''],['2018','SWE',''],['2018','SWE','Gold']]);assert(myhrer.every(r=>r.name==='André Myhrer'&&r.nameAliases.includes('Per André Myhrer')));
+ for(const [id,name,noc,years] of [['106302','Félix Savón','CUB',['1992','1996','2000']],['91282','László Papp','HUN',['1948','1952','1956']],['115114','Teófilo Stevenson','CUB',['1972','1976','1980']]]){const rr=rows.filter(r=>r.id===id);assert.deepEqual(rr.map(r=>[r.year,r.name,r.noc,r.medal,r.sport]),years.map(y=>[y,name,noc,'Gold','Boxing']));assert.equal(api.summarizePerson({id:'id:'+id,records:rr},rr).total,3);}
+ const wrestler=rows.filter(r=>r.id==='91283');assert.equal(wrestler.length,1);assert.deepEqual([wrestler[0].name,wrestler[0].year,wrestler[0].sport,wrestler[0].medal],['Lszl Papp','1928','Wrestling','Silver']);
  console.log('Verified groups applied safely:',audit.applied.length);
 }
 console.log('IDENTITY MERGE TESTS PASS');

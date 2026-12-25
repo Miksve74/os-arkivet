@@ -6,3 +6,17 @@ The workflow runs every 15 minutes (GitHub schedule is best effort), selects fiv
 
 ## Coverage v2 and persistent review
 A country is coverage-gated only after a completed query and at least 20% as many distinct reference people as raw IDs (a conservative minimum, not proof of full verification). Reference rows can be duplicated by sport, label and alias. Old checkpoints are provisional and re-enter fair rotation; Denmark is explicitly pending. Low-coverage countries use a separately cached five-year country-for-sport/citizenship fallback; insufficient data stays pending, and its candidates are held for review, not auto-promoted. No raw-data or identity edits. `review-queue.json` accumulates ambiguous/held cases by NOC and raw ID across runs. Only explicit reviewed decisions close them; registry presence is informational. Earlier artifact-only held cases must be recovered by re-audit or artifact review. `progress.json` metrics deduplicate raw IDs across NOCs and separate provisional coverage, gated coverage, registered corrections and persistent open cases; they do not measure independent person-by-person verification. The existing deploy check logs live versus repo registry counts and requires exact equality. No extra schedules or paid APIs.
+
+### Medalist deletion-signature review queue
+
+`medalist-deletion-review-queue.json` is a read-only candidate snapshot from the
+exact archive result supplement identity scope (ID, year, season, sport, event,
+NOC and medal). A candidate is included only when deleting non-ASCII characters
+from the supplement's name yields the previous displayed name exactly. Entries
+are ranked by distinct archived medal count. This is diagnostic evidence, not
+identity verification or a promotion instruction. For each unresolved entry,
+review the exact athlete scope, independently establish the used name and date
+of birth with Olympic/NOC/federation records, retain appropriate aliases,
+and apply the existing scoped promotion guards. Do not infer identity equivalence
+or replace legitimate short names from the queue. Already-curated ID/name patches
+are excluded from automatic promotion by the usual registry check.

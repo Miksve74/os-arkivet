@@ -17,6 +17,20 @@ class PromotionTest(unittest.TestCase):
     def test_no_overwrite(self):
         report={'results':[{'candidates':[self.c]}]}
         self.assertEqual(promote(report,[{'id':'1','original':'Marit Bjrgen','noc':'NOR'}],self.ids,self.names)[0],[])
+    def test_no_overwrite_curated_boxing_name(self):
+        import json,re
+        from pathlib import Path
+        html=(Path(__file__).resolve().parents[1]/'public/index.html').read_text(encoding='utf-8')
+        patches=json.loads(re.search(r'const verifiedResultNames=(\[[\s\S]*?\]);',html).group(1))
+        for ident,original,fullname,noc,year,age,preferred,oid in [
+            ('106302','Flix Savn Fabr','Félix Savón Fabré','CUB','1992','24.0','Félix Savón','1681'),
+            ('91282','Lszl Papp','László Papp','HUN','1948','22.0','László Papp','3832'),
+            ('115114','Tefilo Stevenson Laurence','Teófilo Stevenson Lawrence','CUB','1972','20.0','Teófilo Stevenson','1683')]:
+            patch=[p for p in patches if p.get('id')==ident]
+            self.assertEqual(len(patch),1);self.assertEqual(patch[0]['name'],preferred)
+            c={'id':ident,'original':original,'name':fullname,'noc':noc,'year':year,'season':'Summer','sport':'Boxing','source':'https://www.wikidata.org/entity/Q1','birthYear':int(year)-int(float(age)),'olympediaId':oid,'evidence':'fixture'}
+            rr={'ID':ident,'Name':original,'NOC':noc,'Year':year,'Season':'Summer','Sport':'Boxing','Age':age}
+            self.assertEqual(promote({'results':[{'candidates':[c]}]},patches,{ident:[rr]},{(noc,original.casefold()):{ident}})[0],[])
     def test_cross_identity(self):
         report={'results':[{'candidates':[self.c,{**self.c,'id':'2'}]}]}
         self.assertEqual(promote(report,[],self.ids,self.names)[0],[])

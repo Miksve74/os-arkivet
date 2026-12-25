@@ -50,3 +50,24 @@ assert.deepEqual(kenderesiRows.map(r=>r.rank),[3,4]);
 assert.equal(kenderesiRows.filter(r=>r.medal==='Bronze').length,1);
 assert.equal(identityApi.verifiedProfileIds.get('58684'),'140234');
 assert.equal(unrelated.canonicalAthleteId,undefined);
+
+// Regression: exact manually reviewed Olympic boxing identities retain original
+// and full names as lookup aliases without touching a same-named wrestler.
+for(const [id,noc,name,raw,years,queries] of [
+ ['106302','CUB','Félix Savón','Flix Savn Fabr',['1992','1996','2000'],['Félix Savón','Felix Savon','Félix Savón Fabre','Félix Savón Fabré','Flix Savn Fabr']],
+ ['91282','HUN','László Papp','Lszl Papp',['1948','1952','1956'],['László Papp','Laszlo Papp','Papp László','Lszl Papp']],
+ ['115114','CUB','Teófilo Stevenson','Tefilo Stevenson Laurence',['1972','1976','1980'],['Teófilo Stevenson','Teofilo Stevenson','Teófilo Stevenson Lawrence','Teófilo Stevenson Laurence','Tefilo Stevenson Laurence']]
+]){
+ const patches=nameApi.verifiedResultNames.filter(p=>p.id===id);assert.equal(patches.length,1);assert.equal(patches[0].name,name);
+ const rows=years.map(year=>({id,name:raw,noc,year,season:'Summer',sport:'Boxing',medal:'Gold',event:'fixture'}));
+ const wrestler={id:'91283',name:'Lszl Papp',noc:'HUN',year:'1928',season:'Summer',sport:'Wrestling',medal:'Silver'};
+ const originalWrestler={...wrestler};const wrongScope=rows.map(r=>({...r,sport:'Wrestling'}));
+ assert.equal(nameApi.applyResultNameCorrections([...rows,wrestler],patches).corrected,1);
+ assert.deepEqual(wrestler,originalWrestler);
+ assert(rows.every(r=>r.name===name&&r.medal==='Gold'&&r.originalName===raw&&r.id===id));
+ assert.equal(nameApi.applyResultNameCorrections(wrongScope,patches).corrected,0);
+ const person={id,name,records:rows,summary:{total:3,games:3}};
+ for(const q of queries)assert.deepEqual(browser.search([person],q),[id],q);
+ for(const year of years){const supplement=JSON.parse(fs.readFileSync('public/results/'+year+'-summer-boxing-v1.json','utf8'));const rr=supplement.events.flatMap(e=>e.rows).filter(r=>r.id===id);assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].medal,rr[0].rank],[name,noc,'Gold',1]);}
+}
+console.log('Verified Savón/Papp/Stevenson boxing display, aliases, results and separate identity regression passed');
