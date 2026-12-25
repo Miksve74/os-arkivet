@@ -25731,6 +25731,153 @@
         "Helen Rachel Mary Glover",
         "Helen Glover-Backshall"
       ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "136261",
+      "displayName": "Lydia Lassila",
+      "sex": "F",
+      "birthDate": "1982-01-17",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "101581",
+        "url": "https://www.olympedia.org/athletes/101581"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/101581",
+          "evidence": "Exact DOB and full name; AUS aerials 2002, 2006, 2010 gold, 2014 bronze, 2018."
+        },
+        {
+          "url": "https://sahof.org.au/hall-of-fame-member/lydia-lassila/",
+          "evidence": "Exact DOB 17 January 1982, maiden name Ierodiaconou, five Winter Olympics and two medals."
+        },
+        {
+          "url": "https://www.olympics.com.au/olympians/lydia-lassila/",
+          "evidence": "Australian NOC confirms five named Olympic editions, aerials and 2010 gold and 2014 bronze."
+        },
+        {
+          "url": "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=26557&sectorcode=FS&type=result",
+          "evidence": "FIS athlete code 26557, AUS and 2018 Olympic aerials; FIS confirms 20th overall, no medal."
+        }
+      ],
+      "members": [
+        {
+          "id": "136261",
+          "names": [
+            "Lydia Lassila"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ]
+          ]
+        },
+        {
+          "id": "51648",
+          "names": [
+            "Lydia Ierodiaconou-Lassila"
+          ],
+          "scopes": [
+            [
+              "2002",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ],
+            [
+              "2006",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ],
+            [
+              "2010",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ],
+            [
+              "2014",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Lydia Lassila",
+        "Lydia Ierodiaconou-Lassila",
+        "Lydia Ierodiaconou"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "148770",
+      "displayName": "Cooper Woods",
+      "sex": "M",
+      "birthDate": "2000-09-07",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "147829",
+        "url": "https://www.olympedia.org/athletes/147829"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/147829",
+          "evidence": "Exact DOB and full name Woods-Topalovic, AUS moguls 2022 sixth, 2026 moguls gold and dual moguls 13th."
+        },
+        {
+          "url": "https://www.olympics.com.au/olympians/cooper-woods/",
+          "evidence": "Australian NOC confirms both Olympic editions, 2022 moguls sixth and 2026 moguls gold."
+        },
+        {
+          "url": "https://member.fis-ski.com/uk/604/extend-start-list.html?raceid=18384&sectorcode=FS",
+          "evidence": "FIS exact birth date 07.09.2000 and AUS under name Cooper Woods."
+        },
+        {
+          "url": "https://www.fis-ski.com/DB/general/athlete-biography.html?categorycode=OWG&competitorid=197224&disciplinecode=&limit=100&place=&position=&seasoncode=&sectorcode=FS&sort=&type=result",
+          "evidence": "FIS unique athlete 197224 confirms all three Olympic events and positions 6, 1, 13."
+        }
+      ],
+      "members": [
+        {
+          "id": "148770",
+          "names": [
+            "Cooper Woods"
+          ],
+          "scopes": [
+            [
+              "2026",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ]
+          ]
+        },
+        {
+          "id": "143626",
+          "names": [
+            "Cooper Woods-Topalovic"
+          ],
+          "scopes": [
+            [
+              "2022",
+              "Winter",
+              "AUS",
+              "Freestyle Skiing"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Cooper Woods",
+        "Cooper Woods-Topalovic"
+      ]
     }
   ]
 }
