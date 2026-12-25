@@ -1,5 +1,9 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "136457": {"name":"Len Väljas","sport":"Cross Country Skiing","nocs":["CAN"],"qid":"Q600886","birth":{"iso":"1988-11-21","precision":11},"frontPage":false,"verifiedName":true,"aliases":["Lennard Väljas","Lenny Väljas","Lenny Valjas"],"curated":{"title":"Len Väljas","text":"","source":"https://www.olympedia.org/athletes/127447"},"photo":null},
+  "130659": {"name":"Rhys Williams","sport":"Athletics","nocs":["GBR"],"qid":"Q1397897","birth":{"iso":"1984-02-27","precision":11},"frontPage":false,"verifiedName":true,"aliases":[],"curated":{"title":"Rhys Williams","text":"","source":"https://www.olympedia.org/athletes/124095"},"photo":null},
+  "139981": {"name":"Tom Dean","sport":"Swimming","nocs":["GBR"],"qid":"Q56020505","birth":{"iso":"2000-05-02","precision":11},"frontPage":false,"verifiedName":true,"aliases":["Thomas William Darnton Dean","Thomas Dean"],"curated":{"title":"Tom Dean","text":"","source":"https://www.olympedia.org/athletes/143201"},"photo":null},
+  "119332": {"name":"Elli Terwiel","sport":"Alpine Skiing","nocs":["CAN"],"qid":"Q1332137","birth":{"iso":"1989-04-16","precision":11},"frontPage":false,"verifiedName":true,"aliases":["Elli Reid Terwiel"],"curated":{"title":"Elli Terwiel","text":"","source":"https://www.olympedia.org/athletes/127427"},"photo":null},
   "55298": {
     "name": "Louise Jöhncke",
     "sport": "Swimming",
