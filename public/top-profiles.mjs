@@ -1,5 +1,75 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "139381": {
+    "name": "Holly Bradshaw",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q3088542",
+    "birth": {
+      "iso": "1991-11-02",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Holly Bleasdale",
+      "Holly Bleasdale-Bradshaw",
+      "Holly Bethan Bleasdale-Bradshaw"
+    ],
+    "curated": {
+      "title": "Holly Bradshaw",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/124059"
+    },
+    "photo": null
+  },
+  "23668": {
+    "name": "Steve Cram",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q434105",
+    "birth": {
+      "iso": "1960-10-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Stephen \"Steve\" Cram",
+      "Stephen Cram"
+    ],
+    "curated": {
+      "title": "Steve Cram",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68983"
+    },
+    "photo": null
+  },
+  "138043": {
+    "name": "Zharnel Hughes",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q8070630",
+    "birth": {
+      "iso": "1995-07-13",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Zharnel Hughes",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143116"
+    },
+    "photo": null
+  },
   "43923": {
     "name": "Sally Gunnell",
     "sport": "Athletics",
