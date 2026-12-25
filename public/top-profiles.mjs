@@ -1,5 +1,104 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "55681": {
+    "name": "Jenny Jones",
+    "sport": "Snowboarding",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q6179343",
+    "birth": {
+      "iso": "1980-07-03",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Jennifer Marie \"Jenny\" Jones",
+      "Jennifer Marie Jones"
+    ],
+    "curated": {
+      "title": "Jenny Jones",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/127794"
+    },
+    "photo": null
+  },
+  "18459": {
+    "name": "Connie Carpenter-Phinney",
+    "sport": "Cycling",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q272590",
+    "birth": {
+      "iso": "1957-02-26",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Helen Constance \"Connie\" Carpenter-Phinney",
+      "Helen Constance Carpenter",
+      "Connie Carpenter",
+      "Connie Carpenter Phinney"
+    ],
+    "curated": {
+      "title": "Connie Carpenter-Phinney",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/80794"
+    },
+    "photo": null
+  },
+  "142486": {
+    "name": "Tom Pidcock",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q28033373",
+    "birth": {
+      "iso": "1999-07-30",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Thomas Pidcock",
+      "Thomas \"Tom\" Pidcock"
+    ],
+    "curated": {
+      "title": "Tom Pidcock",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143137"
+    },
+    "photo": null
+  },
+  "103052": {
+    "name": "Joanna Rowsell",
+    "sport": "Cycling",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q272531",
+    "birth": {
+      "iso": "1988-12-05",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Joanna Katie Rowsell Shand",
+      "Joanna Rowsell Shand",
+      "Joanna Katie Rowsell"
+    ],
+    "curated": {
+      "title": "Joanna Rowsell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/124051"
+    },
+    "photo": null
+  },
   "148285": {
     "name": "Helen Glover",
     "sport": "Rowing",
