@@ -1,7 +1,13 @@
 name: OS pooled production release
 on:
   schedule:
-    - cron: '0 0,6,12,18 * * *'
+    - cron: '11,31 0,6,12,18 * * *'
+  workflow_dispatch:
+    inputs:
+      release_window:
+        description: 'Current UTC slot, YYYYMMDD-HH (00, 06, 12, 18)'
+        required: true
+        type: string
 permissions:
   contents: write
 concurrency:
@@ -17,14 +23,47 @@ jobs:
         with:
           ref: agent-staging
           fetch-depth: 0
-      - name: Pin reviewed staging candidate
+      - name: Pin reviewed staging candidate and check pooled window
         id: candidate
+        env:
+          REQUESTED_WINDOW: ${{ inputs.release_window }}
         shell: bash
         run: |
           set -euo pipefail
+          if window=$(bash .github/scripts/pooled-release-window.sh); then
+            :
+          else
+            status=$?
+            if [ "$status" = 2 ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then
+              echo "release=false" >> "$GITHUB_OUTPUT"
+              echo "Outside the pooled release recovery window; no build or push" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            exit "$status"
+          fi
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] && [ "$REQUESTED_WINDOW" != "$window" ]; then
+            echo "::error::Manual recovery must name the current UTC release window ($window)."
+            exit 1
+          fi
+          tag="os-release-$window"
           git fetch origin main agent-staging
           base=$(git rev-parse origin/main)
           candidate=$(git rev-parse origin/agent-staging)
+          # A legacy one-time fallback can promote a reviewed commit with an
+          # explicit window marker, when an atomic tag cannot be created via API.
+          if [ "$(git show "$base:.github/pooled-release-window" 2>/dev/null || true)" = "$window" ]; then
+            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "Recovered window $window already published; no build or push" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if git ls-remote --exit-code origin "refs/tags/$tag" >/dev/null; then
+            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "Window $window already published; no build or push" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          else
+            status=$?
+            test "$status" = 2 || exit "$status"
+          fi
           if [ "$candidate" = "$base" ]; then
             echo "release=false" >> "$GITHUB_OUTPUT"
             echo "No staged changes; no production push" >> "$GITHUB_STEP_SUMMARY"
@@ -38,6 +77,7 @@ jobs:
           echo "release=true" >> "$GITHUB_OUTPUT"
           echo "base=$base" >> "$GITHUB_OUTPUT"
           echo "sha=$candidate" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
       - name: Validate full pinned candidate before publication
         if: steps.candidate.outputs.release == 'true'
         env:
@@ -48,6 +88,7 @@ jobs:
         env:
           BASE: ${{ steps.candidate.outputs.base }}
           CANDIDATE: ${{ steps.candidate.outputs.sha }}
+          TAG: ${{ steps.candidate.outputs.tag }}
         shell: bash
         run: |
           set -euo pipefail
@@ -61,6 +102,14 @@ jobs:
             echo "::error::Staging history changed during validation; no push."
             exit 1
           }
-          # Push the tested commit, not any generated working-tree artifacts.
-          git push origin "$CANDIDATE:refs/heads/main"
-          echo "Validated staging commit $CANDIDATE promoted to main; Cloudflare publishes automatically." >> "$GITHUB_STEP_SUMMARY"
+          if git ls-remote --exit-code origin "refs/tags/$TAG" >/dev/null; then
+            echo "Window already published during validation; no push" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          else
+            status=$?
+            test "$status" = 2 || exit "$status"
+          fi
+          # Atomically publish the validated candidate and immutable slot tag.
+          # A duplicate slot or non-fast-forward rejects the whole transaction.
+          git push --atomic origin "$CANDIDATE:refs/heads/main" "$CANDIDATE:refs/tags/$TAG"
+          echo "Validated staging commit $CANDIDATE promoted to main for $TAG; Cloudflare publishes automatically." >> "$GITHUB_STEP_SUMMARY"
