@@ -341,6 +341,21 @@ select{font-size:15px;padding-inline:5px}
 .sportMedalLine>.team-rank:first-child{font-size:20px}
 }
 
+
+/* Approved Glory art, matching the light-DOM result components. */
+.team-rank.gold{--glory-medal:url('./medals/glory-gold.webp')}
+.team-rank.silver{--glory-medal:url('./medals/glory-silver.webp')}
+.team-rank.bronze{--glory-medal:url('./medals/glory-bronze.webp')}
+.team-rank[data-medal-rank]{position:relative;display:inline-flex;flex-direction:column;justify-content:center;align-items:center;width:42px;min-width:42px;height:53px;padding:0;border:none;border-radius:0;box-shadow:none;background:var(--glory-medal) center/contain no-repeat}
+.team-rank[data-medal-rank="same"]{font-size:0;color:transparent}
+.team-rank[data-medal-rank="same"][data-inferred="true"]:after{content:'*';position:absolute;right:0;top:0;font:700 14px/1 Arial,sans-serif;color:#142d46}
+.team-rank[data-medal-rank="different"]{height:auto;min-height:70px;padding-top:51px;justify-content:flex-end;gap:0;background-size:42px 53px;background-position:center top;color:#233c55;font:700 12px/1 Arial,sans-serif}
+.team-rank[data-medal-rank="different"]:before{content:'Plats';font:600 10px/1 Arial,sans-serif;color:#526579}
+@media(max-width:760px){
+ .team-rank[data-medal-rank]{width:36px;min-width:36px;height:45px}
+ .team-rank[data-medal-rank="different"]{height:auto;min-height:63px;padding-top:44px;background-size:36px 45px}
+}
+
 `
 
 export function mountResults(host,home){

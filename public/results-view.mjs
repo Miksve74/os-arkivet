@@ -79,7 +79,9 @@ function decorate(root){
   const badge=document.createElement('span')
   mark(badge,i)
   badge.classList.add('result-award')
-  badge.textContent=item.matches('.fullResultPlace')?String(i+1):awards[i]
+  const rankIcon=item.matches('.fullResultPlace')
+  badge.textContent=rankIcon?String(i+1):awards[i]
+  if(rankIcon)badge.dataset.gloryRank='same'
   const rest=item.textContent.slice(symbols[i].length).trimStart()
   item.replaceChildren(badge,rest===awards[i]?'':(rest.startsWith('*')?'':' ')+rest)
  }

@@ -125,7 +125,7 @@ attachDossiers($('detailBody'))
 window.osDossiersReady=true
 const theme=document.createElement('link')
 theme.rel='stylesheet'
-theme.href='./olympic.css?v=profile-event-popup-1'
+theme.href='./olympic.css?v=glory-medals-1'
 document.head.append(theme)
 const topbar=document.createElement('div')
 topbar.id='sectionTop'

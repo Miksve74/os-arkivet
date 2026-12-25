@@ -973,3 +973,36 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 #details .bioArticle .bioLanguage:focus-visible{outline:2px solid #2877cf;outline-offset:2px}
 #details .bioArticle .note{font-size:13px!important;color:#52667c!important;line-height:1.45!important}
 @media(max-width:420px){#details .bioArticle .bioLanguage{padding:9px 10px;font-size:13px}}
+
+/* Glory medals: exact approved artwork, never used to change the medal or placing data. */
+.v2 :is(.glory-glyph.gold,.team-rank.gold,.metal-0,.os-medal-token.g,.os-award-chip.gold,.wm-medal.gold,.edition-metal.m0){--glory-medal:url('./medals/glory-gold.webp')}
+.v2 :is(.glory-glyph.silver,.team-rank.silver,.metal-1,.os-medal-token.s,.os-award-chip.silver,.wm-medal.silver,.edition-metal.m1){--glory-medal:url('./medals/glory-silver.webp')}
+.v2 :is(.glory-glyph.bronze,.team-rank.bronze,.metal-2,.os-medal-token.b,.os-award-chip.bronze,.wm-medal.bronze,.edition-metal.m2){--glory-medal:url('./medals/glory-bronze.webp')}
+.v2 .glory-glyph{display:inline-block;width:18px;height:22.5px;flex:none;vertical-align:middle;background:var(--glory-medal) center/contain no-repeat}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-metal:before{content:'';display:inline-block;width:18px;height:23px;margin:0 4px 1px 0;vertical-align:middle;border:0;border-radius:0;background:var(--glory-medal) center/contain no-repeat}
+.v2 #results .result-grid .result-metal:before{width:20px;height:25px}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-award[data-glory-rank]{font-size:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .result-award[data-glory-rank]:before{width:30px;height:38px;margin:0}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank]{position:relative;display:inline-flex;flex-direction:column;justify-content:center;align-items:center;width:42px;min-width:42px;height:53px;padding:0;border:none;border-radius:0;box-shadow:none;background:var(--glory-medal) center/contain no-repeat}
+/* The 1, 2 and 3 are in the medal art itself; original numeric text remains in the DOM/ARIA. */
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="same"]{font-size:0;color:transparent}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="same"][data-inferred="true"]:after{content:'*';position:absolute;right:0;top:0;font:700 14px/1 Arial,sans-serif;color:#142d46}
+/* A medal need not have the same ordinal as the logged placing (e.g. historic or reallocations). */
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]{height:auto;min-height:70px;padding-top:51px;justify-content:flex-end;gap:0;background-size:42px 53px;background-position:center top;color:#233c55;font:700 12px/1 Arial,sans-serif}
+.v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]:before{content:'Plats';font:600 10px/1 Arial,sans-serif;color:#526579}
+.v2 :is(.os-medal-token.g,.os-medal-token.s,.os-medal-token.b,.os-award-chip.gold,.os-award-chip.silver,.os-award-chip.bronze):before{content:'';display:inline-block;width:14px;height:18px;flex:none;border:none;border-radius:0;background:var(--glory-medal) center/contain no-repeat}
+.v2 #details:has(.os-athlete-intro) .os-edition-breakdown{gap:4px;flex-wrap:wrap}
+.v2 #details:has(.os-athlete-intro) .os-medal-token{gap:2px}
+.v2 #worldMapPanel .wm-medal dt i{display:inline-block;width:16px;height:20px;flex:none;background:var(--glory-medal) center/contain no-repeat}
+.v2 :is(.edition-metal.m0,.edition-metal.m1,.edition-metal.m2):before{content:"";display:inline-block;width:18px;height:23px;flex:none;border:0;border-radius:0;background:var(--glory-medal) center/contain no-repeat}
+.v2 #detailBody .gameProfileMedals{gap:6px;flex-wrap:wrap}
+.v2 .game-medal-count{display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
+@media(max-width:760px){
+ .v2 #results .result-grid .result-metal:before{width:20px;height:25px;margin:0}
+ .v2 .glory-glyph{width:16px;height:20px}
+ .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank]{width:36px;min-width:36px;height:45px}
+ .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]{height:auto;min-height:63px;padding-top:44px;background-size:36px 45px}
+ .v2 #detailBody .gameProfileMedals{gap:5px}
+ .v2 :is(.edition-metal.m0,.edition-metal.m1,.edition-metal.m2):before{width:16px;height:20px}
+ .v2 :is(.os-medal-token.g,.os-medal-token.s,.os-medal-token.b):before{width:12px;height:15px}
+}
