@@ -1,5 +1,73 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "43923": {
+    "name": "Sally Gunnell",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q237074",
+    "birth": {
+      "iso": "1966-07-29",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Sally Jane Janet Gunnell (-Bigg)",
+      "Sally Jane Janet Gunnell"
+    ],
+    "curated": {
+      "title": "Sally Gunnell",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68666"
+    },
+    "photo": null
+  },
+  "53098": {
+    "name": "Colin Jackson",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q311300",
+    "birth": {
+      "iso": "1967-02-18",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Colin Ray Jackson"
+    ],
+    "curated": {
+      "title": "Colin Jackson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/69187"
+    },
+    "photo": null
+  },
+  "69221": {
+    "name": "Denise Lewis",
+    "sport": "Athletics",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q240068",
+    "birth": {
+      "iso": "1972-08-27",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Denise Lewis",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/68708"
+    },
+    "photo": null
+  },
   "23636": {
     "name": "James Cracknell",
     "sport": "Rowing",
