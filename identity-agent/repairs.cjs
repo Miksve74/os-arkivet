@@ -3,11 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&['Gold','Silver','Bronze'].includes(p.medal)&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||(p.verified_country_link===true&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
+  if(p.verified_country_link===true)assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
   const k=[p.id,p.year,p.season,p.sport,p.event].join('|');assert(!keys.has(k));keys.add(k);
  }
  return patches;
@@ -20,7 +21,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const historical=patches.filter(c=>c.country_recovery===true&&((c.year==='2020'&&c.season==='Summer')||(['2018','2022'].includes(c.year)&&c.season==='Winter')));
  const scoped=patches.filter(c=>c.verified_missing_event===true);
  const synthetic=patches.filter(c=>c.verified_synthetic_link===true);
- const ordinary=patches.filter(c=>!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c));
+ const countryLinks=patches.filter(c=>c.verified_country_link===true);
+ const ordinary=patches.filter(c=>!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -150,6 +152,23 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   syntheticAdds.push({...anchor[0],year:c.year,games:c.year+' Summer',city:c.year==='2020'?'Tokyo':'Paris',age:c.age,event:c.event,medal:c.medal,noc:c.noc,team:c.noc,correction_source:c.source});
  }
  if(!result.unresolved.length){rows.push(...syntheticAdds);result.added+=syntheticAdds.length;}
+ // Only these two exact independently verified result rows may recover an
+ // entirely missing country. No general relaxation for blank non-medal rows.
+ const countryScopes=[{"id":"148285","name":"Helen Glover","year":"2020","season":"Summer","sport":"Rowing","event":"Rowing Coxless Pairs, Women","noc":"GBR","medal":"","action":"update","source":"https://www.britishrowing.org/athlete/helen-glover/","resultFile":"2020-summer-rowing-v1.json","verified_country_link":true,"rank":4,"sex":"F","age":"34.0"},{"id":"148285","name":"Helen Glover","year":"2024","season":"Summer","sport":"Rowing","event":"Rowing Coxless Fours, Women","noc":"GBR","medal":"Silver","action":"update","source":"https://worldrowing.com/athlete/helen-glover?id=38081","resultFile":"2024-summer-rowing-v1.json","verified_country_link":true,"rank":2,"sex":"F","age":"38.0"}];
+ const countryEdits=[],countryKeys=new Set();
+ for(const c of countryLinks){
+  const reject=reason=>result.unresolved.push({correction:c,reason});
+  if(!countryScopes.some(x=>Object.keys(x).length===Object.keys(c).length&&Object.keys(x).every(k=>x[k]===c[k]))){reject('unverified named country-link scope');continue}
+  const person=rows.filter(r=>r.id===c.id&&r.year===c.year&&r.season===c.season);
+  const key=[c.id,c.year,c.event].join('|');
+  if(countryKeys.has(key)||person.length!==1||rows.some(r=>r.year===c.year&&r.season===c.season&&r.name===c.name&&r.id!==c.id)){reject('country-link identity ambiguity');continue}
+  countryKeys.add(key);const r=person[0];
+  if(!['id','name','year','season','sport','event','sex','age'].every(k=>r[k]===c[k])){reject('country-link row scope conflict');continue}
+  if(r.noc===c.noc&&r.medal===c.medal&&r.team===c.noc){result.already++;continue}
+  if(r.noc||r.medal||r.team){reject('country-link previous country or medal conflict');continue}
+  countryEdits.push([r,c]);
+ }
+ if(!result.unresolved.length)for(const [r,c] of countryEdits){r.noc=c.noc;r.medal=c.medal;r.team=c.noc;result.updated++;}
  const regular=applyVerifiedMedals(rows,ordinary);
  result.updated+=regular.updated;result.added+=regular.added;result.already+=regular.already;
  result.unresolved.push(...regular.unresolved);
