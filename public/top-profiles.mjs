@@ -1,5 +1,78 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "27193": {
+    "name": "Ronnie Delany",
+    "sport": "Athletics",
+    "nocs": [
+      "IRL"
+    ],
+    "qid": "Q734288",
+    "birth": {
+      "iso": "1935-03-06",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Ron Delany",
+      "Ronald Michael \"Ronnie\" Delany",
+      "Ronnie Delaney"
+    ],
+    "curated": {
+      "title": "Ronnie Delany",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/71519"
+    },
+    "photo": null
+  },
+  "92104": {
+    "name": "Carly Patterson",
+    "sport": "Gymnastics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q240705",
+    "birth": {
+      "iso": "1988-02-04",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Carly Rae Patterson (-Caldwell)",
+      "Carly Rae Patterson",
+      "Carly Patterson Caldwell"
+    ],
+    "curated": {
+      "title": "Carly Patterson",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/107150"
+    },
+    "photo": null
+  },
+  "39035": {
+    "name": "Justin Gatlin",
+    "sport": "Athletics",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q1652",
+    "birth": {
+      "iso": "1982-02-10",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Justin Alexander Gatlin"
+    ],
+    "curated": {
+      "title": "Justin Gatlin",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/105463"
+    },
+    "photo": null
+  },
   "100567": {
     "name": "Kate Richardson-Walsh",
     "sport": "Hockey",
