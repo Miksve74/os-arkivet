@@ -1,5 +1,93 @@
 // Identity-checked profiles. Source IDs, sport and country are verified against the archive.
 export const topProfiles={
+  "29310": {
+    "name": "Tim Don",
+    "sport": "Triathlon",
+    "nocs": [
+      "GBR"
+    ],
+    "qid": "Q956499",
+    "birth": {
+      "iso": "1978-01-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Timothy Philip \"Tim\" Don"
+    ],
+    "curated": {
+      "title": "Tim Don",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/94286"
+    },
+    "photo": null
+  },
+  "21817": {
+    "name": "KK Clark",
+    "sport": "Water Polo",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q21005386",
+    "birth": {
+      "iso": "1990-06-28",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [
+      "Caroline Archer \"KK\" Clark"
+    ],
+    "curated": {
+      "title": "KK Clark",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/132185"
+    },
+    "photo": null
+  },
+  "5612": {
+    "name": "Ben Askren",
+    "sport": "Wrestling",
+    "nocs": [
+      "USA"
+    ],
+    "qid": "Q203633",
+    "birth": {
+      "iso": "1984-07-18",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Ben Askren",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/117081"
+    },
+    "photo": null
+  },
+  "140033": {
+    "name": "Daniel Wiffen",
+    "sport": "Swimming",
+    "nocs": [
+      "IRL"
+    ],
+    "qid": "Q107562832",
+    "birth": {
+      "iso": "2001-07-14",
+      "precision": 11
+    },
+    "frontPage": false,
+    "verifiedName": true,
+    "aliases": [],
+    "curated": {
+      "title": "Daniel Wiffen",
+      "text": "",
+      "source": "https://www.olympedia.org/athletes/143924"
+    },
+    "photo": null
+  },
   "14266": {
     "name": "Tori Bowie",
     "sport": "Athletics",
