@@ -184,6 +184,15 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
  const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.equal(audit.updated,25);assert.deepEqual(audit.unresolved,[]);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,25);
  for(const bad of [raw.slice(0,-1),raw.map((r,i)=>i===0?{...r,noc:'CAN'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r),raw.map((r,i)=>i===0?{...r,age:'99.0'}:r)]){const copy=clone(bad);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,bad);}
  const broken=clone(cs);broken[0].rank=100;const copy=clone(raw);assert(applyVerifiedIdentityRepairs(copy,broken,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);
+ // Actual release ordering: Kim's already verified relay medal is a prior ledger add,
+ // so the pre-repair source contains four rows. Only the exact existing dependency may
+ // run early before inspecting five complete scopes.
+ const dependency=loadVerifiedRepairs().find(x=>x.id==='149580'&&x.year==='2026'&&x.action==='add');
+ const kimRelay=raw.find(r=>r.id==='149580'&&r.event==='Short Track Speed Skating Relay (3,000 metres), Women');const incomplete=raw.filter(r=>r!==kimRelay).concat([{...kimRelay,id:'135932',name:'Choi Min-Jeong',age:'28.0'}]);
+ const held=clone(incomplete);assert(applyVerifiedIdentityRepairs(held,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(held,incomplete);
+ const pre=clone(incomplete),verified=applyVerifiedIdentityRepairs(pre,[...cs,dependency],repairApi.applyVerifiedMedals);assert.deepEqual(verified.unresolved,[]);assert.equal(verified.updated,25);assert.equal(verified.added,1);
+ assert.equal(pre.filter(r=>r.id==='149580'&&r.noc==='KOR').length,5);
+
 }
 {const cs=loadVerifiedRepairs().filter(c=>c.verified_downie_country);assert.equal(cs.length,1);const c=cs[0],raw=[{...c,noc:'',team:''},{...c,event:'Artistic Gymnastics Balance Beam, Women',team:'GBR'},{...c,event:'Artistic Gymnastics Uneven Bars, Women',team:'GBR'}];const rs=clone(raw);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,1);assert.equal(rs[0].noc,'GBR');assert.deepEqual(rs.slice(1),raw.slice(1));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,1);
  for(const field of ['id','source','rank','noc','event','medal']){const bad=[{...c,[field]:'wrong'}],rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,bad,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
@@ -286,6 +295,11 @@ console.log('IDENTITY MERGE TESTS PASS');
  const old=ev.map((v,i)=>({id:'109758',name:'Shim Seok-Hui',year:'2014',season:'Winter',sport:c.sport,noc:'KOR',sex:'F',age:'17.0',event:"Short Track Speed Skating Women's "+v,medal:['Bronze','Silver','','Gold'][i]}));
  const newer=['1,000 metres, Women','1,500 metres, Women','500 metres, Women','Relay (3,000 metres), Women'].map((v,i)=>({...old[0],id:'135938',name:'Sim Seok-Hui',year:'2018',age:'21.0',event:'Short Track Speed Skating '+v,medal:i===3?'Gold':''}));
  const rows=[...old,...newer],rs=clone(rows);
+ const prior=loadVerifiedRepairs().find(x=>x.id==='135938'&&x.year==='2018');
+ const raw=rows.map(r=>r.id==='135938'&&r.medal==='Gold'?{...r,noc:'',team:'',medal:''}:r),restored=clone(raw);
+ const audit=applyVerifiedIdentityRepairs(restored,[c,prior],repairApi.applyVerifiedMedals);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,1);assert.equal(audit.added,1);
+ assert.deepEqual(restored.filter(r=>r.id==='135938'&&r.medal==='Gold').map(r=>r.year),['2018','2026']);
+
  assert.equal(applyVerifiedIdentityRepairs(rs,[c],repairApi.applyVerifiedMedals).added,1);
  assert.equal(rs.length,9);assert.equal(rs[8].id,'135938');assert.equal(rs[8].year,'2026');assert.equal(rs[8].medal,'Gold');assert.deepEqual(rs.slice(0,8),rows);assert.equal(applyVerifiedIdentityRepairs(rs,[c],repairApi.applyVerifiedMedals).already,1);
  for(const wrong of [rows.slice(1),[...rows,{...rs[8],id:'wrong'}],rows.map((r,i)=>i===0?{...r,medal:'Gold'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,[c],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}

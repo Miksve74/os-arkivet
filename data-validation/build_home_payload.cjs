@@ -76,6 +76,12 @@ assert.equal(records.filter(r=>r.id==='143503'&&r.year==='2022'&&r.noc==='CAN').
 assert.equal(records.filter(r=>r.id==='149580'&&r.year==='2026'&&r.noc==='KOR').length,5);
 for(const [id,n,name,q] of [['132561',10,'Yang Yang (A)','Q236282'],['132562',9,'Yang Yang (S)','Q180286']]){const rr=records.filter(r=>r.id===id);assert.equal(rr.length,n);assert(rr.every(r=>r.name===name&&!r.canonicalAthleteId));assert.equal(profiles[id].qid,q);}
 console.log('LUGE AND SHORT TRACK IDENTITIES PASS: Šics brothers 7 starts each, Huber identities separated, Shim 9 starts/5 medals, Yang A/S distinct');
+const dom=records.filter(r=>r.canonicalAthleteId==='136322');assert.equal(dom.length,2);assert(dom.every(r=>r.noc==='GBR'&&r.sport==='Skeleton'));assert.deepEqual(dom.map(r=>[r.year,r.medal]),[['2014',''],['2018','Bronze']]);
+const linn=records.filter(r=>r.canonicalAthleteId==='149044');assert.equal(linn.length,15);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>linn.filter(r=>r.medal===m).length),[1,2,0]);
+const olga=records.filter(r=>r.id==='97703');assert.equal(olga.length,10);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>olga.filter(r=>r.medal===m).length),[2,0,1]);assert(!olga.some(r=>r.year==='2006'&&r.medal==='Silver'));
+const nicolien=records.filter(r=>r.id==='106106');assert.equal(nicolien.length,5);assert(nicolien.every(r=>r.noc==='NED'&&r.sport==='Snowboarding'));assert.equal(nicolien.filter(r=>r.year==='2010'&&r.medal==='Gold').length,1);
+console.log('SKELETON AND BIATHLON IDENTITIES PASS: Dom Parsons two starts/bronze, Linn Gestblom 15 starts/3 medals, Olga disqualification retained');
+
 
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};

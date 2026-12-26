@@ -4113,7 +4113,7 @@
     {
       "id": "49145",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrg Hoffmann",
@@ -4127,7 +4127,14 @@
           "supplement": "public/results/1984-winter-luge-v1.json",
           "sourcePage": "Organising Committee official report pp. 69–70; Olympedia result 117 (identity and classification cross-check)"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Jörg Hoffmann",
+        "source": "https://www.olympedia.org/athletes/86702",
+        "independentSource": "https://www.fil-luge.org/cdn/uploads/olympic-winter-games.pdf#page=7",
+        "scope": "GDR 1984 doubles bronze / 1988 doubles gold, same exact Olympic pair Jochen Pietzsch. FIL Olympic history pp7–8; exact DOB 1963-03-15 and local two event rows."
+      }
     },
     {
       "id": "50079",
@@ -19312,5 +19319,5 @@
       ]
     }
   ],
-  "reviewedCount": 123
+  "reviewedCount": 124
 }

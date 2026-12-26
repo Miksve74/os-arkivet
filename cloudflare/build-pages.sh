@@ -43,6 +43,7 @@ node data-validation/build_world_photos.mjs --selftest
 
 node name-quality/match.cjs
 node name-quality/release-test.cjs
+python3 name-audit/test_promote.py
 node results-pipeline/import.cjs --selftest
 node identity-agent/test.cjs
 
