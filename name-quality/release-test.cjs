@@ -358,3 +358,15 @@ console.log('Batch76 exact figure names');
  const d=JSON.parse(require('fs').readFileSync('public/results/2020-summer-badminton-v1.json','utf8')),e=d.events.find(e=>e.event==='Badminton Doubles, Men'),r=e.rows.find(r=>r.id==='151384');assert.equal(link(r,d,e).id,'151384');
  console.log('SCOPED YUTA WATANABE SPLIT AND BOTH OLYMPIC BASKETBALL LINKS PASS');
 }
+{
+ const b={id:'69465',name:'Li Qian',sex:'F',noc:'CHN',season:'Summer'};
+ const original=[{...b,year:'2004',sport:'Rowing',age:'18.0',event:"Rowing Women's Lightweight Double Sculls",medal:''},{...b,year:'2020',sport:'Boxing',age:'30.0',event:'Boxing Middleweight (69-75 kilograms), Women',medal:'Silver'},{...b,year:'2024',sport:'Boxing',age:'34.0',event:'Boxing Middleweight (66-75 kilograms), Women',medal:'Gold'},{...b,id:'69466',year:'2016',sport:'Boxing',age:'26.0',event:"Boxing Women's Middleweight",medal:'Bronze'}];
+ const rs=structuredClone(original);assert.deepEqual(identityApi.applyVerifiedIdentitySplits(rs),{updated:1,already:0,unresolved:[]});assert.equal(rs[0].id,'local-rowing-104204');assert.equal(rs[0].sourceAthleteId,'69465');assert.deepEqual(rs.slice(1),original.slice(1));assert.equal(identityApi.applyVerifiedIdentitySplits(rs).already,1);
+ for(const wrong of [original.slice(1),original.slice(0,3),original.map((r,i)=>i===0?{...r,age:'19.0'}:r),[...original,{...original[0],id:'local-rowing-104204'}]]){let copy=structuredClone(wrong);assert(identityApi.applyVerifiedIdentitySplits(copy).unresolved.length);assert.deepEqual(copy,wrong);}
+ const link=new Function(html.slice(html.indexOf('function resolveScopedResultPerson('),html.indexOf('function fullResultsHTML('))+'return resolveScopedResultPerson;')();
+ const d=JSON.parse(require('fs').readFileSync('public/results/2004-summer-rowing-v1.json','utf8')),e=d.events.find(e=>e.event==="Rowing Women's Lightweight Double Sculls"),r=e.rows.find(r=>r.id==='69465');assert.equal(link(r,d,e).id,'local-rowing-104204');assert.equal(r.id,'69465');assert.equal(link({...r,rank:4},d,e).id,'69465');
+ const db=JSON.parse(require('fs').readFileSync('public/results/2024-summer-boxing-v1.json','utf8')),eb=db.events.find(e=>e.event==='Boxing Middleweight (66-75 kilograms), Women'),rb=eb.rows.find(r=>r.id==='69465');assert.equal(link(rb,db,eb).id,'69465');
+ const {applyVerifiedIdentityMerges,injectIdentityRegistry}=require('../identity-agent/merge-core.cjs');const registry=JSON.parse(require('fs').readFileSync('identity-agent/verified-merges.json','utf8'));const one={schema:1,merges:registry.merges.filter(g=>g.canonicalId==='69465')};assert.equal(applyVerifiedIdentityMerges(rs,one).mappedIds,1);assert.equal(rs.filter(r=>r.canonicalAthleteId==='69465').length,3);assert(!rs[0].canonicalAthleteId);
+ const built=injectIdentityRegistry(html,one);assert(built.indexOf('const splitAudit=applyVerifiedIdentitySplits(athletes)')<built.indexOf('const identityAudit=applyVerifiedIdentityMerges(athletes'));
+ console.log('SCOPED LI QIAN ROWING SPLIT AND BOXING MERGE PASS');
+}

@@ -52,7 +52,7 @@ function injectIdentityRegistry(html,registry,repairs=[],reallocations=[]){
  const repairPoint='const nameAudit=correctParisGymnastNames(athletes);';
  if(html.split(repairPoint).length!==2)throw Error('Result repair integration marker changed');
  html=html.replace(repairPoint,"const eventReallocationAudit=applyVerifiedEventReallocations(athletes,reviewedEventReallocations);if(eventReallocationAudit.unresolved.length)console.warn('Held event reallocations',eventReallocationAudit.unresolved);const identityRepairAudit=applyVerifiedIdentityRepairs(athletes,reviewedIdentityResultRepairs,applyVerifiedMedals);if(identityRepairAudit.unresolved.length)console.warn('Held result repairs',identityRepairAudit.unresolved);"+repairPoint);
- const merge='linkKallaRecords(athletes);linkKenderesiRecords(athletes);';
+ const merge='const splitAudit=applyVerifiedIdentitySplits(athletes);if(splitAudit.unresolved.length)throw Error(splitAudit.unresolved.join("; "));';
  if(html.split(merge).length!==2)throw Error('Archive identity integration marker changed');
  html=html.replace(merge,merge+"const identityAudit=applyVerifiedIdentityMerges(athletes,reviewedIdentityRegistry,verifiedProfileIds);if(identityAudit.held.length)console.warn('Held verified identity mappings',identityAudit.held);");
  const lookup='function openPersonById(id){const p=personIndex.get(id);';

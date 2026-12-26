@@ -521,6 +521,7 @@ function medalOnlyBadgeHTML(value){
   }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
  }
 function resolveScopedResultPerson(r,d,e){
+ if(d.year==='2004'&&d.season==='Summer'&&d.sport==='Rowing'&&e.event==="Rowing Women's Lightweight Double Sculls"&&r.id==='69465'&&r.name==='Li Qian'&&r.noc==='CHN'&&r.rank===5&&r.status==='OK'&&r.medal==='')return {...r,id:'local-rowing-104204',sourceAthleteId:'69465'};
  // Exact certified Sarajevo result row only; keep every other source link unchanged.
  if(d.year==='1984'&&d.season==='Winter'&&d.sport==='Nordic Combined'&&e.event==="Nordic Combined Men's Individual"&&r.id==='3717'&&r.name==='Espen Andersen'&&r.noc==='NOR'&&r.rank===19&&r.status==='OK'&&r.medal==='')return {...r,id:'local-nordic-83595',sourceAthleteId:'3717'};
  if(d.year==='2024'&&d.season==='Summer'&&d.sport==='Volleyball'&&e.event==='Volleyball Volleyball, Men'&&r.id==='50717'&&r.name==='Norbert Huber'&&r.noc==='POL'&&r.rank===2&&r.status==='OK'&&r.medal==='Silver')return {...r,id:'local-volleyball-155332',sourceAthleteId:'50717'};
@@ -918,8 +919,24 @@ function splitYutaWatanabe(rows){
  for(const r of candidates){r.sourceAthleteId=oldId;r.id=newId;r.nameAliases=['渡邊雄太'];result.updated++;}
  return result;
 }
+
+// Verified homonym: 1985-born rower O104204 versus 1990-born boxer O129573.
+function splitLiQian(rows){
+ const oldId='69465',newId='local-rowing-104204',name='Li Qian';
+ const raw=rows.filter(r=>r.id===oldId),old=rows.filter(r=>r.id===newId),other=rows.filter(r=>r.id==='69466');
+ const result={updated:0,already:0,unresolved:[]};if(!raw.length&&!old.length&&!other.length)return result;
+ const common=r=>r.name===name&&r.sex==='F'&&r.noc==='CHN'&&r.season==='Summer';
+ const rower=r=>common(r)&&r.sport==='Rowing'&&r.year==='2004'&&r.age==='18.0'&&r.event==="Rowing Women's Lightweight Double Sculls"&&r.medal==='';
+ const expected=[['2020','30.0','Boxing Middleweight (69-75 kilograms), Women','Silver'],['2024','34.0','Boxing Middleweight (66-75 kilograms), Women','Gold']];
+ const boxing=raw.filter(r=>r.sport==='Boxing');const correct=boxing.length===2&&expected.every(([year,age,event,medal])=>boxing.filter(r=>common(r)&&r.year===year&&r.age===age&&r.event===event&&r.medal===medal).length===1);
+ const rio=other.length===1&&other.every(r=>common(r)&&r.sport==='Boxing'&&r.year==='2016'&&r.age==='26.0'&&r.event==="Boxing Women's Middleweight"&&r.medal==='Bronze');
+ if(!correct||!rio){result.unresolved.push('Li Qian exact boxer scopes changed');return result;}
+ if(raw.length===2&&old.length===1&&rower(old[0])&&old[0].sourceAthleteId===oldId){result.already++;return result;}
+ const target=raw.filter(rower);if(raw.length!==3||old.length||target.length!==1||target[0].canonicalAthleteId){result.unresolved.push('Li Qian rowing identity scope conflict');return result;}
+ target[0].sourceAthleteId=oldId;target[0].id=newId;target[0].nameAliases=[];result.updated++;return result;
+}
 function applyVerifiedIdentitySplits(rows){
- const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows);return {updated:a.updated+b.updated+c.updated,already:a.already+b.already+c.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved]};
+ const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows);return {updated:a.updated+b.updated+c.updated+d.updated,already:a.already+b.already+c.already+d.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved]};
 }
 const archiveLoadPromise=()=>archivePromise??=loadArchive();
 const preparedArchive=null; // Replaced by the validated release build, never a mutable manifest.

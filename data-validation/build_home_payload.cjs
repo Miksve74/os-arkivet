@@ -106,6 +106,17 @@ for(const [id,[count,nocs,...medals]] of Object.entries(newCourtProfiles)){
 assert.equal(profiles['128456'].birth.precision,9);assert.equal(profiles['128456'].qid,null);
 assert(records.some(r=>r.id==='20248'&&r.sport==='Athletics'&&!r.canonicalAthleteId));
 console.log('BASKETBALL AND TABLE TENNIS PASS: 27 source briefs, three exact merged careers, two country-only rows, all medal totals unchanged');
+const liQian=records.filter(r=>r.canonicalAthleteId==='69465'),liRower=records.filter(r=>r.id==='local-rowing-104204');
+assert.equal(liQian.length,3);assert(liQian.every(r=>r.sport==='Boxing'&&r.noc==='CHN'));assert.deepEqual(['Gold','Silver','Bronze'].map(m=>liQian.filter(r=>r.medal===m).length),[1,1,1]);assert.equal(liRower.length,1);assert.equal(liRower[0].sourceAthleteId,'69465');assert.equal(liRower[0].sport,'Rowing');assert(!liRower[0].medal);assert.equal(profiles['69465'].qid,'Q26267573');assert.equal(profiles['local-rowing-104204'].qid,null);
+const boxingBriefs={'93901':2,'60445':2,'120505':2,'45190':2,'113662':2,'74128':2,'125085':3,'47990':2,'100810':2,'126737':2,'98669':2,'76972':2,'35435':2,'13332':2,'83716':2,'102324':2,'147543':1,'147528':1,'147544':1,'147545':1,'147529':1,'147527':1,'69465':3,'local-rowing-104204':1};
+for(const [id,count] of Object.entries(boxingBriefs)){const rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id),p=profiles[id];assert.equal(rr.length,count,id);assert(rr.every(r=>r.sport===p.sport&&p.nocs.includes(r.noc)),id);assert(p.curated.story.verified&&p.deferPortrait&&p.curated.story.paragraphs[0].length>70);}
+assert.equal(profiles['47990'].birth,null);assert.equal(profiles['83716'].birth.precision,9);
+for(const id of ['147543','147528','147544','147545','147529','147527']){const rr=records.find(r=>r.id===id);assert.equal(rr.name,profiles[id].name);assert(rr.nameAliases.includes(profiles[id].aliases.find(a=>['Ami','Dany Dann','Nicka','671','Victor','Phil Wizard'].includes(a))));}
+console.log('BOXING AND BREAKING ORIGINAL BRIEFS PASS: 24 exact profiles including separate Li Qian careers');
+const wrestlingBriefs={116976:[4,'SWE',2,2,0],94813:[4,'FIN',2,1,0],59021:[4,'EUN,RUS,URS,UZB',2,1,0],118056:[4,'IRI',1,2,0],91528:[3,'KOR',1,2,0],74654:[3,'KAZ,RUS',0,2,1],74926:[4,'CUB',0,2,1],125222:[2,'FIN',2,0,0],112312:[2,'USA',2,0,0],60005:[2,'PRK',2,0,0]};
+for(const [id,[count,nocs,...medals]] of Object.entries(wrestlingBriefs)){const rr=records.filter(r=>r.id===id),p=profiles[id];assert.equal(rr.length,count,id);assert(rr.every(r=>r.sport==='Wrestling'&&r.name===p.name));assert.equal([...new Set(rr.map(r=>r.noc))].sort().join(','),nocs);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rr.filter(r=>r.medal===m).length),medals);assert(p.curated.story.verified&&p.deferPortrait);}
+assert.equal(profiles['74926'].birth.precision,9);assert(records.some(r=>r.id==='94812'&&r.noc==='FIN'&&!r.canonicalAthleteId));assert(records.some(r=>r.id==='112310'&&r.noc==='ZAM'&&!r.canonicalAthleteId));
+console.log('WRESTLING BRIEFS PASS: ten careers with exact medal and NOC scope, homonyms remain separate');
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){

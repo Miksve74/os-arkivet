@@ -1,3 +1,4 @@
+import {attachMedalHeadings} from './medal-headings.mjs'
 import {mountEditionFilms} from './edition-films.mjs'
 import {mountGameDirectory} from './game-cards.mjs'
 import {verifiedTopProfile} from './top-profiles.mjs'
@@ -957,3 +958,6 @@ $('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();ed
 const initialRoute=new URL(location.href).searchParams;
 if(['media','results'].includes(initialRoute.get('view')))go(initialRoute.get('view'));
 else if(initialRoute.get('view')==='stats'||['country','person','edition','world'].some(k=>initialRoute.has(k)))archiveLoadPromise().catch(()=>{});
+
+// Run after the existing results/dossier decorators, without touching sort callbacks.
+attachMedalHeadings()

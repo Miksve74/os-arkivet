@@ -1,0 +1,22 @@
+/* Approved medal artwork in table headings; no change to cell or sort logic. */
+thead [data-medal-heading] { position:relative; white-space:nowrap; }
+thead .medal-heading-original { position:absolute!important; width:1px!important; height:1px!important; overflow:hidden!important; clip-path:inset(50%); white-space:nowrap!important; pointer-events:none; }
+thead [data-medal-heading]::before { content:none!important; display:none!important; }
+thead .medal-heading-art { --piece-w:24px; --piece-h:30px; --cluster-w:49px; --cluster-h:36px; --cluster-gap:11px; --front-y:3px; --back-y:-2px; position:relative; display:inline-block; width:var(--piece-w); height:var(--piece-h); vertical-align:middle; flex:none; }
+thead .medal-heading-total { width:var(--cluster-w);height:var(--cluster-h); }
+thead .medal-heading-piece { position:absolute; width:var(--piece-w);height:var(--piece-h); left:50%;top:50%; transform:translate(-50%,-50%); background-position:center;background-repeat:no-repeat;background-size:contain; pointer-events:none; }
+thead .medal-heading-piece-gold {background-image:url('./medals/glory-gold.webp')}
+thead .medal-heading-piece-silver {background-image:url('./medals/glory-silver.webp')}
+thead .medal-heading-piece-bronze {background-image:url('./medals/glory-bronze.webp')}
+thead .medal-heading-total .medal-heading-piece-silver {left:calc(50% - var(--cluster-gap));top:calc(50% + var(--back-y));transform:translate(-50%,-50%) rotate(-12deg);}
+thead .medal-heading-total .medal-heading-piece-bronze {left:calc(50% + var(--cluster-gap));top:calc(50% + var(--back-y));transform:translate(-50%,-50%) rotate(12deg);}
+thead .medal-heading-total .medal-heading-piece-gold {top:calc(50% + var(--front-y));z-index:1;}
+thead button[data-medal-heading] { display:inline-flex!important; align-items:center; justify-content:center; gap:1px; white-space:nowrap!important; }
+thead .medal-heading-arrow {font-size:12px;line-height:1;flex:none;}
+@media(max-width:760px){
+ thead .medal-heading-art {--piece-w:18px;--piece-h:22.5px;--cluster-w:36px;--cluster-h:27px;--cluster-gap:8px;--front-y:2px;--back-y:-1.5px}
+ thead button[data-medal-heading]::after {font-size:11px;flex:none}
+}
+@media(max-width:390px){
+ thead .medal-heading-art {--piece-w:16px;--piece-h:20px;--cluster-w:33px;--cluster-h:24px;--cluster-gap:7px;--front-y:2px;--back-y:-1px}
+}
