@@ -1634,7 +1634,7 @@
   "Weightlifting Men's Heavyweight": {
     "sport": "Weightlifting",
     "source": "https://www.olympedia.org/results/28560",
-    "reason": "Heavyweight medallist Léon Bernot is distinct from his brother Louis Bernot, who died in 1907.",
+    "reason": "Heavyweight medallist Léon Bernot is distinct from his brother Louis Bernot, who died in 1907. The existing raw ID 10756 refers to this exact historical start, not a second competitor; preserve ID and medal.",
     "remove": [
       [
         "10756",
@@ -1646,12 +1646,21 @@
     "add": [
       {
         "row": [
-          "local-olympedia-55638",
+          "10756",
           "Léon Bernot",
           "FRA",
           "Bronze"
         ],
-        "evidence": "https://www.olympedia.org/athletes/55638"
+        "evidence": "https://www.olympedia.org/athletes/55638",
+        "anchor": {
+          "event": "Weightlifting Men's Heavyweight",
+          "row": [
+            "10756",
+            "Louis Bernot",
+            "FRA",
+            "Bronze"
+          ]
+        }
       }
     ]
   },

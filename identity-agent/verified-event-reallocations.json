@@ -1924,5 +1924,45 @@
         "medal": ""
       }
     ]
+  },
+  {
+    "year": "2016",
+    "season": "Summer",
+    "sport": "Weightlifting",
+    "event": "Weightlifting Men's Middleweight",
+    "resultFile": "2016-summer-weightlifting-v1.json",
+    "source": "https://ita.sport/news/the-ita-welcomes-the-decision-of-cas-confirming-the-sanction-of-weightlifter-nijat-rahimov-for-sample-swapping/",
+    "completeMedalRoster": true,
+    "additionalSources": [
+      "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/CAS_8802___9048_Arbitral_Award.pdf",
+      "https://iwf.sport/2022/03/30/iwfs-strong-stance-against-doping-in-weightlifting/",
+      "https://www.olympedia.org/results/354317"
+    ],
+    "rows": [
+      {
+        "id": "71921",
+        "name": "Lu Xiaojun",
+        "supplementName": "Lu Xiaojun",
+        "noc": "CHN",
+        "previousMedal": "Silver",
+        "medal": "Silver"
+      },
+      {
+        "id": "51727",
+        "name": "Mohamed Ihab Youssef Ahmed Mahmoud",
+        "supplementName": "Mohamed Ihab",
+        "noc": "EGY",
+        "previousMedal": "Bronze",
+        "medal": "Bronze"
+      },
+      {
+        "id": "98495",
+        "name": "Nidzhat Aliyevich Rakhimov",
+        "supplementName": "Nidzhat Rakhimov",
+        "noc": "KAZ",
+        "previousMedal": "Gold",
+        "medal": ""
+      }
+    ]
   }
 ]
