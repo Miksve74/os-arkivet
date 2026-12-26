@@ -18,7 +18,7 @@ function yearMatch(records,birth){if(!birth)return false;const y=Number(birth.is
 const sportsPatterns={Swimming:/\bswimm(?:er|ing)\b/,Athletics:/\b(?:athletics|sprinter|runner|marathon|race walk|pole vault|long jump|high jump|shot put|discus|javelin|decathlet|heptathlet|hurdler|hammer throw)/,Gymnastics:/gymnast/,Cycling:/cyclist|cycling/,Canoeing:/canoe|kayak/,Equestrianism:/equestrian|dressage|show jump|eventing/,Wrestling:/wrestl/,Fencing:/fenc/,Shooting:/shoot|marksman/,Rowing:/rower|rowing/,Sailing:/sailor|sailing|yachtsman/,'Cross Country Skiing':/cross country ski/,'Alpine Skiing':/alpine ski/,'Ski Jumping':/ski jump/,'Nordic Combined':/nordic combined/,Biathlon:/biathl/,'Speed Skating':/speed skat/,'Short Track Speed Skating':/short track/,'Figure Skating':/figure skat/,'Ice Hockey':/ice hockey/,Curling:/curl/,Football:/football|soccer/,Hockey:/field hockey/,Basketball:/basketball/,Boxing:/boxer|boxing/,Weightlifting:/weightlift/,Judo:/judoka|judo/,Taekwondo:/taekwondo/,Tennis:/tennis/,Badminton:/badminton/,Volleyball:/volleyball/,Handball:/handball/,Bobsleigh:/bobsle|bobsled/,Luge:/luge/,Skeleton:/skeleton/,Diving:/diver|diving/,'Table Tennis':/table tennis/,Triathlon:/triathl/,Snowboarding:/snowboard/,'Freestyle Skiing':/freestyle ski/};
 function sportMatch(e,records){const d=normal(e.descriptions?.en?.value||'');return records.some(r=>(sportsPatterns[r.sport]||new RegExp('\\b'+normal(r.sport).replace(/ /g,'\\s+')+'\\b')).test(d));}
 function verifiedCandidate(e,records,name){return vals(e,'P31').some(v=>v.id==='Q5')&&nameMatch(name,e)&&yearMatch(records,dateValue(e,'P569'))&&sportMatch(e,records)&&['P8286','P5815','P3171','P1447','P3520'].some(p=>vals(e,p).length);}
-async function api(url,params,signal){const controller=new AbortController();const abort=()=>controller.abort();if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});const timer=setTimeout(abort,6500);try{const u=new URL(url);for(const [k,v] of Object.entries({format:'json',origin:'*',...params}))u.searchParams.set(k,v);const res=await fetch(u,{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',headers:{'Api-User-Agent':'OS-arkivet/0.4.33 (https://os-arkivet.web.app)'}});if(!res.ok)throw Error('API '+res.status);const j=await res.json();if(j.error)throw Error('API error');return j;}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}}
+async function api(url,params,signal,timeout=6500){const controller=new AbortController();const abort=()=>controller.abort();if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});const timer=setTimeout(abort,timeout);try{const u=new URL(url);for(const [k,v] of Object.entries({format:'json',origin:'*',...params}))u.searchParams.set(k,v);const res=await fetch(u,{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',headers:{'Api-User-Agent':'OS-arkivet/0.4.33 (https://os-arkivet.web.app)'}});if(!res.ok){const err=Error('API '+res.status);err.status=res.status;err.retryAfter=res.headers?.get?.('Retry-After');throw err;}const j=await res.json();if(j.error)throw Error('API error');return j;}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}}
 async function entities(ids,signal,props='labels|aliases|descriptions|claims|sitelinks'){const j=await api(WD,{action:'wbgetentities',ids:ids.join('|'),props,languages:'sv|en',languagefallback:1,sitefilter:'svwiki|enwiki|nowiki|commonswiki'},signal);return Object.values(j.entities||{}).filter(e=>!('missing'in e));}
 async function resolve(name,records,signal){const id=records[0]?.id;const exact=known[id];if(exact&&exact.name===name){const [e]=await entities([exact.qid],signal);return e?.id===exact.qid&&vals(e,'P31').some(v=>v.id==='Q5')?e:null;}
  if(!records.some(r=>Number(r.age)>0))return null;
@@ -38,6 +38,26 @@ export function verifiedBrief(info){
  if(story?.verified!==true||!Array.isArray(story.paragraphs)||story.paragraphs.length<1||story.paragraphs.length>3||!story.paragraphs.every(p=>typeof p==='string'&&p.trim().length>30)||!Array.isArray(story.sources)||!story.sources.length||!story.sources.every(x=>typeof x.label==='string'&&x.label.trim()&&/^https:\/\//.test(x.url||'')))return null;
  return story;
 }
+// Exact reviewed sitelinks are a primary route, not a bypass after a blocked
+// shared request. A single bounded attempt per language; never search by name.
+const reviewedArticleAttempts=new Map();let reviewedArticleBlockedUntil=0;
+function reviewedBackoff(err){const raw=err?.retryAfter||'',seconds=Number(raw),date=Date.parse(raw);return Math.max(5*60*1000,raw&&Number.isFinite(seconds)?seconds*1000:0,Number.isFinite(date)?date-Date.now():0);}
+async function reviewedArticlePrimary(info,records,signal,previous,published){
+ const now=Date.now(),key=info.qid;
+ if(now<reviewedArticleBlockedUntil||now-(reviewedArticleAttempts.get(key)||0)<5*60*1000)return previous;
+ reviewedArticleAttempts.set(key,now);if(reviewedArticleAttempts.size>80)reviewedArticleAttempts.delete(reviewedArticleAttempts.keys().next().value);
+ const pages=biographyPages({},records,info.wiki).filter(p=>['sv','en'].includes(p.lang));
+ const candidates=[];let checked=true;
+ for(const p of pages){
+  if(signal.aborted)return previous;
+  try{const j=await api('https://'+p.lang+'.wikipedia.org/w/api.php',{action:'query',titles:p.title,prop:'extracts|pageprops|info',inprop:'url',explaintext:1,exsectionformat:'wiki',formatversion:2,meta:'siteinfo',siprop:'rightsinfo'},signal,12000);
+   const a=verifiedBiography(j.query?.pages?.[0],j.query?.rightsinfo,p.lang,info.qid);if(a&&Number.isSafeInteger(a.revision)&&a.revision>0)candidates.push(a);
+  }catch(err){checked=false;if(signal.aborted)return previous;if(err.status===403||err.status===429)reviewedArticleBlockedUntil=Date.now()+reviewedBackoff(err);break;}
+ }
+ const article=fromCandidates(published?candidates.filter(a=>a.lang!==published.lang):candidates,previous,{checked,preservePrimary:!!published});
+ if(article){article.sharedAttemptAt=now;if(checked)article.sharedCheckedAt=now;await saveLocalBiography(info.qid,article);}
+ return article||previous;
+}
 async function biography(info,records,signal){
  if(!/^Q\d+$/.test(info.qid||''))return null;
  const [published,local]=await Promise.all([loadPublishedBiography(info.qid,signal),readLocalBiography(info.qid,{maxAge:Infinity})]);
@@ -46,6 +66,8 @@ async function biography(info,records,signal){
  const previous=primary?{...mergeLanguages(primary,cached),sharedCheckedAt:cached?.sharedCheckedAt??primary.sharedCheckedAt,sharedAttemptAt:cached?.sharedAttemptAt??primary.sharedAttemptAt}:null;
  const localFresh=previous&&!needsLanguages(previous);
  if(localFresh&&!needsSharedBiography(previous))return previous;
+ const exactReviewed=!!verifiedBrief(info)&&info.verifiedName===true&&info.wiki?.some(p=>['sv','en'].includes(p.lang)&&typeof p.title==='string'&&p.title.trim());
+ if(exactReviewed)return reviewedArticlePrimary(info,records,signal,previous,published);
  let shared=null,attempted=false;
  if(needsSharedBiography(previous)||!localFresh){
   attempted=true;
@@ -58,13 +80,9 @@ async function biography(info,records,signal){
  // Both verified editions are available: avoid duplicate Wikimedia calls.
  // Otherwise retain the existing direct lookup, including other languages.
  const brief=verifiedBrief(info);
- // A successful complete Worker response permits a missing-language lookup via
- // explicitly reviewed sitelinks. Incomplete/failed responses may reflect
- // upstream throttling or quota: keep the brief and do not retry Wikimedia.
- const reviewedDirect=!!brief&&shared?.complete===true&&info.verifiedName===true&&info.wiki?.length>0;
- if(!checked&&(!brief||reviewedDirect)&&!(localFresh&&!shared?.candidates.length)){
+ if(!checked&&!brief&&!(localFresh&&!shared?.candidates.length)){
   let sitelinks={};checked=true;
-  if(!brief)try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
+  try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
   const pages=biographyPages(sitelinks,records,info.wiki||[]).filter(p=>!served.has(p.lang)&&(!published||p.lang!==published.lang&&['sv','en'].includes(p.lang)));
   const direct=await Promise.all(pages.map(async p=>{
    try{

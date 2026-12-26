@@ -387,3 +387,10 @@ console.log('IDENTITY MERGE TESTS PASS');
  assert.throws(()=>applyVerifiedIdentityMerges(rr,{schema:1,merges:[{...g,members:g.members.map(m=>m.id===c.supplementId?{...m,id:'paris24-div-aus-unknown'}:m)}]}));
  console.log('ANABELLE SMITH EXACT CERTIFIED NONMEDAL PARIS SYNTHETIC LINK PASS');
 }
+{
+ const g=JSON.parse(fs.readFileSync(require('path').join(__dirname,'verified-merges.json'))).merges.find(g=>g.canonicalId==='151549');assert(g);
+ const raw=[['2004',''],['2008','Gold'],['2012','Gold'],['2016','Silver'],['2020','Gold']].map(([year,medal])=>({id:year==='2020'?'151549':'43698',name:year==='2020'?'Michaël Guigou':'Michal Yves Robert Guigou',year,season:'Summer',sport:'Handball',sex:'M',noc:'FRA',team:'France',height:'179.0',weight:'79.0',age:String(Number(year)-1982),event:"Handball Men's Handball",medal}));
+ const cp=clone(raw),map=new Map();const result=applyVerifiedIdentityMerges(cp,{schema:1,merges:[g]},map);assert.equal(result.applied.length,1);assert.equal(result.held.length,0);assert.equal(cp.length,5);assert(cp.every(r=>r.canonicalAthleteId==='151549'&&r.name==='Michaël Guigou'));assert.deepEqual(cp.map(r=>r.medal),raw.map(r=>r.medal));assert.equal(map.get('43698'),'151549');assert.equal(map.get('151549'),'151549');
+ for(const wrong of [raw.slice(1),raw.map((r,i)=>i===1?{...r,noc:'DEN'}:r),raw.map((r,i)=>i===1?{...r,sport:'Football'}:r),raw.map((r,i)=>i===1?{...r,sex:'F'}:r)]){const x=clone(wrong);assert(applyVerifiedIdentityMerges(x,{schema:1,merges:[g]}).held.length);assert.deepEqual(x,wrong);}
+ console.log('GUIGOU EXACT FIVE GAME THREE GOLD ONE SILVER MERGE PASS');
+}
