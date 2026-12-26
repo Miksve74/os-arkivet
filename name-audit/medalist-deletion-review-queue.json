@@ -5506,7 +5506,7 @@
     {
       "id": "93640",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gehnll Persson",
@@ -5532,12 +5532,19 @@
           "supplement": "public/results/1956-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/185169"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Gehnäll Persson",
+        "source": "https://www.olympedia.org/athletes/12557",
+        "independentSource": "https://sok.se/idrottare/idrottare/g/gehnall-persson.html",
+        "scope": "SWE dressage 1948 DQ individual/team, 1952 and 1956 team gold, individual 9th/4th. SOK exact DOB and six events; no medal restored 1948."
+      }
     },
     {
       "id": "95173",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Dumitru Prvulescu",
@@ -5563,7 +5570,14 @@
           "supplement": "public/results/1964-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/125266"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Dumitru Pîrvulescu",
+        "source": "https://www.olympedia.org/athletes/59810",
+        "independentSource": "https://www.cosr.ro/sportive/pirvulescu-dumitru",
+        "scope": "ROU Greco-Roman flyweight 1952/56/60G/64B; NOC exact DOB and all four Games."
+      }
     },
     {
       "id": "95748",
@@ -6206,7 +6220,7 @@
     {
       "id": "113612",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Else-Marthe Srlie Lybekk",
@@ -6220,7 +6234,14 @@
           "supplement": "public/results/2008-summer-handball-v1.json",
           "sourcePage": "https://www.olympedia.org/results/260050"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Else-Marthe Sørlie Lybekk",
+        "source": "https://www.olympedia.org/athletes/91364",
+        "independentSource": "https://archive.ihf.info/files/Uploads/Documents/8238_HB_Results_Book-team%20fair-play.pdf#page=11",
+        "scope": "NOR Sydney2000 bronze as Else-Marthe Sørlie, Beijing2008 gold as Lybekk; IHF official roster exact DOB and SNL https://snl.no/Else-Marthe_S%C3%B8rlie_Lybekk confirms both awards."
+      }
     },
     {
       "id": "114078",
@@ -6325,7 +6346,7 @@
     {
       "id": "115250",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Vasile Stng",
@@ -6351,7 +6372,14 @@
           "supplement": "public/results/1984-summer-handball-v1.json",
           "sourcePage": "https://www.olympedia.org/results/34684"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Vasile Stîngă",
+        "source": "https://www.olympedia.org/athletes/32604",
+        "independentSource": "https://www.cosrold.cosr.ro/sportiv/vasile-stanga",
+        "scope": "ROU handball 1980 and 1984 bronze; NOC exact DOB and both Games."
+      }
     },
     {
       "id": "115257",
@@ -6577,7 +6605,7 @@
     {
       "id": "117771",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Neculai aga",
@@ -6603,7 +6631,14 @@
           "supplement": "public/results/1992-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/159262"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Neculai Țaga",
+        "source": "https://www.olympedia.org/athletes/39598",
+        "independentSource": "https://worldrowing.com/athlete/10776",
+        "scope": "ROU 1992 coxed fours gold and coxed pairs bronze, 1996 eights rank7; World Rowing10776 exact DOB, height192 weight94 plus medals https://worldrowing.com/2014/09/26/next-stop-elisabeta-lipa-station/; NOC uses alternate given name Nicolae, same awards."
+      }
     },
     {
       "id": "117888",
@@ -19242,5 +19277,5 @@
       ]
     }
   ],
-  "reviewedCount": 113
+  "reviewedCount": 118
 }

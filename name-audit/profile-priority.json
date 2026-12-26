@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 708,
+    "strictQueueUnresolved": 703,
     "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31107,
+    "withoutCuratedQid": 31102,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31212
+    "withoutCuratedBiographyEvidence": 31207
   },
   "observedCases": [
     {
@@ -951,52 +951,6 @@
       ]
     },
     {
-      "id": "93640",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Gehnll Persson",
-          "candidate": "Gehnäll Persson",
-          "year": "1952",
-          "season": "Summer",
-          "noc": "SWE",
-          "sport": "Equestrianism",
-          "event": "Equestrianism Mixed Dressage, Team",
-          "medal": "Gold",
-          "supplement": "public/results/1952-summer-equestrianism-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/185146"
-        }
-      ]
-    },
-    {
-      "id": "95173",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Dumitru Prvulescu",
-          "candidate": "Dumitru Pîrvulescu",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "ROU",
-          "sport": "Wrestling",
-          "event": "Wrestling Men's Flyweight, Greco-Roman",
-          "medal": "Gold",
-          "supplement": "public/results/1960-summer-wrestling-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/124567"
-        }
-      ]
-    },
-    {
       "id": "95748",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1319,29 +1273,6 @@
       ]
     },
     {
-      "id": "113612",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Else-Marthe Srlie Lybekk",
-          "candidate": "Else-Marthe Sørlie Lybekk",
-          "year": "2008",
-          "season": "Summer",
-          "noc": "NOR",
-          "sport": "Handball",
-          "event": "Handball Women's Handball",
-          "medal": "Gold",
-          "supplement": "public/results/2008-summer-handball-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/260050"
-        }
-      ]
-    },
-    {
       "id": "114078",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1388,29 +1319,6 @@
       ]
     },
     {
-      "id": "115250",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Vasile Stng",
-          "candidate": "Vasile Stîngă",
-          "year": "1980",
-          "season": "Summer",
-          "noc": "ROU",
-          "sport": "Handball",
-          "event": "Handball Men's Handball",
-          "medal": "Bronze",
-          "supplement": "public/results/1980-summer-handball-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/34626"
-        }
-      ]
-    },
-    {
       "id": "115257",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1430,29 +1338,6 @@
           "medal": "Silver",
           "supplement": "public/results/1964-summer-water-polo-v1.json",
           "sourcePage": "https://www.olympedia.org/results/38391"
-        }
-      ]
-    },
-    {
-      "id": "117771",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Neculai aga",
-          "candidate": "Neculai Țaga",
-          "year": "1992",
-          "season": "Summer",
-          "noc": "ROU",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Pairs",
-          "medal": "Bronze",
-          "supplement": "public/results/1992-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/159234"
         }
       ]
     },
@@ -2373,6 +2258,121 @@
           "medal": "Bronze",
           "supplement": "public/results/1984-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255727"
+        }
+      ]
+    },
+    {
+      "id": "8245",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Krisztin Brtfai",
+          "candidate": "Krisztián Bártfai",
+          "year": "2000",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
+          "medal": "Bronze",
+          "supplement": "public/results/2000-summer-canoeing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/256235"
+        }
+      ]
+    },
+    {
+      "id": "8262",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Kroly Bartha",
+          "candidate": "Károly Bartha",
+          "year": "1924",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Swimming",
+          "event": "Swimming Men's 100 metres Backstroke",
+          "medal": "Bronze",
+          "supplement": "public/results/1924-summer-swimming-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/4763"
+        }
+      ]
+    },
+    {
+      "id": "8409",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Hakk Baar",
+          "candidate": "Hakkı Başar",
+          "year": "1992",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Light-Heavyweight, Greco-Roman",
+          "medal": "Silver",
+          "supplement": "public/results/1992-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/131761"
+        }
+      ]
+    },
+    {
+      "id": "8509",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Istvn Bsti",
+          "candidate": "István Básti",
+          "year": "1968",
+          "season": "Summer",
+          "noc": "HUN",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "supplement": "public/results/1968-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33814"
+        }
+      ]
+    },
+    {
+      "id": "8515",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Dsir Bastin",
+          "candidate": "Désiré Bastin",
+          "year": "1920",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "supplement": "public/results/1920-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33556"
         }
       ]
     }

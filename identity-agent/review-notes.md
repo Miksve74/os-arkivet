@@ -209,3 +209,6 @@ Five independently verified HUN name restorations; four exact QID seeds; fifth (
 
 ## Batch 69 – 2026-12-26
 Seven independently verified names and exact P8286/DOB/sport/NOC profile seeds: Józef Zapędzki, Stanisław Szozda, Beata Sokołowska-Kulesza, Mitică Pricop, Vasile Pușcașu, Mihai Țurcaș, Kjersti Tysse-Plätzer. Polish and Romanian NOCs and World Athletics verified. No identity merges or result/medal/NOC edits; 113 reviewed, 708 strict candidates unresolved.
+
+## Batch 70 – 2026-12-26
+Two verified identities: Dominique Scott-Efurd107988/139051 canonical139051, O131534/Q21622773 exact DOB1992-06-24, WA14941416 and Rio/Tokyo official results; Ben Simons110843/149728 canonical149728 O127775/Q16231547 DOB1986-11-13, BBSA and Team GB exact two starts, Beijing reserve only. One exact 2018 nonmedal GBR country repair; no medals/results altered. Five names and seven QID seeds; reviewed118/821.
