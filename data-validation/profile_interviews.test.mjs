@@ -110,7 +110,10 @@ console.log('PASS three new Swedish athlete podcasts, exact scope and embed clea
 const media427Fixtures=[
  ['152316','Volleyball','CAN','Q21622707','https://embed.acast.com/5a8ca02d06c9cec7297078bc/5d6d977b99e763c9039fcbf8',2016],
  ['137719','Gymnastics','USA','Q107344278','https://embed.acast.com/67970dff64a671b4e166ef9b/68cb71d3cc8dc6f5bdfbadbc',2020],
- ['103279','Skeleton','GBR','Q10110','https://embed.acast.com/fa9a7361-9cc3-4435-b40a-b1bf5df1b9ee/b727f323-5665-452c-872a-b1c1e3987eb5',undefined]
+ ['103279','Skeleton','GBR','Q10110','https://embed.acast.com/fa9a7361-9cc3-4435-b40a-b1bf5df1b9ee/b727f323-5665-452c-872a-b1c1e3987eb5',undefined],
+ ["65472","Athletics","GBR","Q2442716","https://embed.acast.com/678108d72d4090d8af849871/6a72206967f03d99be1e49ac",undefined],
+ ["4771","Judo","ISR","Q289453","https://embed.acast.com/6240e4c8a815db0012a1be74/6409ca0172ee790011784f3b",1992],
+ ["102964","Judo","USA","Q242201","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/664e4a4afeff1c0012e170ee",undefined]
 ];
 for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
  const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
