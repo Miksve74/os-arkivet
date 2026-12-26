@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["116592","Athletics",["SWE"],"Q547877","https://embed.acast.com/68d2f0d36f2bb8719f4928e7/69a6c8833c5d8886ec716b34",1996,"Engelska"],
+ ["138265","Athletics",["GBR"],"Q26276688","https://embed.acast.com/69937398989966fe08ad110d/6a0f2b7dd7997e788c60c499",undefined,"Engelska"],
+ ["49532","Ice Hockey",["SWE"],"Q1344532","https://embed.acast.com/683ec039a14b2948246ea34d/699d60fadc0d51c3f168139a",2006,"Svenska"],
  ["88316","Athletics",["GBR"],"Q5805","https://embed.acast.com/6317526f2e926e0013f6c304/67c9cf2422c74795c306e418",2012,"Engelska"],
  ["138344","Athletics",["GBR"],"Q541186","https://embed.acast.com/634dbce802fb89001231045a/691a49247a0043834aef26b8",undefined,"Engelska"],
  ["156489","Rowing",["NZL"],"Q41494791","https://embed.acast.com/637edd2f571c7c0011b83a32/671ab900f27beaa7698bc07a",2024,"Engelska"],
@@ -219,3 +222,6 @@ assert.equal(verifiedTopProfile([{id:"119893",canonicalAthleteId:"138344",sport:
 assert.notEqual(verifiedTopProfile([{id:"119894",sport:"Swimming",noc:"USA"}])?.qid,"Q541186");
 assert.equal(verifiedTopProfile([{id:"156238",canonicalAthleteId:"156489",sport:"Rowing",noc:"NZL"}])?.qid,"Q41494791");
 assert.notEqual(verifiedTopProfile([{id:"156328",sport:"Rowing",noc:"NZL"}])?.qid,"Q41494791");
+
+assert.equal(verifiedTopProfile([{id:"16887",canonicalAthleteId:"138265",sport:"Athletics",noc:"GBR"}])?.qid,"Q26276688");
+assert.notEqual(verifiedTopProfile([{id:"16888",sport:"Athletics",noc:"AUS"}])?.qid,"Q26276688");
