@@ -264,3 +264,17 @@ for(const id of ["117535","117627","117327","117486","133818"]){
 }
 
 console.log('Batch68 five independently verified names');
+
+for(const id of ["133986","117599","112830","96956","97612","122683","122981"]){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Silver',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Silver');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
+}
+
+console.log('Batch69 seven independently verified names');

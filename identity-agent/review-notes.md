@@ -206,3 +206,6 @@ Klára Rajnai, Éva Rakusz, Ákos Vereckei, Erzsébet Viski, Ondřej Štěpánek
 
 ## Batch 68 – 2026-12-26
 Five independently verified HUN name restorations; four exact QID seeds; fifth (György Zala) remains QID-pending. Laviai Nielsen 139293/Q28872872/O142967 DOB1996-03-13, Team GB and World Athletics14599229 confirm Tokyo heat participation, Paris mixed and women relay actual finals bronze. Paris bronzes already present in generated medal corrections; one Tokyo blank NOC/team recovered only, with existing two Paris bronze anchors and actual 400m individual GBR anchor; distinct twin Lina. No raw changes or merges. Mustafa Dağıstanlı held (UWW database DOB1932-11-03 differs).
+
+## Batch 69 – 2026-12-26
+Seven independently verified names and exact P8286/DOB/sport/NOC profile seeds: Józef Zapędzki, Stanisław Szozda, Beata Sokołowska-Kulesza, Mitică Pricop, Vasile Pușcașu, Mihai Țurcaș, Kjersti Tysse-Plätzer. Polish and Romanian NOCs and World Athletics verified. No identity merges or result/medal/NOC edits; 113 reviewed, 708 strict candidates unresolved.
