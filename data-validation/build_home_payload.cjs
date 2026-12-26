@@ -125,9 +125,14 @@ assert(records.filter(r=>r.id==='85360').every(r=>r.noc==='ITA'));assert(records
 console.log('ARCHERY BRIEFS PASS: 55 archer careers and distinct Park skater; four country-only rows, one certified nonmedal participation restored, all medal scopes retained');
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,183);
-console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 183 original source briefs including 37 previously incomplete articles');
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,184);
+console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 184 original source briefs including 37 previously incomplete articles');
 const crispin=records.filter(r=>r.canonicalAthleteId==='137468');assert.equal(crispin.length,6);assert(crispin.every(r=>r.noc==='CAN'&&r.sport==='Archery'&&!r.medal));assert.equal(new Set(crispin.map(r=>r.year)).size,4);console.log('CRISPIN DUENAS VERIFIED IDENTITY PASS: four Olympic Games, six starts, no medals');
+const mariafe=records.filter(r=>r.canonicalAthleteId==='140987');assert.equal(mariafe.length,3);assert(mariafe.every(r=>r.noc==='AUS'&&r.sport==='Volleyball'));assert.deepEqual(mariafe.map(r=>[r.year,r.medal]),[['2016',''],['2020','Silver'],['2024','']]);assert.equal(profiles['140987'].qid,'Q13560482');assert(profiles['140987'].curated.story.verified);
+console.log('MARIAFE ARTACHO DEL SOLAR VERIFIED MERGE PASS: three Games, Tokyo silver, exact Paris country only');
+const strictQueue87={'12307':['Herbert Blöcker',5,0,2,1],'26437':['Jérôme De Mayer',3,2,1,0],'42720':['Horst-Günter Gregor',6,0,3,0],'1595':['Hüseyin Akbaş',3,0,1,1],'2367':['Émile Albrecht',2,1,0,1],'4042':['José Leandro Andrade',2,2,0,0],'6244':['Ahmet Ayık',2,1,1,0],'6505':['Björn Bach',2,0,2,0]};
+for(const [id,[name,count,...medals]] of Object.entries(strictQueue87)){const rr=records.filter(r=>r.id===id);assert.equal(rr.length,count,id);assert(rr.every(r=>r.name===name),id);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rr.filter(r=>r.medal===m).length),medals,id);}
+console.log('STRICT NAME QUEUE BATCH87 PASS: eight independently verified names, all medal scopes unchanged');
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){

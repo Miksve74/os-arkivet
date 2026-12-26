@@ -330,3 +330,11 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const wrong of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===4?{...r,noc:'CHN'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
  for(const key of ['id','source','name','rank','noc','anchorRank']){const copy=clone(raw),wrong=clone(cs);wrong[0][key]='wrong';assert(applyVerifiedIdentityRepairs(copy,wrong,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);}
 }
+
+{
+ const cs=loadVerifiedRepairs().filter(c=>c.verified_artacho_country);assert.equal(cs.length,1);const c=cs[0];
+ const raw=[{...c,noc:'',team:''},{...c,year:'2020',age:'26.0',medal:'Silver',team:'AUS'},{...c,id:'5348',name:'Mariafe Artacho del Solar',year:'2016',age:'22.0',event:"Beach Volleyball Women's Beach Volleyball",team:'Australia-2'}];
+ const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,1);assert.equal(rs[0].noc,'AUS');assert.deepEqual(rs.slice(1),raw.slice(1));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,1);
+ for(const wrong of [raw.slice(1),raw.slice(0,2),[...raw,clone(raw[0])],raw.map((r,i)=>i===1?{...r,medal:'Gold'}:r),raw.map((r,i)=>i===0?{...r,noc:'PER'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
+ for(const key of ['id','source','name','rank','noc']){const copy=clone(raw),wrong=clone(cs);wrong[0][key]='wrong';assert(applyVerifiedIdentityRepairs(copy,wrong,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);}
+}
