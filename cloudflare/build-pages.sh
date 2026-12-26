@@ -32,6 +32,7 @@ node --input-type=module --check < public/athlete-profile.js
 node data-validation/test_biography_sources.mjs
 node data-validation/test_biography_translation.mjs
 node data-validation/test_biography_languages.mjs
+node data-validation/test_biography_curated_fallback.mjs
 node data-validation/test_odd_archive.cjs
 node --check public/world-map.mjs
 node data-validation/test_world_map.mjs

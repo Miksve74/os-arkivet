@@ -88,6 +88,13 @@ const carolina=records.filter(r=>r.canonicalAthleteId==='146352');assert.equal(c
 console.log('BADMINTON IDENTITIES PASS: Yuta Watanabe 3+2 independent starts, Carolina 3 Games/1 Gold and no Tokyo start');
 const pfeifer=records.filter(r=>r.canonicalAthleteId==='149660');assert.equal(pfeifer.length,4);assert.equal(new Set(pfeifer.map(r=>r.year)).size,3);assert(pfeifer.every(r=>r.noc==='GER'&&r.sport==='Skeleton'));assert.deepEqual(['Gold','Silver','Bronze'].map(m=>pfeifer.filter(r=>r.medal===m).length),[0,1,2]);assert.equal(profiles['149660'].qid,'Q1677822');assert(!profiles['136344']);
 console.log('PFEIFER IDENTITY PASS: three Games, four starts, one silver and two bronze; seed moved to canonical149660');
+const baseballBriefScopes={108056:[3,'CUB'],123219:[3,'CUB'],60446:[3,'CUB'],93754:[3,'CUB'],125907:[3,'CUB'],47980:[2,'CUB'],33328:[2,'CUB'],125296:[2,'CUB'],90816:[2,'CUB'],105157:[2,'CUB'],79003:[2,'CUB'],22799:[2,'CUB'],54522:[1,'KOR'],38336:[2,'KOR'],78893:[2,'CUB'],41623:[2,'CUB'],45427:[1,'KOR'],133203:[1,'USA'],32729:[2,'CUB'],44328:[1,'KOR'],79502:[1,'USA'],42097:[2,'CUB'],123473:[2,'CUB'],87989:[2,'CUB'],98630:[1,'CUB'],28246:[1,'CUB'],40897:[1,'KOR'],54511:[2,'KOR'],39545:[1,'USA']};
+for(const [id,[count,noc]] of Object.entries(baseballBriefScopes)){
+ const rr=records.filter(r=>r.id===id),p=profiles[id];assert.equal(rr.length,count);assert(rr.every(r=>r.noc===noc&&r.sport==='Baseball'&&r.name===p.name));assert(p.curated.story.verified&&p.curated.story.paragraphs[0].length>70&&p.curated.story.sources.some(x=>x.url.includes('olympedia.org/athletes/')));assert.equal(p.deferPortrait,true);
+}
+assert.equal(profiles['47980'].birth,null);assert.equal(profiles['87989'].birth.precision,9);assert.equal(records.filter(r=>r.id==='32729'&&r.year==='2000').length,0);
+console.log('BASEBALL BRIEFS PASS: 29 exact identities, local sourced history available without article service, all event scopes retained');
+
 
 
 

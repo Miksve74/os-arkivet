@@ -31,6 +31,13 @@ function safeImage(url){return /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wik
 const klaeboFallback={"qid":"Q19376368","birth":{"iso":"1996-10-22","precision":11},"death":null,"place":"Oslo","placeId":"","wiki":[{"lang":"sv","title":"Johannes Høsflot Klæbo"},{"lang":"no","title":"Johannes Høsflot Klæbo"},{"lang":"en","title":"Johannes Høsflot Klæbo"}],"article":null};const klaeboBiography={"intro":"Klæbo växte upp i Trondheim. Han fick sina första skidor av morfadern Kåre Høsflot som tvååring; morfadern blev senare hans tränare. Klæbo började tävla i världscupen 2016 och tog VM-brons i sprint i Lahtis 2017.","career":"Vid OS-debuten i Pyeongchang 2018 vann han tre guld. I Peking 2022 följde ytterligare två guld. På hemmaplan vid skid-VM i Trondheim 2025 vann han samtliga sex längdgrenar för herrar. Vid vinter-OS 2026 vann han återigen sex guld, från sprint till femmil.","source":"FIS: From Trondheim trails to the Olympic throne; FIS Athlete Biography, competitor 184205; Olympedia, athlete 137724."};
 function knownPhoto(qid){if(qid==='Q104346771')return {src:"https://upload.wikimedia.org/wikipedia/commons/7/78/Franjo_von_Allmen_%28SUI%29_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_downhill_-_13_%28cropped%29.jpg",file:"Franjo von Allmen (SUI) - Bormio - Alpine skiing at the 2026 Winter Olympics – Men's downhill - 13 (cropped).jpg",author:"Dispe",short:"CC0 1.0",url:"https://creativecommons.org/publicdomain/zero/1.0/",source:"https://commons.wikimedia.org/wiki/File:Franjo_von_Allmen_(SUI)_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_–_Men%27s_downhill_-_13_(cropped).jpg",credit:"Wikimedia Commons · beskuren bild från störtloppet 7 februari 2026"};if(qid!=='Q19376368')return null;return {src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg/250px-Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',file:'Johannes Høsflot Klæbo 0736.jpg',author:'Stein Langørgen',short:'CC BY 4.0',url:'https://creativecommons.org/licenses/by/4.0/',source:'https://commons.wikimedia.org/wiki/File:Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg',credit:'Wikimedia Commons · förminskad bild'};}
 function wikiPages(e){return ['sv','no','en'].map(lang=>({lang,title:e.sitelinks?.[lang+'wiki']?.title})).filter(p=>p.title);}
+// A locally authored, identity-checked brief is independent of transient article availability.
+// Require explicit reviewed source URLs; never treat an arbitrary article fragment as local history.
+export function verifiedBrief(info){
+ const story=info?.curated?.story;
+ if(story?.verified!==true||!Array.isArray(story.paragraphs)||story.paragraphs.length<1||story.paragraphs.length>3||!story.paragraphs.every(p=>typeof p==='string'&&p.trim().length>30)||!Array.isArray(story.sources)||!story.sources.length||!story.sources.every(x=>typeof x.label==='string'&&x.label.trim()&&/^https:\/\//.test(x.url||'')))return null;
+ return story;
+}
 async function biography(info,records,signal){
  if(!/^Q\d+$/.test(info.qid||''))return null;
  const [published,local]=await Promise.all([loadPublishedBiography(info.qid,signal),readLocalBiography(info.qid,{maxAge:Infinity})]);
@@ -50,7 +57,7 @@ async function biography(info,records,signal){
  let checked=shared?.complete===true&&served.size===2;
  // Both verified editions are available: avoid duplicate Wikimedia calls.
  // Otherwise retain the existing direct lookup, including other languages.
- if(!checked&&!(localFresh&&!shared?.candidates.length)){
+ if(!checked&&!verifiedBrief(info)&&!(localFresh&&!shared?.candidates.length)){
   let sitelinks={};checked=true;
   try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
   const pages=biographyPages(sitelinks,records,info.wiki||[]).filter(p=>!served.has(p.lang)&&(!published||p.lang!==published.lang&&['sv','en'].includes(p.lang)));
@@ -177,7 +184,16 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
   for(const paragraph of String(a.text||'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
  }
  const source=view?.source||a;const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källa och textlicens';src.append(sum);addLine(src,'Källa','Wikipedia: '+source.title+' · '+source.url);addLine(src,'Licens',source.license+' · '+source.licenseUrl);addLine(src,'Artikelversion',String(source.revision||''));addLine(src,'Bearbetning',source.sourceVersion===BIOGRAPHY_SOURCE_VERSION?'Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.'+(source.truncated?' Texten har kortats vid meningsgränser.':''):'Artikelutdrag, återgivet som ren text och vid behov förkortat.');if(view?.method)addLine(src,'Översättning',view.method+' · svenska · CC BY-SA enligt originalets licens.');section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
- if(!info.article&&info.curated?.story&&typeof info.curated.story.heading==='string'&&Array.isArray(info.curated.story.paragraphs)){
+ const brief=verifiedBrief(info);
+ if(!info.article&&brief){
+  title.textContent='Källgranskad kortbiografi';
+  for(const text of brief.paragraphs){const paragraph=document.createElement('p');paragraph.textContent=text;section.append(paragraph);}
+  const sources=document.createElement('details');sources.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent='Källor till kortbiografin';sources.append(sum);
+  for(const source of brief.sources)addLine(sources,source.label,source.url);
+  section.append(sources);
+  // A verified local-only identity has no reviewed remote article ID. Do not query by name.
+  if(!/^Q\d+$/.test(info.qid||''))return;
+ }else if(!info.article&&info.curated?.story&&typeof info.curated.story.heading==='string'&&Array.isArray(info.curated.story.paragraphs)){
    const {heading,paragraphs}=info.curated.story
    title.textContent=heading
    for(const text of paragraphs){
@@ -188,16 +204,16 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
    if(info.curated.source)addLine(section,'Källa','Olympedia · '+info.curated.source)
  }
  if(info.qid==='Q19376368'&&!info.article&&!info.curated){for(const txt of [klaeboBiography.intro,klaeboBiography.career]){const p=document.createElement('p');p.textContent=txt;section.append(p);}const src=document.createElement('p');src.className='note';src.textContent='Källor: '+klaeboBiography.source;section.append(src);}
- const status=document.createElement('p');status.className='note';status.textContent=articleAttempted&&!articleLoading?'Ingen ytterligare verifierad biografi tillgänglig.':'Hämtar biografi…';section.append(status);
+ if(!brief||!articleAttempted||articleLoading){const status=document.createElement('p');status.className='note';status.textContent=brief?'Hämtar fullständig artikel…':articleAttempted&&!articleLoading?'Ingen ytterligare verifierad biografi tillgänglig.':'Hämtar biografi…';section.append(status);}
  if(articleLoading||articleAttempted)return;articleLoading=true;articleAttempted=true;publishedChecked=true;
  biography(info,records,signal).then(a=>{if(!alive())return;if(a){info.article=a;writeCache(key,{...info,placeRequested:false});}}).catch(()=>{}).finally(()=>{articleLoading=false;if(alive()&&details.open)renderFacts();});}
  function renderFacts(){if(!alive())return;body.replaceChildren();const premium=root.classList.contains('os-athlete-intro');const factsRoot=premium?document.createElement('div'):body;if(premium){factsRoot.className='os-bio-facts';body.append(factsRoot);}addLine(factsRoot,'Födelseort',info?.place);addLine(factsRoot,'Längd',height);if(info){if(info.birthSourceNote)addLine(factsRoot,'Födelsedatum – källa',info.birthSourceNote+' · '+info.birthSource);renderArticle();}else{const p=document.createElement('p');p.className='note';p.textContent=request?'Fler personuppgifter hämtas om identiteten kan bekräftas.':'Inga ytterligare verifierade personuppgifter tillgängliga.';body.append(p);}if(info?.placeId&&!info.place&&!info.placeRequested){info.placeRequested=true;entities([info.placeId],signal,'labels').then(([e])=>{if(!alive())return;info.place=label(e);writeCache(key,{...info,placeRequested:false});renderFacts();}).catch(()=>{});}}
  details.addEventListener('toggle',()=>{if(details.open)renderFacts();});root.closest('dialog')?.addEventListener('close',()=>controller.abort(),{once:true});
  info=verifiedTopProfile(records);if(info){
-  const cached=readCache(key);if(cached?.qid===info.qid&&cached.article)info.article=cached.article;
-  mountProfileInterview(details,info.qid,signal);
+  const cached=readCache(key);if(/^Q\d+$/.test(info.qid||'')&&cached?.qid===info.qid&&cached.article)info.article=cached.article;
+  if(/^Q\d+$/.test(info.qid||''))mountProfileInterview(details,info.qid,signal);
   render();
-  if(!info.photo){
+  if(!info.photo&&info.deferPortrait!==true&&/^Q\d+$/.test(info.qid||'')){
    const curated=info;
    homePortrait({name,records},signal).then(photo=>{if(alive()&&photo){curated.photo=photo;render();}}).catch(()=>{});
   }
@@ -220,7 +236,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
 
 // Home rail: reuse the same identity and license checks without opening a biography.
 export async function homePortrait(person,signal=new AbortController().signal){
- const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;
+ const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;if(local&&(local.deferPortrait===true||!/^Q\d+$/.test(local.qid||'')))return null;
  const key=records[0]?.id+'|'+name,cached=readCache(key);
  if(cached?.photo)return cached.photo;
  if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');
