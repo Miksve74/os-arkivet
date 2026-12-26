@@ -6366,7 +6366,7 @@
     {
       "id": "117327",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Szab",
@@ -6392,12 +6392,19 @@
           "supplement": "public/results/1980-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255620"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "István Szabó",
+        "source": "https://www.olympedia.org/athletes/10095",
+        "independentSource": "https://olimpia.hu/szabo-istvan-75-eves",
+        "scope": "HUN canoe sprint 1972 K4, 1976 K2 bronze, 1980 K2 silver. NOC DOB and all medal history."
+      }
     },
     {
       "id": "117486",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Andrs Szente",
@@ -6423,12 +6430,19 @@
           "supplement": "public/results/1960-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255147"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "András Szente",
+        "source": "https://www.olympedia.org/athletes/10098",
+        "independentSource": "https://olimpia.hu/elhunyt-roma-ketszeres-ezustermese",
+        "scope": "HUN canoe 1960 K2 and K1 relay two silver, 1964 K4. Official NOC obituary + Hungarian national photo archive exact DOB and scope https://nemzetiarchivum.hu/photobank/item/FOTO-R2xQZWRDc25ReUtiSGZUM3ZaSHlWcWRZYXFaclQ1dFlnaFdjSm9IcWRFc3Irdjlkb0ZOSzZZamY2UUhZK1ZsWA"
+      }
     },
     {
       "id": "117535",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Mikls Szilvsy",
@@ -6454,7 +6468,14 @@
           "supplement": "public/results/1952-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/123625"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Miklós Szilvásy",
+        "source": "https://www.olympedia.org/athletes/58657",
+        "independentSource": "https://olimpia.hu/champdata/details/id/25988/m/93",
+        "scope": "HUN wrestled Greco-Roman welterweight 1948 silver, 1952 gold, 1956 rank7; NOC exact dates and sport."
+      }
     },
     {
       "id": "117599",
@@ -6490,7 +6511,7 @@
     {
       "id": "117627",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Lajos Szcs",
@@ -6516,7 +6537,14 @@
           "supplement": "public/results/1972-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33855"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Lajos Szűcs",
+        "source": "https://www.olympedia.org/athletes/25769",
+        "independentSource": "https://olimpia.hu/champdata/details/id/26084/",
+        "scope": "HUN football Mexico1968 gold/Munich1972 silver and independent NOC exact DOB. Distinct from weightlifter O55984 and other namesakes."
+      }
     },
     {
       "id": "117771",
@@ -6976,7 +7004,7 @@
     {
       "id": "133818",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gyrgy Zala",
@@ -7002,7 +7030,14 @@
           "supplement": "public/results/1996-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256132"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "György Zala",
+        "source": "https://www.olympedia.org/athletes/10118",
+        "independentSource": "https://olimpia.hu/champdata/details/id/26780/",
+        "scope": "HUN C1 1000m 1992/96 bronze, 2000 rank10. Exact NOC DOB and scope; Q1466557 lacked claims so no QID seed."
+      }
     },
     {
       "id": "133986",
@@ -19158,5 +19193,5 @@
       ]
     }
   ],
-  "reviewedCount": 74
+  "reviewedCount": 106
 }

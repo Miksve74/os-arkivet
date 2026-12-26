@@ -203,3 +203,6 @@ Aimee Fuller raw37598/136860 canonical136860, O127793/Q15711664 DOB1991-07-21, F
 
 ## Batch 67 — six medalist spelling restores
 Klára Rajnai, Éva Rakusz, Ákos Vereckei, Erzsébet Viski, Ondřej Štěpánek and Jon Rønningen verified exact P8286, DOB and sporting identity against independent NOC/IF sources. 101/821 reviewed and 720 unresolved. No medal or competition rows changed.
+
+## Batch 68 – 2026-12-26
+Five independently verified HUN name restorations; four exact QID seeds; fifth (György Zala) remains QID-pending. Laviai Nielsen 139293/Q28872872/O142967 DOB1996-03-13, Team GB and World Athletics14599229 confirm Tokyo heat participation, Paris mixed and women relay actual finals bronze. Paris bronzes already present in generated medal corrections; one Tokyo blank NOC/team recovered only, with existing two Paris bronze anchors and actual 400m individual GBR anchor; distinct twin Lina. No raw changes or merges. Mustafa Dağıstanlı held (UWW database DOB1932-11-03 differs).

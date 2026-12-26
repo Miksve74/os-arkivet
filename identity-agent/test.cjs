@@ -158,7 +158,19 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
  {const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,cs.slice(1),repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
 }
 
+
+{const cs=loadVerifiedRepairs().filter(c=>c.verified_nielsen_relay);assert.equal(cs.length,1);
+ const c=cs[0],tokyo=Object.fromEntries(['id','name','year','season','sport','event','sex','age'].map(k=>[k,c[k]]));Object.assign(tokyo,{noc:'',team:'',medal:''});
+ const paris={...tokyo,year:'2024',age:'28.0',noc:'GBR',team:'GBR',medal:'Bronze'};
+ const raw=[tokyo,{...paris,event:'Athletics 4 × 400 metres Relay, Women'},{...paris,event:'Athletics 4 × 400 metres Relay, Mixed'},{...paris,event:'Athletics 400 metres, Women',medal:''},{...paris,event:'Athletics 4 × 400 metres Relay, Women',id:'99999',name:'Lina Nielsen'}];
+ const rs=clone(raw);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,1);assert.deepEqual([rs[0].noc,rs[0].medal],['GBR','']);assert.deepEqual(rs.slice(1),raw.slice(1));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,1);
+ for(const k of ['id','name','event','year','noc','medal','rank','age','source']){const c=clone(cs);c[0][k]='wrong';const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,c,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
+ for(const rows of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===0?{...r,noc:'NOR'}:r),raw.map((r,i)=>i===1?{...r,medal:'Gold'}:r),raw.map((r,i)=>i===2?{...r,medal:''}:r),raw.map((r,i)=>i===3?{...r,noc:'NOR'}:r),[...raw,{...raw[0],id:'123456'}]]){const rs=clone(rows);assert(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,rows);}
+ {const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,[...cs,...cs],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
+}
+
 if(process.argv[2]){
+
  const {prepare,api}=require('./prepare.cjs'),rows=prepare(process.argv[2],process.argv[3]),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
  // Two independently verified display restorations change only the display
  // spelling after the exact ledger operation; preserve its original name and
@@ -167,6 +179,7 @@ if(process.argv[2]){
  const repairNameMatches=(r,c)=>r.name===c.name||(
   reviewedRepairNames.has(c.id)&&c.name===reviewedRepairNames.get(c.id)[0]&&r.name===reviewedRepairNames.get(c.id)[1]&&r.originalName===c.name&&r.nameAliases?.includes(c.name));
 
+ const nielsen=rows.filter(r=>r.id==='139293');assert.equal(nielsen.length,4);assert(nielsen.every(r=>r.noc==='GBR'));assert.equal(nielsen.filter(r=>r.medal==='Bronze').length,2);
  const relayPatches=loadVerifiedRepairs().filter(c=>c.year==='2020'&&c.season==='Summer'&&c.sport==='Swimming'&&c.source==='https://digital.la84.org/digital/collection/p17103coll8/id/87056/');
  assert.equal(relayPatches.length,124);for(const c of relayPatches)assert.equal(rows.filter(r=>r.id===c.id&&repairNameMatches(r,c)&&r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event&&r.noc===c.noc&&r.medal===c.medal).length,1);
  const trackPatches=loadVerifiedRepairs().filter(c=>c.year==='2020'&&c.sport==='Cycling'&&c.resultFile==='2020-summer-cycling-v1.json'&&c.source.includes('OG2020_CTR_ResultsBook.pdf'));assert.equal(trackPatches.length,54);for(const c of trackPatches)assert.equal(rows.filter(r=>r.id===c.id&&repairNameMatches(r,c)&&r.year===c.year&&r.season===c.season&&r.sport===c.sport&&r.event===c.event&&r.noc===c.noc&&r.medal===c.medal).length,1);

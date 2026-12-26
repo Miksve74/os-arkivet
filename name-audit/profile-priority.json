@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 720,
+    "strictQueueUnresolved": 715,
     "additionalReviewCandidates": 10954,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31120,
+    "withoutCuratedQid": 31115,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31223
+    "withoutCuratedBiographyEvidence": 31219
   },
   "observedCases": [
     {
@@ -1503,75 +1503,6 @@
       ]
     },
     {
-      "id": "117327",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Istvn Szab",
-          "candidate": "István Szabó",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
-          "medal": "Bronze",
-          "supplement": "public/results/1976-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255482"
-        }
-      ]
-    },
-    {
-      "id": "117486",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Andrs Szente",
-          "candidate": "András Szente",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
-          "medal": "Silver",
-          "supplement": "public/results/1960-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/255133"
-        }
-      ]
-    },
-    {
-      "id": "117535",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Mikls Szilvsy",
-          "candidate": "Miklós Szilvásy",
-          "year": "1948",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Wrestling",
-          "event": "Wrestling Men's Welterweight, Greco-Roman",
-          "medal": "Silver",
-          "supplement": "public/results/1948-summer-wrestling-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/123007"
-        }
-      ]
-    },
-    {
       "id": "117599",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1591,29 +1522,6 @@
           "medal": "Silver",
           "supplement": "public/results/1972-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/154283"
-        }
-      ]
-    },
-    {
-      "id": "117627",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Lajos Szcs",
-          "candidate": "Lajos Szűcs",
-          "year": "1968",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Football",
-          "event": "Football Men's Football",
-          "medal": "Gold",
-          "supplement": "public/results/1968-summer-football-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/33814"
         }
       ]
     },
@@ -1913,29 +1821,6 @@
           "medal": "Bronze",
           "supplement": "public/results/2004-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/155049"
-        }
-      ]
-    },
-    {
-      "id": "133818",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Gyrgy Zala",
-          "candidate": "György Zala",
-          "year": "1992",
-          "season": "Summer",
-          "noc": "HUN",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Singles, 1,000 metres",
-          "medal": "Bronze",
-          "supplement": "public/results/1992-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256002"
         }
       ]
     },
@@ -2373,6 +2258,121 @@
           "medal": "Bronze",
           "supplement": "public/results/1952-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/123581"
+        }
+      ]
+    },
+    {
+      "id": "5834",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "smet Atl",
+          "candidate": "İsmet Atlı",
+          "year": "1960",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Light-Heavyweight, Freestyle",
+          "medal": "Gold",
+          "supplement": "public/results/1960-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/124486"
+        }
+      ]
+    },
+    {
+      "id": "6284",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Kazm Ayvaz",
+          "candidate": "Kazım Ayvaz",
+          "year": "1964",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Lightweight, Greco-Roman",
+          "medal": "Gold",
+          "supplement": "public/results/1964-summer-wrestling-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/125396"
+        }
+      ]
+    },
+    {
+      "id": "6494",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Juraj Baa",
+          "candidate": "Juraj Bača",
+          "year": "2004",
+          "season": "Summer",
+          "noc": "SVK",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "medal": "Bronze",
+          "supplement": "public/results/2004-summer-canoeing-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/256352"
+        }
+      ]
+    },
+    {
+      "id": "6839",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Jrgen Bhringer",
+          "candidate": "Jürgen Bähringer",
+          "year": "1980",
+          "season": "Summer",
+          "noc": "GDR",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "supplement": "public/results/1980-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33934"
+        }
+      ]
+    },
+    {
+      "id": "6876",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Laimut Baikauskait",
+          "candidate": "Laimutė Baikauskaitė",
+          "year": "1988",
+          "season": "Summer",
+          "noc": "URS",
+          "sport": "Athletics",
+          "event": "Athletics Women's 1,500 metres",
+          "medal": "Silver",
+          "supplement": "public/results/1988-summer-athletics-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/63748"
         }
       ]
     }

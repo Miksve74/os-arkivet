@@ -3,14 +3,19 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
+  }
+  if(p.verified_nielsen_relay===true){
+   const paris=JSON.parse(fs.readFileSync('public/results/2024-summer-athletics-v1.json','utf8'));
+   for(const event of ['Athletics 4 × 400 metres Relay, Women','Athletics 4 × 400 metres Relay, Mixed'])assert.equal(paris.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc==='GBR'&&r.medal==='Bronze'&&r.rank===3&&r.status==='OK'&&r.historicalDetail==='Final').length,1,'Exact Paris relay medal anchor');
+   assert.equal(paris.events.filter(e=>e.event==='Athletics 400 metres, Women').flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc==='GBR'&&r.medal===''&&r.rank===null&&r.status==='AC').length,1,'Exact Paris individual participant anchor');
   }
   const k=[p.id,p.year,p.season,p.sport,p.event].join('|');assert(!keys.has(k));keys.add(k);
  }
@@ -27,7 +32,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const countryLinks=patches.filter(c=>c.verified_country_link===true);
  const historicalNoc=patches.filter(c=>c.verified_historical_noc===true);
  const countryPair=patches.filter(c=>c.verified_country_pair===true);
- const ordinary=patches.filter(c=>!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const nielsen=patches.filter(c=>c.verified_nielsen_relay===true);
+ const ordinary=patches.filter(c=>!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -224,6 +230,27 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;result.updated++;}else result.already++;}
  }
 
+
+ // Exact Laviai Nielsen ID 139293; Tokyo heat participation rank5, no medal.
+ // Existing Paris bronze medals are already corrected by the medal ledger:
+ // require both and the individual anchor, never duplicate those awards.
+ const nielsenScope={"id":"139293","name":"Laviai Nielsen","season":"Summer","sport":"Athletics","noc":"GBR","action":"update","sex":"F","verified_nielsen_relay":true,"year":"2020","event":"Athletics 4 × 400 metres Relay, Women","medal":"","rank":5,"age":"24.0","source":"https://worldathletics.org/competition/calendar-results/results/7132391?eventId=204596&gender=W","resultFile":"2020-summer-athletics-v1.json"};
+ if(nielsen.length){
+  const valid=nielsen.length===1&&Object.keys(nielsen[0]).length===Object.keys(nielsenScope).length&&Object.keys(nielsenScope).every(k=>nielsen[0][k]===nielsenScope[k]);
+  const person=rows.filter(r=>r.id==='139293'&&['2020','2024'].includes(r.year)&&r.season==='Summer');
+  const same=(r,year,age)=>r.id==='139293'&&r.name==='Laviai Nielsen'&&r.year===year&&r.season==='Summer'&&r.sport==='Athletics'&&r.sex==='F'&&r.age===age;
+  const anchor=(event,medal)=>person.filter(r=>same(r,'2024','28.0')&&r.event===event&&r.noc==='GBR'&&r.team==='GBR'&&r.medal===medal);
+  const target=person.filter(r=>same(r,'2020','24.0')&&r.event===nielsenScope.event);
+  let error='';
+  if(!valid||person.length!==4||target.length!==1||anchor('Athletics 400 metres, Women','').length!==1||anchor('Athletics 4 × 400 metres Relay, Women','Bronze').length!==1||anchor('Athletics 4 × 400 metres Relay, Mixed','Bronze').length!==1||rows.some(r=>['2020','2024'].includes(r.year)&&r.season==='Summer'&&r.name==='Laviai Nielsen'&&r.id!=='139293'))error='incomplete or altered Laviai Nielsen Olympic scope';
+  if(!error){
+   const r=target[0];
+   if(r.noc==='GBR'&&r.team==='GBR'&&r.medal==='')result.already++;
+   else if(r.noc||r.medal||r.team)error='Nielsen prior country or medal conflict';
+   else if(!result.unresolved.length){r.noc='GBR';r.team='GBR';result.updated++;}
+  }
+  if(error)result.unresolved.push({reason:error});
+ }
  const regular=applyVerifiedMedals(rows,ordinary);
  result.updated+=regular.updated;result.added+=regular.added;result.already+=regular.already;
  result.unresolved.push(...regular.unresolved);
