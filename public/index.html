@@ -521,6 +521,7 @@ function medalOnlyBadgeHTML(value){
   }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
  }
 function resolveScopedResultPerson(r,d,e){
+ if(d.year==='2022'&&d.season==='Winter'&&d.sport==='Speed Skating'&&r.id==='91596'&&r.name==='Park Seong-Hyeon'&&r.noc==='KOR'&&r.status==='OK'&&r.medal===''&&((e.event==='Speed Skating 1,500 metres, Men'&&r.rank===21)||(e.event==='Speed Skating Team Pursuit (8 laps), Men'&&r.rank===6&&r.historicalDetail==='Deltog i final')))return {...r,id:'local-speedskating-148599',sourceAthleteId:'91596'};
  if(d.year==='2004'&&d.season==='Summer'&&d.sport==='Rowing'&&e.event==="Rowing Women's Lightweight Double Sculls"&&r.id==='69465'&&r.name==='Li Qian'&&r.noc==='CHN'&&r.rank===5&&r.status==='OK'&&r.medal==='')return {...r,id:'local-rowing-104204',sourceAthleteId:'69465'};
  // Exact certified Sarajevo result row only; keep every other source link unchanged.
  if(d.year==='1984'&&d.season==='Winter'&&d.sport==='Nordic Combined'&&e.event==="Nordic Combined Men's Individual"&&r.id==='3717'&&r.name==='Espen Andersen'&&r.noc==='NOR'&&r.rank===19&&r.status==='OK'&&r.medal==='')return {...r,id:'local-nordic-83595',sourceAthleteId:'3717'};
@@ -935,8 +936,29 @@ function splitLiQian(rows){
  const target=raw.filter(rower);if(raw.length!==3||old.length||target.length!==1||target[0].canonicalAthleteId){result.unresolved.push('Li Qian rowing identity scope conflict');return result;}
  target[0].sourceAthleteId=oldId;target[0].id=newId;target[0].nameAliases=[];result.updated++;return result;
 }
+
+// Exact independent Olympedia O102820 (1983-born female archer) and O148599
+// (1999-born male skater), World Archery1754 and ISU athlete record.
+// The skater's official certified 2022 team pursuit result is rank 6 (final
+// participation explicitly recorded), absent from the source participant CSV.
+function splitParkSeongHyeon(rows){
+ const oldId='91596',newId='local-speedskating-148599',oldName='Park Seong-Hyeon',archerName='Park Seong-hyeon',skaterName='Seonghyeon Park';
+ const raw=rows.filter(r=>r.id===oldId),old=rows.filter(r=>r.id===newId);const result={updated:0,already:0,unresolved:[]};if(!raw.length&&!old.length)return result;
+ const base=r=>[oldName,archerName,skaterName].includes(r.name)&&r.noc==='KOR';
+ const archer=r=>base(r)&&r.sex==='F'&&r.season==='Summer'&&r.sport==='Archery';
+ const expected=[['2004','21.0',"Archery Women's Individual",'Gold'],['2004','21.0',"Archery Women's Team",'Gold'],['2008','25.0',"Archery Women's Individual",'Silver'],['2008','25.0',"Archery Women's Team",'Gold']];
+ const arch=raw.filter(archer),valid=arch.length===4&&expected.every(([year,age,event,medal])=>arch.filter(r=>r.year===year&&r.age===age&&r.event===event&&r.medal===medal).length===1);
+ const skater=r=>base(r)&&r.sex==='M'&&r.season==='Winter'&&r.sport==='Speed Skating'&&r.year==='2022'&&r.age==='22.0'&&r.medal==='';
+ const individual='Speed Skating 1,500 metres, Men',team='Speed Skating Team Pursuit (8 laps), Men';
+ if(!valid){result.unresolved.push('Park Seong-hyeon exact archer scope conflict');return result;}
+ if(raw.length===4&&old.length===2&&old.every(r=>skater(r)&&r.sourceAthleteId===oldId)&&old.filter(r=>r.event===individual).length===1&&old.filter(r=>r.event===team&&r.rank===6&&r.verifiedResultSource==='results/2022-winter-speed-skating-v2.json').length===1){result.already+=2;return result;}
+ const target=raw.filter(r=>skater(r)&&r.event===individual);
+ if(raw.length!==5||old.length||target.length!==1||target[0].canonicalAthleteId||rows.some(r=>r.id!==oldId&&r.year==='2022'&&r.sport==='Speed Skating'&&r.noc==='KOR'&&[oldName,archerName,skaterName].includes(r.name))){result.unresolved.push('Park Seong-hyeon exact skater scope conflict');return result;}
+ const r=target[0];r.sourceAthleteId=oldId;r.id=newId;r.name=skaterName;r.originalName=oldName;r.nameAliases=[oldName,archerName];result.updated++;
+ rows.push({...r,event:team,rank:6,verifiedResultSource:'results/2022-winter-speed-skating-v2.json',source:'https://www.isu-skating.com/en/speed-skating/skaters/seonghyeon-park/'});result.updated++;return result;
+}
 function applyVerifiedIdentitySplits(rows){
- const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows);return {updated:a.updated+b.updated+c.updated+d.updated,already:a.already+b.already+c.already+d.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved]};
+ const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows),e=splitParkSeongHyeon(rows);return {updated:a.updated+b.updated+c.updated+d.updated+e.updated,already:a.already+b.already+c.already+d.already+e.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved,...e.unresolved]};
 }
 const archiveLoadPromise=()=>archivePromise??=loadArchive();
 const preparedArchive=null; // Replaced by the validated release build, never a mutable manifest.

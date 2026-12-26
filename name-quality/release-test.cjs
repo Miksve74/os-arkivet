@@ -370,3 +370,12 @@ console.log('Batch76 exact figure names');
  const built=injectIdentityRegistry(html,one);assert(built.indexOf('const splitAudit=applyVerifiedIdentitySplits(athletes)')<built.indexOf('const identityAudit=applyVerifiedIdentityMerges(athletes'));
  console.log('SCOPED LI QIAN ROWING SPLIT AND BOXING MERGE PASS');
 }
+{
+ const b={id:'91596',name:'Park Seong-Hyeon',sex:'F',noc:'KOR',season:'Summer',sport:'Archery'};
+ const original=[...['2004','2008'].flatMap(year=>["Archery Women's Individual","Archery Women's Team"].map((event,i)=>({...b,year,age:year==='2004'?'21.0':'25.0',event,medal:year==='2008'&&i===0?'Silver':'Gold'}))),{...b,sex:'M',year:'2022',season:'Winter',sport:'Speed Skating',age:'22.0',event:'Speed Skating 1,500 metres, Men',medal:''}];
+ const rs=structuredClone(original);assert.deepEqual(identityApi.applyVerifiedIdentitySplits(rs),{updated:2,already:0,unresolved:[]});assert.deepEqual(rs.slice(0,4),original.slice(0,4));assert.equal(rs[4].id,'local-speedskating-148599');assert.equal(rs[4].sourceAthleteId,'91596');assert.equal(rs[5].rank,6);assert.equal(rs[5].event,'Speed Skating Team Pursuit (8 laps), Men');assert(rs.slice(4).every(r=>!r.medal&&r.sex==='M'&&r.sport==='Speed Skating'));assert.equal(identityApi.applyVerifiedIdentitySplits(rs).already,2);
+ for(const wrong of [original.slice(1),original.slice(0,4),original.map((r,i)=>i===4?{...r,age:'23.0'}:r),[...original,{...original[4],id:'local-speedskating-148599'}]]){let copy=structuredClone(wrong);assert(identityApi.applyVerifiedIdentitySplits(copy).unresolved.length);assert.deepEqual(copy,wrong);}
+ const link=new Function(html.slice(html.indexOf('function resolveScopedResultPerson('),html.indexOf('function fullResultsHTML('))+'return resolveScopedResultPerson;')();const d=JSON.parse(require('fs').readFileSync('public/results/2022-winter-speed-skating-v2.json','utf8'));
+ for(const [event,rank] of [['Speed Skating 1,500 metres, Men',21],['Speed Skating Team Pursuit (8 laps), Men',6]]){const e=d.events.find(e=>e.event===event),r=e.rows.find(r=>r.id==='91596');assert.equal(r.rank,rank);assert.equal(link(r,d,e).id,'local-speedskating-148599');assert.equal(r.id,'91596');assert.equal(link({...r,rank:99},d,e).id,'91596');if(rank===6){assert.equal(r.historicalDetail,'Deltog i final');assert.equal(link({...r,historicalDetail:'Reserv'},d,e).id,'91596');}}
+ console.log('SCOPED PARK ARCHERY/SPEED SKATING SPLIT AND MISSING CERTIFIED NONMEDAL TEAM START PASS');
+}
