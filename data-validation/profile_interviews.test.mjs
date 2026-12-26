@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["18598","Boxing",["IRL"],"Q936726","https://embed.acast.com/f0d0e955-d586-4daf-a1ca-b788905f4ca4/677be9e2bc1fb61202f744d3",undefined,"Engelska"],
+ ["109724","Boxing",["USA"],"Q452598","https://embed.acast.com/5f8c6c72e2e6c303ad6fc33d/6250062f8bd0c20012ec1143",undefined,"Engelska"],
+ ["137873","Equestrianism",["AUS","USA"],"Q364494","https://embed.acast.com/7b53a94e-0d15-4ffe-92bd-93bab69a181a/5826866e-3acf-4c42-abf4-1edeae808609",undefined,"Engelska"],
  ["145128","Sport Climbing",["GBR"],"Q102347211","https://embed.acast.com/66742ffe6a132c0011c1108a/668e9fd892536da325b5310b",undefined,"Engelska"],
  ["143006","Cycling",["GBR"],"Q254811","https://embed.acast.com/66742ffe6a132c0011c1108a/667430047cd9830012e2c477",undefined,"Engelska"],
  ["832","Boxing",["GBR"],"Q441314","https://embed.acast.com/67976e65ec3194f0e081e34e/67bc92ccb63437eabc3b4486",undefined,"Engelska"],

@@ -373,3 +373,7 @@ All 24 exact differences independently certified; complete medal roster includes
 - Weightlifting Women's Super-Heavyweight: 53634 none→Bronze, 59501 Bronze→none; https://iwf.sport/2016/11/28/update-on-reanalysis-2/, https://en.yna.co.kr/view/AEN20240423004800315, https://digital.la84.org/digital/api/collection/p17103coll8/id/85164/download#page=29, https://www.olympedia.org/results/331108.
 
 Primary Kazakhstan NOC 25 May 2024 actual silver medal ceremony supersedes earlier Olympedia bronze at rank2, confirmed independently by two Kazakhstan government sources. Only this one certified row medal and event source/note amended; all other historical result rows, ranks and scores retained. Aggregate KAZ 2012 exact 3G1S7B11→3G2S6B11; no other medal-table numeric edits or raw source changes.
+
+## Batch 118: Phillip Dutton exact Tokyo team NOC
+
+Dutton 137873 Tokyo 2020 team eventing USA rank6 score125.8, official result book https://digital.la84.org/digital/api/collection/p17103coll8/id/89698/download#page=140 . Exact same name/age/ID individual rank21 score54.1 USA page160 and existing 30918 older ten AUS/USA 2G1B rows. Restore only NOC/team from blank to USA on actual certified nonmedal team row, preserve all other fields and now exact canonical merge with USA scope.
