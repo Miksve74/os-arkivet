@@ -1,7 +1,7 @@
 // Canonical navigation is independent from the archive's legacy data modes.
 export const primaryLinks=Object.freeze({games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat & statistik',media:'Media'})
 export const sections=Object.freeze({
- games:[['games','Alla spel'],['world','Världskartan'],['1912-Summer','Stockholm 1912']],
+ games:[['games','Alla spel'],['world','Världskartan']],
  sports:[['sports','Alla sporter'],['forgotten','Glömda OS-grenar']],
  nations:[['nations','Alla länder'],['sweden','Mitt OS-land']],
  people:[['people','Alla idrottare'],['winners','Medaljörer']],

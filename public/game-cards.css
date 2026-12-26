@@ -24,14 +24,15 @@
 @media(max-width:630px){.v2 main[data-game-view=directory] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-game-view=directory] .os-game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-game-copy{padding:10px;min-height:75px}.v2 .os-game-copy strong{font-size:15px}.v2 .os-game-copy small{font-size:11.5px}.v2 .os-game-season{font-size:9px;top:6px;left:6px}.v2 .os-game-credit{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.v2 main[data-game-view=directory] button.os-game-card{transition:none}}
 
-/* Directory controls: understated disclosure rows without browser arrow markers. */
-.v2 main[data-game-view=directory] #gameTools .gameSection{margin:10px 0;padding:0 15px;border:1px solid #d6e0ec;border-radius:8px;background:#fff;box-shadow:none}
-.v2 main[data-game-view=directory] #gameTools .gameSection>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:50px;padding:12px 0;list-style:none;color:#142d4b;font-size:15px;font-weight:700;line-height:1.35;cursor:pointer}
+/* Premium full-width Olympic directory disclosures; native details keep keyboard and open state. */
+.v2 main[data-game-view=directory] #gameTools .gameSection{margin:12px 0;padding:0;border:1px solid #d6e0ec;border-radius:8px;background:#fff;box-shadow:none}
+.v2 main[data-game-view=directory] #gameTools .gameSection>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:14px 18px;list-style:none;color:#fff;background:linear-gradient(110deg,#102945,#183e64);border-radius:7px;font:700 clamp(15px,1.8vw,18px)/1.35 Arial,sans-serif;cursor:pointer}
 .v2 main[data-game-view=directory] #gameTools .gameSection>summary::-webkit-details-marker{display:none}
 .v2 main[data-game-view=directory] #gameTools .gameSection>summary::marker{content:""}
-.v2 main[data-game-view=directory] #gameTools .gameSection>summary::after{content:"Visa";color:#0752a5;font-size:13px;font-weight:600;flex-shrink:0}
-.v2 main[data-game-view=directory] #gameTools .gameSection[open]>summary{border-bottom:1px solid #e1e8f0}
-.v2 main[data-game-view=directory] #gameTools .gameSection[open]>summary::after{content:"Dölj"}
-.v2 main[data-game-view=directory] #gameTools .gameSection>summary:hover::after{text-decoration:underline}
-.v2 main[data-game-view=directory] #gameTools .gameSection>summary:focus-visible{outline:2px solid #196dc6;outline-offset:3px}
+.v2 main[data-game-view=directory] #gameTools .gameSection>summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);flex:none;margin:0 3px 4px 0}
+.v2 main[data-game-view=directory] #gameTools .gameSection[open]>summary{border-radius:7px 7px 0 0}
+.v2 main[data-game-view=directory] #gameTools .gameSection[open]>summary::after{transform:rotate(225deg);margin:4px 3px 0 0}
+.v2 main[data-game-view=directory] #gameTools .gameSection>summary:hover{background:#1d4976}
+.v2 main[data-game-view=directory] #gameTools .gameSection>summary:focus-visible{outline:3px solid #196dc6;outline-offset:3px}
 .v2 main[data-game-view=directory] #gameTools .gameSection[open]{padding-bottom:12px}
+.v2 main[data-game-view=directory] #gameTools .gameSection>:not(summary){margin-left:15px;margin-right:15px}

@@ -34,7 +34,7 @@ article{background:#061a30 center 32%/cover;color:white;position:relative;paddin
 h1{font-size:clamp(42px,10.5vw,145px);margin:0 0 3vw;line-height:.88;max-width:90%;overflow-wrap:normal;text-shadow:0 2px 12px #0006}h1[data-long=true]{font-size:clamp(34px,7vw,100px)}.hero-year{display:block}
 #cta{background:white;color:black;border-radius:60px;padding:12px 22px;font-size:clamp(16px,2vw,24px)}
 .arrows{position:absolute;bottom:1%;left:var(--pad);right:var(--pad);gap:10px}
- .arrows button{font-size:32px;width:46px;flex:none;color:white;background:#09192e88;border:1px solid #ffffff55;border-radius:4px;line-height:1}.arrows button:disabled{opacity:.35;cursor:default}.hero-picker{display:flex;align-items:center;gap:8px;min-width:0;flex:1}.hero-picker select{font:700 14px Arial,sans-serif;max-width:100%;min-width:0;width:min(100%,240px);height:40px;padding:4px 8px;color:white;background:#06172dcc;border:1px solid #ffffff66;border-radius:4px}.hero-picker select option{background:#102641;color:#fff}.hero-picker output{font-size:12px;white-space:nowrap;display:inline-block;color:white;font-variant-numeric:tabular-nums}
+ .arrows button{font-size:32px;width:46px;flex:none;color:white;background:#09192e88;border:1px solid #ffffff55;border-radius:4px;line-height:1}.arrows button:disabled{opacity:.35;cursor:default}.hero-picker{display:flex;align-items:center;gap:8px;min-width:0;flex:1}.hero-picker select{font:700 14px Arial,sans-serif;max-width:100%;min-width:0;width:min(100%,240px);height:40px;padding:4px 8px;color:white;background:#06172dcc;border:1px solid #ffffff66;border-radius:4px}.hero-picker select option{background:#102641;color:#fff}
 small{margin-left:auto;font-size:12px;text-shadow:0 1px 4px #000;background:#0006;padding:3px;white-space:nowrap}
 h2{font-size:clamp(27px,4.4vw,55px);letter-spacing:-.045em;margin:2.5vw 0 1.6vw}
 .row{gap:1.6vw}.row button{flex:1;min-width:0;font-size:clamp(14px,2.4vw,29px)}
@@ -51,7 +51,7 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 .features small{position:absolute;top:12px;right:12px;font:11px Arial;text-transform:none}
 @media(max-width:680px){.features{grid-template-columns:1fr}}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
-@media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker output{display:none}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
+@media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
 nav{position:relative}
 nav input[type=search]{border:1px solid #ccd6e2;border-radius:7px;background:#f4f7fa;color:#081d37;min-height:44px;padding:10px 14px}
 nav input[type=search]:focus{background:white;outline:2px solid #0052ae;outline-offset:1px}
@@ -125,15 +125,20 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 <nav id="section-nav" aria-label="Inom vald avdelning" hidden></nav>
 <div id="notice" role="status"></div>
 <div id="home">
-<article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
+<article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
 <section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
 <div class="features">
-<button data-go="results"><img src="./sport-images/athletics.webp" alt="" loading="lazy">Tävlingsresultat</button>
+<button data-go="results"><img src="${sportPhoto('Athletics')}" alt="" loading="lazy" decoding="async">Tävlingsresultat</button>
 <button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">Senaste media</button>
 </div></section>
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
+// Artwork is decorative; a network or decode failure leaves the labelled, dark card usable.
+for(const image of ui.querySelectorAll('.features img')){
+ image.addEventListener('error',()=>image.remove(),{once:true})
+ if(image.complete&&!image.naturalWidth)image.remove()
+}
 // The classic archive opens world=1 on load; reveal its containing view in V2 too.
 const directWorld=new URLSearchParams(location.search).get('world')==='1'
 main.hidden=!directWorld
@@ -143,17 +148,29 @@ attachDossiers($('detailBody'))
 window.osDossiersReady=true
 const theme=document.createElement('link')
 theme.rel='stylesheet'
-theme.href='./olympic.css?v=glory-medals-1'
+theme.href='./olympic.css?v=nav3-chart-1'
 document.head.append(theme)
 const topbar=document.createElement('div')
 topbar.id='sectionTop'
-const back=document.createElement('button')
-back.textContent='← Startsidan'
-back.onclick=()=>get('#logo').click()
-topbar.append($('heading'),back)
+topbar.append($('heading'))
 main.prepend(topbar)
 get('#credits').style.overflowWrap='anywhere'
 main.querySelector('footer').before($('coveragePanel'),$('status'))
+// Technical coverage and validation remain available internally; omit the obsolete public panel.
+$('coveragePanel').hidden=true
+const archiveStatus=$('status')
+function showArchiveStatus(){
+ // Retain genuine loading and incomplete/error messages; omit the redundant successful-import line.
+ archiveStatus.hidden=/^\d[\d\s]* unika idrottare · /.test(archiveStatus.textContent)
+}
+new MutationObserver(showArchiveStatus).observe(archiveStatus,{childList:true,characterData:true,subtree:true})
+showArchiveStatus()
+for(const item of $('gameTools').querySelectorAll('details.gameSection')){
+ const summary=item.querySelector('summary')
+ if(item.querySelector('#futureGames'))summary.textContent='Kommande olympiska spel'
+ const sync=()=>summary.setAttribute('aria-expanded',String(item.open))
+ item.addEventListener('toggle',sync);sync()
+}
 const resultPage=document.createElement('div')
 resultPage.hidden=true;resultPage.id='result-page';resultPage.setAttribute('role','main')
 const mediaPage=document.createElement('div')
@@ -268,10 +285,9 @@ function slide(n){
  year.textContent=s.year
  title.append(year)
  title.dataset.long=String(city.split(/[- ]/).some(w=>w.length>12)||city.length>18)
- get('#cta').textContent=(s.id==='2026-Winter'?'Visa resultat':'Utforska spelen')+' →'
+ get('#cta').textContent='Utforska spelen →'
  get('#cta').dataset.go=s.id
  picker.value=String(index)
- get('#hero-count').textContent=(index+1)+' / '+slides.length
  get('[data-step="-1"]').disabled=index===0
  get('[data-step="1"]').disabled=index===slides.length-1
  article.dataset.edition=s.id

@@ -33,8 +33,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  const hero=el('header','media-hero'),heading=el('h1','','Media'),subtitle=el('p','','Olympiska ögonblick, dokumentärer, intervjuer och poddar')
  const heroCopy=el('div','media-hero-copy');heroCopy.append(heading,subtitle);hero.append(heroCopy,el('small','media-ai','AI-illustration'))
  const content=el('section','media-content')
- const header=el('div','media-toolbar'),tabs=el('div','media-tabs'),homeButton=el('button','media-back','← Startsidan')
- homeButton.type='button';homeButton.onclick=home;header.append(tabs,homeButton)
+ const header=el('div','media-toolbar'),tabs=el('div','media-tabs');header.append(tabs)
  let kind=''
  const types=[['','Allt'],['clip','OS-klipp'],['documentary','Dokumentärer'],['interview','Intervjuer'],['podcast','Poddar']]
  for(const [key,name] of types){const b=el('button','',name);b.type='button';b.dataset.kind=key;b.setAttribute('aria-pressed',String(!key));b.onclick=()=>{kind=key;for(const tab of tabs.children)tab.setAttribute('aria-pressed',String(tab===b));render()};tabs.append(b)}

@@ -1,4 +1,4 @@
-const C='os-arkivet-premium-50';
+const C='os-arkivet-premium-51';
 const shell=['./','./index.html','./premium.js','./navigation.mjs','./navigation.css','./result-page.mjs','./media-page.mjs','./media-page.css','./edition-films.mjs','./edition-films.css','./media-banner.webp','./profile-interviews.mjs','./result-index.json','./results-view.mjs','./medal-headings.mjs','./medal-headings.css','./athlete-profile.js','./biography-sources.mjs','./biography-translation.mjs','./biography-languages.mjs','./biographies/index.json','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.mjs','./game-images.mjs','./game-cards.css','./discover.mjs','./dossiers.mjs','./countries.mjs','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 // The first visit gets only the small home shell; archive/results/biography assets are cached when opened.
 const homeShell=['./index.html','./premium.js','./navigation.mjs','./navigation.css','./edition-films.mjs','./game-cards.mjs','./game-images.mjs','./top-profiles.mjs','./results-view.mjs','./medal-headings.mjs','./medal-headings.css','./insights.mjs','./countries.mjs','./dossiers.mjs','./discover.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.css','./olympic.css','./home-profiles.json','./ski.webp','./os.ttf','./manifest.json','./icon.svg'];
@@ -19,7 +19,7 @@ self.addEventListener('fetch',e=>{
    return r;
   }catch(err){
    const c=await caches.open(cacheName);const cached=await c.match(req)||(
-    u.searchParams.has('v')&&['/premium.js','/result-page.mjs'].includes(u.pathname)
+    u.searchParams.has('v')&&['/premium.js','/result-page.mjs','/olympic.css'].includes(u.pathname)
       ?await c.match(new URL(u.pathname,u.origin)):null);
    if(cached)return cached;
    if(req.mode==='navigate'){const page=await c.match('./index.html');if(page)return page;}

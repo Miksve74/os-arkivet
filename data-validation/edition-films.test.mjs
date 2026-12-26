@@ -185,3 +185,14 @@ for(const [year,season,sport,event,id,athleteId,noc] of [
 }
 console.log('PASS six 26 Dec user-approved official videos, exact 3 films and 3 competition scopes; no duplicate IDs')
 console.log('PASS five further 25 Dec iPhone-confirmed videos, exact medal rows and both distinct Helsinki Zátopek race scopes; six additional confirmations checked')
+
+// Exact shared source withdrawn after six user playback failures and source-specific HTTP403.
+// Keep all underlying results, the six women's replays and other editions independent.
+assert(!all.some(x=>x.id==='po56zWBC0As'))
+for(const event of ['Skiathlon (20 kilometres)','Sprint (Classical)','10 kilometres (Freestyle)','Relay (4 × 7.5 kilometres)','Team Sprint (Freestyle)','50 kilometres (Classical)']){
+ const sport='Cross Country Skiing',year=2026,season='Winter'
+ assert.equal(getReplay({year,season,sport,event:sport+' '+event+', Men'}),undefined)
+ assert(getReplay({year,season,sport,event:sport+' '+event+', Women'}))
+}
+assert.equal(all.filter(x=>x.kind==='clip'&&x.year===2026&&x.sport==='Cross Country Skiing').length,6)
+console.log('PASS withdrawn shared 2026 source; all six women XC clips preserved')

@@ -13,14 +13,7 @@ const addReplay=(event,key,id,title,description,source,start,end,year=2026,scope
  if(raceReplays.has(scopeKey))throw Error('Duplicate replay scope '+scopeKey)
  raceReplays.set(scopeKey,{key:key+'-'+year,id,title,description,source,start,end,edition:editionsWithReplay[year],year,season,sport,event,...extra})
 }
-const klaeboBestOf='po56zWBC0As'
-const men=(event,key,title,start,end)=>addReplay('Cross Country Skiing '+event+', Men',key+'-herrar',klaeboBestOf,title,'Ur sammandraget av Klæbos sex OS-guld','Eurosport France',start,end)
-men('Skiathlon (20 kilometres)','skiathlon','Klæbo inleder med guld i skiathlon',0,95)
-men('Sprint (Classical)','sprint','Klæbo vinner den klassiska sprinten',95,177)
-men('10 kilometres (Freestyle)','10-km','Klæbo tar guld på 10 km fristil',177,310)
-men('Relay (4 × 7.5 kilometres)','stafett','Norge vinner herrarnas stafett',310,373)
-men('Team Sprint (Freestyle)','sprintstafett','Norge tar guld i sprintstafetten',373,443)
-men('50 kilometres (Classical)','50-km','Klæbo avslutar med guld på femmilen',443)
+// Six men's 2026 replays were withdrawn 26 Dec 2026: shared Eurosport source no longer embeddable.
 const women=(event,key,id,title,description,source,start,end)=>addReplay('Cross Country Skiing '+event+', Women',key+'-damer',id,title,description,source,start,end)
 women('Skiathlon (20 kilometres)','skiathlon','8FziuunMtFc','Karlsson och Andersson tar guld och silver','Damernas skiathlon','Eurosport France')
 women('10 kilometres (Freestyle)','10-km','I3FYYswg6Y0','Frida Karlsson vinner 10 km fristil','Damernas 10 km fristil','Olympic Games')
@@ -377,7 +370,7 @@ export function mountResults(host,home){
  <label>Sortera efter<select id="sort"><option value="recent">Nyaste OS</option><option value="old">Äldsta OS</option><option value="sport">Sport A–Ö</option></select></label>
  <button id="reset">Återställ</button></div>
  <div class="totals" aria-live="polite"><h2 id="total">Hämtar resultat…</h2><span id="counts"></span></div>
- <div id="list"></div><button id="more" hidden>Visa fler grenar</button><button id="back">← Startsidan</button></div>`
+ <div id="list"></div><button id="more" hidden>Visa fler grenar</button><button id="back" hidden>← Tillbaka</button></div>`
  const q=s=>root.querySelector(s),sport=q('#discipline'),games=q('#games'),sort=q('#sort'),list=q('#list'),feature=q('#feature')
  const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
  const city=id=>heroGames.find(g=>g.id===id)?.city||id.split('-')[1]
@@ -570,6 +563,6 @@ export function mountResults(host,home){
      list.replaceChildren(retry)
    }
  }
- return origin=>{q('#back').textContent=origin?.label||'← Startsidan';q('#back').onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||'← Tillbaka';back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
+ return origin=>{const footerBack=q('#back');footerBack.hidden=!origin;footerBack.textContent=origin?.label||'← Tillbaka';footerBack.onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||'← Tillbaka';back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
 }
 
