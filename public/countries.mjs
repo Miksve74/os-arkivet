@@ -10,7 +10,7 @@ export function ranked(rows){
 export function historyRows(records,code,season,year){
  const grouped=new Map()
  for(const r of records){
-  if(r.noc!==code||(season&&season!==r.season)||(year&&year!==r.year))continue
+  if(!matchesNoc(r,code,true)||(season&&season!==r.season)||(year&&year!==r.year))continue
   const key=r.year+'|'+r.season
   const item=grouped.get(key)||{year:r.year,season:r.season,g:0,s:0,b:0,total:0}
   for(const [to,from] of [['g','gold'],['s','silver'],['b','bronze'],['total','total']])item[to]+=Number(r[from])||0
@@ -40,7 +40,7 @@ function action(text,fn){
 export function countryStars(records,{country,season,year,sport},key,lookup,summarize){
  const groups=new Map()
  for(const r of records){
-  if(r.noc!==country||(year&&year!==r.year)||(season&&season!==r.season)||(sport&&sport!==r.sport)||!['Gold','Silver','Bronze'].includes(r.medal))continue
+  if(!matchesNoc(r,country,true)||(year&&year!==r.year)||(season&&season!==r.season)||(sport&&sport!==r.sport)||!['Gold','Silver','Bronze'].includes(r.medal))continue
   const id=key(r)
   if(!groups.has(id))groups.set(id,[])
   groups.get(id).push(r)
@@ -87,7 +87,7 @@ function nation(host,api){
   cell.append(node('strong','',fmt(data.reduce((n,x)=>n+x[key],0))),node('span','',metals[i]))
   metrics.append(cell)
  })
- box.append(title,metrics)
+ box.append(title,metrics);if(api.note)box.append(node('p','note',api.note))
  const links=node('div','os-links')
  links.append(action('Medaljörer →',()=>api.switchView('winners')),action('Deltagare →',()=>api.switchView('people')),action('Hela medaljligan →',()=>api.choose('')))
  box.append(links)

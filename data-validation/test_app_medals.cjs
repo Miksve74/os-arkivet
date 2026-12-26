@@ -1,3 +1,4 @@
+require('../public/delegations.js');
 const fs=require('node:fs');const assert=require('node:assert/strict');
 const html=fs.readFileSync('public/index.html','utf8');
 const parser=html.slice(html.indexOf('function csv('),html.indexOf('async function load('));

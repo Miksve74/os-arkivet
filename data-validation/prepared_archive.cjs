@@ -12,7 +12,7 @@ function encodeRows(rows){
  return {schema:1,keys,rows:values};
 }
 function decodeRows(d){return d.rows.map(v=>Object.fromEntries(d.keys.flatMap((k,i)=>v[i]===null?[]:[[k,v[i]]])));}
-function prepareArchive({records,medals,editions,registry,repairs,reallocations,corrections,names,identityMap,people,nameForms,nameTerms,summarize,directory='public/archive-data'}){
+function prepareArchive({records,medals,editions,registry,repairs,reallocations,delegations,corrections,names,identityMap,people,nameForms,nameTerms,summarize,directory='public/archive-data'}){
  assert(records.length>300000&&medals.length>1000&&editions.length>=55);
  // The browser reconstructs precisely the same ID map from the verified rows.
  const rebuilt=new Map(records.filter(r=>r.canonicalAthleteId).map(r=>[String(r.id),r.canonicalAthleteId]));
@@ -34,8 +34,8 @@ function prepareArchive({records,medals,editions,registry,repairs,reallocations,
   parts.push({url:part.url,rows:rows.length});
  }
  const meta=put({schema:1,medals,editions});assert.deepEqual(meta.value,{schema:1,medals,editions});
- const fallback=put({schema:1,registry,repairs,reallocations,corrections,names},false);
- assert.deepEqual(fallback.value,{schema:1,registry,repairs,reallocations,corrections,names});
+ const fallback=put({schema:1,registry,repairs,reallocations,delegations,corrections,names},false);
+ assert.deepEqual(fallback.value,{schema:1,registry,repairs,reallocations,delegations,corrections,names});
  assert.equal(parts.reduce((n,p)=>n+p.rows,0),records.length);
  console.log('PREPARED_ARCHIVE',JSON.stringify({rows:records.length,parts:parts.length,medals:medals.length,editions:editions.length,compressed,decoded}));
  const archiveBytes=compressed;

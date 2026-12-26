@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["34012","Athletics",["GBR"],"Q1671","https://embed.acast.com/6777ae1cd83630b6e3d897f0/679d17791a9314ad31a653c3",undefined,"Engelska"],
+ ["128361","Football",["USA"],"Q233112","https://embed.acast.com/8f0c46c7-6885-449a-a913-a7fa66f03028/e59c0298-3e25-4635-ba5c-a37564f2b86b",undefined,"Engelska"],
+ ["138377","Athletics",["IRL"],"Q69360122","https://embed.acast.com/6777ae1cd83630b6e3d897f0/69bd596177793230b66d1aba",2020,"Engelska"],
+ ["106256","Athletics",["AUS"],"Q451065","https://embed.acast.com/5d77004c9cd382d739e22391/5fd0548f68e83f6f827a3b60",2000,"Engelska"],
+ ["98116","Athletics",["GBR"],"Q233672","https://embed.acast.com/60ded8bef4b4e00013461f4f/60ede2ecb5c326001372c6dd",2004,"Engelska"],
+ ["36975","Athletics",["AUS"],"Q234762","https://embed.acast.com/60de27e6-b679-4a3b-a9aa-53fa8e6d0313/ee09add7-379c-4dba-a25f-79c1410718b8",2000,"Engelska"],
  ["135713","Alpine Skiing",["USA"],"Q10068","https://embed.acast.com/663126743a18a60012390c91/6678f741d61010001286b6e8",undefined,"Engelska"],
  ["138901","Athletics",["USA"],"Q107355157","https://embed.acast.com/663126743a18a60012390c91/66825a5eb4551f12f4920d0c",undefined,"Engelska"],
  ["138959","Athletics",["USA"],"Q61874466","https://embed.acast.com/663126743a18a60012390c91/6686f0cff5f883ab761d67c8",2020,"Engelska"],

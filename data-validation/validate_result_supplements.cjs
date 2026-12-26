@@ -1,3 +1,4 @@
+require('../public/delegations.js');
 const {validateChamonix24,rankedChamonix24DQ}=require("../results-pipeline/chamonix24-certified.cjs");
 const {validateStMoritz28,rankedStMoritz28DQ}=require("../results-pipeline/stmoritz28-certified.cjs");
 const {validateLakePlacid32,rankedLakePlacid32DQ}=require("../results-pipeline/lakeplacid32-certified.cjs");

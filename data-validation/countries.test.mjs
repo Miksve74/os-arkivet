@@ -1,3 +1,4 @@
+import '../public/delegations.js'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {ranked,historyRows} from '../public/countries.mjs'

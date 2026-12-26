@@ -1,3 +1,4 @@
+import '../public/delegations.js'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {highlights,delta} from '../public/insights.mjs'

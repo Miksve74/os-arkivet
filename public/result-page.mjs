@@ -371,6 +371,7 @@ export function mountResults(host,home){
  <button id="reset">Återställ</button></div>
  <div class="totals" aria-live="polite"><h2 id="total">Hämtar resultat…</h2><span id="counts"></span></div>
  <div id="list"></div><button id="more" hidden>Visa fler grenar</button><button id="back" hidden>← Tillbaka</button></div>`
+ const silk=document.createElement('link');silk.rel='stylesheet';silk.href='./flag-silk.css';root.append(silk)
  const q=s=>root.querySelector(s),sport=q('#discipline'),games=q('#games'),sort=q('#sort'),list=q('#list'),feature=q('#feature')
  const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
  const city=id=>heroGames.find(g=>g.id===id)?.city||id.split('-')[1]

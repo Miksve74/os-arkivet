@@ -134,6 +134,8 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
+// Use the very same silk presentation in the main archive and this shadow UI.
+for(const host of [document.head,ui]){const style=document.createElement('link');style.rel='stylesheet';style.href='./flag-silk.css';host.append(style)}
 // Artwork is decorative; a network or decode failure leaves the labelled, dark card usable.
 for(const image of ui.querySelectorAll('.features img')){
  image.addEventListener('error',()=>image.remove(),{once:true})
@@ -214,7 +216,7 @@ function countryDirectoryView(on){
  const signature=JSON.stringify([$('year').value,$('season').value,$('sport').value,$('q').value,Array.from($('country').options).map(o=>o.value)])
  if(signature===lastCountrySignature)return
  lastCountrySignature=signature
- const query=norm($('q').value.trim()),options=Array.from($('country').options).filter(o=>o.value&&(!query||norm(o.textContent+' '+o.value).includes(query)))
+ const query=norm($('q').value.trim()),options=Array.from($('country').options).filter(o=>o.value&&(!query||norm(o.textContent+' '+osDelegations.alias(o.value)).includes(query)))
  const heading=document.createElement('h2');heading.textContent='Alla länder ('+options.length+')'
  const grid=document.createElement('div');grid.className='nav3-country-grid'
  for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.value,true);b.append(document.createTextNode(o.textContent));b.onclick=()=>{$('q').value='';setCountrySelection(o.value);limit=60;show()};grid.append(b)}
@@ -448,7 +450,7 @@ function readQuickMeta(){
  if(!quickMetaPromise)quickMetaPromise=readArchivePart(preparedArchive.search).then(meta=>{
   if(meta.schema!==1||!Array.isArray(meta.editions)||!Array.isArray(meta.countries)||!Array.isArray(meta.sports)||!meta.prefixes||!Number.isSafeInteger(meta.persons))throw Error('Ogiltigt sökregister')
   for(const [code,name] of meta.countries)if(!nationNames.has(code))nationNames.set(code,name)
-  const countries=meta.countries.map(([code])=>({country:code,kind:'Land',label:countryName(code),alias:code})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
+  const countries=[...new Set(meta.countries.map(([code])=>groupNoc(code)))].map(code=>({country:code,kind:'Land',label:countryName(code),alias:osDelegations.alias(code)})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
   const sports=meta.sports.map(sport=>({sport,kind:'Sport',label:t(sport),alias:sport})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
   quickSearch=makeSearchIndex(meta.editions,countries,sports)
   return meta
@@ -622,14 +624,14 @@ document.addEventListener('pointerdown',e=>{
 })
 archiveReady.then(()=>{
  search=makeSearchIndex(editions,
-  Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:o.value})),
+  Array.from($('favorite').options).filter(o=>o.value).map(o=>({country:o.value,kind:'Land',label:o.textContent,alias:osDelegations.alias(o.value)})),
   Array.from($('sport').options).filter(o=>o.value).map(o=>({sport:o.value,kind:'Sport',label:o.textContent,alias:o.value})))
  refresh()
  if(request===0&&new URL(location.href).searchParams.get('view')==='media')return go('media')
  if(request===0&&new URL(location.href).searchParams.get('view')==='results')return go('results')
  if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('history')
  const params=new URL(location.href).searchParams
- const directCountry=params.get('country')?.trim().toUpperCase()
+ const directCountry=groupNoc(params.get('country')?.trim().toUpperCase())
  if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
   return selectRow({country:directCountry})
  }
@@ -729,10 +731,7 @@ function setProfileSports(){
  sportSelect.value=profileSport
 }
 // Keep historic Olympic teams separate from modern citizenship or territorial successors.
-function profileNocLabel(code){
- const labels={ANZ:'Australasien',BOH:'Böhmen',YUG:'Jugoslavien',SCG:'Serbien och Montenegro',EUN:'Förenade laget (OSS)',ROC:'Ryska olympiska kommittén',OAR:'Olympiska idrottare från Ryssland',AIN:'Individuella neutrala idrottare',IOA:'Oberoende olympiska idrottare',IOP:'Oberoende olympiska deltagare',ROT:'Flyktingarnas olympiska lag',EOR:'Flyktingarnas olympiska lag',ZZX:'Mixade nationer',COR:'Koreas förenade lag',TPE:'Kinesiska Taipei',EUA:'Tysklands förenade lag',AHO:'Nederländska Antillerna',RU1:'Ryska imperiet'}
- return labels[code]||countryName(code)
-}
+function profileNocLabel(code){return countryName(code)}
 function rankedFlagRow(countries){
  const row=document.createElement('span');row.className='profile-flags'
  for(const code of [...new Set(countries||[])].filter(Boolean).sort((a,b)=>profileNocLabel(a).localeCompare(profileNocLabel(b),'sv'))){
@@ -744,7 +743,7 @@ function rankedFlagRow(countries){
 }
 function setProfileCountries(){
  // Preserve a selected country on season/sport switches, even for an empty combination.
- const options=profileCountries.filter(x=>x.noc).sort((a,b)=>profileNocLabel(a.noc).localeCompare(profileNocLabel(b.noc),'sv')||a.noc.localeCompare(b.noc))
+ const options=[...new Set([...profileCountries.map(x=>groupNoc(x.noc)).filter(Boolean),'MIX'])].map(noc=>({noc})).sort((a,b)=>profileNocLabel(a.noc).localeCompare(profileNocLabel(b.noc),'sv')||a.noc.localeCompare(b.noc))
  countrySelect.replaceChildren(new Option('Alla länder',''),...options.map(x=>new Option(profileNocLabel(x.noc),x.noc)))
  if(!options.some(x=>x.noc===profileCountry))profileCountry=''
  countrySelect.value=profileCountry
@@ -755,7 +754,7 @@ function rankHomeScope(){
  if(!profilesReady)return null
  const ranked=personList.filter(p=>p.summary.total>0)
   .map(p=>{
-   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&(!profileCountry||r.noc===profileCountry))
+   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&matchesNoc(r,profileCountry,true))
    const summary=summarizePerson(p,scoped)
    const sports=[...new Set(scoped.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.sport))]
    return {p,summary,sports,countries:summary.nocs}
@@ -850,7 +849,7 @@ attachResults({
 document.body.addEventListener('os-medals',({detail:rows})=>{
  const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value
  const api={
-  country,season,year,sport,rows,filtered:!!$('q').value.trim(),name:countryName,flag:flagHTML,edition:editionName,translate:t,
+  country,season,year,sport,rows,note:osDelegations.note(country),filtered:!!$('q').value.trim(),name:countryName,flag:flagHTML,edition:editionName,translate:t,
   code:label=>countryCodes.get(label),
   stars:()=>countryStars(athletes,{country,season,year,sport},athleteKey,id=>personIndex.get(id),summarizePerson),
   open:id=>openPersonById(id),
@@ -983,9 +982,9 @@ mountInsights({
   const map=new Map()
   for(const r of medals){
    if(!r.noc||(season&&season!==r.season)||(year&&year!==r.year))continue
-   const x=map.get(r.noc)||{noc:r.noc,g:0,s:0,b:0,total:0}
+   const noc=groupNoc(r.noc),x=map.get(noc)||{noc,g:0,s:0,b:0,total:0}
    x.g+=Number(r.gold)||0;x.s+=Number(r.silver)||0;x.b+=Number(r.bronze)||0;x.total+=Number(r.total)||0
-   map.set(r.noc,x)
+   map.set(noc,x)
   }
   return [...map.values()]
  },
