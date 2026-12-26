@@ -10,12 +10,12 @@
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
-    "strictQueueUnresolved": 703,
-    "additionalReviewCandidates": 10954,
+    "strictQueueUnresolved": 698,
+    "additionalReviewCandidates": 10953,
     "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31102,
+    "withoutCuratedQid": 31095,
     "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31207
+    "withoutCuratedBiographyEvidence": 31202
   },
   "observedCases": [
     {
@@ -951,29 +951,6 @@
       ]
     },
     {
-      "id": "95748",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ludk Pojezn",
-          "candidate": "Luděk Pojezný",
-          "year": "1960",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Rowing",
-          "event": "Rowing Men's Coxed Eights",
-          "medal": "Bronze",
-          "supplement": "public/results/1960-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158382"
-        }
-      ]
-    },
-    {
       "id": "97270",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1062,29 +1039,6 @@
           "medal": "Gold",
           "supplement": "public/results/1900-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51509"
-        }
-      ]
-    },
-    {
-      "id": "102009",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ji Rohan",
-          "candidate": "Jiří Rohan",
-          "year": "1992",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Doubles, Slalom",
-          "medal": "Silver",
-          "supplement": "public/results/1992-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256036"
         }
       ]
     },
@@ -1200,29 +1154,6 @@
           "medal": "Bronze",
           "supplement": "public/results/1980-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/128212"
-        }
-      ]
-    },
-    {
-      "id": "110651",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Miroslav imek",
-          "candidate": "Miroslav Šimek",
-          "year": "1992",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Canoeing",
-          "event": "Canoeing Men's Canadian Doubles, Slalom",
-          "medal": "Silver",
-          "supplement": "public/results/1992-summer-canoeing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/256036"
         }
       ]
     },
@@ -1480,29 +1411,6 @@
       ]
     },
     {
-      "id": "127006",
-      "medalCount": 2,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Vclav Vochoska",
-          "candidate": "Václav Vochoska",
-          "year": "1976",
-          "season": "Summer",
-          "noc": "TCH",
-          "sport": "Rowing",
-          "event": "Rowing Men's Quadruple Sculls",
-          "medal": "Bronze",
-          "supplement": "public/results/1976-summer-rowing-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/158670"
-        }
-      ]
-    },
-    {
       "id": "127697",
       "medalCount": 2,
       "curatedEvidence": {
@@ -1568,29 +1476,6 @@
           "medal": "Bronze",
           "supplement": "public/results/2004-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/155049"
-        }
-      ]
-    },
-    {
-      "id": "37",
-      "medalCount": 1,
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "matches": [
-        {
-          "original": "Ann Kristin Aarnes",
-          "candidate": "Ann Kristin Aarønes",
-          "year": "1996",
-          "season": "Summer",
-          "noc": "NOR",
-          "sport": "Football",
-          "event": "Football Women's Football",
-          "medal": "Bronze",
-          "supplement": "public/results/1996-summer-football-v1.json",
-          "sourcePage": "https://www.olympedia.org/results/34139"
         }
       ]
     },
@@ -2373,6 +2258,121 @@
           "medal": "Gold",
           "supplement": "public/results/1920-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33556"
+        }
+      ]
+    },
+    {
+      "id": "8667",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Bernd Bauchspie",
+          "candidate": "Bernd Bauchspieß",
+          "year": "1964",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Bronze",
+          "supplement": "public/results/1964-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33775"
+        }
+      ]
+    },
+    {
+      "id": "8721",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Thophile Bauer",
+          "candidate": "Théophile Bauer",
+          "year": "1920",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Team All-Around",
+          "medal": "Silver",
+          "supplement": "public/results/1920-summer-gymnastics-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/70059"
+        }
+      ]
+    },
+    {
+      "id": "8964",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Mehmed Badarevi",
+          "candidate": "Mehmed Baždarević",
+          "year": "1984",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Bronze",
+          "supplement": "public/results/1984-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/33975"
+        }
+      ]
+    },
+    {
+      "id": "9067",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Clment Beaud",
+          "candidate": "Clément Beaud",
+          "year": "2000",
+          "season": "Summer",
+          "noc": "CMR",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "supplement": "public/results/2000-summer-football-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/34161"
+        }
+      ]
+    },
+    {
+      "id": "9262",
+      "medalCount": 1,
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "matches": [
+        {
+          "original": "Andr Becquet",
+          "candidate": "André Becquet",
+          "year": "1920",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "Bronze",
+          "supplement": "public/results/1920-summer-hockey-v1.json",
+          "sourcePage": "https://www.olympedia.org/results/35511"
         }
       ]
     }

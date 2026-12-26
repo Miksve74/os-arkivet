@@ -169,6 +169,10 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
  {const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,[...cs,...cs],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
 }
 
+{const cs=loadVerifiedRepairs().filter(c=>c.verified_downie_country);assert.equal(cs.length,1);const c=cs[0],raw=[{...c,noc:'',team:''},{...c,event:'Artistic Gymnastics Balance Beam, Women',team:'GBR'},{...c,event:'Artistic Gymnastics Uneven Bars, Women',team:'GBR'}];const rs=clone(raw);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,1);assert.equal(rs[0].noc,'GBR');assert.deepEqual(rs.slice(1),raw.slice(1));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,1);
+ for(const field of ['id','source','rank','noc','event','medal']){const bad=[{...c,[field]:'wrong'}],rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,bad,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
+ for(const rows of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===1?{...r,noc:'USA'}:r),raw.map((r,i)=>i===0?{...r,medal:'Gold'}:r)]){const rs=clone(rows);assert(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,rows);}
+}
 if(process.argv[2]){
 
  const {prepare,api}=require('./prepare.cjs'),rows=prepare(process.argv[2],process.argv[3]),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
@@ -227,6 +231,7 @@ if(process.argv[2]){
  const myhrer=rows.filter(r=>r.canonicalAthleteId==='135643');assert.equal(myhrer.length,6);assert.deepEqual(myhrer.map(r=>[r.year,r.noc,r.medal]),[['2006','SWE',''],['2010','SWE',''],['2010','SWE','Bronze'],['2014','SWE',''],['2018','SWE',''],['2018','SWE','Gold']]);assert(myhrer.every(r=>r.name==='André Myhrer'&&r.nameAliases.includes('Per André Myhrer')));
  for(const [id,name,noc,years] of [['106302','Félix Savón','CUB',['1992','1996','2000']],['91282','László Papp','HUN',['1948','1952','1956']],['115114','Teófilo Stevenson','CUB',['1972','1976','1980']]]){const rr=rows.filter(r=>r.id===id);assert.deepEqual(rr.map(r=>[r.year,r.name,r.noc,r.medal,r.sport]),years.map(y=>[y,name,noc,'Gold','Boxing']));assert.equal(api.summarizePerson({id:'id:'+id,records:rr},rr).total,3);}
  const wrestler=rows.filter(r=>r.id==='91283');assert.equal(wrestler.length,1);assert.deepEqual([wrestler[0].name,wrestler[0].year,wrestler[0].sport,wrestler[0].medal],['Lszl Papp','1928','Wrestling','Silver']);
+ const downie=rows.filter(r=>r.canonicalAthleteId==='144950');assert.equal(downie.length,11);assert(downie.every(r=>r.name==='Beckie Downie'&&r.noc==='GBR'&&r.medal===''));assert.equal(rows.filter(r=>r.id==='29789'&&r.canonicalAthleteId==='144950').length,0);
  const scott=rows.filter(r=>r.canonicalAthleteId==='139051');assert.equal(scott.length,3);assert.deepEqual(scott.map(r=>[r.year,r.noc,r.medal]),[['2016','RSA',''],['2020','RSA',''],['2020','RSA','']]);assert(scott.every(r=>r.name==='Dominique Scott-Efurd'&&r.nameAliases.includes('Dominique Scott')));
  const simons=rows.filter(r=>r.canonicalAthleteId==='149728');assert.equal(simons.length,2);assert.deepEqual(simons.map(r=>[r.year,r.noc,r.medal]),[['2014','GBR',''],['2018','GBR','']]);assert(simons.every(r=>r.name==='Ben Simons'&&r.nameAliases.includes('Benjamin Stuart "Ben" Simons')));
  const fuller=rows.filter(r=>r.canonicalAthleteId==='136860');assert.equal(fuller.length,3);assert.deepEqual(fuller.map(r=>[r.year,r.noc,r.medal]),[['2014','GBR',''],['2018','GBR',''],['2018','GBR','']]);assert(fuller.every(r=>r.name==='Aimee Fuller'&&r.nameAliases.includes('Aimee Nicole E. Fuller')));

@@ -212,3 +212,6 @@ Seven independently verified names and exact P8286/DOB/sport/NOC profile seeds: 
 
 ## Batch 70 – 2026-12-26
 Two verified identities: Dominique Scott-Efurd107988/139051 canonical139051, O131534/Q21622773 exact DOB1992-06-24, WA14941416 and Rio/Tokyo official results; Ben Simons110843/149728 canonical149728 O127775/Q16231547 DOB1986-11-13, BBSA and Team GB exact two starts, Beijing reserve only. One exact 2018 nonmedal GBR country repair; no medals/results altered. Five names and seven QID seeds; reviewed118/821.
+
+## Batch71 – 2026-12-26
+Beckie Downie 29788/144950 canonical144950 Q439139/O117685 DOB1992-01-24, FIG and TeamGB verify 2008/2016/2024 11 starts, no medals, sister Ellie separate. Only Paris team rank4 blank NOC repaired GBR with two exact individual anchors. Five name restores (Pojezný, Vochoska, Rohan, Šimek, Aarønes) and six QID seeds; reviewed123/821.

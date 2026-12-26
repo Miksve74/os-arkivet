@@ -292,3 +292,23 @@ for(const id of ["95173","115250","117771","113612","93640"]){
 }
 
 console.log('Batch70 five independently verified names');
+
+for(const id of ["95748","127006","37"]){
+ const c=mq.candidates.find(x=>x.id===id);assert.equal(c.status,'verified_name_patch');
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.name,c.review.preferredName);
+ const raw={id,name:p.original,noc:p.noc,year:p.year,season:p.season,sport:p.sport,medal:'Silver',event:'fixture'};
+ const collision={...raw,id:'99999'},badScope={...raw,sport:'Archery'};
+ assert.equal(nameApi.applyResultNameCorrections([raw,collision],[p]).corrected,1);
+ assert.equal(raw.name,p.name);assert.equal(raw.medal,'Silver');assert.equal(collision.name,p.original);
+ assert.equal(nameApi.applyResultNameCorrections([badScope],[p]).corrected,0);
+ const person={id,name:p.name,records:[raw],summary:{total:1,games:1}};
+ for(const q of [p.name,...p.aliases])assert.deepEqual(browser.search([person],q),[id],q);
+}
+
+console.log('Batch71 verified names');
+
+for(const id of ['102009','110651']){
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);const raw=p.verifiedScopes.map(([year,season,noc,sport])=>({id,name:p.original,year,season,noc,sport,medal:'Silver',event:'fixture'}));
+ assert.equal(nameApi.applyResultNameCorrections(raw,[p]).corrected,1);assert(raw.every(r=>r.name===p.name&&r.medal==='Silver'));
+ for(const field of ['noc','sport','year']){const bad=p.verifiedScopes.map(([year,season,noc,sport])=>({id,name:p.original,year,season,noc,sport,medal:'Silver',event:'fixture'}));bad[1][field]='wrong';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);}
+}

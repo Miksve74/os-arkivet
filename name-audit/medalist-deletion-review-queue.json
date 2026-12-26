@@ -5582,7 +5582,7 @@
     {
       "id": "95748",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ludk Pojezn",
@@ -5596,7 +5596,14 @@
           "supplement": "public/results/1960-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/158382"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Luděk Pojezný",
+        "source": "https://www.olympedia.org/athletes/40053",
+        "independentSource": "https://www.olympijskytym.cz/athlete/ludek-pojezny",
+        "scope": "TCH rowing eights bronze 1960 and 1964; Czech NOC exact DOB and both medals."
+      }
     },
     {
       "id": "96956",
@@ -5877,7 +5884,7 @@
     {
       "id": "102009",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ji Rohan",
@@ -5903,7 +5910,14 @@
           "supplement": "public/results/1996-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256166"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Jiří Rohan",
+        "source": "https://www.olympedia.org/athletes/9406",
+        "independentSource": "https://www.olympijskytym.cz/athlete/jiri-rohan",
+        "scope": "TCH1992 and CZE1996 C2 slalom silver alongside Miroslav Šimek; NOC exact DOB and both events. Distinct from son Lukáš Rohan."
+      }
     },
     {
       "id": "102806",
@@ -6101,7 +6115,7 @@
     {
       "id": "110651",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Miroslav imek",
@@ -6127,7 +6141,14 @@
           "supplement": "public/results/1996-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256166"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Miroslav Šimek",
+        "source": "https://www.olympedia.org/athletes/9407",
+        "independentSource": "https://www.olympijskytym.cz/en/athlete/miroslav-simek",
+        "scope": "TCH1992 and CZE1996 C2 slalom silver alongside Jiří Rohan; NOC exact DOB and both events."
+      }
     },
     {
       "id": "110675",
@@ -6981,7 +7002,7 @@
     {
       "id": "127006",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Vclav Vochoska",
@@ -6995,7 +7016,14 @@
           "supplement": "public/results/1976-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/158670"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Václav Vochoska",
+        "source": "https://www.olympedia.org/athletes/40094",
+        "independentSource": "https://www.olympijskytym.cz/athlete/vaclav-vochoska",
+        "scope": "TCH quadruple sculls bronze1976, double sculls bronze1980; Czech NOC exact DOB and events."
+      }
     },
     {
       "id": "127697",
@@ -7157,7 +7185,7 @@
     {
       "id": "37",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ann Kristin Aarnes",
@@ -7171,7 +7199,14 @@
           "supplement": "public/results/1996-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/34139"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Ann Kristin Aarønes",
+        "source": "https://www.olympedia.org/athletes/26780",
+        "independentSource": "https://snl.no/Ann_Kristin_Aar%C3%B8nes",
+        "scope": "NOR football 1996 bronze; SNL exact DOB and medal; FIFA official profile confirms Norway Olympic medal https://inside.fifa.com/en/tournaments/womens/womensworldcup/sweden1995/news/when-aarones-and-norway-ruled-the-world."
+      }
     },
     {
       "id": "56",
@@ -19277,5 +19312,5 @@
       ]
     }
   ],
-  "reviewedCount": 118
+  "reviewedCount": 123
 }

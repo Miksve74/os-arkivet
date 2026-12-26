@@ -3,12 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
@@ -16,6 +16,9 @@ function loadVerifiedRepairs(){
    const paris=JSON.parse(fs.readFileSync('public/results/2024-summer-athletics-v1.json','utf8'));
    for(const event of ['Athletics 4 × 400 metres Relay, Women','Athletics 4 × 400 metres Relay, Mixed'])assert.equal(paris.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc==='GBR'&&r.medal==='Bronze'&&r.rank===3&&r.status==='OK'&&r.historicalDetail==='Final').length,1,'Exact Paris relay medal anchor');
    assert.equal(paris.events.filter(e=>e.event==='Athletics 400 metres, Women').flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc==='GBR'&&r.medal===''&&r.rank===null&&r.status==='AC').length,1,'Exact Paris individual participant anchor');
+  }
+  if(p.verified_downie_country===true){
+   for(const [event,rank] of [['Artistic Gymnastics Balance Beam, Women',23],['Artistic Gymnastics Uneven Bars, Women',7]])assert.equal(d.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name==='Rebecca Downie'&&r.noc==='GBR'&&r.medal===''&&r.rank===rank&&r.status==='OK').length,1);
   }
   const k=[p.id,p.year,p.season,p.sport,p.event].join('|');assert(!keys.has(k));keys.add(k);
  }
@@ -33,7 +36,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const historicalNoc=patches.filter(c=>c.verified_historical_noc===true);
  const countryPair=patches.filter(c=>c.verified_country_pair===true);
  const nielsen=patches.filter(c=>c.verified_nielsen_relay===true);
- const ordinary=patches.filter(c=>!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const downie=patches.filter(c=>c.verified_downie_country===true);
+ const ordinary=patches.filter(c=>!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -249,6 +253,19 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
    else if(r.noc||r.medal||r.team)error='Nielsen prior country or medal conflict';
    else if(!result.unresolved.length){r.noc='GBR';r.team='GBR';result.updated++;}
   }
+  if(error)result.unresolved.push({reason:error});
+ }
+ // Downie: only this exact non-medal Paris team row may recover GBR.
+ const downieScope={"id":"144950","name":"Beckie Downie","year":"2024","season":"Summer","sport":"Gymnastics","event":"Artistic Gymnastics Team, Women","noc":"GBR","medal":"","action":"update","source":"https://www.teamgb.com/article/womens-artistic-gymnasts-shine-with-fourth-place-finish-at-paris-2024/6J7vWFZoodQfJxvR9p2sxY","resultFile":"2024-summer-gymnastics-v1.json","verified_downie_country":true,"rank":4,"sex":"F","age":"32.0"};
+ if(downie.length){
+  const valid=downie.length===1&&Object.keys(downie[0]).length===Object.keys(downieScope).length&&Object.keys(downieScope).every(k=>downie[0][k]===downieScope[k]);
+  const person=rows.filter(r=>r.id==='144950'&&r.year==='2024'&&r.season==='Summer');
+  const same=r=>['id','name','year','season','sport','sex','age'].every(k=>r[k]===downieScope[k]);
+  const target=person.filter(r=>same(r)&&r.event===downieScope.event);
+  const anchor=e=>person.filter(r=>same(r)&&r.event===e&&r.noc==='GBR'&&r.medal==='');
+  let error='';
+  if(!valid||person.length!==3||target.length!==1||anchor('Artistic Gymnastics Balance Beam, Women').length!==1||anchor('Artistic Gymnastics Uneven Bars, Women').length!==1||rows.some(r=>r.year==='2024'&&r.season==='Summer'&&r.name==='Beckie Downie'&&r.id!=='144950'))error='Downie exact three-row scope conflict';
+  if(!error){const r=target[0];if(r.noc==='GBR'&&r.team==='GBR'&&r.medal==='')result.already++;else if(r.noc||r.medal||r.team)error='Downie prior NOC/medal conflict';else if(!result.unresolved.length){r.noc='GBR';r.team='GBR';result.updated++;}}
   if(error)result.unresolved.push({reason:error});
  }
  const regular=applyVerifiedMedals(rows,ordinary);
