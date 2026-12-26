@@ -66,7 +66,11 @@ const verifiedFilms=[
  ["2016-Summer", "El1_ENLEmKA", "Rio 2016 – olympiska höjdpunkter", "Olympic Games visar en återblick på sommarspelen i Rio de Janeiro.", "Olympisk återblick", "Olympic Games · YouTube"],
  ["1904-Summer", "VlnsFOA4hEo", "St Louis 1904 – lokalhistorisk berättelse om OS", "St Louis Public Radio berättar om stadens ovanliga olympiska spel 1904.", "Historisk återblick", "St. Louis Public Radio (KWMU) · YouTube"],
  // Mikael confirmed actual playback of this exact upload in iPhone QA 25 Dec 2026 19:32 CET.
- ["1952-Summer","3c4Z8cbcIiA","Helsingfors 1952 – Emil Zátopeks historiska trippel","Olympic Games visar historiska tävlingsbilder från Zátopeks tre OS-guld på 5 000 meter, 10 000 meter och i maraton.","Historisk idrottarberättelse","Olympic Games · YouTube"]
+ ["1952-Summer","3c4Z8cbcIiA","Helsingfors 1952 – Emil Zátopeks historiska trippel","Olympic Games visar historiska tävlingsbilder från Zátopeks tre OS-guld på 5 000 meter, 10 000 meter och i maraton.","Historisk idrottarberättelse","Olympic Games · YouTube"],
+ // Mikael confirmed actual playback of these exact originals at 18:30:50 CET, 26 Dec 2026.
+ ["1980-Winter","gUF2ptVA-eE","Lake Placid 1980 – Eric Heidens fem OS-guld","Olympic Games blickar tillbaka på Heidens historiska fem guld på skridsko, från 500 till 10 000 meter.","Historisk idrottarberättelse","Olympic Games · YouTube"],
+ ["1968-Winter","ue11XBp2l-M","Grenoble 1968 – Jean-Claude Killys tre OS-guld","Olympic Games visar Killys tre alpina guld i störtlopp, slalom och storslalom.","Historisk idrottarberättelse","Olympic Games · YouTube"],
+ ["2008-Summer","3o7I0FxFNeQ","Peking 2008 – Michael Phelps åtta OS-guld","Olympic Games samlar Phelps alla åtta guldlopp i Peking, både individuella lopp och stafetter.","Olympisk återblick","Olympic Games · YouTube"]
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})

@@ -160,5 +160,28 @@ for(const [year,season,sport,event,id,athleteId] of [
  assert(result.events.find(e=>e.event===event).rows.some(r=>r.id===athleteId&&r.rank===1&&r.medal==='Gold'))
  assert(filterMedia(all,{kind:'clip',athlete:athleteId}).some(f=>f.id===id))
 }
-assert(!all.some(f=>['YBYtfiG_NXI','gUF2ptVA-eE','ue11XBp2l-M','WAyJJgWcszk','coM7vkwh3js','3o7I0FxFNeQ'].includes(f.id)))
-console.log('PASS five further 25 Dec iPhone-confirmed videos, exact medal rows and both distinct Helsinki Zátopek race scopes; six pending excluded')
+// All six exact uploads were confirmed playing on 26 Dec 2026.
+for(const [edition,id,sport,athleteId,golds] of [
+ ['1980-Winter','gUF2ptVA-eE','Speed Skating','47192',5],
+ ['1968-Winter','ue11XBp2l-M','Alpine Skiing','59745',3],
+ ['2008-Summer','3o7I0FxFNeQ','Swimming','94406',8]
+]){
+ const f=films.find(f=>f.id===id);assert.deepEqual(f.editionIds,[edition]);assert.equal(f.start,0)
+ assert.equal(all.filter(x=>x.id===id).length,1);assert(filmsForEdition(edition).some(x=>x.id===id))
+ const result=JSON.parse(readFileSync(new URL('../public/results/'+edition.toLowerCase()+'-'+sport.toLowerCase().replaceAll(' ','-')+'-v1.json',import.meta.url)))
+ assert.equal(result.events.filter(e=>e.rows.some(r=>r.id===athleteId&&r.rank===1&&r.medal==='Gold')).length,golds)
+}
+for(const [year,season,sport,event,id,athleteId,noc] of [
+ [1992,'Winter','Luge',"Luge Men's Singles",'YBYtfiG_NXI','44574','GER'],
+ [1968,'Winter','Figure Skating',"Figure Skating Women's Singles",'WAyJJgWcszk','35785','USA'],
+ [1964,'Summer','Volleyball',"Volleyball Women's Volleyball",'coM7vkwh3js',undefined,'JPN']
+]){
+ const clip=getReplay({year,season,sport,event});assert.equal(clip.id,id);assert.equal(clip.athleteId,athleteId);assert.equal(clip.start,0)
+ assert.equal(all.filter(f=>f.id===id).length,1)
+ assert.equal(getReplay({year,season:season==='Summer'?'Winter':'Summer',sport,event}),undefined)
+ const result=JSON.parse(readFileSync(new URL('../public/results/'+year+'-'+season.toLowerCase()+'-'+sport.toLowerCase().replaceAll(' ','-')+'-v1.json',import.meta.url)))
+ const gold=result.events.find(e=>e.event===event).rows.filter(r=>r.noc===noc&&r.rank===1&&r.medal==='Gold')
+ if(athleteId)assert(gold.some(r=>r.id===athleteId));else assert.equal(gold.length,12)
+}
+console.log('PASS six 26 Dec user-approved official videos, exact 3 films and 3 competition scopes; no duplicate IDs')
+console.log('PASS five further 25 Dec iPhone-confirmed videos, exact medal rows and both distinct Helsinki Zátopek race scopes; six additional confirmations checked')
