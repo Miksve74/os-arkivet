@@ -27,6 +27,9 @@ const localId='local-test-12345';
 try{
  const cases=[profile('108056','CUB','Antonio Scull'),profile('133203','USA','Ernie Young'),profile('45427','KOR','Han Ki-joo')];
  for(const c of cases){const p=verifiedTopProfile([c]);assert(p);assert(verifiedBrief(p));assert.equal(verifiedTopProfile([{...c,noc:'XXX'}]),null);assert.equal(verifiedTopProfile([{...c,sport:'Hockey'}]),null);}
+ const cycling89=[["134980", "NED", "Leontien van Moorsel", "Van Moorsel tillhörde världsel"], ["143083", "DEN", "Lasse Norman Leth", "Leth, tidigare Norman Hansen, "], ["70806", "ESP", "Joan Llaneras", "Llaneras blev specialist på po"], ["8729", "FRA", "Grégory Baugé", "Baugé utvecklades i US Créteil"], ["7303", "FRA", "Félicia Ballanger", "Ballanger dominerade damernas "], ["55619", "GBR", "Ben Jones", "Jones började sin cykelkarriär"], ["127534", "NED", "Marianne Vos", "Vos vann senior-VM på både lan"], ["66603", "FRA", "Guy Lapébie", "Lapébie blev efter Berlinspele"], ["74142", "SWE", "Ragnar Malm", "Malm blev känd som Cykelprofes"], ["35708", "FRA", "Léon Flameng", "Flameng studerade vid en frans"]];
+ for(const [id,noc,name,excerpt] of cycling89){const rec={id,noc,sport:'Cycling',name};const p=verifiedTopProfile([rec]);assert(p,id);assert(verifiedBrief(p),id);assert.equal(verifiedTopProfile([{...rec,noc:'XXX'}]),null);assert.equal(verifiedTopProfile([{...rec,sport:'Hockey'}]),null);currentQid=p.qid;let mounted=makeRoot();mount(mounted.root,{name,records:[rec]});assert(mounted.nodes.body.textContent.includes(excerpt),id);await settle();assert(mounted.nodes.body.textContent.includes(excerpt),id);assert(mounted.nodes.body.textContent.includes('Källor till kortbiografin'),id);assert.equal(await homePortrait({name,records:[rec]}),null);}
+ requests.length=0;
  const first=cases[0];currentQid=verifiedTopProfile([first]).qid;
  let root=makeRoot();const nodes=root.nodes;
  mount(root.root,{name:first.name,records:[first]});
