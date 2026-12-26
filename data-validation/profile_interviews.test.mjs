@@ -137,7 +137,11 @@ const media433Fixtures=[
  ["90809","Athletics",["SWE"],"Q4989436","https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/6b1171cf56671461a190e12e",undefined,"Svenska"],
  ["131131","Athletics",["SWE"],"Q720154","https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/644a9d41a94a1e001164427d",2008,"Svenska"],
  ["155354","Rugby Sevens",["NZL"],"Q113996481","https://embed.acast.com/66303fa6f1e606001362da6a/665669cf1eb8ac00111de900",2024,"Engelska"],
- ["70782","Wrestling",["SWE"],"Q1933004","https://embed.acast.com/651a7761ebbe5d00111d5805/65c95ddb94623a001639d7f5",2000,"Svenska"]
+ ["70782","Wrestling",["SWE"],"Q1933004","https://embed.acast.com/651a7761ebbe5d00111d5805/65c95ddb94623a001639d7f5",2000,"Svenska"],
+ ["38737","Athletics",["SWE"],"Q491023","https://embed.acast.com/651a7761ebbe5d00111d5805/6763478bd9cd65ec1ed3d7c3",1976,"Svenska"],
+ ["151600","Handball",["SWE"],"Q27654695","https://embed.acast.com/6626634e7fb19e0012648747/67b4b884d24f7fcce813724c",2024,"Svenska"],
+ ["3954","Handball",["SWE"],"Q1374909","https://embed.acast.com/60b0ccb7b9a91a001326c205/63e109f70091af00112931b1",undefined,"Svenska"],
+ ["88986","Handball",["SWE"],"Q658122","https://embed.acast.com/69476301-e2e6-4b66-a605-20882e6e854d/f86d3312-94e7-4e48-91f1-f23d5326a4a9",undefined,"Svenska"]
 ];
 for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
  for(const noc of nocs)assert.equal(verifiedTopProfile([{id,sport,noc}])?.qid,qid);
