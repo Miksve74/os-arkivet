@@ -2020,7 +2020,7 @@
       "reasons": [
         "punctuation_or_order_change"
       ],
-      "registry_present": false,
+      "registry_present": true,
       "status": "open"
     },
     "FIN:68857": {
@@ -2619,7 +2619,7 @@
       "reasons": [
         "raw_name_collision"
       ],
-      "registry_present": false,
+      "registry_present": true,
       "status": "open"
     },
     "GDR:83163": {
@@ -12533,5 +12533,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-26T05:17:29.831088+00:00"
+  "updated": "2026-12-26T05:44:46.862297+00:00"
 }
