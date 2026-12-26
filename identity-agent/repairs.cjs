@@ -3,12 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
@@ -19,6 +19,10 @@ function loadVerifiedRepairs(){
   }
   if(p.verified_downie_country===true){
    for(const [event,rank] of [['Artistic Gymnastics Balance Beam, Women',23],['Artistic Gymnastics Uneven Bars, Women',7]])assert.equal(d.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name==='Rebecca Downie'&&r.noc==='GBR'&&r.medal===''&&r.rank===rank&&r.status==='OK').length,1);
+  }
+  if(p.verified_wiskus_country===true){
+   for(const [event,rank] of [['Floor Exercise',9],['Horizontal Bar',26],['Parallel Bars',27],['Pommel Horse',37],['Rings',26]])assert.equal(d.events.filter(e=>e.event==='Artistic Gymnastics '+event+', Men').flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name==='Shane Wiskus'&&r.noc==='USA'&&r.medal===''&&r.rank===rank&&r.status==='OK').length,1);
+   assert.equal(d.events.filter(e=>e.event==='Artistic Gymnastics All-Around, Individual, Men').flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name==='Shane Wiskus'&&r.noc==='USA'&&r.medal===''&&r.status==='AC'&&r.historicalDetail==='Kval · plats 21').length,1);
   }
   const k=[p.id,p.year,p.season,p.sport,p.event].join('|');assert(!keys.has(k));keys.add(k);
  }
@@ -37,7 +41,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const countryPair=patches.filter(c=>c.verified_country_pair===true);
  const nielsen=patches.filter(c=>c.verified_nielsen_relay===true);
  const downie=patches.filter(c=>c.verified_downie_country===true);
- const ordinary=patches.filter(c=>!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const wiskus=patches.filter(c=>c.verified_wiskus_country===true);
+ const ordinary=patches.filter(c=>!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -266,6 +271,18 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   let error='';
   if(!valid||person.length!==3||target.length!==1||anchor('Artistic Gymnastics Balance Beam, Women').length!==1||anchor('Artistic Gymnastics Uneven Bars, Women').length!==1||rows.some(r=>r.year==='2024'&&r.season==='Summer'&&r.name==='Beckie Downie'&&r.id!=='144950'))error='Downie exact three-row scope conflict';
   if(!error){const r=target[0];if(r.noc==='GBR'&&r.team==='GBR'&&r.medal==='')result.already++;else if(r.noc||r.medal||r.team)error='Downie prior NOC/medal conflict';else if(!result.unresolved.length){r.noc='GBR';r.team='GBR';result.updated++;}}
+  if(error)result.unresolved.push({reason:error});
+ }
+ const wiskusScope={"id":"137719","name":"Shane Wiskus","year":"2020","season":"Summer","sport":"Gymnastics","event":"Artistic Gymnastics Team All-Around, Men","noc":"USA","medal":"","action":"update","source":"https://usagym.org/u-s-gymnasts-finish-fifth-in-mens-team-final-at-2020-tokyo-olympic-games/","resultFile":"2020-summer-gymnastics-v1.json","verified_wiskus_country":true,"rank":5,"sex":"M","age":"21.0"};
+ if(wiskus.length){
+  const valid=wiskus.length===1&&Object.keys(wiskus[0]).length===Object.keys(wiskusScope).length&&Object.keys(wiskusScope).every(k=>wiskus[0][k]===wiskusScope[k]);
+  const person=rows.filter(r=>r.id==='137719'&&r.year==='2020'&&r.season==='Summer');
+  const same=r=>['id','name','year','season','sport','sex','age'].every(k=>r[k]===wiskusScope[k]);
+  const target=person.filter(r=>same(r)&&r.event===wiskusScope.event);
+  const anchors=['All-Around, Individual','Floor Exercise','Horizontal Bar','Parallel Bars','Pommel Horse','Rings'].map(e=>'Artistic Gymnastics '+e+', Men');
+  let error='';
+  if(!valid||person.length!==7||target.length!==1||anchors.some(e=>person.filter(r=>same(r)&&r.event===e&&r.noc==='USA'&&r.medal==='').length!==1)||rows.some(r=>r.year==='2020'&&r.season==='Summer'&&r.name==='Shane Wiskus'&&r.id!=='137719'))error='Wiskus exact seven-row scope conflict';
+  if(!error){const r=target[0];if(r.noc==='USA'&&r.team==='USA'&&r.medal==='')result.already++;else if(r.noc||r.medal||r.team)error='Wiskus prior NOC/medal conflict';else if(!result.unresolved.length){r.noc='USA';r.team='USA';result.updated++;}}
   if(error)result.unresolved.push({reason:error});
  }
  const regular=applyVerifiedMedals(rows,ordinary);

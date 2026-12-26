@@ -215,3 +215,5 @@ Two verified identities: Dominique Scott-Efurd107988/139051 canonical139051, O13
 
 ## Batch71 – 2026-12-26
 Beckie Downie 29788/144950 canonical144950 Q439139/O117685 DOB1992-01-24, FIG and TeamGB verify 2008/2016/2024 11 starts, no medals, sister Ellie separate. Only Paris team rank4 blank NOC repaired GBR with two exact individual anchors. Five name restores (Pojezný, Vochoska, Rohan, Šimek, Aarønes) and six QID seeds; reviewed123/821.
+
+- Batch72: TJ Sanders IDs105328/152316 exact CAN 2016/2020 DOB1991-12-14 O133100, NOC profile both Games/191cm, raw 191/81, no medals. Shane Wiskus137719 O147424 DOB1998-10-01, exact Tokyo 7-row scope and official USAG fifth team; recover only one blank USA team NOC, no medals; 2024 alternate not added.
