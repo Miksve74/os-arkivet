@@ -17,8 +17,11 @@ globalThis.fetch=async input=>{
  const url=String(input);requests.push(url);
  if(url.includes('/api/biographies/')){
   if(mode==='error')throw new Error('test network outage');
+  if(mode==='403'||mode==='429')return new Response('',{status:Number(mode)});
+  if(mode==='complete-missing')return new Response(JSON.stringify({qid:currentQid,complete:true,candidates:[]}));
   return new Response(JSON.stringify(mode==='full'?payload(currentQid):{qid:currentQid,complete:false,candidates:[]}));
  }
+ if(mode==='complete-missing'&&url.includes('.wikipedia.org/w/api.php')){const u=new URL(url),lang=u.hostname.split('.')[0];return new Response(JSON.stringify({query:{pages:[{title:u.searchParams.get('titles'),pageprops:{wikibase_item:currentQid},lastrevid:991,extract:example[lang],fullurl:'https://'+lang+'.wikipedia.org/wiki/'+encodeURIComponent(u.searchParams.get('titles'))}],rightsinfo:{text:'CC BY-SA 4.0',url:'https://creativecommons.org/licenses/by-sa/4.0/'}}}));}
  return new Response(JSON.stringify({ids:[],search:[]}));
 };
 const settle=async()=>{for(let turn=0;turn<40;turn++)await new Promise(r=>setTimeout(r,5));};
@@ -60,5 +63,10 @@ try{
  const local=profile(localId,'USA','Lokal testidrottare'),count=requests.length;root=makeRoot();mount(root.root,{name:local.name,records:[local]});await settle();assert.match(root.nodes.body.textContent,/påhittat lag/);assert.equal(await homePortrait({name:local.name,records:[local]}),null);assert.equal(requests.length,count);
  assert.equal(verifiedTopProfile([{...local,sport:'Basketball'}]),null);
  assert(!verifiedBrief({curated:{story:{verified:true,paragraphs:['Detta är en testberättelse av tillräcklig längd.'],sources:[{label:'X',url:'javascript:bad'}]}}}));
+ // The exact golfer mapping allows verified article enrichment and preserves a licensed local portrait.
+ for(const [id,noc,name,qid] of [['140676','NZL','Lydia Ko','Q6707639'],['140674','USA','Nelly Korda','Q34703749']]){const p=verifiedTopProfile([{id,noc,sport:'Golf',name}]);assert.equal(p.qid,qid);assert.deepEqual(p.wiki.map(x=>x.title),[name,name]);assert(p.photo.src.endsWith(qid+'.webp'));}
+ const testid='local-review-article';topProfiles[testid]={...topProfiles[localId],qid:'Q9999999',verifiedName:true,wiki:[{lang:'sv',title:'Testidrottare'},{lang:'en',title:'Testidrottare'}]};const reviewed=profile(testid,'USA','Lokal testidrottare');currentQid='Q9999999';
+ for(const failure of ['403','429','unavailable','error']){mode=failure;const from=requests.length;root=makeRoot();mount(root.root,{name:reviewed.name,records:[reviewed]});await settle();assert.match(root.nodes.body.textContent,/påhittat lag/);assert.equal(requests.slice(from).filter(u=>u.includes('/api/biographies/')).length,1);assert(!requests.slice(from).some(u=>u.includes('wikimedia.org')||u.includes('wikidata.org')||u.includes('wikipedia.org')));}
+ mode='complete-missing';const from=requests.length;root=makeRoot();mount(root.root,{name:reviewed.name,records:[reviewed]});await settle();assert.match(root.nodes.body.textContent,/Den här påhittade testidrottaren/);assert(!root.nodes.body.textContent.includes('påhittat lag'));assert.equal(requests.slice(from).filter(u=>u.includes('.wikipedia.org/w/api.php')).length,2);assert(!requests.slice(from).some(u=>u.includes('wikidata.org')));delete topProfiles[testid];
  console.log('ORIGINAL VERIFIED BIOGRAPHY FALLBACK PASS: immediate sourced brief, outage/incomplete, full article replaces brief, no direct retries, no remote for local-only identity');
 } finally {delete topProfiles[localId];globalThis.document=oldDocument;globalThis.fetch=oldFetch;}

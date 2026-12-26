@@ -43,7 +43,7 @@ async function biography(info,records,signal){
  const [published,local]=await Promise.all([loadPublishedBiography(info.qid,signal),readLocalBiography(info.qid,{maxAge:Infinity})]);
  const cached=validSource(local)?local:validSource(info.article)?info.article:null;
  const primary=published||cached;
- const previous=primary?{...mergeLanguages(primary,cached),sharedCheckedAt:cached?.sharedCheckedAt,sharedAttemptAt:cached?.sharedAttemptAt}:null;
+ const previous=primary?{...mergeLanguages(primary,cached),sharedCheckedAt:cached?.sharedCheckedAt??primary.sharedCheckedAt,sharedAttemptAt:cached?.sharedAttemptAt??primary.sharedAttemptAt}:null;
  const localFresh=previous&&!needsLanguages(previous);
  if(localFresh&&!needsSharedBiography(previous))return previous;
  let shared=null,attempted=false;
@@ -57,9 +57,14 @@ async function biography(info,records,signal){
  let checked=shared?.complete===true&&served.size===2;
  // Both verified editions are available: avoid duplicate Wikimedia calls.
  // Otherwise retain the existing direct lookup, including other languages.
- if(!checked&&!verifiedBrief(info)&&!(localFresh&&!shared?.candidates.length)){
+ const brief=verifiedBrief(info);
+ // A successful complete Worker response permits a missing-language lookup via
+ // explicitly reviewed sitelinks. Incomplete/failed responses may reflect
+ // upstream throttling or quota: keep the brief and do not retry Wikimedia.
+ const reviewedDirect=!!brief&&shared?.complete===true&&info.verifiedName===true&&info.wiki?.length>0;
+ if(!checked&&(!brief||reviewedDirect)&&!(localFresh&&!shared?.candidates.length)){
   let sitelinks={};checked=true;
-  try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
+  if(!brief)try{const j=await api(WD,{action:'wbgetentities',ids:info.qid,props:'sitelinks'},signal);const e=j.entities?.[info.qid];if(e?.id===info.qid)sitelinks=e.sitelinks||{};else checked=false;}catch(err){if(signal.aborted)throw err;checked=false;}
   const pages=biographyPages(sitelinks,records,info.wiki||[]).filter(p=>!served.has(p.lang)&&(!published||p.lang!==published.lang&&['sv','en'].includes(p.lang)));
   const direct=await Promise.all(pages.map(async p=>{
    try{
