@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["112180","Diving",["AUS"],"Q483267","https://embed.acast.com/670c97e24973799246a97357/68c797fe24c6e67e68a25575",undefined,"Engelska"],
+ ["139409","Athletics",["GBR"],"Q11723553","https://embed.acast.com/ae55d091-9e9b-4d7c-a324-d4d9ef516794/bb9739f8-302c-4f3f-a264-11b6dd30696b",undefined,"Engelska"],
+ ["151492","Basketball",["AUS"],"Q27922414","https://embed.acast.com/657762d432da910012829a04/680a2f7cfb0ce1f7b17d61e9",2024,"Engelska"],
+ ["12925","Athletics",["AUS"],"Q26787425","https://embed.acast.com/64e7e1ab41e6ea0011d91292/6ad98da36f291179a57543fc",undefined,"Engelska"],
  ["140494","Swimming",["AUS"],"Q240668","https://embed.acast.com/617f51bcbe2ac40012ea64a8/62307cdfef1f4a0013033ab7",undefined,"Engelska"],
  ["80424","Athletics",["AUS"],"Q20993651","https://embed.acast.com/19f53aac-47e8-4800-bb6f-f19dd6182097/63c4ea4a14fbe60011f45515",undefined,"Engelska"],
  ["138028","Sport Climbing",["GBR"],"Q3481586","https://embed.acast.com/69937398989966fe08ad110d/6a331ae15926b9ca34c33fcd",2020,"Engelska"],
@@ -185,3 +189,8 @@ assert.equal(verifiedTopProfile([{id:"151287",sport:"Basketball",noc:"SSD"}]),nu
 
 assert.equal(verifiedTopProfile([{id:"108198",canonicalAthleteId:"140494",sport:"Swimming",noc:"AUS"}])?.qid,"Q240668");
 assert.equal(verifiedTopProfile([{id:"108198",canonicalAthleteId:"140494",sport:"Swimming",noc:"GBR"}]),null);
+
+assert.equal(verifiedTopProfile([{id:"106354",canonicalAthleteId:"139409",sport:"Athletics",noc:"GBR"}])?.qid,"Q11723553");
+assert.equal(verifiedTopProfile([{id:"106354",canonicalAthleteId:"139409",sport:"Bobsleigh",noc:"GBR"}]),null);
+
+assert.equal(verifiedTopProfile([{id:"paris24-div-aus-anabellesmith",canonicalAthleteId:"112180",sport:"Diving",noc:"AUS"}])?.qid,"Q483267");

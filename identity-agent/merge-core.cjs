@@ -4,7 +4,7 @@
 function applyVerifiedIdentityMerges(rows,registry,profileIds=new Map()){
  const result={applied:[],held:[],mappedIds:0},byId=new Map(),claimed=new Set();
  const unique=a=>new Set(a),scope=r=>[String(r.year),r.season,r.noc,r.sport].join('|');
- const isId=s=>typeof s==='string'&&/^(?:\d+|local-[a-z]+-\d+)$/.test(s);
+ const isId=s=>typeof s==='string'&&(/^(?:\d+|local-[a-z]+-\d+)$/.test(s)||s==='paris24-div-aus-anabellesmith');
  const sourceOK=u=>typeof u==='string'&&/^https:\/\/[a-z0-9.-]+\//i.test(u);
  if(registry?.schema!==1||!Array.isArray(registry.merges))throw Error('Invalid verified identity registry');
  for(const r of rows){const id=String(r.id||'');if(id){if(!byId.has(id))byId.set(id,[]);byId.get(id).push(r)}}

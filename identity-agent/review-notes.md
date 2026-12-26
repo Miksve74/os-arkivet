@@ -263,3 +263,6 @@ Bengtsson O11609 and Swedish NOC/FEI exact DOB1962-06-02, 171/67. Raw athlete pa
 
 ## 2026-12-26 batch98
 Nine independent literal lost-letter medalist candidates exact scopes (including Lovro Radonić swimming and prior historic NOCs). Jazmin Jayne Sawyers raw106354→139409, identical 160cm61kg and verified O130207 + TeamGB two senior Games, both eighth. No YOG or medal fabricated. Sources recorded in registry.
+
+## 2026-12-26 batch99
+Eva Puskarčíková raw97626→136069 exact nine starts, 2014 reallocated bronze already present; narrowly restore CZE to only 2018/2022 relay rows (rank12/8), all other fields preserved. Anabelle Smith 112180 plus exact certified Paris result synthetic id paris24-div-aus-anabellesmith (rank5, score292.2), one new non-medal participant link by exact O123765/AOC, four actual Games and prior Rio bronze, no raw source or certified result edits.

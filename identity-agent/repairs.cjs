@@ -3,13 +3,14 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true||p.verified_nener_gillespie_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true||p.verified_nener_gillespie_country===true||p.verified_puskar_country===true||p.verified_smith_link===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
-  const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_shim_relay?null:p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
+  const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_shim_relay?null:(p.verified_synthetic_link||p.verified_smith_link)?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true||p.verified_nener_gillespie_country===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true||p.verified_nener_gillespie_country===true||p.verified_puskar_country===true||p.verified_smith_link===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
+   if(p.verified_smith_link===true)assert(rows[0].score===p.score&&rows[0].historicalTeam?.noc==='AUS'&&rows[0].historicalDetail==='Final');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
   if(p.verified_shim_relay===true){
@@ -60,7 +61,9 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const artacho=patches.filter(c=>c.verified_artacho_country===true);
  const bengtsson=patches.filter(c=>c.verified_bengtsson_country===true);
  const newCountry=patches.filter(c=>c.verified_nener_gillespie_country===true);
- const ordinary=patches.filter(c=>!newCountry.includes(c)&&!bengtsson.includes(c)&&!artacho.includes(c)&&!archeryCountry.includes(c)&&!ttCountry.includes(c)&&!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const exactPuskar=patches.filter(c=>c.verified_puskar_country===true);
+ const exactSmith=patches.filter(c=>c.verified_smith_link===true);
+ const ordinary=patches.filter(c=>!exactSmith.includes(c)&&!exactPuskar.includes(c)&&!newCountry.includes(c)&&!bengtsson.includes(c)&&!artacho.includes(c)&&!archeryCountry.includes(c)&&!ttCountry.includes(c)&&!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -434,6 +437,30 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
    const r=target[0];if(r.noc===c.noc&&r.team===c.noc){pending.push([r,c,false]);continue;}if(r.noc||r.team){error='Nener/Gillespie existing country conflict';break;}pending.push([r,c,true]);
   }
   if(error)result.unresolved.push({reason:error});else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;result.updated++;}else result.already++;}
+ }
+ const puskarScopes=[{"id":"136069","name":"Eva Puskarčíková","year":"2018","season":"Winter","sport":"Biathlon","event":"Biathlon Relay (4 × 6 kilometres), Women","noc":"CZE","medal":"","action":"update","source":"https://www.olympijskytym.cz/athlete/eva-kristejn-puskarcikova","resultFile":"2018-winter-biathlon-v1.json","rank":12,"sex":"F","age":"27.0","verified_puskar_country":true},{"id":"136069","name":"Eva Puskarčíková","year":"2022","season":"Winter","sport":"Biathlon","event":"Biathlon Relay (4 × 6 kilometres), Women","noc":"CZE","medal":"","action":"update","source":"https://www.olympijskytym.cz/athlete/eva-kristejn-puskarcikova","resultFile":"2022-winter-biathlon-v1.json","rank":8,"sex":"F","age":"31.0","verified_puskar_country":true}];
+ if(exactPuskar.length){
+  const valid=exactPuskar.length===2&&puskarScopes.every(c=>exactPuskar.some(p=>Object.keys(p).length===Object.keys(c).length&&Object.keys(c).every(k=>p[k]===c[k])));
+  const old=rows.filter(r=>r.id==='97626'),rr=rows.filter(r=>r.id==='136069');
+  const oldEvents=["Biathlon Women's 10 kilometres Pursuit","Biathlon Women's 15 kilometres","Biathlon Women's 4 x 6 kilometres Relay","Biathlon Women's 7.5 kilometres Sprint"].sort();
+  const modernEvents=['2018|Biathlon Individual (15 kilometres), Women','2018|Biathlon Pursuit (10 kilometres), Women','2018|Biathlon Relay (4 × 6 kilometres), Women','2018|Biathlon Sprint (7.5 kilometres), Women','2022|Biathlon Relay (4 × 6 kilometres), Women'].sort();
+  const exactOld=old.length===4&&JSON.stringify(old.map(r=>r.event).sort())===JSON.stringify(oldEvents)&&old.every(r=>['Eva Puskarkov','Eva Puskarčíková'].includes(r.name)&&r.year==='2014'&&r.noc==='CZE'&&r.sex==='F'&&r.season==='Winter'&&r.sport==='Biathlon'&&r.age==='23.0'&&r.height==='168.0'&&r.weight==='57.0'&&r.medal===(r.event===oldEvents.find(e=>e.includes('Relay'))?'Bronze':''));
+  const exactNew=rr.length===5&&JSON.stringify(rr.map(r=>r.year+'|'+r.event).sort())===JSON.stringify(modernEvents)&&rr.every(r=>r.name==='Eva Puskarčíková'&&r.sex==='F'&&r.season==='Winter'&&r.sport==='Biathlon'&&!r.medal&&r.age===(r.year==='2018'?'27.0':'31.0')&&r.height==='168.0'&&r.weight==='57.0'&&(r.event.includes('Relay')?(!r.noc||r.noc==='CZE'):r.noc==='CZE'));
+  const pending=[];let error=valid&&exactOld&&exactNew?'':'Puskarčíková exact nine-row scope or prior Sochi medal conflict';
+  for(const c of puskarScopes){if(error)break;const hits=rr.filter(r=>['name','sex','age','year','season','sport','event','medal'].every(k=>r[k]===c[k]));if(hits.length!==1){error='Puskarčíková relay scope conflict';break;}const r=hits[0];if(r.noc===c.noc&&r.team===c.noc)pending.push([r,c,false]);else if(r.noc||r.team){error='Puskarčíková existing country conflict';break;}else pending.push([r,c,true]);}
+  if(error)result.unresolved.push({reason:error});else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;result.updated++;}else result.already++;}
+ }
+ const smithScope={"id":"112180","supplementId":"paris24-div-aus-anabellesmith","name":"Anabelle Smith","year":"2024","season":"Summer","sport":"Diving","event":"Diving Synchronized Springboard, Women","noc":"AUS","medal":"","action":"add","source":"https://www.olympics.com.au/news/heartbreak-for-diving-duo/","resultFile":"2024-summer-diving-v1.json","rank":5,"score":292.2,"sex":"F","age":"31.0","verified_smith_link":true};
+ if(exactSmith.length){
+  const c=smithScope,p=exactSmith[0],valid=exactSmith.length===1&&Object.keys(p).length===Object.keys(c).length&&Object.keys(c).every(k=>p[k]===c[k]);
+  const rr=rows.filter(r=>r.id===c.id),target=rows.filter(r=>r.id===c.supplementId);
+  const expected=[['2012','19.0',"Diving Women's Synchronized Springboard",''],['2016','23.0',"Diving Women's Synchronized Springboard",'Bronze'],['2020','27.0','Diving Springboard, Women','']];
+  const scope=rr.length===3&&rr.every(r=>r.name===c.name&&r.sex==='F'&&r.noc==='AUS'&&r.season==='Summer'&&r.sport==='Diving'&&r.height==='168.0'&&r.weight==='55.0')&&expected.every(([year,age,event,medal])=>rr.filter(r=>r.year===year&&r.age===age&&r.event===event&&r.medal===medal).length===1);
+  const anchor=rr.find(r=>r.year==='2020');const duplicates=rows.filter(r=>r.name===c.name&&r.sport===c.sport&&r.id!==c.id&&r.id!==c.supplementId);
+  const added=anchor&&{...anchor,id:c.supplementId,year:c.year,games:'2024 Summer',city:'Paris',age:c.age,event:c.event,medal:c.medal,noc:c.noc,team:c.noc,correction_source:c.source};
+  if(!valid||!scope||duplicates.length||target.length>1)result.unresolved.push({reason:'Anabelle Smith exact source identity or prior scope conflict'});
+  else if(target.length===1){if(!Object.keys(added).every(k=>target[0][k]===added[k]))result.unresolved.push({reason:'Anabelle Smith existing Paris row conflict'});else result.already++;}
+  else if(!result.unresolved.length){rows.push(added);result.added++;}
  }
  return result;
 }
