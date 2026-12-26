@@ -99,6 +99,13 @@ console.log('BASEBALL BRIEFS PASS: 29 exact identities, local sourced history av
 
 
 
+const newCourtProfiles={127224:[4,'URS',1,2,1],9783:[4,'URS',1,0,3],112322:[3,'USA',3,0,0],74848:[3,'LTU,URS',1,0,2],100219:[4,'ESP',0,2,1],116443:[4,'AUS',0,2,1],151316:[5,'ESP',0,2,1],151317:[6,'ESP',0,2,1],83179:[2,'USA',2,0,0],103535:[2,'URS',2,0,0],13042:[2,'USA',2,0,0],140776:[8,'SGP',0,1,2],128456:[6,'CHN',2,3,0],133363:[7,'KOR',1,1,1],51421:[4,'KOR',1,0,2],69420:[2,'CHN',1,1,0],71915:[3,'CHN',1,1,0],69392:[7,'SGP',0,1,1],87611:[7,'KOR',0,1,1],128496:[4,'SGP',0,1,1],59910:[6,'KOR',0,0,2],60290:[6,'KOR',0,0,2],67813:[6,'KOR',0,0,2],132567:[2,'KOR',1,0,0],20249:[1,'CHN',1,0,0],133333:[4,'KOR',0,0,2],140785:[5,'KOR',0,0,2]};
+for(const [id,[count,nocs,...medals]] of Object.entries(newCourtProfiles)){
+ const rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id),p=profiles[id];assert.equal(rr.length,count,id);assert.equal([...new Set(rr.map(r=>r.noc))].sort().join(','),nocs,id);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rr.filter(r=>r.medal===m).length),medals,id);assert(rr.every(r=>r.sport===(['127224','9783','112322','74848','100219','116443','151316','151317','83179','103535','13042'].includes(id)?'Basketball':'Table Tennis')));assert(p.curated.story.verified&&p.curated.story.paragraphs[0].length>70&&p.deferPortrait===true);
+}
+assert.equal(profiles['128456'].birth.precision,9);assert.equal(profiles['128456'].qid,null);
+assert(records.some(r=>r.id==='20248'&&r.sport==='Athletics'&&!r.canonicalAthleteId));
+console.log('BASKETBALL AND TABLE TENNIS PASS: 27 source briefs, three exact merged careers, two country-only rows, all medal totals unchanged');
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){

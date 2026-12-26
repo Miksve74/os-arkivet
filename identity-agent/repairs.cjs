@@ -3,12 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_shim_relay?null:p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
@@ -55,7 +55,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const figures=patches.filter(c=>c.verified_figure_country===true||c.verified_xc_country===true||c.verified_luge_country===true||c.verified_shorttrack_country===true);
  const shimRelay=patches.filter(c=>c.verified_shim_relay===true);
  const watanabe=patches.filter(c=>c.verified_watanabe_country===true);
- const ordinary=patches.filter(c=>!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const ttCountry=patches.filter(c=>c.verified_tt_country===true);
+ const ordinary=patches.filter(c=>!ttCountry.includes(c)&&!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -369,6 +370,21 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
    else if(r.noc||r.team)result.unresolved.push({reason:'Yuta Watanabe prior country conflict'});
    else{r.noc=c.noc;r.team=c.noc;result.updated++;}
   }
+ }
+ const ttScopes=[{"id":"140776","name":"Feng Tianwei","year":"2020","season":"Summer","sport":"Table Tennis","event":"Table Tennis Team, Women","noc":"SGP","medal":"","action":"update","source":"https://www.ittf.com/2021/08/02/day-10-tokyo-2020-olympic-games/","resultFile":"2020-summer-table-tennis-v1.json","verified_tt_country":true,"rank":5,"sex":"F","age":"33.0"},{"id":"140785","name":"Sin Yu-Bin","year":"2020","season":"Summer","sport":"Table Tennis","event":"Table Tennis Team, Women","noc":"KOR","medal":"","action":"update","source":"https://www.ittf.com/2021/08/03/review-day-eleven-japan-books-womens-team-final-place/","resultFile":"2020-summer-table-tennis-v1.json","verified_tt_country":true,"rank":5,"sex":"F","age":"16.0"}];
+ if(ttCountry.length){
+  const valid=ttCountry.length===ttScopes.length&&ttScopes.every(c=>ttCountry.filter(p=>Object.keys(p).length===Object.keys(c).length&&Object.keys(c).every(k=>p[k]===c[k])).length===1);
+  let error=valid?'':'Incomplete exact Tokyo table tennis country scope';const pending=[];
+  if(!error)for(const c of ttScopes){
+   const person=rows.filter(r=>r.id===c.id&&r.year===c.year&&r.season===c.season),same=r=>['id','name','year','season','sport','sex','age'].every(k=>r[k]===c[k]);
+   const anchor=person.filter(r=>same(r)&&r.event==='Table Tennis Singles, Women'&&r.noc===c.noc&&r.medal==='');
+   const target=person.filter(r=>same(r)&&r.event===c.event&&r.medal==='');
+   if(person.length!==2||anchor.length!==1||target.length!==1||rows.some(r=>r.year===c.year&&r.sport===c.sport&&r.name===c.name&&r.id!==c.id)){error='Exact Tokyo table tennis identity/anchor conflict';break;}
+   const r=target[0];if(r.noc===c.noc&&r.team===c.noc){pending.push([r,c,false]);continue;}
+   if(r.noc||r.team){error='Tokyo table tennis prior country conflict';break;}pending.push([r,c,true]);
+  }
+  if(error)result.unresolved.push({reason:error});
+  else if(!result.unresolved.length)for(const [r,c,change] of pending){if(change){r.noc=c.noc;r.team=c.noc;result.updated++;}else result.already++;}
  }
  return result;
 }

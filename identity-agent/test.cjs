@@ -314,3 +314,11 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const wrong of [rows.slice(1),rows.map((r,i)=>i===4?{...r,age:'25.0'}:r),rows.map((r,i)=>i===1?{...r,medal:'Silver'}:r),[...rows,clone(rows[0])]]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,[c],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
  for(const key of ['id','source','name','rank','noc']){const copy=clone(rows);assert(applyVerifiedIdentityRepairs(copy,[{...c,[key]:'wrong'}],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,rows);}
 }
+
+{
+ const cs=loadVerifiedRepairs().filter(c=>c.verified_tt_country);assert.equal(cs.length,2);
+ const raw=cs.flatMap(c=>[{...c,noc:'',team:''},{...c,event:'Table Tennis Singles, Women',team:c.noc}]),rs=clone(raw);
+ const audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,2);assert.deepEqual(rs.map(r=>r.noc),['SGP','SGP','KOR','KOR']);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,2);assert.deepEqual(rs.filter((r,i)=>i%2),raw.filter((r,i)=>i%2));
+ for(const wrong of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===1?{...r,noc:'CHN'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
+ for(const key of ['id','source','name','rank','noc']){const copy=clone(raw),wrong=clone(cs);wrong[0][key]='wrong';assert(applyVerifiedIdentityRepairs(copy,wrong,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);}
+}
