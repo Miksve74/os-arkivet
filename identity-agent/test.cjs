@@ -404,3 +404,14 @@ console.log('IDENTITY MERGE TESTS PASS');
  const data={year:'2026',season:'Winter',sport:'Short Track Speed Skating'};for(const [event,,rank] of events){const row={id:'141883',name:'Gong Li',noc:'CHN',status:'OK',medal:'',rank};assert.equal(resolve(row,data,{event}).id,'local-shorttrack-2301312');assert.equal(resolve({...row,rank:99},data,{event}).id,'141883');}assert.equal(resolve({id:'141883',name:'Gong Li',noc:'CHN',status:'OK',medal:'Bronze',rank:3},{year:'2020',season:'Summer',sport:'Karate'},{event:karate.event}).id,'141883');
  console.log('GONG LI EXACT TWO INDEPENDENT IDENTITIES, FOUR SKATER STARTS, TWO COUNTRY-ONLY ROWS AND CERTIFIED LINKS PASS');
 }
+
+{
+ const g=eventGroups.find(g=>g.year==='2008'&&g.event==="Athletics Women's 4 x 400 metres Relay");assert(g);assert.equal(g.rows.length,20);
+ const scope={year:g.year,season:g.season,sport:g.sport,event:g.event};
+ const raw=g.rows.map(p=>({id:p.id,name:p.name,noc:p.noc,...scope,medal:p.noc==='GBR'&&p.id!=='88316'?'Bronze':p.previousMedal}));
+ raw.push(...['123587','63542','59319','123588','133539'].map(id=>({id,name:'Unawarded Belarus athlete',noc:'BLR',...scope,medal:''})));
+ const cp=clone(raw),audit=applyVerifiedEventReallocations(cp,[g]);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,12);assert.equal(audit.already,8);assert.equal(applyVerifiedEventReallocations(cp,[g]).already,20);
+ for(const [noc,medal,count] of [['USA','Gold',5],['JAM','Silver',5],['GBR','Bronze',4],['RUS','',6],['BLR','',5]])assert.equal(cp.filter(r=>r.noc===noc&&r.medal===medal).length,count);
+ for(const bad of [raw.slice(1),raw.map((r,i)=>i===0?{...r,medal:'Silver'}:r),raw.map((r,i)=>i===5?{...r,year:'2012'}:r),raw.map((r,i)=>i===5?{...r,noc:'GBR'}:r),[...raw,{...raw[0],id:'reserve',medal:'Bronze'}]]){let x=clone(bad);assert(applyVerifiedEventReallocations(x,[g]).unresolved.length);assert.deepEqual(x,bad);}
+ console.log('BEIJING 2008 WOMEN RELAY COMPLETE CERTIFIED MEDAL ROSTER, 12 CHANGES, ATOMIC AND IDEMPOTENT PASS');
+}

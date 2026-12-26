@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["43823","Handball",["SWE"],"Q157813","https://embed.acast.com/605598da1c9869028f17ca33/6098edf6d51c0442f6298c93",undefined,"Svenska"],
+ ["11916","Tennis",["SWE"],"Q310380","https://embed.acast.com/61d557da47aaaf00131bbbb2/61d557e52994e50012e1598a",undefined,"Svenska"],
+ ["146994","Table Tennis",["SWE"],"Q83699517","https://embed.acast.com/651a7761ebbe5d00111d5805/66d8ac04202da66c8dac2139",2024,"Svenska"],
  ["142473","Weightlifting",["GBR"],"Q51782259","https://embed.acast.com/65d737dfdc02e00016c413b2/66ab9a8b1f6556b4b69e622e",undefined,"Engelska"],
  ["80920","Athletics",["SWE"],"Q1397014","https://embed.acast.com/69823bafa4fd9ee51346d860/6a43450a6c42755eb6cf2f86",undefined,"Svenska"],
  ["139005","Athletics",["USA"],"Q19968838","https://embed.acast.com/651b15ac3793ee0011bc1c0d/65f5d4a28c140200186f782b",undefined,"Engelska"],
