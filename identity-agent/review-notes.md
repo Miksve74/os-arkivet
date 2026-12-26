@@ -254,3 +254,6 @@ Original sourced fallback renders immediately, remains visible if upstream is in
 
 ## 2026-12-26 user golf profile batch94
 Four exact verified splits: 61640→140676 Lydia Ko (NZL 2016 silver, 2020 bronze, 2024 gold); 90934→140621 C.T. Pan (TPE 2016, 2020 bronze, 2024); 91521→140693 Inbee Park (KOR 2016 gold, 2020); 70003→140681 Xiyu Lin (CHN 2016, 2020, 2024 bronze). Exact source and scope guards in registry; no raw result edits. Historical medal attribution conflicts for Pratt and Whittier explicitly noted, NOC unchanged. Four conflicting gymnastics birth dates held (Tass, Szabo, Schwarzmann, Artyomov).
+
+## 2026-12-26 batch95
+Dan Norton raw87011 (GBR2016 silver) →152801 (GBR2020 fourth), O134033 DOB1988-03-22 and TeamGB exact, dimensions match. Raw Daniel James versus Olympedia Daniel John both retained as aliases, preferred Dan Norton. No rank/medal/NOC edits. Nine strict name queue cases independently reviewed; Beyaert held absent independent primary identity confirmation.

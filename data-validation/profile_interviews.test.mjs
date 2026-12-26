@@ -144,7 +144,10 @@ const media433Fixtures=[
  ["88986","Handball",["SWE"],"Q658122","https://embed.acast.com/69476301-e2e6-4b66-a605-20882e6e854d/f86d3312-94e7-4e48-91f1-f23d5326a4a9",undefined,"Svenska"],
  ["142177","Cycling",["GBR"],"Q76760865","https://embed.acast.com/618e52740da782001471efbe/6387aa939966aa00100d8180",2020,"Engelska"],
  ["96089","Cycling",["GBR"],"Q239853","https://embed.acast.com/677be9d1b2b69b369b557d7d/6964f023d87c2ca34894bad3",undefined,"Engelska"],
- ["131119","Handball",["SWE"],"Q312403","https://embed.acast.com/651a7761ebbe5d00111d5805/678d9533fc105e4d361da631",undefined,"Svenska"]
+ ["131119","Handball",["SWE"],"Q312403","https://embed.acast.com/651a7761ebbe5d00111d5805/678d9533fc105e4d361da631",undefined,"Svenska"],
+ ["92991","Cycling",["GBR"],"Q230999","https://embed.acast.com/6310cebaae5d1300124c3544/6a1eb781b11ee18ce557f7d8",undefined,"Engelska"],
+ ["130311","Cycling",["GBR"],"Q193876","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/674c2f473bd1d4df28dfccbc",undefined,"Engelska"],
+ ["137866","Equestrianism",["GBR"],"Q107571009","https://embed.acast.com/69891c3d45f62cfe94aae0d7/6b15f525211ae0db46eb4da6",undefined,"Engelska"],
 ];
 for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
  for(const noc of nocs)assert.equal(verifiedTopProfile([{id,sport,noc}])?.qid,qid);

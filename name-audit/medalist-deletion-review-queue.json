@@ -2918,7 +2918,7 @@
     {
       "id": "5935",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Andr Auffray",
@@ -2944,7 +2944,14 @@
           "supplement": "public/results/1908-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/153195"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "André Auffray",
+        "source": "https://www.olympedia.org/athletes/13455",
+        "independentSource": "https://www.equipedefrance.com/jeux/londres-1908",
+        "scope": "French NOC explicitly confirms 1908 tandem gold and 5 km bronze; Olympedia same used name and all competed events; born Alexandre Offray."
+      }
     },
     {
       "id": "6244",
@@ -4163,7 +4170,7 @@
     {
       "id": "47176",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hans-Jrgen Hehn",
@@ -4189,7 +4196,14 @@
           "supplement": "public/results/1976-summer-fencing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/101560"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Hans-Jürgen Hehn",
+        "source": "https://www.olympedia.org/athletes/22274",
+        "independentSource": "https://www.teamdeutschland.de/sportarten/details/fechten",
+        "scope": "German NOC and federation confirm épée medals; Olympedia exact 1972/1976 two silver in Montréal."
+      }
     },
     {
       "id": "48250",
@@ -4362,7 +4376,7 @@
     {
       "id": "56560",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gza Kdas",
@@ -4388,7 +4402,14 @@
           "supplement": "public/results/1948-summer-swimming-v1.json",
           "sourcePage": "https://www.olympedia.org/results/5192"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Géza Kádas",
+        "source": "https://www.olympedia.org/athletes/48194",
+        "independentSource": "https://hunswim.com/en/legendaink/",
+        "scope": "Hungarian swimming federation names exact athlete in silver and bronze lists, national committee 1948 relay silver; Olympedia exact 1948 and 1952 starts."
+      }
     },
     {
       "id": "56884",
@@ -4611,7 +4632,7 @@
     {
       "id": "63361",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Zdravko-iro Kovai",
@@ -4637,7 +4658,14 @@
           "supplement": "public/results/1956-summer-water-polo-v1.json",
           "sourcePage": "https://www.olympedia.org/results/38305"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Zdravko-Ćiro Kovačić",
+        "source": "https://www.olympedia.org/athletes/55018",
+        "independentSource": "https://ishof.org/honoree/honoree-zdravko-kovacic-ciro/",
+        "scope": "ISHOF explicitly names the Yugoslav goalkeeper at 1948, 1952 and 1956 with two silver medals; Olympedia exact scope."
+      }
     },
     {
       "id": "63389",
@@ -4680,7 +4708,7 @@
     {
       "id": "63415",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Tams Kovcs",
@@ -4706,7 +4734,14 @@
           "supplement": "public/results/1972-summer-fencing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/98955"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Tamás Kovács",
+        "source": "https://www.olympedia.org/athletes/22484",
+        "independentSource": "https://olimpia.hu/75-esztendos-kovacs-tamas",
+        "scope": "Hungarian NOC confirms sabre team bronze 1968 and 1972, distinct son of Pál Kovács; Olympedia exact 1976 starts."
+      }
     },
     {
       "id": "63601",
@@ -4852,7 +4887,7 @@
     {
       "id": "65495",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Czesaw Kwieciski",
@@ -4878,7 +4913,14 @@
           "supplement": "public/results/1976-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/127969"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Czesław Kwieciński",
+        "source": "https://www.olympedia.org/athletes/59656",
+        "independentSource": "https://olimpijski.pl/olimpijczycy/czeslaw-kwiecinski/",
+        "scope": "Polish NOC explicitly names all five Games 1964–1980, two bronzes 1972/1976. Conflicting birth dates held; no date change."
+      }
     },
     {
       "id": "67468",
@@ -5241,7 +5283,7 @@
     {
       "id": "80453",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Rajko Miti",
@@ -5267,12 +5309,19 @@
           "supplement": "public/results/1952-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33688"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Rajko Mitić",
+        "source": "https://www.olympedia.org/athletes/27942",
+        "independentSource": "https://www.uefa.com/news-media/news/01cb-0f84d41dec15-12e1b8ae79e0-1000--serbia-grieves-for-yugoslav-titan-mitic/",
+        "scope": "UEFA exact Yugoslav footballer and two silver 1948 and 1952, Olympedia same."
+      }
     },
     {
       "id": "80470",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gyrgy Mitr",
@@ -5298,12 +5347,19 @@
           "supplement": "public/results/1948-summer-swimming-v1.json",
           "sourcePage": "https://www.olympedia.org/results/5192"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "György Mitró",
+        "source": "https://www.olympedia.org/athletes/48220",
+        "independentSource": "https://hunswim.com/en/dt_team/mitro-gyorgy/",
+        "scope": "Hungarian federation exact 1948 relay silver and 1500m bronze, O exact three starts."
+      }
     },
     {
       "id": "83136",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Peter Mller",
@@ -5329,7 +5385,14 @@
           "supplement": "public/results/1988-winter-alpine-skiing-v1.json",
           "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/17793/download"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Peter Müller",
+        "source": "https://www.olympedia.org/athletes/95675",
+        "independentSource": "https://www.fis-ski.com/DB/general/athlete-biography.html?categorycode=OWG&competitorid=41973&position=&sectorcode=AL&type=result",
+        "scope": "FIS exact Swiss alpine downhill competitor 1980 fourth, 1984 and 1988 second; O matches."
+      }
     },
     {
       "id": "84179",
@@ -19445,5 +19508,5 @@
       ]
     }
   ],
-  "reviewedCount": 142
+  "reviewedCount": 151
 }
