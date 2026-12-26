@@ -127,6 +127,7 @@ const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
 assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,183);
 console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 183 original source briefs including 37 previously incomplete articles');
+const crispin=records.filter(r=>r.canonicalAthleteId==='137468');assert.equal(crispin.length,6);assert(crispin.every(r=>r.noc==='CAN'&&r.sport==='Archery'&&!r.medal));assert.equal(new Set(crispin.map(r=>r.year)).size,4);console.log('CRISPIN DUENAS VERIFIED IDENTITY PASS: four Olympic Games, six starts, no medals');
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){

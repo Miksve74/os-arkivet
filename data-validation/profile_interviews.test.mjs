@@ -106,3 +106,23 @@ for(const [id,sport,noc,qid,embed] of newAudioFixtures){
  await button.click();controller.abort();assert.equal(body.children.length,0);
 }
 console.log('PASS three new Swedish athlete podcasts, exact scope and embed cleanup');
+
+const media427Fixtures=[
+ ['152316','Volleyball','CAN','Q21622707','https://embed.acast.com/5a8ca02d06c9cec7297078bc/5d6d977b99e763c9039fcbf8',2016],
+ ['137719','Gymnastics','USA','Q107344278','https://embed.acast.com/67970dff64a671b4e166ef9b/68cb71d3cc8dc6f5bdfbadbc',2020],
+ ['103279','Skeleton','GBR','Q10110','https://embed.acast.com/fa9a7361-9cc3-4435-b40a-b1bf5df1b9ee/b727f323-5665-452c-872a-b1c1e3987eb5',undefined]
+];
+for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
+ const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'BAD'}]),null);
+ const item=profileInterview(qid);assert.equal(item?.embed,embed);assert.equal(item?.year,year);
+ assert.equal(item?.language,'Engelska');assert.equal(item?.type,'audio');
+ const controller=new AbortController();
+ const card=mountProfileInterview(new Element('details'),qid,controller.signal);
+ const [button,body]=card.children;
+ assert.equal(card.attributes['aria-label'],'Podd');assert.equal(body.children.length,0);
+ await button.click();assert.equal(body.children[0].src,embed);
+ await button.click();assert.equal(body.children.length,0);
+ await button.click();controller.abort();assert.equal(body.children.length,0);
+}
+console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');

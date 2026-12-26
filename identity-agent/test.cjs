@@ -324,9 +324,9 @@ console.log('IDENTITY MERGE TESTS PASS');
 }
 
 {
- const cs=loadVerifiedRepairs().filter(c=>c.verified_archery_country);assert.equal(cs.length,4);
+ const cs=loadVerifiedRepairs().filter(c=>c.verified_archery_country);assert.equal(cs.length,5);
  const raw=cs.map(c=>({...c,noc:'',team:''}));for(const c of cs)if(!raw.some(r=>r.id===c.id&&r.year===c.year&&r.event===c.anchorEvent))raw.push({...c,event:c.anchorEvent,medal:c.anchorMedal,team:c.noc});
- const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,4);assert.deepEqual(rs.slice(0,4).map(r=>r.noc),['ITA','ITA','ITA','JPN']);assert.deepEqual(rs.slice(4),raw.slice(4));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,4);
+ const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.deepEqual(audit.unresolved,[]);assert.equal(audit.updated,5);assert.deepEqual(rs.slice(0,5).map(r=>r.noc),['ITA','ITA','ITA','JPN','CAN']);assert.deepEqual(rs.slice(5),raw.slice(5));assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,5);
  for(const wrong of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===4?{...r,noc:'CHN'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
  for(const key of ['id','source','name','rank','noc','anchorRank']){const copy=clone(raw),wrong=clone(cs);wrong[0][key]='wrong';assert(applyVerifiedIdentityRepairs(copy,wrong,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);}
 }
