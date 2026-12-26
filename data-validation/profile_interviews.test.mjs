@@ -131,6 +131,8 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["832","Boxing",["GBR"],"Q441314","https://embed.acast.com/67976e65ec3194f0e081e34e/67bc92ccb63437eabc3b4486",undefined,"Engelska"],
+ ["119898","Athletics",["GBR"],"Q312655","https://embed.acast.com/67976e65ec3194f0e081e34e/68f7ce346dd48455cceff125",undefined,"Engelska"],
  ["70791","Athletics",["SWE"],"Q4794620","https://embed.acast.com/601da530e4726669fb0152b9/619fe3cd5bf7e90013539f08",undefined,"Svenska"],
  ["78966","Athletics",["GBR"],"Q450931","https://embed.acast.com/1628f2b2-c3cb-46f1-a785-d57f6222289e/5cb273ca-2c41-40e0-a587-c300f1ee5ebe",undefined,"Engelska"],
  ["55392","Athletics",["GBR"],"Q434044","https://embed.acast.com/62af6db6d5563f00129899ad/6554891911165300124e02e3",undefined,"Engelska"],
