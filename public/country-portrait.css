@@ -1,0 +1,82 @@
+/* Country portraits share the archive's navy editorial presentation, Glory medals and silk flags. */
+body.v2 main.country-portrait-active #searchwrap,
+body.v2 main.country-portrait-active #contextFilters,
+body.v2 main.country-portrait-active #filters,
+body.v2 main.country-portrait-active #sectionTop,
+body.v2 main.country-portrait-active #summary,
+body.v2 main.country-portrait-active #count,
+body.v2 main.country-portrait-active #results,
+body.v2 main.country-portrait-active #more,
+body.v2 main.country-portrait-active .nav3-actions{display:none!important}
+.country-portrait-active .os-country-view{display:flex;flex-direction:column;gap:22px;min-width:0;margin:0}
+.country-portrait-active .country-portrait-hero{position:relative;overflow:hidden;padding:clamp(18px,3vw,38px);background:linear-gradient(125deg,#0b2038,#163d60);color:#fff;border-radius:20px;margin:0;box-shadow:0 12px 32px #0e2e4822}
+.country-portrait-hero *,.portrait-awards *,.portrait-games *{box-sizing:border-box;min-width:0}
+.country-portrait-hero .portrait-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.portrait-identity{display:flex;align-items:center;gap:clamp(12px,2.4vw,27px);min-width:0}
+.portrait-flag{flex:0 0 auto;align-self:center}
+.portrait-flag .flag{width:clamp(76px,15vw,146px)!important;height:auto!important;aspect-ratio:3/2;min-width:0!important;vertical-align:middle;margin:0!important}
+.portrait-flag .flag .flag-silk{width:100%;height:100%}
+.portrait-eyebrow{font:700 11px/1.3 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#9bbbd8;margin:0 0 7px}
+.country-portrait-hero .portrait-title h3{margin:0;color:white;font:700 clamp(27px,4.4vw,48px)/1.07 Arial,sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}
+.country-portrait-hero .portrait-capital{margin:6px 0 0;color:#d7e5f1;font-size:15px}
+.portrait-capital:empty{display:none}
+.country-portrait-hero .portrait-select{flex:0 1 200px;color:#c5d9ec}
+.portrait-select{display:flex;flex-direction:column;gap:5px;font:700 12px/1.2 Arial,sans-serif;color:#566b83;min-width:0}
+.country-portrait-active .portrait-select select{background:#fff;color:#10243a;padding:8px 10px;width:100%;min-width:0;height:44px;border:1px solid #d5e0eb;border-radius:8px;font-size:14px;text-overflow:ellipsis}
+.country-portrait-hero .portrait-intro{max-width:780px;font:400 clamp(15px,1.9vw,18px)/1.55 Arial,sans-serif;color:#e3edf6;margin:22px 0}
+.portrait-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.portrait-fact{display:flex;flex-direction:column;gap:5px;background:#ffffff0b;border:1px solid #ffffff25;border-radius:12px;padding:13px 15px;min-width:0;line-height:1.2}
+.portrait-fact>span,.portrait-fact>small{font-size:12px;color:#b8cce0;overflow-wrap:anywhere}
+.portrait-fact>strong{font:700 clamp(19px,2.7vw,32px)/1.08 Arial,sans-serif;color:white;font-variant-numeric:tabular-nums;letter-spacing:-.035em;overflow-wrap:anywhere}
+.portrait-sources{margin-top:15px;font-size:12px;color:#b8cce0;overflow-wrap:anywhere}.portrait-sources summary{cursor:pointer;min-height:28px;display:list-item;color:#d9e7f2}.portrait-sources ul{padding-left:17px}.portrait-rank-note{margin:8px 0}
+.portrait-awards,.portrait-games,.country-portrait-active .country-content{background:#fff;border:1px solid #dce5ed;border-radius:16px;padding:clamp(14px,2.6vw,26px);min-width:0;margin:0}
+.portrait-award-head{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 15px;margin-bottom:16px}
+.portrait-award-head .portrait-eyebrow{grid-column:1/-1;color:#527295;margin:0}
+.portrait-award-head h3,.portrait-games h3,.country-portrait-active .country-stars h3,.country-portrait-active .os-history h3{color:#102a45;font:700 clamp(20px,2.5vw,28px)/1.15 Arial,sans-serif;letter-spacing:-.025em;margin:0}
+.portrait-total{font:700 clamp(20px,3vw,34px)/1 Arial,sans-serif;color:#173b5b;text-align:right;font-variant-numeric:tabular-nums}
+.portrait-medals{display:flex;align-items:center;gap:20px;grid-column:1/-1;margin:8px 0}
+.portrait-medal{display:flex;align-items:center;gap:8px;white-space:nowrap;color:#153a57;font-size:20px;font-variant-numeric:tabular-nums}
+.portrait-medal .glory-glyph{width:27px;height:34px;margin:0}
+.portrait-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:9px;align-items:end;padding:14px 0;border-top:1px solid #e8edf2}
+.portrait-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.country-portrait-active button.portrait-button{background:#123a62;color:white;border:1px solid #123a62;padding:8px 15px;min-height:44px;border-radius:8px;font-size:14px;font-weight:700}
+.country-portrait-active button.portrait-button.secondary,.country-portrait-active button.portrait-reset{background:#fff;border:1px solid #c9d8e7;color:#244a70;border-radius:8px;padding:8px 13px;min-height:44px;font-size:14px;white-space:nowrap}
+.portrait-empty,.portrait-subtitle{margin:8px 0 15px;color:#5a6e82;font:400 14px/1.45 Arial,sans-serif}
+.country-portrait-active .country-content:empty{display:none}
+.country-portrait-active .country-content{display:grid;gap:20px;overflow:hidden}
+.country-portrait-active .country-content .os-history,.country-portrait-active .country-content .country-stars{margin:0;padding:0;min-width:0;border:0;box-shadow:none;background:transparent}
+.country-portrait-active .country-content .country-stars{padding-top:16px;border-top:1px solid #dfe7ef}
+.country-portrait-active .star-line{grid-template-columns:minmax(0,1fr) repeat(4,minmax(26px,46px));gap:5px;line-height:1.2}
+.country-portrait-active .star-name{display:flex;align-items:center;gap:9px;position:relative;min-width:0}
+.portrait-star-text{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.portrait-star-photo{width:40px;height:46px;object-fit:cover;flex:none;border-radius:6px}
+.portrait-star-credit{font-size:8px!important;max-width:45px;overflow-wrap:anywhere}
+.portrait-game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.country-portrait-active button.portrait-game{display:flex;flex-direction:column;gap:4px;text-align:left;background:#f4f7fa;border:1px solid #e0e8f0;border-radius:9px;padding:12px;min-height:58px;color:#142f4d}
+.portrait-game strong{font:700 15px/1.2 Arial,sans-serif;overflow-wrap:anywhere}.portrait-game small{font-size:12px;color:#60768a}
+.country-portrait-active button:focus-visible,.country-portrait-active select:focus-visible{outline:3px solid #8cc4fc;outline-offset:2px}
+@media(min-width:1000px){.portrait-facts{grid-template-columns:repeat(6,minmax(0,1fr))}.portrait-game-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){.country-portrait-active .os-country-view{gap:12px}.country-portrait-active .country-portrait-hero{padding:16px;border-radius:14px}.country-portrait-hero .portrait-top{flex-direction:column;gap:14px}.country-portrait-hero .portrait-select{flex:auto;width:100%}.portrait-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.portrait-fact{padding:10px 11px}.portrait-fact>strong{font-size:clamp(20px,6.1vw,27px)}.portrait-fact>span,.portrait-fact>small{font-size:11px}.country-portrait-hero .portrait-intro{margin:16px 0;font-size:14px}.portrait-flag .flag{width:76px!important}.portrait-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.portrait-game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portrait-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.country-portrait-active button.portrait-button{padding:8px 9px;font-size:13px;white-space:normal}.portrait-medals{gap:17px}.portrait-medal{font-size:18px}.portrait-star-photo{width:30px;height:34px}.portrait-star-credit{display:none}}
+@media(max-width:350px){.portrait-medals{gap:12px}.portrait-medal{gap:5px}.portrait-medal .glory-glyph{width:20px;height:26px}.portrait-fact>strong{font-size:19px}.portrait-fact{padding:9px}.portrait-awards,.portrait-games,.country-portrait-active .country-content{padding:11px}.country-portrait-active .star-line{grid-template-columns:minmax(0,1fr) repeat(4,23px)}}
+
+/* Legacy archive country-view rules have higher specificity; override only portrait mode. */
+body.v2 main.country-portrait-active .os-country-view .country-portrait-hero{display:block;grid-template:none;gap:0;padding:clamp(18px,3vw,38px);background:linear-gradient(125deg,#0b2038,#163d60);border:0}
+body.v2 main.country-portrait-active .country-portrait-hero .portrait-title h3{display:block;text-transform:none;font:700 clamp(27px,4.4vw,48px)/1.07 Arial,sans-serif}
+body.v2 main.country-portrait-active .country-portrait-hero .portrait-intro{margin:22px 0;font:400 clamp(15px,1.9vw,18px)/1.55 Arial,sans-serif}
+body.v2 main.country-portrait-active .country-portrait-hero .portrait-capital{margin:6px 0 0;font-size:15px}
+body.v2 main.country-portrait-active .country-content{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+body.v2 main.country-portrait-active .country-content .country-stars{border-top:0;padding:0}
+body.v2 main.country-portrait-active .country-content .star-line{grid-template-columns:minmax(0,1fr) repeat(4,minmax(27px,46px));gap:4px}
+@media(max-width:850px){body.v2 main.country-portrait-active .country-content{grid-template-columns:minmax(0,1fr)}body.v2 main.country-portrait-active .country-content .country-stars{border-top:1px solid #dfe7ef;padding-top:16px}}
+@media(max-width:650px){body.v2 main.country-portrait-active .os-country-view .country-portrait-hero{padding:16px}body.v2 main.country-portrait-active .country-portrait-hero .portrait-intro{margin:16px 0;font-size:14px}}
+@media(max-width:350px){body.v2 main.country-portrait-active .country-content .star-line{grid-template-columns:minmax(0,1fr) repeat(4,23px);gap:3px}}
+
+body.v2 main.country-portrait-active .portrait-flag .flag img{width:100%;height:100%;object-fit:contain;display:block;margin:0}
+body.v2 main.country-portrait-active .country-stars button.star-line{font:600 clamp(13px,1.5vw,16px)/1.35 Arial,sans-serif}
+body.v2 main.country-portrait-active .country-stars button.star-line .portrait-star-text small{font-size:11px;font-weight:400}
+.portrait-medal-total{display:inline-block;position:relative;width:35px;height:28px;vertical-align:middle}
+.portrait-medal-total .glory-glyph{position:absolute;width:18px;height:23px;margin:0;top:3px;left:8px}
+.portrait-medal-total .glory-glyph.silver{left:1px;top:0;transform:rotate(-12deg)}
+.portrait-medal-total .glory-glyph.bronze{left:15px;top:0;transform:rotate(12deg)}
+.portrait-medal-total .glory-glyph.gold{z-index:1}
+@media(max-width:350px){.portrait-medal-total{transform:scale(.7);transform-origin:center;width:23px}.portrait-medal-total .glory-glyph{left:3px}.portrait-medal-total .glory-glyph.silver{left:-4px}.portrait-medal-total .glory-glyph.bronze{left:10px}}

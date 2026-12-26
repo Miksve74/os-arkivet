@@ -52,6 +52,7 @@ node identity-agent/delegation.test.cjs
 node data-validation/delegations.test.cjs
 node data-validation/countries.test.mjs
 node data-validation/insights.test.mjs
+node data-validation/country-portrait.test.mjs
 
 curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
 python3 data-validation/build_corrections.py "$tmp/athletes.csv" public/medal-corrections.json

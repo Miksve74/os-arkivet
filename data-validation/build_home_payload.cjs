@@ -4,7 +4,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict');
 const {applyVerifiedIdentityMerges,injectIdentityRegistry}=require('../identity-agent/merge-core.cjs');
 const {loadVerifiedRepairs,applyVerifiedIdentityRepairs}=require('../identity-agent/repairs.cjs');
 const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('../identity-agent/reallocations.cjs');
-const {loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata}=require('../identity-agent/delegations.cjs');
+const {loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,partitionVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata}=require('../identity-agent/delegations.cjs');
 const {writeIdentityRuntime,fns}=require('../identity-agent/runtime.cjs');
 const registry=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8')),repairs=loadVerifiedRepairs(),reallocations=loadVerifiedReallocations();
 const html=fs.readFileSync('public/index.html','utf8');
@@ -55,11 +55,16 @@ for(const [id,p] of Object.entries(profiles)){
  }
 }
 api.linkKallaRecords(records);api.linkKenderesiRecords(records);const splitAudit=api.applyVerifiedIdentitySplits(records);assert.deepEqual(splitAudit.unresolved,[]);
+const delegations=loadVerifiedDelegationEdits(),delegationPhase=partitionVerifiedDelegationEdits(delegations);
+const preMergeAudit=applyVerifiedDelegationEdits(records,delegationPhase.early);assert.deepEqual(preMergeAudit,{updated:2,excluded:0,membership:0,silver:1,unresolved:[]});
 const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedProfileIds);
 assert.deepEqual(identityAudit.held,[]);
-const delegations=loadVerifiedDelegationEdits();const delegationAudit=applyVerifiedDelegationEdits(records,delegations);assert.deepEqual(delegationAudit,{updated:235,excluded:15,membership:41,silver:8,unresolved:[]});
+const delegationAudit=applyVerifiedDelegationEdits(records,delegationPhase.late);assert.deepEqual(delegationAudit,{updated:233,excluded:15,membership:41,silver:7,unresolved:[]});
 assert.equal(records.length,315373);
-console.log('EXACT DELEGATION AUDIT',JSON.stringify(delegationAudit));
+console.log('EXACT DELEGATION AUDIT',JSON.stringify({preMerge:preMergeAudit,remaining:delegationAudit}));
+const soloviev112=records.filter(r=>r.canonicalAthleteId==='113511');assert.equal(soloviev112.length,5);assert(soloviev112.every(r=>r.name==='Dmitri Soloviev'&&r.sport==='Figure Skating'&&r.noc===(r.year==='2018'?'OAR':'RUS')));assert.deepEqual(['Gold','Silver','Bronze'].map(m=>soloviev112.filter(r=>r.medal===m).length),[1,1,0]);assert.equal(new Set(soloviev112.map(r=>r.year)).size,3);assert.equal(api.verifiedProfileIds.get('112988'),'113511');assert.equal(profiles['113511'].qid,'Q723905');
+const judoka112=records.filter(r=>r.id==='local-judo-34390');assert.equal(judoka112.length,1);assert.equal(judoka112[0].sourceAthleteId,'112988');assert(judoka112[0].noc==='UZB'&&judoka112[0].sport==='Judo'&&judoka112[0].year==='1996'&&!judoka112[0].medal&&!judoka112[0].canonicalAthleteId);assert.equal(profiles['local-judo-34390'].qid,'Q5812057');
+console.log('SOLVOVYOV EXACT SCOPED JUDO SPLIT AND FIVE FIGURE SKATING STARTS, TWO MEDALS, LEGACY ID PASS');
 const refugee111=[['138249','3515','Paulo Amotun Lokoro','Q24572769'],['138993','71113','Rose Nathike Lokonyen','Q26220592']];
 for(const [id,old,name,qid] of refugee111){const rs=records.filter(r=>r.canonicalAthleteId===id);assert.equal(rs.length,2);assert(rs.every(r=>r.name===name&&r.sport==='Athletics'&&!r.medal));assert.deepEqual(rs.map(r=>[r.year,r.noc]).sort(),[['2016','ROT'],['2020','EOR']]);assert.equal(api.verifiedProfileIds.get(old),id);assert.equal(profiles[id].qid,qid);assert.equal(profiles[id].birth,null);}
 assert.deepEqual(registry.merges.filter(g=>g.birthDateRole==='source-age-anchor-only-not-resolved').map(g=>g.canonicalId).sort(),['138249','138993']);
@@ -192,8 +197,8 @@ assert(records.filter(r=>r.id==='85360').every(r=>r.noc==='ITA'));assert(records
 console.log('ARCHERY BRIEFS PASS: 55 archer careers and distinct Park skater; four country-only rows, one certified nonmedal participation restored, all medal scopes retained');
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,450);
-console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 450 original source briefs including 37 previously incomplete articles');
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,458);
+console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 458 original source briefs including 37 previously incomplete articles');
 const crispin=records.filter(r=>r.canonicalAthleteId==='137468');assert.equal(crispin.length,6);assert(crispin.every(r=>r.noc==='CAN'&&r.sport==='Archery'&&!r.medal));assert.equal(new Set(crispin.map(r=>r.year)).size,4);console.log('CRISPIN DUENAS VERIFIED IDENTITY PASS: four Olympic Games, six starts, no medals');
 const mariafe=records.filter(r=>r.canonicalAthleteId==='140987');assert.equal(mariafe.length,3);assert(mariafe.every(r=>r.noc==='AUS'&&r.sport==='Volleyball'));assert.deepEqual(mariafe.map(r=>[r.year,r.medal]),[['2016',''],['2020','Silver'],['2024','']]);assert.equal(profiles['140987'].qid,'Q13560482');assert(profiles['140987'].curated.story.verified);
 console.log('MARIAFE ARTACHO DEL SOLAR VERIFIED MERGE PASS: three Games, Tokyo silver, exact Paris country only');
@@ -367,9 +372,11 @@ const fallbackCheck="if(preparedFallback.schema!==1)throw Error('Ogiltiga arkivk
 assert.equal(built.split(fallbackCheck).length,2);
 built=built.replace(fallbackCheck,fallbackCheck+"reviewedIdentityRegistry=preparedFallback.registry;reviewedIdentityResultRepairs=preparedFallback.repairs;reviewedEventReallocations=preparedFallback.reallocations;identityRuntime=await import(preparedArchive.identityRuntime);");
 for(const key of ['applyVerifiedEventReallocations','applyVerifiedIdentityRepairs','applyVerifiedIdentityMerges']){assert.equal(built.split(key+'(').length,2);built=built.replace(key+'(','identityRuntime.'+key+'(');}
+const mergeStart='const identityAudit=identityRuntime.applyVerifiedIdentityMerges(athletes,reviewedIdentityRegistry,verifiedProfileIds);';assert.equal(built.split(mergeStart).length,2);
+built=built.replace(mergeStart,"const delegationPhase=identityRuntime.partitionVerifiedDelegationEdits(preparedFallback.delegations);const preMergeAudit=identityRuntime.applyVerifiedDelegationEdits(athletes,delegationPhase.early);if(preMergeAudit.unresolved.length)throw Error('Held exact OAR pre-merge edits');"+mergeStart);
 const mergeAudit="if(identityAudit.held.length)console.warn('Held verified identity mappings',identityAudit.held);";
 assert.equal(built.split(mergeAudit).length,2);
-built=built.replace(mergeAudit,mergeAudit+"const delegationAudit=identityRuntime.applyVerifiedDelegationEdits(athletes,preparedFallback.delegations);if(delegationAudit.unresolved.length)throw Error('Held exact delegation edits');identityRuntime.applyVerifiedDelegationMedalMetadata(medals);");
+built=built.replace(mergeAudit,mergeAudit+"const delegationAudit=identityRuntime.applyVerifiedDelegationEdits(athletes,delegationPhase.late);if(delegationAudit.unresolved.length)throw Error('Held exact delegation edits');identityRuntime.applyVerifiedDelegationMedalMetadata(medals);");
 assert(!built.includes(fns.applyVerifiedIdentityRepairs.toString()));
 assert.equal(built.split('const preparedArchive=null;').length,2);
 built=built.replace('const preparedArchive=null;','const preparedArchive='+JSON.stringify(prepared)+';');

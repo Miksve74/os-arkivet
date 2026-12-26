@@ -22,6 +22,14 @@ function applyVerifiedDelegationEdits(rows,ledger){
  if(remove.size){let out=0;for(const r of rows)if(!remove.has(r))rows[out++]=r;rows.length=out}
  return result;
 }
+// Only the two certified Soloviev OAR country edits precede his merge, so the
+// existing identity gate sees a nonblank exact NOC. All other edits retain order.
+function partitionVerifiedDelegationEdits(ledger){
+ if(ledger?.schema!==1||!Array.isArray(ledger.edits))throw Error('Invalid delegation phase ledger');
+ const early=ledger.edits.filter(p=>p.id==='112988'&&p.year==='2018'&&p.season==='Winter'&&p.sport==='Figure Skating'&&p.kind==='country'&&p.before.noc===''&&p.after.noc==='OAR'&&['Figure Skating Ice Dance, Mixed','Figure Skating Team, Mixed'].includes(p.event));
+ if(early.length!==2||new Set(early.map(p=>p.event)).size!==2)throw Error('Exact Soloviev OAR pre-merge repair scope changed');
+ return {early:{schema:1,edits:early},late:{schema:1,edits:ledger.edits.filter(p=>!early.includes(p))}};
+}
 function applyVerifiedDelegationMedalMetadata(rows){
  if(!rows.length)return;
  const exact=rows.filter(r=>r.year==='2018'&&r.season==='Winter'&&r.noc==='ROC');
@@ -37,4 +45,4 @@ function loadVerifiedDelegationEdits(){
  }
  return ledger;
 }
-module.exports={loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata};
+module.exports={loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,partitionVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata};

@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["115112","Taekwondo",["GBR"],"Q260653","https://embed.acast.com/629dc8cb6501a70012390831/6338d0a426666100129e2e5a",undefined,"Engelska"],
+ ["3123","Football",["GBR"],"Q10905","https://embed.acast.com/1628f2b2-c3cb-46f1-a785-d57f6222289e/4f7dbeef-1f29-45e3-a713-dd04cf77e226",undefined,"Engelska"],
+ ["21311","Short Track Speed Skating",["GBR"],"Q1330625","https://embed.acast.com/1628f2b2-c3cb-46f1-a785-d57f6222289e/37f0f032-13b4-44ed-9ac4-0bee9732ba4f",undefined,"Engelska"],
+ ["103686","Athletics",["GBR"],"Q1745","https://embed.acast.com/62667299e6524b00147bddbc/631f9c3960a8830013f46e31",undefined,"Engelska"],
+ ["141940","Triathlon",["GBR"],"Q30329032","https://embed.acast.com/62667299e6524b00147bddbc/628bd29b8109c10016abf90b",2020,"Engelska"],
+ ["129969","Athletics",["GBR"],"Q262068","https://embed.acast.com/6267f7c313981800145b06aa/67646fe6b49c6255e80d319a",undefined,"Engelska"],
  ["34012","Athletics",["GBR"],"Q1671","https://embed.acast.com/6777ae1cd83630b6e3d897f0/679d17791a9314ad31a653c3",undefined,"Engelska"],
  ["128361","Football",["USA"],"Q233112","https://embed.acast.com/8f0c46c7-6885-449a-a913-a7fa66f03028/e59c0298-3e25-4635-ba5c-a37564f2b86b",undefined,"Engelska"],
  ["138377","Athletics",["IRL"],"Q69360122","https://embed.acast.com/6777ae1cd83630b6e3d897f0/69bd596177793230b66d1aba",2020,"Engelska"],

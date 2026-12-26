@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata}=require('./delegations.cjs');
+const {loadVerifiedDelegationEdits,applyVerifiedDelegationEdits,partitionVerifiedDelegationEdits,applyVerifiedDelegationMedalMetadata}=require('./delegations.cjs');
 const {moduleSource,fns}=require('./runtime.cjs');
 const ledger=loadVerifiedDelegationEdits();
 const sample=ledger.edits.map(p=>({id:p.id,year:p.year,season:p.season,sport:p.sport,event:p.event,name:p.name,originalName:p.rawName,...p.before,untouched:'yes'}));
@@ -10,6 +10,7 @@ const wrongMedal=structuredClone(sample);wrongMedal[0].medal='UNEXPECTED';assert
 const duplicate=structuredClone(sample);duplicate.push(structuredClone(duplicate[0]));assert(applyVerifiedDelegationEdits(duplicate,ledger).unresolved.length);
 const actual=structuredClone(sample);assert.deepEqual(applyVerifiedDelegationEdits(actual,ledger),{updated:235,excluded:15,membership:41,silver:8,unresolved:[]});assert.equal(actual.length,276);assert(actual.every(r=>r.untouched==='yes'));
 for(const p of ledger.edits){const r=actual.find(x=>['id','year','season','sport','event'].every(k=>x[k]===p[k]));if(p.kind==='exclude'){assert(!r);continue}assert(r);for(const [k,v] of Object.entries(p.after))assert.equal(r[k],v);if(p.kind==='membership'){assert.equal(r.noc,p.before.noc);assert.equal(r.medal,p.before.medal)}}
+const phases=partitionVerifiedDelegationEdits(ledger),phaseRows=structuredClone(sample);assert.deepEqual(applyVerifiedDelegationEdits(phaseRows,phases.early),{updated:2,excluded:0,membership:0,silver:1,unresolved:[]});assert.deepEqual(applyVerifiedDelegationEdits(phaseRows,phases.late),{updated:233,excluded:15,membership:41,silver:7,unresolved:[]});assert.deepEqual(phaseRows,actual);assert.throws(()=>partitionVerifiedDelegationEdits({schema:1,edits:ledger.edits.filter(p=>p.id!=='112988')}));
 const mix=actual.filter(r=>r.mixedTeamMembership);assert.equal(mix.length,41);assert.equal(new Set(mix.map(r=>r.id)).size,39);assert.equal(mix.filter(r=>r.mixedTeamAward).length,25);assert.equal(mix.filter(r=>r.mixedTeamMembership==='club').length,10);
 const medals=[{year:'2018',season:'Winter',noc:'ROC',country:'ROC',gold:'2',silver:'6',bronze:'9',total:'17',notes:'At the 2018 PyeongChang Games this delegation was officially designated Olympic Athletes from Russia'},{year:'2020',season:'Summer',noc:'ROC',country:'ROC',gold:'20',silver:'28',bronze:'23',total:'71'}];const original=structuredClone(medals);applyVerifiedDelegationMedalMetadata(medals);assert.equal(medals[0].noc,'OAR');assert.equal(medals[0].country,'Olympic Athletes from Russia');assert.deepEqual(medals[1],original[1]);for(const k of ['gold','silver','bronze','total','notes'])assert.equal(medals[0][k],original[0][k]);
 const bad=structuredClone(original);bad[0].gold='3';assert.throws(()=>applyVerifiedDelegationMedalMetadata(bad));assert.equal(bad[0].noc,'ROC');

@@ -6,6 +6,7 @@ import {verifiedTopProfile} from './top-profiles.mjs'
 import {attachResults} from './results-view.mjs'
 import {mountInsights} from './insights.mjs'
 import {countryStars,attachCountries,historyRows} from './countries.mjs'
+import {countryOverview} from './country-portrait.mjs'
 import {attachDossiers} from './dossiers.mjs?v=profile-event-popup-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import {heroGames,stepHero,lookupHero,editionKey} from './hero-games.mjs'
@@ -152,6 +153,7 @@ const theme=document.createElement('link')
 theme.rel='stylesheet'
 theme.href='./olympic.css?v=nav3-chart-1'
 document.head.append(theme)
+const countryPortraitStyle=document.createElement('link');countryPortraitStyle.rel='stylesheet';countryPortraitStyle.href='./country-portrait.css';document.head.append(countryPortraitStyle)
 const topbar=document.createElement('div')
 topbar.id='sectionTop'
 topbar.append($('heading'))
@@ -219,7 +221,7 @@ function countryDirectoryView(on){
  const query=norm($('q').value.trim()),options=Array.from($('country').options).filter(o=>o.value&&(!query||norm(o.textContent+' '+osDelegations.alias(o.value)).includes(query)))
  const heading=document.createElement('h2');heading.textContent='Alla länder ('+options.length+')'
  const grid=document.createElement('div');grid.className='nav3-country-grid'
- for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.value,true);b.append(document.createTextNode(o.textContent));b.onclick=()=>{$('q').value='';setCountrySelection(o.value);limit=60;show()};grid.append(b)}
+ for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.value,true);b.append(document.createTextNode(o.textContent));b.onclick=()=>selectCountryPortrait(o.value);grid.append(b)}
  countryDirectory.replaceChildren(heading,grid)
 }
 function updateSection(){
@@ -592,7 +594,7 @@ async function selectRow(row){
  $('contextCountryQuery').value=''
  setCountrySelection(row.country||'')
  if(row.sport)chooseSport(row.sport)
- else show()
+ else selectCountryPortrait(row.country||'')
 }
 field.oninput=refresh
 field.onclick=()=>{if(list.hidden)refresh()}
@@ -846,28 +848,43 @@ attachResults({
  history:()=>mode==='stats'||(mode==='sweden'&&favoriteView==='medals'),
  limit:()=>limit,code:name=>countryCodes.get(name),flag:code=>flagHTML(code),drills:attachDrills
 })
+function selectCountryPortrait(code,scope={}){
+ if(!code){go('medals');return}
+ navKey='nations';mode='nations';$('q').value='';$('contextCountryQuery').value=''
+ $('season').value=scope.season||'';syncYears(scope.year||'');syncCountryOptions($('year').value,$('season').value);$('sport').value=scope.sport||'';setCountrySelection(code);limit=60;show()
+ history.replaceState(null,'','?'+new URLSearchParams({country:groupNoc(code)}));updateSection();window.scrollTo(0,0)
+}
 document.body.addEventListener('os-medals',({detail:rows})=>{
  const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value
+ if(country){navKey='nations';updateSection()}
  const api={
   country,season,year,sport,rows,note:osDelegations.note(country),filtered:!!$('q').value.trim(),name:countryName,flag:flagHTML,edition:editionName,translate:t,
   code:label=>countryCodes.get(label),
+  overview:()=>countryOverview({athletes,medals,editions,code:country,canonical:groupNoc,key:athleteKey,match:matchesNoc,extra:isExtra,cancelled:isCancelled}),
+  countries:()=>Array.from($('favorite').options).filter(o=>o.value).map(o=>[o.value,o.textContent]),
+  medal:m=>gloryMedalHTML(m),
   stars:()=>countryStars(athletes,{country,season,year,sport},athleteKey,id=>personIndex.get(id),summarizePerson),
+  starPhoto:id=>verifiedTopProfile(personIndex.get(id)?.records||[])?.photo,
+  photoCredit:(name,photo)=>{const list=document.querySelector('.country-portrait-hero .portrait-sources ul');if(!list)return;const li=document.createElement('li');li.textContent=[name,photo.author,photo.short,photo.source,photo.url,photo.edit].filter(Boolean).join(' · ');list.append(li)},
   open:id=>openPersonById(id),
-  history:()=>sport?aggregateSportAwards(sportData(sport).awards,{country,season,year}):historyRows(medals,country,season,year),
-  choose:code=>{
-   $('q').value='';$('contextCountryQuery').value=''
-   setCountrySelection(code)
-   limit=60
-   show()
-   topbar.scrollIntoView()
+  openGame,gameLabel:g=>gameCity(g)+' '+g.year,
+  history:()=>sport?aggregateSportAwards(sportData(sport)?.awards||[],{country,season,year}):historyRows(medals,country,season,year),
+  choose:code=>selectCountryPortrait(code,{season:country?'':season,year:country?'':year,sport:country?'':sport}),
+  filter:(key,value)=>{
+   const y=window.scrollY
+   if(key==='reset'){$('sport').value='';$('season').value='';syncYears('')}
+   else if(key==='season'){$('season').value=value;syncYears('')}
+   else if(key==='year')syncYears(value)
+   else if(key==='sport')$('sport').value=value
+   syncCountryOptions($('year').value,$('season').value);setCountrySelection(country);limit=60;show();updateSection();window.scrollTo(0,y)
+  },
+  results:()=>{
+   resultOrigin={label:'← Tillbaka till '+countryName(country),back(){resultOrigin=null;showArchive();selectCountryPortrait(country,{season,year,sport})}}
+   go('results','',{...(year&&season?{edition:year+'-'+season}:{}),...(sport?{sport}:{})})
   },
   switchView:(target,edition)=>{
    if(edition){$('season').value=edition.season;syncYears(edition.year)}
-   mode=target
-   $('q').value=''
-   limit=60
-   show()
-   topbar.scrollIntoView()
+   navKey=target;mode=target;$('q').value='';limit=60;show();updateSection();window.scrollTo(0,0)
   }
  }
  document.body.dispatchEvent(new CustomEvent('os-nations',{detail:api}))
@@ -990,7 +1007,7 @@ mountInsights({
  },
  olympians:order=>rankOlympians(personList,{year:$('year').value,season:$('season').value,sport:$('sport').value,country:$('country').value},order),
  openCountry:code=>{
-  navKey='nations';mode='nations';$('q').value='';setCountrySelection(code);limit=60;show();topbar.scrollIntoView()
+  selectCountryPortrait(code)
  },
  state:()=>({view:mode,favorite,country:$('country').value,sport:$('sport').value,season:$('season').value}),
  choose:code=>{

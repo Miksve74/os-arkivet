@@ -521,6 +521,8 @@ function medalOnlyBadgeHTML(value){
   }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
  }
 function resolveScopedResultPerson(r,d,e){
+ if(d.year==='1996'&&d.season==='Summer'&&d.sport==='Judo'&&e.event==="Judo Men's Half-Heavyweight"&&r.id==='112988'&&r.name==='Dmitry Solovyov'&&r.noc==='UZB'&&r.rank===21&&r.status==='OK'&&r.medal==='')return {...r,id:'local-judo-34390',sourceAthleteId:'112988'};
+
  if(d.year==='2018'&&d.season==='Winter'&&d.sport==='Skeleton'&&e.event==='Skeleton Skeleton, Men'&&r.id==null&&r.name==='Vladislav Marchenkov'&&r.noc==='OAR'&&r.rank===15&&r.time==='3:25.18'&&r.status==='OK'&&r.medal==='')return {...r,id:'136332'};
 
  // Tokyo karateka 龚莉 (O141711) and Milano Cortina short-track skater 公俐 (O2301312).
@@ -977,8 +979,18 @@ function splitGongLi(rows){
  for(const row of target){row.sourceAthleteId=oldId;row.id=newId;row.nameAliases=['公俐','Li Gong'];if(!row.noc){row.noc='CHN';row.team='CHN';}row.identity_source='https://www.isu-skating.com/en/short-track/skaters/li-gong/';result.updated++;}
  return result;
 }
+function splitSolovyov(rows){
+ const oldId='112988',newId='local-judo-34390',name='Dmitry Solovyov',result={updated:0,already:0,unresolved:[]};
+ const raw=rows.filter(r=>r.id===oldId),local=rows.filter(r=>r.id===newId);if(!raw.length&&!local.length)return result;
+ const judoka=r=>r.name===name&&r.sex==='M'&&r.age==='32.0'&&r.year==='1996'&&r.season==='Summer'&&r.noc==='UZB'&&r.sport==='Judo'&&r.event==="Judo Men's Half-Heavyweight"&&r.medal==='';
+ const skating=r=>r.name===name&&r.sex==='M'&&r.age==='28.0'&&r.year==='2018'&&r.season==='Winter'&&r.sport==='Figure Skating'&&r.noc===''&&r.team===''&&r.medal==='';
+ const events=['Figure Skating Ice Dance, Mixed','Figure Skating Team, Mixed'];
+ if(raw.length===2&&local.length===1&&judoka(local[0])&&local[0].sourceAthleteId===oldId&&events.every(e=>raw.filter(r=>skating(r)&&r.event===e).length===1)){result.already=1;return result;}
+ const target=raw.filter(judoka);if(raw.length!==3||local.length||target.length!==1||!events.every(e=>raw.filter(r=>skating(r)&&r.event===e).length===1)){result.unresolved.push('Solovyov exact cross-sport identity scope conflict');return result;}
+ const row=target[0];row.sourceAthleteId=oldId;row.id=newId;row.nameAliases=['Dmitriy Solovyov'];row.identity_source='https://www--gcp.ijf.org/competition/1862/judoka_athletes?gender=m';result.updated=1;return result;
+}
 function applyVerifiedIdentitySplits(rows){
- const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows),e=splitParkSeongHyeon(rows),f=splitGongLi(rows);return {updated:a.updated+b.updated+c.updated+d.updated+e.updated+f.updated,already:a.already+b.already+c.already+d.already+e.already+f.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved,...e.unresolved,...f.unresolved]};
+ const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows),e=splitParkSeongHyeon(rows),f=splitGongLi(rows),g=splitSolovyov(rows);return {updated:a.updated+b.updated+c.updated+d.updated+e.updated+f.updated+g.updated,already:a.already+b.already+c.already+d.already+e.already+f.already+g.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved,...e.unresolved,...f.unresolved,...g.unresolved]};
 }
 const archiveLoadPromise=()=>archivePromise??=loadArchive();
 const preparedArchive=null; // Replaced by the validated release build, never a mutable manifest.

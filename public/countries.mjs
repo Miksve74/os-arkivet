@@ -1,3 +1,4 @@
+import {renderCountryPortrait} from './country-portrait.mjs'
 export function ranked(rows){
  let previous='',rank=0
  return rows.map(([name,g,s,b,total],i)=>{
@@ -57,15 +58,16 @@ function champions(host,api){
  const stars=api.stars()
  if(!stars.length)return
  const panel=node('section','country-stars')
- panel.append(node('h3','','Främsta olympier'),node('p','note','Flest medaljer i urvalet, inklusive lagmedaljer.'))
+ panel.append(node('h3','','Främsta olympier'),node('p','portrait-subtitle','Flest medaljer i urvalet, inklusive lagmedaljer.'))
  const head=node('div','star-line star-head')
- for(const text of ['Idrottare','Guld','Silver','Brons','Totalt'])head.append(node('span','',text))
+ for(const text of ['Idrottare','Guld','Silver','Brons','Totalt']){const c=node('span','',text);const medal={Guld:'Gold',Silver:'Silver',Brons:'Bronze'}[text];if(medal){c.innerHTML=api.medal(medal);c.setAttribute('aria-label',text)}else if(text==='Totalt'){c.innerHTML='<span class="portrait-medal-total" aria-hidden="true">'+['Silver','Bronze','Gold'].map(api.medal).join('')+'</span>';c.setAttribute('aria-label',text);c.title=text}head.append(c)}
  panel.append(head)
  for(const p of stars){
   const btn=action('',()=>api.open(p.id))
   btn.className='star-line'
   const who=node('span','star-name')
-  who.append(node('strong','',p.name),node('small','',p.sports.map(api.translate).join(' · ')))
+  const photo=api.starPhoto?.(p.id);if(photo&&!photo.illustration){const img=node('img','portrait-star-photo');img.src=photo.src;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();who.append(img);api.photoCredit?.(p.name,photo)}
+  const text=node('span','portrait-star-text');text.append(node('strong','',p.name),node('small','',p.sports.map(api.translate).join(' · ')));who.append(text)
   btn.append(who)
   for(const key of ['g','s','b','total'])btn.append(node('span','',p[key]))
   btn.setAttribute('aria-label',p.name+', '+p.g+' guld, '+p.s+' silver, '+p.b+' brons, totalt '+p.total)
@@ -74,35 +76,20 @@ function champions(host,api){
  host.append(panel)
 }
 function nation(host,api){
- const {country,season,year,sport}=api
- const box=node('section','os-nation')
- const name=node('h3','',api.name(country))
- name.prepend(flag(country,api))
- const title=node('div','country-title')
- title.append(name,node('p','',[sport&&api.translate(sport),season&&api.translate(season),year].filter(Boolean).join(' · ')||'Alla olympiska spel'))
- const data=api.history().sort((a,b)=>a.year-b.year||a.season.localeCompare(b.season))
- const metrics=node('div','os-totals')
- ;['g','s','b','total'].forEach((key,i)=>{
-  const cell=node('div','')
-  cell.append(node('strong','',fmt(data.reduce((n,x)=>n+x[key],0))),node('span','',metals[i]))
-  metrics.append(cell)
- })
- box.append(title,metrics);if(api.note)box.append(node('p','note',api.note))
- const links=node('div','os-links')
- links.append(action('Medaljörer →',()=>api.switchView('winners')),action('Deltagare →',()=>api.switchView('people')),action('Hela medaljligan →',()=>api.choose('')))
- box.append(links)
- host.append(box)
+ const {award,games,data}=renderCountryPortrait(host,api)
  const content=node('div','country-content')
  host.append(content)
  champions(content,api)
- if(!data.length)host.append(node('p','note','Inga medaljuppgifter för urvalet.'))
- if(!data.some(x=>x.total>0))return
+ if(!data.some(x=>x.total>0)){
+  award.append(node('p','portrait-empty','Inga medaljer i det valda urvalet.'))
+  host.append(games);return
+ }
  const max=Math.max(1,...data.map(x=>x.total))
  const chart=node('div','os-history')
  const rail=node('div','os-columns')
  const info=node('p','os-tip')
  info.setAttribute('aria-live','polite')
- chart.append(node('h3','','Medaljer per OS'),node('p','note','Välj en stapel för att se fördelningen. Endast spel med registrerade medaljer visas.'),rail,info)
+ chart.append(node('h3','','Medaljer per OS'),rail,info)
  const controls=node('div','country-controls')
  const list=data.filter(x=>x.total>0)
  const best=list.reduce((a,b)=>b.total>a.total||(b.total===a.total&&b.g>a.g)?b:a)
@@ -142,10 +129,8 @@ function nation(host,api){
   button.append(node('b','',x.total),bar,node('span','',x.year),node('span','os-season',api.translate(x.season)))
   rail.append(button)
  }
- if(!rail.children.length)return
- chart.append(drill)
- content.prepend(chart)
- go(list.length-1)
+ if(rail.children.length){chart.append(drill);content.prepend(chart);go(list.length-1)}
+ host.append(games)
 }
 function league(host,api){
  const table=document.querySelector('#results table')
@@ -173,11 +158,12 @@ function league(host,api){
 }
 export function attachCountries(body){
  const host=node('div','os-country-view')
+ const main=document.querySelector('main')
  document.getElementById('summary').before(host)
- body.addEventListener('os-reset',()=>host.replaceChildren())
+ body.addEventListener('os-reset',()=>{host.replaceChildren();main.classList.remove('country-portrait-active')})
  body.addEventListener('os-nations',e=>{
   host.replaceChildren()
-  if(e.detail.country)nation(host,e.detail)
+  if(e.detail.country){main.classList.add('country-portrait-active');nation(host,e.detail)}
   else league(host,e.detail)
  })
 }
