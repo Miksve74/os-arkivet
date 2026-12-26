@@ -691,12 +691,12 @@
     },
     "CRT": {
       "added": 0,
-      "attempts": 12,
+      "attempts": 13,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:52:06.630457+00:00",
+      "last_run": "2026-12-26T09:26:50.921524+00:00",
       "quality_version": 2,
       "raw_ids": 8,
       "reference_people": 0,
@@ -821,12 +821,12 @@
     },
     "EOR": {
       "added": 0,
-      "attempts": 14,
+      "attempts": 15,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:30:52.422847+00:00",
+      "last_run": "2026-12-26T09:26:50.921524+00:00",
       "quality_version": 2,
       "raw_ids": 57,
       "reference_people": 4,
@@ -899,12 +899,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 29,
+      "attempts": 30,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:30:52.422847+00:00",
+      "last_run": "2026-12-26T09:26:50.921524+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -2836,12 +2836,12 @@
     },
     "UNK": {
       "added": 0,
-      "attempts": 12,
+      "attempts": 13,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:52:06.630457+00:00",
+      "last_run": "2026-12-26T09:26:50.921524+00:00",
       "quality_version": 2,
       "raw_ids": 2,
       "reference_people": 0,
@@ -2966,12 +2966,12 @@
     },
     "WIF": {
       "added": 0,
-      "attempts": 13,
+      "attempts": 14,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:52:06.630457+00:00",
+      "last_run": "2026-12-26T09:26:50.921524+00:00",
       "quality_version": 2,
       "raw_ids": 13,
       "reference_people": 0,
@@ -3059,12 +3059,12 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-26T08:27:53.932143+00:00",
+    "created": "2026-12-26T09:26:50.921524+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 130,
+    "independently_reviewed": 139,
     "next_priority": [
       {
         "curatedEvidence": {
@@ -3141,29 +3141,6 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "12301",
-        "matches": [
-          {
-            "candidate": "Stefan Blöcher",
-            "event": "Hockey Men's Hockey",
-            "medal": "Silver",
-            "noc": "FRG",
-            "original": "Stefan Blcher",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/36041",
-            "sport": "Hockey",
-            "supplement": "public/results/1984-summer-hockey-v1.json",
-            "year": "1984"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
         "id": "14435",
         "matches": [
           {
@@ -3187,88 +3164,19 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "14874",
+        "id": "47176",
         "matches": [
           {
-            "candidate": "Bernard Brégeon",
-            "event": "Canoeing Men's Kayak Singles, 500 metres",
-            "medal": "Bronze",
-            "noc": "FRA",
-            "original": "Bernard Brgeon",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/255675",
-            "sport": "Canoeing",
-            "supplement": "public/results/1984-summer-canoeing-v1.json",
-            "year": "1984"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "24819",
-        "matches": [
-          {
-            "candidate": "Mustafa Dağıstanlı",
-            "event": "Wrestling Men's Bantamweight, Freestyle",
-            "medal": "Gold",
-            "noc": "TUR",
-            "original": "Mustafa Dastanl",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/123770",
-            "sport": "Wrestling",
-            "supplement": "public/results/1956-summer-wrestling-v1.json",
-            "year": "1956"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "39849",
-        "matches": [
-          {
-            "candidate": "Hans-Jürgen Geschke",
-            "event": "Cycling Men's Tandem Sprint, 2,000 metres",
-            "medal": "Silver",
-            "noc": "GDR",
-            "original": "Hans-Jrgen Geschke",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/154231",
-            "sport": "Cycling",
-            "supplement": "public/results/1972-summer-cycling-v1.json",
-            "year": "1972"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "41231",
-        "matches": [
-          {
-            "candidate": "Rolf Gölz",
-            "event": "Cycling Men's Individual Pursuit, 4,000 metres",
+            "candidate": "Hans-Jürgen Hehn",
+            "event": "Fencing Men's epee, Individual",
             "medal": "Silver",
             "noc": "FRG",
-            "original": "Rolf Glz",
+            "original": "Hans-Jrgen Hehn",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/154525",
-            "sport": "Cycling",
-            "supplement": "public/results/1984-summer-cycling-v1.json",
-            "year": "1984"
+            "sourcePage": "https://www.olympedia.org/results/100375",
+            "sport": "Fencing",
+            "supplement": "public/results/1976-summer-fencing-v1.json",
+            "year": "1976"
           }
         ],
         "medalCount": 2
@@ -3279,19 +3187,111 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "43357",
+        "id": "56560",
         "matches": [
           {
-            "candidate": "Alfred Grütter",
-            "event": "Shooting Men's Free Rifle, Three Positions, 300 metres, Team",
-            "medal": "Gold",
-            "noc": "SUI",
-            "original": "Alfred Grtter",
+            "candidate": "Géza Kádas",
+            "event": "Swimming Men's 100 metres Freestyle",
+            "medal": "Bronze",
+            "noc": "HUN",
+            "original": "Gza Kdas",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/51516",
-            "sport": "Shooting",
-            "supplement": "public/results/1900-summer-shooting-v1.json",
-            "year": "1900"
+            "sourcePage": "https://www.olympedia.org/results/5133",
+            "sport": "Swimming",
+            "supplement": "public/results/1948-summer-swimming-v1.json",
+            "year": "1948"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "58233",
+        "matches": [
+          {
+            "candidate": "Rıza Kayaalp",
+            "event": "Wrestling Men's Super-Heavyweight, Greco-Roman",
+            "medal": "Bronze",
+            "noc": "TUR",
+            "original": "Rza Kayaalp",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/332276",
+            "sport": "Wrestling",
+            "supplement": "public/results/2012-summer-wrestling-v1.json",
+            "year": "2012"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "63361",
+        "matches": [
+          {
+            "candidate": "Zdravko-Ćiro Kovačić",
+            "event": "Water Polo Men's Water Polo",
+            "medal": "Silver",
+            "noc": "YUG",
+            "original": "Zdravko-iro Kovai",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/38237",
+            "sport": "Water Polo",
+            "supplement": "public/results/1952-summer-water-polo-v1.json",
+            "year": "1952"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "63415",
+        "matches": [
+          {
+            "candidate": "Tamás Kovács",
+            "event": "Fencing Men's Sabre, Team",
+            "medal": "Bronze",
+            "noc": "HUN",
+            "original": "Tams Kovcs",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/95714",
+            "sport": "Fencing",
+            "supplement": "public/results/1968-summer-fencing-v1.json",
+            "year": "1968"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "65495",
+        "matches": [
+          {
+            "candidate": "Czesław Kwieciński",
+            "event": "Wrestling Men's Light-Heavyweight, Greco-Roman",
+            "medal": "Bronze",
+            "noc": "POL",
+            "original": "Czesaw Kwieciski",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/127155",
+            "sport": "Wrestling",
+            "supplement": "public/results/1972-summer-wrestling-v1.json",
+            "year": "1972"
           }
         ],
         "medalCount": 2
@@ -3299,7 +3299,7 @@
     ],
     "observed_outside_strict_unresolved": 0,
     "total": 821,
-    "unresolved": 691
+    "unresolved": 682
   },
   "metrics": {
     "coverage_gated_countries": 223,
@@ -3308,8 +3308,8 @@
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 9120,
-    "registered_correction_entries": 9123,
+    "registered_corrected_unique_raw_ids": 9129,
+    "registered_correction_entries": 9132,
     "unique_ids_in_coverage_gated_countries": 153527,
     "unique_ids_in_gated_or_legacy_plausible_countries": 153527,
     "unique_ids_not_yet_in_coverage_gated_countries": 3850,
