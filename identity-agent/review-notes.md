@@ -260,3 +260,6 @@ Dan Norton raw87011 (GBR2016 silver) →152801 (GBR2020 fourth), O134033 DOB1988
 
 ## 2026-12-26 batch96
 Bengtsson O11609 and Swedish NOC/FEI exact DOB1962-06-02, 171/67. Raw athlete participant row 137985 Tokyo2020 team blank NOC/medal is documented unused reserve/DNS and excluded from actual athlete-start view only using existing exact nonstarter list; raw source file and all result lists unchanged. Paris2024 SWE individual32 and team6 exact FEI and result-supplement numeric linked row. Narrow country-only repair for team row; merge10085→137985 across six competed Games 1996/2004/08/12/16/24, 12 actual starts 2S, legacy ID preserved. SOK counts seven delegated Games incl reserve; athlete actual start count six. Ten strict names independently reviewed (Páncsics existing curated brief retained), Beyaert still held absent independent primary identity confirmation.
+
+## 2026-12-26 batch98
+Nine independent literal lost-letter medalist candidates exact scopes (including Lovro Radonić swimming and prior historic NOCs). Jazmin Jayne Sawyers raw106354→139409, identical 160cm61kg and verified O130207 + TeamGB two senior Games, both eighth. No YOG or medal fabricated. Sources recorded in registry.

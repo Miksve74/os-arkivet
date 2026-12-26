@@ -131,6 +131,11 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["140494","Swimming",["AUS"],"Q240668","https://embed.acast.com/617f51bcbe2ac40012ea64a8/62307cdfef1f4a0013033ab7",undefined,"Engelska"],
+ ["80424","Athletics",["AUS"],"Q20993651","https://embed.acast.com/19f53aac-47e8-4800-bb6f-f19dd6182097/63c4ea4a14fbe60011f45515",undefined,"Engelska"],
+ ["138028","Sport Climbing",["GBR"],"Q3481586","https://embed.acast.com/69937398989966fe08ad110d/6a331ae15926b9ca34c33fcd",2020,"Engelska"],
+ ["141181","Boxing",["AUS"],"Q58977072","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/68cb6db5dc62f0e1d6665e00",undefined,"Engelska"],
+ ["151287","Basketball",["AUS"],"Q55956317","https://embed.acast.com/5e0bec2d-12b3-4815-8725-33ac6619426d/691598b3-de1e-49a2-991f-8ec13e04355b",2020,"Engelska"],
  ['140987','Volleyball',['AUS'],'Q13560482','https://embed.acast.com/670c97e24973799246a97357/6b161bf74ffd8682d0b411f5',undefined,'Engelska'],
  ['130128','Canoeing',['SWE'],'Q605490','https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/ca32a7ac-98ff-4855-b0b5-1384f95244db',undefined,'Svenska'],
  ['84563','Athletics',['URS','EUN','SWE'],'Q240424','https://embed.acast.com/61d557da47aaaf00131bbbb2/68ae566873bf5b62988af0c6',1996,'Svenska'],
@@ -175,3 +180,8 @@ assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"
 assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"Rugby Sevens",noc:"ENG"}]),null);
 
 assert.equal(verifiedTopProfile([{id:"121925",sport:"Canoeing",noc:"AUS"}])?.qid==="Q2846658",false);
+
+assert.equal(verifiedTopProfile([{id:"151287",sport:"Basketball",noc:"SSD"}]),null);
+
+assert.equal(verifiedTopProfile([{id:"108198",canonicalAthleteId:"140494",sport:"Swimming",noc:"AUS"}])?.qid,"Q240668");
+assert.equal(verifiedTopProfile([{id:"108198",canonicalAthleteId:"140494",sport:"Swimming",noc:"GBR"}]),null);
