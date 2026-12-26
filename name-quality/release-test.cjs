@@ -313,7 +313,7 @@ for(const id of ['102009','110651']){
  for(const field of ['noc','sport','year']){const bad=p.verifiedScopes.map(([year,season,noc,sport])=>({id,name:p.original,year,season,noc,sport,medal:'Silver',event:'fixture'}));bad[1][field]='wrong';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);}
 }
 
-for(const id of ["79875", "41081", "60562", "87525", "77162", "98990", "26870", "10272", "75616", "87661", "97149"]){
+for(const id of ["79875", "41081", "60562", "87525", "77162", "98990", "26870", "10272", "75616", "87661", "97149", "116872", "70047", "153545", "36226", "83054", "43026", "25444", "107410"]){
  const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.validation,'manual_independently_verified_used_name');const rows=p.verifiedScopes.flatMap(([year,season,noc,sport,n])=>Array.from({length:n},(_,i)=>({id,name:p.original,year,season,noc,sport,event:String(i),medal:'Silver'})));
  const rr=structuredClone(rows);assert.equal(nameApi.applyResultNameCorrections(rr,[p]).corrected,1);assert(rr.every(r=>r.name===p.name&&r.medal==='Silver'));const bad=structuredClone(rows);bad[0].noc='XXX';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);assert.equal(nameApi.applyResultNameCorrections(rows.slice(1),[p]).corrected,0);
  const person={id,name:p.name,records:rr,summary:{total:1,games:1}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[id]);
