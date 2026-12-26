@@ -4,18 +4,18 @@
   "coverage": {
     "rawMedalRows": 44098,
     "distinctRawMedalistIds": 31545,
-    "canonicalMedalistIds": 31401,
+    "canonicalMedalistIds": 31399,
     "exactSuppMedalRowsMatched": 42754,
     "exactSuppMedalistIdsMatched": 30579,
     "ambiguousExactRawScopeRows": 0,
     "nonidenticalNameIds": 15755,
     "strictQueueTotal": 821,
     "strictQueueUnresolved": 698,
-    "additionalReviewCandidates": 10953,
-    "incompleteCuratedEvidenceIds": 31345,
-    "withoutCuratedQid": 31095,
-    "withoutCuratedPortrait": 31341,
-    "withoutCuratedBiographyEvidence": 31202
+    "additionalReviewCandidates": 10926,
+    "incompleteCuratedEvidenceIds": 31310,
+    "withoutCuratedQid": 31045,
+    "withoutCuratedPortrait": 31306,
+    "withoutCuratedBiographyEvidence": 31154
   },
   "observedCases": [
     {
@@ -4199,123 +4199,6 @@
       }
     },
     {
-      "id": "86067",
-      "medalCount": 8,
-      "status": "unverified_review_required",
-      "matches": [
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann",
-          "year": "1992",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 3,000 metres",
-          "noc": "GER",
-          "medal": "Gold",
-          "age": "25.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22637/download",
-          "supplement": "public/results/1992-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann",
-          "year": "1992",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,500 metres",
-          "noc": "GER",
-          "medal": "Silver",
-          "age": "25.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22639/download",
-          "supplement": "public/results/1992-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann",
-          "year": "1992",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 5,000 metres",
-          "noc": "GER",
-          "medal": "Gold",
-          "age": "25.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/22641/download",
-          "supplement": "public/results/1992-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann",
-          "year": "1994",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,500 metres",
-          "noc": "GER",
-          "medal": "Bronze",
-          "age": "27.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37131/download",
-          "supplement": "public/results/1994-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann",
-          "year": "1994",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 5,000 metres",
-          "noc": "GER",
-          "medal": "Silver",
-          "age": "27.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37133/download",
-          "supplement": "public/results/1994-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann-Stirnemann",
-          "year": "1998",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,500 metres",
-          "noc": "GER",
-          "medal": "Silver",
-          "age": "31.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=141",
-          "supplement": "public/results/1998-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann-Stirnemann",
-          "year": "1998",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 3,000 metres",
-          "noc": "GER",
-          "medal": "Gold",
-          "age": "31.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=143",
-          "supplement": "public/results/1998-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Gunda Niemann-Stirnemann-Kleemann",
-          "candidate": "Gunda Niemann-Stirnemann",
-          "year": "1998",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 5,000 metres",
-          "noc": "GER",
-          "medal": "Silver",
-          "age": "31.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/37897/download#page=145",
-          "supplement": "public/results/1998-winter-speed-skating-v1.json"
-        }
-      ],
-      "reason": "exact_result_scope_name_difference_outside_strict_queue",
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      }
-    },
-    {
       "id": "88657",
       "medalCount": 8,
       "status": "unverified_review_required",
@@ -5151,71 +5034,6 @@
           "age": "31.0",
           "sourcePage": "Official report PDF pp. 411–412; Olympedia result 992",
           "supplement": "public/results/1936-winter-speed-skating-v1.json"
-        }
-      ],
-      "reason": "exact_result_scope_name_difference_outside_strict_queue",
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      }
-    },
-    {
-      "id": "31659",
-      "medalCount": 7,
-      "status": "unverified_review_required",
-      "matches": [
-        {
-          "original": "Andrea Ehrig-Schne-Mitscherlich",
-          "candidate": "Andrea Mitscherlich",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 3,000 metres",
-          "noc": "GDR",
-          "medal": "Silver",
-          "age": "15.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 141–143; Olympedia result 1045 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Andrea Ehrig-Schne-Mitscherlich",
-          "candidate": "Andrea Ehrig",
-          "year": "1988",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,500 metres",
-          "noc": "GDR",
-          "medal": "Bronze",
-          "age": "27.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/17859/download",
-          "supplement": "public/results/1988-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Andrea Ehrig-Schne-Mitscherlich",
-          "candidate": "Andrea Ehrig",
-          "year": "1988",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 3,000 metres",
-          "noc": "GDR",
-          "medal": "Silver",
-          "age": "27.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/17860/download",
-          "supplement": "public/results/1988-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Andrea Ehrig-Schne-Mitscherlich",
-          "candidate": "Andrea Ehrig",
-          "year": "1988",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 5,000 metres",
-          "noc": "GDR",
-          "medal": "Silver",
-          "age": "27.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/17861/download",
-          "supplement": "public/results/1988-winter-speed-skating-v1.json"
         }
       ],
       "reason": "exact_result_scope_name_difference_outside_strict_queue",
@@ -8258,97 +8076,6 @@
           "age": "32.0",
           "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/100871/download",
           "supplement": "public/results/2016-summer-cycling-v1.json"
-        }
-      ],
-      "reason": "exact_result_scope_name_difference_outside_strict_queue",
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      }
-    },
-    {
-      "id": "79875",
-      "medalCount": 6,
-      "status": "unverified_review_required",
-      "matches": [
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2002",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Combined",
-          "noc": "USA",
-          "medal": "Silver",
-          "age": "24.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/53541/download#page=155",
-          "supplement": "public/results/2002-winter-alpine-skiing-v1.json"
-        },
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2002",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Giant Slalom",
-          "noc": "USA",
-          "medal": "Silver",
-          "age": "24.0",
-          "sourcePage": "https://digital.la84.org/digital/api/collection/p17103coll8/id/53541/download#page=119",
-          "supplement": "public/results/2002-winter-alpine-skiing-v1.json"
-        },
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2010",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Downhill",
-          "noc": "USA",
-          "medal": "Bronze",
-          "age": "32.0",
-          "sourcePage": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c131c0e7-64da-11f1-b635-1866da7ef77e.pdf",
-          "supplement": "public/results/2010-winter-alpine-skiing-v1.json"
-        },
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2010",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Super G",
-          "noc": "USA",
-          "medal": "Silver",
-          "age": "32.0",
-          "sourcePage": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c1320842-64da-11f1-b635-1866da7ef77e.pdf",
-          "supplement": "public/results/2010-winter-alpine-skiing-v1.json"
-        },
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2010",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Combined",
-          "noc": "USA",
-          "medal": "Gold",
-          "age": "32.0",
-          "sourcePage": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/c1326445-64da-11f1-b635-1866da7ef77e.pdf",
-          "supplement": "public/results/2010-winter-alpine-skiing-v1.json"
-        },
-        {
-          "original": "Samuel Bode Miller",
-          "candidate": "Bode Miller",
-          "year": "2014",
-          "season": "Winter",
-          "sport": "Alpine Skiing",
-          "event": "Alpine Skiing Men's Super G",
-          "noc": "USA",
-          "medal": "Bronze",
-          "age": "36.0",
-          "sourcePage": "https://www.fis-ski.com/DB/general/results.html?raceid=75259&sectorcode=AL",
-          "supplement": "public/results/2014-winter-alpine-skiing-v1.json"
         }
       ],
       "reason": "exact_result_scope_name_difference_outside_strict_queue",
@@ -16887,71 +16614,6 @@
       }
     },
     {
-      "id": "6095",
-      "medalCount": 4,
-      "status": "unverified_review_required",
-      "matches": [
-        {
-          "original": "Tatyana Borisovna Averina-Barabash",
-          "candidate": "Tatyana Averina",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 500 metres",
-          "noc": "URS",
-          "medal": "Bronze",
-          "age": "25.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 137–137; Olympedia result 1042 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Tatyana Borisovna Averina-Barabash",
-          "candidate": "Tatyana Averina",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,000 metres",
-          "noc": "URS",
-          "medal": "Gold",
-          "age": "25.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 138–138; Olympedia result 1043 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Tatyana Borisovna Averina-Barabash",
-          "candidate": "Tatyana Averina",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 1,500 metres",
-          "noc": "URS",
-          "medal": "Bronze",
-          "age": "25.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 139–140; Olympedia result 1044 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-speed-skating-v1.json"
-        },
-        {
-          "original": "Tatyana Borisovna Averina-Barabash",
-          "candidate": "Tatyana Averina",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Speed Skating",
-          "event": "Speed Skating Women's 3,000 metres",
-          "noc": "URS",
-          "medal": "Gold",
-          "age": "25.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 141–143; Olympedia result 1045 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-speed-skating-v1.json"
-        }
-      ],
-      "reason": "exact_result_scope_name_difference_outside_strict_queue",
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      }
-    },
-    {
       "id": "6398",
       "medalCount": 4,
       "status": "unverified_review_required",
@@ -17462,71 +17124,6 @@
           "age": "21.0",
           "sourcePage": "https://www.olympedia.org/results/5756",
           "supplement": "public/results/1964-summer-swimming-v1.json"
-        }
-      ],
-      "reason": "exact_result_scope_name_difference_outside_strict_queue",
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      }
-    },
-    {
-      "id": "10272",
-      "medalCount": 4,
-      "status": "unverified_review_required",
-      "matches": [
-        {
-          "original": "Josef \"Sepp\" Benz",
-          "candidate": "Sepp Benz",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Bobsleigh",
-          "event": "Bobsleigh Men's Two",
-          "noc": "SUI",
-          "medal": "Bronze",
-          "age": "31.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 157–159; Olympedia result 347 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-bobsleigh-v1.json"
-        },
-        {
-          "original": "Josef \"Sepp\" Benz",
-          "candidate": "Sepp Benz",
-          "year": "1976",
-          "season": "Winter",
-          "sport": "Bobsleigh",
-          "event": "Bobsleigh Men's Four",
-          "noc": "SUI",
-          "medal": "Silver",
-          "age": "31.0",
-          "sourcePage": "Organising Committee official results, PDF pp. 160–163; Olympedia result 354 (identity and classification cross-check)",
-          "supplement": "public/results/1976-winter-bobsleigh-v1.json"
-        },
-        {
-          "original": "Josef \"Sepp\" Benz",
-          "candidate": "Sepp Benz",
-          "year": "1980",
-          "season": "Winter",
-          "sport": "Bobsleigh",
-          "event": "Bobsleigh Men's Two",
-          "noc": "SUI",
-          "medal": "Gold",
-          "age": "35.0",
-          "sourcePage": "Organising Committee official results volume II, PDF pp. 42–45; Olympedia result 361 (identity and classification cross-check)",
-          "supplement": "public/results/1980-winter-bobsleigh-v1.json"
-        },
-        {
-          "original": "Josef \"Sepp\" Benz",
-          "candidate": "Sepp Benz",
-          "year": "1980",
-          "season": "Winter",
-          "sport": "Bobsleigh",
-          "event": "Bobsleigh Men's Four",
-          "noc": "SUI",
-          "medal": "Silver",
-          "age": "35.0",
-          "sourcePage": "Organising Committee official results volume II, PDF pp. 46–49; Olympedia result 368 (identity and classification cross-check); SOK:s svenska resultat (SWE diskvalificerat).",
-          "supplement": "public/results/1980-winter-bobsleigh-v1.json"
         }
       ],
       "reason": "exact_result_scope_name_difference_outside_strict_queue",
@@ -18276,6 +17873,305 @@
         "curatedPortrait": false,
         "curatedBiographyEvidence": false
       }
+    },
+    {
+      "id": "16778",
+      "medalCount": 4,
+      "status": "unverified_review_required",
+      "matches": [
+        {
+          "original": "Mikhail Ivanovich Burtsev",
+          "candidate": "Mikhail Burtsev",
+          "year": "1976",
+          "season": "Summer",
+          "sport": "Fencing",
+          "event": "Fencing Men's Sabre, Team",
+          "noc": "URS",
+          "medal": "Gold",
+          "age": "20.0",
+          "sourcePage": "https://www.olympedia.org/results/102211",
+          "supplement": "public/results/1976-summer-fencing-v1.json"
+        },
+        {
+          "original": "Mikhail Ivanovich Burtsev",
+          "candidate": "Mikhail Burtsev",
+          "year": "1980",
+          "season": "Summer",
+          "sport": "Fencing",
+          "event": "Fencing Men's Sabre, Individual",
+          "noc": "URS",
+          "medal": "Silver",
+          "age": "24.0",
+          "sourcePage": "https://www.olympedia.org/results/103887",
+          "supplement": "public/results/1980-summer-fencing-v1.json"
+        },
+        {
+          "original": "Mikhail Ivanovich Burtsev",
+          "candidate": "Mikhail Burtsev",
+          "year": "1980",
+          "season": "Summer",
+          "sport": "Fencing",
+          "event": "Fencing Men's Sabre, Team",
+          "noc": "URS",
+          "medal": "Gold",
+          "age": "24.0",
+          "sourcePage": "https://www.olympedia.org/results/104717",
+          "supplement": "public/results/1980-summer-fencing-v1.json"
+        },
+        {
+          "original": "Mikhail Ivanovich Burtsev",
+          "candidate": "Mikhail Burtsev",
+          "year": "1988",
+          "season": "Summer",
+          "sport": "Fencing",
+          "event": "Fencing Men's Sabre, Team",
+          "noc": "URS",
+          "medal": "Silver",
+          "age": "32.0",
+          "sourcePage": "https://www.olympedia.org/results/110989",
+          "supplement": "public/results/1988-summer-fencing-v1.json"
+        }
+      ],
+      "reason": "exact_result_scope_name_difference_outside_strict_queue",
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      }
+    },
+    {
+      "id": "16919",
+      "medalCount": 4,
+      "status": "unverified_review_required",
+      "matches": [
+        {
+          "original": "Guy Montagu Butler",
+          "candidate": "Guy Butler",
+          "year": "1920",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 400 metres",
+          "noc": "GBR",
+          "medal": "Silver",
+          "age": "20.0",
+          "sourcePage": "https://www.olympedia.org/results/57080",
+          "supplement": "public/results/1920-summer-athletics-v1.json"
+        },
+        {
+          "original": "Guy Montagu Butler",
+          "candidate": "Guy Butler",
+          "year": "1920",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 4 x 400 metres Relay",
+          "noc": "GBR",
+          "medal": "Gold",
+          "age": "20.0",
+          "sourcePage": "https://www.olympedia.org/results/57181",
+          "supplement": "public/results/1920-summer-athletics-v1.json"
+        },
+        {
+          "original": "Guy Montagu Butler",
+          "candidate": "Guy Butler",
+          "year": "1924",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 400 metres",
+          "noc": "GBR",
+          "medal": "Bronze",
+          "age": "24.0",
+          "sourcePage": "https://www.olympedia.org/results/57345",
+          "supplement": "public/results/1924-summer-athletics-v1.json"
+        },
+        {
+          "original": "Guy Montagu Butler",
+          "candidate": "Guy Butler",
+          "year": "1924",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 4 x 400 metres Relay",
+          "noc": "GBR",
+          "medal": "Bronze",
+          "age": "24.0",
+          "sourcePage": "https://www.olympedia.org/results/57460",
+          "supplement": "public/results/1924-summer-athletics-v1.json"
+        }
+      ],
+      "reason": "exact_result_scope_name_difference_outside_strict_queue",
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      }
+    },
+    {
+      "id": "18665",
+      "medalCount": 4,
+      "status": "unverified_review_required",
+      "matches": [
+        {
+          "original": "Nathaniel John \"Nate\" Cartmell",
+          "candidate": "Nate Cartmell",
+          "year": "1904",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 100 metres",
+          "noc": "USA",
+          "medal": "Silver",
+          "age": "21.0",
+          "sourcePage": "https://www.olympedia.org/results/56117",
+          "supplement": "public/results/1904-summer-athletics-v1.json"
+        },
+        {
+          "original": "Nathaniel John \"Nate\" Cartmell",
+          "candidate": "Nate Cartmell",
+          "year": "1904",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 200 metres",
+          "noc": "USA",
+          "medal": "Silver",
+          "age": "21.0",
+          "sourcePage": "https://www.olympedia.org/results/56123",
+          "supplement": "public/results/1904-summer-athletics-v1.json"
+        },
+        {
+          "original": "Nathaniel John \"Nate\" Cartmell",
+          "candidate": "Nate Cartmell",
+          "year": "1908",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 200 metres",
+          "noc": "USA",
+          "medal": "Bronze",
+          "age": "25.0",
+          "sourcePage": "https://www.olympedia.org/results/56290",
+          "supplement": "public/results/1908-summer-athletics-v1.json"
+        },
+        {
+          "original": "Nathaniel John \"Nate\" Cartmell",
+          "candidate": "Nate Cartmell",
+          "year": "1908",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 1,600 metres Medley Relay",
+          "noc": "USA",
+          "medal": "Gold",
+          "age": "25.0",
+          "sourcePage": "https://www.olympedia.org/results/56432",
+          "supplement": "public/results/1908-summer-athletics-v1.json"
+        }
+      ],
+      "reason": "exact_result_scope_name_difference_outside_strict_queue",
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      }
+    },
+    {
+      "id": "19044",
+      "medalCount": 4,
+      "status": "unverified_review_required",
+      "matches": [
+        {
+          "original": "Tamika Devonne Catchings",
+          "candidate": "Tamika Catchings",
+          "year": "2004",
+          "season": "Summer",
+          "sport": "Basketball",
+          "event": "Basketball Women's Basketball",
+          "noc": "USA",
+          "medal": "Gold",
+          "age": "25.0",
+          "sourcePage": "https://www.olympedia.org/results/33067",
+          "supplement": "public/results/2004-summer-basketball-v1.json"
+        },
+        {
+          "original": "Tamika Devonne Catchings",
+          "candidate": "Tamika Catchings",
+          "year": "2008",
+          "season": "Summer",
+          "sport": "Basketball",
+          "event": "Basketball Women's Basketball",
+          "noc": "USA",
+          "medal": "Gold",
+          "age": "29.0",
+          "sourcePage": "https://www.olympedia.org/results/257949",
+          "supplement": "public/results/2008-summer-basketball-v1.json"
+        }
+      ],
+      "reason": "exact_result_scope_name_difference_outside_strict_queue",
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      }
+    },
+    {
+      "id": "20129",
+      "medalCount": 4,
+      "status": "unverified_review_required",
+      "matches": [
+        {
+          "original": "Adriana Chelariu-Bazon",
+          "candidate": "Adriana Chelariu",
+          "year": "1984",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxed Eights",
+          "noc": "ROU",
+          "medal": "Silver",
+          "age": "21.0",
+          "sourcePage": "https://www.olympedia.org/results/159011",
+          "supplement": "public/results/1984-summer-rowing-v1.json"
+        },
+        {
+          "original": "Adriana Chelariu-Bazon",
+          "candidate": "Adriana Bazon",
+          "year": "1988",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxed Fours",
+          "noc": "ROU",
+          "medal": "Bronze",
+          "age": "25.0",
+          "sourcePage": "https://www.olympedia.org/results/159147",
+          "supplement": "public/results/1988-summer-rowing-v1.json"
+        },
+        {
+          "original": "Adriana Chelariu-Bazon",
+          "candidate": "Adriana Bazon",
+          "year": "1988",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxed Eights",
+          "noc": "ROU",
+          "medal": "Silver",
+          "age": "25.0",
+          "sourcePage": "https://www.olympedia.org/results/159156",
+          "supplement": "public/results/1988-summer-rowing-v1.json"
+        },
+        {
+          "original": "Adriana Chelariu-Bazon",
+          "candidate": "Adriana Bazon",
+          "year": "1992",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxed Eights",
+          "noc": "ROU",
+          "medal": "Silver",
+          "age": "29.0",
+          "sourcePage": "https://www.olympedia.org/results/159339",
+          "supplement": "public/results/1992-summer-rowing-v1.json"
+        }
+      ],
+      "reason": "exact_result_scope_name_difference_outside_strict_queue",
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      }
     }
   ],
   "incompleteCuratedEvidenceTop200": [
@@ -18970,25 +18866,6 @@
       "status": "curated_evidence_incomplete_not_verified_live_gap"
     },
     {
-      "id": "86067",
-      "medalCount": 8,
-      "names": [
-        "Gunda Niemann-Stirnemann-Kleemann"
-      ],
-      "sports": [
-        "Speed Skating"
-      ],
-      "nocs": [
-        "GER"
-      ],
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "status": "curated_evidence_incomplete_not_verified_live_gap"
-    },
-    {
       "id": "88298",
       "medalCount": 8,
       "names": [
@@ -19438,25 +19315,6 @@
       ],
       "nocs": [
         "HUN"
-      ],
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "status": "curated_evidence_incomplete_not_verified_live_gap"
-    },
-    {
-      "id": "31659",
-      "medalCount": 7,
-      "names": [
-        "Andrea Ehrig-Schne-Mitscherlich"
-      ],
-      "sports": [
-        "Speed Skating"
-      ],
-      "nocs": [
-        "GDR"
       ],
       "curatedEvidence": {
         "verifiedQid": false,
@@ -21553,25 +21411,6 @@
       "status": "curated_evidence_incomplete_not_verified_live_gap"
     },
     {
-      "id": "79875",
-      "medalCount": 6,
-      "names": [
-        "Samuel Bode Miller"
-      ],
-      "sports": [
-        "Alpine Skiing"
-      ],
-      "nocs": [
-        "USA"
-      ],
-      "curatedEvidence": {
-        "verifiedQid": false,
-        "curatedPortrait": false,
-        "curatedBiographyEvidence": false
-      },
-      "status": "curated_evidence_incomplete_not_verified_live_gap"
-    },
-    {
       "id": "80033",
       "medalCount": 6,
       "names": [
@@ -22097,6 +21936,63 @@
       ],
       "nocs": [
         "YUG"
+      ],
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "status": "curated_evidence_incomplete_not_verified_live_gap"
+    },
+    {
+      "id": "116505",
+      "medalCount": 6,
+      "names": [
+        "Sun Yang"
+      ],
+      "sports": [
+        "Swimming"
+      ],
+      "nocs": [
+        "CHN"
+      ],
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "status": "curated_evidence_incomplete_not_verified_live_gap"
+    },
+    {
+      "id": "116858",
+      "medalCount": 6,
+      "names": [
+        "Gunde Svan"
+      ],
+      "sports": [
+        "Cross Country Skiing"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "curatedEvidence": {
+        "verifiedQid": false,
+        "curatedPortrait": false,
+        "curatedBiographyEvidence": false
+      },
+      "status": "curated_evidence_incomplete_not_verified_live_gap"
+    },
+    {
+      "id": "116916",
+      "medalCount": 6,
+      "names": [
+        "Emil Hegle Svendsen"
+      ],
+      "sports": [
+        "Biathlon"
+      ],
+      "nocs": [
+        "NOR"
       ],
       "curatedEvidence": {
         "verifiedQid": false,
