@@ -28,12 +28,12 @@
     },
     "AIN": {
       "added": 0,
-      "attempts": 8,
+      "attempts": 9,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T21:34:45.388193+00:00",
+      "last_run": "2026-12-26T00:56:26.803726+00:00",
       "quality_version": 2,
       "raw_ids": 50,
       "reference_people": 3,
@@ -691,12 +691,12 @@
     },
     "CRT": {
       "added": 0,
-      "attempts": 3,
+      "attempts": 4,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T22:24:40.333150+00:00",
+      "last_run": "2026-12-26T00:56:26.803726+00:00",
       "quality_version": 2,
       "raw_ids": 8,
       "reference_people": 0,
@@ -899,12 +899,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 23,
+      "attempts": 24,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T21:34:45.388193+00:00",
+      "last_run": "2026-12-26T00:56:26.803726+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -2836,12 +2836,12 @@
     },
     "UNK": {
       "added": 0,
-      "attempts": 3,
+      "attempts": 4,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T22:24:40.333150+00:00",
+      "last_run": "2026-12-26T00:56:26.803726+00:00",
       "quality_version": 2,
       "raw_ids": 2,
       "reference_people": 0,
@@ -2966,12 +2966,12 @@
     },
     "WIF": {
       "added": 0,
-      "attempts": 4,
+      "attempts": 5,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-25T22:24:40.333150+00:00",
+      "last_run": "2026-12-26T00:56:26.803726+00:00",
       "quality_version": 2,
       "raw_ids": 13,
       "reference_people": 0,
@@ -3059,12 +3059,12 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-25T23:24:47.076934+00:00",
+    "created": "2026-12-26T00:56:26.803726+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 99,
+    "independently_reviewed": 104,
     "next_priority": [
       {
         "curatedEvidence": {
@@ -3299,7 +3299,7 @@
     ],
     "observed_outside_strict_unresolved": 0,
     "total": 821,
-    "unresolved": 722
+    "unresolved": 717
   },
   "metrics": {
     "coverage_gated_countries": 223,
@@ -3308,8 +3308,8 @@
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 9022,
-    "registered_correction_entries": 9024,
+    "registered_corrected_unique_raw_ids": 9027,
+    "registered_correction_entries": 9029,
     "unique_ids_in_coverage_gated_countries": 153527,
     "unique_ids_in_gated_or_legacy_plausible_countries": 153527,
     "unique_ids_not_yet_in_coverage_gated_countries": 3850,
