@@ -25,7 +25,7 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function('const unique=a=>[...new Set(a)];\n'+src+'return {nameSearchForms,personNameForms,nameQueryTerms,csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,verifiedProfileIds,applyVerifiedVancouverBiathlonMedals};')();
+const api=new Function('const unique=a=>[...new Set(a)];\n'+src+'return {nameSearchForms,personNameForms,nameQueryTerms,csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,verifiedProfileIds,applyVerifiedVancouverBiathlonMedals};')();
 const records=api.csv(fs.readFileSync(process.argv[2],'utf8'));
 assert(records.length>300000);
 const corrections=JSON.parse(fs.readFileSync('public/medal-corrections.json','utf8'));
@@ -51,9 +51,20 @@ for(const [id,p] of Object.entries(profiles)){
   assert(records.some(r=>r.id===id&&r.name===p.curated.title),'Name not applied '+id);
  }
 }
-api.linkKallaRecords(records);api.linkKenderesiRecords(records);
+api.linkKallaRecords(records);api.linkKenderesiRecords(records);const splitAudit=api.applyVerifiedIdentitySplits(records);assert.deepEqual(splitAudit.unresolved,[]);
 const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedProfileIds);
-assert.deepEqual(identityAudit.held,[]);console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
+assert.deepEqual(identityAudit.held,[]);
+const bolshunov=records.filter(r=>r.id==='136453');
+assert.equal(bolshunov.length,9);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>bolshunov.filter(r=>r.medal===m).length),[3,4,2]);
+assert(bolshunov.every(r=>r.noc===(r.year==='2018'?'OAR':'ROC')));
+assert.equal(records.filter(r=>r.id==='63507'&&r.year==='2018'&&r.noc==='POL').length,5);
+const olderEspen=records.filter(r=>r.id==='local-nordic-83595'),youngerEspen=records.filter(r=>r.id==='3717');
+assert.equal(olderEspen.length,1);assert.equal(olderEspen[0].sourceAthleteId,'3717');assert.equal(olderEspen[0].year,'1984');assert.equal(olderEspen[0].medal,'');
+assert.equal(youngerEspen.length,6);assert.deepEqual(youngerEspen.filter(r=>r.medal).map(r=>[r.year,r.medal]),[['2018','Silver'],['2022','Gold']]);
+assert.equal(profiles['local-nordic-83595'].qid,'Q1368074');assert.equal(profiles['3717'].qid,'Q16160155');
+for(const id of ['41785','43025']){assert(profiles[id].birthSource.includes('digital.la84.org'));assert(profiles[id].birthSourceNote.includes('Olympedia'));}
+console.log('XC AND SCOPED NORDIC IDENTITIES PASS: Bolshunov 9 medals, Kowalczyk 5 exact 2018 rows, Espen identities separated');
+console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){
  if(!r.name)continue;

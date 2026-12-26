@@ -13,7 +13,7 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,verifiedProfileIds};')();
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,verifiedProfileIds};')();
 function prepare(base,corrections){
  const records=api.csv(fs.readFileSync(base,'utf8'));
  const extras=JSON.parse(fs.readFileSync(corrections,'utf8'));
@@ -27,12 +27,12 @@ function prepare(base,corrections){
  const {frontProfilePatches}=require('../data-validation/front_profile_patches.cjs');
  const effective=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
  api.applyResultNameCorrections(records,effective);
- api.linkKallaRecords(records);api.linkKenderesiRecords(records);
+ api.linkKallaRecords(records);api.linkKenderesiRecords(records);const splitAudit=api.applyVerifiedIdentitySplits(records);assert.deepEqual(splitAudit.unresolved,[]);
  return records;
 }
 if(require.main===module){
  const records=prepare(process.argv[2],process.argv[3]);
- fs.writeFileSync(process.argv[4],JSON.stringify(records.map(r=>Object.fromEntries(['id','name','originalName','nameAliases','sex','noc','sport','year','season','event','medal','age','canonicalAthleteId'].filter(k=>r[k]!==undefined).map(k=>[k,r[k]])))));
+ fs.writeFileSync(process.argv[4],JSON.stringify(records.map(r=>Object.fromEntries(['id','name','originalName','nameAliases','sex','noc','sport','year','season','event','medal','age','canonicalAthleteId','sourceAthleteId'].filter(k=>r[k]!==undefined).map(k=>[k,r[k]])))));
  console.log('Prepared corrected archive rows',records.length);
 }
 module.exports={prepare,api};

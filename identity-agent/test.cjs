@@ -139,10 +139,10 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
  }
 }
 
-{const cs=loadVerifiedRepairs().filter(c=>c.verified_historical_noc);assert.equal(cs.length,15);
+{const cs=loadVerifiedRepairs().filter(c=>c.verified_historical_noc);assert.equal(cs.length,19);
  const raw=cs.map(c=>Object.fromEntries(['id','name','year','season','sport','event','sex','age'].map(k=>[k,c[k]]))).map((r,i)=>({...r,noc:cs[i].previousNoc,team:cs[i].previousNoc,medal:cs[i].previousMedal}));
  const rs=clone(raw),unrelated={...raw[0],id:'99999',name:'Other Athlete',year:'2022',noc:'ROC',team:'ROC'};rs.push(clone(unrelated));
- assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,15);assert.equal(rs.filter(r=>r.year==='2018'&&r.medal==='Bronze').length,5);assert(rs.slice(0,15).every(r=>r.noc==='OAR'));assert.deepEqual(rs[15],unrelated);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,15);
+ assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).updated,19);assert.equal(rs.filter(r=>r.year==='2018'&&r.medal==='Bronze').length,6);assert(rs.slice(0,19).every(r=>r.noc==='OAR'));assert.deepEqual(rs[19],unrelated);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,19);
  for(const i of cs.keys())for(const k of ['id','name','event','year','noc','medal','previousNoc','previousMedal','rank','age','source']){const c=clone(cs);c[i][k]='wrong';const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,c,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
  for(const rows of [raw.slice(1),[...raw,clone(raw[0])],raw.map((r,i)=>i===0?{...r,noc:'RUS'}:r),raw.map((r,i)=>i===0?{...r,medal:'Gold'}:r)]){const rs=clone(rows);assert(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,rows);}
  {const rs=clone(raw);assert(applyVerifiedIdentityRepairs(rs,cs.slice(1),repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(rs,raw);}
@@ -178,10 +178,10 @@ for(const [r,c] of [[equestrianRow,{...equestrianCorrection,source:verifiedTokyo
  for(const bad of [raw.slice(0,-1),raw.map((r,i)=>i===4?{...r,noc:'GER'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r),raw.map((r,i)=>i===2?{...r,age:'26.0'}:r)]){const copy=clone(bad);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,bad);}
 }
 {
- const cs=loadVerifiedRepairs().filter(c=>c.verified_figure_country);assert.equal(cs.length,14);
+ const cs=loadVerifiedRepairs().filter(c=>c.verified_figure_country||c.verified_xc_country);assert.equal(cs.length,16);
  const text=require('fs').readFileSync('identity-agent/repairs.cjs','utf8'),groups=JSON.parse(text.match(/const figureGroups=(\{.*?\});/)[1]);
  const raw=[];for(const [key,expected] of Object.entries(groups)){const [id,year]=key.split('|'),a=cs.find(c=>c.id===id&&c.year===year);for(const r of expected)raw.push({...a,...r,team:r.noc});}
- const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.equal(audit.updated,14);assert.deepEqual(audit.unresolved,[]);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,14);
+ const rs=clone(raw),audit=applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals);assert.equal(audit.updated,16);assert.deepEqual(audit.unresolved,[]);assert.equal(applyVerifiedIdentityRepairs(rs,cs,repairApi.applyVerifiedMedals).already,16);
  for(const bad of [raw.slice(0,-1),raw.map((r,i)=>i===0?{...r,noc:'CAN'}:r),raw.map((r,i)=>i===0?{...r,medal:'Bronze'}:r),raw.map((r,i)=>i===0?{...r,age:'99.0'}:r)]){const copy=clone(bad);assert(applyVerifiedIdentityRepairs(copy,cs,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,bad);}
  const broken=clone(cs);broken[0].rank=100;const copy=clone(raw);assert(applyVerifiedIdentityRepairs(copy,broken,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,raw);
 }

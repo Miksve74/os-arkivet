@@ -35,7 +35,7 @@ assert.equal(nameApi.applyResultNameCorrections(collision,[norSeeds[0]]).correct
  
 // Rio and Tokyo supplements use different archive IDs for the same verified Hungarian swimmer.
 const identityCode=html.slice(html.indexOf('const verifiedProfileIds='),html.indexOf('const archiveLoadPromise='));
-const identityApi=new Function(identityCode+'return {linkKenderesiRecords,verifiedProfileIds};')();
+const identityApi=new Function(identityCode+'return {linkKenderesiRecords,applyVerifiedIdentitySplits,verifiedProfileIds};')();
 const kenderesiRows=['2016','2020'].map(year=>{
  const data=JSON.parse(fs.readFileSync('public/results/'+year+'-summer-swimming-v1.json','utf8'));
  const row=data.events.flatMap(e=>e.rows).find(r=>r.id===(year==='2016'?'58684':'140234'));
@@ -324,3 +324,14 @@ for(const id of ["95546", "42258", "15776", "130032", "25713", "96037", "106347"
  const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.validation,'manual_independently_verified_used_name');const rows=p.verifiedScopes.flatMap(([year,season,noc,sport,n])=>Array.from({length:n},(_,i)=>({id,name:p.original,year,season,noc,sport,event:String(i),medal:'Silver'})));const rr=structuredClone(rows);assert.equal(nameApi.applyResultNameCorrections(rr,[p]).corrected,1);assert(rr.every(r=>r.name===p.name&&r.medal==='Silver'));const bad=structuredClone(rows);bad[0].noc='XXX';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);assert.equal(nameApi.applyResultNameCorrections(rows.slice(1),[p]).corrected,0);const person={id,name:p.name,records:rr,summary:{total:1,games:1}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[id]);
 }
 console.log('Batch76 exact figure names');
+
+{
+ const base={id:'3717',name:'Espen Andersen',sport:'Nordic Combined',noc:'NOR',season:'Winter',sex:'M',medal:''};
+ const old={...base,year:'1984',age:'22.0',event:"Nordic Combined Men's Individual"};
+ const original=[old,...['2018','2022'].flatMap(year=>['Nordic Combined Individual (Normal Hill / 10 km), Men','Nordic Combined Sprint (Large Hill / 10 km), Men','Nordic Combined Team, Men'].map((event,i)=>({...base,year,event,age:year==='2018'?'24.0':'28.0',medal:i===2?(year==='2018'?'Silver':'Gold'):''})))];
+ const rs=structuredClone(original);assert.deepEqual(identityApi.applyVerifiedIdentitySplits(rs),{updated:1,already:0,unresolved:[]});assert.equal(rs[0].id,'local-nordic-83595');assert.equal(rs[0].sourceAthleteId,'3717');assert.deepEqual(rs.slice(1),original.slice(1));assert.equal(identityApi.applyVerifiedIdentitySplits(rs).already,1);
+ for(const wrong of [original.slice(1),original.map((r,i)=>i===0?{...r,age:'23.0'}:r),[...original,{...old,id:'local-nordic-83595'}]]){const copy=structuredClone(wrong);assert(identityApi.applyVerifiedIdentitySplits(copy).unresolved.length);assert.deepEqual(copy,wrong);}
+ const link=new Function(html.slice(html.indexOf('function resolveScopedResultPerson('),html.indexOf('function fullResultsHTML('))+'return resolveScopedResultPerson;')();
+ const d=JSON.parse(require('fs').readFileSync('public/results/1984-winter-nordic-combined-v1.json','utf8')),e=d.events[0],r=e.rows.find(r=>r.id==='3717');assert.equal(link(r,d,e).id,'local-nordic-83595');assert.equal(r.id,'3717');assert.equal(link(r,{...d,year:'2018'},e).id,'3717');assert.equal(link({...r,rank:18},d,e).id,'3717');
+ console.log('SCOPED ESPEN ANDERSEN SPLIT PASS');
+}
