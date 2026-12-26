@@ -257,3 +257,6 @@ Four exact verified splits: 61640→140676 Lydia Ko (NZL 2016 silver, 2020 bronz
 
 ## 2026-12-26 batch95
 Dan Norton raw87011 (GBR2016 silver) →152801 (GBR2020 fourth), O134033 DOB1988-03-22 and TeamGB exact, dimensions match. Raw Daniel James versus Olympedia Daniel John both retained as aliases, preferred Dan Norton. No rank/medal/NOC edits. Nine strict name queue cases independently reviewed; Beyaert held absent independent primary identity confirmation.
+
+## 2026-12-26 batch96
+Bengtsson O11609 and Swedish NOC/FEI exact DOB1962-06-02, 171/67. Raw athlete participant row 137985 Tokyo2020 team blank NOC/medal is documented unused reserve/DNS and excluded from actual athlete-start view only using existing exact nonstarter list; raw source file and all result lists unchanged. Paris2024 SWE individual32 and team6 exact FEI and result-supplement numeric linked row. Narrow country-only repair for team row; merge10085→137985 across six competed Games 1996/2004/08/12/16/24, 12 actual starts 2S, legacy ID preserved. SOK counts seven delegated Games incl reserve; athlete actual start count six. Ten strict names independently reviewed (Páncsics existing curated brief retained), Beyaert still held absent independent primary identity confirmation.

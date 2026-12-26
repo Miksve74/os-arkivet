@@ -148,6 +148,9 @@ const media433Fixtures=[
  ["92991","Cycling",["GBR"],"Q230999","https://embed.acast.com/6310cebaae5d1300124c3544/6a1eb781b11ee18ce557f7d8",undefined,"Engelska"],
  ["130311","Cycling",["GBR"],"Q193876","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/674c2f473bd1d4df28dfccbc",undefined,"Engelska"],
  ["137866","Equestrianism",["GBR"],"Q107571009","https://embed.acast.com/69891c3d45f62cfe94aae0d7/6b15f525211ae0db46eb4da6",undefined,"Engelska"],
+ ["152801","Rugby Sevens",["GBR"],"Q5214106","https://embed.acast.com/64be83386e75b600105ce645/65356b779bf3570012cdd531",undefined,"Engelska"],
+ ["133118","Curling",["JPN"],"Q15725707","https://embed.acast.com/66a3e0096208aa89fe8ada98/68d6411b2552b72c20d35a33",undefined,"Engelska"],
+ ["58723","Curling",["CAN"],"Q1892701","https://embed.acast.com/64f6263ffbbc5e0011a3af01/67d03e9e77c96703a65878c9",undefined,"Engelska"],
 ];
 for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
  for(const noc of nocs)assert.equal(verifiedTopProfile([{id,sport,noc}])?.qid,qid);
@@ -164,3 +167,6 @@ for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
 }
 assert.equal(verifiedTopProfile([{id:'5348',canonicalAthleteId:'140987',sport:'Volleyball',noc:'AUS'}])?.qid,'Q13560482');
 console.log('PASS three newly verified personal podcasts including released Mariafe alias and Swedish multi-country scope');
+
+assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"Rugby Sevens",noc:"GBR"}])?.qid,"Q5214106");
+assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"Rugby Sevens",noc:"ENG"}]),null);

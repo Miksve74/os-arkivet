@@ -3,12 +3,12 @@ const fs=require('fs'),assert=require('node:assert/strict');
 function loadVerifiedRepairs(){
  const patches=JSON.parse(fs.readFileSync('identity-agent/verified-result-repairs.json','utf8')),keys=new Set();
  for(const p of patches){
-  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
+  assert(['update','add'].includes(p.action)&&(['Gold','Silver','Bronze'].includes(p.medal)||((p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true)&&p.medal===''))&&/^\d{4}-(?:winter|summer)-[a-z-]+-v[1-9]\d*\.json$/.test(p.resultFile)&&/^https:\/\//.test(p.source));
   const d=JSON.parse(fs.readFileSync('public/results/'+p.resultFile,'utf8'));
   assert.deepEqual([p.year,p.season,p.sport],[d.year,d.season,d.sport]);
   const rows=d.events.filter(e=>e.event===p.event).flatMap(e=>e.rows).filter(r=>r.id===(p.verified_shim_relay?null:p.verified_synthetic_link?p.supplementId:p.id)&&r.noc===p.noc&&r.medal===p.medal&&r.name===(p.supplementName||p.name));
   assert.equal(rows.length,1,'Repair must match a previously verified supplement exactly');
-  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true){
+  if(p.verified_country_link===true||p.verified_historical_noc===true||p.verified_country_pair===true||p.verified_nielsen_relay===true||p.verified_downie_country===true||p.verified_wiskus_country===true||p.verified_ski_jump_team_country===true||p.verified_figure_country===true||p.verified_xc_country===true||p.verified_luge_country===true||p.verified_shorttrack_country===true||p.verified_watanabe_country===true||p.verified_tt_country===true||p.verified_archery_country===true||p.verified_artacho_country===true||p.verified_bengtsson_country===true){
    assert(rows[0].rank===p.rank&&rows[0].status==='OK','Reviewed country recovery requires exact official result rank and status');
    if(p.anchorEvent)assert.equal(d.events.filter(e=>e.event===p.anchorEvent).flatMap(e=>e.rows).filter(r=>r.id===p.id&&r.name===p.name&&r.noc===p.noc&&r.medal===p.anchorMedal&&r.rank===p.anchorRank&&r.status==='OK').length,1,'Reviewed country recovery requires exact individual supplement anchor');
   }
@@ -58,7 +58,8 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
  const ttCountry=patches.filter(c=>c.verified_tt_country===true);
  const archeryCountry=patches.filter(c=>c.verified_archery_country===true);
  const artacho=patches.filter(c=>c.verified_artacho_country===true);
- const ordinary=patches.filter(c=>!artacho.includes(c)&&!archeryCountry.includes(c)&&!ttCountry.includes(c)&&!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
+ const bengtsson=patches.filter(c=>c.verified_bengtsson_country===true);
+ const ordinary=patches.filter(c=>!bengtsson.includes(c)&&!artacho.includes(c)&&!archeryCountry.includes(c)&&!ttCountry.includes(c)&&!watanabe.includes(c)&&!shimRelay.includes(c)&&!figures.includes(c)&&!jumpTeams.includes(c)&&!wiskus.includes(c)&&!downie.includes(c)&&!nielsen.includes(c)&&!countryPair.includes(c)&&!historicalNoc.includes(c)&&!historical.includes(c)&&!scoped.includes(c)&&!synthetic.includes(c)&&!countryLinks.includes(c));
  const result={updated:0,added:0,already:0,unresolved:[]};
  const events=new Set([
   'Swimming 4 × 100 metres Freestyle Relay, Men',
@@ -411,6 +412,14 @@ function applyVerifiedIdentityRepairs(rows,patches,applyVerifiedMedals){
   const rio=rows.filter(r=>r.id==='5348');const exactRio=rio.length===1&&rio.every(r=>r.name==='Mariafe Artacho del Solar'&&r.sex==='F'&&r.season==='Summer'&&r.sport==='Volleyball'&&r.year==='2016'&&r.age==='22.0'&&r.event==="Beach Volleyball Women's Beach Volleyball"&&r.noc==='AUS'&&r.medal==='');
   if(!valid||rr.length!==2||a.length!==1||target.length!==1||!exactRio)result.unresolved.push({reason:'Mariafe Artacho exact three-row cross-edition scope conflict'});
   else if(!result.unresolved.length){const r=target[0];if(r.noc===c.noc&&r.team===c.noc)result.already++;else if(r.noc||r.team)result.unresolved.push({reason:'Mariafe Artacho prior NOC conflict'});else{r.noc=c.noc;r.team=c.noc;result.updated++;}}
+ }
+ const bengtssonScope={"id":"137985","name":"Rolf-Göran Bengtsson","year":"2024","season":"Summer","sport":"Equestrianism","event":"Equestrian Jumping Team, Open","noc":"SWE","medal":"","action":"update","source":"https://www.fei.org/athlete/10000427","resultFile":"2024-summer-equestrianism-v1.json","verified_bengtsson_country":true,"rank":6,"sex":"M","age":"62.0","anchorEvent":"Equestrian Jumping Individual, Open","anchorMedal":"","anchorRank":32};
+ if(bengtsson.length){
+  const c=bengtssonScope,p=bengtsson[0],valid=bengtsson.length===1&&Object.keys(p).length===Object.keys(c).length&&Object.keys(c).every(k=>p[k]===c[k]);
+  const rr=rows.filter(r=>r.id===c.id),target=rr.filter(r=>['name','sex','season','sport','year','age','event','medal'].every(k=>r[k]===c[k])),anchor=rr.filter(r=>r.id===c.id&&r.name===c.name&&r.sex==='M'&&r.year==='2024'&&r.season==='Summer'&&r.sport==='Equestrianism'&&r.age==='62.0'&&r.event===c.anchorEvent&&r.noc==='SWE'&&r.medal==='');
+  const old=rows.filter(r=>r.id==='10085');const dates=old.map(r=>r.year).sort();const exactOld=old.length===10&&JSON.stringify(dates)===JSON.stringify(['1996','1996','2004','2004','2008','2008','2012','2012','2016','2016'])&&old.every(r=>r.name==='Rolf-Gran Bengtsson'&&r.sex==='M'&&r.season==='Summer'&&r.noc==='SWE'&&r.sport==='Equestrianism'&&r.height==='171.0'&&r.weight==='67.0')&&old.filter(r=>r.medal==='Silver').length===2&&old.every(r=>!r.medal||r.medal==='Silver');
+  if(!valid||rr.length!==2||target.length!==1||anchor.length!==1||!exactOld||!rr.every(r=>r.height==='171.0'&&r.weight==='67.0'))result.unresolved.push({reason:'Rolf-Göran Bengtsson exact six-Games scope conflict or unused Tokyo reserve retained'});
+  else if(!result.unresolved.length){const r=target[0];if(r.noc===c.noc&&r.team===c.noc)result.already++;else if(r.noc||r.team)result.unresolved.push({reason:'Rolf-Göran Bengtsson prior NOC conflict'});else{r.noc=c.noc;r.team=c.noc;result.updated++;}}
  }
  return result;
 }
