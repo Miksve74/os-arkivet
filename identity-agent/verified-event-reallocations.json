@@ -1124,5 +1124,61 @@
         "medal": ""
       }
     ]
+  },
+  {
+    "year": "2008",
+    "season": "Summer",
+    "sport": "Weightlifting",
+    "event": "Weightlifting Women's Light-Heavyweight",
+    "resultFile": "2008-summer-weightlifting-v1.json",
+    "source": "https://stillmed.olympic.org/media/Document%20Library/OlympicOrg/IOC/Who-We-Are/Commissions/Disciplinary-Commission/BRT-III-046-Decision-of-the-Disciplinary-Commission-Chunhong-LIU.pdf#page=9",
+    "completeMedalRoster": true,
+    "additionalSources": [
+      "https://stillmed.olympic.org/media/Document%20Library/OlympicOrg/IOC/Who-We-Are/Commissions/Disciplinary-Commission/IOC-Disciplinary-Commission-Decision-BRT-III-038-NATALYA-DAVYDOVA.pdf#page=8",
+      "https://joc.or.jp/games/olympic/beijing/sports/weightlifting/result/0813.html",
+      "https://www.olympedia.org/results/263105"
+    ],
+    "rows": [
+      {
+        "id": "70556",
+        "name": "Liu Chunhong",
+        "supplementName": "Liu Chunhong",
+        "noc": "CHN",
+        "previousMedal": "Gold",
+        "medal": ""
+      },
+      {
+        "id": "25764",
+        "name": "Nataliya Anatolivna Davydova",
+        "supplementName": "Nataliya Davydova",
+        "noc": "UKR",
+        "previousMedal": "Bronze",
+        "medal": ""
+      },
+      {
+        "id": "111964",
+        "name": "Oksana Nikolayevna Slivenko",
+        "supplementName": "Oksana Slivenko",
+        "noc": "RUS",
+        "previousMedal": "Silver",
+        "medal": "Gold"
+      },
+      {
+        "id": "112927",
+        "name": "Leydi Yesenia Sols Arboleda",
+        "supplementName": "Leidy Solís",
+        "noc": "COL",
+        "previousMedal": "",
+        "medal": "Silver"
+      },
+      {
+        "id": "343",
+        "name": "Abir Abdulrahman Khalil Mahmoud Khalil",
+        "supplementName": "Abir Abdulrahman",
+        "noc": "EGY",
+        "previousMedal": "",
+        "medal": "Bronze"
+      }
+    ]
   }
 ]

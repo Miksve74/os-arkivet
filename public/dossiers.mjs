@@ -38,7 +38,7 @@ function wrapTable(table){
   table.before(region)
   region.append(table)
 }
-function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,badge,medalBadge,formatResult,openEvent}){
+function profile(body,{records,games,name,summarize,city,venue,seasonName,loadDetails,badge,medalBadge,formatResult,openEvent}){
   const intro=body.querySelector('#athleteEnrichment')
   const metrics=body.querySelector('.profileMetrics'),facts=body.querySelector('.profileFacts')
   const tables=body.querySelectorAll(':scope > table')
@@ -94,17 +94,19 @@ function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,
       };
       // The medal belongs to the archive's verified athlete record; detailed results add rank/time.
       const year=element('td','profile-result-year',String(r.year));
-      year.append(element('span','profile-year-season',original.season));
+      const site=typeof venue==='function'?venue([r]):'';
+      const seasonLabel=site?original.season+' · '+site:original.season;
+      year.append(element('span','profile-year-season',seasonLabel));
       const event=element('td','profile-result-event');
       const eventLabel=match?.title||original.label;
       const link=typeof openEvent==='function'?element('button','profile-event-link',eventLabel):element('span','os-event-label',eventLabel);
       if(typeof openEvent==='function'){
-        link.type='button';link.setAttribute('aria-haspopup','dialog');link.setAttribute('aria-label','Visa resultatlista: '+eventLabel+', '+r.year);
+        link.type='button';link.setAttribute('aria-haspopup','dialog');link.setAttribute('aria-label','Visa resultatlista: '+eventLabel+', '+r.year+(site?' '+site:''));
         link.onclick=()=>openEvent(r,link,eventLabel);
         row.classList.add('profile-event-clickable');
         row.onclick=e=>{if(!e.target.closest('button,a,input,select,summary'))openEvent(r,link,eventLabel)};
       }
-      event.append(link,element('span','profile-event-sport',original.sport),element('span','os-event-meta',r.year+' · '+original.season+' · '+original.sport));
+      event.append(link,element('span','profile-event-sport',original.sport),element('span','os-event-meta',r.year+' · '+seasonLabel+' · '+original.sport));
       const position=element('td','fullResultPlace');
       if(place.rank==null&&hasMedal(r)&&typeof medalBadge==='function')position.innerHTML=medalBadge(r.medal);
       else if(typeof badge==='function')position.innerHTML=badge(place);
@@ -180,7 +182,7 @@ function profile(body,{records,games,name,summarize,city,seasonName,loadDetails,
   }
   add('Alla spel')
   for(const g of groups){
-    const host=heroGames.find(x=>x.id===g.year+'-'+g.season)?.city||g.game&&city(g.game)
+    const host=(typeof venue==='function'&&venue(g.indices.map(i=>records[i])))||heroGames.find(x=>x.id===g.year+'-'+g.season)?.city||g.game&&city(g.game)
     add((host||seasonName(g.season)+'-OS')+' '+g.year,g)
   }
   const local=verifiedTopProfile(records)
