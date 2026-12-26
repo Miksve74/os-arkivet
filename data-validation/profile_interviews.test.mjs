@@ -151,6 +151,9 @@ const media433Fixtures=[
  ["152801","Rugby Sevens",["GBR"],"Q5214106","https://embed.acast.com/64be83386e75b600105ce645/65356b779bf3570012cdd531",undefined,"Engelska"],
  ["133118","Curling",["JPN"],"Q15725707","https://embed.acast.com/66a3e0096208aa89fe8ada98/68d6411b2552b72c20d35a33",undefined,"Engelska"],
  ["58723","Curling",["CAN"],"Q1892701","https://embed.acast.com/64f6263ffbbc5e0011a3af01/67d03e9e77c96703a65878c9",undefined,"Engelska"],
+ ["1498","Sailing",["GBR"],"Q449073","https://embed.acast.com/086814e6-7cfb-4110-a5d0-d4db3bab3204/c0b49ba4-203a-4fb1-9776-9d12916c798a",undefined,"Engelska"],
+ ["139397","Athletics",["AUS"],"Q11792291","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/642ea06ffe706300116debb1",2020,"Engelska"],
+ ["67309","Basketball",["GBR"],"Q2846658","https://embed.acast.com/64c8e04973c6c20011a5209f/675719f0880b7a870d8e739a",2012,"Engelska"],
 ];
 for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
  for(const noc of nocs)assert.equal(verifiedTopProfile([{id,sport,noc}])?.qid,qid);
@@ -170,3 +173,5 @@ console.log('PASS three newly verified personal podcasts including released Mari
 
 assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"Rugby Sevens",noc:"GBR"}])?.qid,"Q5214106");
 assert.equal(verifiedTopProfile([{id:"87011",canonicalAthleteId:"152801",sport:"Rugby Sevens",noc:"ENG"}]),null);
+
+assert.equal(verifiedTopProfile([{id:"121925",sport:"Canoeing",noc:"AUS"}])?.qid==="Q2846658",false);
