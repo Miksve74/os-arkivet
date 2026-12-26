@@ -639,12 +639,12 @@
     },
     "COR": {
       "added": 0,
-      "attempts": 12,
+      "attempts": 13,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T06:57:48.597412+00:00",
+      "last_run": "2026-12-26T07:23:33.188379+00:00",
       "quality_version": 2,
       "raw_ids": 36,
       "reference_people": 0,
@@ -691,12 +691,12 @@
     },
     "CRT": {
       "added": 0,
-      "attempts": 10,
+      "attempts": 11,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:05:57.023638+00:00",
+      "last_run": "2026-12-26T07:23:33.188379+00:00",
       "quality_version": 2,
       "raw_ids": 8,
       "reference_people": 0,
@@ -1601,12 +1601,12 @@
     },
     "LIB": {
       "added": 0,
-      "attempts": 27,
+      "attempts": 28,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T06:57:48.597412+00:00",
+      "last_run": "2026-12-26T07:23:33.188379+00:00",
       "quality_version": 2,
       "raw_ids": 176,
       "reference_people": 0,
@@ -2836,12 +2836,12 @@
     },
     "UNK": {
       "added": 0,
-      "attempts": 10,
+      "attempts": 11,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:05:57.023638+00:00",
+      "last_run": "2026-12-26T07:23:33.188379+00:00",
       "quality_version": 2,
       "raw_ids": 2,
       "reference_people": 0,
@@ -2966,12 +2966,12 @@
     },
     "WIF": {
       "added": 0,
-      "attempts": 11,
+      "attempts": 12,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:05:57.023638+00:00",
+      "last_run": "2026-12-26T07:23:33.188379+00:00",
       "quality_version": 2,
       "raw_ids": 13,
       "reference_people": 0,
@@ -3059,7 +3059,7 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-26T07:14:48.927389+00:00",
+    "created": "2026-12-26T07:23:33.188379+00:00",
     "errors": [],
     "held": 0
   },
@@ -3118,29 +3118,6 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "26437",
-        "matches": [
-          {
-            "candidate": "Jérôme De Mayer",
-            "event": "Archery Men's Target Archery, 28 metres, Team",
-            "medal": "Silver",
-            "noc": "BEL",
-            "original": "Jrme De Mayer",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/40534",
-            "sport": "Archery",
-            "supplement": "public/results/1920-summer-archery-v1.json",
-            "year": "1920"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
         "id": "42720",
         "matches": [
           {
@@ -3154,6 +3131,29 @@
             "sport": "Swimming",
             "supplement": "public/results/1964-summer-swimming-v1.json",
             "year": "1964"
+          }
+        ],
+        "medalCount": 3
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": true,
+          "curatedPortrait": false,
+          "verifiedQid": true
+        },
+        "id": "26437",
+        "matches": [
+          {
+            "candidate": "Jérôme De Mayer",
+            "event": "Archery Men's Target Archery, 28 metres, Team",
+            "medal": "Silver",
+            "noc": "BEL",
+            "original": "Jrme De Mayer",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/40534",
+            "sport": "Archery",
+            "supplement": "public/results/1920-summer-archery-v1.json",
+            "year": "1920"
           }
         ],
         "medalCount": 3
