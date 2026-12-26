@@ -133,7 +133,11 @@ console.log('PASS three newly verified original podcast identities, exact scope 
 const media433Fixtures=[
  ['140987','Volleyball',['AUS'],'Q13560482','https://embed.acast.com/670c97e24973799246a97357/6b161bf74ffd8682d0b411f5',undefined,'Engelska'],
  ['130128','Canoeing',['SWE'],'Q605490','https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/ca32a7ac-98ff-4855-b0b5-1384f95244db',undefined,'Svenska'],
- ['84563','Athletics',['URS','EUN','SWE'],'Q240424','https://embed.acast.com/61d557da47aaaf00131bbbb2/68ae566873bf5b62988af0c6',1996,'Svenska']
+ ['84563','Athletics',['URS','EUN','SWE'],'Q240424','https://embed.acast.com/61d557da47aaaf00131bbbb2/68ae566873bf5b62988af0c6',1996,'Svenska'],
+ ["90809","Athletics",["SWE"],"Q4989436","https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/6b1171cf56671461a190e12e",undefined,"Svenska"],
+ ["131131","Athletics",["SWE"],"Q720154","https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/644a9d41a94a1e001164427d",2008,"Svenska"],
+ ["155354","Rugby Sevens",["NZL"],"Q113996481","https://embed.acast.com/66303fa6f1e606001362da6a/665669cf1eb8ac00111de900",2024,"Engelska"],
+ ["70782","Wrestling",["SWE"],"Q1933004","https://embed.acast.com/651a7761ebbe5d00111d5805/65c95ddb94623a001639d7f5",2000,"Svenska"]
 ];
 for(const [id,sport,nocs,qid,embed,year,language] of media433Fixtures){
  for(const noc of nocs)assert.equal(verifiedTopProfile([{id,sport,noc}])?.qid,qid);
