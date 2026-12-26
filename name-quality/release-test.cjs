@@ -335,3 +335,15 @@ console.log('Batch76 exact figure names');
  const d=JSON.parse(require('fs').readFileSync('public/results/1984-winter-nordic-combined-v1.json','utf8')),e=d.events[0],r=e.rows.find(r=>r.id==='3717');assert.equal(link(r,d,e).id,'local-nordic-83595');assert.equal(r.id,'3717');assert.equal(link(r,{...d,year:'2018'},e).id,'3717');assert.equal(link({...r,rank:18},d,e).id,'3717');
  console.log('SCOPED ESPEN ANDERSEN SPLIT PASS');
 }
+
+{
+ const base={id:'50717',name:'Norbert Huber',sport:'Luge',noc:'ITA',season:'Winter',sex:'M',medal:''};
+ const old=[['1984','19.0',"Luge Men's Singles",''],['1984','19.0',"Luge Mixed (Men)'s Doubles",''],['1992','27.0',"Luge Men's Singles",''],['1992','27.0',"Luge Mixed (Men)'s Doubles",'Bronze'],['1994','29.0',"Luge Men's Singles",''],['1994','29.0',"Luge Mixed (Men)'s Doubles",'Silver'],['1998','33.0',"Luge Men's Singles",'']].map(([year,age,event,medal])=>({...base,year,age,event,medal}));
+ const modern={...base,year:'2024',age:'25.0',event:'Volleyball Volleyball, Men',sport:'Volleyball',season:'Summer',noc:'POL',medal:'Silver'};
+ const original=[...old,modern],rs=structuredClone(original);assert.deepEqual(identityApi.applyVerifiedIdentitySplits(rs),{updated:1,already:0,unresolved:[]});assert.equal(rs[7].id,'local-volleyball-155332');assert.equal(rs[7].sourceAthleteId,'50717');assert.deepEqual(rs.slice(0,7),old);assert.equal(identityApi.applyVerifiedIdentitySplits(rs).already,1);
+ for(const wrong of [original.slice(1),original.map((r,i)=>i===7?{...r,age:'26.0'}:r),[...original,{...modern,id:'local-volleyball-155332'}]]){const copy=structuredClone(wrong);assert(identityApi.applyVerifiedIdentitySplits(copy).unresolved.length);assert.deepEqual(copy,wrong);}
+ const link=new Function(html.slice(html.indexOf('function resolveScopedResultPerson('),html.indexOf('function fullResultsHTML('))+'return resolveScopedResultPerson;')();
+ const d=JSON.parse(require('fs').readFileSync('public/results/2024-summer-volleyball-v1.json','utf8')),e=d.events.find(e=>e.event==='Volleyball Volleyball, Men'),r=e.rows.find(r=>r.id==='50717');assert.equal(link(r,d,e).id,'local-volleyball-155332');assert.equal(r.id,'50717');assert.equal(link(r,{...d,year:'2020'},e).id,'50717');
+ const ds=JSON.parse(require('fs').readFileSync('public/results/2026-winter-short-track-speed-skating-v1.json','utf8')),es=ds.events.find(e=>e.event==='Short Track Speed Skating Relay (3,000 metres), Women'),rr=es.rows.find(r=>r.id===null&&r.name==='Sim Seok-Hui');assert.equal(link(rr,ds,es).id,'135938');assert.equal(rr.id,null);assert.equal(link({...rr,medal:'Silver'},ds,es).id,null);
+ console.log('SCOPED NORBERT HUBER SPLIT AND SHIM RESULT LINK PASS');
+}

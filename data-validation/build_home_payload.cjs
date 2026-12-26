@@ -64,6 +64,19 @@ assert.equal(youngerEspen.length,6);assert.deepEqual(youngerEspen.filter(r=>r.me
 assert.equal(profiles['local-nordic-83595'].qid,'Q1368074');assert.equal(profiles['3717'].qid,'Q16160155');
 for(const id of ['41785','43025']){assert(profiles[id].birthSource.includes('digital.la84.org'));assert(profiles[id].birthSourceNote.includes('Olympedia'));}
 console.log('XC AND SCOPED NORDIC IDENTITIES PASS: Bolshunov 9 medals, Kowalczyk 5 exact 2018 rows, Espen identities separated');
+for(const id of ['136725','157358']){const rr=records.filter(r=>r.canonicalAthleteId===id);assert.equal(rr.length,7);assert(rr.every(r=>r.noc==='LAT'));assert.equal(new Set(rr.map(r=>r.year)).size,5);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rr.filter(r=>r.medal===m).length),[0,1,2]);}
+const italianHuber=records.filter(r=>r.id==='50717'),polishHuber=records.filter(r=>r.id==='local-volleyball-155332');
+assert.equal(italianHuber.length,7);assert(italianHuber.every(r=>r.sport==='Luge'&&r.noc==='ITA'));
+assert.equal(polishHuber.length,1);assert.equal(polishHuber[0].sourceAthleteId,'50717');assert.equal(polishHuber[0].sport,'Volleyball');assert.equal(polishHuber[0].medal,'Silver');
+assert.equal(profiles['50717'].qid,'Q957923');assert.equal(profiles['local-volleyball-155332'].qid,'Q30903360');
+const shim=records.filter(r=>r.canonicalAthleteId==='135938');assert.equal(shim.length,9);assert.equal(new Set(shim.map(r=>r.year)).size,3);
+assert.deepEqual(['Gold','Silver','Bronze'].map(m=>shim.filter(r=>r.medal===m).length),[3,1,1]);
+assert.equal(shim.filter(r=>r.year==='2026'&&r.medal==='Gold').length,1);
+assert.equal(records.filter(r=>r.id==='143503'&&r.year==='2022'&&r.noc==='CAN').length,4);
+assert.equal(records.filter(r=>r.id==='149580'&&r.year==='2026'&&r.noc==='KOR').length,5);
+for(const [id,n,name,q] of [['132561',10,'Yang Yang (A)','Q236282'],['132562',9,'Yang Yang (S)','Q180286']]){const rr=records.filter(r=>r.id===id);assert.equal(rr.length,n);assert(rr.every(r=>r.name===name&&!r.canonicalAthleteId));assert.equal(profiles[id].qid,q);}
+console.log('LUGE AND SHORT TRACK IDENTITIES PASS: Šics brothers 7 starts each, Huber identities separated, Shim 9 starts/5 medals, Yang A/S distinct');
+
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));
 const index=new Map(),output={schema:3,lists:{},sports:[],countries:[]};
 for(const r of records){
