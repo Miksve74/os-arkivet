@@ -1903,7 +1903,8 @@
         "preferredName": "Andrea Cassarà",
         "source": "https://www.olympedia.org/athletes/106027",
         "independentSource": "https://www.coni.it/it/italia-team/olimpiadi/scheda_atleta/medagliato/1231%3AANDREA_CASSAR%C3%80.html",
-        "scope": "Already merged canonical 139661 and 18840, exact DOB1984-01-03, ITA 2004–2020 foil, 2G/1B; existing source-reviewed display. Do not duplicate patch."
+        "scope": "Already merged canonical 139661 and 18840, exact DOB1984-01-03, ITA 2004–2020 foil, 2G/1B; existing source-reviewed display. Do not duplicate patch.",
+        "canonicalId": "139661"
       }
     },
     {
@@ -3260,7 +3261,7 @@
     {
       "id": "11123",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jos Beyaert",
@@ -3286,7 +3287,14 @@
           "supplement": "public/results/1948-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/153627"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "José Beyaert",
+        "source": "https://www.olympedia.org/athletes/13598",
+        "independentSource": "https://villedelens.fr/media/documents/maquette_20x26_Lens_mag_Avril_2022_web_8b14jDL.pdf#page=15",
+        "scope": "FRA 1948 cycling individual gold + team bronze; Lens municipal source exact birth and career; preserve current results."
+      }
     },
     {
       "id": "12301",
@@ -3387,7 +3395,8 @@
         "preferredName": "Tarjei Bø",
         "source": "https://www.olympedia.org/athletes/118590",
         "independentSource": "https://www.biathlonworld.com/athlete/tarjei-boe/BTNOR12907198801?tab=overview",
-        "scope": "Already merged old 14435 into canonical 135967. NOR biathlon, DOB1988-07-29 independently confirmed IBU and Norwegian NOC; both original 2010/14 raw scopes already reviewed. No duplicate patch."
+        "scope": "Already merged old 14435 into canonical 135967. NOR biathlon, DOB1988-07-29 independently confirmed IBU and Norwegian NOC; both original 2010/14 raw scopes already reviewed. No duplicate patch.",
+        "canonicalId": "135967"
       }
     },
     {
@@ -4485,7 +4494,8 @@
         "preferredName": "Rıza Kayaalp",
         "source": "https://www.olympedia.org/athletes/117225",
         "independentSource": "https://uww.org/articles/kayaalps-13-new-golden-standard-set-europe",
-        "scope": "Already merged canonical142712 alias58233 in verified registry; UWW confirms London bronze, Rio silver and Tokyo bronze; four Olympic Games, 2008 no medal. No change to historical results."
+        "scope": "Already merged canonical142712 alias58233 in verified registry; UWW confirms London bronze, Rio silver and Tokyo bronze; four Olympic Games, 2008 no medal. No change to historical results.",
+        "canonicalId": "142712"
       }
     },
     {
@@ -6133,7 +6143,7 @@
     {
       "id": "101618",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Conrad Karl Rderer",
@@ -6159,7 +6169,14 @@
           "supplement": "public/results/1900-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51515"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Conrad Karl Röderer",
+        "source": "https://www.olympedia.org/athletes/44090",
+        "independentSource": "https://swissolympic.ch/dam/jcr%3A140c53db-dfd3-4574-bf48-7cf9a11222c1/Alle-Schweizer-Medaillengewinnerinnen_Sommerspiele_FR.pdf#page=6",
+        "scope": "Swiss NOC 1900 pistol individual and team gold; ISSF separately confirms individual gold; no result change, QID DOB hold."
+      }
     },
     {
       "id": "102009",
@@ -6202,7 +6219,7 @@
     {
       "id": "102806",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Richard Rstel",
@@ -6228,7 +6245,14 @@
           "supplement": "public/results/1896-summer-gymnastics-v1.json",
           "sourcePage": "Slutställning: https://www.olympedia.org/results/70001; jämförelse med officiell rapport när resultatet finns där."
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Richard Röstel",
+        "source": "https://www.olympedia.org/athletes/30301",
+        "independentSource": "https://cdn.dosb.de/user_upload/Leistungssport/Dokumente/London2012_DOSB_Mannschaftsbroschuere.pdf#page=198",
+        "scope": "GER 1896 six gymnastic records, two team golds; DOSB exact name and medal scope, birth year only."
+      }
     },
     {
       "id": "103141",
@@ -7477,7 +7501,7 @@
     {
       "id": "131345",
       "medalCount": 2,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ren Wolff",
@@ -7503,7 +7527,14 @@
           "supplement": "public/results/2004-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/155125"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "René Wolff",
+        "source": "https://www.olympedia.org/athletes/106881",
+        "independentSource": "https://www.teamdeutschland.de/team/details/rene-wolff",
+        "scope": "GER 2004 cycling sprint bronze, team sprint gold, keirin fifth; NOC exact scope."
+      }
     },
     {
       "id": "133818",
@@ -7610,7 +7641,7 @@
     {
       "id": "56",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ren Abadie",
@@ -7624,12 +7655,19 @@
           "supplement": "public/results/1956-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/153770"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "René Abadie",
+        "source": "https://www.olympedia.org/athletes/13284",
+        "independentSource": "https://pandor.ube.fr/pleade/functions/ead/detached/MIRC/MIRC_1961_03_n003.pdf#page=21",
+        "scope": "FRA 1956 cycling individual rank27 and archival team gold; contemporary primary periodical confirms name and DOB. Non-scoring fourth rider medal ambiguity held separately, no medal change."
+      }
     },
     {
       "id": "100",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Oszkr Abay-Nemes",
@@ -7643,12 +7681,19 @@
           "supplement": "public/results/1936-summer-swimming-v1.json",
           "sourcePage": "https://www.olympedia.org/results/5081"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Oszkár Abay-Nemes",
+        "source": "https://www.olympedia.org/athletes/48146",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20527",
+        "scope": "HUN 1936 swimming 100m and 4x200 freestyle; NOC confirms relay bronze, exact archived scopes preserved."
+      }
     },
     {
       "id": "1538",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Vladimir Atoff",
@@ -7662,7 +7707,14 @@
           "supplement": "public/results/1900-summer-rugby-v1.json",
           "sourcePage": "https://www.olympedia.org/results/31500"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Vladimir Aïtoff",
+        "source": "https://www.olympedia.org/athletes/17864",
+        "independentSource": "https://www.mandlonline.com/IMG/pdf/archives_mm_sp_sports.pdf#page=43",
+        "scope": "FRA 1900 rugby gold, exact archival civil name and Olympic identity."
+      }
     },
     {
       "id": "1546",
@@ -7681,7 +7733,14 @@
           "supplement": "public/results/2000-summer-gymnastics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/67567"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Eirini Aindili",
+        "source": "https://www.olympedia.org/athletes/91347",
+        "independentSource": "https://www.gymnastics.sport/site/athletes/bio_detail.php?id=51787",
+        "scope": "GRE 2000 rhythmic group bronze, FIG standard Latin display Eirini Aindili; mixed-script snapshot candidate Aϊndili remains strict gate hold rather than forcing less appropriate display."
+      }
     },
     {
       "id": "1601",
@@ -18744,7 +18803,7 @@
     {
       "id": "124428",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jean-Franois Van Der Motte",
@@ -18758,7 +18817,14 @@
           "supplement": "public/results/1936-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/153542"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-26",
+        "preferredName": "Jean-François Van Der Motte",
+        "source": "https://www.olympedia.org/athletes/17028",
+        "independentSource": "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1936/ENG/1936-RO-S-Berlin_vol_2_III.pdf#page=25",
+        "scope": "Exact BEL 1936 road cycling individual rank16 and team bronze, official report François Vandermotte on bronze team."
+      }
     },
     {
       "id": "124676",
@@ -19711,5 +19777,5 @@
       ]
     }
   ],
-  "reviewedCount": 180
+  "reviewedCount": 188
 }

@@ -64,6 +64,11 @@ const brooke=records.filter(r=>r.canonicalAthleteId==='156489');assert.equal(bro
 const thompson=records.filter(r=>r.canonicalAthleteId==='138344');assert.equal(thompson.length,2);assert(thompson.every(r=>r.name==='Chris Thompson'&&r.noc==='GBR'&&r.sport==='Athletics'&&!r.medal));assert.deepEqual(thompson.map(r=>r.year).sort(),['2012','2020']);
 const swimmingThompson=records.filter(r=>r.id==='119894');assert.equal(swimmingThompson.length,1);assert(swimmingThompson[0].noc==='USA'&&swimmingThompson[0].sport==='Swimming'&&swimmingThompson[0].medal==='Bronze'&&swimmingThompson[0].canonicalAthleteId!=='138344');
 console.log('BATCH103 COMPLETE BEIJING RELAY ROSTER, OHURUOGU 4 MEDALS, BROOKE/CHRIS MERGES AND SWIMMER SEPARATION PASS');
+const strict104=[['152553','Marko Bijač',3,3,0,2,0,'Q16112975'],['152557','Luka Bukić',3,3,0,2,0,null],['152556','Maro Joković',5,5,1,2,0,'Q1283447'],['7627','Samir Barać',4,4,1,0,0,'Q1284368'],['152562','Paulo Obradović',2,2,1,0,0,'Q1566614'],['124428','Jean-François Van Der Motte',2,1,0,0,1,'Q168956'],['66607','Henri-André Laperrière',1,1,1,0,0,'Q1605651'],['93365','Luis Alberto Pérez-Rionda',2,2,0,0,1,'Q264159'],['136524','Martin Jakš',12,3,0,0,1,'Q703795'],['141101','Petra Kvitová',4,4,0,0,1,'Q30812']];
+for(const [id,name,count,games,gold,silver,bronze,qid] of strict104){let rs=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert.equal(rs.length,count,id);assert.equal(new Set(rs.map(r=>r.year)).size,games,id);assert(rs.every(r=>r.name===name),id);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rs.filter(r=>r.medal===m).length),[gold,silver,bronze],id);if(qid){assert.equal(profiles[id].qid,qid);assert(profiles[id].wiki.length&&profiles[id].curated.story.verified);}else assert(!profiles[id]?.qid,'Bukić DOB conflict remains held');}
+assert(records.filter(r=>r.canonicalAthleteId==='136524').every(r=>r.noc==='CZE'));
+console.log('BATCH104 TEN STRICT REVIEWED IDENTITIES AND NINE EXACT SOURCE-ARTICLE ROUTES PASS');
+
 
 const bolshunov=records.filter(r=>r.id==='136453');
 assert.equal(bolshunov.length,9);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>bolshunov.filter(r=>r.medal===m).length),[3,4,2]);
@@ -136,8 +141,8 @@ assert(records.filter(r=>r.id==='85360').every(r=>r.noc==='ITA'));assert(records
 console.log('ARCHERY BRIEFS PASS: 55 archer careers and distinct Park skater; four country-only rows, one certified nonmedal participation restored, all medal scopes retained');
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,388);
-console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 388 original source briefs including 37 previously incomplete articles');
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,397);
+console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 397 original source briefs including 37 previously incomplete articles');
 const crispin=records.filter(r=>r.canonicalAthleteId==='137468');assert.equal(crispin.length,6);assert(crispin.every(r=>r.noc==='CAN'&&r.sport==='Archery'&&!r.medal));assert.equal(new Set(crispin.map(r=>r.year)).size,4);console.log('CRISPIN DUENAS VERIFIED IDENTITY PASS: four Olympic Games, six starts, no medals');
 const mariafe=records.filter(r=>r.canonicalAthleteId==='140987');assert.equal(mariafe.length,3);assert(mariafe.every(r=>r.noc==='AUS'&&r.sport==='Volleyball'));assert.deepEqual(mariafe.map(r=>[r.year,r.medal]),[['2016',''],['2020','Silver'],['2024','']]);assert.equal(profiles['140987'].qid,'Q13560482');assert(profiles['140987'].curated.story.verified);
 console.log('MARIAFE ARTACHO DEL SOLAR VERIFIED MERGE PASS: three Games, Tokyo silver, exact Paris country only');

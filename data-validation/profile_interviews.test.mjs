@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["88316","Athletics",["GBR"],"Q5805","https://embed.acast.com/6317526f2e926e0013f6c304/67c9cf2422c74795c306e418",2012,"Engelska"],
+ ["138344","Athletics",["GBR"],"Q541186","https://embed.acast.com/634dbce802fb89001231045a/691a49247a0043834aef26b8",undefined,"Engelska"],
+ ["156489","Rowing",["NZL"],"Q41494791","https://embed.acast.com/637edd2f571c7c0011b83a32/671ab900f27beaa7698bc07a",2024,"Engelska"],
  ["43823","Handball",["SWE"],"Q157813","https://embed.acast.com/605598da1c9869028f17ca33/6098edf6d51c0442f6298c93",undefined,"Svenska"],
  ["11916","Tennis",["SWE"],"Q310380","https://embed.acast.com/61d557da47aaaf00131bbbb2/61d557e52994e50012e1598a",undefined,"Svenska"],
  ["146994","Table Tennis",["SWE"],"Q83699517","https://embed.acast.com/651a7761ebbe5d00111d5805/66d8ac04202da66c8dac2139",2024,"Svenska"],
@@ -211,3 +214,8 @@ assert.equal(verifiedTopProfile([{id:"paris24-div-aus-anabellesmith",canonicalAt
 assert.equal(verifiedTopProfile([{id:"37688",sport:"Ice Hockey",noc:"GER"}]),null);
 
 assert.notEqual(verifiedTopProfile([{id:"153617",sport:"Curling",noc:"GBR"}])?.qid,"Q50808000");
+
+assert.equal(verifiedTopProfile([{id:"119893",canonicalAthleteId:"138344",sport:"Athletics",noc:"GBR"}])?.qid,"Q541186");
+assert.notEqual(verifiedTopProfile([{id:"119894",sport:"Swimming",noc:"USA"}])?.qid,"Q541186");
+assert.equal(verifiedTopProfile([{id:"156238",canonicalAthleteId:"156489",sport:"Rowing",noc:"NZL"}])?.qid,"Q41494791");
+assert.notEqual(verifiedTopProfile([{id:"156328",sport:"Rowing",noc:"NZL"}])?.qid,"Q41494791");

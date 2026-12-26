@@ -415,3 +415,12 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const bad of [raw.slice(1),raw.map((r,i)=>i===0?{...r,medal:'Silver'}:r),raw.map((r,i)=>i===5?{...r,year:'2012'}:r),raw.map((r,i)=>i===5?{...r,noc:'GBR'}:r),[...raw,{...raw[0],id:'reserve',medal:'Bronze'}]]){let x=clone(bad);assert(applyVerifiedEventReallocations(x,[g]).unresolved.length);assert.deepEqual(x,bad);}
  console.log('BEIJING 2008 WOMEN RELAY COMPLETE CERTIFIED MEDAL ROSTER, 12 CHANGES, ATOMIC AND IDEMPOTENT PASS');
 }
+{
+ const patches=loadVerifiedRepairs().filter(c=>c.verified_jaks_country===true);assert.equal(patches.length,2);
+ const base={id:'136524',name:'Martin Jakš',year:'2018',season:'Winter',sport:'Cross Country Skiing',sex:'M',age:'31.0',medal:''};
+ const rs=[...['Cross Country Skiing 15 kilometres (Freestyle), Men','Cross Country Skiing 50 kilometres (Classical), Men','Cross Country Skiing Skiathlon (30 kilometres), Men'].map(event=>({...base,event,noc:'CZE',team:'CZE'})),...patches.map(c=>({...base,event:c.event,noc:'',team:''}))];
+ const x=clone(rs),a=applyVerifiedIdentityRepairs(x,patches,repairApi.applyVerifiedMedals);assert.deepEqual(a.unresolved,[]);assert.equal(a.updated,2);assert.deepEqual(x.slice(0,3),rs.slice(0,3));assert.deepEqual(x.slice(3),rs.slice(3).map(r=>({...r,noc:'CZE',team:'CZE'})));assert.equal(applyVerifiedIdentityRepairs(x,patches,repairApi.applyVerifiedMedals).already,2);
+ for(const wrong of [rs.slice(1),[...rs,clone(rs[4])],rs.map((r,i)=>i===4?{...r,noc:'SWE'}:r),rs.map((r,i)=>i===3?{...r,medal:'Bronze'}:r),rs.map((r,i)=>i===1?{...r,noc:''}:r)]){let y=clone(wrong);assert(applyVerifiedIdentityRepairs(y,patches,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(y,wrong);}
+ for(const key of ['rank','source','id','event','age','medal']){let y=clone(rs);assert(applyVerifiedIdentityRepairs(y,[patches[0],{...patches[1],[key]:'wrong'}],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(y,rs);}
+ console.log('MARTIN JAKŠ TWO CERTIFIED NONMEDAL COUNTRY-ONLY ROWS ATOMIC AND IDEMPOTENT PASS');
+}
