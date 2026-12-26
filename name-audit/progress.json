@@ -639,12 +639,12 @@
     },
     "COR": {
       "added": 0,
-      "attempts": 15,
+      "attempts": 16,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T13:33:00.200643+00:00",
+      "last_run": "2026-12-26T15:51:51.857016+00:00",
       "quality_version": 2,
       "raw_ids": 36,
       "reference_people": 0,
@@ -691,12 +691,12 @@
     },
     "CRT": {
       "added": 0,
-      "attempts": 14,
+      "attempts": 15,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T14:39:58.896259+00:00",
+      "last_run": "2026-12-26T15:51:51.857016+00:00",
       "quality_version": 2,
       "raw_ids": 8,
       "reference_people": 0,
@@ -2238,12 +2238,12 @@
     },
     "ROC": {
       "added": 0,
-      "attempts": 30,
+      "attempts": 31,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T13:33:00.200643+00:00",
+      "last_run": "2026-12-26T15:51:51.857016+00:00",
       "quality_version": 2,
       "raw_ids": 560,
       "reference_people": 0,
@@ -2836,12 +2836,12 @@
     },
     "UNK": {
       "added": 0,
-      "attempts": 14,
+      "attempts": 15,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T14:39:58.896259+00:00",
+      "last_run": "2026-12-26T15:51:51.857016+00:00",
       "quality_version": 2,
       "raw_ids": 2,
       "reference_people": 0,
@@ -2966,12 +2966,12 @@
     },
     "WIF": {
       "added": 0,
-      "attempts": 15,
+      "attempts": 16,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T14:39:58.896259+00:00",
+      "last_run": "2026-12-26T15:51:51.857016+00:00",
       "quality_version": 2,
       "raw_ids": 13,
       "reference_people": 0,
@@ -3059,105 +3059,13 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-26T14:50:34.518018+00:00",
+    "created": "2026-12-26T15:51:51.857016+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 176,
+    "independently_reviewed": 187,
     "next_priority": [
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "18840",
-        "matches": [
-          {
-            "candidate": "Andrea Cassarà",
-            "event": "Fencing Men's Foil, Individual",
-            "medal": "Bronze",
-            "noc": "ITA",
-            "original": "Andrea Cassar",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/116887",
-            "sport": "Fencing",
-            "supplement": "public/results/2004-summer-fencing-v1.json",
-            "year": "2004"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "11123",
-        "matches": [
-          {
-            "candidate": "José Beyaert",
-            "event": "Cycling Men's Road Race, Individual",
-            "medal": "Gold",
-            "noc": "FRA",
-            "original": "Jos Beyaert",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/153626",
-            "sport": "Cycling",
-            "supplement": "public/results/1948-summer-cycling-v1.json",
-            "year": "1948"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "14435",
-        "matches": [
-          {
-            "candidate": "Tarjei Bø",
-            "event": "Biathlon Men's 4 x 7.5 kilometres Relay",
-            "medal": "Gold",
-            "noc": "NOR",
-            "original": "Tarjei B",
-            "season": "Winter",
-            "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0910SWRLOG__SMRL",
-            "sport": "Biathlon",
-            "supplement": "public/results/2010-winter-biathlon-v1.json",
-            "year": "2010"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "58233",
-        "matches": [
-          {
-            "candidate": "Rıza Kayaalp",
-            "event": "Wrestling Men's Super-Heavyweight, Greco-Roman",
-            "medal": "Bronze",
-            "noc": "TUR",
-            "original": "Rza Kayaalp",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/332276",
-            "sport": "Wrestling",
-            "supplement": "public/results/2012-summer-wrestling-v1.json",
-            "year": "2012"
-          }
-        ],
-        "medalCount": 2
-      },
       {
         "curatedEvidence": {
           "curatedBiographyEvidence": false,
@@ -3187,68 +3095,22 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "101618",
+        "id": "1546",
         "matches": [
           {
-            "candidate": "Conrad Karl Röderer",
-            "event": "Shooting Men's Free Pistol, 50 metres",
-            "medal": "Gold",
-            "noc": "SUI",
-            "original": "Conrad Karl Rderer",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/51509",
-            "sport": "Shooting",
-            "supplement": "public/results/1900-summer-shooting-v1.json",
-            "year": "1900"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "102806",
-        "matches": [
-          {
-            "candidate": "Richard Röstel",
-            "event": "Gymnastics Men's Parallel Bars, Teams",
-            "medal": "Gold",
-            "noc": "GER",
-            "original": "Richard Rstel",
-            "season": "Summer",
-            "sourcePage": "Slutställning: https://www.olympedia.org/results/70000; jämförelse med officiell rapport när resultatet finns där.",
-            "sport": "Gymnastics",
-            "supplement": "public/results/1896-summer-gymnastics-v1.json",
-            "year": "1896"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "131345",
-        "matches": [
-          {
-            "candidate": "René Wolff",
-            "event": "Cycling Men's Sprint",
+            "candidate": "Eirini Aϊndili",
+            "event": "Rhythmic Gymnastics Women's Group",
             "medal": "Bronze",
-            "noc": "GER",
-            "original": "Ren Wolff",
+            "noc": "GRE",
+            "original": "Eirini Andili",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/155049",
-            "sport": "Cycling",
-            "supplement": "public/results/2004-summer-cycling-v1.json",
-            "year": "2004"
+            "sourcePage": "https://www.olympedia.org/results/67567",
+            "sport": "Gymnastics",
+            "supplement": "public/results/2000-summer-gymnastics-v1.json",
+            "year": "2000"
           }
         ],
-        "medalCount": 2
+        "medalCount": 1
       },
       {
         "curatedEvidence": {
@@ -3256,18 +3118,133 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "56",
+        "id": "1601",
         "matches": [
           {
-            "candidate": "René Abadie",
-            "event": "Cycling Men's Road Race, Team",
-            "medal": "Gold",
-            "noc": "FRA",
-            "original": "Ren Abadie",
+            "candidate": "Vehbi Akdağ",
+            "event": "Wrestling Men's Featherweight, Freestyle",
+            "medal": "Silver",
+            "noc": "TUR",
+            "original": "Vehbi Akda",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/153770",
-            "sport": "Cycling",
-            "supplement": "public/results/1956-summer-cycling-v1.json",
+            "sourcePage": "https://www.olympedia.org/results/126494",
+            "sport": "Wrestling",
+            "supplement": "public/results/1972-summer-wrestling-v1.json",
+            "year": "1972"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "1634",
+        "matches": [
+          {
+            "candidate": "Taha Akgül",
+            "event": "Wrestling Men's Super-Heavyweight, Freestyle",
+            "medal": "Gold",
+            "noc": "TUR",
+            "original": "Taha Akgl",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/355450",
+            "sport": "Wrestling",
+            "supplement": "public/results/2016-summer-wrestling-v1.json",
+            "year": "2016"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "2322",
+        "matches": [
+          {
+            "candidate": "Flórián Albert",
+            "event": "Football Men's Football",
+            "medal": "Bronze",
+            "noc": "HUN",
+            "original": "Flrin Albert",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33739",
+            "sport": "Football",
+            "supplement": "public/results/1960-summer-football-v1.json",
+            "year": "1960"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "2715",
+        "matches": [
+          {
+            "candidate": "Émile Ali Khan",
+            "event": "Athletics Men's 4 x 100 metres Relay",
+            "medal": "Silver",
+            "noc": "FRA",
+            "original": "mile Ali Khan",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/57175",
+            "sport": "Athletics",
+            "supplement": "public/results/1920-summer-athletics-v1.json",
+            "year": "1920"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "4410",
+        "matches": [
+          {
+            "candidate": "Andrija Anković",
+            "event": "Football Men's Football",
+            "medal": "Gold",
+            "noc": "YUG",
+            "original": "Andrija Ankovi",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33739",
+            "sport": "Football",
+            "supplement": "public/results/1960-summer-football-v1.json",
+            "year": "1960"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "4519",
+        "matches": [
+          {
+            "candidate": "Sava Antić",
+            "event": "Football Men's Football",
+            "medal": "Silver",
+            "noc": "YUG",
+            "original": "Sava Anti",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33721",
+            "sport": "Football",
+            "supplement": "public/results/1956-summer-football-v1.json",
             "year": "1956"
           }
         ],
@@ -3279,19 +3256,42 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "100",
+        "id": "4564",
         "matches": [
           {
-            "candidate": "Oszkár Abay-Nemes",
-            "event": "Swimming Men's 4 x 200 metres Freestyle Relay",
+            "candidate": "Edvard Antonijevič",
+            "event": "Gymnastics Men's Team All-Around",
             "medal": "Bronze",
-            "noc": "HUN",
-            "original": "Oszkr Abay-Nemes",
+            "noc": "YUG",
+            "original": "Edvard Antonijevi",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/5081",
-            "sport": "Swimming",
-            "supplement": "public/results/1936-summer-swimming-v1.json",
-            "year": "1936"
+            "sourcePage": "https://www.olympedia.org/results/70075",
+            "sport": "Gymnastics",
+            "supplement": "public/results/1928-summer-gymnastics-v1.json",
+            "year": "1928"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "4842",
+        "matches": [
+          {
+            "candidate": "René Araou",
+            "event": "Rugby Men's Rugby",
+            "medal": "Silver",
+            "noc": "FRA",
+            "original": "Ren Araou",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/31513",
+            "sport": "Rugby",
+            "supplement": "public/results/1924-summer-rugby-v1.json",
+            "year": "1924"
           }
         ],
         "medalCount": 1
@@ -3299,7 +3299,7 @@
     ],
     "observed_outside_strict_unresolved": 0,
     "total": 821,
-    "unresolved": 645
+    "unresolved": 634
   },
   "metrics": {
     "coverage_gated_countries": 223,
@@ -3308,8 +3308,8 @@
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 9167,
-    "registered_correction_entries": 9170,
+    "registered_corrected_unique_raw_ids": 9185,
+    "registered_correction_entries": 9188,
     "unique_ids_in_coverage_gated_countries": 153527,
     "unique_ids_in_gated_or_legacy_plausible_countries": 153527,
     "unique_ids_not_yet_in_coverage_gated_countries": 3850,
