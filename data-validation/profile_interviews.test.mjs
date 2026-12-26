@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["90226","Athletics",["USA"],"Q52651","https://embed.acast.com/c939f8d1-c4bc-478e-8bb9-e5343f9a7ab5/66e2c3bb91930cce755652f4",1936,"Engelska"],
+ ["28396","Athletics",["USA"],"Q231983","https://embed.acast.com/5d77004c9cd382d739e22391/609b9ffc44309640075c15ed",1932,"Engelska"],
+ ["86955","Athletics",["AUS"],"Q352101","https://embed.acast.com/5d77004c9cd382d739e22391/5fec28ad1e8f556119600a0e",1968,"Engelska"],
  ["56258","Figure Skating",["SWE"],"Q267498","https://embed.acast.com/65fd8190c3395900167ee953/66c9f4301e45124aef6c7051",1920,"Svenska"],
  ["149752","Bobsleigh",["USA"],"Q23035817","https://embed.acast.com/5e8d9aadccf1f1566ffdfa01/607400b0c75f97174f5e0bbc",2018,"Engelska"],
  ["70844","Volleyball",["USA"],"Q2011185","https://embed.acast.com/636ca7b04d562500127239c9/693f2fb79bb376c45dfbcf76",2016,"Engelska"],
