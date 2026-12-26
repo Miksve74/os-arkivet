@@ -1,0 +1,15 @@
+/* Contextual controls, without modifying original archive renderers. */
+.v2 .nav3-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.v2 .nav3-actions[hidden],.v2 #country-directory[hidden]{display:none!important}
+.v2 :is(.nav3-actions button,.nav3-route-link){min-height:44px;padding:8px 14px;background:#eaf3ff;color:#004cad;border:1px solid #d5deeb;font:700 14px/1.35 Arial,sans-serif}
+.v2 .nav3-route-link{margin:8px 0 18px}
+.v2 #country-directory{margin:12px 0 24px}
+.v2 #country-directory h2{font-size:clamp(20px,3vw,30px);margin:8px 0 14px}
+.v2 .nav3-country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+.v2 .nav3-country-grid button{display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;min-width:0;padding:8px 12px;font:700 15px/1.3 Arial,sans-serif;background:#f4f7fa;color:#081d37;border:1px solid #dae3ef;overflow-wrap:anywhere}
+.v2 .nav3-country-grid .flag{flex:none;margin:0}
+.v2 main.nav3-country-directory :is(#results,#summary,#count,#more,.os-country-view,#contextFilters){display:none!important}
+/* The unified Resultat & statistik strip controls this existing component. */
+.v2 .stat-menu{display:none}
+.v2 main[data-nav3-view=comparisons] .os-compare-slot:not([hidden]){display:block}
+@media(max-width:600px){.v2 .nav3-country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v2 .nav3-country-grid button{font-size:13px;padding:8px;gap:6px}}

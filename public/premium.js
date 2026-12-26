@@ -1,3 +1,4 @@
+import {primaryLinks as links,sections,sectionOf,activeTab,routeKey,resultScope,resultURL,initialNavigation} from './navigation.mjs'
 import {attachMedalHeadings} from './medal-headings.mjs'
 import {mountEditionFilms} from './edition-films.mjs'
 import {mountGameDirectory} from './game-cards.mjs'
@@ -16,7 +17,6 @@ document.title='OS-kollen'
 const sheet=document.createElement('style')
 sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{background:white}main .archiveHero{display:none}main .panel,main button{border-radius:4px}main #status{font-size:14px}'
 document.head.append(sheet)
-const links={games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat',stats:'Statistik',media:'Media'}
 const slides=heroGames
 ui.innerHTML=`
 <style>
@@ -102,17 +102,34 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 nav{gap:clamp(8px,2vw,30px)}nav input{width:30%}
 @media(max-width:850px){nav{flex-wrap:wrap;gap:0;padding-bottom:9px;font-size:clamp(12px,3.55vw,16px)}nav input{width:100%}}
 @media(max-width:355px){nav{display:grid;grid-template-columns:repeat(3,1fr);font-size:14px}nav input{grid-column:1/-1}}
+
+/* OS-kollen 3: a common primary navigation and one contextual strip. */
+.main-links{display:flex;align-items:center;justify-content:space-between;gap:clamp(8px,1.35vw,22px);flex:1;min-width:0}
+.main-links button{white-space:nowrap;font-size:clamp(12px,1.5vw,17px)}
+nav:not(#section-nav){gap:clamp(12px,2vw,24px)}
+nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
+#menu{display:none}
+#drawer [aria-current=page]{color:#004cad;text-decoration:underline;text-underline-offset:5px}
+#section-nav{display:flex;justify-content:flex-start;align-items:center;gap:clamp(8px,2vw,24px);min-height:44px;background:#f1f5fa;border-top:1px solid #dce5ef;border-bottom:1px solid #dce5ef;overflow:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+#section-nav::-webkit-scrollbar{display:none}
+#section-nav button,#section-nav a{flex:none;font:700 14px/1.2 Arial,sans-serif;white-space:nowrap;padding:0 3px;display:inline-flex;align-items:center}
+#section-nav [aria-current=page]{color:#004cad}
+#drawer{border-bottom:1px solid #dce5ef}
+@media (min-width:651px) and (max-width:850px){header{height:clamp(72px,10vw,90px)}nav:not(#section-nav){flex-wrap:wrap;gap:4px;padding-block:4px 10px}.main-links{flex-basis:100%}.main-links button{font-size:clamp(13px,1.8vw,16px)}nav input[type=search]{width:100%;margin:0}}
+@media (max-width:650px){header{height:clamp(66px,10vw,90px)}#menu{display:block}.main-links{display:none}nav:not(#section-nav){display:flex;padding-top:8px;padding-bottom:10px}nav input[type=search]{width:100%;margin:0}#drawer:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}#drawer button{text-align:left;overflow-wrap:anywhere;font-size:15px}#section-nav{gap:12px}#section-nav button,#section-nav a{font-size:13px}}
+@media (min-width:651px){#drawer{display:none!important}}
 </style>
-<header><button id="logo">OS-kollen</button><button id="menu" aria-label="Meny" aria-expanded="false">☰</button></header>
-<div style="position:relative"><nav>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}<input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
-<div id="drawer" hidden><button data-go="winners">Medaljörer</button><button data-go="sweden">Mitt OS-land</button><button data-go="rankings">Topplistor</button><button data-go="1912">Stockholm 1912</button><button data-go="world">Världskartan</button><a href="./udda-os-grenar.html">Glömda grenar</a></div>
+<header><button id="logo" aria-label="OS-kollen – Start">OS-kollen</button><button id="menu" aria-label="Meny" aria-controls="drawer" aria-expanded="false">☰</button></header>
+<div style="position:relative"><nav aria-label="Huvudnavigation"><div class="main-links">${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div><input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
+<div id="drawer" role="navigation" aria-label="Huvudmeny" hidden>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div>
+<nav id="section-nav" aria-label="Inom vald avdelning" hidden></nav>
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select><output id="hero-count"></output></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
 <section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
 <div class="features">
-<button data-go="world" aria-label="Utforska världskartan →"><img src="./olympic-atlas.svg" alt="" loading="lazy">Utforska världskartan</button>
-<a href="./udda-os-grenar.html" aria-label="Glömda OS-grenar"><img src="./sport-images/tug-of-war.webp" alt="" loading="lazy">Glömda OS-grenar<small>AI-illustration</small></a>
+<button data-go="results"><img src="./sport-images/athletics.webp" alt="" loading="lazy">Tävlingsresultat</button>
+<button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">Senaste media</button>
 </div></section>
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
@@ -142,7 +159,14 @@ resultPage.hidden=true;resultPage.id='result-page';resultPage.setAttribute('role
 const mediaPage=document.createElement('div')
 mediaPage.hidden=true;mediaPage.id='media-page';mediaPage.setAttribute('role','main')
 root.after(resultPage,mediaPage)
-let startResults,startMedia
+let startResults,startMedia,resultOrigin
+let navKey='games',lastContext='',lastCountrySignature='',detailContext=''
+const originalArchiveSearch=$('q').placeholder
+const countryDirectory=document.createElement('section');countryDirectory.id='country-directory';countryDirectory.hidden=true
+$('results').before(countryDirectory)
+const sectionActions=document.createElement('div');sectionActions.className='nav3-actions';sectionActions.hidden=true
+main.querySelector('#sectionTop').after(sectionActions)
+const nav3Style=document.createElement('link');nav3Style.rel='stylesheet';nav3Style.href='./navigation.css';document.head.append(nav3Style)
 function hideMedia(){
  mediaPage.hidden=true;startMedia?.close()
  const url=new URL(location.href)
@@ -158,16 +182,59 @@ function hideResults(){
    history.replaceState(null,'',url)
  }
 }
+function actualKey(){
+ if(!mediaPage.hidden)return 'media'
+ if(!resultPage.hidden)return 'results'
+ if(worldMapActive)return 'world'
+ if(mode==='nations')return navKey==='medals'?'medals':'nations'
+ if(mode==='stats')return ['comparisons','board','history'].includes(navKey)?navKey:'history'
+ return mode
+}
+function countryDirectoryView(on){
+ countryDirectory.hidden=!on;main.classList.toggle('nav3-country-directory',on)
+ if(!on){if($('q').placeholder==='Sök land eller landskod')$('q').placeholder=originalArchiveSearch;return}
+ $('heading').textContent='Länder';$('q').placeholder='Sök land eller landskod'
+ const signature=JSON.stringify([$('year').value,$('season').value,$('sport').value,$('q').value,Array.from($('country').options).map(o=>o.value)])
+ if(signature===lastCountrySignature)return
+ lastCountrySignature=signature
+ const query=norm($('q').value.trim()),options=Array.from($('country').options).filter(o=>o.value&&(!query||norm(o.textContent+' '+o.value).includes(query)))
+ const heading=document.createElement('h2');heading.textContent='Alla länder ('+options.length+')'
+ const grid=document.createElement('div');grid.className='nav3-country-grid'
+ for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.value,true);b.append(document.createTextNode(o.textContent));b.onclick=()=>{$('q').value='';setCountrySelection(o.value);limit=60;show()};grid.append(b)}
+ countryDirectory.replaceChildren(heading,grid)
+}
 function updateSection(){
- const current=!mediaPage.hidden?'media':!resultPage.hidden?'results':document.querySelector('#nav .active')?.dataset.mode
+ const onHome=!get('#home').hidden, current=detailContext||actualKey(), section=onHome&&!detailContext?'':sectionOf(current), contextual=get('#section-nav')
  topbar.hidden=worldMapActive
  $('favbox').hidden=current!=='sweden'
- ui.querySelectorAll('nav button').forEach(b=>{
-  if(b.dataset.go===current&&get('#home').hidden&&!worldMapActive)b.setAttribute('aria-current','page')
-  else b.removeAttribute('aria-current')
+ ui.querySelectorAll('.main-links button,#drawer button').forEach(b=>{
+  if(b.dataset.go===section)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')
  })
+ if(lastContext!==section){
+  lastContext=section;contextual.replaceChildren()
+  for(const [key,label] of sections[section]||[]){
+   const b=document.createElement(key==='forgotten'?'a':'button');b.textContent=label
+   if(key==='forgotten')b.href='./udda-os-grenar.html';else {b.type='button';b.dataset.go=key}
+   contextual.append(b)
+  }
+ }
+ contextual.hidden=!contextual.childElementCount
+ for(const b of contextual.querySelectorAll('button')){if(b.dataset.go===activeTab(current))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
+ const showCountries=!main.hidden&&current==='nations'&&!$('country').value
+ countryDirectoryView(showCountries)
+ main.dataset.nav3View=current
+ sectionActions.hidden=main.hidden||worldMapActive||!['medals','history','rankings','board','comparisons'].includes(current)
+ if(!sectionActions.hidden){
+  sectionActions.replaceChildren()
+  const actions=current==='medals'?[['history','OS-historik'],['nations','Alla länder A–Ö']]:current==='history'?[['medals','Medaljliga per nation']]:current==='rankings'?[['board','Topp 10: länder och idrottare']]:current==='board'?[['rankings','Alla olympier']]:[['history','OS-historik']]
+  for(const [key,label] of actions){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>go(key);sectionActions.append(b)}
+ }
 }
 new MutationObserver(updateSection).observe($('nav'),{attributes:true,subtree:true,attributeFilter:['class']})
+document.body.addEventListener('os-reset',()=>queueMicrotask(updateSection))
+$('detailBody').addEventListener('os-profile',()=>{detailContext='people';updateSection()})
+$('detailBody').addEventListener('os-edition',()=>{detailContext='games';updateSection()})
+$('details').addEventListener('close',()=>{detailContext='';updateSection()})
 updateSection()
 
 let index=0, start, request=0
@@ -243,6 +310,7 @@ get('article').addEventListener('keydown',e=>{
  e.preventDefault();slide(stepHero(index,e.key==='ArrowRight'?1:-1))
 })
 function drawer(open){get('#drawer').hidden=!open;get('#menu').setAttribute('aria-expanded',String(open))}
+ui.addEventListener('keydown',e=>{if(e.key==='Escape'&&!get('#drawer').hidden){drawer(false);get('#menu').focus()}})
 function showArchive(){
  hideResults();hideMedia()
  get('#home').hidden=true
@@ -252,7 +320,12 @@ function showArchive(){
 document.getElementById('detailBody').addEventListener('click',e=>{
  if(e.target.closest('[data-game-target]'))showArchive()
 },true)
-async function go(key,term=''){
+async function go(key,term='',scope=null){
+ const previousKey=actualKey()
+ key=routeKey(key);navKey=key;detailContext=''
+ if(key!=='results')resultOrigin=null
+ if($('details').open)$('details').close()
+ const resultRoute=scope||resultScope(new URL(location.href).searchParams)
  const id=++request
  drawer(false)
  closeList()
@@ -268,7 +341,7 @@ async function go(key,term=''){
    if(!startMedia){
      const {mountMedia}=await import('./media-page.mjs')
      if(id!==request)return
-     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,game:async id=>{const pending=++request,notice=get('#notice');notice.textContent='Läser in spelen…';try{await archiveLoadPromise();if(pending!==request)return;notice.textContent='';const edition=lookupHero(id,editions);if(edition)openGame(edition)}catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in.'}},profile:id=>openRankedProfile('id:'+id),event:key=>{history.replaceState(null,'','?'+new URLSearchParams({view:'results',lopp:key}));go('results')}})
+     startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:t,game:async id=>{const pending=++request,notice=get('#notice');notice.textContent='Läser in spelen…';try{await archiveLoadPromise();if(pending!==request)return;notice.textContent='';const edition=lookupHero(id,editions);if(edition)openGame(edition)}catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in.'}},profile:id=>openRankedProfile('id:'+id),event:key=>{resultOrigin={label:'← Tillbaka till Media',back(){go('media')}};go('results','',{lopp:key})}})
    }
    main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
    history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
@@ -282,11 +355,8 @@ async function go(key,term=''){
      startResults=mountResults(resultPage,()=>get('#logo').click())
    }
    main.hidden=true;get('#home').hidden=true;resultPage.hidden=false
-   const url=new URL(location.href),resultParams=new URLSearchParams({view:'results'})
-   const race=url.searchParams.get('lopp')
-   if(url.searchParams.get('view')==='results'&&/^(?:langdskidor|(?:[a-z0-9-]+)-(?:damer|herrar))-(?:1928|1948|1960|1988|1994|1998|2002|2006|2014|2018|2022|2026)$/.test(race||''))resultParams.set('lopp',race)
-   history.replaceState(null,'','?'+resultParams)
-   updateSection();startResults();window.scrollTo(0,0)
+   history.replaceState(null,'',resultURL(resultRoute))
+   updateSection();startResults(resultOrigin);window.scrollTo(0,0)
    return
  }
  if(/^\d{4}-(Summer|Winter|Equestrian)$/.test(key)){
@@ -308,10 +378,22 @@ async function go(key,term=''){
  if(matches.length===1){openPersonById(matches[0].id);return}
  }
  showArchive()
- if(key==='world'){openWorldMap();updateSection()}
+ if(key==='world'){openWorldMap();history.replaceState(null,'','?world=1');updateSection()}
  else {
- document.querySelector('#nav [data-mode="'+key+'"]').click()
+ const legacy={medals:'nations',history:'stats',comparisons:'stats',board:'stats'}[key]||key
+ const resetScope=['games','sports','nations','people'].includes(key)||(sectionOf(key)==='results'&&(previousKey==='results'||sectionOf(previousKey)!=='results'))
+ if(resetScope){$('q').value='';$('sport').value='';$('season').value='';syncYears('');syncCountryOptions();setCountrySelection('');sportEditionChoice='';sportEventChoice=''}
+ const target=document.querySelector('#nav [data-mode="'+legacy+'"]')
+ if(!target)throw Error('Unknown archive view')
+ target.click()
+ if(key==='nations'||key==='medals'){setCountrySelection('');show()}
+ if(legacy==='stats')document.body.dispatchEvent(new CustomEvent('os-stat-view',{detail:({comparisons:'duel',board:'board'})[key]||'overview'}))
  if(term){$('q').value=term;show()}
+ if(key==='sports'&&scope?.sport&&sportsData().has(scope.sport)){
+  const [year,season]=(scope.edition||'').split('-');$('sport').value=scope.sport;$('season').value=season==='Summer'||season==='Winter'?season:'';syncYears(year||'');sportEditionChoice=year+'|'+season;sportEventChoice=scope.event||'';show()
+ }
+ history.replaceState(null,'','?'+new URLSearchParams({view:key,...(key==='sports'&&scope?scope:{})}))
+ updateSection()
  }
  window.scrollTo(0,0)
  }catch(err){console.error(err);notice.textContent='Arkivet kunde inte öppnas. Ladda om sidan och försök igen.'}
@@ -320,14 +402,14 @@ ui.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
  const d=b.dataset
- if(b.id==='logo'){hideResults();hideMedia();closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;drawer(false);get('input').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
+ if(b.id==='logo'){resultOrigin=null;hideResults();hideMedia();closeList();request++;if(worldMapActive)closeWorldMap();main.hidden=true;get('#home').hidden=false;detailContext='';history.replaceState(null,'',location.pathname);drawer(false);get('input[type=search]').value='';get('#notice').textContent='';updateSection();window.scrollTo(0,0)}
  else if(b.id==='menu')drawer(get('#drawer').hidden)
- else if(d.go)go(d.go)
+ else if(d.go){if(d.go==='results')resultOrigin=null;go(d.go,'',d.go==='results'?{}:null).then(()=>{if(e.detail===0&&!$('details').open&&b.closest('#drawer')){(get('#section-nav [aria-current=page]')||get('#menu')).focus()}})}
  else if(d.profileId)openRankedProfile(d.profileId)
  else if(d.step)slide(stepHero(index,Number(d.step)))
  else if(d.slide)slide(Number(d.slide))
 })
-const field=get('input'), list=get('#matches')
+const field=get('input[type=search]'), list=get('#matches')
 let search, rows=[], active=-1,archiveSearchFailed=false
 let quickSearch,quickMetaPromise,quickPrefix=null,quickPeople=[],quickPeopleById=new Map(),quickPending=null,quickToken=0,quickFailed=false
 const quickShardCache=new Map()
@@ -529,7 +611,7 @@ archiveReady.then(()=>{
  refresh()
  if(request===0&&new URL(location.href).searchParams.get('view')==='media')return go('media')
  if(request===0&&new URL(location.href).searchParams.get('view')==='results')return go('results')
- if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('stats')
+ if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('history')
  const params=new URL(location.href).searchParams
  const directCountry=params.get('country')?.trim().toUpperCase()
  if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
@@ -818,6 +900,7 @@ for(const [value,title] of [['','Alla sporter'],['Summer','Sommar-OS'],['Winter'
 }
 document.body.addEventListener('os-reset',()=>{
  delete main.dataset.sportView
+ main.querySelector('.nav3-route-link')?.remove()
  if(mode!=='sports')returnSport=''
 })
 document.body.addEventListener('os-directory',()=>{
@@ -836,6 +919,11 @@ document.body.addEventListener('os-sport',()=>{
  main.dataset.sportView='detail'
  const sp=$('sport').value,d=sportsData().get(sp)
  $('heading').textContent=t(sp)
+ const resultLink=document.createElement('button');resultLink.type='button';resultLink.className='nav3-route-link';resultLink.textContent='Öppna tävlingsresultat →';resultLink.onclick=()=>{
+  const year=$('year').value,season=$('season').value,event=sportEventChoice,country=$('country').value,kind=sportResultMode
+  resultOrigin={label:'← Tillbaka till '+t(sp),back(){resultOrigin=null;navKey='sports';showArchive();mode='sports';$('sport').value=sp;$('season').value=season;syncYears(year);syncCountryOptions(year,season);setCountrySelection(country);sportEditionChoice=year+'|'+season;sportEventChoice=event;sportResultMode=kind;show();history.replaceState(null,'','?'+new URLSearchParams({view:'sports',sport:sp,edition:year+'-'+season,event}));window.scrollTo(0,0)}}
+  go('results','',{edition:year+'-'+season,sport:sp,event})
+ };
  sportDetailVisual.replaceChildren()
  if(d)sportDetailVisual.append(sportVisual(sp,[...d.editions.values()],archiveSportIcon,{detail:true}))
  const select=$('sportEdition')
@@ -857,6 +945,7 @@ document.body.addEventListener('os-sport',()=>{
   sportNav.append(b)
  }
  const active=sportNav.querySelector('[aria-pressed=true]')
+ sportNav.after(resultLink);sportNav.parentElement.querySelectorAll('.nav3-route-link').forEach(b=>{if(b!==resultLink)b.remove()});
  if(active)sportNav.scrollLeft=active.getBoundingClientRect().left-sportNav.getBoundingClientRect().left-sportNav.clientWidth/2+active.clientWidth/2
 })
 
@@ -886,7 +975,7 @@ mountInsights({
  },
  olympians:order=>rankOlympians(personList,{year:$('year').value,season:$('season').value,sport:$('sport').value,country:$('country').value},order),
  openCountry:code=>{
-  mode='nations';$('q').value='';setCountrySelection(code);limit=60;show();topbar.scrollIntoView()
+  navKey='nations';mode='nations';$('q').value='';setCountrySelection(code);limit=60;show();topbar.scrollIntoView()
  },
  state:()=>({view:mode,favorite,country:$('country').value,sport:$('sport').value,season:$('season').value}),
  choose:code=>{
@@ -949,6 +1038,9 @@ $('details').addEventListener('close',()=>{editionFilmPlayer?.close();editionFil
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
  editionFilmPlayer?.close();editionFilmPlayer=null
  addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
+ if(!game.future&&!isCancelled(game)){
+  const bar=$('detailBody').querySelector('.edition-nav');if(bar){const b=document.createElement('button');b.type='button';b.textContent='Tävlingsresultat';b.onclick=()=>{resultOrigin={label:'← Tillbaka till '+gameCity(game)+' '+game.year,back(){resultOrigin=null;navKey='games';showArchive();mode='games';show();openGame(game);history.replaceState(null,'','?'+new URLSearchParams({edition:editionKey(game)}))}};go('results','',{edition:editionKey(game)})};bar.append(b)}
+ }
  if(!game.future&&!isCancelled(game))editionFilmPlayer=mountEditionFilms($('detailBody'),editionKey(game))
 })
 $('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
@@ -956,8 +1048,10 @@ $('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();ed
 
 // The home is usable without the large participant archive. User intent or a deep link starts it once.
 const initialRoute=new URL(location.href).searchParams;
-if(['media','results'].includes(initialRoute.get('view')))go(initialRoute.get('view'));
-else if(initialRoute.get('view')==='stats'||['country','person','edition','world'].some(k=>initialRoute.has(k)))archiveLoadPromise().catch(()=>{});
+const initialNav=initialNavigation(initialRoute)
+if(initialNav?.person)openRankedProfile(initialNav.person)
+else if(initialNav?.key)go(initialNav.key,'',initialNav.scope)
+else if(['country','person','edition','world'].some(k=>initialRoute.has(k)))archiveLoadPromise().catch(()=>{});
 
 // Run after the existing results/dossier decorators, without touching sort callbacks.
 attachMedalHeadings()

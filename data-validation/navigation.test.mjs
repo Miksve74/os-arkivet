@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict'
+import {primaryLinks,sections,sectionOf,activeTab,initialNavigation,resultScope,resultURL,routeKey} from '../public/navigation.mjs'
+assert.deepEqual(Object.values(primaryLinks),['Spel','Sporter','Länder','Idrottare','Resultat & statistik','Media'])
+assert.deepEqual(sections.results.map(x=>x[1]),['Resultat','Medaljtabeller','Topplistor','Jämförelser'])
+for(const [key,section] of Object.entries({world:'games','1912-Summer':'games',forgotten:'sports',sweden:'nations',winners:'people',medals:'results',rankings:'results',comparisons:'results',history:'results',board:'results'}))assert.equal(sectionOf(key),section)
+assert.equal(activeTab('history'),'medals')
+assert.equal(activeTab('board'),'rankings')
+const route=s=>initialNavigation(new URLSearchParams(s))
+assert.deepEqual(route('view=stats'),{key:'history',scope:undefined})
+assert.deepEqual(route('game=1956-Equestrian'),{key:'1956-Equestrian'})
+assert.deepEqual(route('athlete=136267'),{person:'id:136267'})
+assert.equal(route('world=1'),null)
+assert.equal(route('person=id%3A84628'),null)
+assert.equal(route('country=SWE'),null)
+assert.equal(route('view=constructor'),null)
+assert.equal(routeKey('__proto__'),'__proto__')
+const exact={edition:'1984-Winter',sport:'Cross Country Skiing',event:"Cross Country Skiing Men's 15 kilometres"}
+assert.deepEqual(resultScope(new URL(resultURL(exact),'https://example.test/').searchParams),exact)
+assert.deepEqual(resultScope(new URLSearchParams('lopp=stafett-herrar-1994')),{lopp:'stafett-herrar-1994'})
+assert.deepEqual(resultScope(new URLSearchParams('edition=invalid&lopp=<script>')),{})
+console.log('Navigation route tests passed')

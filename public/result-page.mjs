@@ -1,3 +1,4 @@
+import {resultScope,resultURL} from './navigation.mjs'
 import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
 
@@ -265,6 +266,8 @@ summary{cursor:pointer;font-weight:600;color:#435b74;padding:12px 0}
 .open .time{grid-row:2;grid-column:2;font-size:15px}
 .open .plus{grid-row:2;grid-column:3}
 .open .event .meta{display:none}
+#origin-back{margin:0 0 12px;color:#004cad;background:white;border:1px solid #d5deeb;font:700 14px/1.3 Arial,sans-serif;min-height:44px;padding:8px 14px;cursor:pointer}
+#origin-back[hidden]{display:none}
 .panel{padding-inline:0}td,th{padding:6px 4px;font-size:13px}
 td:nth-child(3){min-width:55px}
 td img,td svg{width:16px;margin-right:3px}
@@ -364,7 +367,7 @@ export function mountResults(host,home){
  <div class="hero"><img alt="" hidden><h1>Resultat</h1>
  <button id="feature" hidden></button>
  <div class="tools" hidden><small>AI-illustration</small><button aria-label="Föregående prestation">‹</button><button aria-label="Nästa prestation">›</button></div></div>
- <div class="wrap"><div class="filters">
+ <div class="wrap"><button id="origin-back" hidden>← Tillbaka</button><div class="filters">
  <label>Sport<select id="discipline"></select></label>
  <label>Olympiska spel<select id="games"></select></label>
  <label>Sortera efter<select id="sort"><option value="recent">Nyaste OS</option><option value="old">Äldsta OS</option><option value="sport">Sport A–Ö</option></select></label>
@@ -492,6 +495,7 @@ export function mountResults(host,home){
        panel.hidden=!panel.hidden;b.setAttribute('aria-expanded',String(!panel.hidden));plus.textContent=panel.hidden?'+':'−'
        if(panel.hidden)panel.dispatchEvent(new Event('os-close-replay'))
        if(!panel.hidden&&!panel.dataset.ready)expand(r,panel)
+       history.replaceState(null,'',resultURL(panel.hidden?{edition:games.value,sport:sport.value}:{edition:r.id,sport:r.sport,event:r.event}))
      }
      box.append(b,panel);list.append(box)
    }
@@ -516,8 +520,9 @@ export function mountResults(host,home){
    options(games,ids,'Alla OS',label)
    render()
  }
- sport.onchange=games.onchange=refresh;sort.onchange=render
- q('#reset').onclick=()=>{games.value=sport.value='';sort.value='recent';refresh()}
+ const rememberScope=()=>history.replaceState(null,'',resultURL({edition:games.value,sport:sport.value}))
+ sport.onchange=games.onchange=()=>{refresh();rememberScope()};sort.onchange=render
+ q('#reset').onclick=()=>{games.value=sport.value='';sort.value='recent';refresh();rememberScope()}
  q('#back').onclick=home
  q('#more').onclick=()=>{limit+=20;more()}
  feature.onclick=()=>{
@@ -528,17 +533,22 @@ export function mountResults(host,home){
    b.focus({preventScroll:true});b.scrollIntoView({block:'start'})
  }
  function openLinkedReplay(){
-     const key=new URLSearchParams(location.search).get('lopp')
-     if(key){
-       const replay=all.find(row=>getReplay(row)?.key===key)
-       const edition=/^langdskidor-(\d{4})$/.exec(key)?.[1]
-       const target=replay||(editionsWithReplay[edition]?all.find(row=>isCrossCountry(row)&&String(row.year)===edition):null)
-       if(target){
-         sport.value='';games.value='';refresh();sport.value=target.sport;games.value=target.id;refresh()
-         const ix=replay?visible.indexOf(replay):-1
-         if(ix>=0){if(ix>=limit){limit=ix+1;more()}list.children[ix]?.querySelector('.open')?.click()}
-       }
-     }
+   const route=resultScope(new URL(location.href).searchParams)
+   let exact=null,edition=route.edition,sportName=route.sport
+   if(edition==='1956-Equestrian'){edition='1956-Summer';sportName=sportName||'Equestrianism'}
+   if(route.lopp){
+     exact=all.find(row=>getReplay(row)?.key===route.lopp)
+     const replayEdition=/^langdskidor-(\d{4})$/.exec(route.lopp)?.[1]
+     const target=exact||(editionsWithReplay[replayEdition]?all.find(row=>isCrossCountry(row)&&String(row.year)===replayEdition):null)
+     if(target){edition=target.id;sportName=target.sport}
+   }else if(route.event&&edition&&sportName){exact=all.find(row=>row.id===edition&&row.sport===sportName&&row.event===route.event)}
+   // Set both fields against the unfiltered catalog before filtering, so routes can move between arbitrary editions.
+   sport.value='';games.value='';refresh()
+   if(edition&&all.some(row=>row.id===edition))games.value=edition
+   if(sportName&&all.some(row=>row.sport===sportName&&(!edition||row.id===edition)))sport.value=sportName
+   refresh()
+   const ix=exact?visible.indexOf(exact):-1
+   if(ix>=0){if(ix>=limit){limit=ix+1;more()}const button=list.children[ix]?.querySelector('.open');if(button?.getAttribute('aria-expanded')==='false')button.click()}
  }
  async function init(){
    try{
@@ -556,6 +566,6 @@ export function mountResults(host,home){
      list.replaceChildren(retry)
    }
  }
- return ()=>{if(!pending)pending=init();else if(all.length){if(new URLSearchParams(location.search).has('lopp'))openLinkedReplay();else if(highlights.length){pos=(pos+1)%highlights.length;banner()}}}
+ return origin=>{q('#back').textContent=origin?.label||'← Startsidan';q('#back').onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||'← Tillbaka';back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
 }
 
