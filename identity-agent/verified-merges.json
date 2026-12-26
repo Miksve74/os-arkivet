@@ -29166,6 +29166,148 @@
         "Andy Butchart",
         "Andrew \"Andy\" Butchart"
       ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "146912",
+      "displayName": "Wang Xue'er",
+      "sex": "F",
+      "birthDate": "1998-01-15",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "129672",
+        "url": "https://www.olympedia.org/athletes/129672"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/search_athlete?gender=female&page=256",
+          "evidence": "Exact Olympedia athlete identifier and Olympic editions 2016 and 2024, direct individual endpoint unavailable; no retry."
+        },
+        {
+          "url": "https://english.scnu.edu.cn/a/20240807/1209.html",
+          "evidence": "University explicitly identifies Wang in Rio and both Paris starts including relay heat."
+        },
+        {
+          "url": "https://www.worldaquatics.com/athletes/1000617/xueer-wang/medals",
+          "evidence": "World Aquatics verifies Paris relay bronze; individual backstroke ranks independently Olympedia edition result tables."
+        },
+        {
+          "url": "https://www.ocagames.com/HZ_Info/AG2022-/en/results/swimming/athlete-profile-n2008008-wang-xueer.htm",
+          "evidence": "Official Asian Games athlete profile confirms birth date and Rio Olympic result."
+        }
+      ],
+      "members": [
+        {
+          "id": "146912",
+          "names": [
+            "Wang Xue'er",
+            "Wang Xueer"
+          ],
+          "scopes": [
+            [
+              "2024",
+              "Summer",
+              "CHN",
+              "Swimming"
+            ]
+          ]
+        },
+        {
+          "id": "128613",
+          "names": [
+            "Wang Xueer",
+            "Wang Xue'er"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "CHN",
+              "Swimming"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Wang Xueer",
+        "汪雪儿",
+        "Xueer Wang"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "150904",
+      "displayName": "Carli Lloyd",
+      "sex": "F",
+      "birthDate": "1982-07-16",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "111213",
+        "url": "https://www.olympedia.org/athletes/111213"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/111213",
+          "evidence": "One football athlete with exact birth date and four Olympic editions; 2008 and 2012 gold, 2016 rank5, 2020 bronze."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/carli-a-lloyd",
+          "evidence": "Team USA explicitly confirms four Olympic Games and exact medal triad, identity distinct from volleyball player."
+        },
+        {
+          "url": "https://www.ussoccer.com/stories/2020/01/andonovski-names-20-player-roster-for-2020-concacaf-womens-olympic-qualifying",
+          "evidence": "US Soccer identifies the same football athlete in Tokyo cycle."
+        }
+      ],
+      "members": [
+        {
+          "id": "150904",
+          "names": [
+            "Carli Lloyd"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Football"
+            ]
+          ]
+        },
+        {
+          "id": "70843",
+          "names": [
+            "Carli Anne Lloyd (-Hollins)",
+            "Carli Lloyd"
+          ],
+          "scopes": [
+            [
+              "2008",
+              "Summer",
+              "USA",
+              "Football"
+            ],
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Football"
+            ],
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Football"
+            ]
+          ]
+        }
+      ],
+      "aliases": [
+        "Carli Anne Lloyd",
+        "Carli Anne Hollins",
+        "Carli Anne Lloyd (-Hollins)",
+        "Carli Anne Lloyd Hollins"
+      ]
     }
   ]
 }

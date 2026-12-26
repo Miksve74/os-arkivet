@@ -73,6 +73,16 @@ for(const [id,name,noc,sport,count,games,gold,silver,bronze,qid] of strict105){c
 console.log('BATCH105 EIGHT EXACT STRICT NAME IDENTITIES, HISTORIC FRG AND VERIFIED ARTICLE ROUTES PASS');
 const butchart=records.filter(r=>r.canonicalAthleteId==='138265');assert.equal(butchart.length,2);assert(butchart.every(r=>r.name==='Andrew Butchart'&&r.noc==='GBR'&&r.sport==='Athletics'&&!r.medal));assert.deepEqual(butchart.map(r=>r.year).sort(),['2016','2020']);assert.equal(api.verifiedProfileIds.get('16887'),'138265');assert.equal(profiles['138265'].qid,'Q26276688');const bill=records.filter(r=>r.id==='16888');assert.equal(bill.length,1);assert(bill[0].noc==='AUS'&&bill[0].year==='1956'&&bill[0].canonicalAthleteId!=='138265');
 console.log('BATCH105 ANDREW BUTCHART EXACT TWO OLYMPIC STARTS, AUSTRALIAN BILL DISTINCT PASS');
+const strict106=[['138692','Nelson Évora','POR','Athletics',4,4,1,0,0,'Q303241'],['142796','Taha Akgül','TUR','Wrestling',4,4,1,0,2,'Q3374659'],['29098','Yaşar Doğu','TUR','Wrestling',1,1,1,0,0,'Q280422'],['24313','Rəsul Çunayev','AZE','Wrestling',1,1,0,0,1,'Q4801997'],['62724','Radivoj Korać','YUG','Basketball',3,3,0,1,0,'Q613234'],['25265','Predrag Danilović','SCG','Basketball',2,2,0,1,0,'Q460507'],['106240','Zoran Savić','SCG','Basketball',1,1,0,1,0,'Q2292016'],['61334','Andreas Klöden','GER','Cycling',3,2,0,0,1,'Q157917']];
+for(const [id,name,noc,sport,count,games,gold,silver,bronze,qid] of strict106){const rs=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert.equal(rs.length,count,id);assert.equal(new Set(rs.map(r=>r.year)).size,games,id);assert(rs.every(r=>r.name===name&&r.noc===noc&&r.sport===sport),id);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>rs.filter(r=>r.medal===m).length),[gold,silver,bronze],id);assert.equal(profiles[id].qid,qid);assert(profiles[id].wiki.length>=1&&profiles[id].curated.story.verified);}
+assert.equal(profiles['29098'].birth.precision,9);
+const wang106=records.filter(r=>r.canonicalAthleteId==='146912');assert.equal(wang106.length,3);assert(wang106.every(r=>r.name==="Wang Xue'er"&&r.noc==='CHN'&&r.sport==='Swimming'));assert.deepEqual(wang106.map(r=>[r.year,r.medal]).sort(),[['2016',''],['2024',''],['2024','Bronze']]);assert.equal(api.verifiedProfileIds.get('128613'),'146912');assert.equal(profiles['146912'].qid,'Q18141972');
+console.log('BATCH106 EIGHT EXACT STRICT NAME IDENTITIES, YEAR-ONLY BIRTH, WANG THREE STARTS TWO GAMES ONE BRONZE PASS');
+const lloyd106=records.filter(r=>r.canonicalAthleteId==='150904');assert.equal(lloyd106.length,4);assert(lloyd106.every(r=>r.name==='Carli Lloyd'&&r.noc==='USA'&&r.sport==='Football'));assert.deepEqual(lloyd106.map(r=>[r.year,r.medal]).sort(),[['2008','Gold'],['2012','Gold'],['2016',''],['2020','Bronze']]);assert.equal(api.verifiedProfileIds.get('70843'),'150904');assert.equal(profiles['150904'].qid,'Q445344');
+const lloydVB=records.filter(r=>r.id==='70844');assert.equal(lloydVB.length,1);assert(lloydVB[0].noc==='USA'&&lloydVB[0].sport==='Volleyball'&&lloydVB[0].medal==='Bronze'&&lloydVB[0].canonicalAthleteId!=='150904');
+console.log('BATCH106 CARLI LLOYD FOUR FOOTBALL STARTS TWO GOLD ONE BRONZE, DISTINCT VOLLEYBALL ATHLETE PASS');
+
+
 
 
 
@@ -148,8 +158,8 @@ assert(records.filter(r=>r.id==='85360').every(r=>r.noc==='ITA'));assert(records
 console.log('ARCHERY BRIEFS PASS: 55 archer careers and distinct Park skater; four country-only rows, one certified nonmedal participation restored, all medal scopes retained');
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,406);
-console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 406 original source briefs including 37 previously incomplete articles');
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,419);
+console.log('VERIFIED BIOGRAPHY FALLBACK COVERAGE PASS: 419 original source briefs including 37 previously incomplete articles');
 const crispin=records.filter(r=>r.canonicalAthleteId==='137468');assert.equal(crispin.length,6);assert(crispin.every(r=>r.noc==='CAN'&&r.sport==='Archery'&&!r.medal));assert.equal(new Set(crispin.map(r=>r.year)).size,4);console.log('CRISPIN DUENAS VERIFIED IDENTITY PASS: four Olympic Games, six starts, no medals');
 const mariafe=records.filter(r=>r.canonicalAthleteId==='140987');assert.equal(mariafe.length,3);assert(mariafe.every(r=>r.noc==='AUS'&&r.sport==='Volleyball'));assert.deepEqual(mariafe.map(r=>[r.year,r.medal]),[['2016',''],['2020','Silver'],['2024','']]);assert.equal(profiles['140987'].qid,'Q13560482');assert(profiles['140987'].curated.story.verified);
 console.log('MARIAFE ARTACHO DEL SOLAR VERIFIED MERGE PASS: three Games, Tokyo silver, exact Paris country only');
