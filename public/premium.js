@@ -119,6 +119,12 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 @media (min-width:651px) and (max-width:850px){header{height:clamp(72px,10vw,90px)}nav:not(#section-nav){flex-wrap:wrap;gap:4px;padding-block:4px 10px}.main-links{flex-basis:100%}.main-links button{font-size:clamp(13px,1.8vw,16px)}nav input[type=search]{width:100%;margin:0}}
 @media (max-width:650px){header{height:clamp(66px,10vw,90px)}#menu{display:block}.main-links{display:none}nav:not(#section-nav){display:flex;padding-top:8px;padding-bottom:10px}nav input[type=search]{width:100%;margin:0}#drawer:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}#drawer button{text-align:left;overflow-wrap:anywhere;font-size:15px}#section-nav{gap:12px}#section-nav button,#section-nav a{font-size:13px}}
 @media (min-width:651px){#drawer{display:none!important}}
+/* Lightweight Milano Cortina illustration pilot: stationary copy, decorative layers only. */
+article.milano-motion{overflow:hidden}
+.milano-motion-layer{position:absolute;inset:0;background-position:center 32%;background-size:cover;background-repeat:no-repeat;transform-origin:62% 48%;pointer-events:none}
+.milano-motion-toggle{position:absolute;top:12px;right:var(--pad);width:44px;height:44px;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
+@media(max-width:720px){.milano-motion-layer{background-position:62% center}}
+@media(prefers-reduced-motion:reduce){.milano-motion-layer,.milano-motion-toggle{display:none!important}}
 </style>
 <header><button id="logo" aria-label="OS-kollen – Start">OS-kollen</button><button id="menu" aria-label="Meny" aria-controls="drawer" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav aria-label="Huvudnavigation"><div class="main-links">${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div><input type="search" placeholder="Sök i hela arkivet" aria-label="Sök spel, sport, land eller idrottare" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="Sökresultat" hidden></div></div>
@@ -275,7 +281,92 @@ function warmImage(s){
  const img=new Image()
  img.src=s.image
 }
+// Opt-in for the 2026 pilot only. Never prefetch motion art in the home shell.
+const milanoMotionArt=['./ski.webp','./olympic-heroes/2026-Winter-dolomites.webp','./olympic-heroes/2026-Winter-alpine.webp']
+let stopHeroMotion=()=>{}
+function startMilanoMotion(article,{detail=false}={}){
+ if(!('IntersectionObserver' in window)||!Element.prototype.animate)return ()=>{}
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)'),home=get('#home'),dialog=$('details')
+ const surfaceActive=()=>article.isConnected&&(detail?dialog.open:!home.hidden&&!dialog.open)
+ let visible=false,started=false,manualPause=false,failed=false,dead=false
+ let timer=0,deadline=0,remaining=3000,active=0,scene=0,request=null,control=null,layers=[]
+ const loaded=new Map([[0,milanoMotionArt[0]]]),animations=new Set()
+ const live=()=>!dead&&!failed&&!manualPause&&!reduced.matches&&visible&&surfaceActive()&&!document.hidden
+ const cancelTimer=()=>{if(timer){remaining=Math.max(0,deadline-performance.now());clearTimeout(timer);timer=0}}
+ function schedule(ms){
+  cancelTimer();remaining=ms
+  if(!live())return
+  deadline=performance.now()+ms;timer=setTimeout(()=>{timer=0;remaining=0;tick()},ms)
+ }
+ function track(anim){animations.add(anim);anim.finished.then(()=>animations.delete(anim),()=>animations.delete(anim));return anim}
+ function zoom(layer){track(layer.animate([{transform:'scale(1)'},{transform:'scale(1.055)'}],{duration:7000,easing:'linear',fill:'forwards'}))}
+ function stopRequest(){if(request){request.abort();request=null}}
+ function removeLayers(){
+  stopRequest();cancelTimer()
+  for(const a of animations)a.cancel();animations.clear()
+  layers.forEach(l=>{l.getAnimations().forEach(a=>a.cancel());l.remove()});layers=[]
+  control?.remove();control=null;article.classList.remove('milano-motion')
+  for(const [i,url] of loaded){if(i)URL.revokeObjectURL(url)}loaded.clear();loaded.set(0,milanoMotionArt[0])
+  active=scene=0;started=false;remaining=3000
+ }
+ function prepare(i){
+  if(loaded.has(i)||request||!live())return
+  const controller=new AbortController();request=controller
+  let blobUrl=''
+  fetch(milanoMotionArt[i],{signal:controller.signal,priority:'low'}).then(r=>{
+   if(!r.ok)throw Error('Illustration unavailable');return r.blob()
+  }).then(async blob=>{
+   if(controller.signal.aborted||dead)return
+   if(!blob.type.startsWith('image/'))throw Error('Invalid image')
+   blobUrl=URL.createObjectURL(blob)
+   const image=new Image();image.src=blobUrl;await image.decode()
+   if(controller.signal.aborted||dead){URL.revokeObjectURL(blobUrl);blobUrl='';return}
+   loaded.set(i,blobUrl);blobUrl=''
+  }).catch(e=>{if(blobUrl)URL.revokeObjectURL(blobUrl);if(!controller.signal.aborted&&!dead){failed=true;removeLayers()}})
+    .finally(()=>{if(request===controller)request=null})
+ }
+ function mount(){
+  started=true;article.classList.add('milano-motion')
+  for(let i=0;i<2;i++){
+   const l=document.createElement('div');l.className='milano-motion-layer';l.setAttribute('aria-hidden','true')
+   l.style.zIndex=String(i?-3:-2);l.style.opacity=i?'0':'1';article.prepend(l);layers.push(l)
+  }
+  layers[0].style.backgroundImage='url("'+loaded.get(0)+'")';zoom(layers[0])
+  control=document.createElement('button');control.type='button';control.className='milano-motion-toggle'
+  function label(){control.textContent=manualPause?'▶':'Ⅱ';control.setAttribute('aria-label',manualPause?'Starta bildanimation':'Pausa bildanimation');control.setAttribute('aria-pressed',String(manualPause))}
+  label();control.onclick=()=>{manualPause=!manualPause;label();sync()};article.append(control)
+  prepare(1);schedule(7000)
+ }
+ function tick(){
+  if(!live())return
+  if(!started){mount();return}
+  const next=(scene+1)%milanoMotionArt.length
+  if(!loaded.has(next)){prepare(next);schedule(500);return}
+  const old=layers[active],incoming=layers[1-active]
+  incoming.getAnimations().forEach(a=>a.cancel())
+  old.style.zIndex='-3';incoming.style.zIndex='-2'
+  incoming.style.backgroundImage='url("'+loaded.get(next)+'")'
+  incoming.style.opacity='1';zoom(incoming)
+  track(incoming.animate([{opacity:0},{opacity:1}],{duration:1000,easing:'ease-in-out',fill:'forwards'}))
+  active=1-active;scene=next
+  prepare((scene+1)%milanoMotionArt.length);schedule(7000)
+ }
+ function sync(){
+  if(dead)return
+  if(reduced.matches||!surfaceActive()){manualPause=false;removeLayers();return}
+  if(!live()){cancelTimer();stopRequest();for(const a of animations)a.pause();return}
+  for(const a of animations)if(a.playState==='paused')a.play()
+  if(started)prepare((scene+1)%milanoMotionArt.length)
+  if(!timer)schedule(remaining)
+ }
+ const observer=new IntersectionObserver(entries=>{visible=entries[entries.length-1].isIntersecting&&entries[entries.length-1].intersectionRatio>=.2;sync()},{threshold:[0,.2]})
+ observer.observe(article)
+ const homeObserver=new MutationObserver(sync);homeObserver.observe(home,{attributes:true,attributeFilter:['hidden']});homeObserver.observe(dialog,{attributes:true,attributeFilter:['open']})
+ document.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',sync)
+ return ()=>{dead=true;observer.disconnect();homeObserver.disconnect();document.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);removeLayers()}
+}
 function slide(n){
+ stopHeroMotion();stopHeroMotion=()=>{}
  index=stepHero(n,0)
  const s=slides[index],article=get('article'),title=get('h1'),token=++imageToken
  title.replaceChildren()
@@ -303,6 +394,7 @@ function slide(n){
   article.style.backgroundImage='url("'+s.image+'")'
   get('#hero-credit').textContent='AI-illustration'
   article.dataset.imageReady='true'
+  if(s.id==='2026-Winter')stopHeroMotion=startMilanoMotion(article)
  }
  img.onerror=()=>{
   if(token!==imageToken)return
@@ -1065,9 +1157,27 @@ $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
  const ids=new Set(records.map(athleteKey))
  if(ids.size===1&&personIndex.has([...ids][0]))addShare($('athleteEnrichment').querySelector('.os-profile-actions')||$('athleteEnrichment'),{person:[...ids][0]})
 })
+// The edition detail uses the same pilot and illustrations, only while its dialog is open.
+sheet.textContent+=`.v2 #detailBody .os-host.milano-motion .edition-cover{z-index:-4}
+.v2 #detailBody .milano-motion-layer{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:55% 40%;transform-origin:62% 48%;pointer-events:none}
+.v2 #detailBody .milano-motion-toggle{position:absolute;top:12px;right:12px;min-width:44px;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
+@media(max-width:720px){.v2 #detailBody .milano-motion-layer{background-position:69% 35%}}
+@media(prefers-reduced-motion:reduce){.v2 #detailBody .milano-motion-layer,.v2 #detailBody .milano-motion-toggle{display:none!important}.v2 #detailBody .os-host.milano-motion .edition-cover{z-index:-2}}`
+let stopDetailMotion=()=>{}
+function mountDetailMotion(game){
+ stopDetailMotion();stopDetailMotion=()=>{}
+ if(editionKey(game)!=='2026-Winter')return
+ const hero=$('detailBody').querySelector('.os-host'),cover=hero?.querySelector('img.edition-cover')
+ if(!hero||!cover)return
+ let cancelled=false,stop=()=>{}
+ function ready(){if(!cancelled&&hero.isConnected&&cover.naturalWidth)stop=startMilanoMotion(hero,{detail:true})}
+ if(cover.complete)ready();else cover.addEventListener('load',ready,{once:true})
+ stopDetailMotion=()=>{cancelled=true;cover.removeEventListener('load',ready);stop()}
+}
 let editionFilmPlayer=null
-$('details').addEventListener('close',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
+$('details').addEventListener('close',()=>{stopDetailMotion();editionFilmPlayer?.close();editionFilmPlayer=null})
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
+ mountDetailMotion(game)
  editionFilmPlayer?.close();editionFilmPlayer=null
  addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
  if(!game.future&&!isCancelled(game)){
@@ -1075,7 +1185,7 @@ $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
  }
  if(!game.future&&!isCancelled(game))editionFilmPlayer=mountEditionFilms($('detailBody'),editionKey(game))
 })
-$('detailBody').addEventListener('os-profile',()=>{editionFilmPlayer?.close();editionFilmPlayer=null})
+$('detailBody').addEventListener('os-profile',()=>{stopDetailMotion();editionFilmPlayer?.close();editionFilmPlayer=null})
 
 
 // The home is usable without the large participant archive. User intent or a deep link starts it once.
