@@ -319,3 +319,8 @@ for(const id of ["79875", "41081", "60562", "87525", "77162", "98990", "26870", 
  const person={id,name:p.name,records:rr,summary:{total:1,games:1}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[id]);
 }
 console.log('Batch73 independently verified winter name restorations');
+
+for(const id of ["95546", "42258", "15776", "130032", "25713", "96037", "106347", "134141", "106550", "9778", "121669", "16301", "11015", "10361", "124102", "41785", "127236", "43004", "125444", "80341", "110404", "43025", "61264"]){
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.validation,'manual_independently_verified_used_name');const rows=p.verifiedScopes.flatMap(([year,season,noc,sport,n])=>Array.from({length:n},(_,i)=>({id,name:p.original,year,season,noc,sport,event:String(i),medal:'Silver'})));const rr=structuredClone(rows);assert.equal(nameApi.applyResultNameCorrections(rr,[p]).corrected,1);assert(rr.every(r=>r.name===p.name&&r.medal==='Silver'));const bad=structuredClone(rows);bad[0].noc='XXX';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);assert.equal(nameApi.applyResultNameCorrections(rows.slice(1),[p]).corrected,0);const person={id,name:p.name,records:rr,summary:{total:1,games:1}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[id]);
+}
+console.log('Batch76 exact figure names');
