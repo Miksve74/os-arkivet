@@ -34,7 +34,11 @@ function applyVerifiedDelegationMedalMetadata(rows){
  if(!rows.length)return;
  const exact=rows.filter(r=>r.year==='2018'&&r.season==='Winter'&&r.noc==='ROC');
  if(exact.length!==1||rows.some(r=>r.year==='2018'&&r.season==='Winter'&&r.noc==='OAR')||!['2','6','9','17'].every((v,i)=>String(exact[0][['gold','silver','bronze','total'][i]])===v)||!exact[0].notes.includes('officially designated'))throw Error('Unexpected 2018 OAR medal-table source scope');
+ const kaz=rows.filter(r=>r.year==='2012'&&r.season==='Summer'&&r.noc==='KAZ');
+ if(kaz.length!==1||!['3','1','7','11'].every((v,i)=>String(kaz[0][['gold','silver','bronze','total'][i]])===v))throw Error('Unexpected 2012 KAZ medal-table source scope');
  exact[0].noc='OAR';exact[0].country='Olympic Athletes from Russia';
+ // 25 May 2024 NOC confirms actual Nurmukhambetova Olympic silver replaces the contested earlier bronze.
+ kaz[0].silver='2';kaz[0].bronze='6';
 }
 function loadVerifiedDelegationEdits(){
  const ledger=JSON.parse(fs.readFileSync('identity-agent/verified-delegation-edits.json','utf8')),cache=new Map(),seen=new Set();
