@@ -28,12 +28,12 @@
     },
     "AIN": {
       "added": 0,
-      "attempts": 14,
+      "attempts": 15,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:30:52.422847+00:00",
+      "last_run": "2026-12-26T08:27:53.932143+00:00",
       "quality_version": 2,
       "raw_ids": 50,
       "reference_people": 3,
@@ -639,12 +639,12 @@
     },
     "COR": {
       "added": 0,
-      "attempts": 13,
+      "attempts": 14,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:23:33.188379+00:00",
+      "last_run": "2026-12-26T08:27:53.932143+00:00",
       "quality_version": 2,
       "raw_ids": 36,
       "reference_people": 0,
@@ -1601,12 +1601,12 @@
     },
     "LIB": {
       "added": 0,
-      "attempts": 28,
+      "attempts": 29,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:23:33.188379+00:00",
+      "last_run": "2026-12-26T08:27:53.932143+00:00",
       "quality_version": 2,
       "raw_ids": 176,
       "reference_people": 0,
@@ -1965,12 +1965,12 @@
     },
     "NFL": {
       "added": 0,
-      "attempts": 11,
+      "attempts": 12,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:30:52.422847+00:00",
+      "last_run": "2026-12-26T08:27:53.932143+00:00",
       "quality_version": 2,
       "raw_ids": 1,
       "reference_people": 0,
@@ -2251,12 +2251,12 @@
     },
     "ROT": {
       "added": 0,
-      "attempts": 12,
+      "attempts": 13,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-26T07:30:52.422847+00:00",
+      "last_run": "2026-12-26T08:27:53.932143+00:00",
       "quality_version": 2,
       "raw_ids": 10,
       "reference_people": 0,
@@ -3059,36 +3059,13 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-26T07:52:06.630457+00:00",
+    "created": "2026-12-26T08:27:53.932143+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 122,
+    "independently_reviewed": 130,
     "next_priority": [
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "12307",
-        "matches": [
-          {
-            "candidate": "Herbert Blöcker",
-            "event": "Equestrianism Mixed Three-Day Event, Team",
-            "medal": "Silver",
-            "noc": "FRG",
-            "original": "Herbert Blcker",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/185276",
-            "sport": "Equestrianism",
-            "supplement": "public/results/1976-summer-equestrianism-v1.json",
-            "year": "1976"
-          }
-        ],
-        "medalCount": 3
-      },
       {
         "curatedEvidence": {
           "curatedBiographyEvidence": false,
@@ -3111,121 +3088,6 @@
           }
         ],
         "medalCount": 3
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "42720",
-        "matches": [
-          {
-            "candidate": "Horst-Günter Gregor",
-            "event": "Swimming Men's 4 x 200 metres Freestyle Relay",
-            "medal": "Silver",
-            "noc": "GER",
-            "original": "Horst-Gnter Gregor",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/5742",
-            "sport": "Swimming",
-            "supplement": "public/results/1964-summer-swimming-v1.json",
-            "year": "1964"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": true,
-          "curatedPortrait": false,
-          "verifiedQid": true
-        },
-        "id": "26437",
-        "matches": [
-          {
-            "candidate": "Jérôme De Mayer",
-            "event": "Archery Men's Target Archery, 28 metres, Team",
-            "medal": "Silver",
-            "noc": "BEL",
-            "original": "Jrme De Mayer",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/40534",
-            "sport": "Archery",
-            "supplement": "public/results/1920-summer-archery-v1.json",
-            "year": "1920"
-          }
-        ],
-        "medalCount": 3
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "1595",
-        "matches": [
-          {
-            "candidate": "Hüseyin Akbaş",
-            "event": "Wrestling Men's Flyweight, Freestyle",
-            "medal": "Bronze",
-            "noc": "TUR",
-            "original": "Hseyin Akba",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/123743",
-            "sport": "Wrestling",
-            "supplement": "public/results/1956-summer-wrestling-v1.json",
-            "year": "1956"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "2367",
-        "matches": [
-          {
-            "candidate": "Émile Albrecht",
-            "event": "Rowing Men's Coxless Fours",
-            "medal": "Bronze",
-            "noc": "SUI",
-            "original": "mile Albrecht",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/157696",
-            "sport": "Rowing",
-            "supplement": "public/results/1924-summer-rowing-v1.json",
-            "year": "1924"
-          }
-        ],
-        "medalCount": 2
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "4042",
-        "matches": [
-          {
-            "candidate": "José Leandro Andrade",
-            "event": "Football Men's Football",
-            "medal": "Gold",
-            "noc": "URU",
-            "original": "Jos Leandro Andrade",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/33584",
-            "sport": "Football",
-            "supplement": "public/results/1924-summer-football-v1.json",
-            "year": "1924"
-          }
-        ],
-        "medalCount": 2
       },
       {
         "curatedEvidence": {
@@ -3256,19 +3118,19 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "6244",
+        "id": "11123",
         "matches": [
           {
-            "candidate": "Ahmet Ayık",
-            "event": "Wrestling Men's Light-Heavyweight, Freestyle",
-            "medal": "Silver",
-            "noc": "TUR",
-            "original": "Ahmet Ayk",
+            "candidate": "José Beyaert",
+            "event": "Cycling Men's Road Race, Individual",
+            "medal": "Gold",
+            "noc": "FRA",
+            "original": "Jos Beyaert",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/125196",
-            "sport": "Wrestling",
-            "supplement": "public/results/1964-summer-wrestling-v1.json",
-            "year": "1964"
+            "sourcePage": "https://www.olympedia.org/results/153626",
+            "sport": "Cycling",
+            "supplement": "public/results/1948-summer-cycling-v1.json",
+            "year": "1948"
           }
         ],
         "medalCount": 2
@@ -3279,19 +3141,157 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "6505",
+        "id": "12301",
         "matches": [
           {
-            "candidate": "Björn Bach",
-            "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+            "candidate": "Stefan Blöcher",
+            "event": "Hockey Men's Hockey",
             "medal": "Silver",
-            "noc": "GER",
-            "original": "Bjrn Bach",
+            "noc": "FRG",
+            "original": "Stefan Blcher",
             "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/256241",
+            "sourcePage": "https://www.olympedia.org/results/36041",
+            "sport": "Hockey",
+            "supplement": "public/results/1984-summer-hockey-v1.json",
+            "year": "1984"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "14435",
+        "matches": [
+          {
+            "candidate": "Tarjei Bø",
+            "event": "Biathlon Men's 4 x 7.5 kilometres Relay",
+            "medal": "Gold",
+            "noc": "NOR",
+            "original": "Tarjei B",
+            "season": "Winter",
+            "sourcePage": "https://api.biathlonresults.com/modules/sportapi/api/Results?RaceId=BT0910SWRLOG__SMRL",
+            "sport": "Biathlon",
+            "supplement": "public/results/2010-winter-biathlon-v1.json",
+            "year": "2010"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "14874",
+        "matches": [
+          {
+            "candidate": "Bernard Brégeon",
+            "event": "Canoeing Men's Kayak Singles, 500 metres",
+            "medal": "Bronze",
+            "noc": "FRA",
+            "original": "Bernard Brgeon",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/255675",
             "sport": "Canoeing",
-            "supplement": "public/results/2000-summer-canoeing-v1.json",
-            "year": "2000"
+            "supplement": "public/results/1984-summer-canoeing-v1.json",
+            "year": "1984"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "24819",
+        "matches": [
+          {
+            "candidate": "Mustafa Dağıstanlı",
+            "event": "Wrestling Men's Bantamweight, Freestyle",
+            "medal": "Gold",
+            "noc": "TUR",
+            "original": "Mustafa Dastanl",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/123770",
+            "sport": "Wrestling",
+            "supplement": "public/results/1956-summer-wrestling-v1.json",
+            "year": "1956"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "39849",
+        "matches": [
+          {
+            "candidate": "Hans-Jürgen Geschke",
+            "event": "Cycling Men's Tandem Sprint, 2,000 metres",
+            "medal": "Silver",
+            "noc": "GDR",
+            "original": "Hans-Jrgen Geschke",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/154231",
+            "sport": "Cycling",
+            "supplement": "public/results/1972-summer-cycling-v1.json",
+            "year": "1972"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "41231",
+        "matches": [
+          {
+            "candidate": "Rolf Gölz",
+            "event": "Cycling Men's Individual Pursuit, 4,000 metres",
+            "medal": "Silver",
+            "noc": "FRG",
+            "original": "Rolf Glz",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/154525",
+            "sport": "Cycling",
+            "supplement": "public/results/1984-summer-cycling-v1.json",
+            "year": "1984"
+          }
+        ],
+        "medalCount": 2
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "43357",
+        "matches": [
+          {
+            "candidate": "Alfred Grütter",
+            "event": "Shooting Men's Free Rifle, Three Positions, 300 metres, Team",
+            "medal": "Gold",
+            "noc": "SUI",
+            "original": "Alfred Grtter",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/51516",
+            "sport": "Shooting",
+            "supplement": "public/results/1900-summer-shooting-v1.json",
+            "year": "1900"
           }
         ],
         "medalCount": 2
@@ -3299,7 +3299,7 @@
     ],
     "observed_outside_strict_unresolved": 0,
     "total": 821,
-    "unresolved": 699
+    "unresolved": 691
   },
   "metrics": {
     "coverage_gated_countries": 223,
@@ -3308,8 +3308,8 @@
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 9112,
-    "registered_correction_entries": 9115,
+    "registered_corrected_unique_raw_ids": 9120,
+    "registered_correction_entries": 9123,
     "unique_ids_in_coverage_gated_countries": 153527,
     "unique_ids_in_gated_or_legacy_plausible_countries": 153527,
     "unique_ids_not_yet_in_coverage_gated_countries": 3850,
