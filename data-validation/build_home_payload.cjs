@@ -81,6 +81,15 @@ const linn=records.filter(r=>r.canonicalAthleteId==='149044');assert.equal(linn.
 const olga=records.filter(r=>r.id==='97703');assert.equal(olga.length,10);assert.deepEqual(['Gold','Silver','Bronze'].map(m=>olga.filter(r=>r.medal===m).length),[2,0,1]);assert(!olga.some(r=>r.year==='2006'&&r.medal==='Silver'));
 const nicolien=records.filter(r=>r.id==='106106');assert.equal(nicolien.length,5);assert(nicolien.every(r=>r.noc==='NED'&&r.sport==='Snowboarding'));assert.equal(nicolien.filter(r=>r.year==='2010'&&r.medal==='Gold').length,1);
 console.log('SKELETON AND BIATHLON IDENTITIES PASS: Dom Parsons two starts/bronze, Linn Gestblom 15 starts/3 medals, Olga disqualification retained');
+const yutaBadminton=records.filter(r=>r.id==='151384'),yutaBasketball=records.filter(r=>r.id==='local-basketball-144554');
+assert.equal(yutaBadminton.length,3);assert(yutaBadminton.every(r=>r.sport==='Badminton'&&r.noc==='JPN'));assert.equal(yutaBadminton.filter(r=>r.medal==='Bronze').length,2);
+assert.equal(yutaBasketball.length,2);assert(yutaBasketball.every(r=>r.sport==='Basketball'&&r.noc==='JPN'&&r.sourceAthleteId==='151384'&&!r.medal));assert(yutaBasketball.every(r=>r.nameAliases.includes('渡邊雄太')&&!r.nameAliases.includes('渡辺勇大')));assert(yutaBadminton.every(r=>r.nameAliases.includes('渡辺勇大')&&!r.nameAliases.includes('渡邊雄太')));assert.equal(profiles['151384'].qid,'Q24326424');assert.equal(profiles['local-basketball-144554'].qid,'Q17492383');
+const carolina=records.filter(r=>r.canonicalAthleteId==='146352');assert.equal(carolina.length,3);assert.deepEqual(carolina.map(r=>[r.year,r.medal]),[['2012',''],['2016','Gold'],['2024','']]);assert(carolina.every(r=>r.noc==='ESP'&&r.sport==='Badminton'));
+console.log('BADMINTON IDENTITIES PASS: Yuta Watanabe 3+2 independent starts, Carolina 3 Games/1 Gold and no Tokyo start');
+const pfeifer=records.filter(r=>r.canonicalAthleteId==='149660');assert.equal(pfeifer.length,4);assert.equal(new Set(pfeifer.map(r=>r.year)).size,3);assert(pfeifer.every(r=>r.noc==='GER'&&r.sport==='Skeleton'));assert.deepEqual(['Gold','Silver','Bronze'].map(m=>pfeifer.filter(r=>r.medal===m).length),[0,1,2]);assert.equal(profiles['149660'].qid,'Q1677822');assert(!profiles['136344']);
+console.log('PFEIFER IDENTITY PASS: three Games, four starts, one silver and two bronze; seed moved to canonical149660');
+
+
 
 
 console.log("IDENTITY_MERGES",JSON.stringify(identityAudit));

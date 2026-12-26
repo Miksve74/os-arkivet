@@ -347,3 +347,14 @@ console.log('Batch76 exact figure names');
  const ds=JSON.parse(require('fs').readFileSync('public/results/2026-winter-short-track-speed-skating-v1.json','utf8')),es=ds.events.find(e=>e.event==='Short Track Speed Skating Relay (3,000 metres), Women'),rr=es.rows.find(r=>r.id===null&&r.name==='Sim Seok-Hui');assert.equal(link(rr,ds,es).id,'135938');assert.equal(rr.id,null);assert.equal(link({...rr,medal:'Silver'},ds,es).id,null);
  console.log('SCOPED NORBERT HUBER SPLIT AND SHIM RESULT LINK PASS');
 }
+
+{
+ const b={id:'151384',name:'Yuta Watanabe',sex:'M',noc:'JPN',season:'Summer'};
+ const original=[{...b,year:'2020',sport:'Badminton',age:'23.0',event:'Badminton Doubles, Men',medal:''},{...b,year:'2020',sport:'Badminton',age:'23.0',event:'Badminton Doubles, Mixed',medal:'Bronze'},{...b,year:'2024',sport:'Badminton',age:'27.0',event:'Badminton Doubles, Mixed',medal:'Bronze'},{...b,year:'2020',sport:'Basketball',age:'25.0',event:'Basketball Basketball, Men',medal:''},{...b,year:'2024',sport:'Basketball',age:'29.0',event:'Basketball Basketball, Men',medal:''}];
+ const rs=structuredClone(original);assert.deepEqual(identityApi.applyVerifiedIdentitySplits(rs),{updated:2,already:0,unresolved:[]});assert.deepEqual(rs.slice(0,3),original.slice(0,3));assert(rs.slice(3).every(r=>r.id==='local-basketball-144554'&&r.sourceAthleteId==='151384'));assert(rs.slice(3).every(r=>JSON.stringify(r.nameAliases)===JSON.stringify(['渡邊雄太'])));assert.equal(identityApi.applyVerifiedIdentitySplits(rs).already,2);
+ for(const wrong of [original.slice(1),original.map((r,i)=>i===4?{...r,age:'28.0'}:r),original.map((r,i)=>i===4?{...r,nameAliases:['Wrong person']}:r),[...original,{...original[3],id:'local-basketball-144554'}]]){const copy=structuredClone(wrong);assert(identityApi.applyVerifiedIdentitySplits(copy).unresolved.length);assert.deepEqual(copy,wrong);}
+ const link=new Function(html.slice(html.indexOf('function resolveScopedResultPerson('),html.indexOf('function fullResultsHTML('))+'return resolveScopedResultPerson;')();
+ for(const [year,id] of [['2020','151384'],['2024','paris24-bkb-m-jpn-yuta-watanabe']]){const d=JSON.parse(require('fs').readFileSync('public/results/'+year+'-summer-basketball-v1.json','utf8')),e=d.events.find(e=>e.event==='Basketball Basketball, Men'),r=e.rows.find(r=>r.id===id);assert.equal(link(r,d,e).id,'local-basketball-144554');assert.equal(r.id,id);assert.equal(link({...r,rank:10},d,e).id,id);}
+ const d=JSON.parse(require('fs').readFileSync('public/results/2020-summer-badminton-v1.json','utf8')),e=d.events.find(e=>e.event==='Badminton Doubles, Men'),r=e.rows.find(r=>r.id==='151384');assert.equal(link(r,d,e).id,'151384');
+ console.log('SCOPED YUTA WATANABE SPLIT AND BOTH OLYMPIC BASKETBALL LINKS PASS');
+}

@@ -305,3 +305,12 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const wrong of [rows.slice(1),[...rows,{...rs[8],id:'wrong'}],rows.map((r,i)=>i===0?{...r,medal:'Gold'}:r)]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,[c],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
  for(const key of ['id','source','name','medal','rank','birthDate']){const copy=clone(rows);assert(applyVerifiedIdentityRepairs(copy,[{...c,[key]:'wrong'}],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,rows);}
 }
+
+{
+ const c=loadVerifiedRepairs().find(x=>x.verified_watanabe_country);
+ const b={id:c.id,name:c.name,sex:'M',season:'Summer',noc:'JPN',team:'JPN'};
+ const rows=[{...c,noc:'',team:''},{...b,sport:'Badminton',year:'2020',age:'23.0',event:'Badminton Doubles, Mixed',medal:'Bronze'},{...b,sport:'Badminton',year:'2024',age:'27.0',event:'Badminton Doubles, Mixed',medal:'Bronze'},{...b,sport:'Basketball',year:'2020',age:'25.0',event:'Basketball Basketball, Men',medal:''},{...b,sport:'Basketball',year:'2024',age:'29.0',event:'Basketball Basketball, Men',medal:''}];
+ const rs=clone(rows);assert.equal(applyVerifiedIdentityRepairs(rs,[c],repairApi.applyVerifiedMedals).updated,1);assert.equal(rs[0].noc,'JPN');assert.deepEqual(rs.slice(1),rows.slice(1));assert.equal(applyVerifiedIdentityRepairs(rs,[c],repairApi.applyVerifiedMedals).already,1);
+ for(const wrong of [rows.slice(1),rows.map((r,i)=>i===4?{...r,age:'25.0'}:r),rows.map((r,i)=>i===1?{...r,medal:'Silver'}:r),[...rows,clone(rows[0])]]){const copy=clone(wrong);assert(applyVerifiedIdentityRepairs(copy,[c],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,wrong);}
+ for(const key of ['id','source','name','rank','noc']){const copy=clone(rows);assert(applyVerifiedIdentityRepairs(copy,[{...c,[key]:'wrong'}],repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(copy,rows);}
+}

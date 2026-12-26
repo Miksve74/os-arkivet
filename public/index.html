@@ -525,6 +525,7 @@ function resolveScopedResultPerson(r,d,e){
  if(d.year==='1984'&&d.season==='Winter'&&d.sport==='Nordic Combined'&&e.event==="Nordic Combined Men's Individual"&&r.id==='3717'&&r.name==='Espen Andersen'&&r.noc==='NOR'&&r.rank===19&&r.status==='OK'&&r.medal==='')return {...r,id:'local-nordic-83595',sourceAthleteId:'3717'};
  if(d.year==='2024'&&d.season==='Summer'&&d.sport==='Volleyball'&&e.event==='Volleyball Volleyball, Men'&&r.id==='50717'&&r.name==='Norbert Huber'&&r.noc==='POL'&&r.rank===2&&r.status==='OK'&&r.medal==='Silver')return {...r,id:'local-volleyball-155332',sourceAthleteId:'50717'};
  if(d.year==='2026'&&d.season==='Winter'&&d.sport==='Short Track Speed Skating'&&e.event==='Short Track Speed Skating Relay (3,000 metres), Women'&&r.id===null&&r.name==='Sim Seok-Hui'&&r.noc==='KOR'&&r.rank===1&&r.status==='OK'&&r.medal==='Gold')return {...r,id:'135938'};
+ if(d.season==='Summer'&&d.sport==='Basketball'&&e.event==='Basketball Basketball, Men'&&((d.year==='2020'&&r.id==='151384')||(d.year==='2024'&&r.id==='paris24-bkb-m-jpn-yuta-watanabe'))&&r.name==='Yuta Watanabe'&&r.noc==='JPN'&&r.rank===11&&r.status==='OK'&&r.medal==='')return {...r,id:'local-basketball-144554',sourceAthleteId:r.id};
  return r;
 }
 function fullResultsHTML(d,country='',event=''){
@@ -895,8 +896,30 @@ function splitNorbertHuber(rows){
  const r=candidates[0];r.sourceAthleteId=oldId;r.id=newId;result.updated++;
  return result;
 }
+// JOC explicitly distinguishes 渡辺勇大 (1997 badminton) from 渡邊雄太 (1994 basketball).
+// https://www.joc.or.jp/athletes/watanabeyuta_19970613/ vs https://www.joc.or.jp/athletes/watanabeyuta_19941013/
+function splitYutaWatanabe(rows){
+ const oldId='151384',newId='local-basketball-144554',name='Yuta Watanabe';
+ const raw=rows.filter(r=>r.id===oldId),old=rows.filter(r=>r.id===newId);
+ const same=r=>r.name===name&&r.sex==='M'&&r.noc==='JPN'&&r.season==='Summer';
+ const basketball=r=>same(r)&&r.sport==='Basketball'&&r.event==='Basketball Basketball, Men'&&r.medal===''&&((r.year==='2020'&&r.age==='25.0')||(r.year==='2024'&&r.age==='29.0'));
+ const badminton=raw.filter(r=>r.sport==='Badminton');
+ const expected=[['2020','23.0','Badminton Doubles, Men',''],['2020','23.0','Badminton Doubles, Mixed','Bronze'],['2024','27.0','Badminton Doubles, Mixed','Bronze']];
+ const valid=badminton.length===3&&expected.every(([year,age,event,medal])=>badminton.filter(r=>same(r)&&r.year===year&&r.age===age&&r.event===event&&r.medal===medal).length===1);
+ const result={updated:0,already:0,unresolved:[]};
+ if(!raw.length&&!old.length)return result;
+ if(!valid){result.unresolved.push('Yuta Watanabe badminton exact identity scope conflict');return result;}
+ const exactPair=rr=>rr.length===2&&rr.every(basketball)&&new Set(rr.map(r=>r.year)).size===2;
+ if(raw.length===3&&exactPair(old)&&old.every(r=>r.sourceAthleteId===oldId)){result.already+=2;return result;}
+ const candidates=raw.filter(basketball);
+ if(raw.length!==5||old.length||!exactPair(candidates)||candidates.some(r=>(r.nameAliases||[]).some(a=>!['Yuta Watanabe','渡辺勇大','渡邊雄太'].includes(a)))){result.unresolved.push('Yuta Watanabe basketball identity scope conflict');return result;}
+ // Shared raw ID may have received the badminton name patch before splitting. Never carry
+ // the other Japanese spelling into the distinct basketball search record.
+ for(const r of candidates){r.sourceAthleteId=oldId;r.id=newId;r.nameAliases=['渡邊雄太'];result.updated++;}
+ return result;
+}
 function applyVerifiedIdentitySplits(rows){
- const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows);return {updated:a.updated+b.updated,already:a.already+b.already,unresolved:[...a.unresolved,...b.unresolved]};
+ const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows);return {updated:a.updated+b.updated+c.updated,already:a.already+b.already+c.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved]};
 }
 const archiveLoadPromise=()=>archivePromise??=loadArchive();
 const preparedArchive=null; // Replaced by the validated release build, never a mutable manifest.
