@@ -144,7 +144,7 @@ function explore(stats,slot,api,state,prefs,byId){
   stats.classList.toggle('stat-alt',mode!=='overview')
   for(const [btn,id] of buttons)btn.setAttribute('aria-pressed',String(id===mode))
   chart.classList.toggle('stat-away',mode!=='overview')
-  slot.hidden=mode!=='overview'
+  slot.hidden=mode==='board'
   panel.replaceChildren()
   if(mode==='overview')return
   panel.append(el('h3','',mode==='duel'?'Jämför två länder':'Topp 10'),el('p','stat-scope',scope))
@@ -157,6 +157,7 @@ function explore(stats,slot,api,state,prefs,byId){
   menu.append(btn);buttons.push([btn,key])
  }
  stats.prepend(menu)
+
  stats.append(panel)
  change(prefs.mode)
 }
@@ -205,6 +206,7 @@ function compare(rows,selection){
 export function mountInsights(api){
  const byId=id=>document.getElementById(id)
  const stats=el('section','os-insights'),top=el('section','os-top'),fav=el('div','os-fav')
+ document.body.addEventListener('os-stat-view',e=>{prefs.mode=e.detail;stats.querySelector('.stat-menu button:nth-child('+({overview:1,duel:2,board:3}[e.detail]||1)+')')?.click()})
  const selections=new Map(),prefs={mode:'overview',kind:'countries',order:'total',pair:[]}
  byId('chartbox').before(stats)
  byId('rankingTools').after(top)
