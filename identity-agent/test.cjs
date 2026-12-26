@@ -394,3 +394,13 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const wrong of [raw.slice(1),raw.map((r,i)=>i===1?{...r,noc:'DEN'}:r),raw.map((r,i)=>i===1?{...r,sport:'Football'}:r),raw.map((r,i)=>i===1?{...r,sex:'F'}:r)]){const x=clone(wrong);assert(applyVerifiedIdentityMerges(x,{schema:1,merges:[g]}).held.length);assert.deepEqual(x,wrong);}
  console.log('GUIGOU EXACT FIVE GAME THREE GOLD ONE SILVER MERGE PASS');
 }
+{
+ const karate={id:'141883',name:'Gong Li',sex:'F',year:'2020',season:'Summer',sport:'Karate',noc:'CHN',team:'CHN',age:'20.0',event:'Karate Kumite (>61 kilograms), Women',medal:'Bronze'};
+ const events=[['Short Track Speed Skating 1,000 metres, Women','CHN',5],['Short Track Speed Skating 1,500 metres, Women','CHN',33],['Short Track Speed Skating Relay (2,000 metres), Mixed','',4],['Short Track Speed Skating Relay (3,000 metres), Women','',5]];
+ const raw=[karate,...events.map(([event,noc])=>({id:'141883',name:'Gong Li',sex:'F',year:'2026',season:'Winter',sport:'Short Track Speed Skating',noc,team:noc,age:'25.0',event,medal:'',nameAliases:['龚莉']}))];
+ const cp=clone(raw),audit=repairApi.applyVerifiedIdentitySplits(cp);assert.equal(audit.updated,4);assert.deepEqual(audit.unresolved,[]);assert.deepEqual(cp[0],karate);assert(cp.slice(1).every(r=>r.id==='local-shorttrack-2301312'&&r.sourceAthleteId==='141883'&&r.noc==='CHN'&&r.team==='CHN'&&!r.medal&&r.nameAliases.includes('公俐')&&!r.nameAliases.includes('龚莉')));assert.equal(repairApi.applyVerifiedIdentitySplits(cp).already,4);
+ for(const wrong of [raw.slice(1),raw.slice(0,-1),raw.map((r,i)=>i===1?{...r,noc:'KOR'}:r),raw.map((r,i)=>i===3?{...r,medal:'Bronze'}:r),raw.map((r,i)=>i===3?{...r,name:'Other Gong'}:r),[...raw,clone(raw[4])]]){const x=clone(wrong);assert(repairApi.applyVerifiedIdentitySplits(x).unresolved.length);assert.deepEqual(x,wrong);}
+ const html=fs.readFileSync(require('path').join(__dirname,'../public/index.html'),'utf8'),start=html.indexOf('function resolveScopedResultPerson('),end=html.indexOf('\n return r;\n}',start)+13;const resolve=new Function(html.slice(start,end)+';return resolveScopedResultPerson;')();
+ const data={year:'2026',season:'Winter',sport:'Short Track Speed Skating'};for(const [event,,rank] of events){const row={id:'141883',name:'Gong Li',noc:'CHN',status:'OK',medal:'',rank};assert.equal(resolve(row,data,{event}).id,'local-shorttrack-2301312');assert.equal(resolve({...row,rank:99},data,{event}).id,'141883');}assert.equal(resolve({id:'141883',name:'Gong Li',noc:'CHN',status:'OK',medal:'Bronze',rank:3},{year:'2020',season:'Summer',sport:'Karate'},{event:karate.event}).id,'141883');
+ console.log('GONG LI EXACT TWO INDEPENDENT IDENTITIES, FOUR SKATER STARTS, TWO COUNTRY-ONLY ROWS AND CERTIFIED LINKS PASS');
+}

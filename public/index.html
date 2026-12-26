@@ -521,6 +521,8 @@ function medalOnlyBadgeHTML(value){
   }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">Inga resultat för vald nation.</p>')+(e.note?'<p class="note">'+esc(e.note)+'</p>':'')+'</article>';
  }
 function resolveScopedResultPerson(r,d,e){
+ // Tokyo karateka 龚莉 (O141711) and Milano Cortina short-track skater 公俐 (O2301312).
+ if(d.year==='2026'&&d.season==='Winter'&&d.sport==='Short Track Speed Skating'&&r.id==='141883'&&r.name==='Gong Li'&&r.noc==='CHN'&&r.status==='OK'&&r.medal===''&&[['Short Track Speed Skating 1,000 metres, Women',5],['Short Track Speed Skating 1,500 metres, Women',33],['Short Track Speed Skating Relay (2,000 metres), Mixed',4],['Short Track Speed Skating Relay (3,000 metres), Women',5]].some(([event,rank])=>e.event===event&&r.rank===rank))return {...r,id:'local-shorttrack-2301312',sourceAthleteId:'141883'};
  if(d.year==='2022'&&d.season==='Winter'&&d.sport==='Speed Skating'&&r.id==='91596'&&r.name==='Park Seong-Hyeon'&&r.noc==='KOR'&&r.status==='OK'&&r.medal===''&&((e.event==='Speed Skating 1,500 metres, Men'&&r.rank===21)||(e.event==='Speed Skating Team Pursuit (8 laps), Men'&&r.rank===6&&r.historicalDetail==='Deltog i final')))return {...r,id:'local-speedskating-148599',sourceAthleteId:'91596'};
  if(d.year==='2004'&&d.season==='Summer'&&d.sport==='Rowing'&&e.event==="Rowing Women's Lightweight Double Sculls"&&r.id==='69465'&&r.name==='Li Qian'&&r.noc==='CHN'&&r.rank===5&&r.status==='OK'&&r.medal==='')return {...r,id:'local-rowing-104204',sourceAthleteId:'69465'};
  // Exact certified Sarajevo result row only; keep every other source link unchanged.
@@ -957,8 +959,24 @@ function splitParkSeongHyeon(rows){
  const r=target[0];r.sourceAthleteId=oldId;r.id=newId;r.name=skaterName;r.originalName=oldName;r.nameAliases=[oldName,archerName];result.updated++;
  rows.push({...r,event:team,rank:6,verifiedResultSource:'results/2022-winter-speed-skating-v2.json',source:'https://www.isu-skating.com/en/speed-skating/skaters/seonghyeon-park/'});result.updated++;return result;
 }
+// Independent O141711/O2301312, WKF CHN2139 and ISU STCHN20907200001.
+// Milano Cortina official result book identifies CHN bib18 in both relay finals.
+// Only four 2026 short-track rows move; the two exact blank relay NOCs are recovered.
+function splitGongLi(rows){
+ const oldId='141883',newId='local-shorttrack-2301312',name='Gong Li';
+ const raw=rows.filter(r=>r.id===oldId),old=rows.filter(r=>r.id===newId);const result={updated:0,already:0,unresolved:[]};if(!raw.length&&!old.length)return result;
+ const karate=r=>r.name===name&&r.sex==='F'&&r.year==='2020'&&r.season==='Summer'&&r.sport==='Karate'&&r.noc==='CHN'&&r.age==='20.0'&&r.event==='Karate Kumite (>61 kilograms), Women'&&r.medal==='Bronze';
+ const common=r=>r.name===name&&r.sex==='F'&&r.year==='2026'&&r.season==='Winter'&&r.sport==='Short Track Speed Skating'&&r.age==='25.0'&&r.medal==='';
+ const events=[['Short Track Speed Skating 1,000 metres, Women','CHN'],['Short Track Speed Skating 1,500 metres, Women','CHN'],['Short Track Speed Skating Relay (2,000 metres), Mixed',''],['Short Track Speed Skating Relay (3,000 metres), Women','']];
+ const target=raw.filter(common);const correct=raw.filter(karate).length===1;
+ if(!correct){result.unresolved.push('Gong Li exact karate scope conflict');return result;}
+ if(raw.length===1&&old.length===4&&old.every(r=>common(r)&&r.noc==='CHN'&&r.team==='CHN'&&r.sourceAthleteId===oldId)&&events.every(([event])=>old.filter(r=>r.event===event).length===1)){result.already+=4;return result;}
+ if(raw.length!==5||old.length||target.length!==4||!events.every(([event,noc])=>target.filter(r=>r.event===event&&r.noc===noc&&r.team===noc&&!r.canonicalAthleteId).length===1)){result.unresolved.push('Gong Li exact skater scope conflict');return result;}
+ for(const row of target){row.sourceAthleteId=oldId;row.id=newId;row.nameAliases=['公俐','Li Gong'];if(!row.noc){row.noc='CHN';row.team='CHN';}row.identity_source='https://www.isu-skating.com/en/short-track/skaters/li-gong/';result.updated++;}
+ return result;
+}
 function applyVerifiedIdentitySplits(rows){
- const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows),e=splitParkSeongHyeon(rows);return {updated:a.updated+b.updated+c.updated+d.updated+e.updated,already:a.already+b.already+c.already+d.already+e.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved,...e.unresolved]};
+ const a=splitEspenAndersen(rows),b=splitNorbertHuber(rows),c=splitYutaWatanabe(rows),d=splitLiQian(rows),e=splitParkSeongHyeon(rows),f=splitGongLi(rows);return {updated:a.updated+b.updated+c.updated+d.updated+e.updated+f.updated,already:a.already+b.already+c.already+d.already+e.already+f.already,unresolved:[...a.unresolved,...b.unresolved,...c.unresolved,...d.unresolved,...e.unresolved,...f.unresolved]};
 }
 const archiveLoadPromise=()=>archivePromise??=loadArchive();
 const preparedArchive=null; // Replaced by the validated release build, never a mutable manifest.

@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["142473","Weightlifting",["GBR"],"Q51782259","https://embed.acast.com/65d737dfdc02e00016c413b2/66ab9a8b1f6556b4b69e622e",undefined,"Engelska"],
+ ["80920","Athletics",["SWE"],"Q1397014","https://embed.acast.com/69823bafa4fd9ee51346d860/6a43450a6c42755eb6cf2f86",undefined,"Svenska"],
+ ["139005","Athletics",["USA"],"Q19968838","https://embed.acast.com/651b15ac3793ee0011bc1c0d/65f5d4a28c140200186f782b",undefined,"Engelska"],
+ ["153578","Curling",["GBR"],"Q50808000","https://embed.acast.com/5ed7a96c8547631771776ec8/5f0dea99880f946b4439c7a1",undefined,"Engelska"],
  ["97809","Swimming",["SGP"],"Q7268466","https://embed.acast.com/6a31164c2603763bbffb56e3/6b03b42f21392cd8ff7c190f",undefined,"Engelska"],
  ["37688","Hockey",["GER"],"Q65873","https://embed.acast.com/6ad61f219c48ea3eb213a753/6ad9247c7ad6f3812777bae8",undefined,"Engelska"],
  ["9292","Athletics",["GBR"],"Q710339","https://embed.acast.com/603e835b66cd2075beb5ff38/60a4335ba4973a001a3055f1",undefined,"Engelska"],
@@ -202,3 +206,5 @@ assert.equal(verifiedTopProfile([{id:"106354",canonicalAthleteId:"139409",sport:
 assert.equal(verifiedTopProfile([{id:"paris24-div-aus-anabellesmith",canonicalAthleteId:"112180",sport:"Diving",noc:"AUS"}])?.qid,"Q483267");
 
 assert.equal(verifiedTopProfile([{id:"37688",sport:"Ice Hockey",noc:"GER"}]),null);
+
+assert.notEqual(verifiedTopProfile([{id:"153617",sport:"Curling",noc:"GBR"}])?.qid,"Q50808000");
