@@ -61,6 +61,7 @@ const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedPro
 assert.deepEqual(identityAudit.held,[]);
 const delegationAudit=applyVerifiedDelegationEdits(records,delegationPhase.late);assert.deepEqual(delegationAudit,{updated:233,excluded:15,membership:41,silver:7,unresolved:[]});
 assert.equal(records.length,315352);
+const aus138=records.filter(r=>['155902','148869'].includes(r.id));assert.equal(aus138.length,3);assert.deepEqual(aus138.map(r=>[r.id,r.event,r.noc,r.team,r.height,r.weight,r.medal]).sort(),[['148869','Freestyle Skiing Aerials, Women','AUS','AUS','','',''],['148869','Freestyle Skiing Team Aerials, Mixed','AUS','','','',''],['155902','Bobsleigh Two, Women','AUS','','','','']]);
 const plouffe137=records.filter(r=>r.id==='156868');assert.equal(plouffe137.length,2);assert.deepEqual(plouffe137.map(r=>[r.year,r.age,r.noc,r.team,r.height,r.weight,r.medal]).sort(),[['2020','21.0','AUS','','','',''],['2024','25.0','AUS','','','','']]);
 const spring132=records.filter(r=>r.canonicalAthleteId==='136370');
 assert.equal(spring132.length,7);assert.equal(api.verifiedProfileIds.get('113973'),'136370');assert(spring132.every(r=>r.name==='Chris Spring'&&r.sex==='M'&&r.sport==='Bobsleigh'&&r.medal===''));
