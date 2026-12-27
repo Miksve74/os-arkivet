@@ -23,6 +23,18 @@ document.head.append(sheet)
 const slides=heroGames
 ui.innerHTML=`
 <style>
+#ask-os{margin-block:clamp(14px,2vw,28px) 0}
+#ask-os .ask-panel{background:#f5f7fa;border:1px solid #dfe6ee;border-radius:12px;padding:clamp(13px,2vw,22px);color:#112c46}
+#ask-os label{display:block;font:700 clamp(17px,2vw,23px)/1.2 Arial,sans-serif;letter-spacing:-.03em;margin-bottom:10px}
+#ask-os form{display:flex;gap:8px;align-items:center;margin:0}
+#ask-os input{width:auto;flex:1;min-width:0;margin:0;background:white;min-height:44px;border:1px solid #b5c3d1;border-radius:7px;padding:10px 12px}
+#ask-os button{background:#113a60;color:white;border:1px solid #113a60;border-radius:7px;min-height:44px;padding:8px 15px;flex:none;font-size:15px}
+#ask-os button:disabled{opacity:.55}
+#ask-os [data-ask-cancel]{background:white;color:#113a60}
+#ask-os [data-ask-output]{margin-top:12px;line-height:1.55;border-top:1px solid #dfe6ee;padding-top:10px;overflow-wrap:anywhere}
+#ask-os .ask-answer-text{margin:0 0 8px;white-space:pre-line}
+#ask-os a{display:inline-flex;align-items:center;margin-right:14px;color:#0c4e86;font-size:14px}
+@media(max-width:500px){#ask-os form{flex-wrap:wrap}#ask-os input{flex:1 1 160px}#ask-os button{padding-inline:13px}}
 :host{display:block;color:#090d14;font:17px Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2)}
 *{box-sizing:border-box}button,a,input{font:inherit;color:inherit}button,a{cursor:pointer;background:none;border:0;padding:0;text-decoration:none;font-weight:700;min-height:44px}
 button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -135,6 +147,9 @@ article.milano-motion{overflow:hidden}
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
+<section id="ask-os" aria-label="Fråga OS-kollen">
+ <div class="ask-panel"><label for="ask-question">Fråga OS-kollen</label><form><input id="ask-question" name="question" type="text" maxlength="220" required autocomplete="off" placeholder="Vem vann herrarnas femmil 1988?"><button type="submit">Sök <span aria-hidden="true">→</span></button><button type="button" data-ask-cancel hidden>Avbryt</button></form><div data-ask-output role="status" aria-live="polite" hidden></div></div>
+</section>
 <section class="home-favorite"><label for="home-favorite">Mitt OS-land</label><select id="home-favorite" aria-label="Välj favoritnation"></select></section><section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
 <div class="features">
 <button data-go="results"><img src="${sportPhoto('Athletics')}" alt="" loading="lazy" decoding="async">Tävlingsresultat</button>
@@ -143,6 +158,31 @@ article.milano-motion{overflow:hidden}
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
+const askHost=get('#ask-os'),askForm=askHost.querySelector('form')
+let askMounting=false
+async function startAsk(e){
+ e.preventDefault();if(askMounting)return
+ askMounting=true
+ const output=askHost.querySelector('[data-ask-output]');output.hidden=false;output.textContent='Söker i OS-arkivet…'
+ try{
+  const {mountAsk}=await import('./ask-ui.mjs?v=1')
+  mountAsk(askHost,{aiEnabled:false,preferredName:(r,d)=>{
+   const hits=verifiedResultNames.filter(p=>p.id&&String(p.id)===String(r.id)&&p.noc===r.noc&&p.season===d.season&&p.sport===d.sport&&p.original===r.name&&!p.verifiedScopes)
+   return hits.length===1?hits[0].name:r.name
+  },results:async(q,signal)=>{
+   const scopes=Object.entries(resultFiles).filter(([key])=>{const [year,season,sport]=key.split('|');return year===q.year&&(!q.season||season===q.season)&&sport===q.sport})
+   return Promise.all(scopes.map(async([key,path])=>{if(!/^\.\/results\/[A-Za-z0-9._-]+\.json$/.test(path))throw Error('Ogiltig resultatsökväg');const response=await fetch(path+'?askFresh=1',{cache:'no-store',signal});if(!response.ok)throw Error('Resultat saknas');const d=await response.json();if([d.year,d.season,d.sport].join('|')!==key)throw Error('Fel resultatomfång');return d}))
+  },archive:async()=>{
+   await archiveLoadPromise()
+   return {people:personList,editions,medals,groupCountry:groupNoc,countryLabel:countryName,forms:indexedNameForms,matchesCountry:(r,c)=>matchesNoc(r,c,true),complete:!!preparedArchive&&!preparedFallback&&athletes.length===preparedArchive.rows&&Array.isArray(personList)&&personList.length>0}
+  }})
+  askForm.removeEventListener('submit',startAsk)
+  askForm.requestSubmit()
+ }catch{output.textContent='Sökningen kunde inte starta. Försök igen.'}
+ finally{askMounting=false}
+}
+askForm.addEventListener('submit',startAsk)
+
 const homeFavorite=get('#home-favorite')
 function syncHomeFavorite(codes){
  const valid=[...new Set(codes.map(groupNoc).filter(c=>c&&c!=='UNK'))];

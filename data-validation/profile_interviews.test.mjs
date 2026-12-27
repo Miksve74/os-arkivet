@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["144126","Snowboarding",["AUS"],"Q111051125","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/62d022a19a5b2a0012673dd1",undefined,"Engelska"],
+ ["5820","Triathlon",["AUS"],"Q141483","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/666aae7d38d6e40012d78c73",undefined,"Engelska"],
+ ["4163","Hockey",["AUS"],"Q6836903","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/64759b49d63cd60012516db7",undefined,"Engelska"],
+ ["143027","Cycling",["AUS"],"Q60457880","https://embed.acast.com/62d68536e2086b00122dbea8/6623a0e90b12320012dcaf1a",undefined,"Engelska"],
+ ["156868","Cycling",["AUS"],"Q47413161","https://embed.acast.com/62d68536e2086b00122dbea8/649ea75009e8060011123ce3",undefined,"Engelska"],
+ ["143050","Cycling",["CHI"],"Q86844126","https://embed.acast.com/62d68536e2086b00122dbea8/666ffbd19e45e1a31153f35c",undefined,"Engelska"],
  ["148565","Cycling",["SWE"],"Q105703170","https://embed.acast.com/62d68536e2086b00122dbea8/6677b9cd0d98a900125d04cf",undefined,"Engelska"],
  ["148599","Cycling",["BRA"],"Q112042770","https://embed.acast.com/62d68536e2086b00122dbea8/66890e87453c109b96da0375",undefined,"Engelska"],
  ["148572","Cycling",["GER"],"Q81905811","https://embed.acast.com/62d68536e2086b00122dbea8/665592b605d9ed0012f8e79d",undefined,"Engelska"],

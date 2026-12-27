@@ -8,6 +8,7 @@ self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==location.origin)return;
  // Content-addressed archive files use the browser HTTP cache, not a second large service-worker copy.
+ if(u.pathname.startsWith('/results/')&&u.searchParams.get('askFresh')==='1')return;
  if(u.pathname.endsWith('/results-coverage.json')||u.pathname.startsWith('/archive-data/'))return;
  const biography=u.pathname.startsWith('/biographies/');
  const cacheName=biography?'os-biography-published-v1':C;

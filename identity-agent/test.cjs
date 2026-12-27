@@ -604,3 +604,12 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const field of ['medal','age','height','weight','team','noc','event','sex']){const x=clone(copy);x[0][field]='WRONG';const m=new Map();api.linkVerifiedWaterPoloCoachProfiles(x,m);assert(!m.has('151494'));}let x=clone(copy);x.push(base.find(r=>r.id==='151494'));let m=new Map();api.linkVerifiedWaterPoloCoachProfiles(x,m);assert(!m.has('151494'));
  console.log('BATCH136 EXACT THREE COACH ROWS AND TWO LEGACY LINKS FAIL-CLOSED PASS');
 }
+
+{
+ const {applyVerifiedIdentityRepairs,loadVerifiedRepairs}=require("./repairs.cjs"),patches=loadVerifiedRepairs().filter(x=>x.verified_plouffe_country);const raw=[{"id":"156868","name":"Maeve Plouffe","year":"2020","season":"Summer","sport":"Cycling","event":"Cycling Track Team Pursuit (4,000 metres), Women","medal":"","sex":"F","age":"21.0","height":"","weight":"","team":"","noc":""},{"id":"156868","name":"Maeve Plouffe","year":"2024","season":"Summer","sport":"Cycling","event":"Cycling Track Team Pursuit (4,000 metres), Women","medal":"","sex":"F","age":"25.0","height":"","weight":"","team":"","noc":""}];
+ assert.equal(patches.length,2);const never=(_rows,patches)=>{assert.deepEqual(patches,[]);return {updated:0,added:0,already:0,unresolved:[]}},a=clone(raw);assert.deepEqual(applyVerifiedIdentityRepairs(a,patches,never),{updated:2,added:0,already:0,unresolved:[]});assert.deepEqual(a,raw.map(r=>({...r,noc:'AUS'})));assert.deepEqual(applyVerifiedIdentityRepairs(a,patches,never),{updated:0,added:0,already:2,unresolved:[]});
+ for(const key of ['name','sex','age','height','weight','team','noc','year','season','sport','event','medal']){const c=clone(raw);c[0][key]='WRONG';const before=clone(c);assert(applyVerifiedIdentityRepairs(c,patches,never).unresolved.length);assert.deepEqual(c,before);}
+ for(const c of [raw.slice(1),[...raw,raw[0]]]){const a=clone(c);assert(applyVerifiedIdentityRepairs(a,patches,never).unresolved.length);assert.deepEqual(a,c);}
+ const wrong=clone(patches);wrong[0].rank=99;const x=clone(raw);assert(applyVerifiedIdentityRepairs(x,wrong,never).unresolved.length);assert.deepEqual(x,raw);
+ console.log('BATCH137 PLOUFFE EXACT 2 NOC-ONLY RECOVERIES AND FAIL-CLOSED SCOPE PASS');
+}
