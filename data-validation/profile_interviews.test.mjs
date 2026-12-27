@@ -131,6 +131,11 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["149657","Skeleton",["ISR"],"Q111476520","https://embed.acast.com/65fb90054876ab0016b7cb76/67bf86a89f453431220f4fd0",undefined,"Engelska"],
+ ["156210","Rowing",["IRL"],"Q61722216","https://embed.acast.com/639c3b8ebcab760012fb6a72/6aa169a3156a52f88076025f",undefined,"Engelska"],
+ ["145743","Athletics",["USA"],"Q69523041","https://embed.acast.com/5e62956f2a3a569c7ad19425/6963a79b88da0c07c13aa187",undefined,"Engelska"],
+ ["24251","Athletics",["AUS"],"Q5228613","https://embed.acast.com/70a844c1-bda2-56ad-af93-ee074f583253/6a6425ced198963142bf14a2",undefined,"Engelska"],
+ ["25036","Rugby Sevens",["AUS"],"Q26209569","https://embed.acast.com/70a844c1-bda2-56ad-af93-ee074f583253/65e3dfdddd3dcf001682e11c",undefined,"Engelska"],
  ["3538","Tennis",["IND"],"Q2698644","https://embed.acast.com/5ebd4f3042ecff3e0017461b/64fc642e72248000115041a6",undefined,"Engelska"],
  ["97870","Tennis",["USA"],"Q54538","https://embed.acast.com/5ebd4f3042ecff3e0017461b/6857428e412e0f0fbf6985c4",undefined,"Engelska"],
  ["114209","Tennis",["UKR"],"Q211636","https://embed.acast.com/5ebd4f3042ecff3e0017461b/622586f6d454fd0012cae311",undefined,"Engelska"],

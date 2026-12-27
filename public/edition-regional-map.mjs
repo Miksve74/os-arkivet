@@ -69,9 +69,14 @@ export function editionRegionalMapModel({game,city,coordinates={},venueText='',l
     if(!valid(coord))return;
     if(!items.some(x=>normalize(x.name)===normalize(label)||normalize(x.name)===normalize(key)))items.unshift({name:label,coord:coord.slice(),source:null,kind:'Värdort'});
   };
-  if(valid(hostCoord))putHost(name,swedish[name]||name);
-  if(name==="Milano-Cortina d'Ampezzo"||normalize(name)==='milano cortina'){
-    putHost("Cortina d'Ampezzo","Cortina d’Ampezzo");
+  // Explicit reviewed localities are the authoritative geographic scope.
+  // Never append an unrelated host-centre marker to a historical venue area
+  // merely because the display names differ (e.g. Sochi vs Adler).
+  if(!items.length){
+    if(valid(hostCoord))putHost(name,swedish[name]||name);
+    if(name==="Milano-Cortina d'Ampezzo"||normalize(name)==='milano cortina'){
+      putHost("Cortina d'Ampezzo","Cortina d’Ampezzo");
+    }
   }
   const unique=[],seen=new Set();
   for(const item of items){const k=normalize(item.name);if(!seen.has(k)){seen.add(k);unique.push(item);}}

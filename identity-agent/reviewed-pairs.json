@@ -1,1 +1,46 @@
-{"schema":1,"rejected":[]}
+{
+  "schema": 1,
+  "rejected": [
+    {
+      "ids": [
+        "20305",
+        "20306"
+      ],
+      "date": "2026-12-27",
+      "reason": "Distinct Chinese swimmers: O46128 born 1981-03-27 and O46127 born 1979-05-02; independent World Aquatics identity IDs 1059737 and 1178669.",
+      "sources": [
+        "https://www.olympedia.org/athletes/46128",
+        "https://www.olympedia.org/athletes/46127",
+        "https://www.worldaquatics.com/athletes/1059737",
+        "https://www.worldaquatics.com/athletes/1178669"
+      ]
+    },
+    {
+      "ids": [
+        "134513",
+        "134514"
+      ],
+      "date": "2026-12-27",
+      "reason": "Distinct gymnast and rower, O129640 and O129647. Exact 2020/2024 rowing event ID correction is separate from rejecting a global merger.",
+      "sources": [
+        "https://www.gymnastics.sport/site/athletes/bio_detail.php?id=19050&type=licence",
+        "https://worldrowing.com/athlete/44021",
+        "https://www.olympedia.org/athletes/129647"
+      ]
+    },
+    {
+      "ids": [
+        "60247",
+        "60249"
+      ],
+      "date": "2026-12-27",
+      "reason": "Distinct taekwondo Olympic gold medallist O130972 and alpine skier O128063. Exact 2018/2022/2026 alpine event ID correction is separate from rejecting a global merger.",
+      "sources": [
+        "https://results.worldtaekwondo.org/competitions/rio-2016-og/medalists",
+        "https://www.fis-ski.com/DB/v2/extended-start-list/AL/131607",
+        "https://medias2.fis-ski.com/pdf/2026/AL/5184/2026AL5184.pdf#page=2",
+        "https://www.olympedia.org/athletes/128063"
+      ]
+    }
+  ]
+}

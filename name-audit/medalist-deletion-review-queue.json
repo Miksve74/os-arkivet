@@ -12338,7 +12338,7 @@
     {
       "id": "49056",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Imre Hdos",
@@ -12352,12 +12352,19 @@
           "supplement": "public/results/1952-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/123502"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Imre Hódos",
+        "source": "https://www.olympedia.org/athletes/58579",
+        "independentSource": "https://olimpia.hu/champdata/details/id/22669/m/93",
+        "scope": "1952 bantamweight GR gold, 1956 fourth, 1960 eleventh"
+      }
     },
     {
       "id": "49058",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Sndor Hdosi",
@@ -12371,7 +12378,14 @@
           "supplement": "public/results/1988-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255835"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Sándor Hódosi",
+        "source": "https://www.olympedia.org/athletes/10070",
+        "independentSource": "https://olimpia.hu/hodosi-sandor-60-eves",
+        "scope": "1988 K4 1000 gold only"
+      }
     },
     {
       "id": "49216",
@@ -12566,7 +12580,7 @@
     {
       "id": "51030",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jzsef Hunics",
@@ -12580,7 +12594,14 @@
           "supplement": "public/results/1956-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255113"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "József Hunics",
+        "source": "https://www.olympedia.org/athletes/10069",
+        "independentSource": "https://olimpia.hu/olimpiai-gyasz",
+        "scope": "1956 C2 10000 bronze only"
+      }
     },
     {
       "id": "51171",
@@ -12623,7 +12644,7 @@
     {
       "id": "51732",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Klmn Ihsz",
@@ -12637,7 +12658,14 @@
           "supplement": "public/results/1964-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33775"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Kálmán Ihász",
+        "source": "https://www.olympedia.org/athletes/25703",
+        "independentSource": "https://olimpia.hu/ihasz-kalman-75-eves",
+        "scope": "1964 football gold only"
+      }
     },
     {
       "id": "51818",
@@ -12870,7 +12898,7 @@
     {
       "id": "55859",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Jos",
@@ -12884,7 +12912,14 @@
           "supplement": "public/results/1980-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255620"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "István Joós",
+        "source": "https://www.olympedia.org/athletes/10071",
+        "independentSource": "https://olimpia.hu/beugrokent-lett-olimpiai-ezustermes-joos-istvan-70-eves",
+        "scope": "1980 K2 1000 silver and K1 1000 nonmedal"
+      }
     },
     {
       "id": "56043",
@@ -13003,7 +13038,7 @@
     {
       "id": "56215",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Juhsz",
@@ -13017,12 +13052,19 @@
           "supplement": "public/results/1968-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33814"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "István Juhász",
+        "source": "https://www.olympedia.org/athletes/25705",
+        "independentSource": "https://olimpia.hu/champdata/details/id/22937/",
+        "scope": "1968 football gold only"
+      }
     },
     {
       "id": "56217",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Pter Juhsz",
@@ -13036,7 +13078,14 @@
           "supplement": "public/results/1972-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33855"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Péter Juhász",
+        "source": "https://www.olympedia.org/athletes/25706",
+        "independentSource": "https://olimpia.hu/elhunyt-a-muncheni-olimpia-ezustermes-labdarugoja-juhasz-peter",
+        "scope": "1972 football silver only"
+      }
     },
     {
       "id": "56462",
@@ -20281,5 +20330,5 @@
       ]
     }
   ],
-  "reviewedCount": 243
+  "reviewedCount": 250
 }
