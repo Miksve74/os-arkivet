@@ -40,6 +40,8 @@ node data-validation/edition-films.test.mjs
 node data-validation/test_profile_flag_layout.cjs
 node data-validation/test_glory_medals.cjs
 node data-validation/medal-headings.test.mjs
+node data-validation/ask.test.mjs
+node data-validation/ask-ai.test.mjs
 node --check data-validation/build_world_photos.mjs
 node data-validation/build_world_photos.mjs --selftest
 

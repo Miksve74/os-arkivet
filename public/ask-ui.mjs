@@ -1,7 +1,18 @@
-import {parseQuestion,validateIntent,answerArchive,answerWinner,reviewedWinnerName} from './ask-core.mjs'
+import {parseQuestion,validateIntent,answerArchive,answerWinner,reviewedWinnerName} from './ask-core.mjs?v=2'
 const message=(status,message)=>({status,message,links:[]})
 function element(tag,text){const e=document.createElement(tag);if(text)e.textContent=text;return e}
 function describe(q){return [q.kind==='winner'?'Vinnare':q.kind==='bothSeasons'?'Medalj i både sommar- och vinter-OS':q.kind==='noGold'?'Länder utan OS-guld':q.kind==='rank'?'Flest '+(q.metric==='gold'?'guld':'medaljer'):q.kind==='edition'?'Spelfakta: '+q.metric:q.kind==='compare'?'Jämförelse':'Medaljer',q.person,q.other,q.year,q.season==='Winter'?'vinter-OS':q.season==='Summer'?'sommar-OS':null,q.country,q.sport,q.event,q.sex==='F'?'damer':q.sex==='M'?'herrar':null].filter(Boolean).join(' · ')}
+async function requestIntent(question,signal){
+ const timed=new AbortController(),abort=()=>timed.abort()
+ if(signal.aborted)abort();else signal.addEventListener('abort',abort,{once:true})
+ const timeout=setTimeout(abort,12000)
+ try{
+  const response=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question}),signal:timed.signal,cache:'no-store',credentials:'same-origin'})
+  if(!response.ok||!/^application\/json/i.test(response.headers.get('Content-Type')||''))return null
+  return validateIntent((await response.json()).intent)
+ }catch{return null}
+ finally{clearTimeout(timeout);signal.removeEventListener('abort',abort)}
+}
 export function mountAsk(host,api){
  const form=host.querySelector('form'),input=host.querySelector('input'),submit=host.querySelector('[type=submit]'),cancel=host.querySelector('[data-ask-cancel]'),output=host.querySelector('[data-ask-output]')
  let token=0,controller=null,reviewedNames=null
@@ -9,8 +20,7 @@ export function mountAsk(host,api){
  function paint(r){output.replaceChildren();output.hidden=false;const p=element('p',r.message);p.className='ask-answer-text';output.append(p);for(const l of r.links||[]){if(typeof l.href!=='string'||!l.href.startsWith('?'))continue;const a=element('a',l.label+' →');a.href=l.href;output.append(a)}}
  async function compute(q,id){
   if(q.kind==='winner'){
-   // The release strips inline name evidence from the fast home HTML. Fetch
-   // these immutable reviewed display-name rows only for a submitted winner query.
+   // Reviewed name evidence remains lazy; never fetch the archive for a winner.
    const signal=controller.signal
    const names=reviewedNames?Promise.resolve(reviewedNames):fetch('./athlete-name-patches.json',{cache:'no-store',signal}).then(r=>r.ok?r.json():null).then(rows=>{if(Array.isArray(rows)&&rows.length<=30000){reviewedNames=rows;return rows}return []}).catch(()=>[])
    const [rows,patches]=await Promise.all([api.results(q,signal),names])
@@ -31,10 +41,7 @@ export function mountAsk(host,api){
    if(!q){
     // Optional same-origin intent parser; no credentials; never displays model prose or calculates facts with it.
     if(api.aiEnabled&&question.length<=220&&!/[<>\u0000-\u001f]/u.test(question)){
-     let answer
-     try{const response=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question}),signal:controller.signal,cache:'no-store'})
-      if(response.ok)answer=validateIntent((await response.json()).intent)
-     }catch{}
+     const answer=await requestIntent(question,controller.signal)
      if(id!==token)return
      if(answer){
       output.replaceChildren(element('p','Tolka frågan så här? '+describe(answer)))
