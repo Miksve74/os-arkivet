@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["54655","Athletics",["CAN"],"Q19631432","https://embed.acast.com/61b7bdf6661025001bf5cc97/664290851d878a0012cfa0f0",undefined,"Engelska"],
+ ["101093","Canoeing",["CAN"],"Q16216038","https://embed.acast.com/65241be9cb3bd40012a0b95e/6612f30bda0a080016891b29",undefined,"Engelska"],
+ ["129547","Athletics",["CAN"],"Q7422889","https://embed.acast.com/6267f7c313981800145b06aa/639104c996d1480011f1581d",undefined,"Engelska"],
  ["141901","Triathlon",["AUS"],"Q24951462","https://embed.acast.com/60a5b24d95de5100127cefbb/60ec389f4b601a001222015f",undefined,"Engelska"],
  ["155902","Bobsleigh",["AUS"],"Q93392246","https://embed.acast.com/683a559d5b56407fa42c0464/68e4c0a525822f0dae84df81",undefined,"Engelska"],
  ["148869","Freestyle Skiing",["AUS"],"Q88654994","https://embed.acast.com/683a559d5b56407fa42c0464/68da2d4a136216b12fc2cd18",undefined,"Engelska"],

@@ -636,3 +636,16 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  const wrong=clone(patches);wrong[0].rank=99;const x=clone(raw);assert(applyVerifiedIdentityRepairs(x,wrong,never).unresolved.length);assert.deepEqual(x,raw);
  console.log('BATCH138 BLIZZARD/WILLCOX EXACT TWO NOC-ONLY RECOVERIES AND FAIL-CLOSED SCOPE PASS');
 }
+{
+ const {applyVerifiedIdentityRepairs,loadVerifiedRepairs}=require('./repairs.cjs'),patches=loadVerifiedRepairs().filter(x=>x.verified_139_swe_country);
+ const raw=[
+ {id:'116968',name:'Erik Marcus Svensson',sex:'M',year:'2012',season:'Summer',sport:'Shooting',event:"Shooting Men's Skeet",age:'22.0',height:'176.0',weight:'68.0',team:'Sweden',noc:'SWE',medal:''},
+ {id:'116968',name:'Erik Marcus Svensson',sex:'M',year:'2016',season:'Summer',sport:'Shooting',event:"Shooting Men's Skeet",age:'26.0',height:'176.0',weight:'68.0',team:'Sweden',noc:'SWE',medal:'Silver'},
+ {id:'144753',name:'Marcus Svensson',sex:'M',year:'2024',season:'Summer',sport:'Shooting',event:'Shooting Skeet, Men',age:'34.0',height:'176.0',weight:'68.0',team:'SWE',noc:'SWE',medal:''},
+ {id:'144753',name:'Marcus Svensson',sex:'M',year:'2024',season:'Summer',sport:'Shooting',event:'Shooting Skeet, Team, Mixed',age:'34.0',height:'176.0',weight:'68.0',team:'',noc:'',medal:''}];
+ const callback=(rows,p)=>{assert.deepEqual(p,[]);return {updated:0,added:0,already:0,unresolved:[]}};
+ const copy=structuredClone(raw);assert.equal(applyVerifiedIdentityRepairs(copy,patches,callback).updated,1);
+ assert.deepEqual(copy,raw.map((r,i)=>i===3?{...r,noc:'SWE'}:r));assert.equal(applyVerifiedIdentityRepairs(copy,patches,callback).already,1);
+ for(const [k,v] of [['team','SWE'],['age','35.0'],['medal','Gold'],['noc','NOR']]){const bad=structuredClone(raw);bad[3][k]=v;const before=structuredClone(bad);assert.equal(applyVerifiedIdentityRepairs(bad,patches,callback).unresolved.length,1);assert.deepEqual(bad,before);}
+ console.log('MARCUS SVENSSON EXACT CERTIFIED MIXED NOC ONLY, ATOMIC AND IDEMPOTENT PASS');
+}
