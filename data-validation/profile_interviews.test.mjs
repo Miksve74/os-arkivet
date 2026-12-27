@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["148565","Cycling",["SWE"],"Q105703170","https://embed.acast.com/62d68536e2086b00122dbea8/6677b9cd0d98a900125d04cf",undefined,"Engelska"],
+ ["148599","Cycling",["BRA"],"Q112042770","https://embed.acast.com/62d68536e2086b00122dbea8/66890e87453c109b96da0375",undefined,"Engelska"],
+ ["148572","Cycling",["GER"],"Q81905811","https://embed.acast.com/62d68536e2086b00122dbea8/665592b605d9ed0012f8e79d",undefined,"Engelska"],
+ ["155355","Rugby Sevens",["NZL"],"Q38285427","https://embed.acast.com/666bc40694222800121daff2/667ca5302036786e193f8872",undefined,"Engelska"],
+ ["146961","Swimming",["NZL"],"Q100323855","https://embed.acast.com/66303fa6f1e606001362da6a/6668ce133484e000122c9dd2",undefined,"Engelska"],
+ ["144511","Sailing",["NZL"],"Q102419851","https://embed.acast.com/66303fa6f1e606001362da6a/667b7bf93b08446aac0f081e",undefined,"Engelska"],
  ["128138","Cycling",["NZL"],"Q2855120","https://embed.acast.com/e997b111-3e28-58b6-a115-ab29589c1a16/4486956b-9126-4453-b16a-68d5fbe4b495",undefined,"Engelska"],
  ["15236","Snowboarding",["AUS"],"Q9168509","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/68de19346d92c33f9c1bdb55",undefined,"Engelska"],
  ["119825","Athletics",["TTO"],"Q6849415","https://embed.acast.com/65df9c77542f2300162b34ed/6a2d94cc0592e82545f9b7e0",undefined,"Engelska"],
