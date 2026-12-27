@@ -14230,7 +14230,7 @@
     {
       "id": "64949",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Szilrd Kun",
@@ -14244,7 +14244,14 @@
           "supplement": "public/results/1952-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51642"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Szilárd Kun",
+        "source": "https://www.olympedia.org/athletes/42783",
+        "independentSource": "https://www.issf-sports.org/athletes/SHHUNM0000000026",
+        "scope": "1952/1956/1964/1968/1972 five 25m rapid-fire results, ranks 2 silver/6/5/20/23; independent Hungarian federation https://www.old.hunshooting.hu/sites/default/files/2020-06/Magyar_Sportlovok_Szovetsege_June_22_2020.pdf#page=20. Preserve exact historical raw event labels."
+      }
     },
     {
       "id": "65009",
