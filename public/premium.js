@@ -9,8 +9,10 @@ import {countryStars,attachCountries,historyRows} from './countries.mjs'
 import {countryOverview} from './country-portrait.mjs'
 import {attachDossiers} from './dossiers.mjs?v=profile-event-popup-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
-import {heroGames,stepHero,lookupHero,editionKey} from './hero-games.mjs'
+import * as heroGallery from './hero-games.mjs'
 import {decorateSport,sportVisual,sportPhoto} from './sport-cards.mjs'
+// An older cached gallery remains a valid static fallback if its motion manifest is absent.
+const {heroGames,heroMotionScenes={},stepHero,lookupHero,editionKey}=heroGallery
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
@@ -121,9 +123,8 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 @media (min-width:651px){#drawer{display:none!important}}
 /* Lightweight Milano Cortina illustration pilot: stationary copy, decorative layers only. */
 article.milano-motion{overflow:hidden}
-.milano-motion-layer{position:absolute;inset:0;background-position:center 32%;background-size:cover;background-repeat:no-repeat;transform-origin:62% 48%;pointer-events:none}
+.milano-motion-layer{position:absolute;background-position:0 0;background-size:100% 100%;background-repeat:no-repeat;transform-origin:0 0;pointer-events:none}
 .milano-motion-toggle{position:absolute;top:12px;right:var(--pad);width:44px;height:44px;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
-@media(max-width:720px){.milano-motion-layer{background-position:62% center}}
 @media(prefers-reduced-motion:reduce){.milano-motion-layer,.milano-motion-toggle{display:none!important}}
 </style>
 <header><button id="logo" aria-label="OS-kollen – Start">OS-kollen</button><button id="menu" aria-label="Meny" aria-controls="drawer" aria-expanded="false">☰</button></header>
@@ -281,16 +282,26 @@ function warmImage(s){
  const img=new Image()
  img.src=s.image
 }
-// Opt-in for the 2026 pilot only. Never prefetch motion art in the home shell.
-const milanoMotionArt=['./ski.webp','./olympic-heroes/2026-Winter-dolomites.webp','./olympic-heroes/2026-Winter-alpine.webp']
+// A completed edition opts in only once all three local scenes are configured.
+const heroMotionDuration=5000
+function motionScenesFor(id,first){
+ const scenes=heroMotionScenes[id]
+ if(!Array.isArray(scenes)||scenes.length!==3||!first)return null
+ const path=s=>String(s).replace(/^\.\//,'')
+ if(path(scenes[0]?.src)!==path(first)||new Set(scenes.map(s=>s?.src)).size!==3)return null
+ return scenes.every(s=>typeof s?.src==='string'&&/^\.\/(?:ski\.webp|olympic-heroes\/[\w-]+\.webp)$/.test(s.src)&&Number.isSafeInteger(s.width)&&s.width>0&&Number.isSafeInteger(s.height)&&s.height>0&&Array.isArray(s.focus)&&s.focus.length===2&&s.focus.every(v=>Number.isFinite(v)&&v>=0&&v<=1))?scenes:null
+}
+const clampMotion=(value,min,max)=>Math.min(max,Math.max(min,value))
 let stopHeroMotion=()=>{}
-function startMilanoMotion(article,{detail=false}={}){
+function startHeroMotion(article,scenes,{detail=false}={}){
+ if(!scenes)return ()=>{}
+ const artPaths=scenes.map(s=>s.src)
  if(!('IntersectionObserver' in window)||!Element.prototype.animate)return ()=>{}
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),home=get('#home'),dialog=$('details')
  const surfaceActive=()=>article.isConnected&&(detail?dialog.open:!home.hidden&&!dialog.open)
  let visible=false,started=false,manualPause=false,failed=false,dead=false
  let timer=0,deadline=0,remaining=3000,active=0,scene=0,request=null,control=null,layers=[]
- const loaded=new Map([[0,milanoMotionArt[0]]]),animations=new Set()
+ const loaded=new Map([[0,artPaths[0]]]),animations=new Set(),motion=new WeakMap()
  const live=()=>!dead&&!failed&&!manualPause&&!reduced.matches&&visible&&surfaceActive()&&!document.hidden
  const cancelTimer=()=>{if(timer){remaining=Math.max(0,deadline-performance.now());clearTimeout(timer);timer=0}}
  function schedule(ms){
@@ -299,21 +310,49 @@ function startMilanoMotion(article,{detail=false}={}){
   deadline=performance.now()+ms;timer=setTimeout(()=>{timer=0;remaining=0;tick()},ms)
  }
  function track(anim){animations.add(anim);anim.finished.then(()=>animations.delete(anim),()=>animations.delete(anim));return anim}
- function zoom(layer){track(layer.animate([{transform:'scale(1)'},{transform:'scale(1.055)'}],{duration:7000,easing:'linear',fill:'forwards'}))}
+ // Keep the entire cover-fitted image in the layer, rather than clipping the background
+ // before it is enlarged. On narrow screens the subject may initially be just outside
+ // the original crop; the affine motion brings it into view without changing frame one.
+ function geometry(layer,number){
+  const art=scenes[number],w=article.clientWidth,h=article.clientHeight
+  const cover=detail?article.querySelector('.edition-cover'):article
+  const pos=(detail?getComputedStyle(cover).objectPosition:getComputedStyle(cover).backgroundPosition).split(' ').map(v=>parseFloat(v)/100)
+  const ratio=Math.max(w/art.width,h/art.height),iw=art.width*ratio,ih=art.height*ratio
+  const fx=art.focus[0]*iw,fy=art.focus[1]*ih
+  let x=(w-iw)*pos[0],y=(h-ih)*pos[1]
+  // The initial first frame matches its existing stationary crop. Other scenes retain
+  // the existing crop wherever the focal point is comfortably visible.
+  if(number!==0){
+   x=clampMotion(clampMotion(fx+x,w*.55,w*.87)-fx,w-iw,0)
+   y=clampMotion(clampMotion(fy+y,h*.15,h*.85)-fy,h-ih,0)
+  }
+  const endX=clampMotion(clampMotion(fx+x,w*.66,w*.78)-2*fx,w-2*iw,0)
+  const endY=clampMotion(clampMotion(fy+y,h*.20,h*.76)-2*fy,h-2*ih,0)
+  Object.assign(layer.style,{width:iw+'px',height:ih+'px',left:x+'px',top:y+'px'})
+  return [{transform:'translate(0px,0px) scale(1)'},{transform:`translate(${endX-x}px,${endY-y}px) scale(2)`}]
+ }
+ function zoom(layer,number){
+  layer.dataset.motionScene=String(number)
+  const anim=track(layer.animate(geometry(layer,number),{duration:heroMotionDuration,easing:'linear',fill:'forwards'}))
+  motion.set(layer,{number,anim})
+ }
+ function resize(){
+  for(const layer of layers){const state=motion.get(layer);if(state)state.anim.effect.setKeyframes(geometry(layer,state.number))}
+ }
  function stopRequest(){if(request){request.abort();request=null}}
  function removeLayers(){
   stopRequest();cancelTimer()
   for(const a of animations)a.cancel();animations.clear()
   layers.forEach(l=>{l.getAnimations().forEach(a=>a.cancel());l.remove()});layers=[]
   control?.remove();control=null;article.classList.remove('milano-motion')
-  for(const [i,url] of loaded){if(i)URL.revokeObjectURL(url)}loaded.clear();loaded.set(0,milanoMotionArt[0])
+  for(const [i,url] of loaded){if(i)URL.revokeObjectURL(url)}loaded.clear();loaded.set(0,artPaths[0])
   active=scene=0;started=false;remaining=3000
  }
  function prepare(i){
   if(loaded.has(i)||request||!live())return
   const controller=new AbortController();request=controller
   let blobUrl=''
-  fetch(milanoMotionArt[i],{signal:controller.signal,priority:'low'}).then(r=>{
+  fetch(artPaths[i],{signal:controller.signal,priority:'low'}).then(r=>{
    if(!r.ok)throw Error('Illustration unavailable');return r.blob()
   }).then(async blob=>{
    if(controller.signal.aborted||dead)return
@@ -331,39 +370,42 @@ function startMilanoMotion(article,{detail=false}={}){
    const l=document.createElement('div');l.className='milano-motion-layer';l.setAttribute('aria-hidden','true')
    l.style.zIndex=String(i?-3:-2);l.style.opacity=i?'0':'1';article.prepend(l);layers.push(l)
   }
-  layers[0].style.backgroundImage='url("'+loaded.get(0)+'")';zoom(layers[0])
+  layers[0].style.backgroundImage='url("'+loaded.get(0)+'")';zoom(layers[0],0)
   control=document.createElement('button');control.type='button';control.className='milano-motion-toggle'
   function label(){control.textContent=manualPause?'▶':'Ⅱ';control.setAttribute('aria-label',manualPause?'Starta bildanimation':'Pausa bildanimation');control.setAttribute('aria-pressed',String(manualPause))}
   label();control.onclick=()=>{manualPause=!manualPause;label();sync()};article.append(control)
-  prepare(1);schedule(7000)
+  prepare(1);schedule(heroMotionDuration)
  }
  function tick(){
   if(!live())return
   if(!started){mount();return}
-  const next=(scene+1)%milanoMotionArt.length
+  const next=(scene+1)%artPaths.length
   if(!loaded.has(next)){prepare(next);schedule(500);return}
   const old=layers[active],incoming=layers[1-active]
   incoming.getAnimations().forEach(a=>a.cancel())
+  motion.get(old)?.anim.finish()
   old.style.zIndex='-3';incoming.style.zIndex='-2'
   incoming.style.backgroundImage='url("'+loaded.get(next)+'")'
-  incoming.style.opacity='1';zoom(incoming)
-  track(incoming.animate([{opacity:0},{opacity:1}],{duration:1000,easing:'ease-in-out',fill:'forwards'}))
+  incoming.style.opacity='1';zoom(incoming,next)
+  track(incoming.animate([{opacity:0},{opacity:1}],{duration:180,easing:'ease-in-out',fill:'forwards'}))
   active=1-active;scene=next
-  prepare((scene+1)%milanoMotionArt.length);schedule(7000)
+  prepare((scene+1)%artPaths.length);schedule(heroMotionDuration)
  }
  function sync(){
   if(dead)return
   if(reduced.matches||!surfaceActive()){manualPause=false;removeLayers();return}
   if(!live()){cancelTimer();stopRequest();for(const a of animations)a.pause();return}
   for(const a of animations)if(a.playState==='paused')a.play()
-  if(started)prepare((scene+1)%milanoMotionArt.length)
+  if(started)prepare((scene+1)%artPaths.length)
   if(!timer)schedule(remaining)
  }
  const observer=new IntersectionObserver(entries=>{visible=entries[entries.length-1].isIntersecting&&entries[entries.length-1].intersectionRatio>=.2;sync()},{threshold:[0,.2]})
  observer.observe(article)
+ const resizeObserver=typeof ResizeObserver==='function'?new ResizeObserver(resize):null
+ resizeObserver?.observe(article)
  const homeObserver=new MutationObserver(sync);homeObserver.observe(home,{attributes:true,attributeFilter:['hidden']});homeObserver.observe(dialog,{attributes:true,attributeFilter:['open']})
  document.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',sync)
- return ()=>{dead=true;observer.disconnect();homeObserver.disconnect();document.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);removeLayers()}
+ return ()=>{dead=true;observer.disconnect();resizeObserver?.disconnect();homeObserver.disconnect();document.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);removeLayers()}
 }
 function slide(n){
  stopHeroMotion();stopHeroMotion=()=>{}
@@ -394,7 +436,7 @@ function slide(n){
   article.style.backgroundImage='url("'+s.image+'")'
   get('#hero-credit').textContent='AI-illustration'
   article.dataset.imageReady='true'
-  if(s.id==='2026-Winter')stopHeroMotion=startMilanoMotion(article)
+  stopHeroMotion=startHeroMotion(article,motionScenesFor(s.id,s.image))
  }
  img.onerror=()=>{
   if(token!==imageToken)return
@@ -544,7 +586,7 @@ function readQuickMeta(){
  if(!quickMetaPromise)quickMetaPromise=readArchivePart(preparedArchive.search).then(meta=>{
   if(meta.schema!==1||!Array.isArray(meta.editions)||!Array.isArray(meta.countries)||!Array.isArray(meta.sports)||!meta.prefixes||!Number.isSafeInteger(meta.persons))throw Error('Ogiltigt sökregister')
   for(const [code,name] of meta.countries)if(!nationNames.has(code))nationNames.set(code,name)
-  const countries=[...new Set(meta.countries.map(([code])=>groupNoc(code)))].map(code=>({country:code,kind:'Land',label:countryName(code),alias:osDelegations.alias(code)})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
+  const countries=[...new Set(meta.countries.map(([code])=>groupNoc(code)))].filter(code=>code&&code!=='UNK').map(code=>({country:code,kind:'Land',label:countryName(code),alias:osDelegations.alias(code)})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
   const sports=meta.sports.map(sport=>({sport,kind:'Sport',label:t(sport),alias:sport})).sort((a,b)=>a.label.localeCompare(b.label,'sv'))
   quickSearch=makeSearchIndex(meta.editions,countries,sports)
   return meta
@@ -726,6 +768,11 @@ archiveReady.then(()=>{
  if(request===0&&new URL(location.href).searchParams.get('view')==='stats')return go('history')
  const params=new URL(location.href).searchParams
  const directCountry=groupNoc(params.get('country')?.trim().toUpperCase())
+ if(request===0&&directCountry==='UNK'){
+  const notice=get('#notice');notice.replaceChildren(document.createTextNode('Nation ej belagd: de två arkitekturbidragen vid Stockholm 1912 har inte kunnat knytas till någon nation i IOK:s historiska arkiv. '));
+  for(const p of personIndex.values())if(p.records.some(r=>r.noc==='UNK')){const b=document.createElement('button');b.type='button';b.textContent=p.name;b.onclick=()=>openPersonById(p.id);notice.append(b)}
+  return
+ }
  if(request===0&&directCountry&&Array.from($('favorite').options).some(o=>o.value===directCountry)){
   return selectRow({country:directCountry})
  }
@@ -837,7 +884,7 @@ function rankedFlagRow(countries){
 }
 function setProfileCountries(){
  // Preserve a selected country on season/sport switches, even for an empty combination.
- const options=[...new Set([...profileCountries.map(x=>groupNoc(x.noc)).filter(Boolean),'MIX'])].map(noc=>({noc})).sort((a,b)=>profileNocLabel(a.noc).localeCompare(profileNocLabel(b.noc),'sv')||a.noc.localeCompare(b.noc))
+ const options=[...new Set([...profileCountries.map(x=>groupNoc(x.noc)).filter(code=>code&&code!=='UNK'),'MIX'])].map(noc=>({noc})).sort((a,b)=>profileNocLabel(a.noc).localeCompare(profileNocLabel(b.noc),'sv')||a.noc.localeCompare(b.noc))
  countrySelect.replaceChildren(new Option('Alla länder',''),...options.map(x=>new Option(profileNocLabel(x.noc),x.noc)))
  if(!options.some(x=>x.noc===profileCountry))profileCountry=''
  countrySelect.value=profileCountry
@@ -1159,18 +1206,18 @@ $('detailBody').addEventListener('os-profile',({detail:{records}})=>{
 })
 // The edition detail uses the same pilot and illustrations, only while its dialog is open.
 sheet.textContent+=`.v2 #detailBody .os-host.milano-motion .edition-cover{z-index:-4}
-.v2 #detailBody .milano-motion-layer{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:55% 40%;transform-origin:62% 48%;pointer-events:none}
+.v2 #detailBody .milano-motion-layer{position:absolute;background-size:100% 100%;background-repeat:no-repeat;background-position:0 0;transform-origin:0 0;pointer-events:none}
 .v2 #detailBody .milano-motion-toggle{position:absolute;top:12px;right:12px;min-width:44px;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
-@media(max-width:720px){.v2 #detailBody .milano-motion-layer{background-position:69% 35%}}
 @media(prefers-reduced-motion:reduce){.v2 #detailBody .milano-motion-layer,.v2 #detailBody .milano-motion-toggle{display:none!important}.v2 #detailBody .os-host.milano-motion .edition-cover{z-index:-2}}`
 let stopDetailMotion=()=>{}
 function mountDetailMotion(game){
  stopDetailMotion();stopDetailMotion=()=>{}
- if(editionKey(game)!=='2026-Winter')return
  const hero=$('detailBody').querySelector('.os-host'),cover=hero?.querySelector('img.edition-cover')
  if(!hero||!cover)return
+ const scenes=motionScenesFor(editionKey(game),cover.getAttribute('src'))
+ if(!scenes)return
  let cancelled=false,stop=()=>{}
- function ready(){if(!cancelled&&hero.isConnected&&cover.naturalWidth)stop=startMilanoMotion(hero,{detail:true})}
+ function ready(){if(!cancelled&&hero.isConnected&&cover.naturalWidth)stop=startHeroMotion(hero,scenes,{detail:true})}
  if(cover.complete)ready();else cover.addEventListener('load',ready,{once:true})
  stopDetailMotion=()=>{cancelled=true;cover.removeEventListener('load',ready);stop()}
 }

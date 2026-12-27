@@ -235,3 +235,29 @@ export function editionKey(game){
 export function lookupHero(id,editions){
   return editions.find(game=>editionKey(game)===id)
 }
+
+// Separate, opt-in illustration scenes. Add an edition only after all assets and
+// native-image focal coordinates have been verified; the first is its existing cover.
+// This already-loaded gallery module carries only tiny metadata, never image bytes.
+export const heroMotionScenes = {
+ '2026-Winter': [
+  {src:'./ski.webp',width:1672,height:941,focus:[.856,.262]},
+  {src:'./olympic-heroes/2026-Winter-dolomites.webp',width:1439,height:810,focus:[.748,.615]},
+  {src:'./olympic-heroes/2026-Winter-alpine.webp',width:1439,height:810,focus:[.721,.368]}
+ ],
+ '2024-Summer': [
+  {src:'./olympic-heroes/2024-Summer.webp',width:1440,height:960,focus:[.66,.43]},
+  {src:'./olympic-heroes/2024-Summer-eiffel.webp',width:1439,height:810,focus:[.75,.46]},
+  {src:'./olympic-heroes/2024-Summer-fencing.webp',width:1439,height:810,focus:[.735,.32]}
+ ],
+ '2022-Winter': [
+  {src:'./olympic-heroes/2022-Winter.webp',width:1440,height:960,focus:[.85,.35]},
+  {src:'./olympic-heroes/2022-Winter-ice-ribbon.webp',width:1439,height:810,focus:[.72,.58]},
+  {src:'./olympic-heroes/2022-Winter-speed-skating.webp',width:1439,height:810,focus:[.755,.37]}
+ ],
+ '2020-Summer': [
+  {src:'./olympic-heroes/2020-Summer.webp',width:1440,height:960,focus:[.71,.29]},
+  {src:'./olympic-heroes/2020-Summer-national-stadium.webp',width:1439,height:810,focus:[.75,.58]},
+  {src:'./olympic-heroes/2020-Summer-sprint.webp',width:1439,height:810,focus:[.80,.23]}
+ ]
+}
