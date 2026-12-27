@@ -481,3 +481,9 @@ console.log('IDENTITY MERGE TESTS PASS');
  }
  assert.equal(total,26);console.log('EIGHT WRESTLING EXACT EVENT ROSTERS AND 26 VERIFIED MEDALS, MAKHOV HELD, ATOMIC AND IDEMPOTENT PASS');
 }
+
+{
+ const events=eventGroups.filter(g=>g.year==='2012'&&g.sport==='Athletics'&&["Athletics Women's 800 metres","Athletics Women's 1,500 metres"].includes(g.event));assert.equal(events.length,2);
+ for(const g of events){assert(g.completeMedalRoster&&g.rows.length===5);const rs=g.rows.map(p=>({id:p.id,name:p.name,noc:p.noc,year:g.year,season:g.season,sport:g.sport,event:g.event,medal:p.previousMedal}));const x=clone(rs);assert.deepEqual(applyVerifiedEventReallocations(x,[g]),{updated:5,already:0,unresolved:[]});assert.equal(applyVerifiedEventReallocations(x,[g]).already,5);for(const y0 of [rs.slice(1),[...rs,clone(rs[0])],rs.map((r,i)=>i===0?{...r,noc:'USA'}:r),rs.map((r,i)=>i===0?{...r,medal:'Invalid'}:r),[...rs,{...rs[0],id:'unknown',medal:'Bronze'}]]){let y=clone(y0);assert(applyVerifiedEventReallocations(y,[g]).unresolved.length);assert.deepEqual(y,y0);}}
+ console.log('LONDON 800/1500 EXACT TEN VERIFIED MEDAL CHANGES, ATOMIC AND IDEMPOTENT PASS');
+}

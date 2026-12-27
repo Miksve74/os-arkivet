@@ -2428,5 +2428,122 @@
         "https://www.olympedia.org/results/332597"
       ]
     }
+  },
+  {
+    "year": "2012",
+    "season": "Summer",
+    "sport": "Athletics",
+    "event": "Athletics Women's 800 metres",
+    "resultFile": "2012-summer-athletics-v1.json",
+    "source": "https://www.olympics.com/ioc/news/ioc-executive-board-approves-olympic-medal-diploma-and-medallist-pin-reallocation-for-london-2012-olympic-games",
+    "completeMedalRoster": true,
+    "additionalSources": [
+      "https://worldathletics.org/results/olympic-games/2012/the-xxx-olympic-games-6999193/women/800-metres/final/result",
+      "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/250523-CAS-10535-Arbitral-Award.pdf",
+      "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Guliyev-Set-to-Lose-Olympic-Silver-Medal.pdf",
+      "https://www.teamusa.com/profiles/alysia-montano-907471",
+      "https://www.olympedia.org/results/302378"
+    ],
+    "rows": [
+      {
+        "id": "108532",
+        "name": "Mokgadi Caster Semenya",
+        "supplementName": "Caster Semenya",
+        "noc": "RSA",
+        "previousMedal": "Silver",
+        "medal": "Gold"
+      },
+      {
+        "id": "54227",
+        "name": "Pamela Jelimo (Chelimo)",
+        "supplementName": "Pamela Jelimo",
+        "noc": "KEN",
+        "previousMedal": "Bronze",
+        "medal": "Silver"
+      },
+      {
+        "id": "55486",
+        "name": "Alysia Johnson-Montao",
+        "supplementName": "Alysia Johnson-Montaño",
+        "noc": "USA",
+        "previousMedal": "",
+        "medal": "Bronze"
+      },
+      {
+        "id": "106272",
+        "name": "Mariya Sergeyevna Savinova (-Farnosova)",
+        "supplementName": "Mariya Savinova",
+        "noc": "RUS",
+        "previousMedal": "Gold",
+        "medal": ""
+      },
+      {
+        "id": "95741",
+        "name": "Yekaterina Ivanovna Poistogova (Zavyalova-)",
+        "supplementName": "Yekaterina Poistogova",
+        "noc": "RUS",
+        "previousMedal": "Bronze",
+        "medal": ""
+      }
+    ]
+  },
+  {
+    "year": "2012",
+    "season": "Summer",
+    "sport": "Athletics",
+    "event": "Athletics Women's 1,500 metres",
+    "resultFile": "2012-summer-athletics-v1.json",
+    "source": "https://www.olympics.com/ioc/news/ioc-executive-board-approves-medal-and-diploma-reallocation-for-london-2012-and-paris-2024-olympic-games",
+    "completeMedalRoster": true,
+    "additionalSources": [
+      "https://worldathletics.org/competitions/olympic-games/thexxx-olympic-games-6999193/results/women/1500-metres/final/result",
+      "https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/Annual-report/IOC-Annual-Report-2025.pdf#page=23",
+      "https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/Media_Release_3498.pdf#page=1",
+      "https://worldathletics.org/download/download?filename=55d45fd4-2609-48e0-b88c-87b4539af382.pdf&urlslug=Doping+sanctions+-+News+181#page=1",
+      "https://www.teamusa.com/profiles/shannon-rowbury",
+      "https://www.olympedia.org/results/302391"
+    ],
+    "rows": [
+      {
+        "id": "53459",
+        "name": "Maryam Yusuf Jamal",
+        "supplementName": "Maryam Jamal",
+        "noc": "BRN",
+        "previousMedal": "Bronze",
+        "medal": "Gold"
+      },
+      {
+        "id": "4961",
+        "name": "Abeba Aregawi Gebretsadik",
+        "supplementName": "Abeba Aregawi",
+        "noc": "ETH",
+        "previousMedal": "Bronze",
+        "medal": "Silver"
+      },
+      {
+        "id": "103025",
+        "name": "Shannon Nicole Rowbury",
+        "supplementName": "Shannon Rowbury",
+        "noc": "USA",
+        "previousMedal": "",
+        "medal": "Bronze"
+      },
+      {
+        "id": "16402",
+        "name": "Gamze Bulut",
+        "supplementName": "Gamze Bulut",
+        "noc": "TUR",
+        "previousMedal": "Silver",
+        "medal": ""
+      },
+      {
+        "id": "17338",
+        "name": "Asl akr (-Alptekin)",
+        "supplementName": "Aslı Çakır",
+        "noc": "TUR",
+        "previousMedal": "Gold",
+        "medal": ""
+      }
+    ]
   }
 ]
