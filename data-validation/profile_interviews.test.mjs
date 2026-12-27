@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["141901","Triathlon",["AUS"],"Q24951462","https://embed.acast.com/60a5b24d95de5100127cefbb/60ec389f4b601a001222015f",undefined,"Engelska"],
+ ["155902","Bobsleigh",["AUS"],"Q93392246","https://embed.acast.com/683a559d5b56407fa42c0464/68e4c0a525822f0dae84df81",undefined,"Engelska"],
+ ["148869","Freestyle Skiing",["AUS"],"Q88654994","https://embed.acast.com/683a559d5b56407fa42c0464/68da2d4a136216b12fc2cd18",undefined,"Engelska"],
+ ["142440","Weightlifting",["AUS"],"Q26837740","https://embed.acast.com/683a559d5b56407fa42c0464/68bd3fa61af371182a4a4a40",undefined,"Engelska"],
+ ["14319","Hockey",["AUS"],"Q5451024","https://embed.acast.com/670c97e24973799246a97357/6a28ff80427484b4a476680c",undefined,"Engelska"],
+ ["16006","Cycling",["AUS"],"Q2939976","https://embed.acast.com/e19ddd59-6a7c-48ff-9422-4464825162c6/61fa0be788b0700013da55cb",undefined,"Engelska"],
  ["144126","Snowboarding",["AUS"],"Q111051125","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/62d022a19a5b2a0012673dd1",undefined,"Engelska"],
  ["5820","Triathlon",["AUS"],"Q141483","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/666aae7d38d6e40012d78c73",undefined,"Engelska"],
  ["4163","Hockey",["AUS"],"Q6836903","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/64759b49d63cd60012516db7",undefined,"Engelska"],

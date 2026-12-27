@@ -70,7 +70,10 @@ const verifiedFilms=[
  // Mikael confirmed actual playback of these exact originals at 18:30:50 CET, 26 Dec 2026.
  ["1980-Winter","gUF2ptVA-eE","Lake Placid 1980 – Eric Heidens fem OS-guld","Olympic Games blickar tillbaka på Heidens historiska fem guld på skridsko, från 500 till 10 000 meter.","Historisk idrottarberättelse","Olympic Games · YouTube"],
  ["1968-Winter","ue11XBp2l-M","Grenoble 1968 – Jean-Claude Killys tre OS-guld","Olympic Games visar Killys tre alpina guld i störtlopp, slalom och storslalom.","Historisk idrottarberättelse","Olympic Games · YouTube"],
- ["2008-Summer","3o7I0FxFNeQ","Peking 2008 – Michael Phelps åtta OS-guld","Olympic Games samlar Phelps alla åtta guldlopp i Peking, både individuella lopp och stafetter.","Olympisk återblick","Olympic Games · YouTube"]
+ ["2008-Summer","3o7I0FxFNeQ","Peking 2008 – Michael Phelps åtta OS-guld","Olympic Games samlar Phelps alla åtta guldlopp i Peking, både individuella lopp och stafetter.","Olympisk återblick","Olympic Games · YouTube"],
+ // Mikael confirmed both exact uploads playing 27 Dec 2026 20:20:55 CET.
+ ["1972-Summer","QeooFT4PtnU","München 1972 – damernas grenfinaler i gymnastik","Olympic Games visar damernas individuella grenfinaler i artistisk gymnastik i sin helhet.","Historisk tävlingsfilm","Olympic Games · YouTube"],
+ ["1994-Winter","5iws7ipjLHA","Lillehammer 1994 – Johann Olav Koss tre världsrekord","Olympic Games blickar tillbaka på Koss tre guld och världsrekord på 1 500, 5 000 och 10 000 meter.","Historisk idrottarberättelse","Olympic Games · YouTube"]
 ]
 const editions=new Map(heroGames.map(g=>[g.id,g]))
 editions.set('1956-Equestrian',{id:'1956-Equestrian',city:'Stockholm',year:'1956',season:'Summer'})

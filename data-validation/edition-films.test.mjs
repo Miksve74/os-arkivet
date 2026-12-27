@@ -196,3 +196,27 @@ for(const event of ['Skiathlon (20 kilometres)','Sprint (Classical)','10 kilomet
 }
 assert.equal(all.filter(x=>x.kind==='clip'&&x.year===2026&&x.sport==='Cross Country Skiing').length,6)
 console.log('PASS withdrawn shared 2026 source; all six women XC clips preserved')
+
+
+// Both exact uploads confirmed playing by Mikael on 27 Dec 2026 20:20:55 CET.
+for(const [edition,id] of [['1972-Summer','QeooFT4PtnU'],['1994-Winter','5iws7ipjLHA']]){
+ const f=films.find(x=>x.id===id);assert.deepEqual(f.editionIds,[edition]);assert.equal(f.start,0)
+ assert.equal(all.filter(x=>x.id===id).length,1);assert.equal(f.kind,'documentary')
+ assert(filmsForEdition(edition).some(x=>x.id===id))
+ assert(filterMedia(all,{kind:'documentary',edition:f.edition}).some(x=>x.id===id))
+ assert(!filterMedia(all,{kind:'clip'}).some(x=>x.id===id))
+ const root=new Element('main'),ui=mountEditionFilms(root,edition)
+ const [_,grid,player]=root.children[0].children
+ const index=filmsForEdition(edition).findIndex(x=>x.id===id)
+ assert(player.hidden);grid.children[index].onclick()
+ assert.equal(new URL(player.children[1].src).pathname,'/embed/'+id)
+ ui.close();assert(player.hidden);assert.equal(player.children.length,0)
+ select.value=f.edition;select.onchange();assert(titles().includes(f.title))
+}
+assert(sorted.findIndex(f=>f.id==='5iws7ipjLHA')<sorted.findIndex(f=>f.id==='QeooFT4PtnU'))
+const kossResults=JSON.parse(readFileSync(new URL('../public/results/1994-winter-speed-skating-v1.json',import.meta.url)))
+const kossGolds=kossResults.events.flatMap(e=>e.rows.filter(r=>r.id==='63061'&&r.noc==='NOR'&&r.rank===1&&r.medal==='Gold').map(r=>[e.event,r.time]))
+assert.deepEqual(new Map(kossGolds),new Map([["Speed Skating Men's 5,000 metres","6:34.96"],["Speed Skating Men's 1,500 metres","1:51.29"],["Speed Skating Men's 10,000 metres","13:30.55"]]))
+const gym=JSON.parse(readFileSync(new URL('../public/results/1972-summer-gymnastics-v1.json',import.meta.url)))
+for(const [name,id] of [['Balance Beam','62738'],['Floor Exercise','62738'],['Uneven Bars','53861'],['Horse Vault','53861']])assert(gym.events.find(e=>e.event==="Gymnastics Women's "+name).rows.some(r=>r.id===id&&r.rank===1&&r.medal==='Gold'))
+console.log('PASS two 27 Dec owner-confirmed official films: shared Media and edition cards, lazy exact iframe, descending year and multi-event scope')
