@@ -3401,7 +3401,7 @@
       "reasons": [
         "raw_name_collision"
       ],
-      "registry_present": false,
+      "registry_present": true,
       "status": "open"
     },
     "HUN:117640": {
@@ -3442,7 +3442,7 @@
       "reasons": [
         "ambiguous_reference"
       ],
-      "registry_present": false,
+      "registry_present": true,
       "status": "open"
     },
     "HUN:117892": {
@@ -3610,7 +3610,7 @@
       "reasons": [
         "raw_name_collision"
       ],
-      "registry_present": false,
+      "registry_present": true,
       "status": "open"
     },
     "HUN:121395": {
@@ -12533,5 +12533,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-27T19:03:15.835771+00:00"
+  "updated": "2026-12-27T19:51:44.784048+00:00"
 }
