@@ -30914,6 +30914,100 @@
         }
       ],
       "verifiedDate": "2026-12-27"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "155355",
+      "displayName": "Stacey Waaka",
+      "sex": "F",
+      "birthDate": "1995-11-03",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "145753",
+        "url": "https://www.olympedia.org/athletes/145753"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/145753",
+          "evidence": "One athlete born Papakura 1995-11-03, both names, two gold medals and two Olympic starts."
+        },
+        {
+          "url": "https://olympic.org.nz/athletes/stacey-waaka",
+          "evidence": "New Zealand Olympic Committee documents both Olympic golds and the names Stacey Fluhler at Tokyo and Stacey Waaka at Paris."
+        },
+        {
+          "url": "https://www.world.rugby/news/570058/rugby-india-harnesses-power-of-unstoppable-women?lang=ja",
+          "evidence": "World Rugby explicitly connects Stacey Fluhler and her maiden name Waaka."
+        },
+        {
+          "url": "https://www.allblacks.com/players/stacey-waaka",
+          "evidence": "New Zealand Rugby confirms both Olympic gold medals."
+        }
+      ],
+      "aliases": [
+        "Stacey Waaka",
+        "Stacey Fluhler",
+        "Stacey Fluhler (née Waaka)"
+      ],
+      "members": [
+        {
+          "id": "152911",
+          "names": [
+            "Stacey Fluhler"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "NZL",
+              "Rugby Sevens"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Rugby Sevens",
+              "event": "Rugby Sevens Rugby Sevens, Women",
+              "age": "24.0",
+              "height": "170.0",
+              "weight": "",
+              "team": "NZL",
+              "noc": "NZL",
+              "medal": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "155355",
+          "names": [
+            "Stacey Waaka"
+          ],
+          "scopes": [
+            [
+              "2024",
+              "Summer",
+              "NZL",
+              "Rugby Sevens"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Rugby Sevens",
+              "event": "Rugby Sevens Rugby Sevens, Women",
+              "age": "28.0",
+              "height": "170.0",
+              "weight": "",
+              "team": "NZL",
+              "noc": "NZL",
+              "medal": "Gold"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-27"
     }
   ]
 }
