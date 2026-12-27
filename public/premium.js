@@ -844,6 +844,7 @@ archiveReady.then(()=>{
   if(target.person){
    const id=target.person.startsWith('id:')?'id:'+(verifiedProfileIds.get(target.person.slice(3))||target.person.slice(3)):target.person
    if(personIndex.has(id)){openPersonById(id);return}
+   if(showPortelaChoice(id))return;
   }else if(target.edition){
    const game=lookupHero(target.edition,[...editions,...upcomingGames])
    if(game){openGame(game);return}
@@ -883,6 +884,15 @@ function queuePortrait(card){
  if(!item)return
  portraitTasks.delete(card);portraitQueue.push(item);pumpPortraits()
 }
+function showPortelaChoice(id){
+ // The old mixed ID belongs to two distinct athletes; never silently redirect it.
+ if(id!=='id:142053'||personIndex.has(id))return false;
+ const choices=[['id:96293','ESP',8,1],['id:96292','POR',7,2]];
+ if(!choices.every(([key,noc,count,moved])=>{const p=personIndex.get(key);return p?.name==='Teresa Portela'&&p.records.length===count&&p.records.every(r=>r.noc===noc&&r.sport==='Canoeing')&&p.records.filter(r=>r.sourceAthleteId==='142053').length===moved}))return false;
+ const notice=get('#notice');notice.replaceChildren(document.createTextNode('Två idrottare heter Teresa Portela. Välj profil: '));
+ for(const [key,noc] of choices){const b=document.createElement('button');b.type='button';b.textContent='Teresa Portela · '+countryName(noc);b.onclick=()=>{notice.textContent='';openPersonById(key)};notice.append(b)}
+ return true;
+}
 async function openRankedProfile(id){
  closeList();drawer(false);if(worldMapActive)closeWorldMap()
  const canonical=()=>id.startsWith('id:')?'id:'+(verifiedProfileIds.get(id.slice(3))||id.slice(3)):id;
@@ -893,7 +903,7 @@ async function openRankedProfile(id){
   await archiveLoadPromise()
   if(pending!==request)return
   if(personIndex.has(canonical())){notice.textContent='';openPersonById(canonical())}
-  else notice.textContent='Profilen kunde inte öppnas. Försök igen efter en omladdning.'
+  else if(!showPortelaChoice(id))notice.textContent='Profilen kunde inte öppnas. Försök igen efter en omladdning.'
  }catch{if(pending===request)notice.textContent='Arkivet kunde inte läsas in. Försök igen efter en omladdning.'}
 }
 function profileRail(){return topRail}
