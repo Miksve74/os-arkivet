@@ -329,12 +329,11 @@ function edition(body,{game,city,coordinates,venueText}){
     nav.append(btn)
   }
   if(nav.childElementCount)hero.after(nav)
-  if(venue)Promise.all([import('./edition-regional-map.mjs'),import('./edition-reviewed-history.mjs')]).then(([m,h])=>{
+  if(venue)Promise.all([import('./edition-regional-map.mjs'),import('./edition-reviewed-history.mjs'),import('./edition-locality-sports.mjs').catch(()=>null)]).then(([m,h,s])=>{
     if(!hero.isConnected)return
     const reviewed=h.editionReviewedHistory[key]
     if(reviewed&&history){const intro=history.querySelector('p:not(.note)');if(intro)intro.textContent=reviewed.text;const note=history.querySelector('p.note');if(note)note.textContent=reviewed.credit}
-    const section=m.renderEditionRegionalMap({game,city:city(game),coordinates,venueText:reviewed?'':venueText,localities:reviewed?.localities||[],complete:reviewed?.complete===true})
-    if(reviewed?.pointNote){const note=section.querySelector('p.note:last-child');if(note)note.textContent=reviewed.pointNote+' Karta: Natural Earth (public domain).'}
+    const section=m.renderEditionRegionalMap({game,city:city(game),coordinates,venueText:reviewed?'':venueText,localities:reviewed?.localities||[],complete:reviewed?.complete===true,pointNote:reviewed?.pointNote,geographicSources:reviewed?.sources||[],localityDetails:s?.editionLocalityDetails?.[key]||null})
     if(section&&hero.isConnected){section.style.borderTop='0';section.style.marginTop='0';section.style.paddingTop='0';venue.replaceChildren(section)}
   }).catch(()=>{if(venue.isConnected)venue.append(element('p','','Kartdata kunde inte hämtas.'))})
 }

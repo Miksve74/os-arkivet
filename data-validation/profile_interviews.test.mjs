@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["156100","Rowing",["IRL"],"Q67184118","https://embed.acast.com/65dfc9aad88a940015a09a29/6797c8bf673aa382e1f37a3a",undefined,"Engelska"],
+ ["77280","Athletics",["IRL"],"Q16210935","https://embed.acast.com/627a4061fcc96b001545ab65/6648a1688318220012a3d0b1",undefined,"Engelska"],
+ ["139584","Athletics",["IRL"],"Q105782960","https://embed.acast.com/0c370797-6ccc-4bf6-8b89-44691a8c4682/7c7ae3f3-66cb-4d41-b8c7-d8d1f0ddfb18",undefined,"Engelska"],
  ["149657","Skeleton",["ISR"],"Q111476520","https://embed.acast.com/65fb90054876ab0016b7cb76/67bf86a89f453431220f4fd0",undefined,"Engelska"],
  ["156210","Rowing",["IRL"],"Q61722216","https://embed.acast.com/639c3b8ebcab760012fb6a72/6aa169a3156a52f88076025f",undefined,"Engelska"],
  ["145743","Athletics",["USA"],"Q69523041","https://embed.acast.com/5e62956f2a3a569c7ad19425/6963a79b88da0c07c13aa187",undefined,"Engelska"],

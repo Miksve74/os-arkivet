@@ -30781,6 +30781,80 @@
         }
       ],
       "verifiedDate": "2026-12-27"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "136370",
+      "displayName": "Chris Spring",
+      "sex": "M",
+      "birthDate": "1984-03-06",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "118629",
+        "url": "https://www.olympedia.org/athletes/118629"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/118629",
+          "evidence": "Exact one athlete born Darwin 1984-03-06, four Games, seven matching official event ranks, identical metrics."
+        },
+        {
+          "url": "https://olympic.ca/team-canada/christopher-spring/",
+          "evidence": "Canadian Olympic Committee explicitly records Australia 2010 and Canada 2014/2018/2022, citizenship and all seven event ranks."
+        },
+        {
+          "url": "https://www.bobsleighcanadaskeleton.ca/en/news/?id=612",
+          "evidence": "Federation confirms four Olympic Games and Canada three later editions."
+        }
+      ],
+      "aliases": [
+        "Chris Spring",
+        "Christopher Spring",
+        "Christopher \"Chris\" Spring"
+      ],
+      "members": [
+        {
+          "id": "113973",
+          "names": [
+            "Christopher \"Chris\" Spring"
+          ],
+          "scopes": [
+            [
+              "2010",
+              "Winter",
+              "AUS",
+              "Bobsleigh"
+            ],
+            [
+              "2014",
+              "Winter",
+              "CAN",
+              "Bobsleigh"
+            ]
+          ]
+        },
+        {
+          "id": "136370",
+          "names": [
+            "Chris Spring"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "CAN",
+              "Bobsleigh"
+            ],
+            [
+              "2022",
+              "Winter",
+              "CAN",
+              "Bobsleigh"
+            ]
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-27"
     }
   ]
 }

@@ -123,35 +123,184 @@ function svgMap(f,name){
   }
   return map;
 }
+export function editionWorldMarkers(model){
+  // Each region marker is anchored to its first documented locality, not an
+  // invented geographic centre. Remote clusters remain individually visible.
+  return model.frames.map(f=>{
+    const p=f.points[0]?.p;
+    if(!p||!valid(p.coord))return null;
+    return {name:p.name,coord:p.coord.slice(),count:f.points.length,
+      x:(p.coord[1]+180)*2,y:(90-p.coord[0])*2};
+  }).filter(Boolean);
+}
+export function localityPopupData(details,place){
+  // Exact edition-locality key only. Never infer from an alias or another OS.
+  if(!details||!place||!Object.hasOwn(details,place))return null;
+  const row=details[place];
+  if(!Array.isArray(row?.sports)||!row.sports.length||!Array.isArray(row?.venues)||!row.venues.length)return null;
+  return row;
+}
+const mapStyle=`
+#edition-regional-map{min-width:0;scroll-margin-top:65px;color:#183a50}
+#edition-regional-map [hidden]{display:none!important}
+#edition-regional-map .edition-map-visual{margin:10px 0;min-width:0;clear:both;display:flow-root}
+#edition-regional-map button{float:none}
+#edition-regional-map .edition-localities{clear:both}
+#edition-regional-map button.edition-map-world{position:relative;display:block;width:100%;margin:0;padding:0;border:1px solid #dfe6ee;border-radius:12px;background:#eaf2f8;overflow:hidden;text-align:left;cursor:pointer}
+#edition-regional-map .edition-map-world svg{display:block;width:100%;height:auto;max-height:380px}
+#edition-regional-map .edition-map-zoom{position:absolute;bottom:10px;right:10px;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 13px;border:1px solid #d9e3ed;border-radius:9px;background:#fff;color:#143a53;font:700 14px/1.2 Arial,sans-serif;box-shadow:0 3px 14px #173a5223;white-space:nowrap}
+#edition-regional-map .edition-map-icon{font-size:20px;line-height:1;font-weight:600}
+#edition-regional-map .edition-map-zoomout{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #d9e3ed;border-radius:9px;background:#fff;color:#143a53;font:700 14px/1.2 Arial,sans-serif;cursor:pointer}
+#edition-regional-map .edition-map-region[data-entering]{animation:edition-map-reveal .24s ease-out}
+@keyframes edition-map-reveal{from{opacity:.65;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#edition-regional-map .edition-map-region[data-entering]{animation:none}}
+#edition-regional-map .edition-map-region figure{margin:8px 0;min-width:0}
+#edition-regional-map .edition-map-region figcaption{font-size:12px;color:#546879;margin:4px 0 0}
+#edition-regional-map .edition-localities{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:7px;min-width:0}
+#edition-regional-map .edition-localities>li{min-width:0;margin:0;padding:0}
+#edition-regional-map :is(.edition-locality-card,.edition-locality-static){box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;min-height:44px;margin:0;padding:8px 10px;border:1px solid #dfe6ee;border-radius:9px;background:#f8fafb;color:#183a50;text-align:left;white-space:normal;font:inherit;line-height:1.3}
+#edition-regional-map button.edition-locality-card{cursor:pointer}
+#edition-regional-map .edition-locality-card:hover{background:#eaf2f8;border-color:#95b4c8}
+#edition-regional-map .edition-map-badge{display:grid;place-items:center;min-width:25px;height:25px;border-radius:50%;background:#173a52;color:#fff;font-size:12px;font-weight:700;flex:none}
+#edition-regional-map .edition-locality-name{min-width:0;overflow-wrap:anywhere;flex:1}
+#edition-regional-map .edition-locality-arrow{flex:none;color:#466d84;font-size:20px;line-height:1}
+#edition-regional-map .edition-map-small{display:block;font-size:11px;color:#546879;font-weight:600;margin-top:3px}
+#edition-regional-map .edition-map-info{margin-top:8px;font-size:12px;line-height:1.5;color:#546879;overflow-wrap:anywhere}
+#edition-regional-map .edition-map-info summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;min-height:44px;color:#315b74;font:700 13px/1.3 Arial,sans-serif;list-style:none;padding:0}
+#edition-regional-map .edition-map-info summary::-webkit-details-marker{display:none}
+#edition-regional-map .edition-map-info summary::before{content:'i';width:19px;height:19px;display:grid;place-items:center;border:1px solid #92aabc;border-radius:50%;font:700 12px/1 Arial,sans-serif}
+#edition-regional-map .edition-map-info p{margin:4px 0;line-height:1.5}
+#edition-regional-map .edition-map-sources{margin:6px 0;padding-left:17px;font-size:11px;overflow-wrap:anywhere;color:#546879}
+#edition-regional-map button:focus-visible,#edition-regional-map summary:focus-visible{outline:2px solid #166598;outline-offset:3px}
+#edition-locality-dialog{position:fixed;inset:0;margin:auto!important;width:min(92vw,480px)!important;max-width:calc(100vw - 20px)!important;max-height:min(85dvh,680px)!important;box-sizing:border-box;padding:0!important;border:1px solid #d1dce9;border-radius:14px;background:#fff;color:#183a50;box-shadow:0 16px 70px #071b3955;overflow:hidden;font:15px/1.4 Arial,sans-serif;text-align:left}
+#edition-locality-dialog[open]{display:flex;flex-direction:column}
+#edition-locality-dialog::backdrop{background:#081b3680}
+#edition-locality-dialog .edition-locality-header{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #dbe5ed;background:#fff}
+#edition-locality-dialog .edition-locality-title{display:flex;gap:8px;align-items:center;min-width:0;margin:0;font:750 19px/1.25 Arial,sans-serif;color:#143a53;overflow-wrap:anywhere}
+#edition-locality-dialog .edition-locality-title span:last-child{min-width:0;overflow-wrap:anywhere}
+#edition-locality-dialog .edition-locality-close{flex:none;min-height:44px;min-width:44px;margin:0;padding:7px 10px;border:1px solid #dbe5ed;border-radius:8px;background:#f7fafc;color:#143a53;cursor:pointer;font:700 14px/1.2 Arial,sans-serif}
+#edition-locality-dialog .edition-locality-content{padding:14px 16px 16px;min-width:0;overflow:auto;overscroll-behavior:contain}
+#edition-locality-dialog .edition-locality-sports{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px;list-style:none;padding:0}
+#edition-locality-dialog .edition-locality-sports li{border-radius:16px;background:#e8f1f6;color:#214b64;padding:4px 8px;font-size:12px;font-weight:700}
+#edition-locality-dialog h4{margin:0 0 5px;color:#315b74;font:700 13px/1.3 Arial,sans-serif}
+#edition-locality-dialog .edition-locality-venues{padding:0;margin:0;list-style:none}
+#edition-locality-dialog .edition-locality-venues li{margin:0;padding:9px 0;border-bottom:1px solid #e6edf2;overflow-wrap:anywhere}
+#edition-locality-dialog .edition-locality-venues li:last-child{border-bottom:0}
+#edition-locality-dialog .edition-locality-venues strong{display:block;font-size:14px;line-height:1.3}
+#edition-locality-dialog .edition-locality-venues small{display:block;font-size:12px;color:#546879;margin-top:3px}
+#edition-locality-dialog .edition-map-small{margin:0 0 10px}
+`;
+function worldMap(model){
+  const map=svg('svg',{viewBox:`0 0 ${BASE_W} ${BASE_H}`,'aria-hidden':'true',focusable:'false'});
+  map.append(svg('image',{href:'./olympic-world.svg',x:0,y:0,width:BASE_W,height:BASE_H,'aria-hidden':'true'}));
+  for(const marker of editionWorldMarkers(model)){
+    // Draw the documented region's anchor on the globe. Multiple rings
+    // distinguish remote clusters without inventing city positions.
+    const group=svg('g');group.append(svg('title',{},marker.name+' · '+marker.count+' orter'));
+    group.append(svg('circle',{cx:marker.x,cy:marker.y,r:17,fill:'#fff',opacity:'.65'}));
+    group.append(svg('circle',{cx:marker.x,cy:marker.y,r:11,fill:'#173a52',stroke:'#fff','stroke-width':3}));
+    group.append(svg('circle',{cx:marker.x,cy:marker.y,r:3,fill:'#fff'}));
+    map.append(group);
+  }
+  return map;
+}
+function mapInfo(label,text,sources=[]){
+  const details=node('details',{class:'edition-map-info'});
+  details.append(node('summary',{},label));
+  if(text)details.append(node('p',{},text));
+  const links=[...new Set(sources.filter(x=>typeof x==='string'&&/^https:\/\//.test(x)))];
+  if(links.length){
+    const list=node('ul',{class:'edition-map-sources'});
+    // Keep references selectable without sending visitors out of the OS view.
+    for(const src of links)list.append(node('li',{},src));
+    details.append(list);
+  }
+  return details;
+}
+function badge(p){return node('span',{class:'edition-map-badge','aria-hidden':'true'},p.number)}
+function createLocalityPopup(section){
+  const dialog=node('dialog',{id:'edition-locality-dialog','aria-labelledby':'edition-locality-heading'});
+  const header=node('div',{class:'edition-locality-header'}),title=node('h3',{id:'edition-locality-heading',class:'edition-locality-title'});
+  const close=node('button',{type:'button',class:'edition-locality-close','aria-label':'Stäng ortsinformation'},'Stäng ×');
+  const content=node('div',{class:'edition-locality-content'});
+  header.append(title,close);dialog.append(header,content);section.append(dialog);
+  let opener=null;
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('cancel',e=>{e.preventDefault();e.stopPropagation();dialog.close()});
+  dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();dialog.close()}});
+  dialog.addEventListener('close',()=>{if(opener?.isConnected)opener.focus({preventScroll:true});opener=null;content.replaceChildren()});
+  dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()});
+  return (p,entry,button)=>{
+    if(dialog.open)return;
+    opener=button;title.replaceChildren();if(p.number)title.append(badge(p));title.append(node('span',{},p.name));content.replaceChildren();
+    if(entry.complete!==true)content.append(node('p',{class:'edition-map-small'},'Verifierat urval'));
+    const sports=node('ul',{class:'edition-locality-sports','aria-label':'Idrotter'});
+    for(const sport of entry.sports)sports.append(node('li',{},sport));content.append(sports);
+    content.append(node('h4',{},'Tävlingsplatser'));
+    const venues=node('ul',{class:'edition-locality-venues'});
+    for(const v of entry.venues){const li=node('li');li.append(node('strong',{},v.name),node('small',{},v.sports.join(' · ')));venues.append(li)}
+    content.append(venues);
+    const info=[p.kind&&p.kind!=='Tävlingsort'?'Kartpunkt: '+p.kind+'.':'',entry.note||''].filter(Boolean).join(' ');
+    content.append(mapInfo('Källor och avgränsning',info,[p.source,...(entry.sources||[]),...entry.venues.map(v=>v.source)]));
+    dialog.showModal();content.scrollTop=0;close.focus({preventScroll:true});
+  }
+}
 export function renderEditionRegionalMap(options={}){
   const model=editionRegionalMapModel(options),section=node('section',{id:'edition-regional-map',class:'edition-regional-map',tabindex:'-1','aria-labelledby':'edition-regional-map-title'});
   section.style.cssText='min-width:0;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #dfe6ee;scroll-margin-top:65px';
-  section.append(node('h3',{id:'edition-regional-map-title'},model.cancelled?'Planerad värdort':'Tävlingsorter'));
-  for(const f of model.frames){
-    const figure=node('figure');figure.style.cssText='margin:10px 0;min-width:0';
-    figure.append(svgMap(f,model.name));section.append(figure);
-  }
-  if(!model.frames.length){
-    section.append(node('p',{class:'note'},'Kartposition saknas för denna upplaga.'));
-  }
+  section.append(node('style',{},mapStyle),node('h3',{id:'edition-regional-map-title'},model.cancelled?'Planerad värdort':'Tävlingsorter'));
+  if(model.frames.length){
+    const visual=node('div',{class:'edition-map-visual'});
+    const world=node('button',{class:'edition-map-world',type:'button','aria-label':'Zooma in till regional karta för '+model.name,'aria-expanded':'false','aria-controls':'edition-map-region'});
+    world.append(worldMap(model));
+    const zoomLabel=node('span',{class:'edition-map-zoom'});zoomLabel.append(node('span',{class:'edition-map-icon','aria-hidden':'true'},'+'),node('span',{},'Zooma in'));world.append(zoomLabel);
+    const region=node('div',{id:'edition-map-region',class:'edition-map-region',hidden:''});
+    const back=node('button',{type:'button',class:'edition-map-zoomout','aria-label':'Zooma ut till världskartan'});
+    back.append(node('span',{class:'edition-map-icon','aria-hidden':'true'},'−'),node('span',{},'Världskarta'));
+    region.append(back);
+    // Construct the exact regional views only once the overview is opened.
+    let built=false;
+    world.addEventListener('click',()=>{
+      if(!built){
+        for(const f of model.frames){
+          const figure=node('figure');figure.append(svgMap(f,model.name));
+          if(model.frames.length>1)figure.append(node('figcaption',{},f.points[0].p.name+' · '+f.points.length+(f.points.length===1?' ort':' orter')));
+          region.append(figure);
+        }
+        built=true;
+      }
+      world.setAttribute('aria-expanded','true');world.hidden=true;region.hidden=false;region.setAttribute('data-entering','');back.focus({preventScroll:true});
+    });
+    region.addEventListener('animationend',()=>region.removeAttribute('data-entering'));
+    back.addEventListener('click',()=>{region.hidden=true;region.removeAttribute('data-entering');world.hidden=false;world.setAttribute('aria-expanded','false');world.focus({preventScroll:true})});
+    visual.append(world,region);section.append(visual);
+  }else section.append(node('p',{class:'edition-map-small'},'Kartposition saknas för denna upplaga.'));
   const rows=model.known.concat(model.unlocated);
   if(rows.length){
     const list=node('ul',{class:'edition-localities','aria-label':'Värdorter och dokumenterade tävlingsorter'});
-    list.style.cssText='list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:7px;min-width:0';
+    const hasPopup=rows.some(p=>localityPopupData(options.localityDetails,p.name));
+    const popup=hasPopup?createLocalityPopup(section):null;
     for(const p of rows){
-      const li=node('li');li.style.cssText='display:flex;gap:8px;align-items:center;padding:8px 10px;border:1px solid #dfe6ee;border-radius:8px;color:#183a50;min-width:0;background:#f8fafb';
-      if(p.number){const badge=node('span',{'aria-hidden':'true'},p.number);badge.style.cssText='display:grid;place-items:center;min-width:25px;height:25px;border-radius:50%;background:#173a52;color:#fff;font-size:12px;font-weight:700;flex:none';li.append(badge);}
-      const text=node('span');text.style.cssText='min-width:0;overflow-wrap:anywhere';text.append(node('strong',{},p.name));const meta=node('small',{},p.kind+(p.coord?'':' · kartposition saknas'));meta.style.cssText='display:block;color:#546a7b;font-size:11px';text.append(meta);li.append(text);list.append(li);
+      const li=node('li'),entry=localityPopupData(options.localityDetails,p.name);
+      const card=entry?node('button',{type:'button',class:'edition-locality-card','aria-haspopup':'dialog','aria-controls':'edition-locality-dialog'}):node('div',{class:'edition-locality-static'});
+      if(p.number)card.append(badge(p));
+      const text=node('span',{class:'edition-locality-name'});text.append(node('strong',{},p.name));
+      if(entry&&entry.complete!==true)text.append(node('small',{class:'edition-map-small'},'Urval'));
+      else if(!p.coord)text.append(node('small',{class:'edition-map-small'},'Kartposition saknas'));
+      card.append(text);
+      if(entry){card.append(node('span',{class:'edition-locality-arrow','aria-hidden':'true'},'›'));card.addEventListener('click',()=>popup(p,entry,card))}
+      li.append(card);list.append(li);
     }
     section.append(list);
   }
   if(model.venues.length){
     section.append(node('h4',{},'Dokumenterade arenor och tävlingsplatser (urval)'));
     const list=node('ul',{class:'edition-venue-list'});list.style.cssText='margin:8px 0 12px;padding-left:22px;line-height:1.55;overflow-wrap:anywhere';
-    for(const name of model.venues)list.append(node('li',{},name));
-    section.append(list);
+    for(const name of model.venues)list.append(node('li',{},name));section.append(list);
   }
-  const note=node('p',{class:'note'},(model.complete?'Kartpunkterna visar ortscentra, inte enskilda arenor.':'Visar kända orter och dokumenterade platser. Listan är ett urval och kartpunkterna visar ungefärliga ortscentra.')+(model.frames.length?' Karta: Natural Earth (public domain).':''));
-  section.append(note);
+  const fallback=model.complete?'Kartpunkterna är representativa platser.':'Visar kända orter och dokumenterade platser. Listan är ett urval och kartpunkterna visar ungefärliga ortscentra.';
+  const info=(options.pointNote||fallback)+(model.frames.length?' Karta: Natural Earth (public domain).':'');
+  if(!model.complete&&rows.length)section.append(node('p',{class:'edition-map-small'},'Urval av dokumenterade orter'));
+  section.append(mapInfo('Kartinfo',info,[...(options.geographicSources||[]),...rows.map(p=>p.source)]));
   return section;
 }

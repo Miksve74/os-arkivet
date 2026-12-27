@@ -55,3 +55,48 @@ test('all reviewed maps use exclusively the documented points; unreviewed host f
  const fallback=editionRegionalMapModel({game:{city:'Generic test host'},city:'Generic test host',coordinates:{'Generic test host':[0,0]}});
  assert.equal(fallback.known.length,1);assert.equal(fallback.complete,false);
 });
+
+import {editionWorldMarkers,localityPopupData} from '../public/edition-regional-map.mjs';
+import {editionLocalityDetails as detailData} from '../public/edition-locality-sports.mjs';
+test('world overview has one marker per documented regional frame including remote clusters',()=>{
+ let frames=0,points=0;
+ for(const [id,entry] of Object.entries(data)){
+  const model=editionRegionalMapModel({localities:entry.localities,complete:entry.complete}),markers=editionWorldMarkers(model);
+  assert.equal(markers.length,model.frames.length,id);
+  assert.equal(markers.reduce((sum,m)=>sum+m.count,0),model.known.length,id);
+  for(const marker of markers){
+   assert.ok(model.known.some(p=>p.name===marker.name&&p.coord[0]===marker.coord[0]&&p.coord[1]===marker.coord[1]),id+' exact anchor');
+   assert.ok(marker.x>=0&&marker.x<=720&&marker.y>=0&&marker.y<=360,id+' marker bounds');
+  }
+  frames+=markers.length;points+=model.known.length;
+ }
+ assert.equal(frames,59);assert.equal(points,429);
+ const paris=editionWorldMarkers(editionRegionalMapModel({localities:data['2024-Summer'].localities}));
+ assert.equal(paris.length,2);assert.ok(paris.some(p=>p.name.includes('Tahiti')&&p.count===1));
+ assert.equal(editionWorldMarkers(editionRegionalMapModel({localities:data['1984-Summer'].localities})).length,2);
+});
+test('all locality popup records match exact edition+locality, sourced arenas and sport unions only',()=>{
+ let venues=0,complete=0,partial=0,localities=0;
+ assert.deepEqual(Object.keys(detailData).sort(),Object.keys(data).sort());
+ for(const [id,entry] of Object.entries(data)){
+  const details=detailData[id];
+  assert.deepEqual(Object.keys(details).sort(),entry.localities.map(p=>p.name).sort(),id);
+  for(const p of entry.localities){
+   const record=localityPopupData(details,p.name);
+   assert.ok(record,id+' '+p.name);
+   assert.equal(typeof record.complete,'boolean');
+   assert.ok(record.sources.length,id+' '+p.name+' sources');
+   const sports=new Set(record.venues.flatMap(v=>v.sports));
+   assert.deepEqual([...sports].sort(),[...record.sports].sort(),id+' '+p.name+' exact sport union');
+   for(const v of record.venues){assert.ok(v.name.trim()&&v.sports.length);assert.equal(new URL(v.source).protocol,'https:')}
+   for(const src of record.sources)assert.equal(new URL(src).protocol,'https:');
+   localities++;venues+=record.venues.length;if(record.complete)complete++;else partial++;
+  }
+ }
+ assert.equal(localities,429);assert.equal(venues,993);assert.equal(complete,365);assert.equal(partial,64);
+ assert.equal(localityPopupData(detailData['2026-Winter'],'Stockholm'),null);
+ assert.equal(localityPopupData(detailData['1956-Summer'],'Stockholm'),null);
+ assert.ok(localityPopupData(detailData['1956-Equestrian'],'Stockholm'));
+ assert.equal(localityPopupData(detailData['2026-Winter'],'milano'),null);
+ assert.ok(localityPopupData(detailData['2024-Summer'],'Teahupoʻo (Tahiti)').sports.includes('Surfing'));
+});

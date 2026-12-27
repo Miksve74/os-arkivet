@@ -612,9 +612,11 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 #detailBody .gameSweden .historyFacts span{font-size:12px}
 }
 
-.v2 #details:has(.os-host) #closeDetails{float:none;display:block;margin:0 0 0 auto;min-height:44px;top:6px;border-radius:6px}
-.v2 #details:has(.os-host) #detailBody{clear:none;margin-top:-44px}
-.v2 #details:has(.os-host) #detailBody>.os-share{min-height:44px;justify-content:start;padding-right:98px;border:0;margin:0 0 9px}
+/* Edition close control has a dedicated non-scrolling row. Never float over the hero. */
+.v2 #details[open]:has(.os-host){display:flex;flex-direction:column;overflow:hidden}
+.v2 #details:has(.os-host) #closeDetails{position:static;float:none;display:block;flex:none;align-self:flex-end;margin:0 0 8px;min-height:44px;border-radius:24px;padding:8px 17px}
+.v2 #details:has(.os-host) #detailBody{clear:none;margin-top:0;flex:0 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-padding-top:12px}
+.v2 #details:has(.os-host) #detailBody>.os-share{min-height:44px;justify-content:start;padding-right:0;border:0;margin:0 0 9px}
 .v2 #details:has(.os-host) #detailBody>.os-share button{border:0;padding:0 3px}
 .v2 #details:has(.os-host) #detailBody>.os-share span:empty{display:none}
 .v2 #details:has(.os-host) #detailBody>.os-share input{min-width:0}
@@ -1052,9 +1054,13 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 #detailBody .edition-athletes .edition-person{min-width:0;width:58%;overflow-wrap:anywhere}
 .v2 #detailBody .edition-athletes .edition-person button.drill{padding:0;font-size:14px;line-height:1.35;text-align:left;white-space:normal;min-height:0}
 .v2 #detailBody .edition-athletes .edition-person small{display:block;color:#546879;font-size:11px;line-height:1.4;margin-top:2px}
-.v2 #detailBody .edition-athletes th button{border:0;background:transparent;color:inherit;min-width:30px;min-height:32px;padding:2px;cursor:pointer}
-.v2 #detailBody .edition-athletes th[aria-sort=descending] button:after{content:"▾";display:block;font-size:10px;color:#52677e}
-.v2 #detailBody .edition-athletes th[aria-sort=ascending] button:after{content:"▴";display:block;font-size:10px;color:#52677e}
+.v2 #detailBody .edition-athletes th button{position:relative;float:none;margin:0 auto;border:0;background:transparent;color:inherit;min-width:0;width:100%;min-height:44px;padding:0 0 8px;cursor:pointer;align-items:center;justify-content:center}
+.v2 #detailBody .edition-athletes th button[data-medal-heading]{gap:0;justify-content:center}
+.v2 #detailBody .edition-athletes th[aria-sort=descending] button:after,.v2 #detailBody .edition-athletes th[aria-sort=ascending] button:after{position:absolute;display:block;inset:auto auto 0 50%;transform:translateX(-50%);font-size:10px;line-height:1;color:#52677e;pointer-events:none}
+.v2 #detailBody .edition-athletes th[aria-sort=descending] button:after{content:"▾"}
+.v2 #detailBody .edition-athletes th[aria-sort=ascending] button:after{content:"▴"}
+.v2 #detailBody:has(.os-host) .gamePanel .gameExplore{float:none;clear:both;display:block;width:auto;margin:8px 0 0;padding:10px 0 12px;text-align:left}
+.v2 #detailBody:has(.os-host) .edition-athletes{padding-bottom:12px}
 .v2 #detailBody .edition-athletes .edition-empty{color:#546879;padding:16px 0}
 .v2 #detailBody .edition-regional-map-slot{margin-top:20px}
-@media(max-width:560px){.v2 #detailBody .edition-athletes .edition-person{width:45%}.v2 #detailBody .edition-athletes .editionMedalScroll :is(td,th){font-size:12px;padding:6px 2px}.v2 #detailBody .edition-athletes .edition-person button.drill{font-size:13px}.v2 #detailBody .edition-athletes th button{min-width:26px;padding:0}}
+@media(max-width:560px){.v2 #detailBody .edition-athletes .edition-person{width:45%}.v2 #detailBody .edition-athletes .editionMedalScroll :is(td,th){font-size:12px;padding:6px 2px}.v2 #detailBody .edition-athletes .edition-person button.drill{font-size:13px}.v2 #detailBody .edition-athletes th button{min-width:0;padding:0 0 8px}}

@@ -784,7 +784,7 @@ function openGame(r){
  if(!r.future&&!cancelled)bindEditionAthleteTables($('detailBody'),r,gameOverview(r),favorite||'SWE',id=>{openPersonById(id);const back=document.createElement('button');back.className='back';back.textContent='← Tillbaka till '+city+' '+r.year;back.onclick=()=>openGame(r);$('detailBody').prepend(back);});
  loadGameArchivePhotos($('detailBody'),r);if(window.osDossiersReady)$('detailBody').dispatchEvent(new CustomEvent('os-edition',{detail:{game:r,city:gameCity,coordinates:gameCoordinates,venueText:stockholm?'Stockholms stadion.':gameHistory[r.year+'|'+r.season]?.[2]||''}}));
  for(const b of $('detailBody').querySelectorAll('[data-game-target]'))b.onclick=()=>{mode=b.dataset.gameTarget;$('q').value='';setCountrySelection(b.dataset.gameCountry||'');$('sport').value=b.dataset.gameSport||(stockholm?(athletes.find(a=>a.year===r.year&&a.season===r.season&&/^Equestrian(?:ism)?$/i.test(a.sport))?.sport||'Equestrianism'):'');$('season').value=r.season;syncYears(r.year);sportEditionChoice='';sportEventChoice='';limit=60;$('details').close();show()};
- if(!$('details').open)$('details').showModal();$('details').scrollTop=0;
+ if(!$('details').open)$('details').showModal();$('details').scrollTop=0;$('detailBody').scrollTop=0;
 }
 function participationSeries(list,season){return list.filter(r=>!isCancelled(r)&&(!season||r.season===season)&&String(r.participants||'').trim()!==''&&Number.isFinite(Number(r.participants))&&Number(r.participants)>0).sort((a,b)=>Number(a.year)-Number(b.year))}
 function renderParticipation(){
