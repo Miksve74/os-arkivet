@@ -2,6 +2,7 @@
 const A=require("node:assert/strict");
 const {createHash}=require("node:crypto");
 const evidence=require("./milano-cortina-certified.json");
+const {restoreCertifiedIds}=require("./verified-profile-relinks.cjs");
 const profile="milano-cortina-2026-verified";
 const fields=["id","name","noc","rank","status","medal","time","score","historicalTeam","historicalDetail"];
 const pick=r=>fields.map(k=>r[k]??null);
@@ -35,7 +36,7 @@ function validateMilanoCortina(d,e){
   A.equal(links.length,1,"Exact reviewed Jackie Wiles profile link");
   certifiedRows=e.rows.map(r=>r===links[0]?{...r,id:null}:r);
  }
- A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(certifiedRows)],
+ A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(restoreCertifiedIds(d,e,certifiedRows))],
   [a.sourcePage,a.date,a.type,a.label??null,a.rows,a.digest], 'Milan exact certified result: '+e.event);
  const members=new Set,teams=new Map(),placed=[];
  let isTeam=e.rows.some(r=>r.historicalTeam);

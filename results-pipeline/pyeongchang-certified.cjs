@@ -1,6 +1,7 @@
 "use strict";
 const A=require("node:assert/strict");
 const {createHash}=require("node:crypto");
+const {restoreCertifiedIds}=require("./verified-profile-relinks.cjs");
 const evidence=require("./pyeongchang-certified.json");
 const profile="pyeongchang-2018-verified";
 const fields=["id","name","noc","rank","status","medal","time","score","historicalTeam","historicalDetail"];
@@ -10,7 +11,7 @@ function validatePyeongchang(d,e){
  if(e.resultProfile!==profile)return false;
  const a=evidence[e.event],elig=d.year==='2018'&&d.season==='Winter'&&d.sport!=='Cross Country Skiing'&&a?.sport===d.sport;
  A(elig,'Pyeongchang certification scope: '+e.event);
- A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(e.rows)],
+ A.deepEqual([e.sourcePage,e.date,e.resultType,e.resultLabel??null,e.rows.length,digest(restoreCertifiedIds(d,e))],
   [a.sourcePage,a.date,a.type,a.label??null,a.rows,a.digest], 'Pyeongchang exact certified result: '+e.event);
  const members=new Set,teams=new Map(),placed=[];
  let isTeam=e.rows.some(r=>r.historicalTeam);

@@ -1,6 +1,7 @@
 "use strict";
 const A=require("node:assert/strict");
 const evidence=require("./paris-2024-evidence.json");
+const {restoreCertifiedIds,relinkRawForImport}=require("./verified-profile-relinks.cjs");
 const profile="paris-2024-verified";
 const fields=["name","noc","rank","status","medal","time","score","historicalTeam","historicalDetail","stage","qualification","qualificationRank","apparatusScores","vaultScores","scoreParts","heat","finalDns"];
 const exact=r=>fields.map(k=>r[k]??null);
@@ -10,7 +11,7 @@ function validateParis2024(b,e){
  A(b.year==="2024"&&b.season==="Summer"&&a?.sport===b.sport&&a.sourcePage===e.sourcePage&&a.type===e.resultType&&a.date===e.date&&a.resultLabel===(e.resultLabel??null),"Paris 2024 exact event authority "+e.event+" "+JSON.stringify([a?.sport,a?.date,a?.resultLabel,e.date,e.resultLabel]));
  A.equal(e.rows.length,Object.keys(a.rows).length);
  const seen=new Set(),teams=new Map();
- for(const r of e.rows){
+ for(const r of restoreCertifiedIds(b,e)){
   A(r.id&&Object.hasOwn(a.rows,r.id)&&!seen.has(r.id),"Paris 2024 verified identity");
   seen.add(r.id);A.deepEqual(exact(r),a.rows[r.id],"Paris 2024 exact official result tuple");
   if(r.historicalTeam){
@@ -24,6 +25,7 @@ function validateParis2024(b,e){
 function applyParis2024Rosters(raw,b){
  for(const e of b.events.filter(e=>e.resultProfile===profile)){
   validateParis2024(b,e);
+  raw=relinkRawForImport(raw,b,e);
   const a=evidence[e.event], scope=r=>r.year==="2024"&&r.season==="Summer"&&r.sport===b.sport&&r.event===e.event;
   const rows=new Map(e.rows.map(r=>[r.id,r]));
   const remove=new Set(), kept=new Set();

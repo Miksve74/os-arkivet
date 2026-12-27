@@ -10,6 +10,7 @@ const {validateSochiSkating,validateSochiSkatingRaw,rankedSochiPenalty,withSochi
 const {validateSochiFigure,validateSochiFigureRaw,withSochiFigureRendering}=require("./sochi-figure-skating-certified.cjs");
 const {validateAthens,withAthensResultsRendering}=require("./athens-athletics.cjs");
 const {validateTokyo,applyTokyoRosters}=require("./tokyo-2020.cjs");
+const {relinkRawForImport}=require("./verified-profile-relinks.cjs");
 const {validateParis2024,applyParis2024Rosters}=require("./paris-2024.cjs");
 const {validateParis,withParisRendering,sydneyMedalAllowed,historicMedalAllowed}=require("./paris-1900.cjs");
 const {validateAthensRemaining,addAthensRoster,withAthensRemainingRendering}=require("./athens-remaining.cjs");
@@ -60,6 +61,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  raw=addAthensRoster(require("./milano-cortina-team-rosters.cjs").applyRosters(raw,b),b);
  raw=require("./paris-1900-rosters.cjs").applyParisRosters(raw,b);
  raw=applyParis2024Rosters(applyTokyoRosters(require("./stlouis-1904-rosters.cjs").applyStLouisRosters(raw,b),b),b);
+ if(b.sport==="Alpine Skiing")for(const e of b.events)raw=relinkRawForImport(raw,b,e);
  raw=applySochiBiathlonMedals(raw,b);
  validateSochiFigureRaw(raw,b);
  validateSochiSkatingRaw(raw,b);

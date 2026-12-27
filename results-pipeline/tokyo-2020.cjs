@@ -1,6 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const evidence=require("./tokyo-2020-evidence.json");
+const {restoreCertifiedIds,relinkRawForImport}=require("./verified-profile-relinks.cjs");
 const tuple=r=>[r.name,r.noc,r.rank,r.status,r.medal,r.time??null,r.score??null,r.historicalTeam??null,r.historicalDetail??null];
 function validateTokyo(b,e){
  if(!e.resultProfile?.startsWith("tokyo-2020-"))return false;
@@ -8,7 +9,7 @@ function validateTokyo(b,e){
  assert(b.year==="2020"&&b.season==="Summer"&&a?.sport===b.sport&&a.profile===e.resultProfile&&a.type===e.resultType,"Tokyo exact official result profile");
  assert(a.sourcePage===e.sourcePage&&a.date===e.date&&Object.keys(a.rows).length===e.rows.length,"Tokyo evidence date/size");
  const ids=new Set(),teams=new Map();
- for(const r of e.rows){
+ for(const r of restoreCertifiedIds(b,e)){
   assert(r.id&&Object.hasOwn(a.rows,r.id)&&!ids.has(r.id),"Tokyo exact official profile IDs");
   ids.add(r.id);assert.deepEqual(tuple(r),a.rows[r.id],"Tokyo exact verified official tuple");
   if(r.historicalTeam){
@@ -286,6 +287,7 @@ function applyTokyoRosters(raw,b){
    for(const r of e.rows)assert(e.rows.filter(q=>q.noc===r.noc).length===5,"Tokyo official group team size");
    raw=[...raw,...names.map(r=>({year:"2020",season:"Summer",sport:b.sport,event:e.event,id:r.id,name:r.name,noc:r.noc,medal:r.medal}))];
   }
+  raw=relinkRawForImport(raw,b,e);
   const refs=new Map(e.rows.map(r=>[r.id,r])), pin=raw.filter(scope);
   assert.equal(pin.length,refs.size,"Tokyo full pinned roster");
   for(const a of pin){
