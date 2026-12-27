@@ -60,6 +60,9 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 .features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin:clamp(18px,3vw,40px) 0}
 .features>*{position:relative;isolation:isolate;overflow:hidden;background:#081d37;color:white;text-align:left;display:flex;align-items:end;justify-content:space-between;padding:clamp(18px,2.4vw,36px);min-height:clamp(180px,23vw,320px);font:clamp(30px,3.8vw,54px)/1 OSDisplay,Impact,sans-serif;text-transform:uppercase}
 .features img{inset:0;object-position:center 37%;z-index:-2}
+.features .results-card-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 37%;z-index:-2;pointer-events:none;transition:opacity .2s ease}
+@media(prefers-reduced-motion:reduce){.features .results-card-loop{display:none!important}}
+
 .features>*:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 25%,#031329ed);z-index:-1}
 .features>*:after{content:'→';font:normal .85em/1 Arial}
 .features>*:focus-visible{outline:3px solid #004cad;outline-offset:3px}
@@ -507,7 +510,46 @@ function slide(n){
  // Do not download the next hero until the visitor actually uses the carousel.
  if(token>1){warmImage(slides[index+1]);warmImage(slides[index-1])}
 }
+// Decorative result-card video: its source is assigned only after visibility, hero readiness and idle.
+function mountResultsCardLoop({card,home,hero,dialog,doc=document,win=window}){
+ if(!card||!home||!hero||!dialog||!win.IntersectionObserver||!win.MutationObserver||!win.matchMedia)return ()=>{}
+ const reduced=win.matchMedia('(prefers-reduced-motion: reduce)')
+ let visible=false,failed=false,dead=false,video=null,idle=null,pending=false,token=0
+ const active=()=>!dead&&!failed&&visible&&!home.hidden&&!dialog.open&&!doc.hidden&&!reduced.matches&&hero.dataset.imageReady==='true'
+ const cancelIdle=()=>{if(idle!==null){if(win.cancelIdleCallback)win.cancelIdleCallback(idle);else win.clearTimeout(idle);idle=null}}
+ function pause(){cancelIdle();token++;pending=false;if(video){video.pause();video.style.opacity='0'}}
+ function remove(){pause();if(video){video.removeAttribute('src');video.load();video.remove();video=null}}
+ function fail(){failed=true;remove()}
+ function start(){
+  idle=null;if(!active()||pending)return
+  if(!video){
+   video=doc.createElement('video');video.muted=true;video.defaultMuted=true;video.playsInline=true;video.loop=true;video.preload='none'
+   video.setAttribute('muted','');video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true')
+   video.tabIndex=-1;video.disablePictureInPicture=true;video.className='results-card-loop'
+   video.style.opacity='0';video.addEventListener('error',fail);card.append(video)
+   video.src='./os-kollen-results-loop.mp4'
+  }
+  if(!video.paused&&!video.ended)return
+  const current=++token;pending=true
+  Promise.resolve(video.play()).then(()=>{
+   if(current!==token)return
+   pending=false
+   if(active())video.style.opacity='1';else pause()
+  },()=>{if(current===token){pending=false;fail()}})
+ }
+ function sync(){
+  if(!active()){if(reduced.matches)remove();else pause();return}
+  if((video&&!video.paused)||pending||idle!==null)return
+  idle=win.requestIdleCallback?win.requestIdleCallback(start):win.setTimeout(start,250)
+ }
+ const observer=new win.IntersectionObserver(entries=>{const entry=entries[entries.length-1];visible=entry.isIntersecting&&entry.intersectionRatio>=.2;sync()},{threshold:[0,.2]})
+ observer.observe(card)
+ const mutation=new win.MutationObserver(sync);mutation.observe(home,{attributes:true,attributeFilter:['hidden']});mutation.observe(dialog,{attributes:true,attributeFilter:['open']});mutation.observe(hero,{attributes:true,attributeFilter:['data-image-ready']})
+ doc.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',sync);if(!reduced.addEventListener)reduced.addListener?.(sync)
+ return ()=>{dead=true;observer.disconnect();mutation.disconnect();doc.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);if(!reduced.removeEventListener)reduced.removeListener?.(sync);remove()}
+}
 slide(0)
+mountResultsCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details')})
 get('article').ontouchstart=e=>{
  if(e.target.closest('button,select')){start=undefined;return}
  start=e.touches[0].clientX
