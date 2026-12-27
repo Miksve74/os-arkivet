@@ -259,5 +259,14 @@ export const heroMotionScenes = {
   {src:'./olympic-heroes/2020-Summer.webp',width:1440,height:960,focus:[.71,.29]},
   {src:'./olympic-heroes/2020-Summer-national-stadium.webp',width:1439,height:810,focus:[.75,.58]},
   {src:'./olympic-heroes/2020-Summer-sprint.webp',width:1439,height:810,focus:[.80,.23]}
- ]
+ ],
+ "2018-Winter": [{"src":"./olympic-heroes/2018-Winter.webp","width":1440,"height":960,"focus":[0.825,0.32]},{"src":"./olympic-heroes/2018-Winter-venue.webp","width":1439,"height":810,"focus":[0.83,0.47]},{"src":"./olympic-heroes/2018-Winter-athlete.webp","width":1439,"height":810,"focus":[0.82,0.38]}],
+ "2016-Summer": [{"src":"./olympic-heroes/2016-Summer.webp","width":1440,"height":960,"focus":[0.88,0.43]},{"src":"./olympic-heroes/2016-Summer-venue.webp","width":1439,"height":810,"focus":[0.72,0.36]},{"src":"./olympic-heroes/2016-Summer-athlete.webp","width":1439,"height":810,"focus":[0.775,0.5]}],
+ "2014-Winter": [{"src":"./olympic-heroes/2014-Winter.webp","width":1440,"height":960,"focus":[0.84,0.3]},{"src":"./olympic-heroes/2014-Winter-venue.webp","width":1439,"height":810,"focus":[0.81,0.38]},{"src":"./olympic-heroes/2014-Winter-athlete.webp","width":1439,"height":810,"focus":[0.735,0.17]}],
+ "2012-Summer": [{"src":"./olympic-heroes/2012-Summer.webp","width":1440,"height":960,"focus":[0.835,0.32]},{"src":"./olympic-heroes/2012-Summer-tower-bridge.webp","width":1439,"height":810,"focus":[0.845,0.425]},{"src":"./olympic-heroes/2012-Summer-track-cycling.webp","width":1439,"height":810,"focus":[0.735,0.3]}],
+ "2010-Winter": [{"src":"./olympic-heroes/2010-Winter.webp","width":1440,"height":960,"focus":[0.795,0.4]},{"src":"./olympic-heroes/2010-Winter-canada-place.webp","width":1439,"height":810,"focus":[0.745,0.45]},{"src":"./olympic-heroes/2010-Winter-alpine-skiing.webp","width":1439,"height":810,"focus":[0.785,0.23]}],
+ "2008-Summer": [{"src":"./olympic-heroes/2008-Summer.webp","width":1440,"height":960,"focus":[0.795,0.235]},{"src":"./olympic-heroes/2008-Summer-birds-nest.webp","width":1439,"height":810,"focus":[0.72,0.51]},{"src":"./olympic-heroes/2008-Summer-butterfly.webp","width":1439,"height":810,"focus":[0.735,0.42]}],
+ "2006-Winter": [{"src":"./olympic-heroes/2006-Winter.webp","width":1440,"height":960,"focus":[0.79,0.265]},{"src":"./olympic-heroes/2006-Winter-torino.webp","width":1439,"height":810,"focus":[0.73,0.46]},{"src":"./olympic-heroes/2006-Winter-sestriere.webp","width":1439,"height":810,"focus":[0.75,0.39]}],
+ "2004-Summer": [{"src":"./olympic-heroes/2004-Summer.webp","width":1440,"height":960,"focus":[0.63,0.4]},{"src":"./olympic-heroes/2004-Summer-panathenaic.webp","width":1439,"height":810,"focus":[0.78,0.5]},{"src":"./olympic-heroes/2004-Summer-swimming.webp","width":1439,"height":810,"focus":[0.84,0.49]}],
+ "2002-Winter": [{"src":"./olympic-heroes/2002-Winter.webp","width":1440,"height":960,"focus":[0.9,0.32]},{"src":"./olympic-heroes/2002-Winter-saltlake.webp","width":1439,"height":810,"focus":[0.775,0.41]},{"src":"./olympic-heroes/2002-Winter-halfpipe.webp","width":1439,"height":810,"focus":[0.67,0.2]}]
 }

@@ -293,6 +293,8 @@ function motionScenesFor(id,first){
 }
 const clampMotion=(value,min,max)=>Math.min(max,Math.max(min,value))
 let stopHeroMotion=()=>{}
+// Start at the first decoded artwork, with no artificial delay or dependency on later scenes.
+function whenHeroDecoded(img,ready){if(typeof img.decode==='function')img.decode().then(ready,()=>{});else ready()}
 function startHeroMotion(article,scenes,{detail=false}={}){
  if(!scenes)return ()=>{}
  const artPaths=scenes.map(s=>s.src)
@@ -300,9 +302,9 @@ function startHeroMotion(article,scenes,{detail=false}={}){
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'),home=get('#home'),dialog=$('details')
  const surfaceActive=()=>article.isConnected&&(detail?dialog.open:!home.hidden&&!dialog.open)
  let visible=false,started=false,manualPause=false,failed=false,dead=false
- let timer=0,deadline=0,remaining=3000,active=0,scene=0,request=null,control=null,layers=[]
+ let timer=0,deadline=0,remaining=0,active=0,scene=0,request=null,control=null,layers=[]
  const loaded=new Map([[0,artPaths[0]]]),animations=new Set(),motion=new WeakMap()
- const live=()=>!dead&&!failed&&!manualPause&&!reduced.matches&&visible&&surfaceActive()&&!document.hidden
+ const live=()=>!dead&&!manualPause&&!reduced.matches&&visible&&surfaceActive()&&!document.hidden
  const cancelTimer=()=>{if(timer){remaining=Math.max(0,deadline-performance.now());clearTimeout(timer);timer=0}}
  function schedule(ms){
   cancelTimer();remaining=ms
@@ -346,10 +348,10 @@ function startHeroMotion(article,scenes,{detail=false}={}){
   layers.forEach(l=>{l.getAnimations().forEach(a=>a.cancel());l.remove()});layers=[]
   control?.remove();control=null;article.classList.remove('milano-motion')
   for(const [i,url] of loaded){if(i)URL.revokeObjectURL(url)}loaded.clear();loaded.set(0,artPaths[0])
-  active=scene=0;started=false;remaining=3000
+  active=scene=0;started=false;remaining=0
  }
  function prepare(i){
-  if(loaded.has(i)||request||!live())return
+  if(failed||loaded.has(i)||request||!live())return
   const controller=new AbortController();request=controller
   let blobUrl=''
   fetch(artPaths[i],{signal:controller.signal,priority:'low'}).then(r=>{
@@ -361,7 +363,7 @@ function startHeroMotion(article,scenes,{detail=false}={}){
    const image=new Image();image.src=blobUrl;await image.decode()
    if(controller.signal.aborted||dead){URL.revokeObjectURL(blobUrl);blobUrl='';return}
    loaded.set(i,blobUrl);blobUrl=''
-  }).catch(e=>{if(blobUrl)URL.revokeObjectURL(blobUrl);if(!controller.signal.aborted&&!dead){failed=true;removeLayers()}})
+  }).catch(e=>{if(blobUrl)URL.revokeObjectURL(blobUrl);if(!controller.signal.aborted&&!dead){failed=true;cancelTimer()}})
     .finally(()=>{if(request===controller)request=null})
  }
  function mount(){
@@ -377,7 +379,7 @@ function startHeroMotion(article,scenes,{detail=false}={}){
   prepare(1);schedule(heroMotionDuration)
  }
  function tick(){
-  if(!live())return
+  if(failed||!live())return
   if(!started){mount();return}
   const next=(scene+1)%artPaths.length
   if(!loaded.has(next)){prepare(next);schedule(500);return}
@@ -396,6 +398,8 @@ function startHeroMotion(article,scenes,{detail=false}={}){
   if(reduced.matches||!surfaceActive()){manualPause=false;removeLayers();return}
   if(!live()){cancelTimer();stopRequest();for(const a of animations)a.pause();return}
   for(const a of animations)if(a.playState==='paused')a.play()
+  // Failed subsequent art never displaces the already visible scene. Keep pause/resume and cleanup working.
+  if(failed)return
   if(started)prepare((scene+1)%artPaths.length)
   if(!timer)schedule(remaining)
  }
@@ -436,7 +440,8 @@ function slide(n){
   article.style.backgroundImage='url("'+s.image+'")'
   get('#hero-credit').textContent='AI-illustration'
   article.dataset.imageReady='true'
-  stopHeroMotion=startHeroMotion(article,motionScenesFor(s.id,s.image))
+  const scenes=motionScenesFor(s.id,s.image)
+  if(scenes)whenHeroDecoded(img,()=>{if(token===imageToken)stopHeroMotion=startHeroMotion(article,scenes)})
  }
  img.onerror=()=>{
   if(token!==imageToken)return
@@ -1217,7 +1222,7 @@ function mountDetailMotion(game){
  const scenes=motionScenesFor(editionKey(game),cover.getAttribute('src'))
  if(!scenes)return
  let cancelled=false,stop=()=>{}
- function ready(){if(!cancelled&&hero.isConnected&&cover.naturalWidth)stop=startHeroMotion(hero,scenes,{detail:true})}
+ function ready(){whenHeroDecoded(cover,()=>{if(!cancelled&&hero.isConnected&&cover.naturalWidth)stop=startHeroMotion(hero,scenes,{detail:true})})}
  if(cover.complete)ready();else cover.addEventListener('load',ready,{once:true})
  stopDetailMotion=()=>{cancelled=true;cover.removeEventListener('load',ready);stop()}
 }
