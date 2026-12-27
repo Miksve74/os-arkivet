@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["136370","Bobsleigh",["AUS","CAN"],"Q722175","https://embed.acast.com/61544772c9076600111f522d/6389b86219718c0011d866bb",undefined,"Engelska"],
+ ["103769","Athletics",["IRL"],"Q518463","https://embed.acast.com/65ec6e75b071920017ca8cb6/6637ee0e21435d00129ca0d6",undefined,"Engelska"],
+ ["87893","Rowing",["IRL"],"Q7823072","https://embed.acast.com/64f5428d748a04001154cfaa/66bc34368681753490f97170",undefined,"Engelska"],
  ["156100","Rowing",["IRL"],"Q67184118","https://embed.acast.com/65dfc9aad88a940015a09a29/6797c8bf673aa382e1f37a3a",undefined,"Engelska"],
  ["77280","Athletics",["IRL"],"Q16210935","https://embed.acast.com/627a4061fcc96b001545ab65/6648a1688318220012a3d0b1",undefined,"Engelska"],
  ["139584","Athletics",["IRL"],"Q105782960","https://embed.acast.com/0c370797-6ccc-4bf6-8b89-44691a8c4682/7c7ae3f3-66cb-4d41-b8c7-d8d1f0ddfb18",undefined,"Engelska"],
