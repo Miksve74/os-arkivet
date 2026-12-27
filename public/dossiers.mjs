@@ -65,7 +65,7 @@ function profile(body,{records,games,name,summarize,city,venue,seasonName,loadDe
   let selected=null,medalsOnly=false
   const resultTools=element('div','os-result-tools')
   const resultFilters=element('div','os-result-filters')
-  const all=element('button','','Alla starter'),medals=element('button','','Endast medaljer')
+  const all=element('button','','Alla resultat'),medals=element('button','','Endast medaljer')
   all.type=medals.type='button'
   const resultCount=element('span','os-result-count')
   resultCount.setAttribute('role','status')
@@ -134,7 +134,7 @@ function profile(body,{records,games,name,summarize,city,venue,seasonName,loadDe
       if(!row.hidden)count++
     })
     all.setAttribute('aria-pressed',String(!medalsOnly));medals.setAttribute('aria-pressed',String(medalsOnly))
-    resultCount.textContent=count===1?'1 start':count+' starter'
+    resultCount.textContent=count===1?'1 resultatpost':count+' resultatposter'
     eventsTitle.textContent=selected?'Tävlingsresultat · '+selected.label:'Tävlingsresultat'
     empty.hidden=count!==0
   }

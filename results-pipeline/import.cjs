@@ -63,6 +63,7 @@ function prepare(b,raw,reg,old,known=[],reviewedAliases=[]){
  raw=applyParis2024Rosters(applyTokyoRosters(require("./stlouis-1904-rosters.cjs").applyStLouisRosters(raw,b),b),b);
  if(b.sport==="Alpine Skiing"||b.sport==="Gymnastics")for(const e of b.events.filter(e=>!e.resultProfile))raw=relinkRawForImport(raw,b,e);
  if(b.sport==="Alpine Skiing")for(const e of b.events.filter(e=>e.resultProfile))raw=relinkRawForImport(raw,b,e);
+ if(b.year==="2018"&&b.season==="Winter"&&["Snowboarding","Short Track Speed Skating"].includes(b.sport))for(const e of b.events)raw=relinkRawForImport(raw,b,e);
  raw=applySochiBiathlonMedals(raw,b);
  validateSochiFigureRaw(raw,b);
  validateSochiSkatingRaw(raw,b);

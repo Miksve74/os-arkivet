@@ -322,10 +322,80 @@ const rules=[
     "medal": "Silver",
     "rank": 2,
     "status": "OK"
+  },
+  {
+    "year": "2018",
+    "season": "Winter",
+    "sport": "Snowboarding",
+    "event": "Snowboarding Halfpipe, Women",
+    "oldId": "69486",
+    "newId": "69487",
+    "name": "Li Shuang",
+    "sex": "F",
+    "age": "25.0",
+    "height": "169.0",
+    "weight": "63.0",
+    "rawTeam": "CHN",
+    "rawNoc": "CHN",
+    "rawMedal": "",
+    "noc": "CHN",
+    "medal": "",
+    "rank": 22,
+    "status": "OK",
+    "exactDetail": {
+      "score": 24.5,
+      "historicalDetail": "Kvalpoäng"
+    }
+  },
+  {
+    "year": "2018",
+    "season": "Winter",
+    "sport": "Short Track Speed Skating",
+    "event": "Short Track Speed Skating 1,500 metres, Women",
+    "oldId": "134823",
+    "newId": "134824",
+    "name": "Zhou Yang",
+    "sex": "F",
+    "age": "26.0",
+    "height": "165.0",
+    "weight": "62.0",
+    "rawTeam": "CHN",
+    "rawNoc": "CHN",
+    "rawMedal": "",
+    "noc": "CHN",
+    "medal": "",
+    "rank": 8,
+    "status": "OK",
+    "exactDetail": {
+      "historicalDetail": "Finals"
+    }
+  },
+  {
+    "year": "2018",
+    "season": "Winter",
+    "sport": "Short Track Speed Skating",
+    "event": "Short Track Speed Skating Relay (3,000 metres), Women",
+    "oldId": "134823",
+    "newId": "134824",
+    "name": "Zhou Yang",
+    "noc": "CHN",
+    "medal": "",
+    "rank": 7,
+    "status": "OK",
+    "certOnly": true,
+    "exactDetail": {
+      "time": "4:05.315",
+      "historicalTeam": {
+        "key": "chn",
+        "noc": "CHN",
+        "name": "People's Republic of China"
+      },
+      "historicalDetail": "A-final · straff"
+    }
   }
 ];
 const ruleFor=(d,e)=>rules.find(r=>r.year===d.year&&r.season===d.season&&r.sport===d.sport&&r.event===e.event);
-const official=(row,r)=>row.id===r.newId&&row.name===r.name&&row.noc===r.noc&&row.rank===r.rank&&row.status===r.status&&row.medal===r.medal;
+const official=(row,r)=>row.id===r.newId&&row.name===r.name&&row.noc===r.noc&&row.rank===r.rank&&row.status===r.status&&row.medal===r.medal&&(!r.exactDetail||Object.entries(r.exactDetail).every(([k,v])=>JSON.stringify(row[k])===JSON.stringify(v)));
 function restoreCertifiedIds(d,e,rows=e.rows){
  const r=ruleFor(d,e);if(!r)return rows;
  const hits=rows.filter(x=>official(x,r));
@@ -336,6 +406,7 @@ function relinkRawForImport(raw,d,e){
  const r=ruleFor(d,e);if(!r)return raw;
  restoreCertifiedIds(d,e);
  const scope=x=>x.year===r.year&&x.season===r.season&&x.sport===r.sport&&x.event===r.event;
+ if(r.certOnly){assert(!raw.some(x=>scope(x)&&(x.id===r.oldId||x.id===r.newId)),"Certified-only reviewed result link must not create a raw participant row");return raw;}
  const hit=raw.filter(x=>scope(x)&&x.id===r.oldId&&x.name===r.name&&x.sex===r.sex&&x.age===r.age&&x.height===r.height&&x.weight===r.weight&&x.team===r.rawTeam&&x.noc===r.rawNoc&&x.medal===r.rawMedal);
  assert(hit.length===1&&raw.filter(x=>scope(x)&&(x.id===r.oldId||x.id===r.newId)).length===1,"Exact pinned raw profile relink: "+r.year+" "+r.event);
  return raw.map(x=>x===hit[0]?{...x,id:r.newId}:x);
