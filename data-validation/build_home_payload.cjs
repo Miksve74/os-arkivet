@@ -61,6 +61,10 @@ const identityAudit=applyVerifiedIdentityMerges(records,registry,api.verifiedPro
 assert.deepEqual(identityAudit.held,[]);
 const delegationAudit=applyVerifiedDelegationEdits(records,delegationPhase.late);assert.deepEqual(delegationAudit,{updated:233,excluded:15,membership:41,silver:7,unresolved:[]});
 assert.equal(records.length,315372);
+for(const [id,old,name,noc,sport,count,games,bronze] of [['139291','28171','Emily Diamond','GBR','Athletics',4,2,1],['141128','115532','Samantha Stosur','AUS','Tennis',12,5,0],['141081','117010','Elina Svitolina','UKR','Tennis',5,3,1]]){const r=records.filter(x=>x.canonicalAthleteId===id);assert.equal(r.length,count);assert.equal(new Set(r.map(x=>x.year)).size,games);assert(r.every(x=>x.name===name&&x.noc===noc&&x.sport===sport&&x.season==='Summer'&&(!x.medal||x.medal==='Bronze')));assert.equal(r.filter(x=>x.medal==='Bronze').length,bronze);assert.equal(api.verifiedProfileIds.get(old),id);}
+const evans123=records.filter(x=>x.id==='147458');assert.equal(evans123.length,2);assert(evans123.every(x=>x.noc==='GBR'&&x.team==='GBR'&&!x.medal&&x.year==='2024'));
+console.log('BATCH123 EXACT THREE CAREER MERGES AND FIVE NOC-ONLY TEAM REPAIRS FULL ARCHIVE PASS');
+
 console.log('EXACT DELEGATION AUDIT',JSON.stringify({preMerge:preMergeAudit,remaining:delegationAudit}));
 const soloviev112=records.filter(r=>r.canonicalAthleteId==='113511');assert.equal(soloviev112.length,5);assert(soloviev112.every(r=>r.name==='Dmitri Soloviev'&&r.sport==='Figure Skating'&&r.noc===(r.year==='2018'?'OAR':'RUS')));assert.deepEqual(['Gold','Silver','Bronze'].map(m=>soloviev112.filter(r=>r.medal===m).length),[1,1,0]);assert.equal(new Set(soloviev112.map(r=>r.year)).size,3);assert.equal(api.verifiedProfileIds.get('112988'),'113511');assert.equal(profiles['113511'].qid,'Q723905');
 const judoka112=records.filter(r=>r.id==='local-judo-34390');assert.equal(judoka112.length,1);assert.equal(judoka112[0].sourceAthleteId,'112988');assert(judoka112[0].noc==='UZB'&&judoka112[0].sport==='Judo'&&judoka112[0].year==='1996'&&!judoka112[0].medal&&!judoka112[0].canonicalAthleteId);assert.equal(profiles['local-judo-34390'].qid,'Q5812057');
