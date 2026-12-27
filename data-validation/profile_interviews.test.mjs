@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["76905","Athletics",["USA"],"Q13562576","https://embed.acast.com/6267f7c313981800145b06aa/631909c5a9013b00126077b6",undefined,"Engelska"],
+ ["95921","Fencing",["CAN"],"Q3810264","https://embed.acast.com/6267f7c313981800145b06aa/630fdb0706a09d00145430b0",undefined,"Engelska"],
+ ["39275","Gymnastics",["ARM"],"Q19878852","https://embed.acast.com/6267f7c313981800145b06aa/6308f99a93af2f0011c9eb57",undefined,"Engelska"],
+ ["73992","Athletics",["GBR"],"Q561374","https://embed.acast.com/6267f7c313981800145b06aa/662ed27c437bd70012f2921f",undefined,"Engelska"],
  ["143708","Freestyle Skiing",["GBR"],"Q110856994","https://embed.acast.com/6267f7c313981800145b06aa/62f432f490c08300133caace",undefined,"Engelska"],
  ["139467","Athletics",["GBR"],"Q9339630","https://embed.acast.com/6267f7c313981800145b06aa/62e12d8f4f4d8b0012538ca1",undefined,"Engelska"],
  ["11564","Hockey",["GBR"],"Q6177947","https://embed.acast.com/6267f7c313981800145b06aa/64af08bef4070000118fbfa2",undefined,"Engelska"],
