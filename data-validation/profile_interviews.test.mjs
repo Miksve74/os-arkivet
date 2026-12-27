@@ -131,6 +131,8 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["152874","Rugby Sevens",["IRL"],"Q30234153","https://embed.acast.com/671b615b82583ca5c4736d43/674746e7c61106655d4ea078",undefined,"Engelska"],
+ ["120272","Athletics",["AUS"],"Q7147735","https://embed.acast.com/620e05136bfa2900128291bd/65b5b70a2da55b0016123b66",undefined,"Engelska"],
  ["136370","Bobsleigh",["AUS","CAN"],"Q722175","https://embed.acast.com/61544772c9076600111f522d/6389b86219718c0011d866bb",undefined,"Engelska"],
  ["103769","Athletics",["IRL"],"Q518463","https://embed.acast.com/65ec6e75b071920017ca8cb6/6637ee0e21435d00129ca0d6",undefined,"Engelska"],
  ["87893","Rowing",["IRL"],"Q7823072","https://embed.acast.com/64f5428d748a04001154cfaa/66bc34368681753490f97170",undefined,"Engelska"],
