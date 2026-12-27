@@ -80,3 +80,9 @@ body.v2 main.country-portrait-active .country-stars button.star-line .portrait-s
 .portrait-medal-total .glory-glyph.bronze{left:15px;top:0;transform:rotate(12deg)}
 .portrait-medal-total .glory-glyph.gold{z-index:1}
 @media(max-width:350px){.portrait-medal-total{transform:scale(.7);transform-origin:center;width:23px}.portrait-medal-total .glory-glyph{left:3px}.portrait-medal-total .glory-glyph.silver{left:-4px}.portrait-medal-total .glory-glyph.bronze{left:10px}}
+
+/* Keep every factual value on one line; size to the card, not the viewport. */
+.portrait-fact{container-type:inline-size}
+.portrait-fact>strong{white-space:nowrap;overflow-wrap:normal;font-size:min(clamp(19px,2.7vw,32px),15cqi)}
+@media(max-width:650px){.portrait-fact>strong{font-size:min(clamp(20px,6.1vw,27px),15cqi)}}
+@media(min-width:1000px) and (max-width:1279px){.portrait-facts{grid-template-columns:repeat(3,minmax(0,1fr))}}

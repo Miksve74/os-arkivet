@@ -131,6 +131,15 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["52882","Tennis",["SRB"],"Q30758","https://embed.acast.com/656e0dd4f95cc600123fc74b/683b2fe5ca68c1d5d0a018fe",undefined,"Engelska"],
+ ["148364","Wrestling",["USA"],"Q50809067","https://embed.acast.com/5aec535fe48f8bda3d66626d/5e893c25498811c656eb5838",undefined,"Engelska"],
+ ["81315","Wrestling",["USA"],"Q714007","https://embed.acast.com/5aec535fe48f8bda3d66626d/6645cab5254df10012e0c85e",undefined,"Engelska"],
+ ["46219","Tennis",["USA"],"Q53563","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a789a8172138046c650d452",undefined,"Engelska"],
+ ["61576","Tennis",["BAH"],"Q335333","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a8b0e6c49367c27e2971612",undefined,"Engelska"],
+ ["40259","Tennis",["USA"],"Q715134","https://embed.acast.com/656e0dd4f95cc600123fc74b/68613c74f1f2337369e504fc",undefined,"Engelska"],
+ ["62572","Tennis",["GBR"],"Q770789","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/025c952b-6e2d-4eb6-93dd-e9d35c23dc6c",undefined,"Engelska"],
+ ["98289","Tennis",["AUS"],"Q204068","https://embed.acast.com/67e903f2fb25a5be59102cb4/688c0d2e10d9919845e42463",undefined,"Engelska"],
+ ["47622","Tennis",["BEL"],"Q11682","https://embed.acast.com/656e0dd4f95cc600123fc74b/68cc1b8959fdf3f531d42eeb",undefined,"Engelska"],
  ["52760","Tennis",["YUG","CRO"],"Q204279","https://embed.acast.com/5ebd4f3042ecff3e0017461b/5ebd52c0d39bf150ba20094e",undefined,"Engelska"],
  ["94442","Tennis",["AUS"],"Q310949","https://embed.acast.com/5ebd4f3042ecff3e0017461b/5fb155f785c5c7291d002e6a",undefined,"Engelska"],
  ["70772","Tennis",["CRO"],"Q261095","https://embed.acast.com/5ebd4f3042ecff3e0017461b/6a47509a8890f0eef3ebec14",undefined,"Engelska"],
@@ -267,3 +276,6 @@ assert.notEqual(verifiedTopProfile([{id:"16888",sport:"Athletics",noc:"AUS"}])?.
 assert.notEqual(verifiedTopProfile([{id:"70843",canonicalAthleteId:"150904",sport:"Football",noc:"USA"}])?.qid,"Q2011185");
 assert.notEqual(verifiedTopProfile([{id:"150904",sport:"Football",noc:"USA"}])?.qid,"Q2011185");
 assert.equal(verifiedTopProfile([{id:"70844",sport:"Football",noc:"USA"}]),null);
+
+assert.notEqual(verifiedTopProfile([{id:"61577",sport:"Hockey",noc:"AUS"}])?.qid,"Q335333");
+assert.equal(verifiedTopProfile([{id:"61576",sport:"Hockey",noc:"BAH"}]),null);

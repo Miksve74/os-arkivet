@@ -473,3 +473,11 @@ console.log('IDENTITY MERGE TESTS PASS');
  for(const wrong of [rr.slice(1),[...rr,clone(rr[2])],rr.map((r,i)=>i===2?{...r,noc:'NOR'}:r),rr.map((r,i)=>i===1?{...r,medal:'Bronze'}:r)]){const y=clone(wrong);assert(applyVerifiedIdentityRepairs(y,patch,repairApi.applyVerifiedMedals).unresolved.length);assert.deepEqual(y,wrong);}
  console.log('TOM SHIELDS EXACT CERTIFIED NONMEDAL HEAT NOC-ONLY REPAIR PASS');
 }
+
+{
+ const wrestling=eventGroups.filter(g=>g.sport==='Wrestling'&&['2008','2012'].includes(g.year));assert.equal(wrestling.length,8);let total=0;
+ for(const g of wrestling){const scope={year:g.year,season:g.season,sport:g.sport,event:g.event};const rs=g.rows.map(p=>({id:p.id,name:p.name,noc:p.noc,...scope,medal:p.previousMedal}));const held=g.year==='2012';if(held){assert.deepEqual([g.heldMedalReview.id,g.heldMedalReview.noc,g.heldMedalReview.retainedMedal,g.heldMedalReview.certifiedMedal,g.heldMedalReview.rank],['73864','RUS','Bronze','Gold',1]);assert.equal(g.completeMedalRoster,false);rs.push({id:'73864',name:'Bilyal Valeryevich Makhov',noc:'RUS',...scope,medal:'Bronze'});}else assert.equal(g.completeMedalRoster,true);
+  const x=clone(rs),a=applyVerifiedEventReallocations(x,[g]),n=g.rows.filter(p=>p.medal!==p.previousMedal).length;assert.equal(a.updated,n);assert.deepEqual(a.unresolved,[]);assert.equal(applyVerifiedEventReallocations(x,[g]).already,g.rows.length);if(held)assert.deepEqual(x.at(-1),rs.at(-1));for(const bad of [rs.slice(1),[...rs,clone(rs[0])],rs.map((r,i)=>i===0?{...r,name:'Other wrestler'}:r),rs.map((r,i)=>i===0?{...r,medal:'Invalid'}:r)]){let y=clone(bad);assert(applyVerifiedEventReallocations(y,[g]).unresolved.length);assert.deepEqual(y,bad);}total+=n;
+ }
+ assert.equal(total,26);console.log('EIGHT WRESTLING EXACT EVENT ROSTERS AND 26 VERIFIED MEDALS, MAKHOV HELD, ATOMIC AND IDEMPOTENT PASS');
+}
