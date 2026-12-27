@@ -1046,3 +1046,15 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .stat-pair i{background:#15344e}.v2 .stat-pair .stat-right i{background:#5d818a}
 .v2 .stat-pair span{color:#465563}.v2 .stat-pair:first-child strong{font:700 clamp(18px,2.4vw,27px)/1.2 Arial,sans-serif}
 @media(max-width:650px){.participationLegend{gap:6px 13px;font-size:12px}.participationLegend span::before{width:18px}.participationScroll svg{min-width:680px}.v2 .stat-pair:first-child strong{font-size:18px}}
+
+/* Compact edition medalist tables share the official medal-table geometry. */
+.v2 #detailBody .edition-athletes .editionMedalScroll :is(td,th){padding:7px 4px;vertical-align:middle}
+.v2 #detailBody .edition-athletes .edition-person{min-width:0;width:58%;overflow-wrap:anywhere}
+.v2 #detailBody .edition-athletes .edition-person button.drill{padding:0;font-size:14px;line-height:1.35;text-align:left;white-space:normal;min-height:0}
+.v2 #detailBody .edition-athletes .edition-person small{display:block;color:#546879;font-size:11px;line-height:1.4;margin-top:2px}
+.v2 #detailBody .edition-athletes th button{border:0;background:transparent;color:inherit;min-width:30px;min-height:32px;padding:2px;cursor:pointer}
+.v2 #detailBody .edition-athletes th[aria-sort=descending] button:after{content:"▾";display:block;font-size:10px;color:#52677e}
+.v2 #detailBody .edition-athletes th[aria-sort=ascending] button:after{content:"▴";display:block;font-size:10px;color:#52677e}
+.v2 #detailBody .edition-athletes .edition-empty{color:#546879;padding:16px 0}
+.v2 #detailBody .edition-regional-map-slot{margin-top:20px}
+@media(max-width:560px){.v2 #detailBody .edition-athletes .edition-person{width:45%}.v2 #detailBody .edition-athletes .editionMedalScroll :is(td,th){font-size:12px;padding:6px 2px}.v2 #detailBody .edition-athletes .edition-person button.drill{font-size:13px}.v2 #detailBody .edition-athletes th button{min-width:26px;padding:0}}

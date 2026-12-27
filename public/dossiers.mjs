@@ -255,7 +255,7 @@ function profile(body,{records,games,name,summarize,city,venue,seasonName,loadDe
   jump('Resultat',eventsTitle)
   jump(local?.curated?'Biografi':'Fakta',bio,true)
 }
-function edition(body,{game,city,coordinates}){
+function edition(body,{game,city,coordinates,venueText}){
   const heading=body.querySelector(':scope > h2')
   if(!heading)return
   const hero=element('section','os-host')
@@ -266,7 +266,7 @@ function edition(body,{game,city,coordinates}){
   hero.append(text)
   const key=editionKey(game)
   const cover=heroGames.find(g=>g.id===key)
-  const venue=body.querySelector(':scope > h3:last-of-type')
+  const venue=body.querySelector('.edition-regional-map-slot')
   if(key==='1956-Equestrian'&&gameImages[key]){
     const [sheet,tile]=gameImages[key]
     const img=element('span','edition-cover')
@@ -289,7 +289,6 @@ function edition(body,{game,city,coordinates}){
   const history=body.querySelector('.gameHistoryIntro')
   const medals=body.querySelector('.editionMedalScroll')?.closest('section')
   const sweden=body.querySelector('.gameSweden')
-  const people=body.querySelector('.gameProfileList')?.closest('section')
   const sports=body.querySelector('.gameSportList')
   if(actions){
     const note=actions.nextElementSibling
@@ -308,22 +307,9 @@ function edition(body,{game,city,coordinates}){
     })
     medals.querySelector('.editionMedalScroll').setAttribute('tabindex','0')
     if(sweden){
-      sweden.querySelector('h3').textContent='Sverige vid spelen'
       const pair=element('div','edition-pair')
       medals.before(pair)
       pair.append(medals,sweden)
-    }
-  }
-  if(people){
-    people.querySelector('h3').textContent='Främsta medaljörerna'
-    for(const row of people.querySelectorAll('.gameProfileMedals')){
-      const values=row.textContent.match(/\d+/g)
-      if(values?.length!==3)continue
-      row.replaceChildren(...values.map((n,i)=>{
-        const value=element('span','edition-metal m'+i,n)
-        value.setAttribute('aria-label',n+' '+['guld','silver','brons'][i])
-        return value
-      }))
     }
   }
   const nav=element('nav','edition-nav')
@@ -343,9 +329,14 @@ function edition(body,{game,city,coordinates}){
     nav.append(btn)
   }
   if(nav.childElementCount)hero.after(nav)
-  if(venue)import('./world-map.mjs').then(m=>m.hostFigure(city(game),coordinates)).then(figure=>{
-    if(figure&&hero.isConnected){figure.classList.add('edition-city');venue.after(figure)}
-  }).catch(()=>{})
+  if(venue)Promise.all([import('./edition-regional-map.mjs'),import('./edition-reviewed-history.mjs')]).then(([m,h])=>{
+    if(!hero.isConnected)return
+    const reviewed=h.editionReviewedHistory[key]
+    if(reviewed&&history){const intro=history.querySelector('p:not(.note)');if(intro)intro.textContent=reviewed.text;const note=history.querySelector('p.note');if(note)note.textContent=reviewed.credit}
+    const section=m.renderEditionRegionalMap({game,city:city(game),coordinates,venueText:reviewed?'':venueText,localities:reviewed?.localities||[],complete:reviewed?.complete===true})
+    if(reviewed?.pointNote){const note=section.querySelector('p.note:last-child');if(note)note.textContent=reviewed.pointNote+' Karta: Natural Earth (public domain).'}
+    if(section&&hero.isConnected)venue.replaceChildren(section)
+  }).catch(()=>{if(venue.isConnected)venue.append(element('p','','Kartdata kunde inte hämtas.'))})
 }
 export function attachDossiers(body){
   body.addEventListener('os-profile',event=>profile(body,event.detail))

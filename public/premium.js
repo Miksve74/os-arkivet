@@ -56,6 +56,7 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
 @media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
 nav{position:relative}
+.home-favorite{display:flex;align-items:center;gap:12px;padding:12px 0!important;margin:0!important;justify-content:flex-end}.home-favorite label{font-size:13px;font-weight:700;color:#415a71}.home-favorite select{min-height:44px;max-width:65%;border:1px solid #cbd6df;border-radius:8px;color:#112c46;background:white;padding:8px 10px;font:inherit}
 nav input[type=search]{border:1px solid #ccd6e2;border-radius:7px;background:#f4f7fa;color:#081d37;min-height:44px;padding:10px 14px}
 nav input[type=search]:focus{background:white;outline:2px solid #0052ae;outline-offset:1px}
 #matches{position:absolute;right:var(--pad);top:100%;width:min(540px,94vw);max-height:min(62dvh,580px);overflow:auto;overscroll-behavior:contain;background:white;color:#0a1e39;z-index:110;box-shadow:0 12px 30px #001c4626;border:1px solid #d6e0ea;border-top:3px solid #0052ae;border-radius:0 0 10px 10px;padding:0 14px 9px;font:16px/1.35 Arial,sans-serif}
@@ -134,7 +135,7 @@ article.milano-motion{overflow:hidden}
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="bildkarusell" aria-label="Olympiska spel"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="Föregående" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="Välj OS i bildkarusellen"></select></div><small id="hero-credit">AI-illustration</small><button aria-label="Nästa" data-step="1">›</button></div></article>
-<section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
+<section class="home-favorite"><label for="home-favorite">Mitt OS-land</label><select id="home-favorite" aria-label="Välj favoritnation"></select></section><section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
 <div class="features">
 <button data-go="results"><img src="${sportPhoto('Athletics')}" alt="" loading="lazy" decoding="async">Tävlingsresultat</button>
 <button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">Senaste media</button>
@@ -142,6 +143,19 @@ article.milano-motion{overflow:hidden}
 <section><details><summary>Bildkällor</summary>OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare. <div id="credits"></div></details></section>
 </div>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
+const homeFavorite=get('#home-favorite')
+function syncHomeFavorite(codes){
+ const valid=[...new Set(codes.map(groupNoc).filter(c=>c&&c!=='UNK'))];
+ if(favorite&&!valid.includes(favorite))valid.push(favorite)
+ valid.sort((a,b)=>countryName(a).localeCompare(countryName(b),'sv'))
+ homeFavorite.replaceChildren(...valid.map(c=>new Option(countryName(c),c)))
+ homeFavorite.value=favorite||'SWE'
+}
+syncHomeFavorite([...Object.keys(iso),'AHO','AIN','ANZ','BOH','COR','CRT','EOR','EUA','EUN','FRG','GDR','IOA','IOP','MAL','MIX','NBO','NFL','OAR','RHO','ROC','RU1','SAA','SCG','TCH','TPE','UAR','URS','VNM','WIF','YAR','YMD','YUG'])
+homeFavorite.onchange=()=>{favorite=groupNoc(homeFavorite.value)||'SWE';localStorage.setItem('os.favorite',favorite);$('favorite').value=favorite}
+$('favorite').addEventListener('change',()=>syncHomeFavorite(Array.from($('favorite').options).map(o=>o.value)))
+archiveReady.then(()=>syncHomeFavorite(Array.from($('favorite').options).map(o=>o.value))).catch(()=>{})
+
 // Use the very same silk presentation in the main archive and this shadow UI.
 for(const host of [document.head,ui]){const style=document.createElement('link');style.rel='stylesheet';style.href='./flag-silk.css';host.append(style)}
 // Artwork is decorative; a network or decode failure leaves the labelled, dark card usable.
