@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["141839","Karate",["AUS"],"Q107363261","https://embed.acast.com/60f2330c83c17a0015cfe903/612c16438da7c80012ac485b",undefined,"Engelska"],
+ ["31545","Boxing",["IRL"],"Q964267","https://embed.acast.com/$/f0d0e955-d586-4daf-a1ca-b788905f4ca4/c958f3d0-f73f-440f-90cb-c0cb95667d52",undefined,"Engelska"],
+ ["139294","Athletics",["CAN"],"Q65504809","https://embed.acast.com/6291308e8db25c0012dc4b27/62d3560fc5899000120aa750",undefined,"Engelska"],
+ ["131204","Athletics",["CAN"],"Q11790062","https://embed.acast.com/604029f4fd15d91b5c21ad9e/63b3743f8677300011570e96",undefined,"Engelska"],
  ["144611","Diving",["GBR"],"Q113493029","https://embed.acast.com/69c11e2c1861d127d59d3284/6a0c1626f37ac16f7cec38f2",undefined,"Engelska"],
  ["146223","Athletics",["USA"],"Q64760079","https://embed.acast.com/6267f7c313981800145b06aa/6359a16c1fc1700013ae8d9c",undefined,"Engelska"],
  ["137812","Gymnastics",["GBR"],"Q24572807","https://embed.acast.com/69c11e2c1861d127d59d3284/69c3a8751d78c4aa57a3c50b",undefined,"Engelska"],
