@@ -394,3 +394,6 @@ Both official IOC decisions (800m 2026 after final CAS/AIU appeal; 1500m 2025) f
 
 ### Batch123 — exact nonoverlapping ordinary starts
 Diamond 28171→139291 (2+2, 1B), Stosur 115532→141128 (10+2, 0), Svitolina 117010→141081 (2+3, 1B), Evans147458 existing 2 starts. Official WA/ITF and NOC links in ledger. Exact five blank NOC/team restorations, no score or medal changes, existing AC/null tennis ranks retained, partner keys checked. London2012 Diamond reserve and Youth Svitolina excluded, no added starts.
+
+### Batch124 — 8 exact strict name-case restorations, 3 verified nonoverlapping career merges
+Name-only scopes and independent NOC/federation references in verifiedResultNames and medalist-deletion-review queue (227/821 reviewed). KJT55487→139570 4 actual starts1S (Tokyo DNF), Maroulis75285→142837 3 starts1G2B, Gray42517→142877 two starts1S. No NOC, event, rank, medal or raw ID edits, no guessed photos/QIDs.

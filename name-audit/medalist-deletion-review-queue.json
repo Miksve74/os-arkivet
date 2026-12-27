@@ -8091,7 +8091,7 @@
     {
       "id": "6839",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrgen Bhringer",
@@ -8105,7 +8105,14 @@
           "supplement": "public/results/1980-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33934"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Jürgen Bähringer",
+        "source": "https://www.olympedia.org/athletes/25305",
+        "independentSource": "https://datencenter.dfb.de/personen/juergen-baehringer/spieler",
+        "scope": "DFB full name DOB and Moscow 1980 GDR four match appearances, one team event silver."
+      }
     },
     {
       "id": "6876",
@@ -8252,7 +8259,7 @@
     {
       "id": "7827",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Sndor Istvn Brdosi",
@@ -8266,7 +8273,14 @@
           "supplement": "public/results/2000-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/133549"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Sándor István Bárdosi",
+        "source": "https://www.olympedia.org/athletes/95065",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20845/m/5",
+        "scope": "NOC full name and exact DOB, Sydney silver; NOC weight typo 65kg, Olympedia and UWW 85kg final https://whatsmat.uww.org/daten.php?kaempfe=1&spid=8DABD8AAF64D40D89FFDF68965C70731&spid_2=EC781528A70F4B9CAB6A83441CF653DF; no event changes."
+      }
     },
     {
       "id": "8024",
@@ -8290,7 +8304,7 @@
     {
       "id": "8245",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Krisztin Brtfai",
@@ -8304,7 +8318,14 @@
           "supplement": "public/results/2000-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256235"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Krisztián Bártfai",
+        "source": "https://www.olympedia.org/athletes/10042",
+        "independentSource": "https://olimpia.hu/bartfai-krisztian-50-eves",
+        "scope": "Official NOC birthday and three actual editions, 1992 K2 1000 sixth,1996 K2 500 sixth,2000 K2 1000 bronze."
+      }
     },
     {
       "id": "8262",
@@ -8328,7 +8349,7 @@
     {
       "id": "8409",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hakk Baar",
@@ -8342,12 +8363,19 @@
           "supplement": "public/results/1992-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/131761"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Hakkı Başar",
+        "source": "https://www.olympedia.org/athletes/60289",
+        "independentSource": "https://whatsmat.uww.org/daten.php?spid=2A2317C0322548259F7B63E1E113F4B5",
+        "scope": "UWW exact DOB and 1992/1996/2000 Greco-Roman ranks 2/5/16; native federation https://www.tgf.tr/sampiyon-sporcular/151."
+      }
     },
     {
       "id": "8509",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Istvn Bsti",
@@ -8361,7 +8389,14 @@
           "supplement": "public/results/1968-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33814"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "István Básti",
+        "source": "https://www.olympedia.org/athletes/25661",
+        "independentSource": "https://olimpia.hu/champdata/details/id/20888/",
+        "scope": "NOC DOB and Mexico 1968 team gold exactly; 1972 reserve not an actual start."
+      }
     },
     {
       "id": "8515",
@@ -8385,7 +8420,7 @@
     {
       "id": "8667",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Bernd Bauchspie",
@@ -8399,7 +8434,14 @@
           "supplement": "public/results/1964-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33775"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Bernd Bauchspieß",
+        "source": "https://www.olympedia.org/athletes/25302",
+        "independentSource": "https://datencenter.dfb.de/competitions/olympische-spiele/seasons/1964-in-tokio/teams/deutschland-olympia?datacenter_name=datencenter",
+        "scope": "DFB roster DOB and 1964 unified German olympic selection; preserve GER raw NOC, GDR nationality historical only."
+      }
     },
     {
       "id": "8721",
@@ -8537,7 +8579,7 @@
     {
       "id": "10343",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Zoltn Bres",
@@ -8551,7 +8593,14 @@
           "supplement": "public/results/1992-summer-boxing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/26422"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Zoltán Béres",
+        "source": "https://www.olympedia.org/athletes/3782",
+        "independentSource": "https://olimpia.hu/champdata/details/id/21004/",
+        "scope": "NOC DOB and Barcelona 1992 light heavyweight bronze, federation legend heading 1970 conflicts with NOC/Olympedia 1968; no birth date display changed."
+      }
     },
     {
       "id": "11066",
@@ -19376,7 +19425,7 @@
     {
       "id": "125980",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Krisztin Verb",
@@ -19390,7 +19439,14 @@
           "supplement": "public/results/2000-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256235"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-27",
+        "preferredName": "Krisztián Veréb",
+        "source": "https://www.olympedia.org/athletes/90207",
+        "independentSource": "https://olimpia.hu/hirek/elhunyt-vereb-krisztian-olimpiai-bronzermes-kajakozo",
+        "scope": "NOC obituary DOB and Sydney 2000 K2 1000 bronze with Bártfai; Athens injury no start."
+      }
     },
     {
       "id": "126018",
@@ -20001,5 +20057,5 @@
       ]
     }
   ],
-  "reviewedCount": 219
+  "reviewedCount": 227
 }
