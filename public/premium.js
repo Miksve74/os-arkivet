@@ -60,8 +60,9 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 .features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin:clamp(18px,3vw,40px) 0}
 .features>*{position:relative;isolation:isolate;overflow:hidden;background:#081d37;color:white;text-align:left;display:flex;align-items:end;justify-content:space-between;padding:clamp(18px,2.4vw,36px);min-height:clamp(180px,23vw,320px);font:clamp(30px,3.8vw,54px)/1 OSDisplay,Impact,sans-serif;text-transform:uppercase}
 .features img{inset:0;object-position:center 37%;z-index:-2}
-.features .results-card-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 37%;z-index:-2;pointer-events:none;transition:opacity .2s ease}
-@media(prefers-reduced-motion:reduce){.features .results-card-loop{display:none!important}}
+.features .results-card-loop,.features .media-card-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 37%;z-index:-2;pointer-events:none;transition:opacity .2s ease}
+.features .media-card-loop{object-position:center top}
+@media(prefers-reduced-motion:reduce){.features .results-card-loop,.features .media-card-loop{display:none!important}}
 
 .features>*:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 25%,#031329ed);z-index:-1}
 .features>*:after{content:'→';font:normal .85em/1 Arial}
@@ -511,7 +512,7 @@ function slide(n){
  if(token>1){warmImage(slides[index+1]);warmImage(slides[index-1])}
 }
 // Decorative result-card video: its source is assigned only after visibility, hero readiness and idle.
-function mountResultsCardLoop({card,home,hero,dialog,doc=document,win=window}){
+function mountHomeCardLoop({card,home,hero,dialog,src,className,doc=document,win=window}){
  if(!card||!home||!hero||!dialog||!win.IntersectionObserver||!win.MutationObserver||!win.matchMedia)return ()=>{}
  const reduced=win.matchMedia('(prefers-reduced-motion: reduce)')
  let visible=false,failed=false,dead=false,video=null,idle=null,pending=false,token=0
@@ -525,9 +526,9 @@ function mountResultsCardLoop({card,home,hero,dialog,doc=document,win=window}){
   if(!video){
    video=doc.createElement('video');video.muted=true;video.defaultMuted=true;video.playsInline=true;video.loop=true;video.preload='none'
    video.setAttribute('muted','');video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true')
-   video.tabIndex=-1;video.disablePictureInPicture=true;video.className='results-card-loop'
+   video.tabIndex=-1;video.disablePictureInPicture=true;video.className=className
    video.style.opacity='0';video.addEventListener('error',fail);card.append(video)
-   video.src='./os-kollen-results-loop.mp4'
+   video.src=src
   }
   if(!video.paused&&!video.ended)return
   const current=++token;pending=true
@@ -549,7 +550,8 @@ function mountResultsCardLoop({card,home,hero,dialog,doc=document,win=window}){
  return ()=>{dead=true;observer.disconnect();mutation.disconnect();doc.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);if(!reduced.removeEventListener)reduced.removeListener?.(sync);remove()}
 }
 slide(0)
-mountResultsCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details')})
+mountHomeCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-results-loop.mp4',className:'results-card-loop'})
+mountHomeCardLoop({card:get('.features [data-go="media"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-media-rewind.mp4',className:'media-card-loop'})
 get('article').ontouchstart=e=>{
  if(e.target.closest('button,select')){start=undefined;return}
  start=e.touches[0].clientX
