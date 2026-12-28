@@ -131,6 +131,7 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["148182","Cycling",["NZL"],"Q17466052","https://embed.acast.com/62d68536e2086b00122dbea8/636e304ea25f4a0011c4b284",undefined,"Engelska"],
  ["65271","Sailing",["POL"],"Q845798","https://embed.acast.com/5e86f587e2f516862470ebb1/5f034a3a29eeba60fbbbcdbb",undefined,"Engelska"],
  ["9012","Sailing",["GBR"],"Q86718278","https://embed.acast.com/5e86f587e2f516862470ebb1/5ee9eb10f0b79c7d2b846ac5",undefined,"Engelska"],
  ["93111","Sailing",["NZL"],"Q5645393","https://embed.acast.com/5e86f587e2f516862470ebb1/5edcf3a2e154e8041e2d6644",undefined,"Engelska"],
@@ -534,3 +535,10 @@ assert.equal(verifiedTopProfile([{id:"9763",sport:"Cycling",noc:"UKR"}]),null);
 assert.equal(verifiedTopProfile([{id:"142515",sport:"Cycling",noc:"POL"}]),null);
 assert.equal(listProfileInterviews().filter(p=>p.qid==="Q2423826").length,1);
 assert.equal(listProfileInterviews().filter(p=>p.embed==="https://embed.acast.com/62d68536e2086b00122dbea8/62ff2beb554c65001399c971").length,1);
+
+// Sam Gaze canonical guard: prior separate raw ID cannot mount an interview without the exact identity merge.
+assert.equal(verifiedTopProfile([{id:"39220",canonicalAthleteId:"148182",sport:"Cycling",noc:"NZL"}]).qid,"Q17466052");
+assert.equal(verifiedTopProfile([{id:"39220",sport:"Cycling",noc:"NZL"}]),null);
+assert.equal(verifiedTopProfile([{id:"148182",sport:"Cycling",noc:"AUS"}]),null);
+assert.equal(listProfileInterviews().filter(p=>p.qid==="Q17466052").length,1);
+assert.equal(listProfileInterviews().filter(p=>p.embed==="https://embed.acast.com/62d68536e2086b00122dbea8/636e304ea25f4a0011c4b284").length,1);
