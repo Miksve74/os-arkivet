@@ -1,3 +1,5 @@
+import {structuredProperty,structuredURL,parseStructuredClaim,relatedSourceLinks,safeOfficialLink} from './ask-structured.mjs?v=1'
+export {safeOfficialLink}
 // Read-only, on-demand Wikimedia evidence. No model, account, API key or proxy.
 // The caller chooses a subject from the archive or a named public topic;
 // the entire user's question never leaves the client.
@@ -134,6 +136,22 @@ function cached(key,now){
  return found.value
 }
 function remember(key,value,now){cache.delete(key);cache.set(key,{value,expires:now+LIMITS.cacheMs});while(cache.size>LIMITS.cacheEntries)cache.delete(cache.keys().next().value)}
+async function apiGet(url,ctrl,fetchImpl){
+ const response=await fetchImpl(url,{method:'GET',mode:'cors',credentials:'omit',
+  referrerPolicy:'no-referrer',redirect:'error',cache:'default',signal:ctrl.signal,
+  headers:{Accept:'application/json','Api-User-Agent':'OS-kollen/2.0 (https://os-kollen.pages.dev/)'}})
+ if(response.status===403||response.status===429||response.status===503){
+  cooldownUntil=Math.max(Date.now()+5*60*1000,retryAfter(response.headers.get('Retry-After'),Date.now()))
+  return {status:response.status===503?'unavailable':'rate-limited'}
+ }
+ if(!response.ok||response.redirected)return {status:'unavailable'}
+ const payload=await boundedJSON(response)
+ if(payload?.error?.code==='maxlag'||payload?.error?.code==='ratelimited'){
+  cooldownUntil=Date.now()+5*60*1000;return {status:'rate-limited'}
+ }
+ if(payload?.error)return {status:'unavailable'}
+ return {status:'ok',payload}
+}
 export async function lookupExternal(input,{signal,fetchImpl=globalThis.fetch}={}){
  const subject=resolveSubject(input)
  if(!subject||typeof input.question!=='string'||input.question.length>300||
@@ -146,28 +164,39 @@ export async function lookupExternal(input,{signal,fetchImpl=globalThis.fetch}={
  const ctrl=new AbortController(),abort=()=>ctrl.abort()
  signal?.addEventListener('abort',abort,{once:true})
  const timeout=setTimeout(abort,LIMITS.timeout)
- let related=null
+ let related=null,remaining=2
+ const relatedSources=subject.kind==='entity'?relatedSourceLinks(input.entity):[]
  try{
-  // Swedish first, English only on a clean no-match or insufficient evidence.
-  for(const lang of input.language==='en'?['en','sv']:['sv','en']){
+  // Exactly one reviewed, referenced statement for a specific factual question.
+  const property=structuredProperty(input)
+  if(property){
+   const url=structuredURL(subject.qid,property)
+   let payload=cached(url,Date.now())
+   if(!payload){
+    remaining--
+    const got=await apiGet(url,ctrl,fetchImpl)
+    if(got.status!=='ok')return result(got.status,{relatedSources})
+    payload=got.payload;remember(url,payload,Date.now())
+   }
+   const answer=parseStructuredClaim(payload,input.entity,property,input.language)
+   if(answer?.status==='conflict')return result('conflict',{relatedSources})
+   if(answer?.status==='ok')return result('ok',answer)
+  }
+  // With a clean structured no-match, at most one Wikipedia request remains.
+  // Prefer a reviewed title over a cross-language search when budget is one.
+  let languages=input.language==='en'?['en','sv']:['sv','en']
+  if(remaining===1&&subject.titles[languages[1]]&&!subject.titles[languages[0]])languages.reverse()
+  for(const lang of languages){
    if(ctrl.signal.aborted)return result(signal?.aborted?'cancelled':'unavailable')
    if(!subject.titles[lang]&&!subject.qid)continue
    const url=requestUrl(subject,lang),key=url.href
    let data=cached(key,Date.now())
    if(!data){
-    const response=await fetchImpl(url.href,{method:'GET',mode:'cors',credentials:'omit',
-     referrerPolicy:'no-referrer',redirect:'error',cache:'default',signal:ctrl.signal,
-     headers:{Accept:'application/json','Api-User-Agent':'OS-kollen/2.0 (https://os-kollen.pages.dev/)'}})
-    if(response.status===403||response.status===429||response.status===503){
-     cooldownUntil=Math.max(Date.now()+5*60*1000,retryAfter(response.headers.get('Retry-After'),Date.now()))
-     return result(response.status===503?'unavailable':'rate-limited')
-    }
-    if(!response.ok||response.redirected)return result('unavailable')
-    const payload=await boundedJSON(response)
-    if(payload?.error?.code==='maxlag'||payload?.error?.code==='ratelimited'){
-     cooldownUntil=Date.now()+5*60*1000;return result('rate-limited')
-    }
-    if(payload?.error)return result('unavailable')
+    if(remaining<=0)break
+    remaining--
+    const got=await apiGet(url.href,ctrl,fetchImpl)
+    if(got.status!=='ok')return result(got.status,{relatedSources})
+    const payload=got.payload
     data=validatePage(payload,subject,lang)
     if(data)remember(key,data,Date.now())
    }
@@ -175,12 +204,12 @@ export async function lookupExternal(input,{signal,fetchImpl=globalThis.fetch}={
    const x=excerpt(data.extract,input.question,lang)
    if(!x)continue
    const {extract:ignored,...source}=data
-   const answer=result(x.status,{summary:x.summary,language:lang,sources:[source],excerpt:true})
+   const answer=result(x.status,{summary:x.summary,language:lang,sources:[source],excerpt:true,relatedSources})
    if(x.status==='ok')return answer
    if(!related)related=answer
   }
-  return related||result('not-found')
- }catch{return result(signal?.aborted?'cancelled':'unavailable')}
+  return related||result('not-found',{relatedSources})
+ }catch{return result(signal?.aborted?'cancelled':'unavailable',{relatedSources})}
  finally{clearTimeout(timeout);signal?.removeEventListener('abort',abort);inFlight=false}
 }
 export const externalLimits=LIMITS

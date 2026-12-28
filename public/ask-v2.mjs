@@ -205,12 +205,12 @@ export function answerArchiveV2(q,data){
 export function externalSubject(question,registry={}){
  if(!clean(question))return null
  const x=fold(question),language=/^(?:who|what|when|where|why|tell me|describe)\b/.test(x)?'en':'sv'
- if(!/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was|vad ar|what is|forklara|describe|vad betyder|what does|varfor|why|nar infor|when did)\b/.test(x))return null
- const entity=x.match(/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was) (.+?)(?: born)?$/)
+ if(!/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was|nar dog|nar avled|dodsdatum for|when did|hur lang ar|hur lang var|langden pa|how tall is|how tall was|fodelsedatum for|fodelsedatum pa|vad ar|what is|forklara|describe|vad betyder|what does|varfor|why|nar infor|when did)\b/.test(x))return null
+ const entity=x.match(/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was|nar dog|nar avled|dodsdatum for|when did|hur lang ar|hur lang var|langden pa|how tall is|how tall was|fodelsedatum for|fodelsedatum pa) (.+?)(?: born| die)?$/)
  if(entity){
-  const hits=Object.values(registry).filter(r=>r&&/^Q[1-9]\d+$/.test(r.qid||'')&&fold(r.name)===entity[1]&&/^https:\/\/www\.olympedia\.org\/athletes\/\d+$/.test(r.identitySource||''))
+  const hits=Object.values(registry).filter(r=>r&&/^Q[1-9]\d+$/.test(r.qid||'')&&[r.name,...(Array.isArray(r.aliases)?r.aliases:[])].some(n=>fold(n)===entity[1])&&/^https:\/\/www\.olympedia\.org\/athletes\/\d+$/.test(r.identitySource||''))
   const qids=[...new Set(hits.map(r=>r.qid))]
-  if(qids.length===1){const r=hits[0];return {question,language,entity:{name:r.name,qid:r.qid,wiki:(r.wiki||[]).filter(w=>['sv','en'].includes(w.lang))}}}
+  if(qids.length===1){const refs=new Set(hits.map(r=>r.identitySource)),births=new Set(hits.filter(r=>r.birth?.iso).map(r=>r.birth.iso+'|'+r.birth.precision));if(refs.size!==1||births.size>1)return null;const r=hits.find(x=>x.birth)||hits[0];return {question,language,entity:{name:r.name,qid:r.qid,wiki:(r.wiki||[]).filter(w=>['sv','en'].includes(w.lang)),identitySource:r.identitySource,...(r.birth?{birth:r.birth}:{}),...(Array.isArray(r.officialSources)?{officialSources:r.officialSources}:{})}}}
  }
  const edition=x.match(/^(?:beratta om|tell me about|describe|forklara) (?:de )?(?:olympiska )?(sommarspelen|vinterspelen|sommar os|vinter os|summer olympics|winter olympics) (\d{4})$/)
  if(edition&&+edition[2]>=1896&&+edition[2]<=2100)return {question,language,edition:{year:+edition[2],season:/sommar|summer/.test(edition[1])?'Summer':'Winter'}}
@@ -227,3 +227,6 @@ export function externalSubject(question,registry={}){
  ]
  const hit=topics.find(([,re])=>re.test(x));return hit?{question,language,topic:hit[0]}:null
 }
+
+// Shared exact vocabulary for the compound-query extension.
+export {nation,sportFrom,sexOf,seasonOf}

@@ -1,5 +1,6 @@
 import {validateIntent,hostClarification,reviewedWinnerName,fold} from './ask-core.mjs?v=3'
-import {questionIntent,answerArchiveV2,answerEvent,externalSubject,resolveHostQuestion} from './ask-v2.mjs?v=1'
+import {answerEvent,externalSubject,resolveHostQuestion} from './ask-v2.mjs?v=2'
+import {questionIntent21,answerArchive21,answerSportMedals,answerRaceCompare} from './ask-v21.mjs?v=1'
 const message=(status,message)=>({status,message,links:[]})
 function element(tag,text){const e=document.createElement(tag);if(text)e.textContent=text;return e}
 function describe(q){return [q.kind==='winner'?'Vinnare':q.kind==='bothSeasons'?'Medalj i både sommar- och vinter-OS':q.kind==='noGold'?'Länder utan OS-guld':q.kind==='rank'?'Flest '+(q.metric==='gold'?'guld':'medaljer'):q.kind==='edition'?'Spelfakta: '+q.metric:q.kind==='compare'?'Jämförelse':'Medaljer',q.person,q.other,q.year,q.season==='Winter'?'vinter-OS':q.season==='Summer'?'sommar-OS':null,q.country,q.sport,q.event,q.sex==='F'?'damer':q.sex==='M'?'herrar':null].filter(Boolean).join(' · ')}
@@ -22,39 +23,48 @@ export function mountAsk(host,api){
  function paint(r){output.replaceChildren();output.hidden=false;const p=element('p',r.message);p.className='ask-answer-text';output.append(p);for(const l of r.links||[]){if(typeof l.href!=='string'||!l.href.startsWith('?'))continue;const a=element('a',l.label+' →');a.href=l.href;output.append(a)}}
  async function external(question,id){
   let subject=externalSubject(question)
-  if(!subject&&/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was)\b/.test(fold(question))){
-   const {listPortraitSeeds}=await import('./list-portrait-seeds.mjs')
-   subject=externalSubject(question,listPortraitSeeds)
+  if(!subject&&/^(?:vem ar|vem var|who is|who was|beratta om|tell me about|nar foddes|when was|nar dog|nar avled|dodsdatum for|when did|hur lang ar|hur lang var|langden pa|how tall is|how tall was|fodelsedatum for|fodelsedatum pa)\b/.test(fold(question))){
+   const [{listPortraitSeeds},{topProfiles}]=await Promise.all([import('./list-portrait-seeds.mjs'),import('./top-profiles.mjs')])
+   const checked=Object.values(topProfiles).filter(p=>p?.verifiedName===true&&p.curated?.story?.verified===true&&/^https:\/\/www\.olympedia\.org\/athletes\/\d+$/.test(p.curated.source||'')).map(p=>({...p,identitySource:p.curated.source,officialSources:p.curated.story.sources||[]}))
+   subject=externalSubject(question,[...Object.values(listPortraitSeeds),...checked])
   }
   if(!subject)return false
   if(id!==token||controller?.signal.aborted)return true
-  const {lookupExternal}=await import('./ask-external.mjs?v=1')
+  const {lookupExternal,safeOfficialLink}=await import('./ask-external.mjs?v=2')
   const result=await lookupExternal(subject,{signal:controller.signal})
   if(id!==token)return true
-  if(!['ok','related'].includes(result.status)){paint(message('clarify',result.status==='rate-limited'?'Den externa källan har nått sin gräns. Prova senare.':'Jag hittar inget verifierat källutdrag just nu.'));return true}
+  if(!['ok','related'].includes(result.status)){paint(message('clarify',result.status==='conflict'?'Källorna skiljer sig. Jag vill inte ge en osäker uppgift.':result.status==='rate-limited'?'Den externa källan har nått sin gräns. Prova senare.':'Jag hittar inget verifierat källutdrag just nu.'));return true}
   output.replaceChildren();output.hidden=false
-  output.append(element('strong',result.status==='related'?'Relaterat källutdrag – källan besvarar inte hela frågan':'Wikipedia · källutdrag'))
+  output.append(element('strong',result.kind==='structured'?'Wikidata · strukturerad uppgift':result.status==='related'?'Relaterat källutdrag – källan besvarar inte hela frågan':'Wikipedia · källutdrag'))
   const p=element('p',result.summary);p.className='ask-answer-text';output.append(p)
   for(const src of result.sources||[]){
+   if(result.kind==='structured'&&src.kind==='wikidata'&&src.license==='CC0'&&/^https:\/\/www\.wikidata\.org\/wiki\/Q[1-9]\d{0,14}#P(?:569|570|2048)$/.test(src.url||'')){
+    const c=element('p',src.attribution+' · CC0');output.append(c);const a=element('a','Källa →');a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';output.append(a);continue
+   }
    if(!/^https:\/\/(?:sv|en)\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/.test(src.url||'')||src.license!=='CC BY-SA 4.0')continue
    const c=element('p',src.title+' · '+src.attribution+' · '+src.license+' · '+(src.language==='sv'?'svenska':'English'));output.append(c)
    const a=element('a','Källa och artikelversion '+src.revision+' →');a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';output.append(a)
    if(/^https:\/\/(?:sv|en)\.wikipedia\.org\/w\/index\.php\?title=[^&]+&action=history$/.test(src.historyUrl||'')){const h=element('a','Versionshistorik →');h.href=src.historyUrl;h.target='_blank';h.rel='noopener noreferrer';output.append(h)}
   }
+  for(const src of result.relatedSources||[]){
+   if(!['official-reference','identity-reference'].includes(src.kind)||typeof safeOfficialLink!=='function')continue
+   const url=src.kind==='identity-reference'&&/^https:\/\/www\.olympedia\.org\/athletes\/[1-9]\d{0,9}$/.test(src.url||'')?src.url:safeOfficialLink(src.url);if(!url)continue
+   const a=element('a',src.title+' · källhänvisning, sidan har inte hämtats i denna sökning →');a.href=url;a.target='_blank';a.rel='noopener noreferrer';output.append(a)
+  }
   return true
  }
  async function compute(q,id){
-  if(q.kind==='winner'||q.kind==='eventResult'){
+  if(['winner','eventResult','sportMedals','raceCompare'].includes(q.kind)){
    // Reviewed name evidence remains lazy; never fetch the archive for a winner.
    const signal=controller.signal
    const names=reviewedNames?Promise.resolve(reviewedNames):fetch('./athlete-name-patches.json',{cache:'no-store',signal}).then(r=>r.ok?r.json():null).then(rows=>{if(Array.isArray(rows)&&rows.length<=30000){reviewedNames=rows;return rows}return []}).catch(()=>[])
-   const [rows,patches]=await Promise.all([api.results(q,signal),names])
+   const [rows,patches,other]=await Promise.all([api.results(q,signal),names,q.kind==='raceCompare'?api.results({...q,year:q.otherYear},signal):Promise.resolve(null)])
    if(id!==token)return
-   const answer=answerEvent(q,rows,(r,d)=>reviewedWinnerName(r,d,patches,api.preferredName));if(answer.status==='ok')lastConfirmed=q;paint(answer)
+   const prefer=(r,d)=>reviewedWinnerName(r,d,patches,api.preferredName);const answer=q.kind==='sportMedals'?answerSportMedals(q,rows,api.countryLabel):q.kind==='raceCompare'?answerRaceCompare(q,rows,other,prefer):answerEvent(q,rows,prefer);if(answer.status==='ok')lastConfirmed=q;paint(answer)
   }else {
    const data=await api.archive()
    if(id!==token)return
-   const answer=answerArchiveV2(q,data);if(answer.status==='ok')lastConfirmed=q;paint(answer)
+   const answer=answerArchive21(q,data);if(answer.status==='ok')lastConfirmed=q;paint(answer)
   }
  }
  async function ask(e){
@@ -64,7 +74,7 @@ export function mountAsk(host,api){
   try{
    const previous=lastConfirmed;lastConfirmed=null;
    const resolved=resolveHostQuestion(question);const conflict=resolved.conflict?resolved.message:hostClarification(resolved.text);if(conflict){paint(message('clarify',conflict));return}
-   let q=questionIntent(question,previous)
+   let q=questionIntent21(question,previous)
    if(!q){
     if(await external(question,id))return
     if(id!==token)return

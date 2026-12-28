@@ -169,8 +169,8 @@ async function startAsk(e){
  askMounting=true
  const output=askHost.querySelector('[data-ask-output]');output.hidden=false;output.textContent='Söker i OS-arkivet…'
  try{
-  const {mountAsk}=await import('./ask-ui.mjs?v=4')
-  mountAsk(askHost,{aiEnabled:true,preferredName:(r,d)=>{
+  const {mountAsk}=await import('./ask-ui.mjs?v=5')
+  mountAsk(askHost,{aiEnabled:true,countryLabel:countryName,preferredName:(r,d)=>{
    const hits=verifiedResultNames.filter(p=>p.id&&String(p.id)===String(r.id)&&p.noc===r.noc&&p.season===d.season&&p.sport===d.sport&&p.original===r.name&&!p.verifiedScopes)
    return hits.length===1?hits[0].name:r.name
   },results:async(q,signal)=>{
