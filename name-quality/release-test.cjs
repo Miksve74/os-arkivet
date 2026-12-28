@@ -468,3 +468,8 @@ for(const id of ["130370", "107406", "116871", "123641", "50969", "103872", "701
 }
 
 for(const id of ['37366','54354','56144','56462','64054','88048','89899','121584'])assert.equal(mq.candidates.find(x=>x.id===id).status,'verified_name_patch');console.log('Batch161 preferred Nordic names exact scopes, old-name aliases and wrong-scope rejection PASS');
+
+for(const id of ["47468", "102584", "416", "2998", "11915", "65868", "90745", "20", "3749", "103133", "14678", "113545", "6039", "11960", "56143", "111685"]){
+ const p=nameApi.verifiedResultNames.find(x=>x.id===id);assert.equal(p.validation,id==='111685'?'manual_independently_verified_used_name_birth_hold':'manual_independently_verified_used_name');const rows=p.verifiedScopes.flatMap(([year,season,noc,sport,n])=>Array.from({length:n},(_,i)=>({id,name:p.original,year,season,noc,sport,event:String(i),medal:'Silver'})));const rr=structuredClone(rows);assert.equal(nameApi.applyResultNameCorrections(rr,[p]).corrected,1);assert(rr.every(r=>r.name===p.name&&r.medal==='Silver'));const bad=structuredClone(rows);bad[0].noc='XXX';assert.equal(nameApi.applyResultNameCorrections(bad,[p]).corrected,0);assert.equal(nameApi.applyResultNameCorrections(rows.slice(1),[p]).corrected,0);const person={id,name:p.name,records:rr,summary:{total:1,games:1}};for(const form of [p.name,...p.aliases])assert.deepEqual(browser.search([person],form),[id]);
+}
+assert.equal(mq.candidates.find(x=>x.id==='111685').status,'unverified_review_required');console.log('Batch162 scoped Nordic names and unresolved Skjaerpe DOB strict hold PASS');

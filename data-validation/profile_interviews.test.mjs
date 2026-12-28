@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["137926","Equestrianism",["SWE"],"Q5741679","https://embed.acast.com/61d557da47aaaf00131bbbb2/61d557e62994e50012e15c16",undefined,"Svenska"],
+ ["137929","Equestrianism",["SWE"],"Q450220","https://embed.acast.com/62ffe81abdd8950013713e55/63a4baa640f40200113713b2",undefined,"Svenska"],
+ ["137985","Equestrianism",["SWE"],"Q2094373","https://embed.acast.com/62ffe81abdd8950013713e55/64adb6102a8a0800114ae845",undefined,"Svenska"],
+ ["84691","Equestrianism",["SWE"],"Q4968989","https://embed.acast.com/62ffe81abdd8950013713e55/63510e5bf4dd8500110ad94a",undefined,"Svenska"],
  ["15125","Equestrianism",["SWE"],"Q5586630","https://embed.acast.com/62ffe81abdd8950013713e55/64adb6725d1e2b00112b537e",undefined,"Svenska"],
  ["75170","Equestrianism",["SWE"],"Q93504980","https://embed.acast.com/62ffe81abdd8950013713e55/63eec2163ccc7500119e4ae4",undefined,"Svenska"],
  ["137572","Equestrianism",["SWE"],"Q104680950","https://embed.acast.com/62ffe81abdd8950013713e55/642a9e4913df9d0011c22ca4",undefined,"Svenska"],

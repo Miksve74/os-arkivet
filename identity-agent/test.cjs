@@ -748,3 +748,11 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [file,id,noc,n,medal] of [['2024-summer-basketball-v1.json','153712','SRB',12,'Bronze'],['2024-summer-football-v1.json','154279','GER',20,'Bronze'],['2020-summer-volleyball-v1.json','152358','TUN',12,'']]){const d=JSON.parse(fs.readFileSync('public/results/'+file,'utf8'));const rr=d.events.flatMap(e=>e.rows);assert(!rr.some(r=>r.id===id));assert.equal(rr.filter(r=>r.noc===noc&&r.medal===medal).length,n)}
  console.log('BATCH160 coach-only exact 3 exclusions; wrong scope/duplicate reject and certified team rosters immutable PASS');
 }
+
+{
+ const reg162=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["155591","155596","151594"];
+ for(const id of ids){const g=reg162.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+
+ for(const [year,season,sport,id,rank,medal] of [['2014','winter','ice-hockey','31863',2,'Silver'],['2026','winter','ice-hockey','155591',7,''],['2014','winter','ice-hockey','57623',2,'Silver'],['2026','winter','ice-hockey','155596',7,''],['2012','summer','handball','31806',2,'Silver'],['2020','summer','handball','151594',5,'']]){const d=JSON.parse(fs.readFileSync('public/results/'+year+'-'+season+'-'+sport+'-v1.json','utf8'));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.medal===medal&&r.status==='OK'&&r.noc==='SWE').length,1);}
+ console.log('Batch162 three exact Swedish pairs, six original certified rows and wrong-field rejection PASS');
+}

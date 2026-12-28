@@ -60,6 +60,7 @@ node data-validation/countries.test.mjs
 node data-validation/insights.test.mjs
 node data-validation/country-portrait.test.mjs
 node data-validation/list-portraits.test.mjs
+node data-validation/exact-reviewed-portrait.test.mjs
 node data-validation/list-portrait-seeds.test.mjs
 
 curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
