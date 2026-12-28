@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["117198","Table Tennis",["GBR"],"Q3299808","https://embed.acast.com/6835e960944c948b9a623f10/69287b2668e85e97b6614091",undefined,"Engelska"],
+ ["65953","Athletics",["SWE"],"Q22337960","https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/6917217fe42e3466f22124c7",undefined,"Svenska"],
+ ["143942","Cross Country Skiing",["SWE"],"Q102313189","https://embed.acast.com/601da530e4726669fb0152b9/616d3dcadd23cc001990c829",undefined,"Svenska"],
+ ["144129","Snowboarding",["AUS"],"Q110884806","https://embed.acast.com/f3e7b3be-7600-55a2-ab13-90336700cf18/6aa7a807a6e9aef4cc9ddeb3",undefined,"Engelska"],
+ ["56075","Boxing",["IRL"],"Q1700631","https://embed.acast.com/4e397f24-c7f2-47d0-85dc-6496e19775b6/691e12fa0c464c16bd3fb32b",undefined,"Engelska"],
+ ["136772","Snowboarding",["USA"],"Q19244717","https://embed.acast.com/5e72d7528eac7d73471472cc/6000cda719576b4a5284c2c2",undefined,"Engelska"],
  ["22673","Boxing",["IRL"],"Q932285","https://embed.acast.com/4e397f24-c7f2-47d0-85dc-6496e19775b6/689328e9c952cf597893ae8e",undefined,"Engelska"],
  ["128718","Boxing",["IRL"],"Q1691643","https://embed.acast.com/4e397f24-c7f2-47d0-85dc-6496e19775b6/6a69fbeb501e9815143a00b0",undefined,"Engelska"],
  ["77428","Boxing",["IRL"],"Q1337729","https://embed.acast.com/6193b5a1fb725000132180fa/6393aaac00ddfd001135c5b2",undefined,"Engelska"],
