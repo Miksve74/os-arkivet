@@ -11,7 +11,8 @@ import {answerSportMedals,answerRaceCompare} from '../public/ask-v21.mjs'
 const root=process.env.OS_PUBLIC_ROOT||'public'
 const html=fs.readFileSync(root+'/index.html','utf8')
 const manifest=JSON.parse(html.match(/preparedArchive=(\{[^\n]+\})/)?.[1]||'null')
-assert.ok(manifest?.rows>=315348,'Use validated built public directory')
+assert.equal(manifest?.rows,315347,'Use validated built public directory; exact verified Homan duplicate suppression retained')
+const resultFiles=JSON.parse(html.match(/const resultFiles=(\{[^\n]+?\});/)?.[1]||'null');assert(resultFiles);assert.equal(resultFiles['2016|Summer|Handball'],'./results/2016-summer-handball-v2.json')
 const readPart=url=>JSON.parse(gunzipSync(fs.readFileSync(root+'/'+url.replace(/^\.\//,''))))
 const {editions,medals}=readPart(manifest.metadata),people=new Map(),cache=new Map()
 let count=0
@@ -20,7 +21,7 @@ assert.equal(count,manifest.rows)
 const [{listPortraitSeeds},{topProfiles}]=await Promise.all([import(pathToFileURL(path.resolve(root,'list-portrait-seeds.mjs'))),import(pathToFileURL(path.resolve(root,'top-profiles.mjs')))])
 const archive={people:[...people.values()],editions,medals,complete:true,forms:p=>p.records.flatMap(r=>[r.name,r.originalName,...(r.nameAliases||[])].filter(Boolean)),birthProfiles:reviewedBirthProfiles(listPortraitSeeds,topProfiles)}
 const winterSports=new Set(['Ice Hockey','Cross Country Skiing'])
-function load(q){const season=q.season||(winterSports.has(q.sport)?'Winter':'Summer');const file=root+'/results/'+q.year+'-'+season.toLowerCase()+'-'+q.sport.toLowerCase().replaceAll(' ','-')+'-v1.json'
+function load(q){const season=q.season||(winterSports.has(q.sport)?'Winter':'Summer');const source=resultFiles[`${q.year}|${season}|${q.sport}`];if(!source)return [];const file=root+'/'+source.replace(/^\.\//,'')
 if(!cache.has(file))cache.set(file,fs.existsSync(file)?[JSON.parse(fs.readFileSync(file,'utf8'))]:[])
 return cache.get(file)}
 const patches=JSON.parse(fs.readFileSync(root+'/athlete-name-patches.json','utf8'))
