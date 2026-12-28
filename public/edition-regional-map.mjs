@@ -94,34 +94,49 @@ function node(tag,attrs={},text){
 function svg(tag,attrs={},text){
   const n=document.createElementNS(SVG,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=text;return n;
 }
-function svgMap(f,name){
-  const map=svg('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Regional översiktskarta: '+name,preserveAspectRatio:'xMidYMid meet'});
+// Label centres are screen-space only; every actual geographic point and
+// connector origin stays at its exact projected coordinate.
+export function editionMarkerLayout(f){
+  const scale=W/f.width, occupied=[];
+  return f.points.map(({p,x,y})=>{
+    const px=(x-f.x)*scale,py=(y-f.y)*scale;
+    const candidates=[];
+    for(let r=34;r<=360;r+=24)for(let i=0;i<24;i++){
+      const angle=-Math.PI/2+i*Math.PI/12;
+      candidates.push([clamp(px+r*Math.cos(angle),25,W-25),clamp(py+r*Math.sin(angle),25,H-25)]);
+    }
+    let choice=candidates.find(([cx,cy])=>!(cx>W-112&&cy>H-112)&&occupied.every(([ox,oy])=>Math.hypot(cx-ox,cy-oy)>=44));
+    if(!choice)choice=candidates.reduce((best,c)=>Math.min(...occupied.map(o=>Math.hypot(c[0]-o[0],c[1]-o[1])))>Math.min(...occupied.map(o=>Math.hypot(best[0]-o[0],best[1]-o[1])))?c:best,candidates[0]);
+    occupied.push(choice);
+    return {p,px,py,lx:choice[0],ly:choice[1]};
+  });
+}
+function svgMap(f,name,onSelect){
+  const map=svg('svg',{viewBox:`0 0 ${W} ${H}`,role:'group','aria-label':'Regional översiktskarta: '+name,preserveAspectRatio:'xMidYMid meet'});
   map.style.cssText='display:block;width:100%;height:auto;max-height:380px;background:#eaf2f8;border-radius:12px;overflow:hidden';
   map.append(svg('title',{},'Regional karta: '+name));
   const scale=W/f.width;
-  // Repeat only necessary longitudinal tiles. Handles ±180° without a
-  // stretched world map and does not request separate assets.
   for(let k=Math.floor(f.x/BASE_W);k<=Math.floor((f.x+f.width)/BASE_W);k++){
     map.append(svg('image',{href:'./olympic-world.svg',x:(k*BASE_W-f.x)*scale,y:-f.y*scale,width:BASE_W*scale,height:BASE_H*scale,'aria-hidden':'true'}));
   }
-  const occupied=[];
-  for(const {p,x,y} of f.points){
-    const px=(x-f.x)*scale,py=(y-f.y)*scale;
-    // Keep every mapped locality identifiable even when nearby venues are
-    // geographically close; offset only the number, never the point.
-    let lx=px,ly=py-24;
-    const candidates=[[0,-25],[25,0],[0,25],[-25,0],[23,-23],[23,23],[-23,-23],[-23,23],[0,-50],[50,0],[0,50],[-50,0]];
-    const selected=candidates.map(([dx,dy])=>[clamp(px+dx,19,W-19),clamp(py+dy,19,H-19)]).find(([cx,cy])=>occupied.every(([ox,oy])=>Math.hypot(cx-ox,cy-oy)>=32));
-    if(selected)[lx,ly]=selected;
-    lx=clamp(lx,19,W-19);ly=clamp(ly,19,H-19);occupied.push([lx,ly]);
-    const g=svg('g');g.append(svg('title',{},p.number+'. '+p.name));
-    g.append(svg('circle',{cx:px,cy:py,r:4.7,fill:'#143c55',stroke:'#fff','stroke-width':2}));
-    g.append(svg('line',{x1:px,y1:py,x2:lx,y2:ly,stroke:'#244e64','stroke-width':1.5}));
-    g.append(svg('circle',{cx:lx,cy:ly,r:14,fill:'#173a52',stroke:'#fff','stroke-width':2}));
-    g.append(svg('text',{x:lx,y:ly,'dominant-baseline':'central','text-anchor':'middle','font-size':15,'font-weight':700,fill:'#fff','font-family':'Arial, sans-serif'},p.number));
+  for(const {p,px,py,lx,ly} of editionMarkerLayout(f)){
+    const g=svg('g',{class:'edition-map-point','data-point':p.number,role:'button',tabindex:'0','aria-label':p.number+'. '+p.name,'aria-pressed':'false'});
+    g.append(svg('title',{},p.number+'. '+p.name));
+    g.append(svg('line',{x1:px,y1:py,x2:lx,y2:ly,class:'edition-map-leader',stroke:'#244e64','stroke-width':1.5}));
+    g.append(svg('circle',{cx:px,cy:py,r:4.7,class:'edition-map-anchor',fill:'#143c55',stroke:'#fff','stroke-width':2}));
+    g.append(svg('circle',{cx:lx,cy:ly,r:21,fill:'transparent',class:'edition-map-hit'}));
+    g.append(svg('circle',{cx:lx,cy:ly,r:16,class:'edition-map-dot',fill:'#173a52',stroke:'#fff','stroke-width':2}));
+    g.append(svg('text',{x:lx,y:ly,'dominant-baseline':'central','text-anchor':'middle','font-size':16,'font-weight':700,fill:'#fff','font-family':'Arial, sans-serif','pointer-events':'none'},p.number));
+    g.addEventListener('click',()=>onSelect(p,g));
+    g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onSelect(p,g)}});
     map.append(g);
   }
   return map;
+}
+function zoomIcon(minus=false){
+  const icon=svg('svg',{viewBox:'0 0 24 24',width:24,height:24,fill:'none',stroke:'currentColor','stroke-width':1.65,'stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',focusable:'false'});
+  icon.append(svg('circle',{cx:10.25,cy:10.25,r:6.5}),svg('path',{d:'M15 15l5.5 5.5M7.4 10.25h5.7'+(minus?'':'M10.25 7.4v5.7')}));
+  return icon;
 }
 export function editionWorldMarkers(model){
   // Each region marker is anchored to its first documented locality, not an
@@ -146,11 +161,18 @@ const mapStyle=`
 #edition-regional-map .edition-map-visual{margin:10px 0;min-width:0;clear:both;display:flow-root}
 #edition-regional-map button{float:none}
 #edition-regional-map .edition-localities{clear:both}
-#edition-regional-map button.edition-map-world{position:relative;display:block;width:100%;margin:0;padding:0;border:1px solid #dfe6ee;border-radius:12px;background:#eaf2f8;overflow:hidden;text-align:left;cursor:pointer}
+#edition-regional-map .edition-map-world{position:relative;display:block;width:100%;margin:0;padding:0;border:1px solid #dfe6ee;border-radius:12px;background:#eaf2f8;overflow:hidden;text-align:left;cursor:pointer}
 #edition-regional-map .edition-map-world svg{display:block;width:100%;height:auto;max-height:380px}
-#edition-regional-map .edition-map-zoom{position:absolute;bottom:10px;right:10px;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 13px;border:1px solid #d9e3ed;border-radius:9px;background:#fff;color:#143a53;font:700 14px/1.2 Arial,sans-serif;box-shadow:0 3px 14px #173a5223;white-space:nowrap}
-#edition-regional-map .edition-map-icon{font-size:20px;line-height:1;font-weight:600}
-#edition-regional-map .edition-map-zoomout{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #d9e3ed;border-radius:9px;background:#fff;color:#143a53;font:700 14px/1.2 Arial,sans-serif;cursor:pointer}
+#edition-regional-map :is(.edition-map-zoom,.edition-map-zoomout){position:absolute;bottom:10px;right:10px;z-index:2;display:grid;place-items:center;box-sizing:border-box;width:44px;height:44px;padding:0;margin:0;border:1px solid #d5e0e9;border-radius:10px;background:#fffffff5;color:#173a52;box-shadow:0 3px 14px #173a5223;cursor:pointer}
+#edition-regional-map .edition-map-zoom svg{width:24px;height:24px}
+#edition-regional-map .edition-map-frame{position:relative}
+#edition-regional-map :is(.edition-map-point,.edition-world-point){cursor:pointer;outline:none}
+#edition-regional-map .edition-world-point:focus-visible circle,#edition-regional-map .edition-world-point:hover circle{stroke:#d9aa54;stroke-width:3}
+#edition-regional-map .edition-map-point:is(:hover,:focus-visible) .edition-map-dot{stroke:#d9aa54;stroke-width:4}
+#edition-regional-map .edition-map-point[data-selected] :is(.edition-map-anchor,.edition-map-dot){fill:#b07921;stroke:#fff2ce;stroke-width:3}
+#edition-regional-map .edition-map-point[data-selected] .edition-map-leader{stroke:#b07921;stroke-width:2.5}
+#edition-regional-map .edition-locality-card[data-selected]{border-color:#b07921;background:#fbf4e7}
+#edition-regional-map .edition-locality-card[data-selected] .edition-map-badge{background:#a46b1c}
 #edition-regional-map .edition-map-region[data-entering]{animation:edition-map-reveal .24s ease-out}
 @keyframes edition-map-reveal{from{opacity:.65;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){#edition-regional-map .edition-map-region[data-entering]{animation:none}}
@@ -190,13 +212,13 @@ const mapStyle=`
 #edition-locality-dialog .edition-locality-venues small{display:block;font-size:12px;color:#546879;margin-top:3px}
 #edition-locality-dialog .edition-map-small{margin:0 0 10px}
 `;
-function worldMap(model){
-  const map=svg('svg',{viewBox:`0 0 ${BASE_W} ${BASE_H}`,'aria-hidden':'true',focusable:'false'});
+function worldMap(model,onRegion){
+  const map=svg('svg',{viewBox:`0 0 ${BASE_W} ${BASE_H}`,role:'group','aria-label':'Världskarta'});
   map.append(svg('image',{href:'./olympic-world.svg',x:0,y:0,width:BASE_W,height:BASE_H,'aria-hidden':'true'}));
   for(const marker of editionWorldMarkers(model)){
     // Draw the documented region's anchor on the globe. Multiple rings
     // distinguish remote clusters without inventing city positions.
-    const group=svg('g');group.append(svg('title',{},marker.name+' · '+marker.count+' orter'));
+    const group=svg('g',{class:'edition-world-point',role:'button',tabindex:'0','aria-label':marker.name+' · '+marker.count+' orter, zooma in'});group.append(svg('title',{},marker.name+' · '+marker.count+' orter'));group.addEventListener('click',e=>{e.stopPropagation();onRegion(marker)});group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onRegion(marker)}});
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:17,fill:'#fff',opacity:'.65'}));
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:11,fill:'#173a52',stroke:'#fff','stroke-width':3}));
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:3,fill:'#fff'}));
@@ -249,46 +271,68 @@ export function renderEditionRegionalMap(options={}){
   const model=editionRegionalMapModel(options),section=node('section',{id:'edition-regional-map',class:'edition-regional-map',tabindex:'-1','aria-labelledby':'edition-regional-map-title'});
   section.style.cssText='min-width:0;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #dfe6ee;scroll-margin-top:65px';
   section.append(node('style',{},mapStyle),node('h3',{id:'edition-regional-map-title'},model.cancelled?'Planerad värdort':'Tävlingsorter'));
+  let revealRegion=()=>{},popup=null;
+  function selectPoint(p,opener,fromCard=false){
+    revealRegion();
+    for(const n of section.querySelectorAll('[data-point],[data-card-point]')){
+      const selected=p.number!=null&&String(p.number)===String(n.dataset.point??n.dataset.cardPoint);
+      n.toggleAttribute('data-selected',selected);
+      if(n.hasAttribute('aria-pressed'))n.setAttribute('aria-pressed',String(selected));
+    }
+    const marker=section.querySelector('[data-point="'+p.number+'"]');
+    if(fromCard&&marker)marker.closest('figure')?.scrollIntoView({block:'nearest',behavior:'instant'});
+    const entry=localityPopupData(options.localityDetails,p.name);
+    if(entry&&popup)popup(p,entry,opener);
+  }
   if(model.frames.length){
     const visual=node('div',{class:'edition-map-visual'});
-    const world=node('button',{class:'edition-map-world',type:'button','aria-label':'Zooma in till regional karta för '+model.name,'aria-expanded':'false','aria-controls':'edition-map-region'});
-    world.append(worldMap(model));
-    const zoomLabel=node('span',{class:'edition-map-zoom'});zoomLabel.append(node('span',{class:'edition-map-icon','aria-hidden':'true'},'+'),node('span',{},'Zooma in'));world.append(zoomLabel);
+    const world=node('div',{class:'edition-map-world'});
+    world.append(worldMap(model,marker=>{
+      revealRegion(true);
+      const f=model.frames.find(f=>f.points[0]?.p.name===marker.name);
+      const point=f?.points[0]?.p;
+      const target=point&&section.querySelector('[data-point="'+point.number+'"]');
+      if(target){target.closest('figure')?.scrollIntoView({block:'nearest',behavior:'instant'});target.focus({preventScroll:true});if(f.points.length===1)selectPoint(point,target)}
+    }));
+    const zoomLabel=node('button',{type:'button',class:'edition-map-zoom','aria-label':'Zooma in till regional karta för '+model.name,'aria-expanded':'false','aria-controls':'edition-map-region',title:'Zooma in'});zoomLabel.append(zoomIcon());world.append(zoomLabel);
     const region=node('div',{id:'edition-map-region',class:'edition-map-region',hidden:''});
-    const back=node('button',{type:'button',class:'edition-map-zoomout','aria-label':'Zooma ut till världskartan'});
-    back.append(node('span',{class:'edition-map-icon','aria-hidden':'true'},'−'),node('span',{},'Världskarta'));
-    region.append(back);
-    // Construct the exact regional views only once the overview is opened.
     let built=false;
-    world.addEventListener('click',()=>{
+    const hideRegion=()=>{region.hidden=true;region.removeAttribute('data-entering');world.hidden=false;zoomLabel.setAttribute('aria-expanded','false');zoomLabel.focus({preventScroll:true})};
+    revealRegion=(focus=false)=>{
       if(!built){
         for(const f of model.frames){
-          const figure=node('figure');figure.append(svgMap(f,model.name));
+          const figure=node('figure'),frameBox=node('div',{class:'edition-map-frame'});
+          frameBox.append(svgMap(f,model.name,(p,marker)=>selectPoint(p,marker)));
+          const back=node('button',{type:'button',class:'edition-map-zoomout','aria-label':'Zooma ut till världskartan',title:'Zooma ut'});
+          back.append(zoomIcon(true));back.addEventListener('click',hideRegion);frameBox.append(back);figure.append(frameBox);
           if(model.frames.length>1)figure.append(node('figcaption',{},f.points[0].p.name+' · '+f.points.length+(f.points.length===1?' ort':' orter')));
           region.append(figure);
         }
         built=true;
       }
-      world.setAttribute('aria-expanded','true');world.hidden=true;region.hidden=false;region.setAttribute('data-entering','');back.focus({preventScroll:true});
-    });
+      if(region.hidden){
+        zoomLabel.setAttribute('aria-expanded','true');world.hidden=true;region.hidden=false;region.setAttribute('data-entering','');
+        if(focus)region.querySelector('.edition-map-zoomout')?.focus({preventScroll:true});
+      }
+    };
+    world.addEventListener('click',()=>revealRegion(true));
     region.addEventListener('animationend',()=>region.removeAttribute('data-entering'));
-    back.addEventListener('click',()=>{region.hidden=true;region.removeAttribute('data-entering');world.hidden=false;world.setAttribute('aria-expanded','false');world.focus({preventScroll:true})});
     visual.append(world,region);section.append(visual);
   }else section.append(node('p',{class:'edition-map-small'},'Kartposition saknas för denna upplaga.'));
   const rows=model.known.concat(model.unlocated);
   if(rows.length){
     const list=node('ul',{class:'edition-localities','aria-label':'Värdorter och dokumenterade tävlingsorter'});
     const hasPopup=rows.some(p=>localityPopupData(options.localityDetails,p.name));
-    const popup=hasPopup?createLocalityPopup(section):null;
+    popup=hasPopup?createLocalityPopup(section):null;
     for(const p of rows){
       const li=node('li'),entry=localityPopupData(options.localityDetails,p.name);
       const card=entry?node('button',{type:'button',class:'edition-locality-card','aria-haspopup':'dialog','aria-controls':'edition-locality-dialog'}):node('div',{class:'edition-locality-static'});
-      if(p.number)card.append(badge(p));
+      if(p.number){card.dataset.cardPoint=p.number;card.append(badge(p));if(entry)card.setAttribute('aria-pressed','false')}
       const text=node('span',{class:'edition-locality-name'});text.append(node('strong',{},p.name));
       if(entry&&entry.complete!==true)text.append(node('small',{class:'edition-map-small'},'Urval'));
       else if(!p.coord)text.append(node('small',{class:'edition-map-small'},'Kartposition saknas'));
       card.append(text);
-      if(entry){card.append(node('span',{class:'edition-locality-arrow','aria-hidden':'true'},'›'));card.addEventListener('click',()=>popup(p,entry,card))}
+      if(entry){card.append(node('span',{class:'edition-locality-arrow','aria-hidden':'true'},'›'));card.addEventListener('click',()=>p.number?selectPoint(p,card,true):popup(p,entry,card))}
       li.append(card);list.append(li);
     }
     section.append(list);

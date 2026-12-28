@@ -100,3 +100,25 @@ test('all locality popup records match exact edition+locality, sourced arenas an
  assert.equal(localityPopupData(detailData['2026-Winter'],'milano'),null);
  assert.ok(localityPopupData(detailData['2024-Summer'],'Teahupoʻo (Tahiti)').sports.includes('Surfing'));
 });
+
+import {editionMarkerLayout} from '../public/edition-regional-map.mjs';
+test('all reviewed regional maps have separated number labels and unchanged geographic anchors',()=>{
+ let count=0;
+ for(const [id,entry] of Object.entries(data)){
+  for(const frame of editionRegionalMapModel({localities:entry.localities}).frames){
+   const layout=editionMarkerLayout(frame);
+   assert.equal(layout.length,frame.points.length);
+   for(let i=0;i<layout.length;i++){
+    const a=layout[i],source=frame.points[i];
+    assert.deepEqual(a.p.coord,source.p.coord,id);
+    assert.ok(Math.abs(a.px-(source.x-frame.x)*720/frame.width)<1e-8,id);
+    assert.ok(Math.abs(a.py-(source.y-frame.y)*720/frame.width)<1e-8,id);
+    assert.ok(a.lx>=25&&a.lx<=695&&a.ly>=25&&a.ly<=380,id);
+    assert.ok(!(a.lx>608&&a.ly>293),id+' unobstructed zoom control');
+    for(let j=0;j<i;j++)assert.ok(Math.hypot(a.lx-layout[j].lx,a.ly-layout[j].ly)>=43.9,id+' label collision');
+    count++;
+   }
+  }
+ }
+ assert.equal(count,429);
+});
