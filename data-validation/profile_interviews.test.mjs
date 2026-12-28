@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["141267","Boxing",["IRL"],"Q107690145","https://embed.acast.com/$/4e397f24-c7f2-47d0-85dc-6496e19775b6/f4216fc1-bde3-4e0f-93e5-120849890e9c",undefined,"Engelska"],
+ ["56078","Boxing",["IRL"],"Q60685808","https://embed.acast.com/$/4e397f24-c7f2-47d0-85dc-6496e19775b6/6920995c00a96fa12b23010b",undefined,"Engelska"],
+ ["116697","Boxing",["IRL"],"Q28047988","https://embed.acast.com/$/4e397f24-c7f2-47d0-85dc-6496e19775b6/64c14a5f8e16bd001153bf72",undefined,"Engelska"],
+ ["85538","Boxing",["IRL"],"Q571386","https://embed.acast.com/$/4e397f24-c7f2-47d0-85dc-6496e19775b6/6626c599b0984b001206bdec",undefined,"Engelska"],
  ["152876","Rugby Sevens",["IRL"],"Q42887458","https://embed.acast.com/6115aae553179600139389e1/6197cfadbe53fe0012700182",undefined,"Engelska"],
  ["76917","Rowing",["IRL"],"Q47437013","https://embed.acast.com/6659bafc16d2670012db75a2/66b376d08ad6ad827c6e5adf",undefined,"Engelska"],
  ["130647","Rugby Sevens",["NZL"],"Q26227899","https://embed.acast.com/6115aae553179600139389e1/61f44e0f876a7d0013f80dc6",undefined,"Engelska"],
