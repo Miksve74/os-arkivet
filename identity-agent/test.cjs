@@ -756,3 +756,12 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [year,season,sport,id,rank,medal] of [['2014','winter','ice-hockey','31863',2,'Silver'],['2026','winter','ice-hockey','155591',7,''],['2014','winter','ice-hockey','57623',2,'Silver'],['2026','winter','ice-hockey','155596',7,''],['2012','summer','handball','31806',2,'Silver'],['2020','summer','handball','151594',5,'']]){const d=JSON.parse(fs.readFileSync('public/results/'+year+'-'+season+'-'+sport+'-v1.json','utf8'));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.medal===medal&&r.status==='OK'&&r.noc==='SWE').length,1);}
  console.log('Batch162 three exact Swedish pairs, six original certified rows and wrong-field rejection PASS');
 }
+
+{
+ const reg163=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["150167","149900","150101"];
+ for(const id of ids){const g=reg163.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+
+
+ for(const [year,id,rank,medal,noc] of [['2006','130938',2,'Silver','SWE'],['2010','130938',4,'','SWE'],['2014','130938',4,'','SWE'],['2018','150167',7,'','SWE'],['2006','64778',2,'Silver','FIN'],['2010','64778',3,'Bronze','FIN'],['2014','64778',3,'Bronze','FIN'],['2018','149900',6,'','FIN'],['2010','122648',3,'Bronze','FIN'],['2014','122648',5,'','FIN'],['2018','150101',3,'Bronze','FIN'],['2022','150101',3,'Bronze','FIN']]){const d=JSON.parse(fs.readFileSync('public/results/'+year+'-winter-ice-hockey-v1.json','utf8'));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.medal===medal&&r.status==='OK'&&r.noc===noc).length,1);}
+ console.log('Batch163 three exact Nordic medalist pairs, 12 original certified rows and wrong-field rejection PASS');
+}

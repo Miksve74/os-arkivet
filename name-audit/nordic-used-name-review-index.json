@@ -3,20 +3,20 @@
   "qualityVersion": 3,
   "reports": {
     "NOR": {
-      "baseline": "647e7545cdb0e46b57f05b3af29893b91d3ccac9",
+      "baseline": "820c0e97d8cfaf02f6e64b9a44e01ed5da50ed11",
       "coverage": {
         "ambiguousRawKeys": 0,
         "byStatus": {
-          "candidate_review_required": 951,
+          "candidate_review_required": 944,
           "conflicting_names_hold": 15,
           "other_difference_hold": 99,
           "prior_hold_review_required": 12,
-          "registry_agrees_not_reverified": 128
+          "registry_agrees_not_reverified": 135
         },
         "distinctRawKeys": 5635,
         "eligibleByType": {
           "accent-or-transliteration": 10,
-          "deleted-letter": 210,
+          "deleted-letter": 203,
           "short-used-name": 731
         },
         "exactCertIds": 2415,
@@ -24,19 +24,19 @@
         "nameDifferenceIds": 1205,
         "pendingByType": {
           "accent-or-transliteration": 12,
-          "deleted-letter": 220,
+          "deleted-letter": 213,
           "short-used-name": 751
         },
-        "pendingMedalistIds": 272,
-        "pendingPlausibleIds": 978,
+        "pendingMedalistIds": 265,
+        "pendingPlausibleIds": 971,
         "rawIds": 2498,
         "rawRows": 5641
       },
       "file": "norwegian-used-name-review.json.gz",
-      "gzipBytes": 87065,
-      "gzipSha256": "cbd6d4f305627c0205e0517e6ba9539a8ec625fad2307276cecf5cabdf0342da",
-      "jsonBytes": 1327646,
-      "jsonSha256": "0ec630bc9967ea44f7f68e15e4682e6f85dbab733bbd5640712813f34da34a75",
+      "gzipBytes": 86952,
+      "gzipSha256": "bf12417f5cd9c431020507db379cef5de07738413fbb11fcc2d8309a6ecde9d4",
+      "jsonBytes": 1327561,
+      "jsonSha256": "3eb9d42cdf559a65e68eaa8df13e827bd1f35ac3a6f995ea3be4cd6e45b90738",
       "next25": [
         {
           "candidateTypes": [
@@ -582,222 +582,6 @@
           "candidateTypes": [
             "deleted-letter"
           ],
-          "canonicalId": "115906",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "27.0",
-            "candidate": "Einar Strøm",
-            "category": "deleted-letter",
-            "city": "Stockholm",
-            "event": "Gymnastics Men's Team All-Around, Free System",
-            "height": "",
-            "medal": "Gold",
-            "noc": "NOR",
-            "original": "Einar Johan Strm",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1912-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Norway",
-            "weight": "",
-            "year": "1912"
-          },
-          "id": "115906",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "14439",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "19.0",
-            "candidate": "Eilert Bøhm",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Gymnastics Men's Team All-Around, Free System",
-            "height": "",
-            "medal": "Silver",
-            "noc": "NOR",
-            "original": "Eilert Steensrud Bhm",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Norway",
-            "weight": "",
-            "year": "1920"
-          },
-          "id": "14439",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "34369",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "30.0",
-            "candidate": "Harald Færstad",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Gymnastics Men's Team All-Around, Free System",
-            "height": "",
-            "medal": "Silver",
-            "noc": "NOR",
-            "original": "Harald Oliver Nikolai Frstad",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Norway",
-            "weight": "",
-            "year": "1920"
-          },
-          "id": "34369",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "71878",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "29.0",
-            "candidate": "Helge Løvland",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Athletics Men's Decathlon",
-            "height": "188.0",
-            "medal": "Gold",
-            "noc": "NOR",
-            "original": "Helge Andreas Lvland",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-athletics-v1.json"
-            ],
-            "sport": "Athletics",
-            "team": "Norway",
-            "weight": "84.0",
-            "year": "1920"
-          },
-          "id": "71878",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "103856",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "24.0",
-            "candidate": "Arthur Rydstrøm",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Gymnastics Men's Team All-Around, Free System",
-            "height": "",
-            "medal": "Silver",
-            "noc": "NOR",
-            "original": "Arthur Nicolai Rydstrm",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Norway",
-            "weight": "",
-            "year": "1920"
-          },
-          "id": "103856",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "121588",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "27.0",
-            "candidate": "Reidar Tønsberg",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Gymnastics Men's Team All-Around, Free System",
-            "height": "",
-            "medal": "Silver",
-            "noc": "NOR",
-            "original": "Reidar Samuel Tnsberg",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Norway",
-            "weight": "",
-            "year": "1920"
-          },
-          "id": "121588",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
           "canonicalId": "128026",
           "existingMerge": false,
           "firstMatch": {
@@ -824,42 +608,6 @@
             "year": "1932"
           },
           "id": "128026",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "49523",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "24.0",
-            "candidate": "Øivind Holmsen",
-            "category": "deleted-letter",
-            "city": "Berlin",
-            "event": "Football Men's Football",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "NOR",
-            "original": "ivind Josef Holmsen",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1936-summer-football-v1.json"
-            ],
-            "sport": "Football",
-            "team": "Norway",
-            "weight": "",
-            "year": "1936"
-          },
-          "id": "49523",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -937,45 +685,297 @@
           "priorStrictStatus": null,
           "rawMedalRows": 1,
           "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "63689",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "24.0",
+            "candidate": "Torstein Kråkenes",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Rowing Men's Coxed Eights",
+            "height": "",
+            "medal": "Bronze",
+            "noc": "NOR",
+            "original": "Torstein Krkenes",
+            "rank": 3,
+            "registryAgreement": true,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1948-summer-rowing-v1.json"
+            ],
+            "sport": "Rowing",
+            "team": "Norway",
+            "weight": "",
+            "year": "1948"
+          },
+          "id": "63689",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "68885",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "26.0",
+            "candidate": "Kristoffer Lepsøe",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Rowing Men's Coxed Eights",
+            "height": "",
+            "medal": "Bronze",
+            "noc": "NOR",
+            "original": "Kristoffer Lepse",
+            "rank": 3,
+            "registryAgreement": true,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1948-summer-rowing-v1.json"
+            ],
+            "sport": "Rowing",
+            "team": "Norway",
+            "weight": "",
+            "year": "1948"
+          },
+          "id": "68885",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "84876",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "25.0",
+            "candidate": "Leif Næss",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Rowing Men's Coxed Eights",
+            "height": "",
+            "medal": "Bronze",
+            "noc": "NOR",
+            "original": "Leif Trygve Nss",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1948-summer-rowing-v1.json"
+            ],
+            "sport": "Rowing",
+            "team": "Norway",
+            "weight": "",
+            "year": "1948"
+          },
+          "id": "84876",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "92214",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "25.0",
+            "candidate": "Bjørn Paulson",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Athletics Men's High Jump",
+            "height": "",
+            "medal": "Silver",
+            "noc": "NOR",
+            "original": "Bjrn Andreas Paulson",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1948-summer-athletics-v1.json"
+            ],
+            "sport": "Athletics",
+            "team": "Norway",
+            "weight": "",
+            "year": "1948"
+          },
+          "id": "92214",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "33887",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "24.0",
+            "candidate": "Torbjørn Falkanger",
+            "category": "deleted-letter",
+            "city": "Oslo",
+            "event": "Ski Jumping Men's Normal Hill, Individual",
+            "height": "",
+            "medal": "Silver",
+            "noc": "NOR",
+            "original": "Torbjrn Getz Falkanger",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1952-winter-ski-jumping-v1.json"
+            ],
+            "sport": "Ski Jumping",
+            "team": "Norway",
+            "weight": "",
+            "year": "1952"
+          },
+          "id": "33887",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "33897",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "32.0",
+            "candidate": "Børre Falkum-Hansen",
+            "category": "deleted-letter",
+            "city": "Helsinki",
+            "event": "Sailing Mixed 5.5 metres",
+            "height": "",
+            "medal": "Silver",
+            "noc": "NOR",
+            "original": "Brre Erik Falkum-Hansen",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1952-summer-sailing-v1.json"
+            ],
+            "sport": "Sailing",
+            "team": "Encore",
+            "weight": "",
+            "year": "1952"
+          },
+          "id": "33897",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "111904",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "34.0",
+            "candidate": "Simon Slåttvik",
+            "category": "deleted-letter",
+            "city": "Oslo",
+            "event": "Nordic Combined Men's Individual",
+            "height": "",
+            "medal": "Gold",
+            "noc": "NOR",
+            "original": "Simon Kaurin Slttvik",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1952-winter-nordic-combined-v1.json"
+            ],
+            "sport": "Nordic Combined",
+            "team": "Norway",
+            "weight": "",
+            "year": "1952"
+          },
+          "id": "111904",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
         }
       ],
       "rawCsvSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded"
     },
     "SWE": {
-      "baseline": "647e7545cdb0e46b57f05b3af29893b91d3ccac9",
+      "baseline": "820c0e97d8cfaf02f6e64b9a44e01ed5da50ed11",
       "coverage": {
         "ambiguousRawKeys": 1,
         "byStatus": {
-          "candidate_review_required": 2760,
+          "candidate_review_required": 2749,
           "conflicting_names_hold": 28,
           "other_difference_hold": 99,
           "prior_hold_review_required": 5,
-          "registry_agrees_not_reverified": 118
+          "registry_agrees_not_reverified": 129
         },
         "distinctRawKeys": 9034,
         "eligibleByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 750,
-          "short-used-name": 2009
+          "deleted-letter": 741,
+          "short-used-name": 2007
         },
         "exactCertIds": 4112,
         "exactUniqueCertKeys": 8834,
         "nameDifferenceIds": 3010,
         "pendingByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 759,
-          "short-used-name": 2039
+          "deleted-letter": 750,
+          "short-used-name": 2037
         },
-        "pendingMedalistIds": 823,
-        "pendingPlausibleIds": 2793,
+        "pendingMedalistIds": 813,
+        "pendingPlausibleIds": 2782,
         "rawIds": 4206,
         "rawRows": 9082
       },
       "file": "swedish-used-name-review.json.gz",
-      "gzipBytes": 209445,
-      "gzipSha256": "83628e1ca9d8f52054408782d9ed027c284a9a9b14872a3960c4333afd991e45",
-      "jsonBytes": 3345165,
-      "jsonSha256": "abfc63735bf8f9575c95d7e17c9acfc096b0558501dcd228e8ecb1dda44a65d1",
+      "gzipBytes": 209400,
+      "gzipSha256": "3e631d0d907a770f33e279ef4efdd4a7f32dda2ef63ece0377d2c3f8d936f03c",
+      "jsonBytes": 3345004,
+      "jsonSha256": "0360273371246fd1b02fa0a29045f9d8778ebaae72b1a10c304f5847bc40716a",
       "next25": [
         {
           "candidateTypes": [
@@ -1151,294 +1151,6 @@
             "year": "1912"
           },
           "id": "65868",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "113240",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "22.0",
-            "candidate": "John Sörenson",
-            "category": "deleted-letter",
-            "city": "Stockholm",
-            "event": "Gymnastics Men's Team All-Around, Swedish System",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "John Emil Srenson",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1912-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1912"
-          },
-          "id": "113240",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "62455",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "35.0",
-            "candidate": "Claës König",
-            "category": "deleted-letter",
-            "city": "Antwerpen",
-            "event": "Equestrianism Men's Jumping, Team",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Clas Henrik Magnus Knig",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1920-summer-equestrianism-v1.json"
-            ],
-            "sport": "Equestrianism",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1920"
-          },
-          "id": "62455",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "17070",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "26.0",
-            "candidate": "Erik Byléhn",
-            "category": "deleted-letter",
-            "city": "Paris",
-            "event": "Athletics Men's 4 x 400 metres Relay",
-            "height": "172.0",
-            "medal": "Silver",
-            "noc": "SWE",
-            "original": "Bror Erik Bylhn",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1924-summer-athletics-v1.json"
-            ],
-            "sport": "Athletics",
-            "team": "Sweden",
-            "weight": "61.0",
-            "year": "1924"
-          },
-          "id": "17070",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "121103",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "20.0",
-            "candidate": "Hjördis Töpel",
-            "category": "deleted-letter",
-            "city": "Paris",
-            "event": "Diving Women's Plain High",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "SWE",
-            "original": "Hjrdis Viktoria Tpel",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "F",
-            "sources": [
-              "public/results/1924-summer-diving-v1.json"
-            ],
-            "sport": "Diving",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1924"
-          },
-          "id": "121103",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "18327",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "22.0",
-            "candidate": "Gösta Carlsson",
-            "category": "deleted-letter",
-            "city": "Amsterdam",
-            "event": "Cycling Men's Road Race, Individual",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "SWE",
-            "original": "Gustaf Vilhelm \"Gsta\" Carlsson",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1928-summer-cycling-v1.json"
-            ],
-            "sport": "Cycling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1928"
-          },
-          "id": "18327",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "111536",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "24.0",
-            "candidate": "Thure Sjöstedt",
-            "category": "deleted-letter",
-            "city": "Amsterdam",
-            "event": "Wrestling Men's Light-Heavyweight, Freestyle",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Ture Sigvard \"Thure\" Sjstedt",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1928-summer-wrestling-v1.json"
-            ],
-            "sport": "Wrestling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1928"
-          },
-          "id": "111536",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "55851",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "20.0",
-            "candidate": "Gösta Jönsson-Frändfors",
-            "category": "deleted-letter",
-            "city": "Berlin",
-            "event": "Wrestling Men's Featherweight, Freestyle",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "SWE",
-            "original": "Gsta Valdemar Jnsson-Frndfors",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1936-summer-wrestling-v1.json"
-            ],
-            "sport": "Wrestling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1936"
-          },
-          "id": "55851",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "1618",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "24.0",
-            "candidate": "Gunnar Åkerlund",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Canoeing Men's Kayak Doubles, 10,000 metres",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Ernst Gunnar kerlund",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-summer-canoeing-v1.json"
-            ],
-            "sport": "Canoeing",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "1618",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -1871,6 +1583,294 @@
             "year": "1984"
           },
           "id": "18259",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "48871",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "20.0",
+            "candidate": "Michael Hjälm",
+            "category": "deleted-letter",
+            "city": "Sarajevo",
+            "event": "Ice Hockey Men's Ice Hockey",
+            "height": "186.0",
+            "medal": "Bronze",
+            "noc": "SWE",
+            "original": "Peter Michael Hjlm",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1984-winter-ice-hockey-v1.json"
+            ],
+            "sport": "Ice Hockey",
+            "team": "Sweden",
+            "weight": "80.0",
+            "year": "1984"
+          },
+          "id": "48871",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "88271",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "21.0",
+            "candidate": "Jens Öhling",
+            "category": "deleted-letter",
+            "city": "Sarajevo",
+            "event": "Ice Hockey Men's Ice Hockey",
+            "height": "184.0",
+            "medal": "Bronze",
+            "noc": "SWE",
+            "original": "Jens Erik hling",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1984-winter-ice-hockey-v1.json"
+            ],
+            "sport": "Ice Hockey",
+            "team": "Sweden",
+            "weight": "84.0",
+            "year": "1984"
+          },
+          "id": "88271",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "112706",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "24.0",
+            "candidate": "Håkan Södergren",
+            "category": "deleted-letter",
+            "city": "Sarajevo",
+            "event": "Ice Hockey Men's Ice Hockey",
+            "height": "175.0",
+            "medal": "Bronze",
+            "noc": "SWE",
+            "original": "Karl Hkan Sdergren",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1984-winter-ice-hockey-v1.json"
+            ],
+            "sport": "Ice Hockey",
+            "team": "Sweden",
+            "weight": "85.0",
+            "year": "1984"
+          },
+          "id": "112706",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "71016",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "18.0",
+            "candidate": "Mikael Loefgren",
+            "category": "other-difference",
+            "city": "Calgary",
+            "event": "Biathlon Men's 10 kilometres Sprint",
+            "height": "183.0",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Erik Mikael Lfgren",
+            "rank": 22,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1988-winter-biathlon-v1.json"
+            ],
+            "sport": "Biathlon",
+            "team": "Sweden",
+            "weight": "83.0",
+            "year": "1988"
+          },
+          "id": "71016",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "55828",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "19.0",
+            "candidate": "Kenny Jönsson",
+            "category": "deleted-letter",
+            "city": "Lillehammer",
+            "event": "Ice Hockey Men's Ice Hockey",
+            "height": "191.0",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Per Anders Kenny Jnsson",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "M",
+            "sources": [
+              "public/results/1994-winter-ice-hockey-v1.json"
+            ],
+            "sport": "Ice Hockey",
+            "team": "Sweden",
+            "weight": "92.0",
+            "year": "1994"
+          },
+          "id": "55828",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "36722",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "25.0",
+            "candidate": "Martin Frändesjö",
+            "category": "deleted-letter",
+            "city": "Atlanta",
+            "event": "Handball Men's Handball",
+            "height": "196.0",
+            "medal": "Silver",
+            "noc": "SWE",
+            "original": "Lars Gunnar Martin Frndesj",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1996-summer-handball-v1.json"
+            ],
+            "sport": "Handball",
+            "team": "Sweden",
+            "weight": "94.0",
+            "year": "1996"
+          },
+          "id": "36722",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "71762",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "25.0",
+            "candidate": "Stefan Lövgren",
+            "category": "deleted-letter",
+            "city": "Atlanta",
+            "event": "Handball Men's Handball",
+            "height": "191.0",
+            "medal": "Silver",
+            "noc": "SWE",
+            "original": "Lars Stefan Lvgren",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1996-summer-handball-v1.json"
+            ],
+            "sport": "Handball",
+            "team": "Sweden",
+            "weight": "96.0",
+            "year": "1996"
+          },
+          "id": "71762",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "111525",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "16.0",
+            "candidate": "Therese Sjoelander",
+            "category": "other-difference",
+            "city": "Nagano",
+            "event": "Ice Hockey Women's Ice Hockey",
+            "height": "173.0",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Eva Therese Sjlander",
+            "rank": 5,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "F",
+            "sources": [
+              "public/results/1998-winter-ice-hockey-v1.json"
+            ],
+            "sport": "Ice Hockey",
+            "team": "Sweden",
+            "weight": "69.0",
+            "year": "1998"
+          },
+          "id": "111525",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
