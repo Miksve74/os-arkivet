@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["5428","Tennis",["SWE"],"Q232586","https://embed.acast.com/69c4120a176efa52579b2e50/69c41217fe9984dbaea14351",undefined,"Svenska"],
+ ["42653","Athletics",["SWE"],"Q232705","https://embed.acast.com/69c4120a176efa52579b2e50/69c41216938a3e0037468ea7",undefined,"Svenska"],
+ ["3970","Football",["SWE"],"Q312089","https://embed.acast.com/69c4120a176efa52579b2e50/69c4121b938a3e0037469092",undefined,"Svenska"],
  ["141985","Canoeing",["SWE"],"Q14907455","https://embed.acast.com/69c4120a176efa52579b2e50/69c41213938a3e0037468dfa",undefined,"Svenska"],
  ["147737","Judo",["SWE"],"Q124719353","https://embed.acast.com/69c4120a176efa52579b2e50/69c41218fe9984dbaea1448b",undefined,"Svenska"],
  ["93650","Table Tennis",["SWE"],"Q447207","https://embed.acast.com/69c4120a176efa52579b2e50/69c41217fe9984dbaea141b8",undefined,"Svenska"],
