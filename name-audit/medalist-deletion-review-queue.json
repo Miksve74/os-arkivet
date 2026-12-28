@@ -18621,7 +18621,7 @@
     {
       "id": "111498",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Gustav-Adolf Sjberg",
@@ -18635,7 +18635,14 @@
           "supplement": "public/results/1908-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51541"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-28",
+        "preferredName": "Gustav-Adolf Sjöberg",
+        "source": "https://www.olympedia.org/athletes/44274",
+        "independentSource": "https://sok.se/idrottare/idrottare/g/gustav-adolf-sjoberg.html",
+        "scope": "SOK exact DOB1865-03-22 and two London1908 shooting rows (individual free rifle three positions300 rank4, team rank2 Silver); O44274/Q2562639 unique. Raw Gustav-Adolf Sjberg; prior SAFE167 independently verified exact name patch and alias. No results changed."
+      }
     },
     {
       "id": "111608",

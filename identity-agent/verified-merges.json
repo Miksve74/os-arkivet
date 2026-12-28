@@ -23991,7 +23991,15 @@
         },
         {
           "url": "https://archive.ihf.info/en-us/ihfcompetitions/worldchampionships/womensworldchampionships/womensworldchampionship2011-bra/interviews/teams/norway/katrinelundeharaldsen.aspx",
-          "evidence": "IHF exact birth date and older married name; IHF Paris 2024 confirms five Olympic medals. Twin sister Kristine excluded. 2016 event is held for separate exact reattribution."
+          "evidence": "IHF exact birth date and older married name; IHF Paris 2024 confirms five Olympic medals. Twin sister Kristine excluded. 2016 event independently reattributed by exact Rio roster and seven-row guard."
+        },
+        {
+          "url": "https://archive.ihf.info/files/Uploads/Documents/43056_Rio_2016_Handball_Results_Book_v1.0.pd.pdf#page=6",
+          "evidence": "IHF official Rio 2016 final roster p6 Norway #16 LUNDE Katrine; Kristine is not on roster. Source v1 preserved, exact active v2 ID/name correction."
+        },
+        {
+          "url": "https://archive.ihf.info/files/CompetitionData/49592af9-a303-4402-9f7f-4d4dd943194d/PDF/70PBP.pdf#page=1",
+          "evidence": "Official Rio Aug18 play-by-play records goalkeeper #16 Katrine Lunde for Norway."
         }
       ],
       "members": [
@@ -24001,6 +24009,12 @@
             "Katrine Lunde"
           ],
           "scopes": [
+            [
+              "2016",
+              "Summer",
+              "NOR",
+              "Handball"
+            ],
             [
               "2020",
               "Summer",
@@ -24013,6 +24027,44 @@
               "NOR",
               "Handball"
             ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Handball",
+              "event": "Handball Handball, Women",
+              "age": "40.0",
+              "height": "181.0",
+              "weight": "",
+              "team": "NOR",
+              "noc": "NOR",
+              "medal": "Bronze"
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Handball",
+              "event": "Handball Handball, Women",
+              "age": "44.0",
+              "height": "181.0",
+              "weight": "",
+              "team": "NOR",
+              "noc": "NOR",
+              "medal": "Gold"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Handball",
+              "event": "Handball Women's Handball",
+              "age": "36.0",
+              "height": "181.0",
+              "weight": "67.0",
+              "team": "Norway",
+              "noc": "NOR",
+              "medal": "Bronze"
+            }
           ]
         },
         {
@@ -24033,6 +24085,32 @@
               "NOR",
               "Handball"
             ]
+          ],
+          "exactRows": [
+            {
+              "year": "2008",
+              "season": "Summer",
+              "sport": "Handball",
+              "event": "Handball Women's Handball",
+              "age": "28.0",
+              "height": "181.0",
+              "weight": "",
+              "team": "Norway",
+              "noc": "NOR",
+              "medal": "Gold"
+            },
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Handball",
+              "event": "Handball Women's Handball",
+              "age": "32.0",
+              "height": "181.0",
+              "weight": "",
+              "team": "Norway",
+              "noc": "NOR",
+              "medal": "Gold"
+            }
           ]
         }
       ],
@@ -38972,6 +39050,328 @@
               "weight": "60.0",
               "team": "FIN",
               "noc": "FIN",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "150886",
+      "displayName": "Olivia Schough",
+      "sex": "F",
+      "birthDate": "1991-03-11",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "131787",
+        "url": "https://www.olympedia.org/athletes/131787"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/131787",
+          "evidence": "Unique athlete with exact birth date, dimensions, Olympic event scopes and reviewed certified results."
+        },
+        {
+          "url": "https://sok.se/idrottare/idrottare/o/olivia-schough.html",
+          "evidence": "Official national Olympic sources confirm individual identity and the exact older Olympic campaign."
+        }
+      ],
+      "aliases": [
+        "Olivia Schough",
+        "Olivia Alma Charlotta Schough"
+      ],
+      "members": [
+        {
+          "id": "107471",
+          "names": [
+            "Olivia Alma Charlotta Schough"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "SWE",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Women's Football",
+              "age": "25.0",
+              "height": "172.0",
+              "weight": "60.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "150886",
+          "names": [
+            "Olivia Schough"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "SWE",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Football, Women",
+              "age": "29.0",
+              "height": "172.0",
+              "weight": "60.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Silver"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "143216",
+      "displayName": "Josefin Olsson",
+      "sex": "F",
+      "birthDate": "1989-08-23",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "121391",
+        "url": "https://www.olympedia.org/athletes/121391"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/121391",
+          "evidence": "Unique athlete with exact birth date, dimensions, Olympic event scopes and reviewed certified results."
+        },
+        {
+          "url": "https://sok.se/idrottare/idrottare/j/josefin-olsson.html",
+          "evidence": "Official national Olympic sources confirm individual identity and the exact older Olympic campaign."
+        }
+      ],
+      "aliases": [
+        "Josefin Olsson",
+        "Josefin Anna Louise Olsson"
+      ],
+      "members": [
+        {
+          "id": "88971",
+          "names": [
+            "Josefin Anna Louise Olsson"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "SWE",
+              "Sailing"
+            ],
+            [
+              "2016",
+              "Summer",
+              "SWE",
+              "Sailing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Sailing",
+              "event": "Sailing Women's One Person Dinghy",
+              "age": "22.0",
+              "height": "172.0",
+              "weight": "67.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": ""
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Sailing",
+              "event": "Sailing Women's One Person Dinghy",
+              "age": "26.0",
+              "height": "172.0",
+              "weight": "67.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "143216",
+          "names": [
+            "Josefin Olsson"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "SWE",
+              "Sailing"
+            ],
+            [
+              "2024",
+              "Summer",
+              "SWE",
+              "Sailing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Sailing",
+              "event": "Sailing One-Person Dinghy (Laser Radial), Women",
+              "age": "30.0",
+              "height": "172.0",
+              "weight": "67.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Silver"
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Sailing",
+              "event": "Sailing One-Person Dinghy (ILCA 6), Women",
+              "age": "34.0",
+              "height": "172.0",
+              "weight": "67.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "138747",
+      "displayName": "Eivind Henriksen",
+      "sex": "M",
+      "birthDate": "1990-09-14",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "121160",
+        "url": "https://www.olympedia.org/athletes/121160"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/121160",
+          "evidence": "Unique athlete with exact birth date, dimensions, Olympic event scopes and reviewed certified results."
+        },
+        {
+          "url": "https://olympiatoppen.no/siteassets/olparalympics/london-2012/team-and-media-guide-london-2012.pdf#page=17",
+          "evidence": "Official national Olympic sources confirm individual identity and the exact older Olympic campaign."
+        },
+        {
+          "url": "https://www.olympiatoppen.no/ol-og-paralympics/tokyo-2020/ol/team-and-media-guide/norwegian-olympic-team/athletes/",
+          "evidence": "Norwegian Tokyo official team guide confirms same identity and 2020 campaign."
+        },
+        {
+          "url": "https://www.worldathletics.org/athletes/norway/eivind-henriksen-14215311",
+          "evidence": "Official World Athletics athlete identity and medal history."
+        },
+        {
+          "url": "https://www.worldathletics.org/competitions/olympic-games/the-xxxiii-the-olympic-games-7153115/news/article/paris-2024-olympics-report-men-hammer",
+          "evidence": "Paris official federation report confirms actual fourth place; no rank edits."
+        }
+      ],
+      "aliases": [
+        "Eivind Henriksen",
+        "Eivind Prestegrd Henriksen",
+        "Eivind Prestegård Henriksen"
+      ],
+      "members": [
+        {
+          "id": "47699",
+          "names": [
+            "Eivind Prestegrd Henriksen"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "NOR",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's Hammer Throw",
+              "age": "21.0",
+              "height": "191.0",
+              "weight": "105.0",
+              "team": "Norway",
+              "noc": "NOR",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "138747",
+          "names": [
+            "Eivind Henriksen"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "NOR",
+              "Athletics"
+            ],
+            [
+              "2024",
+              "Summer",
+              "NOR",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Hammer Throw, Men",
+              "age": "29.0",
+              "height": "191.0",
+              "weight": "105.0",
+              "team": "NOR",
+              "noc": "NOR",
+              "medal": "Silver"
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Hammer Throw, Men",
+              "age": "33.0",
+              "height": "191.0",
+              "weight": "105.0",
+              "team": "NOR",
+              "noc": "NOR",
               "medal": ""
             }
           ]

@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["11635","Volleyball",["CAN"],"Q6288664","https://embed.acast.com/5a8ca02d06c9cec7297078bc/5d49206e566b2fc0302e6b6d",undefined,"Engelska"],
+ ["96488","Rugby Sevens",["USA"],"Q26240357","https://embed.acast.com/5e8d9aadccf1f1566ffdfa01/604f1d06df34557947a8cc05",undefined,"Engelska"],
+ ["135604","Alpine Skiing",["CAN"],"Q45094745","https://embed.acast.com/61544772c9076600111f522d/63774bbc2a62650011db8c81",undefined,"Engelska"],
  ["135824","Figure Skating",["USA"],"Q350722","https://embed.acast.com/61de0665cc27c20014ea15cf/61de066e8657180013af3f23",undefined,"Engelska"],
  ["150281","Curling",["CAN"],"Q7279274","https://embed.acast.com/66a3e0096208aa89fe8ada98/68ea4408de9a2a62c4143ea5",undefined,"Engelska"],
  ["143315","Alpine Skiing",["CAN"],"Q263754","https://embed.acast.com/61544772c9076600111f522d/631af3f2e5ebe80014e99dd0",undefined,"Engelska"],
