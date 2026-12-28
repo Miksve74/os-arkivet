@@ -51,6 +51,7 @@ node data-validation/build_world_photos.mjs --selftest
 node name-quality/match.cjs
 node name-quality/release-test.cjs
 python3 name-audit/test_promote.py
+python3 name-audit/swedish-used-name-review.py --selftest
 node results-pipeline/import.cjs --selftest
 node identity-agent/test.cjs
 node identity-agent/delegation.test.cjs
