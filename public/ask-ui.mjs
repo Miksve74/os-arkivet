@@ -71,7 +71,7 @@ export function mountAsk(host,api){
    if(answer.choices?.length&&['person','other'].includes(answer.choiceField)){
     for(const choice of answer.choices){
      const button=element('button',choice.label);button.type='button';button.className='ask-person-choice';output.append(button)
-     button.onclick=async()=>{if(id!==token)return;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i OS-arkivet…'));try{await compute(q,id,{...answer.selections,[answer.choiceField]:choice.id})}catch{if(id===token)paint(message('error','Arkivet kunde inte läsas in. Försök igen.'))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
+     button.onclick=async()=>{if(id!==token)return;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i MedalScope…'));try{await compute(q,id,{...answer.selections,[answer.choiceField]:choice.id})}catch{if(id===token)paint(message('error','Arkivet kunde inte läsas in. Försök igen.'))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
     }
    }
   }
@@ -79,7 +79,7 @@ export function mountAsk(host,api){
  async function ask(e){
   e.preventDefault();stop();
   const question=input.value.trim();if(!question)return
-  const id=token;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i OS-arkivet…'))
+  const id=token;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i MedalScope…'))
   try{
    const previous=lastConfirmed,previousSelections=lastSelections;lastConfirmed=null;lastSelections={};
    const resolved=resolveHostQuestion(question);const conflict=resolved.conflict?resolved.message:hostClarification(resolved.text);if(conflict){paint(message('clarify',conflict));return}
@@ -100,7 +100,7 @@ export function mountAsk(host,api){
        if(answer){
         output.replaceChildren(element('p','Tolka frågan så här? '+describe(answer)))
         const yes=element('button','Ja, sök');yes.type='button';output.append(yes)
-        yes.onclick=async()=>{if(id!==token)return;yes.disabled=true;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i OS-arkivet…'));try{await compute(answer,id)}catch{if(id===token)paint(message('error','Arkivet kunde inte läsas in. Försök igen.'))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
+        yes.onclick=async()=>{if(id!==token)return;yes.disabled=true;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading','Söker i MedalScope…'));try{await compute(answer,id)}catch{if(id===token)paint(message('error','Arkivet kunde inte läsas in. Försök igen.'))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
        }else paint(message('clarify',requested.category==='quota_limit'?'Frågetolkningen har nått sin gräns. Prova att ange år, gren och herrar/damer.':'Jag kunde inte tolka frågan säkert. Prova att ange år, gren och herrar/damer.'))
       }catch{if(id===token)paint(message('clarify','Frågetolkningen är tillfälligt otillgänglig.'))}
       finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}

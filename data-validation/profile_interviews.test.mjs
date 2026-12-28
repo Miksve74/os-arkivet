@@ -131,6 +131,24 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["142515","Cycling",["UKR"],"Q2423826","https://embed.acast.com/62d68536e2086b00122dbea8/62ff2beb554c65001399c971",undefined,"Engelska"],
+ ["143101","Cycling",["CAN"],"Q66417339","https://embed.acast.com/62d68536e2086b00122dbea8/645531bbcfaa0e0012d29118",undefined,"Engelska"],
+ ["143101","Bobsleigh",["CAN"],"Q66417339","https://embed.acast.com/62d68536e2086b00122dbea8/645531bbcfaa0e0012d29118",undefined,"Engelska"],
+ ["142519","Cycling",["DEN"],"Q35830920","https://embed.acast.com/62d68536e2086b00122dbea8/635ae01a57d078001104d580",undefined,"Engelska"],
+ ["148571","Cycling",["NZL"],"Q60535808","https://embed.acast.com/62d68536e2086b00122dbea8/644aaa9cadac0f001059a2aa",undefined,"Engelska"],
+ ["142520","Cycling",["DEN"],"Q30558346","https://embed.acast.com/62d68536e2086b00122dbea8/6413587c5e27590011d46b86",undefined,"Engelska"],
+ ["148206","Cycling",["USA"],"Q109424591","https://embed.acast.com/62d68536e2086b00122dbea8/63d15bd298c7ca0011b2ebd3",undefined,"Engelska"],
+ ["148586","Cycling",["NZL"],"Q112174888","https://embed.acast.com/62d68536e2086b00122dbea8/645f5cf1c9b96200113c5357",undefined,"Engelska"],
+ ["144384","Cycling",["CAN"],"Q59556651","https://embed.acast.com/62d68536e2086b00122dbea8/63654b0920b76a0011c84b15",undefined,"Engelska"],
+ ["148203","Cycling",["SUI"],"Q21349329","https://embed.acast.com/62d68536e2086b00122dbea8/632cca85b58ea30011e1469a",undefined,"Engelska"],
+ ["148187","Cycling",["LAT"],"Q32998828","https://embed.acast.com/62d68536e2086b00122dbea8/62d86ae39f30c40012a2d856",undefined,"Engelska"],
+ ["142494","Cycling",["SUI"],"Q23679729","https://embed.acast.com/62d68536e2086b00122dbea8/62ec242a495cb40012a7f180",undefined,"Engelska"],
+ ["148210","Cycling",["AUT"],"Q107242878","https://embed.acast.com/62d68536e2086b00122dbea8/63e620c416b6910010c8dbc4",undefined,"Engelska"],
+ ["119291","Cycling",["NED"],"Q13429702","https://embed.acast.com/62d68536e2086b00122dbea8/633c104e37c97b00125eb91c",undefined,"Engelska"],
+ ["148183","Cycling",["USA"],"Q76760402","https://embed.acast.com/62d68536e2086b00122dbea8/6337172d8fd5fe0012538fd1",undefined,"Engelska"],
+ ["142489","Cycling",["NZL"],"Q4775714","https://embed.acast.com/62d68536e2086b00122dbea8/62e30cd51b5edc0014616166",undefined,"Engelska"],
+ ["7985","Cycling",["GBR"],"Q18393870","https://embed.acast.com/64ef4b8cf714670011477528/69cfd284f44b357ce99dfb63",undefined,"Engelska"],
+ ["46182","Cycling",["GBR"],"Q1317557","https://embed.acast.com/64ef4b8cf714670011477528/6763411ed1214edb57d77303",undefined,"Engelska"],
  ["144865","Gymnastics",["USA"],"Q107350990","https://embed.acast.com/67970dff64a671b4e166ef9b/6aecaac03a774bc7312c0e60",undefined,"Engelska"],
  ["153615","Curling",["AUS"],"Q57975863","https://embed.acast.com/683a559d5b56407fa42c0464/68e4c2a51300c48ae199720e",undefined,"Engelska"],
  ["11635","Volleyball",["CAN"],"Q6288664","https://embed.acast.com/5a8ca02d06c9cec7297078bc/5d49206e566b2fc0302e6b6d",undefined,"Engelska"],
@@ -505,3 +523,10 @@ assert.equal(verifiedTopProfile([{id:"37899",canonicalAthleteId:"143315",sport:"
 assert.equal(verifiedTopProfile([{id:"37899",sport:"Alpine Skiing",noc:"CAN"}]),null);
 assert.equal(verifiedTopProfile([{id:"143315",sport:"Alpine Skiing",noc:"USA"}]),null);
 assert.equal(listProfileInterviews().filter(p=>p.qid==="Q263754").length,1);
+
+// Yana's actual original player is bound only to the independently verified canonical group.
+assert.equal(verifiedTopProfile([{id:"9763",canonicalAthleteId:"142515",sport:"Cycling",noc:"UKR"}]).qid,"Q2423826");
+assert.equal(verifiedTopProfile([{id:"9763",sport:"Cycling",noc:"UKR"}]),null);
+assert.equal(verifiedTopProfile([{id:"142515",sport:"Cycling",noc:"POL"}]),null);
+assert.equal(listProfileInterviews().filter(p=>p.qid==="Q2423826").length,1);
+assert.equal(listProfileInterviews().filter(p=>p.embed==="https://embed.acast.com/62d68536e2086b00122dbea8/62ff2beb554c65001399c971").length,1);
