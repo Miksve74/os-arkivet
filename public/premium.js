@@ -902,7 +902,7 @@ const profileRankings=new Map(), portraitCredits=new Set()
 let listPortraitLoader=null;
 async function mountRankPortraits(panel,credit){
  if(!panel.isConnected)return;
- if(!listPortraitLoader)listPortraitLoader=Promise.all([import('./list-portraits.mjs?v=1'),import('./athlete-profile.js')]).then(([{createListPortraitLoader},{homePortrait,peekPortrait}])=>createListPortraitLoader({lookup:id=>personIndex.get(id),peek:peekPortrait,resolve:(person,signal)=>homePortrait(person,signal,{list:true})}));
+ if(!listPortraitLoader)listPortraitLoader=Promise.all([import('./list-portraits.mjs?v=2'),import('./athlete-profile.js')]).then(([{createListPortraitLoader},{homePortrait,peekPortrait,subscribePortrait}])=>createListPortraitLoader({lookup:id=>personIndex.get(id),peek:peekPortrait,subscribe:subscribePortrait,resolve:(person,signal)=>homePortrait(person,signal,{list:true})}));
  try{const mount=await listPortraitLoader;if(panel.isConnected)mount(panel,credit)}catch{}
 }
 function mountEditionRankPortraits(panel){

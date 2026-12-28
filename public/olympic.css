@@ -656,10 +656,6 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .star-name strong{color:#004eaa}
 .v2 .star-name small{font-size:13px;color:#51667f;margin-top:3px}
 .v2 .country-stars button.star-line:hover{background:#f3f7fc}
-.v2 .star-head span:nth-child(2){border-top:3px solid #d5a333}
-.v2 .star-head span:nth-child(3){border-top:3px solid #a6b5c5}
-.v2 .star-head span:nth-child(4){border-top:3px solid #b67546}
-.v2 .star-head span{padding-top:7px;border-top:3px solid transparent}
 @media(max-width:900px){
 .v2 .country-content,.v2 .os-country-view .os-nation{grid-template-columns:minmax(0,1fr);gap:18px}
 .v2 .country-stars .star-line{grid-template-columns:minmax(0,1fr) repeat(4,clamp(38px,11vw,75px))}

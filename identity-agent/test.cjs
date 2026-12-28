@@ -693,3 +693,11 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [year,sport,id,rank,status,medal,noc] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-"+sport.toLowerCase()+"-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status===status&&r.medal===medal&&r.noc===noc).length,1);}
  console.log("BATCH155 exact McLoughlin/Jalolov/Slott Petersen identity guards and immutable AC/DSQ/medal certificates PASS");
 }
+
+{
+ const reg156=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["136462"];
+ for(const id of ids){const g=reg156.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,2);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+ const expected={"2014":[[17,"OK"]],"2018":[[5,"OK"],[null,"DNF"],[9,"OK"],[null,"DNF"],[13,"OK"],[4,"OK"]],"2022":[[26,"OK"],[38,"OK"],[30,"OK"]],"2026":[[24,"OK"],[10,"OK"]]};
+ for(const [year,ranks] of Object.entries(expected)){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-winter-cross-country-skiing-v1.json","utf8"));const rr=d.events.flatMap(e=>e.rows).filter(r=>r.id===(year==="2014"?"44971":"136462"));assert(rr.every(r=>r.noc==="SWE"&&!r.medal));assert.deepEqual(rr.map(r=>[r.rank,r.status]),ranks);}
+ console.log("BATCH156 Calle Halfvarsson twelve exact entries, three blank NOCs preserved, four Games and original two DNF certificates PASS");
+}

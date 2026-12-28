@@ -450,5 +450,36 @@ export const listPortraitSeeds=Object.freeze({
       "credit": "Wikimedia Commons · Birgit Fostervold · CC BY-SA 4.0",
       "edit": "Förminskad och konverterad till WebP"
     }
+  },
+  "136042": {
+    "name": "Darya Domracheva",
+    "sport": "Biathlon",
+    "nocs": [
+      "BLR"
+    ],
+    "qid": "Q209193",
+    "rawIds": ["29305", "136042"],
+    "birth": {
+      "iso": "1986-08-03",
+      "precision": 11
+    },
+    "wiki": [
+      {
+        "lang": "en",
+        "title": "Darya Domracheva"
+      }
+    ],
+    "identitySource": "https://www.olympedia.org/athletes/118516",
+    "photo": {
+      "src": "./athlete-portraits/Q209193.webp",
+      "file": "2018-01-04 IBU Biathlon World Cup Oberhof 2018 - Sprint Women 43.jpg",
+      "author": "Wikijunkie",
+      "short": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-01-04_IBU_Biathlon_World_Cup_Oberhof_2018_-_Sprint_Women_43.jpg",
+      "caption": "Fotografi av Darya Domracheva i Oberhof 2018.",
+      "credit": "Wikimedia Commons · Wikijunkie · CC BY-SA 3.0",
+      "edit": "Beskuren, förminskad och konverterad till WebP"
+    }
   }
 });
