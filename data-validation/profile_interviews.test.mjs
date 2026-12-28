@@ -131,6 +131,8 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["137567","Equestrianism",["GBR"],"Q1038847","https://embed.acast.com/6841a0a84b4e4276295d6852/68d2a8b96f2bb8719f294b82",undefined,"Engelska"],
+ ["137879","Equestrianism",["IRL"],"Q56733926","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0d3ffd08c7919ab9425",undefined,"Engelska"],
  ["96952","Equestrianism",["NZL"],"Q26229683","https://embed.acast.com/6841a0a84b4e4276295d6852/6a15955c8ff41815a86e63df",undefined,"Engelska"],
  ["118756","Equestrianism",["GBR"],"Q26789906","https://embed.acast.com/6841a0a84b4e4276295d6852/6ab3a20368ec5641e2750579",undefined,"Engelska"],
  ["25740","Equestrianism",["GBR"],"Q1331048","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0c7425b86b2c8a3b524",undefined,"Engelska"],
@@ -548,3 +550,6 @@ assert.equal(verifiedTopProfile([{id:"39220",sport:"Cycling",noc:"NZL"}]),null);
 assert.equal(verifiedTopProfile([{id:"148182",sport:"Cycling",noc:"AUS"}]),null);
 assert.equal(listProfileInterviews().filter(p=>p.qid==="Q17466052").length,1);
 assert.equal(listProfileInterviews().filter(p=>p.embed==="https://embed.acast.com/62d68536e2086b00122dbea8/636e304ea25f4a0011c4b284").length,1);
+
+// The two Sam Watsons have distinct exact profile identities; only the Irish rider has this original podcast.
+assert.equal(verifiedTopProfile([{id:"137879",sport:"Equestrianism",noc:"IRL"}]).qid,"Q56733926");assert.equal(verifiedTopProfile([{id:"137879",sport:"Sport Climbing",noc:"USA"}]),null);assert.equal(verifiedTopProfile([{id:"local-climbing-151370",sport:"Sport Climbing",noc:"USA"}]).qid,"Q114693326");assert.equal(verifiedTopProfile([{id:"local-climbing-151370",sport:"Equestrianism",noc:"IRL"}]),null);assert(!profileInterview("Q114693326"));assert.equal(listProfileInterviews().filter(p=>p.qid==="Q56733926").length,1);assert.equal(verifiedTopProfile([{id:"48283",canonicalAthleteId:"137567",sport:"Equestrianism",noc:"GBR"}]).qid,"Q1038847");assert.equal(verifiedTopProfile([{id:"48283",sport:"Equestrianism",noc:"GBR"}]),null);assert.equal(listProfileInterviews().filter(p=>p.qid==="Q1038847").length,1);
