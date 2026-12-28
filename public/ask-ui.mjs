@@ -1,6 +1,7 @@
 import {validateIntent,hostClarification,reviewedWinnerName,fold} from './ask-core.mjs?v=3'
 import {answerEvent,externalSubject,resolveHostQuestion} from './ask-v2.mjs?v=2'
 import {questionIntent21,answerArchive21,answerSportMedals,answerRaceCompare} from './ask-v21.mjs?v=1'
+export const requiresFullAthleteName=q=>['athleteInfo','athleteScope','career','compare'].includes(q.kind)&&[q.person,...(q.kind==='compare'?[q.other]:[])].some(n=>!fold(n).includes(' '))
 const message=(status,message)=>({status,message,links:[]})
 function element(tag,text){const e=document.createElement(tag);if(text)e.textContent=text;return e}
 function describe(q){return [q.kind==='winner'?'Vinnare':q.kind==='bothSeasons'?'Medalj i både sommar- och vinter-OS':q.kind==='noGold'?'Länder utan OS-guld':q.kind==='rank'?'Flest '+(q.metric==='gold'?'guld':'medaljer'):q.kind==='edition'?'Spelfakta: '+q.metric:q.kind==='compare'?'Jämförelse':'Medaljer',q.person,q.other,q.year,q.season==='Winter'?'vinter-OS':q.season==='Summer'?'sommar-OS':null,q.country,q.sport,q.event,q.sex==='F'?'damer':q.sex==='M'?'herrar':null].filter(Boolean).join(' · ')}
@@ -62,6 +63,7 @@ export function mountAsk(host,api){
    if(id!==token)return
    const prefer=(r,d)=>reviewedWinnerName(r,d,patches,api.preferredName);const answer=q.kind==='sportMedals'?answerSportMedals(q,rows,api.countryLabel):q.kind==='raceCompare'?answerRaceCompare(q,rows,other,prefer):answerEvent(q,rows,prefer);if(answer.status==='ok')lastConfirmed=q;paint(answer)
   }else {
+   if(requiresFullAthleteName(q)){paint(message('clarify','Skriv hela idrottarnamnet så att jag inte väljer fel person.'));return}
    const data=await api.archive()
    if(id!==token)return
    const answer=answerArchive21(q,data);if(answer.status==='ok')lastConfirmed=q;paint(answer)
