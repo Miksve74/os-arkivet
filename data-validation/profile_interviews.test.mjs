@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["65271","Sailing",["POL"],"Q845798","https://embed.acast.com/5e86f587e2f516862470ebb1/5f034a3a29eeba60fbbbcdbb",undefined,"Engelska"],
+ ["9012","Sailing",["GBR"],"Q86718278","https://embed.acast.com/5e86f587e2f516862470ebb1/5ee9eb10f0b79c7d2b846ac5",undefined,"Engelska"],
+ ["93111","Sailing",["NZL"],"Q5645393","https://embed.acast.com/5e86f587e2f516862470ebb1/5edcf3a2e154e8041e2d6644",undefined,"Engelska"],
+ ["92037","Sailing",["GBR"],"Q3720117","https://embed.acast.com/5e86f587e2f516862470ebb1/5ea08455c8e414e94fcf141d",undefined,"Engelska"],
  ["142515","Cycling",["UKR"],"Q2423826","https://embed.acast.com/62d68536e2086b00122dbea8/62ff2beb554c65001399c971",undefined,"Engelska"],
  ["143101","Cycling",["CAN"],"Q66417339","https://embed.acast.com/62d68536e2086b00122dbea8/645531bbcfaa0e0012d29118",undefined,"Engelska"],
  ["143101","Bobsleigh",["CAN"],"Q66417339","https://embed.acast.com/62d68536e2086b00122dbea8/645531bbcfaa0e0012d29118",undefined,"Engelska"],
