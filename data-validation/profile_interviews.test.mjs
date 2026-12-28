@@ -131,6 +131,17 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["152876","Rugby Sevens",["IRL"],"Q42887458","https://embed.acast.com/6115aae553179600139389e1/6197cfadbe53fe0012700182",undefined,"Engelska"],
+ ["76917","Rowing",["IRL"],"Q47437013","https://embed.acast.com/6659bafc16d2670012db75a2/66b376d08ad6ad827c6e5adf",undefined,"Engelska"],
+ ["130647","Rugby Sevens",["NZL"],"Q26227899","https://embed.acast.com/6115aae553179600139389e1/61f44e0f876a7d0013f80dc6",undefined,"Engelska"],
+ ["152690","Water Polo",["AUS"],"Q20873409","https://embed.acast.com/6696da4213ea555fe35cdace/66a186335658a7e31d765a67",undefined,"Engelska"],
+ ["55404","Rowing",["USA"],"Q6375566","https://embed.acast.com/675727607205a5bc68e57057/69739e6935a98abf7c64fdae",undefined,"Engelska"],
+ ["152875","Rugby Sevens",["IRL"],"Q62948670","https://embed.acast.com/6115aae553179600139389e1/651f95d50934650010591e3c",undefined,"Engelska"],
+ ["155417","Rugby Sevens",["IRL"],"Q113945849","https://embed.acast.com/65b3c52dab2e630017064bae/66ed7031d4cef78b2b43ad63",undefined,"Engelska"],
+ ["146369","Badminton",["EOR"],"Q125886646","https://embed.acast.com/677be9d1b2b69b369b557d7d/689b39fb2dbca7f669dc5bb2",undefined,"Engelska"],
+ ["11218","Wrestling",["CAN"],"Q4791524","https://embed.acast.com/5b2eb35ddda624020c882674/5bcf31604e484fea2d91c771",undefined,"Engelska"],
+ ["20520","Wrestling",["USA"],"Q6387440","https://embed.acast.com/5aec535fe48f8bda3d66626d/6a3b6225d1eb16a425e81314",undefined,"Engelska"],
+ ["141151","Boxing",["AUS"],"Q107671152","https://embed.acast.com/$/5e0bec2d-12b3-4815-8725-33ac6619426d/40b20172-f135-46ad-98e2-e1746b48d2c0",undefined,"Engelska"],
  ["152004","Hockey",["NZL"],"Q66697183","https://embed.acast.com/672025929b2f915baecb63dc/692235b800a96fa12b86c146",undefined,"Engelska"],
  ["87958","Hockey",["IRL"],"Q27306760","https://embed.acast.com/65b3c52dab2e630017064bae/66f6a61b337e6a756f1b1c42",undefined,"Engelska"],
  ["152193","Hockey",["IRL"],"Q56033409","https://embed.acast.com/60613820e8c0a7409a31cd0b/60eacdd40284ab0013904af8",undefined,"Engelska"],

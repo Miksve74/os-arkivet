@@ -33,6 +33,10 @@ const sportAliases={
 const countryAliases={NOR:['norge','norsk','norska','norway','norwegian'],SWE:['sverige','svensk','svenska','sweden','swedish'],FIN:['finland','finsk','finska','finnish'],DEN:['danmark','dansk','danska','denmark','danish'],USA:['usa','amerikansk','amerikanska','american','united states'],GBR:['storbritannien','brittisk','brittiska','great britain','british'],GER:['tyskland','tysk','tyska','germany','german'],FRA:['frankrike','fransk','franska','france','french'],CHN:['kina','kinesisk','kinesiska','china','chinese'],JPN:['japan','japansk','japanska','japanese'],CAN:['kanada','kanadensisk','kanadensiska','canada','canadian'],AUS:['australien','australisk','australiska','australia','australian'],ITA:['italien','italiensk','italienska','italy','italian'],NED:['nederlanderna','holland','hollandsk','hollandska','netherlands','dutch'],AUT:['osterrike','osterrikisk','osterrikiska','austria','austrian'],SUI:['schweiz','schweizisk','schweiziska','switzerland','swiss'],RUS:['ryssland','rysk','ryska','russia','russian'],URS:['sovjet','sovjetunionen','soviet union'],NZL:['nya zeeland','new zealand'],KOR:['sydkorea','south korea']}
 const one=(dict,x)=>Object.keys(dict).filter(k=>dict[k].some(a=>has(x,a))).sort((a,b)=>Math.max(...dict[b].map(y=>y.length))-Math.max(...dict[a].map(y=>y.length)))
 const out=(kind,fields)=>validateIntent({kind,...Object.fromEntries(Object.entries(fields).filter(([,v])=>v))})
+// Only independently reviewed exact host/edition aliases are accepted locally.
+const reviewedHostAliases=Object.freeze({calgary:{year:'1988',season:'Winter'},seoul:{year:'1988',season:'Summer'}})
+function reviewedHost(text){const x=fold(text),words=Object.keys(reviewedHostAliases).filter(city=>has(x,city));if(!words.length)return {city:null,conflict:false};const year=(x.match(/\b(?:18|19|20|21)\d\d\b/g)||[]),city=words[0],host=reviewedHostAliases[city];const summer=/\bsommar\b|\bsummer\b/.test(x),winter=/\bvinter\b|\bwinter\b/.test(x);return {city,host,conflict:words.length!==1||year.length!==1||year[0]!==host.year||summer&&host.season!=='Summer'||winter&&host.season!=='Winter'}}
+export function hostClarification(text){if(typeof text!=='string'||text.length>220||! /^(vem vann|who won|vem tog guld|who won gold)\b/.test(fold(text)))return null;const host=reviewedHost(text);return host.conflict?'Vilket OS menar du? Kontrollera värdstad, år och sommar/vinter.':null}
 export function parseQuestion(text){
  if(typeof text!=='string'||text.length>220||/[<>\u0000-\u001f]/u.test(text))return null
  const x=fold(text),ys=x.match(/\b(?:18|19|20|21)\d\d\b/g)||[]
@@ -49,6 +53,7 @@ export function parseQuestion(text){
  const season=winter?'Winter':summer?'Summer':undefined
  const sport=/\bfemmil(?:en)?\b|\btremil(?:en)?\b/.test(x)?'Cross Country Skiing':sportMatches[0]
  if(/^(vem vann|who won|vem tog guld|who won gold)\b/.test(x)){
+  const h=reviewedHost(text);if(h.conflict)return null
   if(/\b(relay|stafett|mixed|mixad|lag|team|heat|kval|qualification|final|semifinal|klassisk|classic|freestyle|fristil)\b/.test(x))return null
   let event
   if(/\bfemmil(?:en)?\b/.test(x))event='50 km'
@@ -59,8 +64,9 @@ export function parseQuestion(text){
   let rest=x.replace(/\b(vem|vann|tog|guld|who|won|gold|os|olympics|olympic|i|in|at|under|pa|the|of|herrar|herrarnas|herr|dam|damernas|damer|man|men|women|mens|womens|s|male|female|vinter|sommar|winter|summer|femmil|femmilen|tremil|tremilen|maraton|marathon|langdskidor|langdakning|langdskidakning|cross|country|skiing)\b/g,' ')
   for(const a of (sportAliases[sport]||[]).slice().sort((a,b)=>b.length-a.length))rest=(' '+rest+' ').replaceAll(' '+a+' ',' ')
   rest=rest.replace(/\b\d{1,5}\s*(km|kilometer|m|meter|metre|meters|metres)\b/g,' ');if(year)rest=rest.replace(year,'')
+  if(h.city)rest=(' '+rest+' ').replaceAll(' '+h.city+' ',' ');
   if(rest.trim())return null
-  return out('winner',{year,season,sport,event,sex})
+  return out('winner',{year,season:season||h.host?.season,sport,event,sex})
  }
  if(/^(vilken|vilka|vem|which|who)\b/.test(x)&&/\b(flest|most)\b/.test(x)&&/medal|guld|gold/.test(x)){
   // Do not silently drop qualifiers: only the supported vocabulary plus ordinary question words.

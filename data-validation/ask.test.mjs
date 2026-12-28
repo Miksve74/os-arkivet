@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import {parseQuestion,validateIntent,answerArchive,answerWinner,reviewedWinnerName} from '../public/ask-core.mjs'
+import {parseQuestion,validateIntent,hostClarification,answerArchive,answerWinner,reviewedWinnerName} from '../public/ask-core.mjs'
 const q=parseQuestion('Vem vann herrarnas femmil 1988?')
 assert.deepEqual(q,{kind:'winner',year:'1988',sport:'Cross Country Skiing',event:'50 km',sex:'M'})
 const xc=JSON.parse(fs.readFileSync('public/results/1988-winter-cross-country-skiing-v1.json','utf8'))
@@ -64,3 +64,5 @@ for(const k of ['id','original','noc','season','sport'])assert.equal(reviewedWin
 assert.equal(reviewedWinnerName(row,xc,[gunde,gunde]),row.name);
 assert.equal(reviewedWinnerName(row,xc,[{...gunde,verifiedScopes:[['1984','Winter','SWE','Cross Country Skiing',1]]}]),row.name);
 console.log('OS ASK exact lazy display-name selection PASS');
+
+const calgary=parseQuestion('Vem vann 50 km längdskidor i Calgary 1988?');assert.deepEqual(calgary,{kind:'winner',year:'1988',season:'Winter',sport:'Cross Country Skiing',event:'50 km'});assert.match(answerWinner(calgary,[xc]).message,/Gunde.*Svan/);assert.equal(parseQuestion('Vem vann 50 km längdskidor i Calgary 1992?'),null);assert.match(hostClarification('Vem vann 50 km längdskidor i Calgary 1992?'),/Vilket OS/);assert.match(hostClarification('Vem vann 50 km längdskidor i Calgary sommar OS 1988?'),/Vilket OS/);assert.equal(parseQuestion('Vem vann 50 km längdskidor i Calgary 1988 utan ryssar?'),null);

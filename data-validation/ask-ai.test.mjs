@@ -31,3 +31,5 @@ console.log('OS ASK optional AI: deterministic bypass, missing binding, origin, 
 
 assert.match(fs.readFileSync("public/ask-ui.mjs","utf8"),/reviewedWinnerName\(r,d,patches,api.preferredName\)/);
 assert.match(fs.readFileSync("public/ask-ui.mjs","utf8"),/fetch\('\.\/athlete-name-patches\.json'/);
+
+const before=calls;const city=await invoke('Vem vann 50 km längdskidor i Calgary 1988?');assert.equal(city.status,200);assert.equal((await city.json()).intent.season,'Winter');const wrongCity=await invoke('Vem vann 50 km längdskidor i Calgary 1992?');assert.equal(wrongCity.status,422);assert.equal((await wrongCity.json()).category,'host_conflict');assert.equal(calls,before);const outage=await invoke('Norskt rekord i antalet medaljer',fakeError);assert.equal((await outage.json()).category,'model_unavailable');const invalidJson=await invoke('Norskt rekord i antalet medaljer',{...env,AI:{run:async()=>({response:'not JSON'})}});assert.equal(invalidJson.status,422);assert.equal((await invalidJson.json()).category,'model_response_json');
