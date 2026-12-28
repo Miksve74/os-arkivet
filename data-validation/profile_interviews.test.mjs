@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["97051","Equestrianism",["GBR"],"Q1873466","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f728f64e4b99252efc",undefined,"Engelska"],
+ ["14578","Equestrianism",["GBR"],"Q507518","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0c2f20c8d3bdbf77d5c",undefined,"Engelska"],
+ ["34285","Equestrianism",["GBR"],"Q95697008","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0e6b059c9b97893b6e5",undefined,"Engelska"],
  ["137876","Equestrianism",["CHN"],"Q3377500","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f885330fbf4be00ad5",undefined,"Engelska"],
  ["137925","Equestrianism",["GBR"],"Q816554","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0e9b059c9b97893b74b",undefined,"Engelska"],
  ["114420","Equestrianism",["GBR"],"Q3147326","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f8332ac941355a4481",undefined,"Engelska"],
