@@ -40264,6 +40264,96 @@
         }
       ],
       "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "156837",
+      "displayName": "Frederik Madsen",
+      "sex": "M",
+      "birthDate": "1998-01-22",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "133438",
+        "url": "https://www.olympedia.org/athletes/133438"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/133438",
+          "evidence": "Unique athlete with exact birth date, dimensions, Olympic event scopes and reviewed certified results."
+        },
+        {
+          "url": "https://www.ol.dk/nyheder/2024/07/baneryttere-udtaget-til-ol",
+          "evidence": "Official national Olympic sources confirm individual identity and the exact older Olympic campaign."
+        },
+        {
+          "url": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=61",
+          "evidence": "Existing verified Tokyo team Silver and DEN country-recovery repair before merge; original raw blank NOC/team/medal and official cert preserved."
+        }
+      ],
+      "aliases": [
+        "Frederik Madsen",
+        "Frederik Rodenberg Madsen",
+        "Frederik Rodenberg"
+      ],
+      "members": [
+        {
+          "id": "73250",
+          "names": [
+            "Frederik Rodenberg Madsen"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "DEN",
+              "Cycling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Cycling",
+              "event": "Cycling Men's Team Pursuit, 4,000 metres",
+              "age": "18.0",
+              "height": "187.0",
+              "weight": "73.0",
+              "team": "Denmark",
+              "noc": "DEN",
+              "medal": "Bronze"
+            }
+          ]
+        },
+        {
+          "id": "156837",
+          "names": [
+            "Frederik Madsen"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "DEN",
+              "Cycling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Cycling",
+              "event": "Cycling Track Team Pursuit (4,000 metres), Men",
+              "age": "22.0",
+              "height": "187.0",
+              "weight": "73.0",
+              "team": "DEN",
+              "noc": "DEN",
+              "medal": "Silver"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
     }
   ]
 }
