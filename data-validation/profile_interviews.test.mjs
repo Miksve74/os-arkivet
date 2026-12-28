@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["141985","Canoeing",["SWE"],"Q14907455","https://embed.acast.com/69c4120a176efa52579b2e50/69c41213938a3e0037468dfa",undefined,"Svenska"],
+ ["147737","Judo",["SWE"],"Q124719353","https://embed.acast.com/69c4120a176efa52579b2e50/69c41218fe9984dbaea1448b",undefined,"Svenska"],
+ ["93650","Table Tennis",["SWE"],"Q447207","https://embed.acast.com/69c4120a176efa52579b2e50/69c41217fe9984dbaea141b8",undefined,"Svenska"],
+ ["116566","Ice Hockey",["SWE"],"Q368528","https://embed.acast.com/69c4120a176efa52579b2e50/69c41219176efa52579b326b",undefined,"Svenska"],
  ["136520","Cross Country Skiing",["SWE"],"Q381058","https://embed.acast.com/601da530e4726669fb0152b9/6040b29fa220ed0de1ceb527",undefined,"Svenska"],
  ["141102","Tennis",["SWE"],"Q6451785","https://embed.acast.com/69c4120a176efa52579b2e50/69c41218938a3e0037468f13",undefined,"Svenska"],
  ["102096","Speed Skating",["SWE"],"Q1376650","https://embed.acast.com/69c4120a176efa52579b2e50/69c41216938a3e0037468ead",undefined,"Svenska"],
