@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import {gunzipSync} from 'node:zlib'
-import {questionIntent21,answerArchive21,answerSportMedals,answerRaceCompare,validate21} from '../public/ask-v21.mjs'
+import {answerSportMedals,answerRaceCompare,validate21} from '../public/ask-v21.mjs'
+import {questionIntent22 as questionIntent21,answerArchive22 as answerArchive21} from '../public/ask-v22.mjs'
 import {answerEvent,resolveHostQuestion} from '../public/ask-v2.mjs'
 const root=process.env.OS_PUBLIC_ROOT||'public',cache=new Map()
 function load(q){

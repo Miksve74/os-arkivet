@@ -726,3 +726,11 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [year,id,rank,medal] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-wrestling-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status==="OK"&&r.medal===medal&&r.noc==="POL").length,1);}
  console.log("BATCH158 exact Wieszczek-Kordus merge and three original certified ranks/medals PASS");
 }
+
+{
+ const reg160=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["141985"];
+ for(const id of ids){const g=reg160.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+ const expected=[["2016","78751",10],["2020","141985",6]];
+ for(const [year,id,rank] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-canoeing-v1.json","utf8"));const rows=d.events.flatMap(e=>e.rows).filter(r=>r.id===id);assert.equal(rows.length,1);assert(rows.every(r=>r.rank===rank&&r.status==="OK"&&!r.medal&&r.noc==="SWE"));}
+ console.log("BATCH160 exact Petter Menning two kayak entries and original ranks PASS");
+}

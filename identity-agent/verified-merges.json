@@ -35847,6 +35847,96 @@
         }
       ],
       "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "141985",
+      "displayName": "Petter Menning",
+      "sex": "M",
+      "birthDate": "1987-08-08",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "135992",
+        "url": "https://www.olympedia.org/athletes/135992"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/135992",
+          "evidence": "Exact 2016 and 2020 kayak singles starts under one profile."
+        },
+        {
+          "url": "https://sok.se/idrottare/idrottare/p/petter-menning.html",
+          "evidence": "Swedish Olympic Committee confirms both Games and former surname Öström."
+        },
+        {
+          "url": "https://www.canoeicf.com/news/menning-calls-time-canoe-sprint-career",
+          "evidence": "ICF confirms Petter Menning single career."
+        }
+      ],
+      "aliases": [
+        "Petter Menning",
+        "Petter Öström",
+        "Petter Menning (strm-)"
+      ],
+      "members": [
+        {
+          "id": "78751",
+          "names": [
+            "Petter Menning (strm-)"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "SWE",
+              "Canoeing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Canoeing",
+              "event": "Canoeing Men's Kayak Singles, 200 metres",
+              "age": "28.0",
+              "height": "187.0",
+              "weight": "92.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "141985",
+          "names": [
+            "Petter Menning"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "SWE",
+              "Canoeing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Canoeing",
+              "event": "Canoe Sprint Kayak Singles (K1), 200 metres, Men",
+              "age": "32.0",
+              "height": "187.0",
+              "weight": "92.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
     }
   ]
 }

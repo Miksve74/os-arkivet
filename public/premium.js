@@ -33,6 +33,8 @@ ui.innerHTML=`
 #ask-os [data-ask-cancel]{background:white;color:#113a60}
 #ask-os [data-ask-output]{margin-top:12px;line-height:1.55;border-top:1px solid #dfe6ee;padding-top:10px;overflow-wrap:anywhere}
 #ask-os .ask-answer-text{margin:0 0 8px;white-space:pre-line}
+#ask-os .ask-person-choice{display:block;width:100%;margin:6px 0;background:white;color:#113a60;border-color:#ccd8e2;text-align:left;font-weight:600;white-space:normal;overflow-wrap:anywhere;line-height:1.35}
+#ask-os .ask-person-choice:hover,#ask-os .ask-person-choice:focus-visible{border-color:#113a60;background:#e9f0f7}
 #ask-os a{display:inline-flex;align-items:center;margin-right:14px;color:#0c4e86;font-size:14px}
 @media(max-width:500px){#ask-os form{flex-wrap:wrap}#ask-os input{flex:1 1 160px}#ask-os button{padding-inline:13px}}
 :host{display:block;color:#090d14;font:17px Arial,sans-serif;--pad:max(3vw,(100vw - 1300px)/2)}
@@ -169,7 +171,7 @@ async function startAsk(e){
  askMounting=true
  const output=askHost.querySelector('[data-ask-output]');output.hidden=false;output.textContent='Söker i OS-arkivet…'
  try{
-  const {mountAsk}=await import('./ask-ui.mjs?v=6')
+  const {mountAsk}=await import('./ask-ui.mjs?v=7')
   mountAsk(askHost,{aiEnabled:true,countryLabel:countryName,preferredName:(r,d)=>{
    const hits=verifiedResultNames.filter(p=>p.id&&String(p.id)===String(r.id)&&p.noc===r.noc&&p.season===d.season&&p.sport===d.sport&&p.original===r.name&&!p.verifiedScopes)
    return hits.length===1?hits[0].name:r.name
