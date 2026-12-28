@@ -1,6 +1,8 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q263754: Object.freeze({"id":"marie-michele-gagnon-unspoken-bravery","type":"audio","title":"Marie-Michèle Gagnon om skidkarriären och självförtroende","source":"Unspoken Bravery · Acast","language":"Engelska","duration":"1 tim 17 min","embed":"https://embed.acast.com/61544772c9076600111f522d/631af3f2e5ebe80014e99dd0"}),
+  Q19691214: Object.freeze({"id":"tom-farrell-oa-stories","type":"audio","title":"Tom Farrell om OS i Melbourne 1956 och Rom 1960","source":"OA Stories · Acast","language":"Engelska","duration":"57 min","embed":"https://embed.acast.com/5e9862191e1c448465c49cdd/6109180ee94b4f0013d9fb6a"}),
   Q896796: Object.freeze({"id":"brad-gushue-toronto-miked","type":"audio","title":"Brad Gushue om sin curlingkarriär och memoarbok","source":"Toronto Mike’d · Acast","language":"Engelska","duration":"1 tim 5 min","embed":"https://embed.acast.com/6a1b156aad55909da62740fb/6ae503d0e8cdbf26ddfbeb56"}),
   Q96657850: Object.freeze({"id":"carolina-wikstrom-runners-fm","type":"audio","title":"Carolina Wikström om maratonkarriären och två OS","source":"Runners FM · Acast","language":"Engelska","duration":"1 tim 41 min","embed":"https://embed.acast.com/66c79ec00f3233b2d3a177e3/67a0efd7a78c5e07677d83f0"}),
   Q973659: Object.freeze({"id":"evan-jager-runners-fm","type":"audio","title":"Evan Jager om OS-karriären och nästa steg som löpare","source":"Runners FM · Acast","language":"Engelska","duration":"1 tim 17 min","embed":"https://embed.acast.com/66c79ec00f3233b2d3a177e3/6a7260f328ead4902c035c66"}),

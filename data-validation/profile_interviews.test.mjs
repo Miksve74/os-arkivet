@@ -131,6 +131,8 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["143315","Alpine Skiing",["CAN"],"Q263754","https://embed.acast.com/61544772c9076600111f522d/631af3f2e5ebe80014e99dd0",undefined,"Engelska"],
+ ["34152","Athletics",["GBR"],"Q19691214","https://embed.acast.com/5e9862191e1c448465c49cdd/6109180ee94b4f0013d9fb6a",undefined,"Engelska"],
  ["153549","Curling",["CAN"],"Q896796","https://embed.acast.com/6a1b156aad55909da62740fb/6ae503d0e8cdbf26ddfbeb56",undefined,"Engelska"],
  ["139093","Athletics",["SWE"],"Q96657850","https://embed.acast.com/66c79ec00f3233b2d3a177e3/67a0efd7a78c5e07677d83f0",undefined,"Engelska"],
  ["53305","Athletics",["USA"],"Q973659","https://embed.acast.com/66c79ec00f3233b2d3a177e3/6a7260f328ead4902c035c66",undefined,"Engelska"],
@@ -490,3 +492,9 @@ await pbButton.click();assert.equal(pbBody.children[0].src,podbeanExpected);asse
 await pbButton.click();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
 await pbButton.click();pbController.abort();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
 console.log('PASS single exact publisher Podbean URL allowlist, wrong URL rejection, identity, lazy mount and cleanup');
+
+// Gagnon interview can only bind to the independently merged canonical profile.
+assert.equal(verifiedTopProfile([{id:"37899",canonicalAthleteId:"143315",sport:"Alpine Skiing",noc:"CAN"}]).qid,"Q263754");
+assert.equal(verifiedTopProfile([{id:"37899",sport:"Alpine Skiing",noc:"CAN"}]),null);
+assert.equal(verifiedTopProfile([{id:"143315",sport:"Alpine Skiing",noc:"USA"}]),null);
+assert.equal(listProfileInterviews().filter(p=>p.qid==="Q263754").length,1);

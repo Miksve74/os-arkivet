@@ -3,21 +3,21 @@
   "qualityVersion": 3,
   "reports": {
     "NOR": {
-      "baseline": "3d17664c6d9365c7c05e1f7215e1e0b38ff3637c",
+      "baseline": "f9dd859e5c25b58e55088931df069422406e84d3",
       "coverage": {
         "ambiguousRawKeys": 0,
         "byStatus": {
-          "candidate_review_required": 927,
+          "candidate_review_required": 918,
           "conflicting_names_hold": 15,
           "other_difference_hold": 100,
           "prior_hold_review_required": 12,
-          "registry_agrees_not_reverified": 151
+          "registry_agrees_not_reverified": 160
         },
         "distinctRawKeys": 5635,
         "eligibleByType": {
           "accent-or-transliteration": 10,
           "deleted-letter": 193,
-          "short-used-name": 724
+          "short-used-name": 715
         },
         "exactCertIds": 2415,
         "exactUniqueCertKeys": 5481,
@@ -25,18 +25,18 @@
         "pendingByType": {
           "accent-or-transliteration": 12,
           "deleted-letter": 203,
-          "short-used-name": 744
+          "short-used-name": 735
         },
-        "pendingMedalistIds": 248,
-        "pendingPlausibleIds": 954,
+        "pendingMedalistIds": 239,
+        "pendingPlausibleIds": 945,
         "rawIds": 2498,
         "rawRows": 5641
       },
       "file": "norwegian-used-name-review.json.gz",
-      "gzipBytes": 86848,
-      "gzipSha256": "1e5d1ff56dcf090177010a040f962ca0bef26b70855fa6f9d5ffb57246aea30e",
-      "jsonBytes": 1327268,
-      "jsonSha256": "094b5dc54ff419e725f4adfb4a63850ff7ee9da0edc5a97599ba649032e96561",
+      "gzipBytes": 86907,
+      "gzipSha256": "61d034e0ed0d1fa0449ca758c47410c6276ad9368f94fb31f6e6721639678ce9",
+      "jsonBytes": 1327112,
+      "jsonSha256": "38cb300bed32ac42937396fc086f72a6d681b3bdfb696a3baab79ad95ecfe26e",
       "next25": [
         {
           "candidateTypes": [
@@ -942,40 +942,40 @@
       "rawCsvSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded"
     },
     "SWE": {
-      "baseline": "3d17664c6d9365c7c05e1f7215e1e0b38ff3637c",
+      "baseline": "f9dd859e5c25b58e55088931df069422406e84d3",
       "coverage": {
         "ambiguousRawKeys": 1,
         "byStatus": {
-          "candidate_review_required": 2730,
+          "candidate_review_required": 2721,
           "conflicting_names_hold": 28,
           "other_difference_hold": 100,
           "prior_hold_review_required": 5,
-          "registry_agrees_not_reverified": 147
+          "registry_agrees_not_reverified": 156
         },
         "distinctRawKeys": 9034,
         "eligibleByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 722,
-          "short-used-name": 2007
+          "deleted-letter": 714,
+          "short-used-name": 2006
         },
         "exactCertIds": 4112,
         "exactUniqueCertKeys": 8834,
         "nameDifferenceIds": 3010,
         "pendingByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 731,
-          "short-used-name": 2037
+          "deleted-letter": 723,
+          "short-used-name": 2036
         },
-        "pendingMedalistIds": 794,
-        "pendingPlausibleIds": 2763,
+        "pendingMedalistIds": 785,
+        "pendingPlausibleIds": 2754,
         "rawIds": 4206,
         "rawRows": 9082
       },
       "file": "swedish-used-name-review.json.gz",
-      "gzipBytes": 209204,
-      "gzipSha256": "aaf98674c894a9e4851329ac1723da9f8b57987eb49a48d8cd64f173430c1246",
-      "jsonBytes": 3344727,
-      "jsonSha256": "555424bf07807b639cd743a2970a538415cd922bd06df6db574785c790915ae0",
+      "gzipBytes": 209236,
+      "gzipSha256": "eb6adde748acc2cba50854d4f29914d9ac69fc1fd8cf81a96a196a7c73da75d2",
+      "jsonBytes": 3344610,
+      "jsonSha256": "4dcf93ea5811b8d5c6f4734f00d68f0405617f4ce454b183bea6a4419b1809f9",
       "next25": [
         {
           "candidateTypes": [
@@ -1227,294 +1227,6 @@
           "priorObservedStatus": null,
           "priorStrictStatus": null,
           "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "975",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "39.0",
-            "candidate": "Märtha Adlerstråhle",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Tennis Women's Singles, Covered Courts",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "SWE",
-            "original": "Anna Mrtha Vilhelmina Adlerstrhle (von Oelreich-)",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "F",
-            "sources": [
-              "public/results/1908-summer-tennis-v1.json"
-            ],
-            "sport": "Tennis",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "975",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "13800",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "29.0",
-            "candidate": "Wollmar Boström",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Tennis Men's Doubles, Covered Courts",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "SWE",
-            "original": "Wollmar Filip Bostrm",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-tennis-v1.json"
-            ],
-            "sport": "Tennis",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "13800",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "46071",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "21.0",
-            "candidate": "Carl Hårleman",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Gymnastics Men's Team All-Around",
-            "height": "171.0",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Carl Hrleman",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Sweden",
-            "weight": "67.0",
-            "year": "1908"
-          },
-          "id": "46071",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "47472",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "27.0",
-            "candidate": "Kristian Hellström",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Athletics Men's 800 metres",
-            "height": "180.0",
-            "medal": "",
-            "noc": "SWE",
-            "original": "Kristian Hellstrm",
-            "rank": null,
-            "registryAgreement": false,
-            "resultStatus": "AC",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-athletics-v1.json"
-            ],
-            "sport": "Athletics",
-            "team": "Sweden",
-            "weight": "77.0",
-            "year": "1908"
-          },
-          "id": "47472",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "49281",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "33.0",
-            "candidate": "Gunnar Höjer",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Gymnastics Men's Team All-Around",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Gunnar Fredrik Hjer",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "49281",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "53916",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "27.0",
-            "candidate": "Johan Jarlén",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Gymnastics Men's Team All-Around",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Johan Jonatan Assaf Jarln",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-gymnastics-v1.json"
-            ],
-            "sport": "Gymnastics",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "53916",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "61549",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "41.0",
-            "candidate": "Arvid Knöppel",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Shooting Men's Running Target, Single Shot, Team",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Johan Arvid Konstantin Knppel",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-shooting-v1.json"
-            ],
-            "sport": "Shooting",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "61549",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "74160",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "23.0",
-            "candidate": "Gustaf Malmström",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Wrestling Men's Lightweight, Greco-Roman",
-            "height": "",
-            "medal": "",
-            "noc": "SWE",
-            "original": "Gustaf Hjalmar Malmstrm",
-            "rank": 5,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1908-summer-wrestling-v1.json"
-            ],
-            "sport": "Wrestling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1908"
-          },
-          "id": "74160",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
           "status": "candidate_review_required"
         },
         {
@@ -1871,6 +1583,294 @@
             "year": "1908"
           },
           "id": "120040",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "120056",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "42.0",
+            "candidate": "Edmund Thormählen",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Sailing Mixed 8 metres",
+            "height": "",
+            "medal": "Silver",
+            "noc": "SWE",
+            "original": "Edmund Gustaf Thormhlen",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-sailing-v1.json"
+            ],
+            "sport": "Sailing",
+            "team": "Vinga-1",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "120056",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "129645",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "28.0",
+            "candidate": "Gunnar Wennerström",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Swimming Men's 1,500 metres Freestyle",
+            "height": "",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Gunnar Erik Emanuel Wennerstrm",
+            "rank": null,
+            "registryAgreement": false,
+            "resultStatus": "AC",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-swimming-v1.json"
+            ],
+            "sport": "Swimming",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "129645",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "10560",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "26.0",
+            "candidate": "Dick Bergström",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Sailing Mixed 12 metres",
+            "height": "",
+            "medal": "Silver",
+            "noc": "SWE",
+            "original": "Dick Otto Ludvig Bergstrm",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-sailing-v1.json"
+            ],
+            "sport": "Sailing",
+            "team": "Erna Signe",
+            "weight": "",
+            "year": "1912"
+          },
+          "id": "10560",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "10570",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "20.0",
+            "candidate": "Kurt Bergström",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Sailing Mixed 12 metres",
+            "height": "",
+            "medal": "Silver",
+            "noc": "SWE",
+            "original": "Kurt Johan Bergstrm",
+            "rank": 2,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-sailing-v1.json"
+            ],
+            "sport": "Sailing",
+            "team": "Erna Signe",
+            "weight": "",
+            "year": "1912"
+          },
+          "id": "10570",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "11905",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "21.0",
+            "candidate": "Gunnar Björk",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Cycling Men's Road Race, Individual",
+            "height": "",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Ernst Gunnar Bjrk",
+            "rank": 51,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-cycling-v1.json"
+            ],
+            "sport": "Cycling",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1912"
+          },
+          "id": "11905",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "11918",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "24.0",
+            "candidate": "Tönnes Björkman",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Shooting Men's Free Rifle, Three Positions, 300 metres",
+            "height": "178.0",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Carl Torolf Tnnes Bjrkman",
+            "rank": 8,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-shooting-v1.json"
+            ],
+            "sport": "Shooting",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1912"
+          },
+          "id": "11918",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "13798",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "42.0",
+            "candidate": "Erik Boström",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Shooting Men's Dueling Pistol, 30 metres",
+            "height": "",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Erik Bostrm",
+            "rank": 17,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-shooting-v1.json"
+            ],
+            "sport": "Shooting",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1912"
+          },
+          "id": "13798",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": "unverified_review_required",
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "18258",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "21.0",
+            "candidate": "Gustaf Carlén",
+            "category": "deleted-letter",
+            "city": "Stockholm",
+            "event": "Athletics Men's Cross-Country, Individual",
+            "height": "177.0",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Gustaf Fredrik Carln",
+            "rank": 21,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1912-summer-athletics-v1.json"
+            ],
+            "sport": "Athletics",
+            "team": "Sweden",
+            "weight": "67.0",
+            "year": "1912"
+          },
+          "id": "18258",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
