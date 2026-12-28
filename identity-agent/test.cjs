@@ -701,3 +701,11 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [year,ranks] of Object.entries(expected)){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-winter-cross-country-skiing-v1.json","utf8"));const rr=d.events.flatMap(e=>e.rows).filter(r=>r.id===(year==="2014"?"44971":"136462"));assert(rr.every(r=>r.noc==="SWE"&&!r.medal));assert.deepEqual(rr.map(r=>[r.rank,r.status]),ranks);}
  console.log("BATCH156 Calle Halfvarsson twelve exact entries, three blank NOCs preserved, four Games and original two DNF certificates PASS");
 }
+
+{
+ const reg157=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["8133","123361"];
+ for(const id of ids){const g=reg157.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+ const expected=[["2008","8133",3,"Bronze","ARG"],["2012","8133",2,"Silver","ARG"],["2016","8133",7,"","ARG"],["2020","152087",2,"Silver","ARG"],["2012","123361",3,"Bronze","GBR"],["2016","123361",1,"Gold","GBR"],["2020","152091",3,"Bronze","GBR"],["2024","154819",8,"","GBR"]];
+ for(const [year,id,rank,medal,noc] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-hockey-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status==="OK"&&r.medal===medal&&r.noc===noc).length,1);}
+ console.log("BATCH157 exact Barrionuevo and triple Laura Roper identity guards, eight immutable medals/results PASS");
+}

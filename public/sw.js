@@ -13,7 +13,7 @@ self.addEventListener('fetch',e=>{
  if(u.pathname.endsWith('/results-coverage.json')||u.pathname.startsWith('/archive-data/'))return;
  const biography=u.pathname.startsWith('/biographies/');
  const cacheName=biography?'os-biography-published-v1':C;
- const fresh=biography||['/ask-ui.mjs','/ask-core.mjs'].includes(u.pathname)||shell.some(path=>u.pathname===path.slice(1))||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||['/medal-corrections.json','/home-profiles.json','/athlete-name-patches.json','/country-facts.json','/country-history.json'].includes(u.pathname);
+ const fresh=biography||['/ask-ui.mjs','/ask-core.mjs','/ask-v2.mjs','/ask-external.mjs'].includes(u.pathname)||shell.some(path=>u.pathname===path.slice(1))||req.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname.startsWith('/results/')||['/medal-corrections.json','/home-profiles.json','/athlete-name-patches.json','/country-facts.json','/country-history.json'].includes(u.pathname);
  e.respondWith((async()=>{
   try{
    const r=await fetch(req,fresh?{cache:'no-store'}:undefined);

@@ -42,6 +42,7 @@ node data-validation/test_glory_medals.cjs
 node data-validation/medal-headings.test.mjs
 node data-validation/ask.test.mjs
 node data-validation/ask-ai.test.mjs
+node data-validation/ask-external.test.mjs
 node data-validation/results-card-loop.test.mjs
 node --check data-validation/build_world_photos.mjs
 node data-validation/build_world_photos.mjs --selftest
@@ -98,6 +99,8 @@ node data-validation/prepared_archive.cjs
 curl --fail --retry 2 -L "${csv_url%/*}/medal_table_summary.csv" -o "$tmp/medals.csv"
 curl --fail --retry 2 -L "${csv_url%/*}/edition_metadata.csv" -o "$tmp/editions.csv"
 node data-validation/build_home_payload.cjs "$tmp/athletes.csv" "$tmp/medals.csv" "$tmp/editions.csv"
+# Ask 2.0 evaluates real certified results and prepared archive; run after generation.
+node data-validation/ask-v2.test.mjs
 python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet-fast.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
 node --check /tmp/os-arkivet-fast.js
 python3 - <<'PY'
