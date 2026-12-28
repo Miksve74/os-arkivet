@@ -1,3 +1,5 @@
+import {editionCity} from './locale-labels.mjs';
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 import {gameImages} from './game-images.mjs'
 
 export function gameImageKey(game,city){
@@ -16,10 +18,10 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
  filters.className='os-seasons os-game-seasons'
  filters.hidden=true
  filters.setAttribute('role','group')
- filters.setAttribute('aria-label','Filtrera olympiska spel efter säsong')
+ filters.setAttribute('aria-label',lt("Filtrera olympiska spel efter säsong","Filter Olympic Games by season"))
  searchWrap.before(filters)
  const originalPlaceholder=search.placeholder
- for(const [value,title] of [['','Alla spel'],['Summer','Sommar-OS'],['Winter','Vinter-OS']]){
+ for(const [value,title] of [['',lt("Alla spel","All Games")],['Summer',lt("Sommar-OS","Summer Olympics")],['Winter',lt("Vinter-OS","Winter Olympics")]]){
   const button=document.createElement('button')
   button.type='button';button.value=value;button.textContent=title
   button.onclick=()=>{season.value=value;render()}
@@ -38,20 +40,20 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
    visual.style.backgroundPosition=(image[1]%3)*50+'% '+Math.floor(image[1]/3)*50+'%'
    const credit=document.createElement('span')
    credit.className='os-game-credit'
-   credit.textContent=futureGame?'AI-vision':cancelled?'AI-illustration':Number(game.year)<1960?'Historisk AI-bild':'AI-illustration'
+   credit.textContent=futureGame?lt("AI-vision","AI vision"):cancelled?lt("AI-illustration","AI illustration"):Number(game.year)<1960?lt("Historisk AI-bild","Historical AI image"):lt("AI-illustration","AI illustration")
    visual.append(credit)
   }
   const tag=document.createElement('span')
   tag.className='os-game-season'
-  tag.textContent=game.season==='Winter'?'Vinter-OS':'Sommar-OS'
+  tag.textContent=game.season==='Winter'?lt("Vinter-OS","Winter Olympics"):lt("Sommar-OS","Summer Olympics")
   visual.append(tag)
   const copy=document.createElement('span')
   copy.className='os-game-copy'
   const name=document.createElement('strong')
-  name.textContent=host+' '+game.year
+  name.textContent=editionCity(host)+' '+game.year
   const details=document.createElement('small')
   const n=Number(game.participants)
-  details.textContent=futureGame?'Kommande spel':cancelled?'Inställt OS':String(game.year)==='1906'?'Extraspelen':Number.isFinite(n)&&n>0?n.toLocaleString('sv-SE')+' deltagare':game.country||'Olympiska spel'
+  details.textContent=futureGame?lt("Kommande spel","Upcoming Games"):cancelled?lt("Inställt OS","Cancelled Games"):String(game.year)==='1906'?lt("Extraspelen","Intercalated Games"):Number.isFinite(n)&&n>0?n.toLocaleString(getFormatLocale())+lt(' deltagare',' participants'):game.country||lt("Olympiska spel","Olympic Games")
   copy.append(name,details)
   b.append(visual,copy)
   b.onclick=()=>open(game)
@@ -70,12 +72,12 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
    return
   }
   main.dataset.gameView='directory'
-  filters.hidden=false;search.placeholder='Sök värdstad eller år'
+  filters.hidden=false;search.placeholder=lt("Sök värdstad eller år","Search host city or year")
   for(const b of filters.children)b.setAttribute('aria-pressed',String(season.value===b.value))
   const games=getGames()
   if(games.length)results.replaceChildren(grid(games))
-  else results.textContent='Inga spel matchar urvalet.'
-  count.textContent=games.length+' spel'
+  else results.textContent=lt("Inga spel matchar urvalet.","No Games match the selection.")
+  count.textContent=games.length+lt(' spel',' Games')
   more.hidden=true
   future.replaceChildren(grid(upcoming()))
  }

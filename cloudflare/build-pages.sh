@@ -61,6 +61,15 @@ node data-validation/insights.test.mjs
 node data-validation/country-portrait.test.mjs
 node data-validation/list-portraits.test.mjs
 node data-validation/exact-reviewed-portrait.test.mjs
+node tests/locale-labels.test.mjs
+node tests/english-history.test.mjs
+node tests/english-editorial.test.mjs
+node data-validation/test_profile_locale.mjs
+node data-validation/test_profile_editorial_en_batch2.mjs
+node data-validation/test_locale_cache.mjs
+node data-validation/test_profile_media_locale.mjs
+node tests/world-map-locale.test.mjs
+node tests/legacy-presentation-addendum.test.mjs
 node data-validation/list-portrait-seeds.test.mjs
 
 curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
@@ -107,6 +116,7 @@ node data-validation/ask-v2.test.mjs
 node data-validation/ask-v21.test.mjs
 node data-validation/ask-v22.test.mjs
 node data-validation/ask-name-guard.test.mjs
+node data-validation/ask-en.test.mjs
 python3 -c 'from pathlib import Path; import re; s=Path("public/index.html").read_text(); Path("/tmp/os-arkivet-fast.js").write_text(re.search(r"<script>(.*?)</script>",s,re.S).group(1))'
 node --check /tmp/os-arkivet-fast.js
 python3 - <<'PY'

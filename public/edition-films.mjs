@@ -1,3 +1,4 @@
+import {getLocale,t} from './i18n.mjs';
 import {heroGames} from './hero-games.mjs'
 
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
@@ -97,27 +98,30 @@ export function mountEditionFilms(root,editionId){
  }
  root.querySelector('.edition-films')?.remove()
  const section=el('section','gamePanel edition-films')
- section.setAttribute('aria-label','Dokumentärer och OS-filmer')
- const heading=el('h3','','Dokumentärer & OS-filmer')
+ section.setAttribute('aria-label',t('Dokumentärer och OS-filmer','Documentaries and Olympic films'))
+ const heading=el('h3','',t('Dokumentärer & OS-filmer','Documentaries & Olympic films'))
  const grid=el('div','edition-film-grid'),player=el('div','edition-film-player')
- let active=null
+ let active=null,presentation=null,liveFrame=null,liveTitle=null;const repaint=[];
+ const mediaTitle=item=>presentation?.mediaTitle(item)??item.title;
+ const mediaDescription=item=>presentation?.mediaDescription(item)??item.description;
+ const mediaLabel=value=>presentation?.mediaLabel(value)??value;
  player.hidden=true
  function close(focus=false){
-  const button=active;active=null;player.replaceChildren();player.hidden=true
+  const button=active;active=null;liveFrame=liveTitle=null;player.replaceChildren();player.hidden=true
   if(button){button.setAttribute('aria-expanded','false');if(focus)button.focus()}
  }
  for(const item of items){
   const button=el('button','edition-film-card');button.type='button';button.setAttribute('aria-expanded','false')
-  button.setAttribute('aria-label','Spela: '+item.title)
+  button.setAttribute('aria-label',t('Spela: ','Play: ')+mediaTitle(item))
   const visual=el('span','edition-film-visual'),img=el('img');img.src='https://i.ytimg.com/vi/'+item.id+'/hqdefault.jpg';img.alt='';img.loading='lazy';img.onerror=()=>img.remove()
   const icon=el('span','edition-film-icon','▶');icon.setAttribute('aria-hidden','true');visual.append(img,icon)
-  const copy=el('span','edition-film-copy');copy.append(el('span','edition-film-label',item.label),el('strong','',item.title),el('span','edition-film-description',item.description));button.append(visual,copy)
+  const copy=el('span','edition-film-copy'),label=el('span','edition-film-label',mediaLabel(item.label)),titleNode=el('strong','',mediaTitle(item)),description=el('span','edition-film-description',mediaDescription(item));copy.append(label,titleNode,description);button.append(visual,copy);repaint.push(()=>{label.textContent=mediaLabel(item.label);titleNode.textContent=mediaTitle(item);description.textContent=mediaDescription(item);button.setAttribute('aria-label',t('Spela: ','Play: ')+mediaTitle(item));if(active===button&&liveFrame){liveFrame.title=mediaTitle(item);if(liveTitle)liveTitle.textContent=mediaTitle(item)}})
   button.onclick=()=>{
    if(active===button){close(true);return}
    close();active=button;button.setAttribute('aria-expanded','true')
-   const header=el('div','edition-film-player-header'),title=el('strong','',item.title),stop=el('button','','Stäng ×');stop.type='button';stop.onclick=()=>close(true);header.append(title,stop)
-   const frame=el('iframe');frame.title=item.title;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
-   frame.src='https://www.youtube-nocookie.com/embed/'+item.id+'?autoplay=1&playsinline=1&rel=0&hl=sv'
+   const header=el('div','edition-film-player-header'),title=el('strong','',mediaTitle(item)),stop=el('button','',t('Stäng ×','Close ×'));stop.type='button';stop.onclick=()=>close(true);header.append(title,stop);liveTitle=title
+   const frame=el('iframe');liveFrame=frame;frame.title=mediaTitle(item);frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
+   frame.src='https://www.youtube-nocookie.com/embed/'+item.id+'?autoplay=1&playsinline=1&rel=0&hl='+getLocale()
    player.append(header,frame,el('p','edition-film-credit',item.source));player.hidden=false
    stop.focus({preventScroll:true});player.scrollIntoView({block:'nearest'})
   }
@@ -128,9 +132,10 @@ export function mountEditionFilms(root,editionId){
  if(history)history.before(section)
  else root.querySelector('.os-host')?.after(section)
  if(!section.isConnected)root.append(section)
+ if(getLocale()==='en')import('./media-editorial-i18n.mjs').then(mod=>{if(!section.isConnected||getLocale()!=='en')return;presentation=mod;repaint.forEach(fn=>fn())}).catch(()=>{})
  const nav=root.querySelector('.edition-nav')
  if(nav){
-  const jump=el('button','','Dokumentärer');jump.type='button';jump.onclick=()=>{section.tabIndex=-1;section.focus({preventScroll:true});section.scrollIntoView({block:'start'})};nav.append(jump)
+  const jump=el('button','',t('Dokumentärer','Documentaries'));jump.type='button';jump.onclick=()=>{section.tabIndex=-1;section.focus({preventScroll:true});section.scrollIntoView({block:'start'})};nav.append(jump)
  }
  return {close}
 }

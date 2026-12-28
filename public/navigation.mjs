@@ -1,11 +1,12 @@
+import {t} from './i18n.mjs'
 // Canonical navigation is independent from the archive's legacy data modes.
-export const primaryLinks=Object.freeze({games:'Spel',sports:'Sporter',nations:'Länder',people:'Idrottare',results:'Resultat & statistik',media:'Media'})
+export const primaryLinks=Object.freeze({games:t("Spel","Games"),sports:t("Sporter","Sports"),nations:t("Länder","Countries"),people:t("Idrottare","Athletes"),results:t("Resultat & statistik","Results & statistics"),media:t("Media","Media")})
 export const sections=Object.freeze({
- games:[['games','Alla spel'],['world','Världskartan']],
- sports:[['sports','Alla sporter'],['forgotten','Glömda OS-grenar']],
- nations:[['nations','Alla länder'],['sweden','Mitt OS-land']],
- people:[['people','Alla idrottare'],['winners','Medaljörer']],
- results:[['results','Resultat'],['medals','Medaljtabeller'],['rankings','Topplistor'],['comparisons','Jämförelser']]
+ games:[['games',t("Alla spel","All Games")],['world',t("Världskartan","World map")]],
+ sports:[['sports',t("Alla sporter","All sports")],['forgotten',t("Glömda OS-grenar","Forgotten Olympic events")]],
+ nations:[['nations',t("Alla länder","All countries")],['sweden',t("Mitt OS-land","My Olympic nation")]],
+ people:[['people',t("Alla idrottare","All athletes")],['winners',t("Medaljörer","Medallists")]],
+ results:[['results',t("Resultat","Results")],['medals',t("Medaljtabeller","Medal tables")],['rankings',t("Topplistor","Rankings")],['comparisons',t("Jämförelser","Comparisons")]]
 })
 export const aliases=Object.freeze({spel:'games',sports:'sports',sporter:'sports',länder:'nations',countries:'nations',idrottare:'people',athletes:'people',medaljörer:'winners',statistics:'history',stats:'history',medaljtabeller:'medals',topplistor:'rankings',jämförelser:'comparisons',resultat:'results',worldmap:'world',favorite:'sweden'})
 export function routeKey(key){return Object.hasOwn(aliases,key)?aliases[key]:key}

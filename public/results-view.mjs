@@ -1,4 +1,5 @@
-const awards=['Guld','Silver','Brons']
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
+const awards=['Guld','Silver','Brons'];const awardLabel=i=>lt(awards[i],['Gold','Silver','Bronze'][i]);const displayHead=v=>lt(v,({Nation:'Nation','OS-år':'Olympic year',Guld:'Gold',Silver:'Silver',Brons:'Bronze',Totalt:'Total'})[v]||v)
 const symbols=['🥇','🥈','🥉']
 export function ordered(rows,key,dir){
  const ranks=new Map()
@@ -8,13 +9,13 @@ export function ordered(rows,key,dir){
   if(score!==previous)rank=i+1
   ranks.set(row,rank);previous=score
  })
- const sorted=key<0?rows:[...rows].sort((a,b)=>dir*(key===0?a[0].localeCompare(b[0],'sv',{numeric:true}):a[key]-b[key]))
+ const sorted=key<0?rows:[...rows].sort((a,b)=>dir*(key===0?a[0].localeCompare(b[0],getFormatLocale(),{numeric:true}):a[key]-b[key]))
  return {sorted,ranks}
 }
 function mark(node,i){
  node.classList.add('result-metal','metal-'+i)
- node.setAttribute('aria-label',awards[i])
- node.title=awards[i]
+ node.setAttribute('aria-label',awardLabel(i))
+ node.title=awardLabel(i)
 }
 function headers(grid){
  const heads=Array.from(grid.tHead?.rows[0]?.cells||[])
@@ -25,13 +26,13 @@ function headers(grid){
   const i=symbols.findIndex(x=>label.includes(x))
   if(i>=0){
    mark(btn,i)
-   btn.textContent=awards[i]
+   btn.textContent=awardLabel(i)
   }
   if(btn.dataset.sort){
    const dir=label.includes('↑')?'ascending':label.includes('↓')?'descending':'none'
    th.setAttribute('aria-sort',dir)
    if(i<0)btn.textContent=label.replace(/[↑↓]/g,'').trim()
-   btn.title='Sortera efter '+btn.textContent
+   btn.title=lt("Sortera efter ","Sort by ")+btn.textContent
   }
  }
 }
@@ -60,7 +61,7 @@ function people(grid){
  const row=grid.tHead.rows[0]
  row.cells[2].remove()
  if(!ranked)row.cells[1].remove()
- row.cells[who].title='Idrottare, nation och sport'
+ row.cells[who].title=lt("Idrottare, nation och sport","Athlete, nation and sport")
  headers(grid)
 }
 function decorate(root){
@@ -80,10 +81,10 @@ function decorate(root){
   mark(badge,i)
   badge.classList.add('result-award')
   const rankIcon=item.matches('.fullResultPlace')
-  badge.textContent=rankIcon?String(i+1):awards[i]
+  badge.textContent=rankIcon?String(i+1):awardLabel(i)
   if(rankIcon)badge.dataset.gloryRank='same'
   const rest=item.textContent.slice(symbols[i].length).trimStart()
-  item.replaceChildren(badge,rest===awards[i]?'':(rest.startsWith('*')?'':' ')+rest)
+  item.replaceChildren(badge,(rest===awards[i]||rest===awardLabel(i))?'':(rest.startsWith('*')?'':' ')+rest)
  }
 }
 export function attachResults(api){
@@ -102,9 +103,9 @@ export function attachResults(api){
   grid.dataset.polished='1'
   grid.classList.add('result-grid','result-medals')
   const head=grid.tHead.rows[0]
-  grid.setAttribute('aria-label',nations?'Medaljliga, placering efter guld, silver och brons':'Medaljer per OS')
+  grid.setAttribute('aria-label',nations?lt("Medaljliga, placering efter guld, silver och brons","Medal table, ranked by gold, silver and bronze"):lt("Medaljer per OS","Medals by Games"))
   if(nations){
-   head.cells[0].title='Placering efter guld, silver och brons'
+   head.cells[0].title=lt("Placering efter guld, silver och brons","Rank by gold, silver and bronze")
    head.cells[0].setAttribute('aria-label',head.cells[0].title)
   }
   function draw(){
@@ -141,7 +142,7 @@ export function attachResults(api){
    for(const [i,tr] of [...body.rows].entries()){
     for(const [j,label] of labels.entries()){
      const btn=tr.cells[j+offset].querySelector('.drill')
-     if(btn)btn.setAttribute('aria-label',[visible[i][0],label,btn.textContent,'Visa medaljörer'].join(' · '))
+     if(btn)btn.setAttribute('aria-label',[visible[i][0],displayHead(label),btn.textContent,lt("Visa medaljörer","Show medallists")].join(' · '))
     }
    }
    for(const [k,label] of labels.entries()){
@@ -152,9 +153,9 @@ export function attachResults(api){
   labels.forEach((label,k)=>{
    const th=head.cells[k+offset],btn=document.createElement('button')
    th.scope='col';btn.type='button';btn.className='sorthead'
-   btn.textContent=label
+   btn.textContent=displayHead(label)
    if(k>0&&k<4)mark(btn,k-1)
-   btn.title='Sortera efter '+label
+   btn.title=lt("Sortera efter ","Sort by ")+displayHead(label)
    btn.onclick=()=>{
     setting={key:k,dir:k===setting.key?-setting.dir:k===0?1:-1}
     draw()

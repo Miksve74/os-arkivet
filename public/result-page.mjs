@@ -1,3 +1,6 @@
+import {replayCaption} from './replay-captions-en.mjs';
+import {editionCity,eventLabel,countryName,originalSwedish} from './locale-labels.mjs';
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 import {resultScope,resultURL} from './navigation.mjs'
 import {heroGames} from './hero-games.mjs'
 import {sportPhoto} from './sport-cards.mjs'
@@ -365,6 +368,7 @@ select{font-size:15px;padding-inline:5px}
 .team-rank[data-medal-rank="same"][data-inferred="true"]:after{content:'*';position:absolute;right:0;top:0;font:700 14px/1 Arial,sans-serif;color:#142d46}
 .team-rank[data-medal-rank="different"]{height:auto;min-height:70px;padding-top:51px;justify-content:flex-end;gap:0;background-size:42px 53px;background-position:center top;color:#233c55;font:700 12px/1 Arial,sans-serif}
 .team-rank[data-medal-rank="different"]:before{content:'Plats';font:600 10px/1 Arial,sans-serif;color:#526579}
+:host(:lang(en)) .team-rank[data-medal-rank="different"]:before{content:'Place'}
 @media(max-width:760px){
  .team-rank[data-medal-rank]{width:36px;min-width:36px;height:45px}
  .team-rank[data-medal-rank="different"]{height:auto;min-height:63px;padding-top:44px;background-size:36px 45px}
@@ -375,20 +379,20 @@ select{font-size:15px;padding-inline:5px}
 export function mountResults(host,home){
  const root=host.attachShadow({mode:'open'})
  root.innerHTML=`<style>${css}</style>
- <div class="hero"><img alt="" hidden><h1>Resultat</h1>
+ <div class="hero"><img alt="" hidden><h1>${lt("Resultat","Results")}</h1>
  <button id="feature" hidden></button>
- <div class="tools" hidden><small>AI-illustration</small><button aria-label="Föregående prestation">‹</button><button aria-label="Nästa prestation">›</button></div></div>
- <div class="wrap"><button id="origin-back" hidden>← Tillbaka</button><div class="filters">
- <label>Sport<select id="discipline"></select></label>
- <label>Olympiska spel<select id="games"></select></label>
- <label>Sortera efter<select id="sort"><option value="recent">Nyaste OS</option><option value="old">Äldsta OS</option><option value="sport">Sport A–Ö</option></select></label>
- <button id="reset">Återställ</button></div>
- <div class="totals" aria-live="polite"><h2 id="total">Hämtar resultat…</h2><span id="counts"></span></div>
- <div id="list"></div><button id="more" hidden>Visa fler grenar</button><button id="back" hidden>← Tillbaka</button></div>`
+ <div class="tools" hidden><small>${lt("AI-illustration","AI illustration")}</small><button aria-label="${lt("Föregående prestation","Previous performance")}">‹</button><button aria-label="${lt("Nästa prestation","Next performance")}">›</button></div></div>
+ <div class="wrap"><button id="origin-back" hidden>${lt("← Tillbaka","← Back")}</button><div class="filters">
+ <label>${lt("Sport","Sport")}<select id="discipline"></select></label>
+ <label>${lt("Olympiska spel","Olympic Games")}<select id="games"></select></label>
+ <label>${lt("Sortera efter","Sort by")}<select id="sort"><option value="recent">${lt("Nyaste OS","Latest Games")}</option><option value="old">${lt("Äldsta OS","Earliest Games")}</option><option value="sport">${lt("Sport A–Ö","Sport A–Z")}</option></select></label>
+ <button id="reset">${lt("Återställ","Reset")}</button></div>
+ <div class="totals" aria-live="polite"><h2 id="total">${lt("Hämtar resultat…","Loading results…")}</h2><span id="counts"></span></div>
+ <div id="list"></div><button id="more" hidden>${lt("Visa fler grenar","Show more events")}</button><button id="back" hidden>${lt("← Tillbaka","← Back")}</button></div>`
  const silk=document.createElement('link');silk.rel='stylesheet';silk.href='./flag-silk.css';root.append(silk)
  const q=s=>root.querySelector(s),sport=q('#discipline'),games=q('#games'),sort=q('#sort'),list=q('#list'),feature=q('#feature')
  const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
- const city=id=>heroGames.find(g=>g.id===id)?.city||id.split('-')[1]
+ const city=id=>editionCity(heroGames.find(g=>g.id===id)?.city||id.split('-')[1])
  const label=id=>city(id)+' '+id.split('-')[0]
  let all=[],visible=[],highlights=[],pos=0,limit=20,pending
  let stopVideo=null
@@ -397,10 +401,11 @@ export function mountResults(host,home){
    const el=text('section','replay',''),toggle=text('button','replay-toggle',''),body=text('div','replay-body','')
    const glyph=text('span','replay-icon',''),copy=text('span','replay-copy','')
    glyph.setAttribute('aria-hidden','true')
-   copy.append(text('span','replay-kicker','OS-klipp'),text('strong','',clip.title),text('span','replay-caption',clip.description+' · '+clip.edition))
+   const translated=replayCaption(clip),displayTitle=translated?.title??originalSwedish(clip.title),displayDescription=translated?.description??originalSwedish(clip.description)
+   copy.append(text('span','replay-kicker',lt("OS-klipp","Olympic clip")),text('strong','',displayTitle),text('span','replay-caption',displayDescription+' · '+clip.edition.replace(/^(.+)( \d{4})$/,(_,city,year)=>editionCity(city)+year)))
    toggle.type='button';body.hidden=true;body.id=panel.id+'-video'
    toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',body.id)
-   const playLabel='Spela OS-klipp: '+clip.title
+   const playLabel=lt("Spela OS-klipp: ","Play Olympic clip: ")+displayTitle
    toggle.setAttribute('aria-label',playLabel)
    toggle.append(glyph,copy);el.append(toggle,body)
    let player=null,generation=0
@@ -414,18 +419,18 @@ export function mountResults(host,home){
      if(!body.hidden){stop();return}
      stopVideo?.();stopVideo=stop
      const ticket=++generation
-     const status=text('p','replay-status','Laddar OS-klippet…')
+     const status=text('p','replay-status',lt("Laddar OS-klippet…","Loading Olympic clip…"))
      status.setAttribute('role','status')
-     body.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','Stäng OS-klippet')
+     body.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label',lt("Stäng OS-klippet","Close Olympic clip"))
      function unavailable(){
        if(ticket!==generation)return
        generation++;player?.destroy();player=null
-       status.textContent='Klippet går inte att spela här just nu. Resultatet finns kvar nedanför.'
+       status.textContent=lt("Klippet går inte att spela här just nu. Resultatet finns kvar nedanför.","This clip cannot play here right now. The result remains below.")
        body.replaceChildren(status)
      }
      try{
        const frame=document.createElement('iframe')
-       frame.title=clip.title+' – officiellt OS-klipp'
+       frame.title=displayTitle+lt(" – officiellt OS-klipp"," – official Olympic clip")
        frame.referrerPolicy='strict-origin-when-cross-origin'
        frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
        frame.allowFullscreen=true
@@ -452,7 +457,7 @@ export function mountResults(host,home){
    return el
  }
 
- const sortDate=(a,b)=>b.year-a.year||b.date.localeCompare(a.date)||a.title.localeCompare(b.title,'sv')
+ const sortDate=(a,b)=>b.year-a.year||b.date.localeCompare(a.date)||a.title.localeCompare(b.title,getFormatLocale())
  function options(select,values,first,format){
    const old=select.value
    select.replaceChildren(new Option(first,''),...values.map(v=>new Option(format(v),v)))
@@ -463,14 +468,14 @@ export function mountResults(host,home){
    feature.hidden=!row;q('.tools').hidden=!row;q('.hero img').hidden=!row
    if(!row)return
    q('.hero img').src=sportPhoto(row.sport)
-   feature.replaceChildren(text('span','caption',label(row.id)+' · '+t(row.sport)),text('span','mark',row.mark),text('span','winner',row.winner+' →'),text('span','caption',row.title))
+   feature.replaceChildren(text('span','caption',label(row.id)+' · '+t(row.sport)),text('span','mark',row.mark),text('span','winner',row.winner+' →'),text('span','caption',eventLabel(row.event,row.title,row.sport)))
    q('.tools').querySelectorAll('button').forEach((btn,i)=>{
      btn.hidden=highlights.length<2
      btn.onclick=()=>{pos=(pos+(i?1:-1)+highlights.length)%highlights.length;banner()}
    })
  }
  async function expand(row,panel){
-   panel.textContent='Hämtar resultat…'
+   panel.textContent=lt("Hämtar resultat…","Loading results…")
    try{
      const data=await loadResults(row.year,row.season,row.sport)
      const e=data.events.find(x=>x.event===row.event)
@@ -478,7 +483,7 @@ export function mountResults(host,home){
      const content=document.createElement('div')
      content.innerHTML=fullResultsHTML({...data,events:[e],source:e.source||data.source})
      const credits=document.createElement('details')
-     credits.append(text('summary','','Källa och underlag'))
+     credits.append(text('summary','',lt("Källa och underlag","Source and evidence")))
      for(const p of content.querySelectorAll(':scope > .note'))if(p.textContent.trim())credits.append(p);else p.remove()
      const clip=getReplay(row)
      if(clip)content.prepend(replayCard(panel,clip))
@@ -487,9 +492,9 @@ export function mountResults(host,home){
      panel.replaceChildren(content)
      panel.dataset.ready='1'
    }catch{
-     const retry=text('button','','Försök igen')
+     const retry=text('button','',lt("Försök igen","Try again"))
      retry.onclick=()=>expand(row,panel)
-     panel.replaceChildren('Kunde inte hämta resultatet. ',retry)
+     panel.replaceChildren(lt("Kunde inte hämta resultatet. ","Could not load the result. "),retry)
    }
  }
  function more(){
@@ -500,7 +505,7 @@ export function mountResults(host,home){
      b.setAttribute('aria-controls',panel.id);b.setAttribute('aria-expanded','false')
      const place=text('span','place',''),event=text('span','event','')
      place.append(text('strong','',label(r.id)),text('span','meta',t(r.sport)))
-     event.append(text('strong','',r.title),text('span','meta',r.date))
+     event.append(text('strong','',eventLabel(r.event,r.title,r.sport)),text('span','meta',r.date))
      const plus=text('span','plus','+');plus.setAttribute('aria-hidden','true')
      b.append(place,event,text('span','champ',r.winner),text('span','time',r.mark),plus)
      b.onclick=()=>{
@@ -516,20 +521,20 @@ export function mountResults(host,home){
  function render(){
    stopVideo?.()
    const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&(!games.value||x.id===games.value))
-   visible=rows.sort((a,b)=>sort.value==='sport'?t(a.sport).localeCompare(t(b.sport),'sv')||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
-   q('#total').textContent=rows.length+(rows.length===1?' gren':' grenar')
+   visible=rows.sort((a,b)=>sort.value==='sport'?t(a.sport).localeCompare(t(b.sport),getFormatLocale())||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
+   q('#total').textContent=rows.length+(rows.length===1?lt(" gren"," event"):lt(" grenar"," events"))
    const n=new Set(rows.map(r=>r.sport)).size
-   q('#counts').textContent=n+(n===1?' sport':' sporter')+' · '+new Set(rows.map(r=>r.id)).size+' OS · '+rows.reduce((sum,r)=>sum+r.count,0).toLocaleString('sv-SE')+' resultatrader'
+   q('#counts').textContent=n+(n===1?lt(" sport"," sport"):lt(" sporter"," sports"))+' · '+new Set(rows.map(r=>r.id)).size+lt(" OS · "," Games · ")+rows.reduce((sum,r)=>sum+r.count,0).toLocaleString(getFormatLocale())+lt(" resultatrader"," result rows")
    q('#reset').disabled=!sport.value&&!games.value&&sort.value==='recent'
    limit=20;list.replaceChildren();more()
    highlights=visible.filter(x=>x.mark&&x.winner&&sportPhoto(x.sport))
    pos=Math.floor(Math.random()*highlights.length)||0;banner()
  }
  function refresh(){
-   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>t(a).localeCompare(t(b),'sv'))
-   options(sport,sports,'Alla sporter',t)
+   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>t(a).localeCompare(t(b),getFormatLocale()))
+   options(sport,sports,lt("Alla sporter","All sports"),t)
    const ids=[...new Set(all.filter(r=>!sport.value||sport.value===r.sport).sort(sortDate).map(r=>r.id))]
-   options(games,ids,'Alla OS',label)
+   options(games,ids,lt("Alla OS","All Games"),label)
    render()
  }
  const rememberScope=()=>history.replaceState(null,'',resultURL({edition:games.value,sport:sport.value}))
@@ -567,17 +572,17 @@ export function mountResults(host,home){
      const response=await fetch('./result-index.json',{cache:'no-store'})
      if(!response.ok)throw Error()
      all=await response.json()
-     for(const r of all)if(country[r.winner])r.winner=country[r.winner]
+     for(const r of all)if(country[r.winner])r.winner=countryName(r.winner,r.year,country[r.winner],({NOR:'NO',SWE:'SE',GER:'DE',FIN:'FI'})[r.winner])
      if(!Array.isArray(all)||!all.length)throw Error()
      refresh()
      openLinkedReplay()
    }catch{
-     pending=null;all=[];q('#total').textContent='Resultaten kunde inte hämtas'
-     const retry=text('button','','Försök igen')
+     pending=null;all=[];q('#total').textContent=lt("Resultaten kunde inte hämtas","Results could not be loaded")
+     const retry=text('button','',lt("Försök igen","Try again"))
      retry.onclick=()=>{list.replaceChildren();pending=init()}
      list.replaceChildren(retry)
    }
  }
- return origin=>{const footerBack=q('#back');footerBack.hidden=!origin;footerBack.textContent=origin?.label||'← Tillbaka';footerBack.onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||'← Tillbaka';back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
+ return origin=>{const footerBack=q('#back');footerBack.hidden=!origin;footerBack.textContent=origin?.label||lt("← Tillbaka","← Back");footerBack.onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||lt("← Tillbaka","← Back");back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
 }
 

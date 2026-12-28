@@ -988,6 +988,7 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 /* A medal need not have the same ordinal as the logged placing (e.g. historic or reallocations). */
 .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]{height:auto;min-height:70px;padding-top:51px;justify-content:flex-end;gap:0;background-size:42px 53px;background-position:center top;color:#233c55;font:700 12px/1 Arial,sans-serif}
 .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]:before{content:'Plats';font:600 10px/1 Arial,sans-serif;color:#526579}
+html[lang=en] .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[data-medal-rank="different"]:before{content:'Place'}
 .v2 :is(.os-medal-token.g,.os-medal-token.s,.os-medal-token.b,.os-award-chip.gold,.os-award-chip.silver,.os-award-chip.bronze):before{content:'';display:inline-block;width:14px;height:18px;flex:none;border:none;border-radius:0;background:var(--glory-medal) center/contain no-repeat}
 .v2 #details:has(.os-athlete-intro) .os-edition-breakdown{gap:4px;flex-wrap:wrap}
 .v2 #details:has(.os-athlete-intro) .os-medal-token{gap:2px}

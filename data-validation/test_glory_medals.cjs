@@ -18,7 +18,10 @@ assert(bytes<60000,'Keep the three artwork files small');
 assert(css.includes('.edition-metal.m0')&&css.includes('.edition-metal.m1')&&css.includes('.edition-metal.m2'),'Game dossier rewrites medal labels into edition-metal classes; keep all three art mappings');
 const start=source.indexOf('function gloryMedalHTML('),end=source.indexOf('const teamEnglishNames=',start);
 assert(start>=0&&end>start);
-const {resultBadgeHTML,medalOnlyBadgeHTML,gloryMedalHTML}=new Function('esc','resultPlace',source.slice(start,end)+';return {resultBadgeHTML,medalOnlyBadgeHTML,gloryMedalHTML};')(String,()=> 'Startade inte i finalen');
+const uiSource=source.slice(source.indexOf('function osUi(sv,en)'),source.indexOf('function osDisplayCountry('));
+assert(uiSource.includes('window.osLocaleUi?.t(sv,en)'));
+const renderer=locale=>new Function('esc','resultPlace','window',uiSource+';'+source.slice(start,end)+';return {resultBadgeHTML,medalOnlyBadgeHTML,gloryMedalHTML};')(String,()=>locale==='en'?'Did not start the final':'Startade inte i finalen',{osLocaleUi:{t:(sv,en)=>locale==='en'?en:sv}});
+const {resultBadgeHTML,medalOnlyBadgeHTML,gloryMedalHTML}=renderer('sv');
 for(const [medal,kind,label,rank] of [['Gold','gold','Guld',1],['Silver','silver','Silver',2],['Bronze','bronze','Brons',3]]){
  const normal=resultBadgeHTML({medal,rank});assert(normal.includes(`class="team-rank ${kind}" data-medal-rank="same"`));assert(normal.includes(`aria-label="${label}, plats ${rank}"`));assert(normal.endsWith(`>${rank}</span>`));
  assert(medalOnlyBadgeHTML(medal).endsWith(`>${rank}</span>`));assert(gloryMedalHTML(medal).includes(`aria-label="${label}"`));assert(gloryMedalHTML(medal,true).includes('aria-hidden="true"'));
@@ -27,4 +30,5 @@ const mismatch=resultBadgeHTML({medal:'Silver',rank:4});assert(mismatch.includes
 const inferred=resultBadgeHTML({medal:'Gold',rank:1,inferredRank:true});assert(inferred.includes('data-inferred="true"'));assert(inferred.endsWith('>1*</span>'));
 assert(!resultBadgeHTML({rank:4}).includes('data-medal-rank'));assert(!resultBadgeHTML({medal:'Gold',rank:1,finalDns:true}).includes('data-medal-rank'));
 assert(css.includes('content:\'Plats\'')&&shadow.includes('content:\'Plats\''),'Conflicting placings must be explicit, not disguised by the number on the artwork');
+assert(renderer('en').resultBadgeHTML({medal:'Bronze',rank:4}).includes('Bronze, place 4'));assert(renderer('en').medalOnlyBadgeHTML('Gold').includes('Gold'));assert(renderer('en').gloryMedalHTML('Gold').includes('aria-label="Gold"'));assert(renderer('en').gloryMedalHTML('Bronze').includes('aria-label="Bronze"'));
 console.log('GLORY MEDALS PASS',bytes,'bytes, rank/award retained, alpha WebP, labels and regular/Shadow DOM styles');
