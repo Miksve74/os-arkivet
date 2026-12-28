@@ -539,6 +539,8 @@ function slide(n){
  // Do not download the next hero until the visitor actually uses the carousel.
  if(token>1){warmImage(slides[index+1]);warmImage(slides[index-1])}
 }
+// Explicit language-only URLs are still home. No data/detail query or hash may start brand video.
+const brandHomeRoute=(search,hash)=>!hash&&[...new URLSearchParams(search)].every(([key,value])=>key==='lang'&&['sv','en'].includes(value))
 // Decorative result-card video: its source is assigned only after visibility, hero readiness and idle.
 function mountHomeCardLoop({card,home,hero,dialog,src,className,poster="",allowed=()=>true,unmountOnLeave=false,doc=document,win=window}){
  if(!card||!home||!hero||!dialog||!win.IntersectionObserver||!win.MutationObserver||!win.matchMedia)return ()=>{}
@@ -580,7 +582,7 @@ function mountHomeCardLoop({card,home,hero,dialog,src,className,poster="",allowe
 slide(0)
 mountHomeCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-results-loop.mp4',className:'results-card-loop'})
 mountHomeCardLoop({card:get('.features [data-go="media"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-media-rewind.mp4',className:'media-card-loop'})
-mountHomeCardLoop({card:get('#logo .brand-mark'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./medalscope-animation.mp4',poster:'./medalscope-animation-poster.webp',className:'medalscope-brand-loop',allowed:()=>!location.search&&!location.hash,unmountOnLeave:true})
+mountHomeCardLoop({card:get('#logo .brand-mark'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./medalscope-animation.mp4',poster:'./medalscope-animation-poster.webp',className:'medalscope-brand-loop',allowed:()=>brandHomeRoute(location.search,location.hash),unmountOnLeave:true})
 get('article').ontouchstart=e=>{
  if(e.target.closest('button,select')){start=undefined;return}
  start=e.touches[0].clientX
