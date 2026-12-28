@@ -28,7 +28,7 @@ window.osLocaleUi={...localeLabels,t:tr,getLocale,getFormatLocale,country:displa
 const root=document.createElement('div')
 document.body.prepend(root)
 const ui=root.attachShadow({mode:'open'})
-document.title='OS-kollen'
+document.title='MedalScope'
 const sheet=document.createElement('style')
 sheet.textContent='@font-face{font-family:OSDisplay;src:url(./os.ttf)}body{background:white}main .archiveHero{display:none}main .panel,main button{border-radius:4px}main #status{font-size:14px}'
 document.head.append(sheet)
@@ -55,7 +55,16 @@ button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}
 header,nav,section{padding:0 var(--pad)}
 header,nav,.row,.arrows{display:flex;align-items:center;justify-content:space-between}
 header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
-#logo,h1{font:clamp(36px,6vw,78px)/.89 OSDisplay,Impact,sans-serif;letter-spacing:-.03em;text-transform:uppercase;-webkit-text-stroke:.025em;transform:skew(-4deg)}
+/* MedalScope B4: fixed-sized home logo lockup, original video over its own first-frame poster. */
+#logo{display:inline-flex;align-items:center;gap:clamp(8px,1.3vw,16px);min-width:0;white-space:nowrap;line-height:1;text-align:left;color:#0b1828;font:750 clamp(22px,3.8vw,46px)/1 Arial,sans-serif;letter-spacing:-.045em;transform:none;text-transform:none;text-decoration:none;-webkit-text-stroke:0}
+#logo:hover{text-decoration:none}#logo:focus-visible{outline:2px solid #a87c36;outline-offset:4px;border-radius:4px}
+#logo .brand-mark{--brand-size:clamp(54px,6.4vw,82px);position:relative;display:block;width:var(--brand-size);height:calc(var(--brand-size)*.85);flex:none;overflow:hidden;border-radius:8px;background:#0a1525;isolation:isolate}
+#logo .brand-mark img,#logo .brand-mark video{position:absolute;inset:0 auto auto 0;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;display:block;pointer-events:none;user-select:none}
+#logo .brand-mark video{transition:opacity .22s ease;z-index:1}
+@media(prefers-reduced-motion:reduce){#logo .brand-mark video{display:none!important}}
+@media(max-width:400px){#logo{font-size:clamp(18px,5.6vw,23px);gap:6px}#logo .brand-mark{--brand-size:46px}}
+
+h1{font:clamp(36px,6vw,78px)/.89 OSDisplay,Impact,sans-serif;letter-spacing:-.03em;text-transform:uppercase;-webkit-text-stroke:.025em;transform:skew(-4deg)}
 #locale-switch{display:inline-flex;align-items:center;gap:3px;margin-left:auto;margin-right:10px;font:700 12px Arial,sans-serif;color:#667483;white-space:nowrap}#locale-switch button{min-width:34px;min-height:44px;color:#667483;font-size:12px;font-weight:650}#locale-switch button[aria-pressed=true]{color:#102d45;text-decoration:underline;text-underline-offset:4px}#locale-switch span{color:#bcc5cd}#locale-switch[hidden]{display:none!important}@media(max-width:390px){#locale-switch{gap:1px;margin-right:4px}#locale-switch button{min-width:28px}#logo{font-size:clamp(28px,8.5vw,36px)}}.ask-language-note{font:13px/1.35 Arial,sans-serif;margin:8px 0 0;color:#516278}
 #menu{background:#004cad;color:white;width:48px;font-size:25px;border-radius:3px}
 nav{gap:3vw;min-height:55px}input{min-width:0;width:33%;margin-left:auto;border:1px solid #bbc1ca;padding:9px;border-radius:5px;font-size:16px}
@@ -159,15 +168,15 @@ article.milano-motion{overflow:hidden}
 .milano-motion-toggle{position:absolute;top:12px;right:var(--pad);width:44px;height:44px;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
 @media(prefers-reduced-motion:reduce){.milano-motion-layer,.milano-motion-toggle{display:none!important}}
 </style>
-<header><button id="logo" aria-label="${tr("OS-kollen – Start","OS-kollen – Home")}">OS-kollen</button><div id="locale-switch" role="group" aria-label="${tr("Språk","Language")}"><button type="button" lang="sv" data-locale="sv" aria-label="Svenska" aria-pressed="${getLocale()==="sv"}">SV</button><span aria-hidden="true">|</span><button type="button" lang="en" data-locale="en" aria-label="English" aria-pressed="${getLocale()==="en"}">EN</button></div><button id="menu" aria-label="${tr("Meny","Menu")}" aria-controls="drawer" aria-expanded="false">☰</button></header>
+<header><button id="logo" aria-label="${tr("MedalScope – Start","MedalScope – Home")}"><span class="brand-mark" aria-hidden="true"><img src="./medalscope-animation-poster.webp" width="256" height="256" decoding="async" alt=""></span><span class="brand-wordmark">MedalScope</span></button><div id="locale-switch" role="group" aria-label="${tr("Språk","Language")}"><button type="button" lang="sv" data-locale="sv" aria-label="Svenska" aria-pressed="${getLocale()==="sv"}">SV</button><span aria-hidden="true">|</span><button type="button" lang="en" data-locale="en" aria-label="English" aria-pressed="${getLocale()==="en"}">EN</button></div><button id="menu" aria-label="${tr("Meny","Menu")}" aria-controls="drawer" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav aria-label="${tr("Huvudnavigation","Main navigation")}"><div class="main-links">${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div><input type="search" placeholder="${tr("Sök i hela arkivet","Search the entire archive")}" aria-label="${tr("Sök spel, sport, land eller idrottare","Search Games, sport, country or athlete")}" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="${tr("Sökresultat","Search results")}" hidden></div></div>
 <div id="drawer" role="navigation" aria-label="${tr("Huvudmeny","Main menu")}" hidden>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div>
 <nav id="section-nav" aria-label="${tr("Inom vald avdelning","Within selected section")}" hidden></nav>
 <div id="notice" role="status"></div>
 <div id="home">
 <article aria-roledescription="${tr("bildkarusell","image carousel")}" aria-label="${tr("Olympiska spel","Olympic Games")}"><h1 aria-live="polite"></h1><button id="cta"></button><div class="arrows"><button aria-label="${tr("Föregående","Previous")}" data-step="-1">‹</button><div class="hero-picker"><select id="hero-select" aria-label="${tr("Välj OS i bildkarusellen","Choose Games in image carousel")}"></select></div><small id="hero-credit">${tr("AI-illustration","AI illustration")}</small><button aria-label="${tr("Nästa","Next")}" data-step="1">›</button></div></article>
-<section id="ask-os" aria-label="${tr("Fråga OS-kollen","Ask OS-kollen")}">
- <div class="ask-panel"><label for="ask-question">${tr("Fråga OS-kollen","Ask OS-kollen")}</label><form><input id="ask-question" name="question" type="text" maxlength="220" required autocomplete="off" placeholder="${tr("Vem vann herrarnas femmil 1988?","Who won the men’s 100 m in 2024?")}"><button type="submit">${tr("Sök","Search")} <span aria-hidden="true">→</span></button><button type="button" data-ask-cancel hidden>${tr("Avbryt","Cancel")}</button></form>${getLocale()==="en"?`<p class="ask-language-note">Ask about results, medals, athletes and Olympic editions. Specify the year and event where needed.</p>`:""}<div data-ask-output role="status" aria-live="polite" hidden></div></div>
+<section id="ask-os" aria-label="${tr("Fråga MedalScope","Ask MedalScope")}">
+ <div class="ask-panel"><label for="ask-question">${tr("Fråga MedalScope","Ask MedalScope")}</label><form><input id="ask-question" name="question" type="text" maxlength="220" required autocomplete="off" placeholder="${tr("Vem vann herrarnas femmil 1988?","Who won the men’s 100 m in 2024?")}"><button type="submit">${tr("Sök","Search")} <span aria-hidden="true">→</span></button><button type="button" data-ask-cancel hidden>${tr("Avbryt","Cancel")}</button></form>${getLocale()==="en"?`<p class="ask-language-note">Ask about results, medals, athletes and Olympic editions. Specify the year and event where needed.</p>`:""}<div data-ask-output role="status" aria-live="polite" hidden></div></div>
 </section>
 <section class="home-favorite"><label for="home-favorite">${tr("Mitt OS-land","My Olympic nation")}</label><select id="home-favorite" aria-label="${tr("Välj favoritnation","Choose favourite nation")}"></select></section><section><div class="profile-header"><h2>${tr("Olympiska profiler","Olympic profiles")}</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="${tr("Föregående profiler","Previous profiles")}">‹</button><button id="profile-next" aria-label="${tr("Nästa profiler","Next profiles")}">›</button></div></div><div id="profile-seasons" role="group" aria-label="${tr("Filtrera medaljligan","Filter medal rankings")}"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">${tr("Totalt","Overall")}</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">${tr("Sommar-OS","Summer Olympics")}</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">${tr("Vinter-OS","Winter Olympics")}</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="${tr("Välj sport","Choose sport")}" aria-controls="top-profiles"><option value="">${tr("Alla sporter","All sports")}</option></select><select id="profile-country" aria-label="${tr("Välj land","Choose country")}" aria-controls="top-profiles"><option value="">${tr("Alla länder","All countries")}</option></select></div></div><div id="profile-status" class="profile-status" role="status">${tr("Läser in medaljligan…","Loading medal rankings…")}</div><div class="row profiles" id="top-profiles" aria-label="${tr("Flest OS-medaljer","Most Olympic medals")}"></div>
 <div class="features">
@@ -185,7 +194,7 @@ let askMounting=false
 async function startAsk(e){
  e.preventDefault();if(askMounting)return
  askMounting=true
- const output=askHost.querySelector('[data-ask-output]');output.hidden=false;output.textContent=tr("Söker i OS-arkivet…","Searching the Olympic archive…")
+ const output=askHost.querySelector('[data-ask-output]');output.hidden=false;output.textContent=tr("Söker i MedalScope…","Searching MedalScope…")
  try{
   const {mountAsk}=await import('./ask-ui.mjs?v=8')
   mountAsk(askHost,{aiEnabled:true,countryLabel:displayCountry,preferredName:(r,d)=>{
@@ -531,11 +540,11 @@ function slide(n){
  if(token>1){warmImage(slides[index+1]);warmImage(slides[index-1])}
 }
 // Decorative result-card video: its source is assigned only after visibility, hero readiness and idle.
-function mountHomeCardLoop({card,home,hero,dialog,src,className,doc=document,win=window}){
+function mountHomeCardLoop({card,home,hero,dialog,src,className,poster="",allowed=()=>true,unmountOnLeave=false,doc=document,win=window}){
  if(!card||!home||!hero||!dialog||!win.IntersectionObserver||!win.MutationObserver||!win.matchMedia)return ()=>{}
  const reduced=win.matchMedia('(prefers-reduced-motion: reduce)')
  let visible=false,failed=false,dead=false,video=null,idle=null,pending=false,token=0
- const active=()=>!dead&&!failed&&visible&&!home.hidden&&!dialog.open&&!doc.hidden&&!reduced.matches&&hero.dataset.imageReady==='true'
+ const active=()=>!dead&&!failed&&visible&&allowed()&&!home.hidden&&!dialog.open&&!doc.hidden&&!reduced.matches&&hero.dataset.imageReady==='true'
  const cancelIdle=()=>{if(idle!==null){if(win.cancelIdleCallback)win.cancelIdleCallback(idle);else win.clearTimeout(idle);idle=null}}
  function pause(){cancelIdle();token++;pending=false;if(video){video.pause();video.style.opacity='0'}}
  function remove(){pause();if(video){video.removeAttribute('src');video.load();video.remove();video=null}}
@@ -544,7 +553,7 @@ function mountHomeCardLoop({card,home,hero,dialog,src,className,doc=document,win
   idle=null;if(!active()||pending)return
   if(!video){
    video=doc.createElement('video');video.muted=true;video.defaultMuted=true;video.playsInline=true;video.loop=true;video.preload='none'
-   video.setAttribute('muted','');video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true')
+   video.setAttribute('muted','');video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true');if(poster)video.poster=poster
    video.tabIndex=-1;video.disablePictureInPicture=true;video.className=className
    video.style.opacity='0';video.addEventListener('error',fail);card.append(video)
    video.src=src
@@ -558,7 +567,7 @@ function mountHomeCardLoop({card,home,hero,dialog,src,className,doc=document,win
   },()=>{if(current===token){pending=false;fail()}})
  }
  function sync(){
-  if(!active()){if(reduced.matches)remove();else pause();return}
+  if(!active()){if(reduced.matches||(unmountOnLeave&&(home.hidden||!allowed())))remove();else pause();return}
   if((video&&!video.paused)||pending||idle!==null)return
   idle=win.requestIdleCallback?win.requestIdleCallback(start):win.setTimeout(start,250)
  }
@@ -571,6 +580,7 @@ function mountHomeCardLoop({card,home,hero,dialog,src,className,doc=document,win
 slide(0)
 mountHomeCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-results-loop.mp4',className:'results-card-loop'})
 mountHomeCardLoop({card:get('.features [data-go="media"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-media-rewind.mp4',className:'media-card-loop'})
+mountHomeCardLoop({card:get('#logo .brand-mark'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./medalscope-animation.mp4',poster:'./medalscope-animation-poster.webp',className:'medalscope-brand-loop',allowed:()=>!location.search&&!location.hash,unmountOnLeave:true})
 get('article').ontouchstart=e=>{
  if(e.target.closest('button,select')){start=undefined;return}
  start=e.touches[0].clientX

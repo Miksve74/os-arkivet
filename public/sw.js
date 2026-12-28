@@ -1,7 +1,7 @@
-const C='os-arkivet-premium-54';
+const C='os-arkivet-premium-56-medalscope';
 const shell=['./','./index.html','./premium.js','./delegations.js','./flag-silk.css','./navigation.mjs','./navigation.css','./result-page.mjs','./media-page.mjs','./media-page.css','./edition-films.mjs','./edition-films.css','./media-banner.webp','./profile-interviews.mjs','./result-index.json','./results-view.mjs','./medal-headings.mjs','./medal-headings.css','./athlete-profile.js','./biography-sources.mjs','./biography-translation.mjs','./biography-languages.mjs','./biographies/index.json','./top-profiles.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.mjs','./game-images.mjs','./game-cards.css','./discover.mjs','./dossiers.mjs','./countries.mjs','./country-portrait.mjs','./country-portrait.css','./insights.mjs','./olympic.css','./heritage.css','./world-map.mjs','./olympic-atlas.svg','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./archive-header.svg','./medal-corrections.json'];
 // The first visit gets only the small home shell; archive/results/biography assets are cached when opened.
-const homeShell=['./index.html','./premium.js','./delegations.js','./flag-silk.css','./navigation.mjs','./navigation.css','./edition-films.mjs','./game-cards.mjs','./game-images.mjs','./top-profiles.mjs','./results-view.mjs','./medal-headings.mjs','./medal-headings.css','./insights.mjs','./countries.mjs','./country-portrait.mjs','./country-portrait.css','./dossiers.mjs','./discover.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.css','./olympic.css','./home-profiles.json','./ski.webp','./os.ttf','./manifest.json','./icon.svg'];
+const homeShell=['./index.html','./premium.js','./delegations.js','./flag-silk.css','./navigation.mjs','./navigation.css','./edition-films.mjs','./game-cards.mjs','./game-images.mjs','./top-profiles.mjs','./results-view.mjs','./medal-headings.mjs','./medal-headings.css','./insights.mjs','./countries.mjs','./country-portrait.mjs','./country-portrait.css','./dossiers.mjs','./discover.mjs','./hero-games.mjs','./sport-cards.mjs','./game-cards.css','./olympic.css','./home-profiles.json','./ski.webp','./os.ttf','./manifest.json','./icon.svg','./medalscope-animation-poster.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(homeShell.map(url=>new Request(url,{cache:'default'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('os-arkivet-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
@@ -9,7 +9,8 @@ self.addEventListener('fetch',e=>{
  if(req.method!=='GET'||u.origin!==location.origin)return;
  // Content-addressed archive files use the browser HTTP cache, not a second large service-worker copy.
  if(u.pathname.startsWith('/results/')&&u.searchParams.get('askFresh')==='1')return;
- if(u.pathname==='/os-kollen-results-loop.mp4'||u.pathname==='/os-kollen-media-rewind.mp4')return; // Preserve native byte-range media requests and avoid prefetch/cache duplication.
+ if(u.pathname==='/os-kollen-results-loop.mp4'||u.pathname==='/os-kollen-media-rewind.mp4')return;
+ if(u.pathname==='/medalscope-animation.mp4')return; // Preserve native byte-range media requests and avoid prefetch/cache duplication.
  if(u.pathname.endsWith('/results-coverage.json')||u.pathname.startsWith('/archive-data/'))return;
  const biography=u.pathname.startsWith('/biographies/');
  const cacheName=biography?'os-biography-published-v1':C;

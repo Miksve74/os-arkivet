@@ -73,7 +73,7 @@ export function mountAsk(host,api){
    if(answer.choices?.length&&['person','other'].includes(answer.choiceField)){
     for(const choice of answer.choices){
      const button=element('button',choice.label);button.type='button';button.className='ask-person-choice';output.append(button)
-     button.onclick=async()=>{if(id!==token)return;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i OS-arkivet…',"Searching the Olympic archive…")));try{await compute(q,id,{...answer.selections,[answer.choiceField]:choice.id})}catch{if(id===token)paint(message('error',tr('Arkivet kunde inte läsas in. Försök igen.',"The archive could not be loaded. Try again.")))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
+     button.onclick=async()=>{if(id!==token)return;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i MedalScope…',"Searching MedalScope…")));try{await compute(q,id,{...answer.selections,[answer.choiceField]:choice.id})}catch{if(id===token)paint(message('error',tr('Arkivet kunde inte läsas in. Försök igen.',"The archive could not be loaded. Try again.")))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
     }
    }
   }
@@ -81,7 +81,7 @@ export function mountAsk(host,api){
  async function ask(e){
   e.preventDefault();stop();
   const question=input.value.trim();if(!question)return
-  const id=token;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i OS-arkivet…',"Searching the Olympic archive…")))
+  const id=token;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i MedalScope…',"Searching MedalScope…")))
   try{
    const previous=lastConfirmed,previousSelections=lastSelections;lastConfirmed=null;lastSelections={};
    const resolved=resolveHostQuestion(getLocale()==='en'?englishSyntax(question):question);const conflict=resolved.conflict?resolved.message:hostClarification(resolved.text);if(conflict){paint(message('clarify',conflict));return}
@@ -102,7 +102,7 @@ export function mountAsk(host,api){
        if(answer){
         output.replaceChildren(element('p',tr('Tolka frågan så här? ',"Interpret the question like this? ")+describe(answer)))
         const yes=element('button',tr('Ja, sök',"Yes, search"));yes.type='button';output.append(yes)
-        yes.onclick=async()=>{if(id!==token)return;yes.disabled=true;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i OS-arkivet…',"Searching the Olympic archive…")));try{await compute(answer,id)}catch{if(id===token)paint(message('error',tr('Arkivet kunde inte läsas in. Försök igen.',"The archive could not be loaded. Try again.")))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
+        yes.onclick=async()=>{if(id!==token)return;yes.disabled=true;controller=new AbortController();submit.disabled=true;cancel.hidden=false;form.setAttribute('aria-busy','true');paint(message('loading',tr('Söker i MedalScope…',"Searching MedalScope…")));try{await compute(answer,id)}catch{if(id===token)paint(message('error',tr('Arkivet kunde inte läsas in. Försök igen.',"The archive could not be loaded. Try again.")))}finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}}
        }else paint(message('clarify',requested.category==='quota_limit'?tr('Frågetolkningen har nått sin gräns. Prova att ange år, gren och herrar/damer.',"The question interpreter has reached its limit. Try specifying the year, event and men's/women's category."):tr('Jag kunde inte tolka frågan säkert. Prova att ange år, gren och herrar/damer.',"I could not interpret the question safely. Try specifying the year, event and men's/women's category.")))
       }catch{if(id===token)paint(message('clarify',tr('Frågetolkningen är tillfälligt otillgänglig.',"The question interpreter is temporarily unavailable.")))}
       finally{if(id===token){controller=null;submit.disabled=false;cancel.hidden=true;form.removeAttribute('aria-busy')}}
