@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["153549","Curling",["CAN"],"Q896796","https://embed.acast.com/6a1b156aad55909da62740fb/6ae503d0e8cdbf26ddfbeb56",undefined,"Engelska"],
+ ["139093","Athletics",["SWE"],"Q96657850","https://embed.acast.com/66c79ec00f3233b2d3a177e3/67a0efd7a78c5e07677d83f0",undefined,"Engelska"],
+ ["53305","Athletics",["USA"],"Q973659","https://embed.acast.com/66c79ec00f3233b2d3a177e3/6a7260f328ead4902c035c66",undefined,"Engelska"],
+ ["141925","Triathlon",["USA"],"Q99619738","https://embed.acast.com/66c79ec00f3233b2d3a177e3/67be2614c09a232bcc3931b6",undefined,"Engelska"],
  ["150893","Football",["SWE"],"Q16239695","https://embed.acast.com/64ef22bcf714670011400ef6/650dd5e73f9a4f00119bd58f",undefined,"Svenska"],
  ["148755","Alpine Skiing",["SWE"],"Q111386213","https://embed.acast.com/689efe1c436325e2787dd365/69aff710a94467652592277c",undefined,"Svenska"],
  ["113912","Swimming",["USA"],"Q180748","https://embed.acast.com/602e9c1efe05b17b92a087f7/6650a56af749480012c766a9",undefined,"Engelska"],
