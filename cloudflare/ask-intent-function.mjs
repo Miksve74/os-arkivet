@@ -31,9 +31,22 @@ export async function onRequest({request,env}){
  try{r=await env.AI.run(MODEL,{messages:[{role:'system',content:system},{role:'user',content:body.question}],max_completion_tokens:160,temperature:0,stream:false,tool_choice:'none',store:false,response_format:{type:'json_object'},chat_template_kwargs:{enable_thinking:false}})
  }catch{return failed('model_unavailable',503)}
  try{
-  const result=r?.choices?.[0]?.message?.content??r?.response
-  if(typeof result!=='string'||result.length>1024)return failed('model_response_shape',422)
-  let parsed;try{parsed=JSON.parse(result)}catch{return failed('model_response_json',422)}
+  // Workers AI JSON Mode documents a structured response object. The chat
+  // completion envelope instead carries a JSON string; do not accept objects
+  // in that envelope or other unrecognized response shapes.
+  const choice=r?.choices?.[0]?.message?.content
+  const result=choice??r?.response
+  let encoded
+  if(typeof result==='string')encoded=result
+  else if(choice==null&&result!==null&&typeof result==='object'&&Object.getPrototypeOf(result)===Object.prototype){
+   const fields=Reflect.ownKeys(result),descriptors=Object.getOwnPropertyDescriptors(result)
+   // An intent consists only of scalar string fields. Reject accessors,
+   // symbols, nested data and custom serialization before encoding.
+   if(fields.some(k=>typeof k!=='string'||!descriptors[k].enumerable||typeof descriptors[k].value!=='string'))return failed('model_response_shape',422)
+   encoded=JSON.stringify(result)
+  }else return failed('model_response_shape',422)
+  if(typeof encoded!=='string'||encoded.length>1024||new TextEncoder().encode(encoded).byteLength>1024)return failed('model_response_shape',422)
+  let parsed;try{parsed=JSON.parse(encoded)}catch{return failed('model_response_json',422)}
   const q=validateIntent(parsed)
   return q?answer({intent:q},200):failed('model_intent_rejected',422)
  }catch{return failed('model_response_shape',422)}

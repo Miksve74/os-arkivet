@@ -42,6 +42,13 @@ export function parseQuestion(text){
  const x=fold(text),ys=x.match(/\b(?:18|19|20|21)\d\d\b/g)||[]
  if(ys.length>1)return null
  const year=ys[0], sportMatches=one(sportAliases,x),countries=one(countryAliases,x)
+ // Narrow natural-language paraphrase; an exact whole question and one
+ // recognized country are required. No extra constraints are discarded.
+ const totalParaphrase=x.match(/^vilken (kvinnlig|manlig) idrottare fran (.+) star overst nar man raknar ihop alla olympiska medaljer$/)
+ if(totalParaphrase){
+  const c=countries.length===1&&countryAliases[countries[0]].includes(totalParaphrase[2])?countries[0]:null
+  return c?out('rank',{country:c,sex:totalParaphrase[1]==='kvinnlig'?'F':'M',metric:'total'}):null
+ }
  const both=x.match(/^(?:vilka|who) (?:svenskar|svenska idrottare|norrman|norska idrottare|finnar|finska idrottare|idrottare|olympier|athletes) har (?:tagit|vunnit) medalj(?:er)? i bade sommar och vinter os$/)
  if(both){const c=/svensk/.test(x)?'SWE':/norrman|norsk/.test(x)?'NOR':/finn|finsk/.test(x)?'FIN':undefined;return out('bothSeasons',{country:c})}
  if(/^(?:vilka lander|vilka nationer|which countries|which nations) (?:har aldrig tagit|har aldrig vunnit|har aldrig fatt|have never won) (?:os guld|olympiskt guld|olympic gold|guld i os)$/.test(x))return out('noGold',{})

@@ -33,3 +33,14 @@ assert.match(fs.readFileSync("public/ask-ui.mjs","utf8"),/reviewedWinnerName\(r,
 assert.match(fs.readFileSync("public/ask-ui.mjs","utf8"),/fetch\('\.\/athlete-name-patches\.json'/);
 
 const before=calls;const city=await invoke('Vem vann 50 km längdskidor i Calgary 1988?');assert.equal(city.status,200);assert.equal((await city.json()).intent.season,'Winter');const wrongCity=await invoke('Vem vann 50 km längdskidor i Calgary 1992?');assert.equal(wrongCity.status,422);assert.equal((await wrongCity.json()).category,'host_conflict');assert.equal(calls,before);const outage=await invoke('Norskt rekord i antalet medaljer',fakeError);assert.equal((await outage.json()).category,'model_unavailable');const invalidJson=await invoke('Norskt rekord i antalet medaljer',{...env,AI:{run:async()=>({response:'not JSON'})}});assert.equal(invalidJson.status,422);assert.equal((await invalidJson.json()).category,'model_response_json');
+
+const askUnknown='Norskt rekord i antalet medaljer'
+const validIntent={kind:'rank',metric:'total',country:'NOR',sex:'F'}
+const accepted=[{response:validIntent},{response:JSON.stringify(validIntent)},{choices:[{message:{content:JSON.stringify(validIntent)}}]}]
+let attempts=0
+for(const shape of accepted){let r=await invoke(askUnknown,{...env,AI:{run:async()=>{attempts++;return shape}}});assert.equal(r.status,200);assert.deepEqual((await r.json()).intent,validIntent)}
+for(const shape of [{response:null},{response:[]},{response:Object.create(null)},{response:new Date()},{response:{...validIntent,nested:{a:1}}},{response:{...validIntent,extra:'x'}},{response:{kind:'rank'}},{response:{...validIntent,country:'??'}},{response:{...validIntent,person:'x'.repeat(1024)}},{response:'x'.repeat(1025)},{response:'é'.repeat(600)},{response:{...validIntent,[Symbol('x')]:'x'}},{response:{...validIntent,toJSON(){return validIntent}}},{response:Object.defineProperty({...validIntent},'extra',{get(){throw Error('must not invoke')},enumerable:true})},{choices:[{message:{content:validIntent}}]},{response:'{}'},{response:123}]){
+ let r=await invoke(askUnknown,{...env,AI:{run:async()=>{attempts++;return shape}}});assert.equal(r.status,422);let body=await r.json();assert.equal(body.intent,null);assert(['model_response_shape','model_response_json','model_intent_rejected'].includes(body.category))}
+assert.equal(attempts,20)
+const beforeNatural=calls;const natural=await invoke('Vilken kvinnlig idrottare från Norge står överst när man räknar ihop alla olympiska medaljer?');assert.equal(natural.status,200);assert.deepEqual((await natural.json()).intent,validIntent);assert.equal(calls,beforeNatural);
+console.log('OS ASK documented plain JSON object/string/choices envelope strict validation and bounds; exact deterministic natural question bypass PASS')
