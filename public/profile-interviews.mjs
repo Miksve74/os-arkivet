@@ -1,6 +1,8 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q350722: Object.freeze({"id":"adam-rippon-good-life-project","type":"audio","title":"Adam Rippon om konståkningen och vägen till OS","source":"Good Life Project · Acast","language":"Engelska","duration":"1 tim 18 min","embed":"https://embed.acast.com/61de0665cc27c20014ea15cf/61de066e8657180013af3f23"}),
+  Q7279274: Object.freeze({"id":"rachel-homan-inside-curling","type":"audio","title":"Rachel Homan om curlingkarriären och livet som olympier","source":"Inside Curling · Acast","language":"Engelska","duration":"39 min","embed":"https://embed.acast.com/66a3e0096208aa89fe8ada98/68ea4408de9a2a62c4143ea5"}),
   Q263754: Object.freeze({"id":"marie-michele-gagnon-unspoken-bravery","type":"audio","title":"Marie-Michèle Gagnon om skidkarriären och självförtroende","source":"Unspoken Bravery · Acast","language":"Engelska","duration":"1 tim 17 min","embed":"https://embed.acast.com/61544772c9076600111f522d/631af3f2e5ebe80014e99dd0"}),
   Q19691214: Object.freeze({"id":"tom-farrell-oa-stories","type":"audio","title":"Tom Farrell om OS i Melbourne 1956 och Rom 1960","source":"OA Stories · Acast","language":"Engelska","duration":"57 min","embed":"https://embed.acast.com/5e9862191e1c448465c49cdd/6109180ee94b4f0013d9fb6a"}),
   Q896796: Object.freeze({"id":"brad-gushue-toronto-miked","type":"audio","title":"Brad Gushue om sin curlingkarriär och memoarbok","source":"Toronto Mike’d · Acast","language":"Engelska","duration":"1 tim 5 min","embed":"https://embed.acast.com/6a1b156aad55909da62740fb/6ae503d0e8cdbf26ddfbeb56"}),

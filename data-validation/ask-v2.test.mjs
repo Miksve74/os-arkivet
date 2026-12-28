@@ -62,7 +62,7 @@ check('Vilka tog medaljerna i herrarnas stavhopp 2024?',['Guld: Mondo Duplantis'
 check('Vem vann damernas hopp i gymnastik 2024?',['Simone Biles'])
 const manifest=JSON.parse(fs.readFileSync(publicRoot+'/index.html','utf8').match(/preparedArchive=(\{[^\n]+\})/)?.[1]||'null')
 const readPart=url=>JSON.parse(gunzipSync(fs.readFileSync(publicRoot+'/'+url.replace(/^\.\//,''))))
-assert.ok(manifest&&Number.isSafeInteger(manifest.rows)&&manifest.rows>=315348,'Use the validated release output, not raw source TSV')
+assert.ok(manifest&&Number.isSafeInteger(manifest.rows)&&manifest.rows>=315347,'Use the validated release output, not raw source TSV')
 const {medals,editions}=readPart(manifest.metadata)
 const wanted=new Map([['94406','Michael Phelps'],['116858','Gunde Svan'],['87390','Paavo Nurmi'],['90226','Jesse Owens'],['69210','Carl Lewis']])
 const people=[...wanted.entries()].map(([id,name])=>({id:'id:'+id,name,records:[]}))

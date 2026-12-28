@@ -13,7 +13,7 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,verifiedProfileIds};')();
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,applyVerifiedDuplicateRows,linkVerifiedDuplicateProfiles,verifiedProfileIds};')();
 function prepare(base,corrections){
  const records=api.csv(fs.readFileSync(base,'utf8'));
  const extras=JSON.parse(fs.readFileSync(corrections,'utf8'));
@@ -27,7 +27,7 @@ function prepare(base,corrections){
  const {frontProfilePatches}=require('../data-validation/front_profile_patches.cjs');
  const effective=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
  api.applyResultNameCorrections(records,effective);
- api.linkKallaRecords(records);api.linkKenderesiRecords(records);const splitAudit=api.applyVerifiedIdentitySplits(records);assert.deepEqual(splitAudit.unresolved,[]);
+ api.linkKallaRecords(records);api.linkKenderesiRecords(records);const splitAudit=api.applyVerifiedIdentitySplits(records);assert.deepEqual(splitAudit.unresolved,[]);const duplicateAudit=api.applyVerifiedDuplicateRows(records);assert.deepEqual(duplicateAudit,{removed:1,already:0,unresolved:[]});
  return records;
 }
 if(require.main===module){
