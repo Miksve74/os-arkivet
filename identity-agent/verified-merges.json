@@ -40124,6 +40124,146 @@
         }
       ],
       "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "137876",
+      "displayName": "Alex Hua Tian",
+      "sex": "M",
+      "birthDate": "1989-10-25",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "111911",
+        "url": "https://www.olympedia.org/athletes/111911"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/111911",
+          "evidence": "Unique athlete with exact birth date, dimensions, Olympic event scopes and reviewed certified results."
+        },
+        {
+          "url": "https://www.fei.org/athlete/10019301",
+          "evidence": "Official national Olympic sources confirm individual identity and the exact older Olympic campaign."
+        }
+      ],
+      "aliases": [
+        "Alex Hua Tian",
+        "Hua Tian",
+        "Alex Hua"
+      ],
+      "members": [
+        {
+          "id": "50588",
+          "names": [
+            "Hua Tian"
+          ],
+          "scopes": [
+            [
+              "2008",
+              "Summer",
+              "CHN",
+              "Equestrianism"
+            ],
+            [
+              "2016",
+              "Summer",
+              "CHN",
+              "Equestrianism"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2008",
+              "season": "Summer",
+              "sport": "Equestrianism",
+              "event": "Equestrianism Mixed Three-Day Event, Individual",
+              "age": "18.0",
+              "height": "190.0",
+              "weight": "70.0",
+              "team": "China",
+              "noc": "CHN",
+              "medal": ""
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Equestrianism",
+              "event": "Equestrianism Mixed Three-Day Event, Individual",
+              "age": "26.0",
+              "height": "190.0",
+              "weight": "70.0",
+              "team": "China",
+              "noc": "CHN",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "137876",
+          "names": [
+            "Alex Hua"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "",
+              "Equestrianism"
+            ],
+            [
+              "2020",
+              "Summer",
+              "CHN",
+              "Equestrianism"
+            ],
+            [
+              "2024",
+              "Summer",
+              "CHN",
+              "Equestrianism"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Equestrianism",
+              "event": "Equestrian Eventing Individual, Open",
+              "age": "30.0",
+              "height": "190.0",
+              "weight": "70.0",
+              "team": "CHN",
+              "noc": "CHN",
+              "medal": ""
+            },
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Equestrianism",
+              "event": "Equestrian Eventing Team, Open",
+              "age": "30.0",
+              "height": "190.0",
+              "weight": "70.0",
+              "team": "",
+              "noc": "",
+              "medal": ""
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Equestrianism",
+              "event": "Equestrian Eventing Individual, Open",
+              "age": "34.0",
+              "height": "190.0",
+              "weight": "70.0",
+              "team": "CHN",
+              "noc": "CHN",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-28"
     }
   ]
 }
