@@ -86,3 +86,9 @@ body.v2 main.country-portrait-active .country-stars button.star-line .portrait-s
 .portrait-fact>strong{white-space:nowrap;overflow-wrap:normal;font-size:min(clamp(19px,2.7vw,32px),15cqi)}
 @media(max-width:650px){.portrait-fact>strong{font-size:min(clamp(20px,6.1vw,27px),15cqi)}}
 @media(min-width:1000px) and (max-width:1279px){.portrait-facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Shared compact athlete thumbnail; reserved geometry prevents layout shifts. */
+.portrait-star-thumb{display:block;width:40px;height:46px;flex:none;border-radius:6px;overflow:hidden;background:#e8eef3;position:relative;}
+.portrait-star-thumb:not([data-portrait-loaded])::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,#bac8d2 0 15%,transparent 16%),radial-gradient(ellipse at 50% 100%,#bac8d2 0 39%,transparent 40%);opacity:.64}
+.portrait-star-thumb .portrait-star-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:0}
+@media(max-width:650px){.portrait-star-thumb{width:30px;height:34px}}

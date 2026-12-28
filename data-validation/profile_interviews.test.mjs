@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["85205","Cross Country Skiing",["SWE"],"Q6005080","https://embed.acast.com/601da530e4726669fb0152b9/62cef90c52d1de0014fbbd39",undefined,"Svenska"],
+ ["136057","Biathlon",["SWE"],"Q15613738","https://embed.acast.com/601da530e4726669fb0152b9/6363c07120b76a0011c6944a",undefined,"Svenska"],
+ ["143866","Ski Jumping",["SWE"],"Q41733819","https://embed.acast.com/601da530e4726669fb0152b9/62c5b9fbde768900124fd098",undefined,"Svenska"],
+ ["17056","Alpine Skiing",["SWE"],"Q463783","https://embed.acast.com/601da530e4726669fb0152b9/6387cdfc1f877f0010dcc228",undefined,"Svenska"],
  ["136526","Cross Country Skiing",["SWE"],"Q19946469","https://embed.acast.com/601da530e4726669fb0152b9/63bdc03565ae3d0011739ab3",undefined,"Svenska"],
  ["53886","Alpine Skiing",["SWE"],"Q725820","https://embed.acast.com/601da530e4726669fb0152b9/61b7a362df4a0500138683df",undefined,"Svenska"],
  ["55814","Biathlon",["SWE"],"Q235527","https://embed.acast.com/$/36c927cb-21fd-49aa-bfa0-573faf863d52/82f32764-3600-4295-8a7a-d3606d85fe47",undefined,"Svenska"],

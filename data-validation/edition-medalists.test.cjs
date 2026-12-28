@@ -18,6 +18,7 @@ const many=Array.from({length:15},(_,i)=>person('X'+i,[row('X'+i,'SWE','Gold')])
 assert.equal((api.editionAthleteRows(many,{year:'2022'},10).match(/data-game-person/g)||[]).length,10);
 assert.equal((api.editionAthleteRows(many,{year:'2022'},5).match(/data-game-person/g)||[]).length,5);
 const table=api.editionAthleteTable(many,{year:'2022'},5,'favorite','Sverige – medaljörer','people','SWE');
+assert(!table.includes('<th scope="col">#</th>'));assert.equal((table.match(/data-portrait-id/g)||[]).length,5);assert(!table.includes('class="rank"'));
 assert(table.includes('aria-sort="descending"')&&table.includes('data-sort="total"')&&table.includes('data-game-country="SWE"'));
 assert(!api.editionAthleteTable([],{year:'2022'},5,'favorite','Kenya','people','KEN').includes('data-game-person'));
 console.log('EDITION MEDAL TABLE: total-first, medal tie-break, selectable sort, scoped multi-NOC, empty favorite and top10/top5 PASS');

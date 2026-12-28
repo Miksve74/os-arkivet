@@ -899,6 +899,24 @@ archiveReady.then(()=>{
 const topRail=get('#top-profiles'),sportSelect=get('#profile-sport'),countrySelect=get('#profile-country')
 let profileSeason='all',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
+let listPortraitLoader=null;
+async function mountRankPortraits(panel,credit){
+ if(!panel.isConnected)return;
+ if(!listPortraitLoader)listPortraitLoader=Promise.all([import('./list-portraits.mjs?v=1'),import('./athlete-profile.js')]).then(([{createListPortraitLoader},{homePortrait,peekPortrait}])=>createListPortraitLoader({lookup:id=>personIndex.get(id),peek:peekPortrait,resolve:(person,signal)=>homePortrait(person,signal,{list:true})}));
+ try{const mount=await listPortraitLoader;if(panel.isConnected)mount(panel,credit)}catch{}
+}
+function mountEditionRankPortraits(panel){
+ if(!panel.querySelector('[data-portrait-id]'))return;
+ let list=panel.querySelector('.edition-portrait-sources ul');
+ mountRankPortraits(panel,(frame,photo)=>{
+  if(!panel.isConnected)return;
+  if(!list){const details=document.createElement('details');details.className='edition-portrait-sources';const heading=document.createElement('summary');heading.textContent='Bildkällor';list=document.createElement('ul');details.append(heading,list);panel.append(details)}
+  const key=[frame.dataset.portraitName,photo.author,photo.short,photo.source,photo.url,photo.edit].filter(Boolean).join(' · ');
+  if(!Array.from(list.children).some(li=>li.textContent===key)){const li=document.createElement('li');li.textContent=key;list.append(li)}
+ });
+}
+$('detailBody').addEventListener('os-edition-portraits',e=>mountEditionRankPortraits(e.target));
+
 const profileLabels={all:'Flest OS-medaljer totalt',Summer:'Flest medaljer i sommar-OS',Winter:'Flest medaljer i vinter-OS'}
 const PROFILE_LIMIT=60
 const portraitTasks=new Map(), portraitQueue=[]
@@ -1116,8 +1134,8 @@ document.body.addEventListener('os-medals',({detail:rows})=>{
   countries:()=>Array.from($('favorite').options).filter(o=>o.value).map(o=>[o.value,o.textContent]),
   medal:m=>gloryMedalHTML(m),
   stars:()=>countryStars(athletes,{country,season,year,sport},athleteKey,id=>personIndex.get(id),summarizePerson),
-  starPhoto:id=>verifiedTopProfile(personIndex.get(id)?.records||[])?.photo,
-  photoCredit:(name,photo)=>{const list=document.querySelector('.country-portrait-hero .portrait-sources ul');if(!list)return;const li=document.createElement('li');li.textContent=[name,photo.author,photo.short,photo.source,photo.url,photo.edit].filter(Boolean).join(' · ');list.append(li)},
+  mountRankPortraits:panel=>mountRankPortraits(panel,(frame,photo)=>api.photoCredit(frame.dataset.portraitName,photo)),
+  photoCredit:(name,photo)=>{const list=document.querySelector('.country-portrait-hero .portrait-sources ul');if(!list)return;const key=[name,photo.author,photo.short,photo.source,photo.url,photo.edit].filter(Boolean).join(' · ');if(Array.from(list.children).some(li=>li.textContent===key))return;const li=document.createElement('li');li.textContent=key;list.append(li)},
   open:id=>openPersonById(id),
   openGame,gameLabel:g=>gameCity(g)+' '+g.year,
   history:()=>sport?aggregateSportAwards(sportData(sport)?.awards||[],{country,season,year}):historyRows(medals,country,season,year),
@@ -1338,6 +1356,7 @@ let editionFilmPlayer=null
 $('details').addEventListener('close',()=>{stopDetailMotion();editionFilmPlayer?.close();editionFilmPlayer=null})
 $('detailBody').addEventListener('os-edition',({detail:{game}})=>{
  mountDetailMotion(game)
+ $('detailBody').querySelectorAll('[data-edition-athletes]').forEach(mountEditionRankPortraits)
  editionFilmPlayer?.close();editionFilmPlayer=null
  addShare($('detailBody').querySelector('.os-host'),{edition:editionKey(game)})
  if(!game.future&&!isCancelled(game)){

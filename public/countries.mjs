@@ -66,14 +66,14 @@ function champions(host,api){
   const btn=action('',()=>api.open(p.id))
   btn.className='star-line'
   const who=node('span','star-name')
-  const photo=api.starPhoto?.(p.id);if(photo&&!photo.illustration){const img=node('img','portrait-star-photo');img.src=photo.src;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();who.append(img);api.photoCredit?.(p.name,photo)}
+  const thumb=node('span','portrait-star-thumb');thumb.dataset.portraitId=p.id;thumb.dataset.portraitName=p.name;thumb.setAttribute('aria-hidden','true');who.append(thumb)
   const text=node('span','portrait-star-text');text.append(node('strong','',p.name),node('small','',p.sports.map(api.translate).join(' · ')));who.append(text)
   btn.append(who)
   for(const key of ['g','s','b','total'])btn.append(node('span','',p[key]))
   btn.setAttribute('aria-label',p.name+', '+p.g+' guld, '+p.s+' silver, '+p.b+' brons, totalt '+p.total)
   panel.append(btn)
  }
- host.append(panel)
+ host.append(panel);api.mountRankPortraits?.(panel);
 }
 function nation(host,api){
  const {award,games,data}=renderCountryPortrait(host,api)
