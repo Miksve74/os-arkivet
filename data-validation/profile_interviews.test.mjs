@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["150893","Football",["SWE"],"Q16239695","https://embed.acast.com/64ef22bcf714670011400ef6/650dd5e73f9a4f00119bd58f",undefined,"Svenska"],
+ ["148755","Alpine Skiing",["SWE"],"Q111386213","https://embed.acast.com/689efe1c436325e2787dd365/69aff710a94467652592277c",undefined,"Svenska"],
+ ["113912","Swimming",["USA"],"Q180748","https://embed.acast.com/602e9c1efe05b17b92a087f7/6650a56af749480012c766a9",undefined,"Engelska"],
  ["65561","Equestrianism",["FIN"],"Q446308","https://embed.acast.com/62ffe81abdd8950013713e55/6769908b25a0b820a21a10b0",undefined,"Svenska"],
  ["3070","Swimming",["SWE"],"Q272910","https://embed.acast.com/64ef22bcf714670011400ef6/662007e8a0ce1e001280c077",undefined,"Svenska"],
  ["138246","Athletics",["SWE"],"Q26211849","https://embed.acast.com/4b5bf055-2cab-5ac9-9d9b-eaad573e1f34/0b55b295-ec81-41df-a9a4-396f003449d6",undefined,"Svenska"],
@@ -469,3 +472,17 @@ assert.equal(verifiedTopProfile([{id:"70844",sport:"Football",noc:"USA"}]),null)
 
 assert.notEqual(verifiedTopProfile([{id:"61577",sport:"Hockey",noc:"AUS"}])?.qid,"Q335333");
 assert.equal(verifiedTopProfile([{id:"61576",sport:"Hockey",noc:"BAH"}]),null);
+
+const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,listProfileInterviews}=await import('../public/profile-interviews.mjs');
+const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
+assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
+for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,1);
+assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
+assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
+const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
+const [pbButton,pbBody]=pbCard.children;assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
+await pbButton.click();assert.equal(pbBody.children[0].src,podbeanExpected);assert.equal(pbBody.children[0].className,'os-interview-podbean');assert.equal(pbBody.children[1].textContent,'Mentala Mästare · Podbean');
+await pbButton.click();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
+await pbButton.click();pbController.abort();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
+console.log('PASS single exact publisher Podbean URL allowlist, wrong URL rejection, identity, lazy mount and cleanup');

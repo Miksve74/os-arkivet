@@ -1,5 +1,5 @@
 import {listRaceReplays} from './result-page.mjs'
-import {listProfileInterviews,validAcastEmbed} from './profile-interviews.mjs'
+import {listProfileInterviews,validAudioEmbed,validPodbeanEmbed} from './profile-interviews.mjs'
 import {topProfiles} from './top-profiles.mjs'
 import {listEditionFilms} from './edition-films.mjs'
 const labels={clip:'OS-klipp',interview:'Intervju',podcast:'Podd',documentary:'Dokumentär'}
@@ -65,7 +65,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  function play(item,button){
   opener=button;title.textContent=item.title;credit.textContent=[item.source,item.language,item.duration,item.edition].filter(Boolean).join(' · ')
   const frame=el('iframe');frame.title=item.title;frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true
-  if(item.type==='audio'&&validAcastEmbed(item.embed)){frame.src=item.embed;frame.className='media-audio'}
+  if(item.type==='audio'&&validAudioEmbed(item.embed)){frame.src=item.embed;frame.className=validPodbeanEmbed(item.embed)?'media-audio media-podbean':'media-audio'}
   else if(/^[A-Za-z0-9_-]{11}$/.test(item.id)){
    const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',hl:'sv'})
    if(item.start>0)params.set('start',String(item.start))

@@ -3,20 +3,20 @@
   "qualityVersion": 3,
   "reports": {
     "NOR": {
-      "baseline": "820c0e97d8cfaf02f6e64b9a44e01ed5da50ed11",
+      "baseline": "ae8187778334ea43ed5db0fa2a3113d96938263e",
       "coverage": {
         "ambiguousRawKeys": 0,
         "byStatus": {
-          "candidate_review_required": 944,
+          "candidate_review_required": 935,
           "conflicting_names_hold": 15,
           "other_difference_hold": 99,
           "prior_hold_review_required": 12,
-          "registry_agrees_not_reverified": 135
+          "registry_agrees_not_reverified": 144
         },
         "distinctRawKeys": 5635,
         "eligibleByType": {
           "accent-or-transliteration": 10,
-          "deleted-letter": 203,
+          "deleted-letter": 194,
           "short-used-name": 731
         },
         "exactCertIds": 2415,
@@ -24,19 +24,19 @@
         "nameDifferenceIds": 1205,
         "pendingByType": {
           "accent-or-transliteration": 12,
-          "deleted-letter": 213,
+          "deleted-letter": 204,
           "short-used-name": 751
         },
-        "pendingMedalistIds": 265,
-        "pendingPlausibleIds": 971,
+        "pendingMedalistIds": 256,
+        "pendingPlausibleIds": 962,
         "rawIds": 2498,
         "rawRows": 5641
       },
       "file": "norwegian-used-name-review.json.gz",
-      "gzipBytes": 86952,
-      "gzipSha256": "bf12417f5cd9c431020507db379cef5de07738413fbb11fcc2d8309a6ecde9d4",
-      "jsonBytes": 1327561,
-      "jsonSha256": "3eb9d42cdf559a65e68eaa8df13e827bd1f35ac3a6f995ea3be4cd6e45b90738",
+      "gzipBytes": 86904,
+      "gzipSha256": "d4b8590b375ecbfd836d54be2f2a45225151d58eef984577e5729059e1dbc73a",
+      "jsonBytes": 1327452,
+      "jsonSha256": "bf3a09d6b4a8c84862ff81f4094b2a44b37d28e6183ec35a51414256522bda1e",
       "next25": [
         {
           "candidateTypes": [
@@ -762,42 +762,6 @@
           "candidateTypes": [
             "deleted-letter"
           ],
-          "canonicalId": "84876",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "25.0",
-            "candidate": "Leif Næss",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Rowing Men's Coxed Eights",
-            "height": "",
-            "medal": "Bronze",
-            "noc": "NOR",
-            "original": "Leif Trygve Nss",
-            "rank": 3,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-summer-rowing-v1.json"
-            ],
-            "sport": "Rowing",
-            "team": "Norway",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "84876",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 1,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
           "canonicalId": "92214",
           "existingMerge": false,
           "firstMatch": {
@@ -834,32 +798,32 @@
           "candidateTypes": [
             "deleted-letter"
           ],
-          "canonicalId": "33887",
+          "canonicalId": "89898",
           "existingMerge": false,
           "firstMatch": {
             "age": "24.0",
-            "candidate": "Torbjørn Falkanger",
+            "candidate": "Einar Østby",
             "category": "deleted-letter",
-            "city": "Oslo",
-            "event": "Ski Jumping Men's Normal Hill, Individual",
+            "city": "Squaw Valley",
+            "event": "Cross Country Skiing Men's 15 kilometres",
             "height": "",
-            "medal": "Silver",
+            "medal": "",
             "noc": "NOR",
-            "original": "Torbjrn Getz Falkanger",
-            "rank": 2,
-            "registryAgreement": false,
+            "original": "Einar stby",
+            "rank": 4,
+            "registryAgreement": true,
             "resultStatus": "OK",
             "season": "Winter",
             "sex": "M",
             "sources": [
-              "public/results/1952-winter-ski-jumping-v1.json"
+              "public/results/1960-winter-cross-country-skiing-v1.json"
             ],
-            "sport": "Ski Jumping",
+            "sport": "Cross Country Skiing",
             "team": "Norway",
             "weight": "",
-            "year": "1952"
+            "year": "1960"
           },
-          "id": "33887",
+          "id": "89898",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -870,32 +834,32 @@
           "candidateTypes": [
             "deleted-letter"
           ],
-          "canonicalId": "33897",
+          "canonicalId": "129056",
           "existingMerge": false,
           "firstMatch": {
-            "age": "32.0",
-            "candidate": "Børre Falkum-Hansen",
+            "age": "22.0",
+            "candidate": "Ola Wærhaug",
             "category": "deleted-letter",
-            "city": "Helsinki",
-            "event": "Sailing Mixed 5.5 metres",
-            "height": "",
-            "medal": "Silver",
+            "city": "Squaw Valley",
+            "event": "Biathlon Men's 20 kilometres",
+            "height": "175.0",
+            "medal": "",
             "noc": "NOR",
-            "original": "Brre Erik Falkum-Hansen",
-            "rank": 2,
-            "registryAgreement": false,
+            "original": "Ola Wrhaug",
+            "rank": 7,
+            "registryAgreement": true,
             "resultStatus": "OK",
-            "season": "Summer",
+            "season": "Winter",
             "sex": "M",
             "sources": [
-              "public/results/1952-summer-sailing-v1.json"
+              "public/results/1960-winter-biathlon-v1.json"
             ],
-            "sport": "Sailing",
-            "team": "Encore",
-            "weight": "",
-            "year": "1952"
+            "sport": "Biathlon",
+            "team": "Norway",
+            "weight": "65.0",
+            "year": "1960"
           },
-          "id": "33897",
+          "id": "129056",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -906,32 +870,68 @@
           "candidateTypes": [
             "deleted-letter"
           ],
-          "canonicalId": "111904",
+          "canonicalId": "54345",
           "existingMerge": false,
           "firstMatch": {
-            "age": "34.0",
-            "candidate": "Simon Slåttvik",
+            "age": "19.0",
+            "candidate": "Bjørg Eva Jensen",
             "category": "deleted-letter",
-            "city": "Oslo",
-            "event": "Nordic Combined Men's Individual",
-            "height": "",
-            "medal": "Gold",
+            "city": "Lake Placid",
+            "event": "Speed Skating Women's 1,000 metres",
+            "height": "175.0",
+            "medal": "",
             "noc": "NOR",
-            "original": "Simon Kaurin Slttvik",
-            "rank": 1,
-            "registryAgreement": false,
+            "original": "Bjrg Eva Jensen",
+            "rank": 12,
+            "registryAgreement": true,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "F",
+            "sources": [
+              "public/results/1980-winter-speed-skating-v1.json"
+            ],
+            "sport": "Speed Skating",
+            "team": "Norway",
+            "weight": "66.0",
+            "year": "1980"
+          },
+          "id": "54345",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "103139",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "20.0",
+            "candidate": "Frode Rønning",
+            "category": "deleted-letter",
+            "city": "Lake Placid",
+            "event": "Speed Skating Men's 1,000 metres",
+            "height": "185.0",
+            "medal": "Bronze",
+            "noc": "NOR",
+            "original": "Frode Rnning",
+            "rank": 3,
+            "registryAgreement": true,
             "resultStatus": "OK",
             "season": "Winter",
             "sex": "M",
             "sources": [
-              "public/results/1952-winter-nordic-combined-v1.json"
+              "public/results/1980-winter-speed-skating-v1.json"
             ],
-            "sport": "Nordic Combined",
+            "sport": "Speed Skating",
             "team": "Norway",
-            "weight": "",
-            "year": "1952"
+            "weight": "88.0",
+            "year": "1980"
           },
-          "id": "111904",
+          "id": "103139",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -942,20 +942,20 @@
       "rawCsvSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded"
     },
     "SWE": {
-      "baseline": "820c0e97d8cfaf02f6e64b9a44e01ed5da50ed11",
+      "baseline": "ae8187778334ea43ed5db0fa2a3113d96938263e",
       "coverage": {
         "ambiguousRawKeys": 1,
         "byStatus": {
-          "candidate_review_required": 2749,
+          "candidate_review_required": 2740,
           "conflicting_names_hold": 28,
           "other_difference_hold": 99,
           "prior_hold_review_required": 5,
-          "registry_agrees_not_reverified": 129
+          "registry_agrees_not_reverified": 138
         },
         "distinctRawKeys": 9034,
         "eligibleByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 741,
+          "deleted-letter": 732,
           "short-used-name": 2007
         },
         "exactCertIds": 4112,
@@ -963,19 +963,19 @@
         "nameDifferenceIds": 3010,
         "pendingByType": {
           "accent-or-transliteration": 1,
-          "deleted-letter": 750,
+          "deleted-letter": 741,
           "short-used-name": 2037
         },
-        "pendingMedalistIds": 813,
-        "pendingPlausibleIds": 2782,
+        "pendingMedalistIds": 804,
+        "pendingPlausibleIds": 2773,
         "rawIds": 4206,
         "rawRows": 9082
       },
       "file": "swedish-used-name-review.json.gz",
-      "gzipBytes": 209400,
-      "gzipSha256": "3e631d0d907a770f33e279ef4efdd4a7f32dda2ef63ece0377d2c3f8d936f03c",
-      "jsonBytes": 3345004,
-      "jsonSha256": "0360273371246fd1b02fa0a29045f9d8778ebaae72b1a10c304f5847bc40716a",
+      "gzipBytes": 209354,
+      "gzipSha256": "1de51985eca9376110718223d658e0fc4235904e3c4494fc47f3608bbfdd93bc",
+      "jsonBytes": 3344870,
+      "jsonSha256": "bdfd59324a99dd7431cdc327029126e0749424edce06800d072bb138628e6678",
       "next25": [
         {
           "candidateTypes": [
@@ -1011,42 +1011,6 @@
           "priorObservedStatus": null,
           "priorStrictStatus": null,
           "rawMedalRows": 6,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "111582",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "38.0",
-            "candidate": "Ragnar Skanåker",
-            "category": "deleted-letter",
-            "city": "Munich",
-            "event": "Shooting Mixed Free Pistol, 50 metres",
-            "height": "183.0",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Karl Ragnar Skanker (Eriksson-)",
-            "rank": 1,
-            "registryAgreement": true,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1972-summer-shooting-v1.json"
-            ],
-            "sport": "Shooting",
-            "team": "Sweden",
-            "weight": "83.0",
-            "year": "1972"
-          },
-          "id": "111582",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 4,
           "status": "candidate_review_required"
         },
         {
@@ -1151,294 +1115,6 @@
             "year": "1912"
           },
           "id": "65868",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "3918",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "31.0",
-            "candidate": "Gösta Andersson",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Wrestling Men's Welterweight, Greco-Roman",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Erik Gsta Andersson",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-summer-wrestling-v1.json"
-            ],
-            "sport": "Wrestling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "3918",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "43104",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "30.0",
-            "candidate": "Axel Grönberg",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Wrestling Men's Middleweight, Greco-Roman",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Rolf Axel Einar Grnberg",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-summer-wrestling-v1.json"
-            ],
-            "sport": "Wrestling",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "43104",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "109021",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "28.0",
-            "candidate": "Åke Seyffarth",
-            "category": "deleted-letter",
-            "city": "Sankt Moritz",
-            "event": "Speed Skating Men's 1,500 metres",
-            "height": "",
-            "medal": "Silver",
-            "noc": "SWE",
-            "original": "Karl ke Seyffarth",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Winter",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-winter-speed-skating-v1.json"
-            ],
-            "sport": "Speed Skating",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "109021",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "129880",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "24.0",
-            "candidate": "Hans Wetterström",
-            "category": "deleted-letter",
-            "city": "London",
-            "event": "Canoeing Men's Kayak Doubles, 10,000 metres",
-            "height": "",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Hans Rolf Wetterstrm",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1948-summer-canoeing-v1.json"
-            ],
-            "sport": "Canoeing",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1948"
-          },
-          "id": "129880",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "111727",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "42.0",
-            "candidate": "Olof Sköldberg",
-            "category": "deleted-letter",
-            "city": "Helsinki",
-            "event": "Shooting Men's Running Target, Single And Double Shot",
-            "height": "",
-            "medal": "Silver",
-            "noc": "SWE",
-            "original": "Per Olof Skldberg",
-            "rank": 2,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1952-summer-shooting-v1.json"
-            ],
-            "sport": "Shooting",
-            "team": "Sweden",
-            "weight": "",
-            "year": "1952"
-          },
-          "id": "111727",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "120060",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "52.0",
-            "candidate": "Lars Thörn",
-            "category": "deleted-letter",
-            "city": "Melbourne",
-            "event": "Sailing Mixed 5.5 metres",
-            "height": "175.0",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Lars Einar Vilhelm Thrn",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1956-summer-sailing-v1.json"
-            ],
-            "sport": "Sailing",
-            "team": "Rush V",
-            "weight": "70.0",
-            "year": "1956"
-          },
-          "id": "120060",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "111513",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "27.0",
-            "candidate": "Sven-Olov Sjödelius",
-            "category": "deleted-letter",
-            "city": "Roma",
-            "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
-            "height": "180.0",
-            "medal": "Gold",
-            "noc": "SWE",
-            "original": "Sven-Olov Isak Sjdelius",
-            "rank": 1,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Summer",
-            "sex": "M",
-            "sources": [
-              "public/results/1960-summer-canoeing-v1.json"
-            ],
-            "sport": "Canoeing",
-            "team": "Sweden",
-            "weight": "67.0",
-            "year": "1960"
-          },
-          "id": "111513",
-          "priorHold": false,
-          "priorObservedStatus": null,
-          "priorStrictStatus": null,
-          "rawMedalRows": 2,
-          "status": "candidate_review_required"
-        },
-        {
-          "candidateTypes": [
-            "deleted-letter"
-          ],
-          "canonicalId": "5430",
-          "existingMerge": false,
-          "firstMatch": {
-            "age": "21.0",
-            "candidate": "Lars-Göran Arwidson",
-            "category": "deleted-letter",
-            "city": "Grenoble",
-            "event": "Biathlon Men's 20 kilometres",
-            "height": "180.0",
-            "medal": "",
-            "noc": "SWE",
-            "original": "Skinnar Lars-Gran Arwidson",
-            "rank": 17,
-            "registryAgreement": false,
-            "resultStatus": "OK",
-            "season": "Winter",
-            "sex": "M",
-            "sources": [
-              "public/results/1968-winter-biathlon-v1.json"
-            ],
-            "sport": "Biathlon",
-            "team": "Sweden",
-            "weight": "71.0",
-            "year": "1968"
-          },
-          "id": "5430",
           "priorHold": false,
           "priorObservedStatus": null,
           "priorStrictStatus": null,
@@ -1875,6 +1551,330 @@
           "priorObservedStatus": null,
           "priorStrictStatus": null,
           "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "116872",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "32.0",
+            "candidate": "Anna Svärd",
+            "category": "deleted-letter",
+            "city": "Torino",
+            "event": "Curling Women's Curling",
+            "height": "165.0",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Anna Maria Svrd-Le Moine (Bergstrm-)",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Winter",
+            "sex": "F",
+            "sources": [
+              "public/results/2006-winter-curling-v1.json"
+            ],
+            "sport": "Curling",
+            "team": "Sweden",
+            "weight": "59.0",
+            "year": "2006"
+          },
+          "id": "116872",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 2,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "975",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "39.0",
+            "candidate": "Märtha Adlerstråhle",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Tennis Women's Singles, Covered Courts",
+            "height": "",
+            "medal": "Bronze",
+            "noc": "SWE",
+            "original": "Anna Mrtha Vilhelmina Adlerstrhle (von Oelreich-)",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "F",
+            "sources": [
+              "public/results/1908-summer-tennis-v1.json"
+            ],
+            "sport": "Tennis",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "975",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "13800",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "29.0",
+            "candidate": "Wollmar Boström",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Tennis Men's Doubles, Covered Courts",
+            "height": "",
+            "medal": "Bronze",
+            "noc": "SWE",
+            "original": "Wollmar Filip Bostrm",
+            "rank": 3,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-tennis-v1.json"
+            ],
+            "sport": "Tennis",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "13800",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "46071",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "21.0",
+            "candidate": "Carl Hårleman",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Gymnastics Men's Team All-Around",
+            "height": "171.0",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Carl Hrleman",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-gymnastics-v1.json"
+            ],
+            "sport": "Gymnastics",
+            "team": "Sweden",
+            "weight": "67.0",
+            "year": "1908"
+          },
+          "id": "46071",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "47472",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "27.0",
+            "candidate": "Kristian Hellström",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Athletics Men's 800 metres",
+            "height": "180.0",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Kristian Hellstrm",
+            "rank": null,
+            "registryAgreement": false,
+            "resultStatus": "AC",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-athletics-v1.json"
+            ],
+            "sport": "Athletics",
+            "team": "Sweden",
+            "weight": "77.0",
+            "year": "1908"
+          },
+          "id": "47472",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "49281",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "33.0",
+            "candidate": "Gunnar Höjer",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Gymnastics Men's Team All-Around",
+            "height": "",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Gunnar Fredrik Hjer",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-gymnastics-v1.json"
+            ],
+            "sport": "Gymnastics",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "49281",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "53916",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "27.0",
+            "candidate": "Johan Jarlén",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Gymnastics Men's Team All-Around",
+            "height": "",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Johan Jonatan Assaf Jarln",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-gymnastics-v1.json"
+            ],
+            "sport": "Gymnastics",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "53916",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "61549",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "41.0",
+            "candidate": "Arvid Knöppel",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Shooting Men's Running Target, Single Shot, Team",
+            "height": "",
+            "medal": "Gold",
+            "noc": "SWE",
+            "original": "Johan Arvid Konstantin Knppel",
+            "rank": 1,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-shooting-v1.json"
+            ],
+            "sport": "Shooting",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "61549",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
+          "status": "candidate_review_required"
+        },
+        {
+          "candidateTypes": [
+            "deleted-letter"
+          ],
+          "canonicalId": "74160",
+          "existingMerge": false,
+          "firstMatch": {
+            "age": "23.0",
+            "candidate": "Gustaf Malmström",
+            "category": "deleted-letter",
+            "city": "London",
+            "event": "Wrestling Men's Lightweight, Greco-Roman",
+            "height": "",
+            "medal": "",
+            "noc": "SWE",
+            "original": "Gustaf Hjalmar Malmstrm",
+            "rank": 5,
+            "registryAgreement": false,
+            "resultStatus": "OK",
+            "season": "Summer",
+            "sex": "M",
+            "sources": [
+              "public/results/1908-summer-wrestling-v1.json"
+            ],
+            "sport": "Wrestling",
+            "team": "Sweden",
+            "weight": "",
+            "year": "1908"
+          },
+          "id": "74160",
+          "priorHold": false,
+          "priorObservedStatus": null,
+          "priorStrictStatus": null,
+          "rawMedalRows": 1,
           "status": "candidate_review_required"
         }
       ],

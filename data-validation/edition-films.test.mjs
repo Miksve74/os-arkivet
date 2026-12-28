@@ -220,3 +220,63 @@ assert.deepEqual(new Map(kossGolds),new Map([["Speed Skating Men's 5,000 metres"
 const gym=JSON.parse(readFileSync(new URL('../public/results/1972-summer-gymnastics-v1.json',import.meta.url)))
 for(const [name,id] of [['Balance Beam','62738'],['Floor Exercise','62738'],['Uneven Bars','53861'],['Horse Vault','53861']])assert(gym.events.find(e=>e.event==="Gymnastics Women's "+name).rows.some(r=>r.id===id&&r.rank===1&&r.medal==='Gold'))
 console.log('PASS two 27 Dec owner-confirmed official films: shared Media and edition cards, lazy exact iframe, descending year and multi-event scope')
+
+// Eleven exact user-confirmed shooting videos: Media and distinct certified result routes.
+const shooterClips=[[2016,"Rio 2016","Shooting Men's Skeet","skytte-skeet-herrar","QsVI7rezz18","116968","Silver","102734","ITA"],[2016,"Rio 2016","Shooting Men's Free Pistol, 50 metres","skytte-fripistol-50-m-herrar","_dw9t4z36dM","54882","Gold","54882","KOR"],[2012,"London 2012","Shooting Men's Skeet","skytte-skeet-herrar","NSxCn5Zia7k","41120","Silver","45525","USA"],[2012,"London 2012","Shooting Women's Skeet","skytte-skeet-damer","vxmzpuO5rK0","100315","Gold","100315","USA"],[2012,"London 2012","Shooting Women's Air Rifle, 10 metres","skytte-luftgevar-10-m-damer","pIO4lU-sMts","132957","Gold","132957","CHN"],[2004,"Aten 2004","Shooting Men's Double Trap","skytte-dubbeltrap-herrar","Qdckqd_SLL0","2025","Gold","2025","UAE"],[2012,"London 2012","Shooting Men's Double Trap","skytte-dubbeltrap-herrar","BuiVFwhrV2c","24860","Silver","130876","GBR"],[2012,"London 2012","Shooting Men's Trap","skytte-trap-herrar","eePghcx_OIg","19407","Gold","19407","CRO"],[2012,"London 2012","Shooting Women's Trap","skytte-trap-damer","Gob6Yv_SSAY","102758","Gold","102758","ITA"],[2012,"London 2012","Shooting Men's Air Pistol, 10 metres","skytte-luftpistol-10-m-herrar","lqxXA6iQqpg","54882","Gold","54882","KOR"],[2008,"Peking 2008","Shooting Women's Air Rifle, 10 metres","skytte-luftgevar-10-m-damer","XRApM4lQ8pg","65144","Gold","65144","CZE"]]
+
+const shootingOnly=filterMedia(all,{kind:'clip',sport:'Shooting'})
+assert(!all.some(x=>x.id==='2iXqtZ8Q1ZQ'));assert.equal(getReplay({year:2004,season:'Summer',sport:'Shooting',event:"Shooting Women's Skeet"}),undefined)
+assert.equal(shootingOnly.length,11)
+assert.equal(new Set(shootingOnly.map(c=>c.id)).size,11)
+assert(shootingOnly.every((c,i)=>!i||shootingOnly[i-1].year>=c.year))
+for(const [year,edition,event,key,id,athleteId,medal,gold,noc] of shooterClips){
+ const scope={year,season:'Summer',sport:'Shooting',event}
+ const clip=getReplay(scope);assert.equal(clip.id,id)
+ assert.equal(clip.edition,edition);assert.equal(clip.athleteId,athleteId);assert.equal(clip.key,key+'-'+year);assert.equal(clip.start,0)
+ assert.equal(clip.source,'Olympic Games');assert.equal(all.filter(x=>x.id===id).length,1)
+ assert.equal(getReplay({...scope,season:'Winter'}),undefined)
+ assert.equal(getReplay({...scope,sport:'Archery'}),undefined)
+ assert(filterMedia(all,{kind:'clip',edition,sport:'Shooting',athlete:athleteId}).some(x=>x.id===id))
+ const cert=JSON.parse(readFileSync(new URL('../public/results/'+year+'-summer-shooting-v1.json',import.meta.url)))
+ const certified=cert.events.find(e=>e.event===event).rows
+ assert(certified.some(r=>r.id===athleteId&&r.medal===medal))
+ assert(certified.some(r=>r.id===gold&&r.noc===noc&&r.rank===1&&r.medal==='Gold'))
+}
+select.value='';tabs.children.find(t=>t.dataset.kind==='clip').click()
+const shootingSelect=mediaContent.children[1].children[2].children[1];shootingSelect.value='Shooting';shootingSelect.onchange()
+assert.deepEqual(titles(),shootingOnly.map(c=>c.title))
+assert.equal(mediaContent.children[2].textContent,'11 inslag')
+assert(titles().some(t=>t.includes('Marcus Svensson'))&&titles().some(t=>t.includes('Håkan Dahlby')))
+select.value='London 2012';select.onchange();assert.equal(titles().length,7)
+console.log('PASS eleven 28 Dec user-confirmed official shooting videos: exact event scopes, Swedish silver rows, actual Media sports and edition filters, no duplicate')
+
+// Exact user-confirmed new full Mark Spitz 200m freestyle, no duplicates with 200m butterfly or seven-gold documentary.
+const spitzScope={year:1972,season:'Summer',sport:'Swimming',event:"Swimming Men's 200 metres Freestyle"}
+const spitzFree=getReplay(spitzScope);assert.equal(spitzFree.id,'8U3jaoaQI3c')
+assert.equal(spitzFree.title,'Mark Spitz tar OS-guld på 200 meter frisim');assert.equal(spitzFree.athleteId,'113912');assert.equal(spitzFree.start,0)
+assert.equal(all.filter(x=>x.id===spitzFree.id).length,1)
+assert.equal(getReplay({...spitzScope,event:"Swimming Men's 200 metres Butterfly"}).id,'IF3kIvu7PZM')
+assert.equal(all.filter(x=>x.id==='TyXhi5I-TWs').length,1)
+assert(filterMedia(all,{kind:'clip',sport:'Swimming',edition:'München 1972',athlete:'113912'}).some(x=>x.id===spitzFree.id))
+assert.equal(getReplay({...spitzScope,season:'Winter'}),undefined)
+const spitzCert=JSON.parse(readFileSync(new URL('../public/results/1972-summer-swimming-v1.json',import.meta.url)))
+assert(spitzCert.events.find(e=>e.event===spitzScope.event).rows.some(r=>r.id==='113912'&&r.noc==='USA'&&r.rank===1&&r.medal==='Gold'&&r.time==='1:52.78'))
+assert.equal(spitzCert.events.filter(e=>e.rows.some(r=>r.id==='113912'&&r.medal==='Gold')).length,7)
+assert.equal(all.filter(x=>x.id==='mark-spitz-pjrchive'&&x.athleteId==='113912'&&x.kind==='podcast').length,1)
+console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existing butterfly/doc retained; original interview in Media')
+
+const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
+assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,1);
+select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
+const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
+assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
+const pbDialog=mediaHost.children[2],pbPlayer=pbDialog.children[1];
+MediaElement.prototype.hasAttribute=function(k){return this[k]!==undefined||this.attributes[k]!==undefined};
+MediaElement.prototype.showModal=function(){this.open=true};
+MediaElement.prototype.close=function(){this.open=false;this.listeners.close?.()};
+assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();
+assert.equal(pbPlayer.children[0].src,skanaker[0].embed);assert.equal(pbPlayer.children[0].className,'media-audio media-podbean');
+assert.equal(pbDialog.children[3].children.length,1);assert.equal(pbDialog.children[3].children[0].textContent,'Visa idrottarprofil');
+pbDialog.close();assert.equal(pbPlayer.children.length,0);
+console.log('PASS Media exact Ragnar Podbean card, no preload, official player, internal profile CTA and close cleanup');

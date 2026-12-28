@@ -1,6 +1,10 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q16239695: Object.freeze({"id":"zecira-musovic-empower-her","type":"audio","title":"Zećira Mušović om livet som fotbollsproffs","source":"Empower Her · Acast","language":"Svenska","duration":"1 tim 1 min","embed":"https://embed.acast.com/64ef22bcf714670011400ef6/650dd5e73f9a4f00119bd58f"}),
+  Q111386213: Object.freeze({"id":"cornelia-ohlund-fjallvyer","type":"audio","title":"Cornelia Öhlund om sitt första OS i Cortina","source":"Fjällvyer Podcast · Acast","language":"Svenska","duration":"39 min","embed":"https://embed.acast.com/689efe1c436325e2787dd365/69aff710a94467652592277c"}),
+  Q1335226: Object.freeze({"id":"ragnar-skanaker-mentala-mastare","type":"audio","title":"Ragnar Skanåker om att du måste vara nervös för att vinna","source":"Mentala Mästare · Podbean","language":"Svenska","duration":"39 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"}),
+  Q180748: Object.freeze({"id":"mark-spitz-pjrchive","type":"audio","title":"Mark Spitz – en arkivintervju från London 2001","source":"The PJRchive · Acast","language":"Engelska","duration":"19 min","embed":"https://embed.acast.com/602e9c1efe05b17b92a087f7/6650a56af749480012c766a9"}),
   Q446308: Object.freeze({"id":"kyra-kyrklund-hastfolk","type":"audio","title":"Kyra Kyrklund om dressyrkarriären och livet som tränare","source":"Hästfolk · Acast","language":"Svenska","duration":"65 min","embed":"https://embed.acast.com/62ffe81abdd8950013713e55/6769908b25a0b820a21a10b0"}),
   Q272910: Object.freeze({"id":"therese-alshammar-empower-her","type":"audio","title":"Therese Alshammar om simkarriären, tävlingsförberedelser och återhämtning","source":"Empower Her · Acast","language":"Svenska","duration":"54 min","embed":"https://embed.acast.com/64ef22bcf714670011400ef6/662007e8a0ce1e001280c077"}),
   Q26211849: Object.freeze({"id":"kalle-berglund-kommentatorerna","type":"audio","title":"Kalle Berglund om löpningen, träningen och uppladdningen inför OS i Tokyo","source":"Kommentatorerna · Acast","language":"Svenska","duration":"53 min","embed":"https://embed.acast.com/4b5bf055-2cab-5ac9-9d9b-eaad573e1f34/0b55b295-ec81-41df-a9a4-396f003449d6"}),
@@ -570,6 +574,11 @@ export function validAcastEmbed(value){
  }catch{return false}
 }
 
+// Exactly one publisher-generated public Podbean embed is reviewed; no arbitrary player routes or parameters.
+export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
+export function validPodbeanEmbed(value){return typeof value==='string'&&value===SKANAKER_PODBEAN_EMBED}
+export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)}
+
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
 
 export function profileInterview(qid){
@@ -612,6 +621,7 @@ const style=`
 .os-interview .os-interview-body{padding:0 12px 12px}
 .os-interview iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:8px;background:#081527}
 .os-interview-audio iframe{height:190px;min-height:0;aspect-ratio:auto;background:#f4f8ff}
+.os-interview-audio iframe.os-interview-podbean{height:300px;min-height:300px}
 .os-interview .os-interview-credit{display:block;margin:7px 3px 0}
 .os-interview .os-interview-status{margin:4px 3px 0;padding:12px;background:#e8eff9;border-radius:8px;font-size:14px}
 @media(max-width:475px){.os-interview .os-interview-toggle{padding:12px}.os-interview .os-interview-body{padding:0 8px 8px}}
@@ -622,7 +632,7 @@ function element(tag,cls,content){
 
 export function mountProfileInterview(before,qid,signal){
  const clip=profileInterview(qid);
- if(!clip||!before?.isConnected||signal.aborted||(clip.type==='audio'&&!validAcastEmbed(clip.embed)))return null;
+ if(!clip||!before?.isConnected||signal.aborted||(clip.type==='audio'&&!validAudioEmbed(clip.embed)))return null;
  if(!document.getElementById('os-interview-styles')){
   const sheet=document.createElement('style');sheet.id='os-interview-styles';sheet.textContent=style;document.head.append(sheet);
  }
@@ -661,7 +671,7 @@ export function mountProfileInterview(before,qid,signal){
   if(audio){
    // Use Acast's official player, not a copied audio file or a link out.
    frame.allow='autoplay';
-   frame.src=clip.embed;
+   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';
   }else{
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
    frame.allowFullscreen=true;
