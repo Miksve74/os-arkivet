@@ -709,3 +709,20 @@ console.log("BATCH130 THREE FURTHER EXACT COACH LEGACY LINKS PASS");
  for(const [year,id,rank,medal,noc] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-hockey-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status==="OK"&&r.medal===medal&&r.noc===noc).length,1);}
  console.log("BATCH157 exact Barrionuevo and triple Laura Roper identity guards, eight immutable medals/results PASS");
 }
+
+{
+ const reg158=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["135752","135754"];
+ for(const id of ids){const g=reg158.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+ const expected=[["2010","45665",15,"OK",""],["2014","45665",13,"OK",""],["2014","45665",5,"OK",""],["2018","135752",6,"OK",""],["2018","135752",1,"OK","Gold"],["2018","135752",5,"OK",""],["2014","47063",13,"OK",""],["2014","47063",25,"OK",""],["2014","47063",21,"OK",""],["2018","135754",10,"OK",""],["2022","135754",1,"OK","Gold"],["2022","135754",null,"DNF",""],["2026","135754",2,"OK","Silver"],["2026","135754",null,"DNF",""]];
+ for(const [year,id,rank,status,medal] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-winter-alpine-skiing-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status===status&&r.medal===medal&&r.noc==="SWE").length,1);}
+ const frida=reg158.merges.find(g=>g.canonicalId==="135752");assert.equal(frida.members.flatMap(m=>m.exactRows).filter(r=>r.noc===""&&r.team===""&&r.event==="Alpine Skiing Team, Mixed").length,1);
+ console.log("BATCH158 exact Frida Hansdotter and Sara Hector fourteen event guards, original team blank and two DNF certificates PASS");
+}
+
+{
+ const reg158b=JSON.parse(fs.readFileSync("identity-agent/verified-merges.json","utf8")),ids=["130297"];
+ for(const id of ids){const g=reg158b.merges.find(g=>g.canonicalId===id);assert(g);const raw=g.members.flatMap(m=>m.exactRows.map(r=>({...r,id:m.id,name:m.names[0],sex:g.sex})));const rs=clone(raw),map=new Map();const test={schema:1,merges:[g]};assert.equal(applyVerifiedIdentityMerges(rs,test,map).held.length,0);assert(rs.every(r=>r.canonicalAthleteId===id&&r.name===g.displayName));assert.deepEqual(rs.map(r=>[r.id,r.medal,r.event,r.noc,r.team]),raw.map(r=>[r.id,r.medal,r.event,r.noc,r.team]));assert.equal(map.size,g.members.length);for(const field of ['event','age','height','weight','team','noc','medal']){const fail=clone(raw);fail[0][field]='wrong';const before=clone(fail);assert.equal(applyVerifiedIdentityMerges(fail,test).held.length,1);assert.deepEqual(fail,before)}assert.equal(applyVerifiedIdentityMerges(raw.slice(1),test).held.length,1);}
+ const expected=[["2008","130297",3,"Bronze"],["2016","130297",15,""],["2020","142875",16,""]];
+ for(const [year,id,rank,medal] of expected){const d=JSON.parse(fs.readFileSync("public/results/"+year+"-summer-wrestling-v1.json","utf8"));assert.equal(d.events.flatMap(e=>e.rows).filter(r=>r.id===id&&r.rank===rank&&r.status==="OK"&&r.medal===medal&&r.noc==="POL").length,1);}
+ console.log("BATCH158 exact Wieszczek-Kordus merge and three original certified ranks/medals PASS");
+}
