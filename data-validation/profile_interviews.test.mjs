@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["114733","Alpine Skiing",["AUS"],"Q145103","https://embed.acast.com/656aff1e61088c00125c3851/681c2aee5acb8b715ff3f7a8?bgColor=424b5a&accentColor=F0F2F5",undefined,"Engelska"],
+ ["153816","Basketball",["AUS"],"Q124216554","https://embed.acast.com/657762d432da910012829a04/65f17ea397e38a001637a21b",undefined,"Engelska"],
+ ["153813","Basketball",["AUS"],"Q110183553","https://embed.acast.com/657762d432da910012829a04/65e83a0bc5e7790016a756f7",undefined,"Engelska"],
  ["153817","Basketball",["AUS"],"Q270653","https://embed.acast.com/e19ddd59-6a7c-48ff-9422-4464825162c6/63339f50e42f280013b77ebc",undefined,"Engelska"],
  ["71228","Basketball",["AUS"],"Q705993","https://embed.acast.com/657762d432da910012829a04/65c4083a73ba2f001628dcbf",undefined,"Engelska"],
  ["3711","Basketball",["AUS"],"Q363409","https://embed.acast.com/657762d432da910012829a04/675aadf72c1cd897f6e4819c",undefined,"Engelska"],
