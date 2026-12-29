@@ -1,8 +1,10 @@
+import {sportLabel as localizedSport} from './locale-labels.mjs'
+import {t as tr,getFormatLocale,getLocale} from './i18n.mjs'
 // Typed compound archive queries. Reviewed aliases only, no fuzzy person IDs.
 import {fold} from './ask-core.mjs'
 import {questionIntent,validateArchiveIntent,answerArchiveV2,answerEvent,resolveHostQuestion,nation,sportFrom,sexOf,seasonOf} from './ask-v2.mjs?v=2'
 const response=(status,message,links=[])=>({status,message,links})
-const missing=()=>response('missing','Jag hittar inte en tillräckligt säker uppgift för det urvalet.')
+const missing=()=>response('missing',tr('Jag hittar inte en tillräckligt säker uppgift för det urvalet.',"I cannot find sufficiently reliable information for that selection."))
 const clarify=message=>response('clarify',message)
 const link=(label,params)=>({label,href:'?'+new URLSearchParams(params)})
 const safe=s=>typeof s==='string'&&s.length>0&&s.length<=220&&!/[<>\u0000-\u001f]/u.test(s)
@@ -110,8 +112,8 @@ export function questionIntent21(text,previous=null){
 }
 const medalMap={Gold:'gold',Silver:'silver',Bronze:'bronze'}
 const totals=()=>({gold:0,silver:0,bronze:0,total:0})
-const tally=(m)=>m.total+(m.total===1?' medalj (':' medaljer (')+m.gold+' guld, '+m.silver+' silver, '+m.bronze+' brons)'
-const labelScope=q=>[q.sport,q.year,q.season==='Winter'?'vinter-OS':q.season==='Summer'?'sommar-OS':null,q.sex==='F'?'damer':q.sex==='M'?'herrar':null].filter(Boolean).join(' · ')
+const tally=(m)=>m.total+(m.total===1?tr(' medalj ('," medal ("):tr(' medaljer ('," medals ("))+m.gold+tr(' guld, '," gold, ")+m.silver+tr(' silver, '," silver, ")+m.bronze+tr(' brons)'," bronze)")
+const labelScope=q=>[q.sport&&localizedSport(q.sport,q.sport),q.year,q.season==='Winter'?tr('vinter-OS',"Winter Olympics"):q.season==='Summer'?tr('sommar-OS',"Summer Olympics"):null,q.sex==='F'?tr('damer',"women"):q.sex==='M'?tr('herrar',"men"):null].filter(Boolean).join(' · ')
 const add=(m,r)=>{const k=medalMap[r.medal];if(k){m[k]++;m.total++}}
 const athleteTotals=records=>{const out=totals(),seen=new Set();for(const r of records){if(!medalMap[r.medal])continue;const k=[r.year,r.season,r.sport,r.event,r.medal].join('|');if(seen.has(k))continue;seen.add(k);add(out,r)}return out}
 const inScope=(r,q,data)=>(!q.country||(data.matchesCountry?data.matchesCountry(r,q.country):r.noc===q.country))&&(!q.sport||r.sport===q.sport)&&(!q.year||String(r.year)===q.year)&&(!q.season||r.season===q.season)&&(!q.sex||r.sex===q.sex)
@@ -120,7 +122,7 @@ export function answerArchive21(q,data){
  if(!validate21(q)||!data?.complete)return missing()
  if(!Object.hasOwn(fields,q.kind))return answerArchiveV2(q,data)
  if(!Array.isArray(data.people)||!Array.isArray(data.editions))return missing()
- if(q.year&&!singleEdition(q,data))return clarify('Vilken upplaga menar du? Ange sommar-OS eller vinter-OS '+q.year+'.')
+ if(q.year&&!singleEdition(q,data))return clarify(tr('Vilken upplaga menar du? Ange sommar-OS eller vinter-OS ',"Which edition do you mean? Specify Summer or Winter Olympics in ")+q.year+'.')
  const countryLabel=data.countryLabel||((c)=>c),scope=labelScope(q)
  if(q.kind==='countryCompare'){
   const a=answerArchiveV2(typed('nationMedals',{country:q.country,year:q.year,season:q.season,metric:q.metric}),data)
@@ -133,13 +135,13 @@ export function answerArchive21(q,data){
  }
  if(q.kind==='participation'){
   const selected=data.people.filter(p=>p.records.some(r=>inScope(r,q,data)));if(!selected.length)return missing()
-  return response('ok',(q.country?countryLabel(q.country)+' · ':'')+scope+': '+selected.length.toLocaleString('sv-SE')+' unika registrerade idrottare i arkivets tävlingsposter.',[link('Visa urvalet',{...(q.country?{country:q.country}:{}),...(q.year&&q.season?{edition:q.year+'-'+q.season}:{})})])
+  return response('ok',(q.country?countryLabel(q.country)+' · ':'')+scope+': '+selected.length.toLocaleString(getFormatLocale())+tr(' unika registrerade idrottare i arkivets tävlingsposter.'," unique registered athletes in the archive's competition records."),[link(tr('Visa urvalet',"View selection"),{...(q.country?{country:q.country}:{}),...(q.year&&q.season?{edition:q.year+'-'+q.season}:{})})])
  }
  if(q.kind==='athleteScope'){
   const key=fold(q.person),hits=data.people.filter(p=>[p.name,...(data.forms?.(p)||[])].some(n=>fold(n)===key))
-  if(hits.length!==1)return clarify('Jag behöver ett entydigt idrottarnamn. Skriv gärna hela namnet.')
+  if(hits.length!==1)return clarify(tr('Jag behöver ett entydigt idrottarnamn. Skriv gärna hela namnet.',"I need an unambiguous athlete name. Enter the full name."))
   const p=hits[0],rs=p.records.filter(r=>inScope(r,q,data));if(!rs.length)return missing()
-  return response('ok',p.name+' · '+scope+': '+tally(athleteTotals(rs)),[link('Visa '+p.name,{person:p.id})])
+  return response('ok',p.name+' · '+scope+': '+tally(athleteTotals(rs)),[link(tr('Visa ',"View ")+p.name,{person:p.id})])
  }
  if(q.kind==='rankList'){
   const ranked=[]
@@ -147,10 +149,10 @@ export function answerArchive21(q,data){
   ranked.sort((a,b)=>b.t[q.metric]-a.t[q.metric]||a.p.name.localeCompare(b.p.name,'sv'))
   if(!ranked.length)return missing()
   const cut=ranked[Math.min(+q.limit,ranked.length)-1].t[q.metric],people=ranked.filter(x=>x.t[q.metric]>=cut)
-  if(people.length>30)return clarify('Många idrottare delar placeringen. Begränsa urvalet till ett land, en sport eller en upplaga.')
+  if(people.length>30)return clarify(tr('Många idrottare delar placeringen. Begränsa urvalet till ett land, en sport eller en upplaga.',"Many athletes share that rank. Limit selection to a country, sport or edition."))
   let previous=-1,rank=0
   const lines=people.map(({p,t},i)=>{if(t[q.metric]!==previous){previous=t[q.metric];rank=i+1}return rank+'. '+p.name+': '+tally(t)})
-  return response('ok',[(q.country?countryLabel(q.country):''),scope,'Flest '+({gold:'guld',silver:'silver',bronze:'brons',total:'medaljer'})[q.metric]].filter(Boolean).join(' · ')+'\n'+lines.join('\n'),people.map(({p})=>link('Visa '+p.name,{person:p.id})))
+  return response('ok',[(q.country?countryLabel(q.country):''),scope,tr('Flest ',"Most ")+({gold:tr('guld',"gold"),silver:'silver',bronze:tr('brons',"bronze"),total:tr('medaljer',"medals")})[q.metric]].filter(Boolean).join(' · ')+'\n'+lines.join('\n'),people.map(({p})=>link(tr('Visa ',"View ")+p.name,{person:p.id})))
  }
  return missing()
 }
@@ -188,10 +190,10 @@ export function answerSportMedals(q,datasets,countryLabel=c=>c){
   }
  }
  if(!didParticipate)return missing()
- return response('ok',countryLabel(q.country)+' · '+scopeLabel(d)+': '+tally(result)+' i tävlingsresultaten. Lagmedaljer räknas en gång.',[link('Visa tävlingsresultaten',{view:'results',edition:q.year+'-'+d.season,sport:q.sport})])
+ return response('ok',countryLabel(q.country)+' · '+scopeLabel(d)+': '+tally(result)+tr(' i tävlingsresultaten. Lagmedaljer räknas en gång.'," in the competition results. Team medals are counted once."),[link(tr('Visa tävlingsresultaten',"View competition results"),{view:'results',edition:q.year+'-'+d.season,sport:q.sport})])
 }
 const sportLabel=s=>({'Athletics':'Friidrott','Swimming':'Simning','Cross Country Skiing':'Längdskidor','Alpine Skiing':'Alpint','Ice Hockey':'Ishockey','Football':'Fotboll','Gymnastics':'Gymnastik','Golf':'Golf','Biathlon':'Skidskytte'})[s]||s
-const scopeLabel=d=>sportLabel(d.sport)+' '+d.year+' '+(d.season==='Winter'?'vinter-OS':'sommar-OS')
+const scopeLabel=d=>localizedSport(d.sport,sportLabel(d.sport))+' '+d.year+' '+(d.season==='Winter'?tr('vinter-OS',"Winter Olympics"):tr('sommar-OS',"Summer Olympics"))
 function seconds(value){if(typeof value!=='string'||!/^\d{1,3}(?::\d{2})?(?:[.,]\d{1,3})?$/.test(value))return null;const xs=value.replace(',','.').split(':').map(Number);if(xs.some(n=>!Number.isFinite(n)||n<0)||xs.length===2&&xs[1]>=60)return null;const t=xs.length===2?60*xs[0]+xs[1]:xs[0];return t>0?t:null}
 export function answerRaceCompare(q,first,second,preferredName=r=>r.name){
  if(!validate21(q)||q.kind!=='raceCompare')return missing()
@@ -205,6 +207,6 @@ export function answerRaceCompare(q,first,second,preferredName=r=>r.name){
   if(sec===null)return missing();answers.push({v,sec,precision:(marks[0].match(/[.,](\d+)$/)?.[1]?.length||0)})
  }
  const delta=Math.abs(answers[0].sec-answers[1].sec)
- const comparison=delta<0.0000001?'Samma noterade vinnartid.':(answers[0].sec<answers[1].sec?q.year:q.otherYear)+' hade '+delta.toFixed(Math.max(2,...answers.map(a=>a.precision))).replace('.',',')+' sekunder snabbare vinnartid.'
- return response('ok',answers.map(x=>x.v.message).join('\n')+'\n'+comparison+' Tävlingsförhållanden kan skilja sig.',answers.flatMap(x=>x.v.links))
+ const comparison=delta<0.0000001?tr('Samma noterade vinnartid.',"The recorded winning times are identical."):(answers[0].sec<answers[1].sec?q.year:q.otherYear)+tr(' hade '," was ")+delta.toFixed(Math.max(2,...answers.map(a=>a.precision))).replace('.',getLocale()==='en'?'.':',')+tr(' sekunder snabbare vinnartid.'," seconds faster.")
+ return response('ok',answers.map(x=>x.v.message).join('\n')+'\n'+comparison+tr(' Tävlingsförhållanden kan skilja sig.'," Competition conditions may differ."),answers.flatMap(x=>x.v.links))
 }

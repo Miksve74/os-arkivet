@@ -1,3 +1,5 @@
+import {editionCity,eventLabel} from './locale-labels.mjs'
+import {t as tr,getFormatLocale,getLocale} from './i18n.mjs'
 // Closed query vocabulary; no source code, SQL, external links, or generated factual answers.
 export const fold=s=>String(s??'').toLowerCase().replaceAll('æ','ae').replaceAll('ø','o').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
 const bounded=s=>typeof s==='string'&&s.trim().length>0&&s.length<=100&&!/[<>\u0000-\u001f]/u.test(s)
@@ -36,7 +38,7 @@ const out=(kind,fields)=>validateIntent({kind,...Object.fromEntries(Object.entri
 // Only independently reviewed exact host/edition aliases are accepted locally.
 const reviewedHostAliases=Object.freeze({calgary:{year:'1988',season:'Winter'},seoul:{year:'1988',season:'Summer'}})
 function reviewedHost(text){const x=fold(text),words=Object.keys(reviewedHostAliases).filter(city=>has(x,city));if(!words.length)return {city:null,conflict:false};const year=(x.match(/\b(?:18|19|20|21)\d\d\b/g)||[]),city=words[0],host=reviewedHostAliases[city];const summer=/\bsommar\b|\bsummer\b/.test(x),winter=/\bvinter\b|\bwinter\b/.test(x);return {city,host,conflict:words.length!==1||year.length!==1||year[0]!==host.year||summer&&host.season!=='Summer'||winter&&host.season!=='Winter'}}
-export function hostClarification(text){if(typeof text!=='string'||text.length>220||! /^(vem vann|who won|vem tog guld|who won gold)\b/.test(fold(text)))return null;const host=reviewedHost(text);return host.conflict?'Vilket OS menar du? Kontrollera värdstad, år och sommar/vinter.':null}
+export function hostClarification(text){if(typeof text!=='string'||text.length>220||! /^(vem vann|who won|vem tog guld|who won gold)\b/.test(fold(text)))return null;const host=reviewedHost(text);return host.conflict?tr('Vilket OS menar du? Kontrollera värdstad, år och sommar/vinter.',"Which Olympic Games do you mean? Check host city, year and summer/winter."):null}
 export function parseQuestion(text){
  if(typeof text!=='string'||text.length>220||/[<>\u0000-\u001f]/u.test(text))return null
  const x=fold(text),ys=x.match(/\b(?:18|19|20|21)\d\d\b/g)||[]
@@ -93,7 +95,7 @@ export function parseQuestion(text){
 }
 const reply=(status,message,links=[])=>({status,message,links})
 const clarification=x=>reply('clarify',x)
-const no=()=>reply('missing','Jag hittar ingen verifierad uppgift för den frågan.')
+const no=()=>reply('missing',tr('Jag hittar ingen verifierad uppgift för den frågan.',"I cannot find a verified answer to that question."))
 const link=(label,params)=>({label,href:'?'+new URLSearchParams(params)})
 const count=(v)=>Number.isSafeInteger(v)&&v>=0
 function eventSex(s){const x=fold(s);return /\b(women|woman|female|damer|dam|kvinnor|kvinnlig)\b/.test(x)?'F':/\b(men|man|male|herrar|herr|manlig)\b/.test(x)?'M':''}
@@ -113,16 +115,16 @@ export function answerWinner(q,datasets,preferredName=(row)=>row.name){
   }
  }
  if(!matches.length)return no()
- if(matches.length>1)return clarification('Vilken gren menar du? '+matches.slice(0,5).map(({d,r})=>r.title+' ('+d.year+' '+(d.season==='Winter'?'vinter':'sommar')+')').join('; '))
+ if(matches.length>1)return clarification(tr('Vilken gren menar du? ',"Which event do you mean? ")+matches.slice(0,5).map(({d,r})=>eventLabel(r.event,r.title,d.sport)+' ('+d.year+' '+(d.season==='Winter'?tr('vinter',"winter"):tr('sommar',"summer"))+')').join('; '))
  const {d,r}=matches[0]
- if(!q.sex&&!eventSex(r.event)&&!eventSex(r.title))return clarification('Menar du herrar, damer eller en mixad gren?')
+ if(!q.sex&&!eventSex(r.event)&&!eventSex(r.title))return clarification(tr('Menar du herrar, damer eller en mixad gren?',"Do you mean the men's, women's or mixed event?"))
  if(r.rows.some(row=>!row||typeof row.status!=='string'||row.rank!==null&&row.rank!==undefined&&!Number.isSafeInteger(row.rank)))return no()
  const first=r.rows.filter(row=>row.rank===1&&row.status==='OK')
  if(!first.length||first.some(row=>!bounded(row.historicalTeam?.name||(row.teamSize?row.noc:preferredName(row,d)))))return no()
  const names=[...new Set(first.map(row=>row.historicalTeam?.name||(row.teamSize?row.noc:preferredName(row,d))))]
  // The certified event rows can contain joint winners and repeated team members.
  const marks=[...new Set(first.map(row=>row.time).filter(bounded))]
- return reply('ok',names.join(' och ')+' vann '+r.title+' '+q.year+(marks.length===1?' · '+marks[0]:''),[link('Visa tävlingsresultatet',{view:'results',edition:d.year+'-'+d.season,sport:d.sport,event:r.event})])
+ return reply('ok',names.join(tr(' och '," and "))+tr(' vann '," won ")+eventLabel(r.event,r.title,d.sport)+' '+q.year+(marks.length===1?' · '+marks[0]:''),[link(tr('Visa tävlingsresultatet',"View competition result"),{view:'results',edition:d.year+'-'+d.season,sport:d.sport,event:r.event})])
 }
 // Canonical display-name lookup accepts only the release's exact reviewed athlete scope.
 // The raw certified name remains valid when evidence is unavailable or ambiguous.
@@ -135,12 +137,12 @@ function resolvePerson(name,people,forms){
  const key=fold(name),matches=people.filter(p=>[p.name,...forms(p)].some(n=>fold(n)===key))
  return matches
 }
-function medalText(x){return x.total+' medaljer ('+x.g+' guld, '+x.s+' silver, '+x.b+' brons)'}
+function medalText(x){return x.total+tr(' medaljer ('," medals (")+x.g+tr(' guld, '," gold, ")+x.s+tr(' silver, '," silver, ")+x.b+tr(' brons)'," bronze)")}
 function summary(p,records){const awards=new Set(),games=new Set();let g=0,s=0,b=0
  for(const r of records){games.add(r.year+'|'+r.season);if(!['Gold','Silver','Bronze'].includes(r.medal))continue;const key=[r.year,r.season,r.sport,r.event,r.medal].join('|');if(awards.has(key))continue;awards.add(key);if(r.medal==='Gold')g++;else if(r.medal==='Silver')s++;else b++}
  return {name:p.name,id:p.id,g,s,b,total:g+s+b,games:games.size}
 }
-const personLink=p=>link('Visa '+p.name,{person:p.id})
+const personLink=p=>link(tr('Visa ',"View ")+p.name,{person:p.id})
 export function answerArchive(q,{people,editions,medals,forms=()=>[],matchesCountry=(r,c)=>r.noc===c,groupCountry=c=>c,countryLabel=c=>c,complete=false}){
  if(!complete||!Array.isArray(people)||!people.length||!Array.isArray(editions)||!editions.length)return no()
  if(q.kind==='bothSeasons'){
@@ -151,9 +153,9 @@ export function answerArchive(q,{people,editions,medals,forms=()=>[],matchesCoun
    const summer=scoped.filter(r=>r.season==='Summer'),winter=scoped.filter(r=>r.season==='Winter')
    if(summer.length&&winter.length)winners.push({p,summer:summary(p,summer),winter:summary(p,winter)})
   }
-  if(!winners.length)return reply('ok','I det verifierade arkivet finns ingen '+(q.country?'idrottare för '+countryLabel(q.country):'idrottare')+' med medalj i båda årstiderna.')
+  if(!winners.length)return reply('ok',tr('I det verifierade arkivet finns ingen ',"The verified archive contains no ")+(q.country?tr('idrottare för ',"athlete representing ")+countryLabel(q.country):tr('idrottare',"athlete"))+tr(' med medalj i båda årstiderna.'," with a medal in both seasons."))
   winners.sort((a,b)=>a.p.name.localeCompare(b.p.name,'sv'))
-  return reply('ok',winners.map(({p,summer,winter})=>p.name+': '+summer.total+' sommar, '+winter.total+' vinter').join('\n'),winners.map(({p})=>personLink(p)))
+  return reply('ok',winners.map(({p,summer,winter})=>p.name+': '+summer.total+tr(' sommar, '," summer, ")+winter.total+tr(' vinter'," winter")).join('\n'),winners.map(({p})=>personLink(p)))
  }
  if(q.kind==='noGold'){
   if(!Array.isArray(medals)||!medals.length)return no()
@@ -174,9 +176,9 @@ export function answerArchive(q,{people,editions,medals,forms=()=>[],matchesCoun
   const exactRetro=retro.length===1&&!current.length&&Number(retro[0].gold)===2&&Number(retro[0].silver)===6&&Number(retro[0].bronze)===9&&Number(retro[0].total)===17;
   for(const r of medals){if(!r||!r.noc||r.gold==null||String(r.gold).trim()===''||!count(Number(r.gold)))return no();const c=groupCountry(exactRetro&&r===retro[0]?'OAR':r.noc);if(c&&c!=='UNK'&&Number(r.gold)>0)goldCountries.add(c)}
   // Any disagreement that could put a gold-winning delegation on a zero-gold list makes the result incomplete.
-  for(const c of athleteGold)if(!goldCountries.has(c))return clarification('Arkivets medaljtabell och individuella medaljposter skiljer sig. Jag vill inte ge en osäker lista.')
+  for(const c of athleteGold)if(!goldCountries.has(c))return clarification(tr('Arkivets medaljtabell och individuella medaljposter skiljer sig. Jag vill inte ge en osäker lista.',"The archive's medal table and individual medal records disagree. I cannot provide an unreliable list."))
   const names=[...participants].filter(c=>!goldCountries.has(c)).sort((a,b)=>countryLabel(a).localeCompare(countryLabel(b),'sv'))
-  return reply('ok',names.length+' deltagande länder/delegationer har aldrig tagit OS-guld i ordinarie medaljgrenar enligt arkivets medaljtabell. Historiska delegationer redovisas separat.',names.map(c=>link(countryLabel(c),{country:c})))
+  return reply('ok',names.length+tr(' deltagande länder/delegationer har aldrig tagit OS-guld i ordinarie medaljgrenar enligt arkivets medaljtabell. Historiska delegationer redovisas separat.'," participating countries/delegations have never won Olympic gold in regular medal events according to the archive's medal table. Historical delegations are listed separately."),names.map(c=>link(countryLabel(c),{country:c})))
  }
  if(q.kind==='rank'){
   const result=[]
@@ -188,23 +190,23 @@ export function answerArchive(q,{people,editions,medals,forms=()=>[],matchesCoun
   if(!result.length)return no()
   const key=q.metric==='gold'?'g':'total';result.sort((a,b)=>b[key]-a[key]||a.name.localeCompare(b.name,'sv'))
   const winners=result.filter(x=>x[key]===result[0][key])
-  if(winners.length>10)return clarification('Många idrottare delar förstaplatsen. Välj gärna ett land, en sport eller en annan period.')
+  if(winners.length>10)return clarification(tr('Många idrottare delar förstaplatsen. Välj gärna ett land, en sport eller en annan period.',"Many athletes share first place. Choose a country, sport or another period."))
   return reply('ok',winners.map(x=>x.name+': '+medalText(x)).join('\n'),winners.map(personLink))
  }
  if(q.kind==='career'||q.kind==='compare'){
   const names=[q.person,...(q.kind==='compare'?[q.other]:[])]
   const selected=[]
-  for(const name of names){const hits=resolvePerson(name,people,forms);if(!hits.length)return clarification('Jag hittar inte en exakt personmatchning för '+name+'. Skriv hela namnet.');if(hits.length!==1)return clarification('Flera idrottare heter '+name+'. Ange ett mer specifikt namn.');selected.push(hits[0])}
-  if(selected.length===2&&selected[0].id===selected[1].id)return clarification('Det är samma idrottare. Välj två olika personer.')
+  for(const name of names){const hits=resolvePerson(name,people,forms);if(!hits.length)return clarification(tr('Jag hittar inte en exakt personmatchning för ',"I cannot find an exact identity match for ")+name+tr('. Skriv hela namnet.',". Enter the full name."));if(hits.length!==1)return clarification(tr('Flera idrottare heter ',"Several athletes are named ")+name+tr('. Ange ett mer specifikt namn.',". Enter a more specific name."));selected.push(hits[0])}
+  if(selected.length===2&&selected[0].id===selected[1].id)return clarification(tr('Det är samma idrottare. Välj två olika personer.',"Those are the same athlete. Choose two different people."))
   const vs=selected.map(p=>summary(p,p.records))
-  return reply('ok',vs.map(x=>x.name+': '+medalText(x)+' · '+x.games+' OS').join('\n'),vs.map(personLink))
+  return reply('ok',vs.map(x=>x.name+': '+medalText(x)+' · '+x.games+tr(' OS'," Olympic Games")).join('\n'),vs.map(personLink))
  }
  if(q.kind==='edition'){
   const games=editions.filter(r=>String(r.year)===q.year&&(!q.season||r.season===q.season)&&seasons.includes(r.season))
-  if(games.length!==1)return games.length?clarification('Menar du sommar-OS eller vinter-OS '+q.year+'?'):no()
+  if(games.length!==1)return games.length?clarification(tr('Menar du sommar-OS eller vinter-OS ',"Do you mean the Summer or Winter Olympics in ")+q.year+'?'):no()
   const a=games[0],raw=a[q.metric];if(raw==null||String(raw).trim()===''||!count(Number(raw)))return no()
-  const labels={participants:'deltagare',nocs:'nationer / NOC',medal_events:'medaljgrenar',disciplines:'discipliner'}
-  return reply('ok',(a.city||'OS')+' '+q.year+': '+Number(raw).toLocaleString('sv-SE')+' '+labels[q.metric],[link('Visa spelen',{edition:q.year+'-'+a.season})])
+  const labels={participants:tr('deltagare',"participants"),nocs:tr('nationer / NOC',"nations / NOCs"),medal_events:tr('medaljgrenar',"medal events"),disciplines:tr('discipliner',"disciplines")}
+  return reply('ok',(editionCity(a.city)||tr('OS',"Olympics"))+' '+q.year+': '+Number(raw).toLocaleString(getFormatLocale())+' '+labels[q.metric],[link(tr('Visa spelen',"View the Games"),{edition:q.year+'-'+a.season})])
  }
  return no()
 }

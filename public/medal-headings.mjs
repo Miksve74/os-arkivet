@@ -1,7 +1,8 @@
+import {t} from './i18n.mjs'
 // Medal art is a presentation enhancement for table headers only. Keep the
 // existing button and its event handler, sort state, scope and keyboard focus.
-const labels={gold:'Guld',silver:'Silver',bronze:'Brons',total:'Totalt'}
-const textKinds=new Map([['guld','gold'],['silver','silver'],['brons','bronze'],['totalt','total'],['🥇','gold'],['🥈','silver'],['🥉','bronze']])
+const labels={gold:t('Guld','Gold'),silver:'Silver',bronze:t('Brons','Bronze'),total:t('Totalt','Total')}
+const textKinds=new Map([['guld','gold'],['silver','silver'],['brons','bronze'],['totalt','total'],['gold','gold'],['bronze','bronze'],['total','total'],['🥇','gold'],['🥈','silver'],['🥉','bronze']])
 const sortKinds={g:'gold',s:'silver',b:'bronze',total:'total'}
 function kindOf(th){
  const target=th.querySelector('button')||th
@@ -13,7 +14,7 @@ function kindOf(th){
  if(textKinds.has(normalized))return textKinds.get(normalized)
  // A few matchups already use an icon and no header text.
  for(const value of [target.getAttribute('aria-label'),target.title,th.getAttribute('aria-label'),th.title]){
-  const key=value?.replace(/^Sortera efter\s+/i,'').trim().toLowerCase()
+  const key=value?.replace(/^(?:Sortera efter|Sort by)\s+/i,'').trim().toLowerCase()
   if(textKinds.has(key))return textKinds.get(key)
  }
  return null
@@ -42,7 +43,7 @@ function decorate(th,kind){
  target.dataset.medalHeading=kind
  th.dataset.medalColumn=kind
  target.setAttribute('aria-label',labels[kind])
- if(!target.title)target.title=target===th?labels[kind]:'Sortera efter '+labels[kind]
+ if(!target.title)target.title=target===th?labels[kind]:t('Sortera efter ','Sort by ')+labels[kind]
  if(textArrow&&!th.hasAttribute('aria-sort')){
   const arrow=doc.createElement('span');arrow.className='medal-heading-arrow';arrow.textContent=textArrow;arrow.setAttribute('aria-hidden','true');target.append(arrow)
  }

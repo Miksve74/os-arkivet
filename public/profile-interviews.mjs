@@ -1,3 +1,4 @@
+import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
@@ -759,7 +760,11 @@ export function mountProfileInterview(before,qid,signal){
   const sheet=document.createElement('style');sheet.id='os-interview-styles';sheet.textContent=style;document.head.append(sheet);
  }
  const audio=clip.type==='audio';
- const label=audio?'Podd':'Intervju';
+ const label=audio?t('Podd','Podcast'):t('Intervju','Interview');
+ let presentation=null;
+ const mediaTitle=item=>presentation?.mediaTitle(item)??item.title;
+ const mediaLanguage=value=>presentation?.mediaLanguage(value)??t(value,({Svenska:'Swedish',Engelska:'English'})[value]??value);
+ const mediaDuration=value=>presentation?.mediaDuration(value)??t(value,String(value).replace(/\b(\d+)\s*tim\b/g,'$1 hr').replace(/\b(\d+)\s*sek\b/g,'$1 sec'));
  const section=element('section',audio?'os-interview os-interview-audio':'os-interview');
  section.setAttribute('aria-label',label);
  const open=element('button','os-interview-toggle');
@@ -767,16 +772,19 @@ export function mountProfileInterview(before,qid,signal){
  const icon=element('span','os-interview-icon','▶');
  icon.setAttribute('aria-hidden','true');
  const copy=element('span','os-interview-copy');
- copy.append(element('span','os-interview-kicker',label),element('strong','os-interview-title',clip.title),element('span','os-interview-meta',clip.language+' · '+clip.duration));
+ const displayTitle=element('strong','os-interview-title',mediaTitle(clip)),displayMeta=element('span','os-interview-meta',mediaLanguage(clip.language)+' · '+mediaDuration(clip.duration));
+ copy.append(element('span','os-interview-kicker',label),displayTitle,displayMeta);
  const body=element('div','os-interview-body');body.id='os-interview-'+clip.id;body.hidden=true;
- const playLabel=(audio?'Öppna podd: ':'Spela intervju: ')+clip.title;
- open.setAttribute('aria-controls',body.id);open.setAttribute('aria-expanded','false');open.setAttribute('aria-label',playLabel);
+ const playLabel=()=>(audio?t('Öppna podd: ','Open podcast: '):t('Spela intervju: ','Play interview: '))+mediaTitle(clip);
+ open.setAttribute('aria-controls',body.id);open.setAttribute('aria-expanded','false');open.setAttribute('aria-label',playLabel());
  open.append(icon,copy);section.append(open,body);before.before(section);
+ let liveFrame=null;
+ if(getLocale()==='en')import('./media-editorial-i18n.mjs').then(mod=>{if(signal.aborted||!section.isConnected||getLocale()!=='en')return;presentation=mod;displayTitle.textContent=mediaTitle(clip);displayMeta.textContent=mediaLanguage(clip.language)+' · '+mediaDuration(clip.duration);if(body.hidden)open.setAttribute('aria-label',playLabel());if(liveFrame)liveFrame.title=mediaTitle(clip)}).catch(()=>{});
  let player=null,generation=0;
  function stop(){
-  generation++;player?.destroy();player=null;
+  generation++;player?.destroy();player=null;liveFrame=null;
   body.replaceChildren();body.hidden=true;icon.textContent='▶';
-  open.setAttribute('aria-expanded','false');open.setAttribute('aria-label',playLabel);
+  open.setAttribute('aria-expanded','false');open.setAttribute('aria-label',playLabel());
  }
  signal.addEventListener('abort',stop,{once:true});
  open.addEventListener('click',async()=>{
@@ -785,10 +793,10 @@ export function mountProfileInterview(before,qid,signal){
   const ticket=++generation;
   const current=()=>ticket===generation&&!signal.aborted&&section.isConnected;
   body.hidden=false;icon.textContent='×';
-  open.setAttribute('aria-expanded','true');open.setAttribute('aria-label',audio?'Stäng podden':'Stäng intervjun');
+  open.setAttribute('aria-expanded','true');open.setAttribute('aria-label',audio?t('Stäng podden','Close podcast'):t('Stäng intervjun','Close interview'));
   const credit=element('small','os-interview-credit',clip.source+(audio?'':' · YouTube'));
-  const frame=document.createElement('iframe');
-  frame.title=clip.title;
+  const frame=document.createElement('iframe');liveFrame=frame;
+  frame.title=mediaTitle(clip);
   frame.referrerPolicy='strict-origin-when-cross-origin';
   if(audio){
    // Use Acast's official player, not a copied audio file or a link out.
@@ -797,14 +805,14 @@ export function mountProfileInterview(before,qid,signal){
   }else{
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
    frame.allowFullscreen=true;
-   const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',enablejsapi:'1',origin:location.origin,hl:'sv'});
+   const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',enablejsapi:'1',origin:location.origin,hl:getLocale()});
    frame.src='https://www.youtube-nocookie.com/embed/'+clip.id+'?'+params;
   }
   body.replaceChildren(frame,credit);
   const unavailable=()=>{
    if(!current())return;
    generation++;player?.destroy();player=null;
-   const note=element('p','os-interview-status',(audio?'Podden':'Intervjun')+' går inte att spela här just nu. Stäng och försök igen.');
+   const note=element('p','os-interview-status',audio?t('Podden går inte att spela här just nu. Stäng och försök igen.','The podcast cannot be played here right now. Close and try again.'):t('Intervjun går inte att spela här just nu. Stäng och försök igen.','The interview cannot be played here right now. Close and try again.'));
    note.setAttribute('role','status');body.replaceChildren(note,credit);
   };
   frame.addEventListener('error',unavailable,{once:true});

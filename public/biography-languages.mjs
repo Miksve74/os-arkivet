@@ -54,8 +54,8 @@ export function selectView(a,requested='sv'){
  const views=biographyViews(a);
  return views.find(v=>v.id===requested)||views[0]||null;
 }
-export function languageLabel(lang){
- try{return new Intl.DisplayNames(['sv'],{type:'language'}).of(lang)||lang;}catch{return lang;}
+export function languageLabel(lang,locale='sv'){
+ try{return new Intl.DisplayNames([locale==='en'?'en':'sv'],{type:'language'}).of(lang)||lang;}catch{return lang;}
 }
 
 const SHARED_API='https://os-kollen-api.miksve1.workers.dev/api/biographies/';

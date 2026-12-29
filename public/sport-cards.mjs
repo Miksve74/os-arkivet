@@ -1,3 +1,4 @@
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 // Photo selections point only to existing, edition-specific AI artwork for the same sport.
 const photos={
  'Alpine Skiing':'2010-Winter','Athletics':'2008-Summer','Biathlon':'2022-Winter',
@@ -97,7 +98,7 @@ export function sportPhoto(sport){
 export function seasonInfo(editions){
  const seasons=new Set(Array.from(editions,e=>e.season))
  const winter=seasons.has('Winter'),summer=seasons.has('Summer')
- return {label:winter&&summer?'Sommar & vinter':winter?'Vinter-OS':summer?'Sommar-OS':'',kind:winter&&summer?'both':winter?'winter':summer?'summer':'other'}
+ return {label:winter&&summer?lt("Sommar & vinter","Summer & winter"):winter?lt("Vinter-OS","Winter Olympics"):summer?lt("Sommar-OS","Summer Olympics"):'',kind:winter&&summer?'both':winter?'winter':summer?'summer':'other'}
 }
 const elt=(tag,cls,txt)=>{
  const el=document.createElement(tag)
@@ -123,8 +124,8 @@ export function sportVisual(name,editions,iconHTML,{detail=false}={}){
   img.onerror=()=>{img.remove();visual.querySelector('.os-sport-ai')?.remove()}
   img.src=image
   visual.append(img)
-  const credit=elt('span','os-sport-ai',isHistoricalSport(name)?'Historisk AI-bild':'AI-illustration')
-  credit.title=isHistoricalSport(name)?'AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.':'AI-genererad illustration av sporten.'
+  const credit=elt('span','os-sport-ai',isHistoricalSport(name)?lt("Historisk AI-bild","Historical AI image"):lt("AI-illustration","AI illustration"))
+  credit.title=isHistoricalSport(name)?lt("AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.","AI-generated period illustration, not an authentic historical photograph."):lt("AI-genererad illustration av sporten.","AI-generated illustration of the sport.")
   visual.append(credit)
  }
  if(info.label)visual.append(elt('span','os-sport-season',info.label))

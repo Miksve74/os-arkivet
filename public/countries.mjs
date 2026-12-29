@@ -1,3 +1,4 @@
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 import {renderCountryPortrait} from './country-portrait.mjs'
 export function ranked(rows){
  let previous='',rank=0
@@ -25,7 +26,7 @@ const node=(tag,cls,label)=>{
  if(label!==undefined)el.textContent=label
  return el
 }
-const fmt=n=>n.toLocaleString('sv-SE')
+const fmt=n=>n.toLocaleString(getFormatLocale())
 const metals=['Guld','Silver','Brons','Totalt']
 function flag(code,api){
  const span=node('span','os-noc')
@@ -52,15 +53,15 @@ export function countryStars(records,{country,season,year,sport},key,lookup,summ
   if(!person)continue
   list.push({...summarize(person,rows),sports:[...new Set(rows.map(r=>r.sport))]})
  }
- return list.sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,'sv')).slice(0,5)
+ return list.sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,getFormatLocale())).slice(0,5)
 }
 function champions(host,api){
  const stars=api.stars()
  if(!stars.length)return
  const panel=node('section','country-stars')
- panel.append(node('h3','','Främsta olympier'),node('p','portrait-subtitle','Flest medaljer i urvalet, inklusive lagmedaljer.'))
+ panel.append(node('h3','',lt("Främsta olympier","Leading Olympians")),node('p','portrait-subtitle',lt("Flest medaljer i urvalet, inklusive lagmedaljer.","Most medals in the selection, including team medals.")))
  const head=node('div','star-line star-head')
- for(const text of ['Idrottare','Guld','Silver','Brons','Totalt']){const c=node('span','',text);const medal={Guld:'Gold',Silver:'Silver',Brons:'Bronze'}[text];if(medal){c.innerHTML=api.medal(medal);c.setAttribute('aria-label',text)}else if(text==='Totalt'){c.innerHTML='<span class="portrait-medal-total" aria-hidden="true">'+['Silver','Bronze','Gold'].map(api.medal).join('')+'</span>';c.setAttribute('aria-label',text);c.title=text}head.append(c)}
+ for(const text of ['Idrottare','Guld','Silver','Brons','Totalt']){const label=lt(text,({Idrottare:'Athlete',Guld:'Gold',Silver:'Silver',Brons:'Bronze',Totalt:'Total'})[text]||text);const c=node('span','',label);const medal={Guld:'Gold',Silver:'Silver',Brons:'Bronze'}[text];if(medal){c.innerHTML=api.medal(medal);c.setAttribute('aria-label',label)}else if(text==='Totalt'){c.innerHTML='<span class="portrait-medal-total" aria-hidden="true">'+['Silver','Bronze','Gold'].map(api.medal).join('')+'</span>';c.setAttribute('aria-label',label);c.title=label}head.append(c)}
  panel.append(head)
  for(const p of stars){
   const btn=action('',()=>api.open(p.id))
@@ -70,7 +71,7 @@ function champions(host,api){
   const text=node('span','portrait-star-text');text.append(node('strong','',p.name),node('small','',p.sports.map(api.translate).join(' · ')));who.append(text)
   btn.append(who)
   for(const key of ['g','s','b','total'])btn.append(node('span','',p[key]))
-  btn.setAttribute('aria-label',p.name+', '+p.g+' guld, '+p.s+' silver, '+p.b+' brons, totalt '+p.total)
+  btn.setAttribute('aria-label',p.name+', '+p.g+lt(' guld, ',' gold, ')+p.s+' silver, '+p.b+lt(' brons, totalt ',' bronze, total ')+p.total)
   panel.append(btn)
  }
  host.append(panel);api.mountRankPortraits?.(panel);
@@ -81,7 +82,7 @@ function nation(host,api){
  host.append(content)
  champions(content,api)
  if(!data.some(x=>x.total>0)){
-  award.append(node('p','portrait-empty','Inga medaljer i det valda urvalet.'))
+  award.append(node('p','portrait-empty',lt("Inga medaljer i det valda urvalet.","No medals in the selected results.")))
   host.append(games);return
  }
  const max=Math.max(1,...data.map(x=>x.total))
@@ -89,7 +90,7 @@ function nation(host,api){
  const rail=node('div','os-columns')
  const info=node('p','os-tip')
  info.setAttribute('aria-live','polite')
- chart.append(node('h3','','Medaljer per OS'),rail,info)
+ chart.append(node('h3','',lt("Medaljer per OS","Medals by Games")),rail,info)
  const controls=node('div','country-controls')
  const list=data.filter(x=>x.total>0)
  const best=list.reduce((a,b)=>b.total>a.total||(b.total===a.total&&b.g>a.g)?b:a)
@@ -101,11 +102,11 @@ function nation(host,api){
   rail.scrollLeft=btn.offsetLeft-(rail.clientWidth-btn.offsetWidth)/2
  }
  const prev=action('‹',()=>go(index-1)),next=action('›',()=>go(index+1))
- prev.setAttribute('aria-label','Föregående spel med medalj')
- next.setAttribute('aria-label','Nästa spel med medalj')
- controls.append(action('Flest medaljer',()=>go(list.indexOf(best))),action('Senaste',()=>go(list.length-1)),prev,next)
+ prev.setAttribute('aria-label',lt("Föregående spel med medalj","Previous Games with a medal"))
+ next.setAttribute('aria-label',lt("Nästa spel med medalj","Next Games with a medal"))
+ controls.append(action(lt("Flest medaljer","Most medals"),()=>go(list.indexOf(best))),action(lt("Senaste","Latest"),()=>go(list.length-1)),prev,next)
  if(list.length>1)rail.before(controls)
- const drill=action('Visa medaljörer för valt OS →',()=>{})
+ const drill=action(lt("Visa medaljörer för valt OS →","Show medallists for selected Games →"),()=>{})
  function select(button,description,edition){
   drill.onclick=()=>api.switchView('winners',edition)
   rail.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false')
@@ -116,7 +117,7 @@ function nation(host,api){
  }
  for(const x of list){
   const label=api.edition(x)
-  const description=label+' · '+x.g+' guld · '+x.s+' silver · '+x.b+' brons'
+  const description=label+' · '+x.g+lt(' guld · ',' gold · ')+x.s+' silver · '+x.b+lt(' brons',' bronze')
   const button=action('',()=>select(button,description,x))
   button.setAttribute('aria-label',description)
   button.setAttribute('aria-pressed','false')
@@ -149,11 +150,11 @@ function league(host,api){
   cell.append(link)
   if(entry.rank>3)continue
   const card=action('',open)
-  card.append(node('span','os-rank',entry.rank),flag(code,api),node('strong','',entry.name),node('span','os-breakdown',entry.g+' guld · '+entry.s+' silver · '+entry.b+' brons'))
+  card.append(node('span','os-rank',entry.rank),flag(code,api),node('strong','',entry.name),node('span','os-breakdown',entry.g+lt(' guld · ',' gold · ')+entry.s+' silver · '+entry.b+lt(' brons',' bronze')))
   leaders.append(card)
  }
  if(leaders.children.length&&!api.filtered){
-  host.append(node('h3','os-kicker','Högst i medaljligan'),leaders)
+  host.append(node('h3','os-kicker',lt("Högst i medaljligan","Leading medal table")),leaders)
  }
 }
 export function attachCountries(body){

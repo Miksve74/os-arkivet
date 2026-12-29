@@ -1,3 +1,6 @@
+import {editionKey} from './hero-games.mjs';
+import {localitySportLabel,editionCity,originalSwedish} from './locale-labels.mjs';
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 /* Edition-only view. Local Natural Earth map, no remote map tiles or requests.
    Host centres, reviewed locality coordinates, and unlocated venue names are
    deliberately different things. Do not infer coordinates from venue wording. */
@@ -112,7 +115,7 @@ export function editionMarkerLayout(f){
   });
 }
 function svgMap(f,name,onSelect){
-  const map=svg('svg',{viewBox:`0 0 ${W} ${H}`,role:'group','aria-label':'Regional översiktskarta: '+name,preserveAspectRatio:'xMidYMid meet'});
+  const map=svg('svg',{viewBox:`0 0 ${W} ${H}`,role:'group','aria-label':lt("Regional översiktskarta: ","Regional overview map: ")+name,preserveAspectRatio:'xMidYMid meet'});
   map.style.cssText='display:block;width:100%;height:auto;max-height:380px;background:#eaf2f8;border-radius:12px;overflow:hidden';
   map.append(svg('title',{},'Regional karta: '+name));
   const scale=W/f.width;
@@ -213,12 +216,12 @@ const mapStyle=`
 #edition-locality-dialog .edition-map-small{margin:0 0 10px}
 `;
 function worldMap(model,onRegion){
-  const map=svg('svg',{viewBox:`0 0 ${BASE_W} ${BASE_H}`,role:'group','aria-label':'Världskarta'});
+  const map=svg('svg',{viewBox:`0 0 ${BASE_W} ${BASE_H}`,role:'group','aria-label':lt("Världskarta","World map")});
   map.append(svg('image',{href:'./olympic-world.svg',x:0,y:0,width:BASE_W,height:BASE_H,'aria-hidden':'true'}));
   for(const marker of editionWorldMarkers(model)){
     // Draw the documented region's anchor on the globe. Multiple rings
     // distinguish remote clusters without inventing city positions.
-    const group=svg('g',{class:'edition-world-point',role:'button',tabindex:'0','aria-label':marker.name+' · '+marker.count+' orter, zooma in'});group.append(svg('title',{},marker.name+' · '+marker.count+' orter'));group.addEventListener('click',e=>{e.stopPropagation();onRegion(marker)});group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onRegion(marker)}});
+    const group=svg('g',{class:'edition-world-point',role:'button',tabindex:'0','aria-label':marker.name+' · '+marker.count+lt(" orter, zooma in"," locations, zoom in")});group.append(svg('title',{},marker.name+' · '+marker.count+lt(" orter"," locations")));group.addEventListener('click',e=>{e.stopPropagation();onRegion(marker)});group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();onRegion(marker)}});
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:17,fill:'#fff',opacity:'.65'}));
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:11,fill:'#173a52',stroke:'#fff','stroke-width':3}));
     group.append(svg('circle',{cx:marker.x,cy:marker.y,r:3,fill:'#fff'}));
@@ -240,10 +243,11 @@ function mapInfo(label,text,sources=[]){
   return details;
 }
 function badge(p){return node('span',{class:'edition-map-badge','aria-hidden':'true'},p.number)}
-function createLocalityPopup(section){
+const localityKinds={'Tävlingsort':'Competition locality','Tävlingszon':'Competition zone','Tävlingsområde':'Competition area','Representativ arenapunkt':'Representative venue point','Tävlingsområde (23 stadsdistrikt)':'Competition area (23 city districts)','Gemensamt tävlingsområde':'Shared competition area','Ungefärligt tävlingsområde':'Approximate competition area','Gemensam bob- och skeletonbana':'Shared bobsleigh and skeleton track','Ortsreferens – exakt arena okänd':'Locality reference – exact venue unknown','Ortsreferens – exakt plats okänd':'Locality reference – exact location unknown','Maratonvändning – nutida minnesmärke':'Marathon turnaround – modern memorial','Maratonstartens område':'Marathon start area','Ortsreferens för historisk maratonstart':'Locality reference for historic marathon start','Representativ tävlingspunkt':'Representative competition point','Ortsreferens':'Locality reference','Värdort':'Host locality'};
+function createLocalityPopup(section,edition){
   const dialog=node('dialog',{id:'edition-locality-dialog','aria-labelledby':'edition-locality-heading'});
   const header=node('div',{class:'edition-locality-header'}),title=node('h3',{id:'edition-locality-heading',class:'edition-locality-title'});
-  const close=node('button',{type:'button',class:'edition-locality-close','aria-label':'Stäng ortsinformation'},'Stäng ×');
+  const close=node('button',{type:'button',class:'edition-locality-close','aria-label':lt("Stäng ortsinformation","Close locality information")},lt("Stäng ×","Close ×"));
   const content=node('div',{class:'edition-locality-content'});
   header.append(title,close);dialog.append(header,content);section.append(dialog);
   let opener=null;
@@ -254,23 +258,31 @@ function createLocalityPopup(section){
   dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()});
   return (p,entry,button)=>{
     if(dialog.open)return;
-    opener=button;title.replaceChildren();if(p.number)title.append(badge(p));title.append(node('span',{},p.name));content.replaceChildren();
-    if(entry.complete!==true)content.append(node('p',{class:'edition-map-small'},'Verifierat urval'));
-    const sports=node('ul',{class:'edition-locality-sports','aria-label':'Idrotter'});
-    for(const sport of entry.sports)sports.append(node('li',{},sport));content.append(sports);
-    content.append(node('h4',{},'Tävlingsplatser'));
-    const venues=node('ul',{class:'edition-locality-venues'});
-    for(const v of entry.venues){const li=node('li');li.append(node('strong',{},v.name),node('small',{},v.sports.join(' · ')));venues.append(li)}
+    opener=button;title.replaceChildren();if(p.number)title.append(badge(p));title.append(node('span',{},editionCity(p.name)));content.replaceChildren();
+    if(entry.complete!==true)content.append(node('p',{class:'edition-map-small'},lt("Verifierat urval","Verified selection")));
+    const sports=node('ul',{class:'edition-locality-sports','aria-label':lt("Idrotter","Sports")});
+    for(const sport of entry.sports)sports.append(node('li',{},localitySportLabel(sport)));content.append(sports);
+    content.append(node('h4',{},lt("Tävlingsplatser","Competition venues")));
+    const venues=node('ul',{class:'edition-locality-venues'}),venueTitles=[];
+    for(const v of entry.venues){const li=node('li');const title=node('strong',{},v.name);venueTitles.push([v.name,title]);li.append(title,node('small',{},v.sports.map(localitySportLabel).join(' · ')));venues.append(li)}
     content.append(venues);
-    const info=[p.kind&&p.kind!=='Tävlingsort'?'Kartpunkt: '+p.kind+'.':'',entry.note||''].filter(Boolean).join(' ');
-    content.append(mapInfo('Källor och avgränsning',info,[p.source,...(entry.sources||[]),...entry.venues.map(v=>v.source)]));
+    const kind=p.kind&&p.kind!=='Tävlingsort'?lt('Kartpunkt: ','Map marker: ')+lt(p.kind,localityKinds[p.kind]||p.kind)+'.':'';
+    const info=[kind,originalSwedish(entry.note||'')].filter(Boolean).join(' ');
+    const sourceInfo=mapInfo(lt('Källor och avgränsning','Sources and scope'),info,[p.source,...(entry.sources||[]),...entry.venues.map(v=>v.source)]);
+    content.append(sourceInfo);
+    if(getLocale()==='en')import('./edition-venue-en.mjs').then(locale=>{
+      if(!sourceInfo.isConnected||!dialog.open)return;
+      const note=locale.venueNoteEn(edition,p.name,entry.note);
+      if(note){const text=[kind,note].filter(Boolean).join(' ');const para=sourceInfo.querySelector('p');if(para)para.textContent=text;else sourceInfo.querySelector('summary').after(node('p',{},text));}
+      for(const [name,title] of venueTitles)title.textContent=locale.venueNameEn(edition,p.name,name);
+    }).catch(()=>{});
     dialog.showModal();content.scrollTop=0;close.focus({preventScroll:true});
   }
 }
 export function renderEditionRegionalMap(options={}){
   const model=editionRegionalMapModel(options),section=node('section',{id:'edition-regional-map',class:'edition-regional-map',tabindex:'-1','aria-labelledby':'edition-regional-map-title'});
   section.style.cssText='min-width:0;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #dfe6ee;scroll-margin-top:65px';
-  section.append(node('style',{},mapStyle),node('h3',{id:'edition-regional-map-title'},model.cancelled?'Planerad värdort':'Tävlingsorter'));
+  section.append(node('style',{},mapStyle),node('h3',{id:'edition-regional-map-title'},model.cancelled?lt("Planerad värdort","Planned host location"):lt("Tävlingsorter","Competition locations")));
   let revealRegion=()=>{},popup=null;
   function selectPoint(p,opener,fromCard=false){
     revealRegion();
@@ -294,7 +306,7 @@ export function renderEditionRegionalMap(options={}){
       const target=point&&section.querySelector('[data-point="'+point.number+'"]');
       if(target){target.closest('figure')?.scrollIntoView({block:'nearest',behavior:'instant'});target.focus({preventScroll:true});if(f.points.length===1)selectPoint(point,target)}
     }));
-    const zoomLabel=node('button',{type:'button',class:'edition-map-zoom','aria-label':'Zooma in till regional karta för '+model.name,'aria-expanded':'false','aria-controls':'edition-map-region',title:'Zooma in'});zoomLabel.append(zoomIcon());world.append(zoomLabel);
+    const zoomLabel=node('button',{type:'button',class:'edition-map-zoom','aria-label':lt("Zooma in till regional karta för ","Zoom in to the regional map for ")+model.name,'aria-expanded':'false','aria-controls':'edition-map-region',title:lt("Zooma in","Zoom in")});zoomLabel.append(zoomIcon());world.append(zoomLabel);
     const region=node('div',{id:'edition-map-region',class:'edition-map-region',hidden:''});
     let built=false;
     const hideRegion=()=>{region.hidden=true;region.removeAttribute('data-entering');world.hidden=false;zoomLabel.setAttribute('aria-expanded','false');zoomLabel.focus({preventScroll:true})};
@@ -303,9 +315,9 @@ export function renderEditionRegionalMap(options={}){
         for(const f of model.frames){
           const figure=node('figure'),frameBox=node('div',{class:'edition-map-frame'});
           frameBox.append(svgMap(f,model.name,(p,marker)=>selectPoint(p,marker)));
-          const back=node('button',{type:'button',class:'edition-map-zoomout','aria-label':'Zooma ut till världskartan',title:'Zooma ut'});
+          const back=node('button',{type:'button',class:'edition-map-zoomout','aria-label':lt("Zooma ut till världskartan","Zoom out to the world map"),title:lt("Zooma ut","Zoom out")});
           back.append(zoomIcon(true));back.addEventListener('click',hideRegion);frameBox.append(back);figure.append(frameBox);
-          if(model.frames.length>1)figure.append(node('figcaption',{},f.points[0].p.name+' · '+f.points.length+(f.points.length===1?' ort':' orter')));
+          if(model.frames.length>1)figure.append(node('figcaption',{},f.points[0].p.name+' · '+f.points.length+(f.points.length===1?lt(" ort"," location"):lt(" orter"," locations"))));
           region.append(figure);
         }
         built=true;
@@ -318,19 +330,19 @@ export function renderEditionRegionalMap(options={}){
     world.addEventListener('click',()=>revealRegion(true));
     region.addEventListener('animationend',()=>region.removeAttribute('data-entering'));
     visual.append(world,region);section.append(visual);
-  }else section.append(node('p',{class:'edition-map-small'},'Kartposition saknas för denna upplaga.'));
+  }else section.append(node('p',{class:'edition-map-small'},lt("Kartposition saknas för denna upplaga.","No map position is recorded for this edition.")));
   const rows=model.known.concat(model.unlocated);
   if(rows.length){
-    const list=node('ul',{class:'edition-localities','aria-label':'Värdorter och dokumenterade tävlingsorter'});
+    const list=node('ul',{class:'edition-localities','aria-label':lt("Värdorter och dokumenterade tävlingsorter","Host and documented competition locations")});
     const hasPopup=rows.some(p=>localityPopupData(options.localityDetails,p.name));
-    popup=hasPopup?createLocalityPopup(section):null;
+    popup=hasPopup?createLocalityPopup(section,options.editionId||editionKey(options.game||{})):null;
     for(const p of rows){
       const li=node('li'),entry=localityPopupData(options.localityDetails,p.name);
       const card=entry?node('button',{type:'button',class:'edition-locality-card','aria-haspopup':'dialog','aria-controls':'edition-locality-dialog'}):node('div',{class:'edition-locality-static'});
       if(p.number){card.dataset.cardPoint=p.number;card.append(badge(p));if(entry)card.setAttribute('aria-pressed','false')}
-      const text=node('span',{class:'edition-locality-name'});text.append(node('strong',{},p.name));
-      if(entry&&entry.complete!==true)text.append(node('small',{class:'edition-map-small'},'Urval'));
-      else if(!p.coord)text.append(node('small',{class:'edition-map-small'},'Kartposition saknas'));
+      const text=node('span',{class:'edition-locality-name'});text.append(node('strong',{},editionCity(p.name)));
+      if(entry&&entry.complete!==true)text.append(node('small',{class:'edition-map-small'},lt("Urval","Selection")));
+      else if(!p.coord)text.append(node('small',{class:'edition-map-small'},lt("Kartposition saknas","Map position unavailable")));
       card.append(text);
       if(entry){card.append(node('span',{class:'edition-locality-arrow','aria-hidden':'true'},'›'));card.addEventListener('click',()=>p.number?selectPoint(p,card,true):popup(p,entry,card))}
       li.append(card);list.append(li);
@@ -338,13 +350,13 @@ export function renderEditionRegionalMap(options={}){
     section.append(list);
   }
   if(model.venues.length){
-    section.append(node('h4',{},'Dokumenterade arenor och tävlingsplatser (urval)'));
+    section.append(node('h4',{},lt("Dokumenterade arenor och tävlingsplatser (urval)","Documented arenas and competition venues (selection)")));
     const list=node('ul',{class:'edition-venue-list'});list.style.cssText='margin:8px 0 12px;padding-left:22px;line-height:1.55;overflow-wrap:anywhere';
     for(const name of model.venues)list.append(node('li',{},name));section.append(list);
   }
-  const fallback=model.complete?'Kartpunkterna är representativa platser.':'Visar kända orter och dokumenterade platser. Listan är ett urval och kartpunkterna visar ungefärliga ortscentra.';
-  const info=(options.pointNote||fallback)+(model.frames.length?' Karta: Natural Earth (public domain).':'');
-  if(!model.complete&&rows.length)section.append(node('p',{class:'edition-map-small'},'Urval av dokumenterade orter'));
-  section.append(mapInfo('Kartinfo',info,[...(options.geographicSources||[]),...rows.map(p=>p.source)]));
+  const fallback=model.complete?lt("Kartpunkterna är representativa platser.","Map markers represent locations."):lt("Visar kända orter och dokumenterade platser. Listan är ett urval och kartpunkterna visar ungefärliga ortscentra.","Shows known locations and documented venues. The list is selective and markers show approximate locality centres.");
+  const info=(options.pointNote?(options.pointNoteLocalized?options.pointNote:originalSwedish(options.pointNote)):fallback)+(model.frames.length?lt(" Karta: Natural Earth (public domain)."," Map: Natural Earth (public domain)."):'');
+  if(!model.complete&&rows.length)section.append(node('p',{class:'edition-map-small'},lt("Urval av dokumenterade orter","Selection of documented locations")));
+  section.append(mapInfo(lt("Kartinfo","Map information"),info,[...(options.geographicSources||[]),...rows.map(p=>p.source)]));
   return section;
 }

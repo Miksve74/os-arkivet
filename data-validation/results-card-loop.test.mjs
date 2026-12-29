@@ -13,7 +13,7 @@ assert.ok(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('o
 const media=readFileSync(new URL('../public/os-kollen-media-rewind.mp4',import.meta.url))
 assert.equal(media.length,1358800)
 assert.equal(createHash('sha256').update(media).digest('hex'),'7686de9af32693d57dacdbf7a668ad12405b8551779b4036d4c85dab8982454b')
-assert.ok(source.includes('<button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">Senaste media</button>'))
+assert.ok(source.includes('<button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">${tr("Senaste media","Latest media")}</button>'))
 assert.ok(source.includes("src:'./os-kollen-media-rewind.mp4',className:'media-card-loop'"))
 assert.ok(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('os-kollen-media-rewind.mp4'))
 const mount=new Function(source.slice(source.indexOf('function mountHomeCardLoop('),source.indexOf('slide(0)\nmountHomeCardLoop('))+'\nreturn mountHomeCardLoop')()

@@ -1,5 +1,6 @@
+import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 // Country portrait: exact archive aggregates; no remote request until a country is opened.
-const fmt=n=>Number(n).toLocaleString('sv-SE')
+const fmt=n=>Number(n).toLocaleString(getFormatLocale())
 const special=new Set('AHO AIN ANZ BOH COR CRT EOR EUA EUN FRG GDR IOA IOP MAL MIX NBO NFL OAR RHO ROC RU1 SAA SCG TCH UAR UNK URS VNM WIF YAR YMD YUG'.split(' '))
 export function isSpecialDelegation(code){return special.has(code)}
 const keyOf=r=>String(r.year)+'|'+r.season
@@ -42,12 +43,12 @@ function select(label,values,current,fn){
  s.append(...values.map(([value,name])=>new Option(name,value)))
  s.value=current;s.onchange=()=>fn(s.value);wrap.append(s);return wrap
 }
-let factsPromise,historyPromise
+let factsPromise,historyPromise,historyEnPromise
 const requestFile=path=>fetch(path,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)
 function medalsLine(api,data){
  const line=el('div','portrait-medals')
  for(const [k,m,label] of [['g','Gold','Guld'],['s','Silver','Silver'],['b','Bronze','Brons']]){
-  const item=el('span','portrait-medal');item.setAttribute('aria-label',data[k]+' '+label.toLowerCase());item.title=label
+  const item=el('span','portrait-medal');item.setAttribute('aria-label',data[k]+' '+lt(label,m).toLowerCase());item.title=lt(label,m)
   const glyph=el('span');glyph.innerHTML=api.medal(m);item.append(glyph,el('b','',fmt(data[k])));line.append(item)
  }
  return line
@@ -56,7 +57,8 @@ function factItem(title,value,sub=''){
  const e=el('div','portrait-fact');e.append(el('span','',title),el('strong','',value),el('small','',sub));return e
 }
 function historyText(o,name){
- if(!o.debut)return name+' har ingen registrerad medverkan i ordinarie olympiska spel i arkivet.'
+ if(!o.debut)return name+lt(' har ingen registrerad medverkan i ordinarie olympiska spel i arkivet.',' has no recorded participation in regular Olympic Games in the archive.')
+ if(getLocale()==='en')return name+' first competed in the archive in '+o.debut+'. The archive covers '+fmt(o.gameCount)+' regular Olympic Games'+(o.last&&o.last!==o.debut?', from '+o.debut+' to '+o.last:'')+' and '+fmt(o.sports.length)+' sports.'
  return name+' gjorde sitt första registrerade deltagande '+o.debut+'. Arkivet omfattar '+fmt(o.gameCount)+' ordinarie olympiska spel'+(o.last&&o.last!==o.debut?', från '+o.debut+' till '+o.last:'')+' och '+fmt(o.sports.length)+' idrotter.'
 }
 function addSource(list,url,name){
@@ -70,17 +72,17 @@ function renderFacts(hero,api,o,record,source){
  const pop=record?.population,gdp=record?.gdpPerCapitaUSD
  grid.replaceChildren()
  if(modern){
-  grid.append(factItem('Befolkning',pop?.value!=null?fmt(pop.value):'–',period(pop)),factItem('BNP per capita',gdp?.value!=null?fmt(Math.round(gdp.value))+' USD':'–',period(gdp)))
+  grid.append(factItem(lt('Befolkning','Population'),pop?.value!=null?fmt(pop.value):'–',period(pop)),factItem(lt('BNP per capita','GDP per capita'),gdp?.value!=null?fmt(Math.round(gdp.value))+' USD':'–',period(gdp)))
  }
- grid.append(factItem('OS-debut',o.debut||'–','Ordinarie OS'),factItem('Olympiska spel',fmt(o.gameCount),'Ordinarie OS'),factItem('Idrottare',fmt(o.athleteCount),'Unika i arkivet'),factItem('Medaljligan',o.rank?'#'+fmt(o.rank):'–',o.rank?'Av '+fmt(o.rankCount)+' medaljvinnande delegationer':'Ingen registrerad medalj'))
+ grid.append(factItem(lt("OS-debut","Olympic debut"),o.debut||'–',lt("Ordinarie OS","Regular Games")),factItem(lt("Olympiska spel","Olympic Games"),fmt(o.gameCount),lt("Ordinarie OS","Regular Games")),factItem(lt("Idrottare","Athletes"),fmt(o.athleteCount),lt("Unika i arkivet","Unique in the archive")),factItem(lt("Medaljligan","Medal table"),o.rank?'#'+fmt(o.rank):'–',o.rank?lt('Av ','Of ')+fmt(o.rankCount)+lt(' medaljvinnande delegationer',' medal-winning delegations'):lt("Ingen registrerad medalj","No recorded medal")))
  if(record?.capital)hero.querySelector('.portrait-capital').textContent=record.capital
  const sourceDetails=hero.querySelector('.portrait-sources'),list=sourceDetails.querySelector('ul')
  for(const [title,field] of [['Befolkning',pop],['BNP per capita',gdp]]){
   if(field?.value==null)continue
   const s=field.source||source
   const indicator=field.source?s?.url:title==='Befolkning'?s?.populationIndicator:s?.gdpIndicator
-  addSource(list,indicator||s?.url,title+(s?.name?' · '+s.name:'')+(field.definition?' · '+field.definition:'')+(s?.license?' · '+s.license:'')+(s?.attribution?' · '+s.attribution:''))
-  if(s?.licenseUrl)addSource(list,s.licenseUrl,'Villkor')
+  addSource(list,indicator||s?.url,lt(title,title==='Befolkning'?'Population':'GDP per capita')+(s?.name?' · '+s.name:'')+(field.definition?' · '+field.definition:'')+(s?.license?' · '+s.license:'')+(s?.attribution?' · '+s.attribution:''))
+  if(s?.licenseUrl)addSource(list,s.licenseUrl,lt("Villkor","Terms"))
  }
 }
 export function renderCountryPortrait(host,api){
@@ -88,52 +90,53 @@ export function renderCountryPortrait(host,api){
  const hero=el('section','os-nation country-portrait-hero')
  const top=el('div','portrait-top'),identity=el('div','portrait-identity'),flag=el('div','portrait-flag')
  flag.innerHTML=api.flag(api.country,true);identity.append(flag)
- const title=el('div','portrait-title'),tag=el('div','portrait-eyebrow',isSpecialDelegation(api.country)?'OLYMPISK DELEGATION':'LANDSPORTRÄTT')
+ const title=el('div','portrait-title'),tag=el('div','portrait-eyebrow',isSpecialDelegation(api.country)?lt("OLYMPISK DELEGATION","OLYMPIC DELEGATION"):lt("LANDSPORTRÄTT","COUNTRY PROFILE"))
  const h=el('h3','',name),capital=el('p','portrait-capital')
  title.append(tag,h,capital);identity.append(title)
- top.append(identity,select('Välj land',api.countries(),api.country,api.choose))
+ top.append(identity,select(lt("Välj land","Select country"),api.countries(),api.country,api.choose))
  hero.append(top,el('p','portrait-intro',historyText(o,name)))
  const grid=el('div','portrait-facts');hero.append(grid)
- const sources=el('details','portrait-sources');sources.append(el('summary','','Källor och definitioner'),el('ul'))
- const note=el('p','portrait-rank-note','Medaljligan rangordnas efter guld, sedan silver och brons. Samma medaljfördelning delar placering.')
+ const sources=el('details','portrait-sources');sources.append(el('summary','',lt("Källor och definitioner","Sources and definitions")),el('ul'))
+ const note=el('p','portrait-rank-note',lt("Medaljligan rangordnas efter guld, sedan silver och brons. Samma medaljfördelning delar placering.","Medal table is ranked by gold, then silver and bronze. Equal totals by medal type share a rank."))
  sources.append(note);if(api.note)sources.append(el('p','',api.note))
- addSource(sources.querySelector('ul'),'','OS-kollens deltagar- och medaljarkiv')
+ addSource(sources.querySelector('ul'),'',lt("OS-kollens deltagar- och medaljarkiv","OS-kollen participant and medal archive"))
  hero.append(sources)
  renderFacts(hero,api,o,null,null)
  host.append(hero)
  const award=el('section','portrait-awards')
  const head=el('div','portrait-award-head')
- head.append(el('div','portrait-eyebrow','DEN OLYMPISKA MERITLISTAN'),el('h3','','Medaljer'))
+ head.append(el('div','portrait-eyebrow',lt("DEN OLYMPISKA MERITLISTAN","OLYMPIC RECORD")),el('h3','',lt("Medaljer","Medals")))
  const filters=el('div','portrait-filters')
- filters.append(select('Säsong',[['','Alla OS'],...['Summer','Winter'].filter(season=>o.games.some(g=>g.season===season)).map(season=>[season,api.translate(season)])],api.season,v=>api.filter('season',v)))
+ filters.append(select(lt("Säsong","Season"),[['',lt("Alla OS","All Games")],...['Summer','Winter'].filter(season=>o.games.some(g=>g.season===season)).map(season=>[season,api.translate(season)])],api.season,v=>api.filter('season',v)))
  const years=[...new Set(o.games.filter(g=>!api.season||g.season===api.season).map(g=>String(g.year)))].sort((a,b)=>Number(b)-Number(a))
- filters.append(select('OS-år',[['','Alla år'],...years.map(y=>[y,y])],api.year,v=>api.filter('year',v)))
- filters.append(select('Idrott',[['','Alla idrotter'],...o.sports.sort((a,b)=>api.translate(a).localeCompare(api.translate(b),'sv')).map(s=>[s,api.translate(s)])],api.sport,v=>api.filter('sport',v)))
- filters.append(button('Rensa filter',()=>api.filter('reset',''),'portrait-reset'))
+ filters.append(select(lt("OS-år","Olympic year"),[['',lt("Alla år","All years")],...years.map(y=>[y,y])],api.year,v=>api.filter('year',v)))
+ filters.append(select(lt("Idrott","Sport"),[['',lt("Alla idrotter","All sports")],...o.sports.sort((a,b)=>api.translate(a).localeCompare(api.translate(b),getFormatLocale())).map(s=>[s,api.translate(s)])],api.sport,v=>api.filter('sport',v)))
+ filters.append(button(lt("Rensa filter","Clear filters"),()=>api.filter('reset',''),'portrait-reset'))
  const data=api.history().sort((a,b)=>Number(a.year)-Number(b.year)||a.season.localeCompare(b.season)),totals=data.reduce((a,x)=>({g:a.g+x.g,s:a.s+x.s,b:a.b+x.b,total:a.total+x.total}),blank())
- head.append(el('strong','portrait-total',fmt(totals.total)+' medaljer'),medalsLine(api,totals))
+ head.append(el('strong','portrait-total',fmt(totals.total)+lt(' medaljer',' medals')),medalsLine(api,totals))
  award.append(head,filters)
  const links=el('div','portrait-actions')
- links.append(button('Medaljörer →',()=>api.switchView('winners')),button('Deltagare →',()=>api.switchView('people')),button('Tävlingsresultat →',api.results),button('Hela medaljligan →',()=>api.choose(''),'portrait-button secondary'))
+ links.append(button(lt("Medaljörer →","Medallists →"),()=>api.switchView('winners')),button(lt("Deltagare →","Participants →"),()=>api.switchView('people')),button(lt("Tävlingsresultat →","Competition results →"),api.results),button(lt("Hela medaljligan →","Full medal table →"),()=>api.choose(''),'portrait-button secondary'))
  award.append(links)
  host.append(award)
  const games=el('section','portrait-games'),grid2=el('div','portrait-game-grid')
- games.append(el('h3','','Olympiska spel'),el('p','portrait-subtitle','Öppna ett spel för fakta, resultat och media.'))
+ games.append(el('h3','',lt("Olympiska spel","Olympic Games")),el('p','portrait-subtitle',lt("Öppna ett spel för fakta, resultat och media.","Open a Games edition for facts, results and media.")))
  for(const g of o.games){
   const b=button('',()=>api.openGame(g),'portrait-game')
   b.append(el('strong','',api.gameLabel(g)),el('small','',api.translate(g.season)));grid2.append(b)
  }
- if(!grid2.children.length)grid2.append(el('p','','Inga registrerade deltaganden.'))
+ if(!grid2.children.length)grid2.append(el('p','',lt("Inga registrerade deltaganden.","No recorded appearances.")))
  games.append(grid2)
  if(!isSpecialDelegation(api.country)){
   factsPromise??=requestFile('./country-facts.json')
   factsPromise.then(facts=>{if(host.contains(hero))renderFacts(hero,api,o,facts?.countries?.[api.country],facts?.source)})
  }
  historyPromise??=requestFile('./country-history.json')
- historyPromise.then(history=>{
+ const englishHistory=getLocale()==='en'?(historyEnPromise??=requestFile('./country-history-en.json')):Promise.resolve(null);
+ Promise.all([historyPromise,englishHistory]).then(([history,english])=>{
   if(!host.contains(hero))return
   const rec=history?.countries?.[api.country]
-  if(rec?.text){hero.querySelector('.portrait-intro').textContent=rec.text;for(const url of rec.sources||[])addSource(sources.querySelector('ul'),url,'OS-historia')}
+  if(rec?.text){hero.querySelector('.portrait-intro').textContent=getLocale()==='en'?(english?.countries?.[api.country]?.text||'Swedish source text: '+rec.text):rec.text;for(const url of rec.sources||[])addSource(sources.querySelector('ul'),url,lt("OS-historia","Olympic history"))}
  })
  return {award,games,data}
 }

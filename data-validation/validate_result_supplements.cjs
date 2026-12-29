@@ -89,7 +89,10 @@ console.log('RESULT SUPPLEMENT CHECK',events,'events',count,'rows');
 const begin=html.indexOf('const resultStatus='),end=html.indexOf('function bindResultPeople(',begin);
 assert(begin>=0&&end>begin,'team renderer functions missing');
 const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const render=new Function('esc','flagHTML','countryName','verifiedProfileIds','personIndex',html.slice(begin,end)+';return {fullResultsHTML,teamResultsHTML,historicAthensTeams,resultSections,resultBadgeHTML};')(escapeText,()=>'',c=>c,new Map(),new Map());
+const localeHelpers=html.slice(html.indexOf('function osLocaleEnglish()'),html.indexOf('function osDisplaySport('));assert(localeHelpers.includes('function osUi')&&localeHelpers.includes('function osDisplayCountry'));
+for(const locale of ['sv','en']){
+ const window={osLocaleUi:{getLocale:()=>locale,t:(sv,en)=>locale==='en'?en:sv,country:c=>c,eventLabel:(event,title)=>locale==='en'?event:title}};
+ const render=new Function('esc','flagHTML','countryName','verifiedProfileIds','personIndex','window',localeHelpers+';'+html.slice(begin,end)+';return {fullResultsHTML,teamResultsHTML,historicAthensTeams,resultSections,resultBadgeHTML};')(escapeText,()=>'',c=>c,new Map(),new Map(),window);
 let teamEvents=0,teamRows=0,teamMembers=0,partialEvents=0,individualEvents=0,individualRows=0;
 for(const url of Object.values(files)){
  const d=JSON.parse(fs.readFileSync('public/'+url,'utf8'));
@@ -128,6 +131,7 @@ for(const url of Object.values(files)){
   teamEvents++;teamRows+=groupCount;teamMembers+=e.rows.length;
  }
 }
-console.log('TEAM DISPLAY AUDIT',Object.keys(files).length,'files;',teamEvents,'events;',teamRows,'teams;',teamMembers,'participants;',partialEvents,'partial metadata events');
+console.log('TEAM DISPLAY AUDIT',locale,Object.keys(files).length,'files;',teamEvents,'events;',teamRows,'teams;',teamMembers,'participants;',partialEvents,'partial metadata events');
 
-console.log('INDIVIDUAL DISPLAY AUDIT',individualEvents,'events;',individualRows,'result rows');
+console.log('INDIVIDUAL DISPLAY AUDIT',locale,individualEvents,'events;',individualRows,'result rows');
+}
