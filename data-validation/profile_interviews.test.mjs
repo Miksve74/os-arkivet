@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["55269","Tennis",["SWE"],"Q277802","https://embed.acast.com/656e0dd4f95cc600123fc74b/68e0c43459fa988cc471e22f?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
+ ["47635","Tennis",["GBR"],"Q221737","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a412a41cb67fc75ea826cfd?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
+ ["13924","Tennis",["CAN"],"Q439032","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a1da251c1105f0d11f976b1?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
+ ["58994","Tennis",["USA"],"Q34403","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a09c3bbbae3d7f66f666e6d?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["31847","Ice Hockey",["SWE"],"Q2069848","https://embed.acast.com/654e19c86b767e0012aba5b1/6a43ac883fa89e3338062437",undefined,"Svenska"],
  ["88040","Ice Hockey",["SWE"],"Q1702376","https://embed.acast.com/654e19c86b767e0012aba5b1/680135ffde8fc01dcf73fb29",undefined,"Svenska"],
  ["149886","Ice Hockey",["SWE"],"Q27839454","https://embed.acast.com/654e19c86b767e0012aba5b1/6a8216a103af5e222ad0e161",undefined,"Svenska"],
