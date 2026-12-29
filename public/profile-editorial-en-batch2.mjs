@@ -1,6 +1,17 @@
 // Local editorial translations only; exact archive ID, QID (including null) and Swedish paragraph equality required.
 // This sidecar is loaded on demand only for English profile presentation.
 export const englishEditorialById=Object.freeze({
+  "5630": {"qid":"Q970124","sv":["Svensk ishockeymålvakt som tillhörde bronslaget i Calgary 1988."],"en":["Swedish ice hockey goaltender who was part of the bronze-medal team at Calgary 1988."]},
+  "42338": {"qid":"Q3440988","sv":["Norsk roddare som tog brons i åttan i London 1948."],"en":["Norwegian rower who won eights bronze at London 1948."]},
+  "52892": {"qid":"Q1806247","sv":["Svensk ishockeyspelare som tog OS-brons med Sverige i Calgary 1988."],"en":["Swedish ice hockey player who won bronze with Sweden at Calgary 1988."]},
+  "68885": {"qid":"Q3441262","sv":["Norsk roddare som tog brons i åttan i London 1948 och även deltog i Helsingfors 1952."],"en":["Norwegian rower who won eights bronze at London 1948 and also competed at Helsinki 1952."]},
+  "81425": {"qid":"Q3441092","sv":["Norsk roddare som tog brons i åttan i London 1948."],"en":["Norwegian rower who won eights bronze at London 1948."]},
+  "92678": {"qid":"Q3441241","sv":["Norsk roddare som tog brons i åttan i London 1948."],"en":["Norwegian rower who won eights bronze at London 1948."]},
+  "119569": {"qid":"Q653592","sv":["Svensk ishockeyspelare som tillhörde bronslaget i Sarajevo 1984."],"en":["Swedish ice hockey player who was part of the bronze-medal team at Sarajevo 1984."]},
+  "123763": {"qid":"Q3640630","sv":["Svensk värjfäktare som tog individuellt silver och blev femma i lagtävlingen i Los Angeles 1984."],"en":["Swedish épée fencer who won individual silver and placed fifth in the team event at Los Angeles 1984."]},
+  "128076": {"qid":"Q555835","sv":["Svensk ishockeymålvakt som tog brons med Sverige i Sarajevo 1984."],"en":["Swedish ice hockey goaltender who won bronze with Sweden at Sarajevo 1984."]},
+  "138385": {"qid":"Q1687","sv":["Jamaicansk häcklöpare som tog brons på 110 meter häck i London 2012 och guld i Tokyo 2020. Han deltog även i Paris 2024."],"en":["Jamaican hurdler who won 110 metres hurdles bronze at London 2012 and gold at Tokyo 2020. He also competed at Paris 2024."]},
+  "139033": {"qid":"Q438827","sv":["Kenyansk långdistanslöpare som tog silver på 5 000 meter i Rio 2016 och Tokyo 2020 samt maratonbrons i Paris 2024."],"en":["Kenyan distance runner who won 5,000 metres silver at Rio 2016 and Tokyo 2020 and marathon bronze at Paris 2024."]},
   "23": {"qid":"Q1801930","sv":["Norsk brottare i grekisk-romersk stil som tävlade vid Sydney 2000 och Aten 2004 samt senare blev landslagstränare."],"en":["Norwegian Greco-Roman wrestler who competed at Sydney 2000 and Athens 2004 and later became a national team coach."]},
   "1342": {"qid":"Q552368","sv":["Svensk ishockeyspelare som tog OS-brons med Sverige i Sarajevo 1984."],"en":["Swedish ice hockey player who won bronze with Sweden at Sarajevo 1984."]},
   "7069": {"qid":"Q4129854","sv":["Norsk långdistanslöpare som tävlade på 5 000 meter i Sydney 2000 och Aten 2004."],"en":["Norwegian distance runner who competed over 5,000 metres at Sydney 2000 and Athens 2004."]},

@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,697);
+assert.equal(Object.keys(englishEditorialById).length,708);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -71,4 +71,4 @@ for(const id of ['150','136632','137790','149103','1017','136452','86841','15590
 }
 assert(!requests.some(x=>x.includes('Qnull')));
 setLocale('sv',{reload:false});const p=topProfiles['150'],r=root();mount(r.r,{name:p.name,records:[{id:'150',sport:p.sport,noc:p.nocs[0]}]});assert(r.nodes.body.textContent.includes(englishEditorialById['150'].sv[0]));
-console.log('PASS 697 exact source-locked profile translations, null QID and wrong ID rejection, English-only lazy loading, real verified/legacy profile mounts, Swedish unchanged');
+console.log('PASS 708 exact source-locked profile translations, null QID and wrong ID rejection, English-only lazy loading, real verified/legacy profile mounts, Swedish unchanged');

@@ -666,3 +666,7 @@ for(const [id,sport,noc,qid,slug,embed,language] of pooled906Fixtures){
 }
 
 console.log('PASS 38 additional original player exact guards, unique embeds and open/close/abort cleanup');
+
+// User-independent original playback verified; career now canonical, preserve legacy alias.
+const melissa=verifiedTopProfile([{id:'131803',canonicalAthleteId:'137145',sport:'Diving',noc:'AUS'}]);assert.equal(melissa.qid,'Q466227');assert.equal(verifiedTopProfile([{id:'131803',sport:'Diving',noc:'AUS'}]),null);assert.equal(profileInterview('Q466227').embed,"https://embed.acast.com/5e8ed4ef7c5d68f3598f51bc/6134c7b0d66171001b56df01");assert.equal(listProfileInterviews().filter(p=>p.qid==='Q466227'||p.id==="melissa-wu-where-do-we-begin").length,1);
+console.log('PASS Melissa Wu original podcast only attaches to exact canonical identity');

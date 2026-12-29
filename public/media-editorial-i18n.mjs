@@ -4,6 +4,9 @@ import {englishProfileMediaA} from './profile-media-en-a.mjs';
 import {replayCaption} from './replay-captions-en.mjs';
 // Reviewed translation of site-authored catalogue metadata; original publisher and media unchanged.
 export const englishDocumentaries=Object.freeze({
+  "iI22Px-SvE4": {"sv":["Atlanta 1996 – Aleksandr Parygins OS-guld i modern femkamp","Olympic Games visar en historisk återblick på Aleksandr Parygins guld i modern femkamp i Atlanta."],"en":["Atlanta 1996 – Aleksandr Parygin’s Olympic modern pentathlon gold","Olympic Games looks back at Aleksandr Parygin’s gold medal in modern pentathlon at Atlanta."]},
+  "zwVKAVDmgac": {"sv":["Tokyo 1964 – Don Schollanders fyra OS-guld","Olympic Games blickar tillbaka på Don Schollanders historiska fyra simguld i Tokyo."],"en":["Tokyo 1964 – Don Schollander’s four Olympic golds","Olympic Games looks back at Don Schollander’s four historic swimming gold medals in Tokyo."]},
+  "FPVdpJZJi-o": {"sv":["Rom 1960 – Wilma Rudolphs tre OS-guld","Olympic Games återblick på Wilma Rudolphs sprintframgångar i Rom med guld på 100 och 200 meter samt i stafett."],"en":["Rome 1960 – Wilma Rudolph’s three Olympic golds","Olympic Games looks back at Wilma Rudolph’s sprint achievements in Rome, where she won gold in the 100 and 200 metres and the relay."]},
   "BRSl4mAYBSg": {
     "sv": [
       "Salt Lake City 2002 – den officiella OS-filmen",

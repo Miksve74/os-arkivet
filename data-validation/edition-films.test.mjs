@@ -280,3 +280,19 @@ assert.equal(pbPlayer.children[0].src,skanaker[0].embed);assert.equal(pbPlayer.c
 assert.equal(pbDialog.children[3].children.length,1);assert.equal(pbDialog.children[3].children[0].textContent,'Visa idrottarprofil');
 pbDialog.close();assert.equal(pbPlayer.children.length,0);
 console.log('PASS Media exact Ragnar Podbean card, no preload, official player, internal profile CTA and close cleanup');
+
+// Three confirmed official historical highlights, precise athlete and edition scope, not full race.
+for(const [edition,id,sport,athlete,noc,golds] of [["1996-Summer","iI22Px-SvE4","Modern Pentathlon","91856","KAZ",1],["1964-Summer","zwVKAVDmgac","Swimming","107383","USA",4],["1960-Summer","FPVdpJZJi-o","Athletics","103298","USA",3]]){
+ const f=films.find(x=>x.id===id);assert.deepEqual(f.editionIds,[edition]);assert.equal(f.start,0);assert.equal(f.source,'Olympic Games · YouTube')
+ assert.equal(all.filter(x=>x.id===id).length,1);assert.equal(f.kind,'documentary')
+ assert(filmsForEdition(edition).some(x=>x.id===id));assert(filterMedia(all,{kind:'documentary',edition:f.edition}).some(x=>x.id===id))
+ assert(!filterMedia(all,{kind:'clip'}).some(x=>x.id===id))
+ const root=new Element('main'),ui=mountEditionFilms(root,edition)
+ const [_,grid,player]=root.children[0].children,index=filmsForEdition(edition).findIndex(x=>x.id===id)
+ assert(player.hidden);grid.children[index].onclick();assert.equal(new URL(player.children[1].src).pathname,'/embed/'+id)
+ ui.close();assert(player.hidden);assert.equal(player.children.length,0)
+ const results=JSON.parse(readFileSync(new URL('../public/results/'+edition.toLowerCase()+'-'+sport.toLowerCase().replaceAll(' ','-')+'-v1.json',import.meta.url)))
+ assert.equal(results.events.filter(e=>e.rows.some(r=>r.id===athlete&&r.noc===noc&&r.rank===1&&r.medal==='Gold')).length,golds)
+}
+for(const held of ['OLa_T_LC_Zk','vSrRDOWue2I'])assert(!all.some(x=>x.id===held))
+console.log('PASS three 29 Dec Mikael-confirmed historical highlights with exact certified gold scopes and lazy edition player; two unconfirmed excluded')

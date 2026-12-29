@@ -4,6 +4,10 @@ import {heroGames} from './hero-games.mjs'
 // Verified, rights-holder-hosted documentaries. One catalog for the edition
 // dossier and Media. Never substitute a different upload or assume its scope.
 const verifiedFilms=[
+ // Mikael confirmed exact uploads 2–4 playing in production QA 29 Dec 2026 21:25:57 CET.
+ ["1996-Summer","iI22Px-SvE4","Atlanta 1996 – Aleksandr Parygins OS-guld i modern femkamp","Olympic Games visar en historisk återblick på Aleksandr Parygins guld i modern femkamp i Atlanta.","Historisk idrottarberättelse","Olympic Games · YouTube"],
+ ["1964-Summer","zwVKAVDmgac","Tokyo 1964 – Don Schollanders fyra OS-guld","Olympic Games blickar tillbaka på Don Schollanders historiska fyra simguld i Tokyo.","Historisk idrottarberättelse","Olympic Games · YouTube"],
+ ["1960-Summer","FPVdpJZJi-o","Rom 1960 – Wilma Rudolphs tre OS-guld","Olympic Games återblick på Wilma Rudolphs sprintframgångar i Rom med guld på 100 och 200 meter samt i stafett.","Historisk idrottarberättelse","Olympic Games · YouTube"],
  // Mikael confirmed actual playback of all twelve exact uploads 25 Dec 2026 05:56 CET.
  ["2002-Winter", "BRSl4mAYBSg", "Salt Lake City 2002 – den officiella OS-filmen", "Officiell film från vinterspelen i Salt Lake City 2002.", "Officiell OS-film", "Olympic Games · YouTube"],
  ["1980-Summer", "ArRYdfWazs8", "Moskva 1980 – olympiska höjdpunkter", "Olympic Games visar höjdpunkter från sommarspelen i Moskva.", "Olympisk återblick", "Olympic Games · YouTube"],
