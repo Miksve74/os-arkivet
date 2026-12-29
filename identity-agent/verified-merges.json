@@ -41504,6 +41504,230 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "139405",
+      "displayName": "Brittney Reese",
+      "sex": "F",
+      "birthDate": "1986-09-09",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "115174",
+        "url": "https://www.olympedia.org/athletes/115174"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/115174",
+          "evidence": "Unique identity with exact DOB, dimensions and certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/brittney-reese-800412",
+          "evidence": "Official national Olympic committee or federation confirms career and both identity scopes."
+        }
+      ],
+      "aliases": [
+        "Brittney Davon Reese",
+        "Brittney Reese"
+      ],
+      "members": [
+        {
+          "id": "99538",
+          "names": [
+            "Brittney Davon Reese"
+          ],
+          "scopes": [
+            [
+              "2008",
+              "Summer",
+              "USA",
+              "Athletics"
+            ],
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Athletics"
+            ],
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2008",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Women's Long Jump",
+              "age": "21.0",
+              "height": "173.0",
+              "weight": "61.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": ""
+            },
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Women's Long Jump",
+              "age": "25.0",
+              "height": "173.0",
+              "weight": "61.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Gold"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Women's Long Jump",
+              "age": "29.0",
+              "height": "173.0",
+              "weight": "61.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "139405",
+          "names": [
+            "Brittney Reese"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Long Jump, Women",
+              "age": "33.0",
+              "height": "173.0",
+              "weight": "61.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": "Silver"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "152278",
+      "displayName": "Wallace Souza",
+      "sex": "M",
+      "birthDate": "1987-06-26",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126398",
+        "url": "https://www.olympedia.org/athletes/126398"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126398",
+          "evidence": "Unique identity with exact DOB, dimensions and certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.volleyballworld.com/news/wallace-ends-time-with-brazilian-national-team",
+          "evidence": "Official national Olympic committee or federation confirms career and both identity scopes."
+        }
+      ],
+      "aliases": [
+        "Wallace Leandro de Souza",
+        "Wallace Souza"
+      ],
+      "members": [
+        {
+          "id": "128152",
+          "names": [
+            "Wallace Leandro de Souza"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "BRA",
+              "Volleyball"
+            ],
+            [
+              "2016",
+              "Summer",
+              "BRA",
+              "Volleyball"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Men's Volleyball",
+              "age": "25.0",
+              "height": "198.0",
+              "weight": "87.0",
+              "team": "Brazil",
+              "noc": "BRA",
+              "medal": "Silver"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Men's Volleyball",
+              "age": "29.0",
+              "height": "198.0",
+              "weight": "87.0",
+              "team": "Brazil",
+              "noc": "BRA",
+              "medal": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "152278",
+          "names": [
+            "Wallace Souza"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "BRA",
+              "Volleyball"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Volleyball, Men",
+              "age": "33.0",
+              "height": "198.0",
+              "weight": "87.0",
+              "team": "BRA",
+              "noc": "BRA",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }
