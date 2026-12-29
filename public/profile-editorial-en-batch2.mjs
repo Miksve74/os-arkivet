@@ -1,6 +1,16 @@
 // Local editorial translations only; exact archive ID, QID (including null) and Swedish paragraph equality required.
 // This sidecar is loaded on demand only for English profile presentation.
 export const englishEditorialById=Object.freeze({
+  "6583": {"qid":"Q490830","sv":["Svensk handbollsspelare som vann silver med landslaget i Barcelona 1992."],"en":["Swedish handball player who won silver with the national team at Barcelona 1992."]},
+  "62812": {"qid":"Q175691","sv":["Svensk brottare som tog brons i grekisk-romersk brottning i Barcelona 1992 och blev tia i Atlanta 1996."],"en":["Swedish wrestler who won Greco-Roman bronze at Barcelona 1992 and placed tenth at Atlanta 1996."]},
+  "111508": {"qid":"Q4830358","sv":["Svensk handbollsspelare som vann OS-silver i Barcelona 1992."],"en":["Swedish handball player who won Olympic silver at Barcelona 1992."]},
+  "128188": {"qid":"Q6230474","sv":["Svensk seglare som vann silver i starbåt tillsammans med Bobby Lohse i Atlanta 1996."],"en":["Swedish sailor who won silver in the Star class with Bobby Lohse at Atlanta 1996."]},
+  "2649": {"qid":"Q403304","sv":["Svensk ishockeymålvakt som spelade två matcher under guldturneringen i Lillehammer 1994."],"en":["Swedish ice hockey goaltender who played two games during the gold-medal campaign at Lillehammer 1994."]},
+  "34907": {"qid":"Q5450620","sv":["Norsk seglare som vann silver med Elisabeth X i sexmetersklassen i Helsingfors 1952 och tävlade även i Rom 1960."],"en":["Norwegian sailor who won silver aboard Elisabeth X in the six-metre class at Helsinki 1952 and also competed at Rome 1960."]},
+  "34909": {"qid":"Q3736809","sv":["Norsk seglare som vann silver i sexmetersklassen med Elisabeth X i Helsingfors 1952 tillsammans med sin bror Finn."],"en":["Norwegian sailor who won six-metre class silver aboard Elisabeth X at Helsinki 1952 alongside his brother Finn."]},
+  "46644": {"qid":"Q7652282","sv":["Norsk skridskoåkare som tog brons på 5 000 meter i Oslo 1952 och blev fyra på 10 000 meter i Cortina 1956."],"en":["Norwegian speed skater who won 5,000 metres bronze at Oslo 1952 and placed fourth over 10,000 metres at Cortina 1956."]},
+  "47178": {"qid":"Q5388618","sv":["Norsk seglare som vann silver med båten Elisabeth X i sexmetersklassen vid Helsingfors 1952."],"en":["Norwegian sailor who won six-metre class silver aboard Elisabeth X at Helsinki 1952."]},
+  "55096": {"qid":"Q4794596","sv":["Norsk skridskoåkare som delade bronset på 500 meter i Oslo 1952."],"en":["Norwegian speed skater who shared the 500 metres bronze at Oslo 1952."]},
   "69723": {"qid":"Q3434619","sv":["Norsk seglare som vann guld i drakklassen både i London 1948 och i Helsingfors 1952."],"en":["Norwegian sailor who won Dragon class gold at both London 1948 and Helsinki 1952."]},
   "120108": {"qid":"Q4572726","sv":["Norsk seglare som vann två raka guld i drakklassen 1948 och 1952. Han tävlade även i Berlin 1936 och Melbourne 1956."],"en":["Norwegian sailor who won consecutive Dragon class gold medals in 1948 and 1952. He also competed at Berlin 1936 and Melbourne 1956."]},
   "72289": {"qid":"Q275082","sv":["Norsk seglare som tog silver i 5,5-metersklassen ombord på Encore i Helsingfors 1952."],"en":["Norwegian sailor who won silver in the 5.5-metre class aboard Encore at Helsinki 1952."]},

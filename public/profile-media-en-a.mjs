@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "hammy-mcmillan-jr-inside-curling": ["Hammy McMillan Jr. om curlingens utveckling och internationella tävlingar","Inside Curling · Acast","Hammy McMillan Jr. on the changing curling landscape and international competition"],
+  "kjetil-aamodt-toppidrettspodden": ["Kjetil André Aamodt om alpina karriären, träningen och OS-framgångarna","Toppidrettspodden · Acast","Kjetil André Aamodt on his alpine skiing career, training and Olympic success"],
+  "stig-andre-berge-gympodden": ["Stig-André Berge om brottarkarriären, träningen och motgångarna","Gympodden med Lasse&Fredrik · Acast","Stig-André Berge on his wrestling career, training and setbacks"],
   "olaf-tufte-gukild-johaug": ["Olaf Tufte om roddkarriären, motgångar och självförtroende","Gukild & Johaug · Acast","Olaf Tufte on his rowing career, setbacks and self-confidence"],
   "melissa-wu-where-do-we-begin": ["Melissa Wu om simhoppskarriären och OS-bronset i Tokyo","Where Do We Begin? · Acast","Melissa Wu on her diving career and Olympic bronze in Tokyo"],
   "ben-hebert-oh-come-on": ["Ben Hebert om curling och OS-guldet i Vancouver","Oh Come On · Acast","Ben Hebert on curling and Olympic gold in Vancouver"],
