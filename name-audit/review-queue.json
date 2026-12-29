@@ -106,18 +106,18 @@
         "punctuation_or_order_change"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "date": "2026-12-29",
-        "candidate": "Karoline Käfer",
         "attested_alternate": "Karoline Steringer",
         "birth_date": "1954-10-31",
+        "candidate": "Karoline Käfer",
+        "date": "2026-12-29",
+        "decision": "Keep open: external used name, birth name, DOB, AUT, athletics and 1972 scope corroborated. Exact raw ID scope not independently checked; no registry promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/64851",
           "https://www.krone.at/2952448"
-        ],
-        "decision": "Keep open: external used name, birth name, DOB, AUT, athletics and 1972 scope corroborated. Exact raw ID scope not independently checked; no registry promotion."
-      }
+        ]
+      },
+      "status": "open"
     },
     "AUT:83046": {
       "candidates": [
@@ -12580,5 +12580,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-29T17:38:19.369090+00:00"
+  "updated": "2026-12-29T18:24:14.220197+00:00"
 }
