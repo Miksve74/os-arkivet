@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["141055","Tennis",["FRA"],"Q186429","https://embed.acast.com/656e0dd4f95cc600123fc74b/660d64e28063cc0016d07c3a?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
+ ["141033","Tennis",["ARG"],"Q5274812","https://embed.acast.com/656e0dd4f95cc600123fc74b/69f74f068dd960ac619a683d?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
+ ["38530","Tennis",["FRA"],"Q258877","https://embed.acast.com/656e0dd4f95cc600123fc74b/69ee4275abe143da5b24ff20?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["55269","Tennis",["SWE"],"Q277802","https://embed.acast.com/656e0dd4f95cc600123fc74b/68e0c43459fa988cc471e22f?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["47635","Tennis",["GBR"],"Q221737","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a412a41cb67fc75ea826cfd?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["13924","Tennis",["CAN"],"Q439032","https://embed.acast.com/656e0dd4f95cc600123fc74b/6a1da251c1105f0d11f976b1?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
