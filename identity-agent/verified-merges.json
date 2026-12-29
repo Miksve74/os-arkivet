@@ -41400,6 +41400,110 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "138232",
+      "displayName": "Matthew Centrowitz, Jr.",
+      "sex": "M",
+      "birthDate": "1989-10-18",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126529",
+        "url": "https://www.olympedia.org/athletes/126529"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126529",
+          "evidence": "Unique identity with exact DOB, dimensions and certified Olympic event scopes; father is distinct."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/matthew-centrowitz",
+          "evidence": "Official national Olympic committee confirms career and three Games."
+        }
+      ],
+      "aliases": [
+        "Matthew Gerald \"Matt\" Centrowitz, Jr.",
+        "Matthew Gerald Centrowitz, Jr.",
+        "Matthew Centrowitz, Jr."
+      ],
+      "members": [
+        {
+          "id": "19335",
+          "names": [
+            "Matthew Gerald \"Matt\" Centrowitz, Jr."
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Athletics"
+            ],
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's 1,500 metres",
+              "age": "22.0",
+              "height": "176.0",
+              "weight": "65.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": ""
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's 1,500 metres",
+              "age": "26.0",
+              "height": "176.0",
+              "weight": "65.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "138232",
+          "names": [
+            "Matthew Centrowitz, Jr."
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics 1,500 metres, Men",
+              "age": "30.0",
+              "height": "176.0",
+              "weight": "65.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }
