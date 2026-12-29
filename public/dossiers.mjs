@@ -192,8 +192,8 @@ function profile(body,{records,games,name,summarize,city,venue,seasonName,loadDe
   const peak=groups.filter(g=>g.result.total).sort((a,b)=>b.result.total-a.result.total||b.result.g-a.result.g||b.result.s-a.result.s)[0]
   if(local?.curated?.text){
     const profileId=records[0]?.canonicalAthleteId||records[0]?.id
-    const leadNode=element('p','career-lead',(getLocale()==='en'?'Swedish source text: ':'')+local.curated.text);bio.before(leadNode)
-    if(getLocale()==='en')import('./profile-editorial-i18n.mjs').then(async mod=>{await mod.loadEnglishEditorial();if(leadNode.isConnected&&getLocale()==='en'){const lead=mod.editorialBrief(local.qid,[local.curated.text],'en',profileId);leadNode.textContent=(lead.language!=='en'?'Swedish source text: ':'')+(lead.paragraphs?.[0]??local.curated.text)}}).catch(()=>{})
+    const leadNode=element('p','career-lead',getLocale()==='en'?'Loading biography…':local.curated.text);bio.before(leadNode)
+    if(getLocale()==='en')import('./profile-editorial-i18n.mjs').then(async mod=>{await mod.loadEnglishEditorial();if(leadNode.isConnected&&getLocale()==='en'){const lead=mod.editorialBrief(local.qid,[local.curated.text],'en',profileId);leadNode.textContent=(lead.language!=='en'?'Swedish source text: ':'')+(lead.paragraphs?.[0]??local.curated.text)}}).catch(()=>{if(leadNode.isConnected&&getLocale()==='en')leadNode.textContent='Swedish source text: '+local.curated.text})
     bio.querySelector('.bioOpenText').textContent=t("Läs mer","Read more")
     bio.querySelector('.bioCloseText').textContent=t("Visa mindre","Show less")
   }

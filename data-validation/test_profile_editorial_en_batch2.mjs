@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {getLocale,setLocale} from '../public/i18n.mjs';
 import {editorialBrief,loadEnglishEditorial} from '../public/profile-editorial-i18n.mjs';
 import {englishEditorialById} from '../public/profile-editorial-en-batch2.mjs';
+import {englishEditorialLeadById} from '../public/profile-editorial-en-leads.mjs';
 import {topProfiles} from '../public/top-profiles.mjs';
 import {mount} from '../public/athlete-profile.js';
 setLocale('sv',{reload:false});
@@ -18,6 +19,19 @@ for(const [id,p] of Object.entries(englishEditorialById)){
  assert.equal(editorialBrief(p.qid,[...p.sv,'edited'],'en',id).language,'sv');
  assert.equal(p.sv.length,p.en.length);
 }
+// Every authored profile introduction must resolve to reviewed English after loading.
+const withLeads=Object.entries(topProfiles).filter(([,p])=>p.curated?.text);
+assert.equal(withLeads.length,Object.keys(englishEditorialLeadById).length);
+for(const [id,p] of withLeads){
+ const entry=englishEditorialLeadById[id];
+ assert(entry,id);assert.deepEqual(entry.sv,[p.curated.text],id);assert.equal(entry.qid,p.qid||null,id);
+ assert.deepEqual(editorialBrief(p.qid,entry.sv,'en',id),{language:'en',paragraphs:entry.en},id);
+ assert.deepEqual(editorialBrief(p.qid,entry.sv,'sv',id),{language:'sv',paragraphs:entry.sv},id);
+ assert.equal(editorialBrief(p.qid,entry.sv,'en','not-the-same-id').language,'sv',id);
+ assert.equal(editorialBrief('Q0000000',entry.sv,'en',id).language,'sv',id);
+ assert.equal(editorialBrief(p.qid,[entry.sv[0]+'!'],'en',id).language,'sv',id);
+}
+assert(englishEditorialLeadById['94406'].en[0].includes('eight gold medals'));
 class El{
  constructor(tag='div'){this.tag=tag;this.children=[];this.isConnected=true;this.classList={contains:()=>false,add(){},remove(){}};this.attrs=new Map();this.dataset={};this.ownText='';this.listeners={};}
  set textContent(v){this.ownText=String(v);this.children=[];}get textContent(){return this.ownText+this.children.map(n=>n.textContent).join('');}

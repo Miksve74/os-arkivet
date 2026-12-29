@@ -257,17 +257,19 @@ const photoCredits=Object.freeze({
   "Wikimedia Commons · förminskad bild": "Wikimedia Commons · resized image",
   "Agence Rol, 24 maj 1913 · Bibliothèque nationale de France, Rol 29779": "Agence Rol, 24 May 1913 · Bibliothèque nationale de France, Rol 29779"
 });
-let englishById=null,englishPromise=null;
+let englishById=null,englishLeadById=null,englishPromise=null;
 export async function loadEnglishEditorial(){
  if(getLocale()!=='en')return false;
  if(englishById)return true;
- if(!englishPromise)englishPromise=import('./profile-editorial-en-batch2.mjs').then(mod=>{englishById=mod.englishEditorialById;return true;}).catch(()=>{englishPromise=null;return false;});
+ if(!englishPromise)englishPromise=Promise.all([import('./profile-editorial-en-batch2.mjs'),import('./profile-editorial-en-leads.mjs')]).then(([mod,leads])=>{englishById=mod.englishEditorialById;englishLeadById=leads.englishEditorialLeadById;return true;}).catch(()=>{englishPromise=null;return false;});
  return englishPromise;
 }
 export function editorialBrief(qid,paragraphs,locale=getLocale(),profileId){
  const byId=englishById?.[String(profileId||'')];
+ const leadById=englishLeadById?.[String(profileId||'')];
  const exact=byId&&byId.qid===(qid||null)?byId:null;
- const entries=[exact,englishEditorialBriefs[qid]];
+ const exactLead=leadById&&leadById.qid===(qid||null)?leadById:null;
+ const entries=[exact,exactLead,englishEditorialBriefs[qid]];
  const entry=entries.find(x=>x&&Array.isArray(x.sv)&&Array.isArray(x.en)&&Array.isArray(paragraphs)&&paragraphs.length===x.sv.length&&paragraphs.every((p,i)=>p===x.sv[i]));
  return locale==='en'&&entry?{language:'en',paragraphs:entry.en}:{language:'sv',paragraphs};
 }
