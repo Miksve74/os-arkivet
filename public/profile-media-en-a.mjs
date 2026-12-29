@@ -15,7 +15,6 @@ export const englishProfileMediaA=Object.freeze({
     "Short Track Talk · Acast",
     "Filippo Colombo on his mountain biking career"
   ],
-
   "mona-mitterwallner-short-track-talk": [
     "Mona Mitterwallner om mountainbike och vägen till världseliten",
     "Short Track Talk · Acast",
@@ -111,7 +110,6 @@ export const englishProfileMediaA=Object.freeze({
     "Runners FM · Acast",
     "Morgan Pearson on his road to triathlon and two Olympic silver medals"
   ],
-
   "hannah-miley-refreshing-change": [
     "Hannah Miley om tre OS, simkarriären och livet efter elitidrotten",
     "The Refreshing Change Podcast · Acast",
@@ -986,5 +984,505 @@ export const englishProfileMediaA=Object.freeze({
     "Sarah Sjöström om livet som elitsimmare",
     "Simma Lugnt · Acast",
     "Sarah Sjöström on life as an elite swimmer"
+  ],
+  "ljubomir-vranjes-avkast": [
+    "Ljubomir Vranjes i ett samtal om handboll",
+    "AVKAST – handbollspodden · Acast",
+    "Ljubomir Vranjes in conversation about handball"
+  ],
+  "linnea-torstenson-avkast": [
+    "Linnea Torstenson i ett samtal om handboll",
+    "AVKAST – handbollspodden · Acast",
+    "Linnea Torstenson in conversation about handball"
+  ],
+  "tobias-karlsson-jim-gottfridsson-avkast": [
+    "Tobias Karlsson och Jim Gottfridsson om handboll",
+    "AVKAST – handbollspodden · Acast",
+    "Tobias Karlsson and Jim Gottfridsson on handball"
+  ],
+  "gael-monfils-tennis-insider": [
+    "Gaël Monfils om tenniskarriären, drivkraften och livet utanför banan",
+    "Tennis Insider Club · Acast",
+    "Gaël Monfils on his tennis career, motivation and life off the court"
+  ],
+  "diego-schwartzman-tennis-insider": [
+    "Diego Schwartzman om tenniskarriären, tävlingspress och beslutet att sluta",
+    "Tennis Insider Club · Acast",
+    "Diego Schwartzman on his tennis career, competitive pressure and the decision to retire"
+  ],
+  "caroline-garcia-tennis-insider": [
+    "Caroline Garcia om tenniskarriären, pressen och vad hon skulle göra annorlunda",
+    "Tennis Insider Club · Acast",
+    "Caroline Garcia on her tennis career, pressure and what she would do differently"
+  ],
+  "thomas-johansson-tennis-insider": [
+    "Thomas Johansson om segern i Australian Open, tenniskarriären och tränarskapet",
+    "Tennis Insider Club · Acast",
+    "Thomas Johansson on winning the Australian Open, his tennis career and coaching"
+  ],
+  "tim-henman-tennis-insider": [
+    "Tim Henman om Wimbledon, förväntningar och livet på tennistouren",
+    "Tennis Insider Club · Acast",
+    "Tim Henman on Wimbledon, expectations and life on the tennis tour"
+  ],
+  "eugenie-bouchard-tennis-insider": [
+    "Eugenie Bouchard om tenniskarriären och beslutet att sluta",
+    "Tennis Insider Club · Acast",
+    "Eugenie Bouchard on her tennis career and the decision to retire"
+  ],
+  "madison-keys-tennis-insider": [
+    "Madison Keys om vägen till sin första Grand Slam-seger och att hantera press",
+    "Tennis Insider Club · Acast",
+    "Madison Keys on her journey to her first Grand Slam title and handling pressure"
+  ],
+  "per-erik-eklund-db-hockey": [
+    "Per-Erik Eklund om karriären i AIK och Philadelphia Flyers",
+    "DB Hockey Podcast · Acast",
+    "Per-Erik Eklund on his career at AIK and the Philadelphia Flyers"
+  ],
+  "johnny-oduya-db-hockey": [
+    "Johnny Oduya om ishockeykarriären och livet som NHL-spelare",
+    "DB Hockey Podcast · Acast",
+    "Johnny Oduya on his ice hockey career and life as an NHL player"
+  ],
+  "rasmus-dahlin-db-hockey": [
+    "Rasmus Dahlin om drivkraft, prestation och utveckling i ishockeyn",
+    "DB Hockey Podcast · Acast",
+    "Rasmus Dahlin on motivation, performance and development in ice hockey"
+  ],
+  "jesper-bratt-db-hockey": [
+    "Jesper Bratt om vägen till NHL, utveckling och beslutsamhet",
+    "DB Hockey Podcast · Acast",
+    "Jesper Bratt on the road to the NHL, development and determination"
+  ],
+  "leif-rohlin-femtefemman": [
+    "Leif Rohlin om hockeykarriären i Västerås och NHL",
+    "Femtefemman · Acast",
+    "Leif Rohlin on his hockey career in Västerås and the NHL"
+  ],
+  "niklas-kronwall-db-hockey": [
+    "Niklas Kronwall om hockeykarriären och att bygga en vinnande lagkultur",
+    "DB Hockey Podcast · Acast",
+    "Niklas Kronwall on his hockey career and building a winning team culture"
+  ],
+  "mikael-samuelsson-db-hockey": [
+    "Mikael Samuelsson om NHL-karriären och arbetet med spelarutveckling",
+    "DB Hockey Podcast · Acast",
+    "Mikael Samuelsson on his NHL career and work in player development"
+  ],
+  "matt-weston-sports-initiative": [
+    "Matt Weston om OS i Peking och mental förberedelse inför tävlingar",
+    "The Sports Initiative Podcast · Acast",
+    "Matt Weston on the Beijing Olympics and mental preparation for competition"
+  ],
+  "vesteinn-hafsteinsson-great-coaches": [
+    "Vésteinn Hafsteinsson om diskuskastning och erfarenheterna som elittränare",
+    "The Great Coaches: Leadership & Life · Acast",
+    "Vésteinn Hafsteinsson on discus throwing and his experiences as an elite coach"
+  ],
+  "ryan-hall-dom-harvey": [
+    "Ryan Hall om maratonkarriären, två OS och livet som tränare",
+    "The Dom Harvey Podcast · Acast",
+    "Ryan Hall on his marathon career, two Olympics and life as a coach"
+  ],
+  "cheavon-clarke-fighting-on-the-inside": [
+    "Cheavon Clarke om boxningskarriären och vägen från Jamaica till Storbritannien",
+    "Fighting On The Inside · Acast",
+    "Cheavon Clarke on his boxing career and his journey from Jamaica to Great Britain"
+  ],
+  "natasha-jonas-raw-eurosport": [
+    "Natasha Jonas och Jane Couch om kvinnors väg in i boxningen",
+    "Raw · Eurosport · Acast",
+    "Natasha Jonas and Jane Couch on women’s journey into boxing"
+  ],
+  "frazer-clarke-fighting-on-the-inside": [
+    "Frazer Clarke om OS-bronset i Tokyo och övergången till proffsboxning",
+    "Fighting On The Inside · Acast",
+    "Frazer Clarke on Olympic bronze in Tokyo and turning professional"
+  ],
+  "matt-wilson-diving-deep": [
+    "Matt Wilson om simkarriären och att hantera tävlingspress",
+    "Diving Deep With Sam Fricker · Acast",
+    "Matt Wilson on his swimming career and handling competitive pressure"
+  ],
+  "brock-motum-unwrapped": [
+    "Brock Motum om basketkarriären i Europa och Japan",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Brock Motum on his basketball career in Europe and Japan"
+  ],
+  "sam-mackinnon-unwrapped": [
+    "Sam MacKinnon om tränarrollen i Southside Flyers",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Sam MacKinnon on his coaching role with the Southside Flyers"
+  ],
+  "zali-steggall-diving-deep": [
+    "Zali Steggall om slalomkarriären och livet efter elitidrotten",
+    "Diving Deep With Sam Fricker · Acast",
+    "Zali Steggall on her slalom career and life after elite sport"
+  ],
+  "isobel-borlase-unwrapped": [
+    "Isobel Borlase om klubbsäsongen och Australiens basketlandslag inför Paris",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Isobel Borlase on the club season and Australia’s basketball team ahead of Paris"
+  ],
+  "jade-melbourne-unwrapped": [
+    "Jade Melbourne om basketkarriären och vägen till Paris-OS",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Jade Melbourne on her basketball career and path to the Paris Olympics"
+  ],
+  "lauren-jackson-uninterrupted": [
+    "Lauren Jackson om comebacken i basket vid 41 års ålder",
+    "Uninterrupted · Acast",
+    "Lauren Jackson on her basketball comeback at the age of 41"
+  ],
+  "luc-longley-unwrapped": [
+    "Luc Longley om NBA-karriären och Australiens basketlandslag",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Luc Longley on his NBA career and Australia’s national basketball team"
+  ],
+  "david-andersen-unwrapped": [
+    "David Andersen om sin basketkarriär",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "David Andersen on his basketball career"
+  ],
+  "jemima-montag-women-of-influence": [
+    "Jemima Montag om OS-bronsen i Paris och karriären i gång",
+    "The Women of Influence Podcast with Kate Meade · Acast",
+    "Jemima Montag on her Olympic bronzes in Paris and race walking career"
+  ],
+  "chris-anstey-unwrapped": [
+    "Chris Anstey om australisk basket och nästa generation",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Chris Anstey on Australian basketball and the next generation"
+  ],
+  "andrew-bogut-unwrapped": [
+    "Andrew Bogut om basketkarriären och den australiska basketsporten",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Andrew Bogut on his basketball career and Australian basketball"
+  ],
+  "brad-newley-unwrapped": [
+    "Brad Newley om basketkarriären och pensioneringen",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Brad Newley on his basketball career and retirement"
+  ],
+  "patty-mills-no-turning-back": [
+    "Patty Mills om Australiens historiska basketbrons i Tokyo",
+    "No Turning Back: Tokyo 2020 · 7NEWS · Acast",
+    "Patty Mills on Australia’s historic basketball bronze in Tokyo"
+  ],
+  "nick-kay-unwrapped": [
+    "Nick Kay om karriären, OS-bronset och Australiens basketlandslag",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Nick Kay on his career, Olympic bronze and Australia’s national basketball team"
+  ],
+  "cayla-george-unwrapped": [
+    "Cayla George om OS-bronset i Paris och karriären i basket",
+    "Unwrapped: The Pick and Roll Podcast · Acast",
+    "Cayla George on Olympic bronze in Paris and her basketball career"
+  ],
+  "kaitlin-shave-qld-rugby": [
+    "Kaitlin Shave om vägen till Paris-OS i rugbysjua och återhämtningen efter knäskadan",
+    "The QLD Rugby Podcast · Acast",
+    "Kaitlin Shave on her journey to Olympic rugby sevens in Paris and recovery from a knee injury"
+  ],
+  "sami-kennedy-sim-challenges": [
+    "Sami Kennedy-Sim om sin väg tillbaka till OS efter en stroke",
+    "Challenges That Change Us · Acast",
+    "Sami Kennedy-Sim on her return to the Olympics after a stroke"
+  ],
+  "dave-ryding-unspoken-bravery": [
+    "Dave Ryding om uthållighet och en lång alpin karriär",
+    "Unspoken Bravery · Acast",
+    "Dave Ryding on perseverance and a long alpine skiing career"
+  ],
+  "britt-phelan-unspoken-bravery": [
+    "Britt Phelan om att våga misslyckas och karriären i skicross",
+    "Unspoken Bravery · Acast",
+    "Britt Phelan on daring to fail and her ski cross career"
+  ],
+  "chemmy-alcott-alpha-talks": [
+    "Chemmy Alcott om fyra vinter-OS och den alpina karriären",
+    "The Alpha Talks Show · Acast",
+    "Chemmy Alcott on four Winter Olympics and her alpine skiing career"
+  ],
+  "justin-lamoureux-dark-starts": [
+    "Justin Lamoureux om sin snowboardkarriär och två vinter-OS",
+    "Dark Starts Backcountry Splitboard Podcast · Acast",
+    "Justin Lamoureux on his snowboarding career and two Winter Olympics"
+  ],
+  "britt-richardson-unspoken-bravery": [
+    "Britt Richardson om vägen in i det kanadensiska alpina landslaget",
+    "Unspoken Bravery · Acast",
+    "Britt Richardson on her path into Canada’s alpine skiing team"
+  ],
+  "devon-kershaw-unspoken-bravery": [
+    "Devon Kershaw om fyra OS och karriären i längdskidåkning",
+    "Unspoken Bravery · Acast",
+    "Devon Kershaw on four Olympics and his cross-country skiing career"
+  ],
+  "valerie-grenier-unspoken-bravery": [
+    "Valérie Grenier om erfarenheter från alpin skidåkning och vattenskidor",
+    "Unspoken Bravery · Acast",
+    "Valérie Grenier on her experiences in alpine skiing and water skiing"
+  ],
+  "sarah-cook-swing-of-things": [
+    "Sarah Cook om vägen från roddare till ledare för australisk rodd",
+    "The Swing Of Things · USRowing · Acast",
+    "Sarah Cook on her journey from rower to a leader in Australian rowing"
+  ],
+  "meghan-oleary-swing-of-things": [
+    "Meghan O’Leary och Clark Dean om förberedelserna inför OS i Tokyo",
+    "The Swing Of Things · USRowing · Acast",
+    "Meghan O’Leary and Clark Dean on preparing for the Tokyo Olympics"
+  ],
+  "charlotte-dujardin-horse-and-hound": [
+    "Charlotte Dujardin om sina främsta dressyrhästar",
+    "The Horse & Hound Podcast · Acast",
+    "Charlotte Dujardin on her leading dressage horses"
+  ],
+  "andrew-nicholson-horse-and-hound": [
+    "Andrew Nicholson om karriären och segrarna i Burghley",
+    "The Horse & Hound Podcast · Acast",
+    "Andrew Nicholson on his career and victories at Burghley"
+  ],
+  "billy-twomey-horse-and-hound": [
+    "Billy Twomey om OS i London och karriären som hoppryttare",
+    "The Horse & Hound Podcast · Acast",
+    "Billy Twomey on the London Olympics and his showjumping career"
+  ],
+  "lauren-nicholson-horse-and-hound": [
+    "Lauren Nicholson om sin väg från stallet till OS",
+    "The Horse & Hound Podcast · Acast",
+    "Lauren Nicholson on her journey from the stables to the Olympics"
+  ],
+  "nicola-wilson-horse-and-hound": [
+    "Nicola Wilson om sina främsta hästar och fälttävlanskarriären",
+    "The Horse & Hound Podcast · Acast",
+    "Nicola Wilson on her leading horses and eventing career"
+  ],
+  "tina-cook-horse-and-hound": [
+    "Tina Cook om sin OS-debut i Hongkong 2008",
+    "The Horse & Hound Podcast · Acast",
+    "Tina Cook on her Olympic debut in Hong Kong in 2008"
+  ],
+  "cian-oconnor-horse-and-hound": [
+    "Cian O’Connor om förberedelserna inför OS i Tokyo",
+    "The Horse & Hound Podcast · Acast",
+    "Cian O’Connor on preparing for the Tokyo Olympics"
+  ],
+  "jessica-von-bredow-werndl-horse-and-hound": [
+    "Jessica von Bredow-Werndl om pressen bakom OS-gulden i Tokyo",
+    "The Horse & Hound Podcast · Acast",
+    "Jessica von Bredow-Werndl on the pressure behind Olympic gold in Tokyo"
+  ],
+  "tom-mcewen-horse-and-hound": [
+    "Tom McEwen om OS-guldet och silvret i Tokyo",
+    "The Horse & Hound Podcast · Acast",
+    "Tom McEwen on Olympic gold and silver in Tokyo"
+  ],
+  "kitty-king-horse-and-hound": [
+    "Kitty King om sina främsta hästar och fälttävlanskarriären",
+    "The Horse & Hound Podcast · Acast",
+    "Kitty King on her top horses and her eventing career"
+  ],
+  "liz-halliday-sharp-horse-and-hound": [
+    "Liz Halliday-Sharp om vägen till internationell fälttävlan",
+    "The Horse & Hound Podcast · Acast",
+    "Liz Halliday-Sharp on her journey into international eventing"
+  ],
+  "john-whitaker-horse-and-hound": [
+    "John Whitaker om hoppsportens stora segrar och minnen från karriären",
+    "The Horse & Hound Podcast · Acast",
+    "John Whitaker on showjumping victories and memories from his career"
+  ],
+  "michael-whitaker-horse-and-hound": [
+    "Michael Whitaker om sin legendariska häst Monsanta",
+    "The Horse & Hound Podcast · Acast",
+    "Michael Whitaker on his legendary horse Monsanta"
+  ],
+  "harry-charles-horse-and-hound": [
+    "Harry Charles om genombrottet och pappa Peters betydelse för karriären",
+    "The Horse & Hound Podcast · Acast",
+    "Harry Charles on his breakthrough and his father Peter’s influence on his career"
+  ],
+  "lucinda-green-horse-and-hound": [
+    "Lucinda Green om fälttävlans utveckling och minnen från karriären",
+    "The Horse & Hound Podcast · Acast",
+    "Lucinda Green on the evolution of eventing and memories from her career"
+  ],
+  "jeanette-brakewell-horse-and-hound": [
+    "Jeanette Brakewell om mästerskapsminnen med hästen Over To You",
+    "The Horse & Hound Podcast · Acast",
+    "Jeanette Brakewell on championship memories with her horse Over To You"
+  ],
+  "emile-faurie-horse-and-hound": [
+    "Emile Faurie om sin långa karriär inom dressyr",
+    "The Horse & Hound Podcast · Acast",
+    "Emile Faurie on his long career in dressage"
+  ],
+  "alex-hua-tian-horse-and-hound": [
+    "Alex Hua Tian om OS-debuten i Peking och Kinas första fälttävlanslag",
+    "The Horse & Hound Podcast · Acast",
+    "Alex Hua Tian on his Olympic debut in Beijing and China’s first eventing team"
+  ],
+  "ben-maher-horse-and-hound": [
+    "Ben Maher om hästarna som formade hans olympiska karriär",
+    "The Horse & Hound Podcast · Acast",
+    "Ben Maher on the horses that shaped his Olympic career"
+  ],
+  "ian-stark-horse-and-hound": [
+    "Ian Stark om karriären i fälttävlan och sina favorithästar",
+    "The Horse & Hound Podcast · Acast",
+    "Ian Stark on his eventing career and favourite horses"
+  ],
+  "virginia-elliott-horse-and-hound": [
+    "Virginia ”Ginny” Elliott om minnena med mästarhästen Priceless",
+    "The Horse & Hound Podcast · Acast",
+    "Virginia “Ginny” Elliott on memories of champion horse Priceless"
+  ],
+  "nick-skelton-horse-and-hound": [
+    "Nick Skelton om hästarna som formade hans olympiska karriär",
+    "The Horse & Hound Podcast · Acast",
+    "Nick Skelton on the horses that shaped his Olympic career"
+  ],
+  "david-broome-horse-and-hound": [
+    "David Broome om OS-bronset på hästen Mister Softee",
+    "The Horse & Hound Podcast · Acast",
+    "David Broome on Olympic bronze with his horse Mister Softee"
+  ],
+  "pippa-funnell-horse-and-hound": [
+    "Pippa Funnell om fälttävlan och relationen till unga hästar",
+    "The Horse & Hound Podcast · Acast",
+    "Pippa Funnell on eventing and building relationships with young horses"
+  ],
+  "geoff-billington-horse-and-hound": [
+    "Geoff Billington om hoppsportens stora segrar och olympiska minnen",
+    "The Horse & Hound Podcast · Acast",
+    "Geoff Billington on showjumping victories and Olympic memories"
+  ],
+  "lottie-fry-horse-and-hound": [
+    "Lottie Fry om VM-gulden i dressyr och hästen Glamourdale",
+    "The Horse & Hound Podcast · Acast",
+    "Lottie Fry on her world dressage titles and her horse Glamourdale"
+  ],
+  "spencer-wilton-horse-and-hound": [
+    "Spencer Wilton om OS-silvret i Rio och livet som dressyrryttare",
+    "The Horse & Hound Podcast · Acast",
+    "Spencer Wilton on Olympic silver in Rio and life as a dressage rider"
+  ],
+  "caroline-powell-horse-and-hound": [
+    "Caroline Powell om segern i Burghley med hästen Lenamore",
+    "The Horse & Hound Podcast · Acast",
+    "Caroline Powell on winning Burghley with her horse Lenamore"
+  ],
+  "boyd-martin-horse-and-hound": [
+    "Boyd Martin om fälttävlan och förberedelserna för Kentucky",
+    "The Horse & Hound Podcast · Acast",
+    "Boyd Martin on eventing and preparing for Kentucky"
+  ],
+  "carl-hester-horse-and-hound": [
+    "Carl Hester om sitt 13:e EM och framtidsplanerna",
+    "The Horse & Hound Podcast · Acast",
+    "Carl Hester on his 13th European Championships and future plans"
+  ],
+  "sam-watson-horse-and-hound": [
+    "Sam Watson om fälttävlanskarriären och dataanalys inom ridsporten",
+    "The Horse & Hound Podcast · Acast",
+    "Sam Watson on his eventing career and data analysis in equestrian sport"
+  ],
+  "tim-price-horse-and-hound": [
+    "Tim Price om fälttävlan och framgångarna i Badminton och Kentucky",
+    "The Horse & Hound Podcast · Acast",
+    "Tim Price on eventing and his successes at Badminton and Kentucky"
+  ],
+  "gemma-stevens-horse-and-hound": [
+    "Gemma Stevens om segern i Burghley och karriären inom fälttävlan",
+    "The Horse & Hound Podcast · Acast",
+    "Gemma Stevens on winning Burghley and her eventing career"
+  ],
+  "richard-davison-horse-and-hound": [
+    "Richard Davison om sin dressyrkarriär och förväntningarna inför Paris-OS",
+    "The Horse & Hound Podcast · Acast",
+    "Richard Davison on his dressage career and his expectations ahead of the Paris Olympics"
+  ],
+  "laura-tomlinson-horse-and-hound": [
+    "Laura Tomlinson om dressyr, nya hästar och livet som elitryttare",
+    "The Horse & Hound Podcast · Acast",
+    "Laura Tomlinson on dressage, new horses and life as an elite rider"
+  ],
+  "becky-moody-horse-and-hound": [
+    "Becky Moody om världscupsegern i dressyr och hästen Jagerbomb",
+    "The Horse & Hound Podcast · Acast",
+    "Becky Moody on her dressage World Cup victory and her horse Jagerbomb"
+  ],
+  "maeve-kyle-irish-examiner": [
+    "Historien om Maeve Kyle, Irlands första kvinnliga OS-friidrottare",
+    "The Deirdre O’Shaughnessy Podcast · Acast",
+    "The story of Maeve Kyle, Ireland’s first female Olympic track and field athlete"
+  ],
+  "sam-gaze-short-track-talk": [
+    "Sam Gaze om mountainbike och vägen till VM-guld",
+    "Short Track Talk · Acast",
+    "Sam Gaze on mountain biking and his path to a world title"
+  ],
+  "mateusz-kusznierewicz-sail-world": [
+    "Mateusz Kusznierewicz om OS-guldet i Atlanta och seglingskarriären",
+    "Sail-World.com · Acast",
+    "Mateusz Kusznierewicz on Olympic gold in Atlanta and his sailing career"
+  ],
+  "andy-beadsworth-sail-world": [
+    "Andy Beadsworth om olympisk segling och livet som seglare",
+    "Sail-World.com · Acast",
+    "Andy Beadsworth on Olympic sailing and life as a sailor"
+  ],
+  "hamish-pepper-sail-world": [
+    "Hamish Pepper om olympisk segling och Team New Zealand",
+    "Sail-World.com · Acast",
+    "Hamish Pepper on Olympic sailing and Team New Zealand"
+  ],
+  "luke-patience-sail-world": [
+    "Luke Patience om vägen till olympisk segling och uppskjutna Tokyo-OS",
+    "Sail-World.com · Acast",
+    "Luke Patience on his path to Olympic sailing and the postponed Tokyo Games"
+  ],
+  "yana-belomoina-short-track-talk": [
+    "Yana Belomoina om mountainbike och en utmanande säsong",
+    "Short Track Talk · Acast",
+    "Yana Belomoina on mountain biking and a challenging season"
+  ],
+  "kelsey-mitchell-short-track-talk": [
+    "Kelsey Mitchell om bancykling, OS-guldet och framtidsmål",
+    "Short Track Talk · Acast",
+    "Kelsey Mitchell on track cycling, Olympic gold and future goals"
+  ],
+  "malene-degn-short-track-talk": [
+    "Malene Degn om sin karriär inom mountainbike",
+    "Short Track Talk · Acast",
+    "Malene Degn on her mountain biking career"
+  ],
+  "niamh-fisher-black-short-track-talk": [
+    "Niamh Fisher-Black om landsvägscykling och sin utveckling som proffs",
+    "Short Track Talk · Acast",
+    "Niamh Fisher-Black on road cycling and her development as a professional"
+  ],
+  "caroline-bohe-short-track-talk": [
+    "Caroline Bohé om mountainbike och tävling på världsnivå",
+    "Short Track Talk · Acast",
+    "Caroline Bohé on mountain biking and competing at world level"
+  ],
+  "savilia-blunk-short-track-talk": [
+    "Savilia Blunk om cykelkarriären och livet som mountainbikeproffs",
+    "Short Track Talk · Acast",
+    "Savilia Blunk on her cycling career and life as a professional mountain biker"
+  ],
+  "kim-cadzow-short-track-talk": [
+    "Kim Cadzow om landsvägscykling och de första vårklassikerna",
+    "Short Track Talk · Acast",
+    "Kim Cadzow on road cycling and her first spring classics"
+  ],
+  "maggie-coles-lyster-short-track-talk": [
+    "Maggie Coles-Lyster om bancykling, VM och framtidsmål",
+    "Short Track Talk · Acast",
+    "Maggie Coles-Lyster on track cycling, the World Championships and future goals"
   ]
 });
