@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["153817","Basketball",["AUS"],"Q270653","https://embed.acast.com/e19ddd59-6a7c-48ff-9422-4464825162c6/63339f50e42f280013b77ebc",undefined,"Engelska"],
+ ["71228","Basketball",["AUS"],"Q705993","https://embed.acast.com/657762d432da910012829a04/65c4083a73ba2f001628dcbf",undefined,"Engelska"],
+ ["3711","Basketball",["AUS"],"Q363409","https://embed.acast.com/657762d432da910012829a04/675aadf72c1cd897f6e4819c",undefined,"Engelska"],
+ ["139304","Athletics",["AUS"],"Q51631394","https://embed.acast.com/69fe6bbf2ba0ef2cca063069/6add3ecf296f30f8e3588cbc?bgColor=424b5a&accentColor=F0F2F5",undefined,"Engelska"],
  ["4474","Basketball",["AUS"],"Q1076942","https://embed.acast.com/657762d432da910012829a04/66ecb452e72fd4be29c6c9e9",undefined,"Engelska"],
  ["12795","Basketball",["AUS"],"Q311546","https://embed.acast.com/657762d432da910012829a04/66f520c5ae48e0cfdb0a20ff",undefined,"Engelska"],
  ["85573","Basketball",["AUS"],"Q528585","https://embed.acast.com/657762d432da910012829a04/667d1db7c53804ed0e21a62e",undefined,"Engelska"],
