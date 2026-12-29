@@ -131,6 +131,10 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["31847","Ice Hockey",["SWE"],"Q2069848","https://embed.acast.com/654e19c86b767e0012aba5b1/6a43ac883fa89e3338062437",undefined,"Svenska"],
+ ["88040","Ice Hockey",["SWE"],"Q1702376","https://embed.acast.com/654e19c86b767e0012aba5b1/680135ffde8fc01dcf73fb29",undefined,"Svenska"],
+ ["149886","Ice Hockey",["SWE"],"Q27839454","https://embed.acast.com/654e19c86b767e0012aba5b1/6a8216a103af5e222ad0e161",undefined,"Svenska"],
+ ["155585","Ice Hockey",["SWE"],"Q30229860","https://embed.acast.com/654e19c86b767e0012aba5b1/66c4edf0b6f1efc262c63d39",undefined,"Svenska"],
  ["102026","Ice Hockey",["SWE"],"Q403372","https://embed.acast.com/9881476d-e25f-4b4f-8dfc-dfcc11d27de1/619eacaaa29d8f0012ee4049?bgColor=61486c&accentColor=F0F2F5",undefined,"Svenska"],
  ["64265","Ice Hockey",["SWE"],"Q722939","https://embed.acast.com/654e19c86b767e0012aba5b1/69275a75e85b4ee0f92fcb88",undefined,"Svenska"],
  ["105077","Ice Hockey",["SWE"],"Q707335","https://embed.acast.com/654e19c86b767e0012aba5b1/6718e6a630187dfb6cbca91d",undefined,"Svenska"],
