@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["140163","Swimming",["AUS"],"Q33707439","https://embed.acast.com/656aff1e61088c00125c3851/656ba97a7f441e0012f554bd?bgColor=424b5a&accentColor=F0F2F5",undefined,"Engelska"],
+ ["82545","Basketball",["AUS"],"Q15156917","https://embed.acast.com/657762d432da910012829a04/65fbf8828c676f00168200c5",undefined,"Engelska"],
+ ["73069","Basketball",["AUS"],"Q3470513","https://embed.acast.com/657762d432da910012829a04/6a06b3aaefd1f558b06f59f4",undefined,"Engelska"],
  ["114733","Alpine Skiing",["AUS"],"Q145103","https://embed.acast.com/656aff1e61088c00125c3851/681c2aee5acb8b715ff3f7a8?bgColor=424b5a&accentColor=F0F2F5",undefined,"Engelska"],
  ["153816","Basketball",["AUS"],"Q124216554","https://embed.acast.com/657762d432da910012829a04/65f17ea397e38a001637a21b",undefined,"Engelska"],
  ["153813","Basketball",["AUS"],"Q110183553","https://embed.acast.com/657762d432da910012829a04/65e83a0bc5e7790016a756f7",undefined,"Engelska"],
