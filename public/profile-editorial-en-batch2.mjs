@@ -1,6 +1,9 @@
 // Local editorial translations only; exact archive ID, QID (including null) and Swedish paragraph equality required.
 // This sidecar is loaded on demand only for English profile presentation.
 export const englishEditorialById=Object.freeze({
+  "151594": {"qid":"Q581693","sv":["Svensk handbollsspelare som tog OS-silver i London 2012 och deltog även i Tokyo 2020."],"en":["Swedish handball player who won Olympic silver at London 2012 and also competed at Tokyo 2020."]},
+  "47438": {"qid":"Q5125005","sv":["Svensk handbollsmålvakt som deltog i OS i Los Angeles 1984 och Seoul 1988, där Sverige slutade femma båda gångerna."],"en":["Swedish handball goalkeeper who competed at Los Angeles 1984 and Seoul 1988, with Sweden finishing fifth on both occasions."]},
+  "56914": {"qid":"Q580491","sv":["Svensk handbollsspelare som tog OS-silver i London 2012."],"en":["Swedish handball player who won Olympic silver at London 2012."]},
   "25": {
     "qid": "Q4721616",
     "sv": [

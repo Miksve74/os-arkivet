@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["151594","Handball",["SWE"],"Q581693","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/87a12a37-2b7f-4b97-8133-8bd1e5d19e15",undefined,"Svenska"],
+ ["47438","Handball",["SWE"],"Q5125005","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/51c52fb9-e474-4d04-9e58-5c7dbeba0fc5",undefined,"Svenska"],
+ ["56914","Handball",["SWE"],"Q580491","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/8c7e24fb-cae0-4bf3-a2b6-7973bf9215c5",undefined,"Svenska"],
  ["127604","Handball",["SWE"],"Q1338811","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/d774a088-e5d8-4e1d-9607-b6d5eb882f51",undefined,"Svenska"],
  ["121329","Handball",["SWE"],"Q456895","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/4184ced3-3d9c-43b9-850b-fbc2afa1a41b",undefined,"Svenska"],
  ["57655","Handball",["SWE"],"Q579683","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/1ba7fe65-5d89-4b4c-a945-ad2f73b17a5c",undefined,"Svenska"],

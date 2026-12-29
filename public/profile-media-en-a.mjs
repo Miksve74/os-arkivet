@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "niclas-ekberg-avkast": ["Niclas Ekberg om handboll och OS-kvalet 2016","AVKAST – handbollspodden · Acast","Niclas Ekberg on handball and Olympic qualification in 2016"],
+  "claes-hellgren-avkast": ["Claes Hellgren om handbollens främsta spelare genom tiderna","AVKAST – handbollspodden · Acast","Claes Hellgren on handball's greatest players of all time"],
+  "jonas-kallman-avkast": ["Jonas Källman och handbollspanelen om OS-kval och kvartsfinaler","AVKAST – handbollspodden · Acast","Jonas Källman and the handball panel on Olympic qualification and quarter-finals"],
   "alessandra-keller-short-track-talk": [
     "Alessandra Keller om mountainbike och vägen till världscupen",
     "Short Track Talk · Acast",
