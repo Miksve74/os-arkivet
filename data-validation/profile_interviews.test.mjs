@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["136271","Freestyle Skiing",["AUS"],"Q7409369","https://embed.acast.com/624a4a024a85240012f497d4/64095d3b72ee790011647d78",undefined,"Engelska"],
+ ["135696","Alpine Skiing",["GBR"],"Q1176441","https://embed.acast.com/61544772c9076600111f522d/632d97b36f53290013a58df5",undefined,"Engelska"],
+ ["136266","Alpine Skiing",["CAN"],"Q217532","https://embed.acast.com/61544772c9076600111f522d/617fafb076fb34001333ef89",undefined,"Engelska"],
+ ["136266","Freestyle Skiing",["CAN"],"Q217532","https://embed.acast.com/61544772c9076600111f522d/617fafb076fb34001333ef89",undefined,"Engelska"],
+ ["2414","Alpine Skiing",["GBR"],"Q272207","https://embed.acast.com/64ab9dc16359300011771d21/64db229173cfc0001148a999",undefined,"Engelska"],
+ ["66234","Snowboarding",["CAN"],"Q3190466","https://embed.acast.com/5fa074683da27426ac26a8be/5fa074733da27426ac26a8c5",undefined,"Engelska"],
  ["148719","Alpine Skiing",["CAN"],"Q109672609","https://embed.acast.com/61544772c9076600111f522d/633e86ac20288b0012d3976f",undefined,"Engelska"],
  ["58869","Cross Country Skiing",["CAN"],"Q561775","https://embed.acast.com/61544772c9076600111f522d/63087be611fe640013892c91",undefined,"Engelska"],
  ["135726","Alpine Skiing",["CAN"],"Q18812028","https://embed.acast.com/61544772c9076600111f522d/61ee661967286e0012d893b5",undefined,"Engelska"],
