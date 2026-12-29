@@ -2021,19 +2021,19 @@
         "punctuation_or_order_change"
       ],
       "registry_present": true,
-      "status": "open",
       "source_review": {
-        "date": "2026-12-29",
-        "candidate": "Marja-Liisa Kirvesniemi",
-        "birth_date": "1955-09-10",
         "attested_alternate": "Marja-Liisa Hämäläinen",
+        "birth_date": "1955-09-10",
+        "candidate": "Marja-Liisa Kirvesniemi",
+        "date": "2026-12-29",
+        "decision": "Keep open: Finnish NOC supports Kirvesniemi as used name, Hämäläinen as maiden name; Olympedia confirms FIN cross-country 1976 scope and DOB. Existing registry entry preserved; direct raw scope and registry comparison pending. No promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/81339",
           "https://www.olympiakomitea.fi/kisat-ja-joukkue/urheilijat/marja-liisa-kirvesniemi/",
           "https://www.olympiakomitea.fi/ajankohtaista/uutiset/marja-liisa-kirvesniemi-70-vuotta/"
-        ],
-        "decision": "Keep open: Finnish NOC supports Kirvesniemi as used name, Hämäläinen as maiden name; Olympedia confirms FIN cross-country 1976 scope and DOB. Existing registry entry preserved; direct raw scope and registry comparison pending. No promotion."
-      }
+        ]
+      },
+      "status": "open"
     },
     "FIN:68857": {
       "candidates": [
@@ -12545,5 +12545,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-29T02:21:04.757574+00:00"
+  "updated": "2026-12-29T02:59:01.151802+00:00"
 }
