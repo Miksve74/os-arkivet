@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "tommy-fleetwood-rick-shiels": ["Tommy Fleetwood om golfkarriären och Ryder Cup","The Rick Shiels Golf Show · Acast","Tommy Fleetwood on his golf career and the Ryder Cup"],
+  "carli-lloyd-football-good-sport": ["Carli Lloyd och andra gäster om livet efter elitidrotten","TED Talks Daily / Good Sport · Acast","Carli Lloyd and other guests on life after elite sport"],
+  "tessa-virtue-scott-moir-rethinking": ["Tessa Virtue och Scott Moir om sin isdanskarriär och sitt samarbete","ReThinking · TED/Acast","Tessa Virtue and Scott Moir on their ice dance career and partnership"],
   "hammy-mcmillan-jr-inside-curling": ["Hammy McMillan Jr. om curlingens utveckling och internationella tävlingar","Inside Curling · Acast","Hammy McMillan Jr. on the changing curling landscape and international competition"],
   "kjetil-aamodt-toppidrettspodden": ["Kjetil André Aamodt om alpina karriären, träningen och OS-framgångarna","Toppidrettspodden · Acast","Kjetil André Aamodt on his alpine skiing career, training and Olympic success"],
   "stig-andre-berge-gympodden": ["Stig-André Berge om brottarkarriären, träningen och motgångarna","Gympodden med Lasse&Fredrik · Acast","Stig-André Berge on his wrestling career, training and setbacks"],
