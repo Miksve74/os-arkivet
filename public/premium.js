@@ -112,10 +112,11 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 .profile-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2.5vw 0 12px}.profile-header h2{margin:0}.profile-nav{display:flex;gap:6px;align-items:center}.profile-nav button{width:44px;border:1px solid #d5deeb;border-radius:50%;font-size:26px;color:#004cad;line-height:1}.profile-nav button:disabled{opacity:.35;cursor:default}.profiles{display:flex;align-items:start;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px;gap:clamp(10px,1.6vw,22px)}.profiles::-webkit-scrollbar{display:none}.profiles button{flex:0 0 calc((100% - 5 * clamp(10px,1.6vw,22px))/6);max-width:180px;min-width:0;scroll-snap-align:start;text-align:center;line-height:1.15;font-size:clamp(13px,1.7vw,21px);white-space:normal;overflow-wrap:anywhere}.profiles .profile-name{display:block;min-height:2.3em;font-weight:700}.profiles .profile-medals{display:block;font-size:12px;font-weight:500;line-height:1.5;color:#516278;margin-top:3px}.profiles .profile-medals b{font-weight:700;color:#0c1c32}.profiles .portrait{margin:0 0 9px;background:linear-gradient(135deg,#10294a,#376c9c)}.profiles .portrait img{inset:0}.profile-count{font-size:12px;color:#5a6b80;font-variant-numeric:tabular-nums;white-space:nowrap}.profile-status{color:#516278;font-size:14px;padding:10px 0}.profiles{align-items:stretch}.profiles button{display:flex;flex-direction:column;align-items:stretch}.profiles .portrait{width:100%;flex:none}.profiles .profile-name{flex:1;text-wrap:balance}.profiles[hidden]{display:none!important}@media(max-width:720px){.profiles button{flex:0 0 calc((100% - 3 * 10px)/4);max-width:none;width:auto;font-size:13px}.profiles{gap:10px}.profile-header{margin:22px 0 12px}.profile-header h2{font-size:clamp(23px,6.6vw,32px)}.profile-nav button{width:40px;min-height:40px}.profile-count{display:none}}
 #profile-seasons{display:flex;align-items:center;gap:8px;margin:0 0 12px;min-width:0;flex-wrap:wrap}
 .profile-season-buttons{display:flex;gap:6px;flex:0 0 auto;align-items:center}
-.profile-filter-selects{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 300px;max-width:460px}
+.profile-filter-selects{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 390px;max-width:620px}
 #profile-seasons button,.profile-filter-selects select{box-sizing:border-box;height:44px;min-height:44px;max-height:44px;border:1px solid #d5deeb;border-radius:22px;color:#334660;background-color:#fff;font:650 13px/1 Arial,sans-serif}
 #profile-seasons button{padding:0 12px;white-space:nowrap;flex:none}
 .profile-filter-selects select{appearance:none;-webkit-appearance:none;-moz-appearance:none;display:block;padding:0 32px 0 12px;min-width:0;width:0;flex:1 1 0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23334660' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:14px;cursor:pointer}
+#profile-edition{flex:1.55 1 0}
 .profile-filter-selects select:focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 .profiles .profile-flags{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px;min-height:19px;margin:3px auto 0;max-width:100%}
 .profiles .profile-noc{display:inline-flex;align-items:center;justify-content:center;gap:2px;max-width:100%;line-height:1}
@@ -126,7 +127,7 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 .profiles .profile-sport{display:block;color:#516278;font-size:clamp(11px,1.35vw,15px);font-weight:500;line-height:1.3;margin-top:3px;text-wrap:balance}
 #profile-seasons[hidden]{display:none}
 #profile-seasons button[aria-pressed=true]{border-color:#004cad;background:#eaf3ff;color:#003e8e}
-@media(max-width:720px){#profile-seasons{gap:6px}.profile-season-buttons{gap:4px}#profile-seasons button{font-size:12px;padding:0 9px}.profile-filter-selects{gap:6px;flex-basis:270px;max-width:none}.profile-filter-selects select{font-size:16px;padding-left:9px;padding-right:25px;background-position:right 7px center;background-size:12px}.profiles .profile-noc img{width:20px;height:15px}.profiles .profile-flags{min-height:17px;gap:4px}}
+@media(max-width:720px){#profile-seasons{gap:6px}.profile-season-buttons{gap:4px}#profile-seasons button{font-size:12px;padding:0 9px}.profile-filter-selects{gap:6px;flex-basis:330px;max-width:none}.profile-filter-selects select{font-size:16px;padding-left:9px;padding-right:25px;background-position:right 7px center;background-size:12px}.profiles .profile-noc img{width:20px;height:15px}.profiles .profile-flags{min-height:17px;gap:4px}}
 @media(max-width:590px){.profile-filter-selects{flex-basis:100%}}
 
 
@@ -165,7 +166,7 @@ article.milano-motion{overflow:hidden}
 <section id="ask-os" aria-label="Fråga MedalScope">
  <div class="ask-panel"><label for="ask-question">Fråga MedalScope</label><form><input id="ask-question" name="question" type="text" maxlength="220" required autocomplete="off" placeholder="Vem vann herrarnas femmil 1988?"><button type="submit">Sök <span aria-hidden="true">→</span></button><button type="button" data-ask-cancel hidden>Avbryt</button></form><div data-ask-output role="status" aria-live="polite" hidden></div></div>
 </section>
-<section class="home-favorite"><label for="home-favorite">Mitt OS-land</label><select id="home-favorite" aria-label="Välj favoritnation"></select></section><section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
+<section class="home-favorite"><label for="home-favorite">Mitt OS-land</label><select id="home-favorite" aria-label="Välj favoritnation"></select></section><section><div class="profile-header"><h2>Olympiska profiler</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="Föregående profiler">‹</button><button id="profile-next" aria-label="Nästa profiler">›</button></div></div><div id="profile-seasons" role="group" aria-label="Filtrera medaljligan"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">Totalt</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">Sommar-OS</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">Vinter-OS</button></div><div class="profile-filter-selects"><select id="profile-edition" aria-label="Välj OS-år" aria-controls="top-profiles"><option value="">Alla år</option></select><select id="profile-sport" aria-label="Välj sport" aria-controls="top-profiles"><option value="">Alla sporter</option></select><select id="profile-country" aria-label="Välj land" aria-controls="top-profiles"><option value="">Alla länder</option></select></div></div><div id="profile-status" class="profile-status" role="status">Läser in medaljligan…</div><div class="row profiles" id="top-profiles" aria-label="Flest OS-medaljer"></div>
 <div class="features">
 <button data-go="results"><img src="${sportPhoto('Athletics')}" alt="" loading="lazy" decoding="async">Tävlingsresultat</button>
 <button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">Senaste media</button>
@@ -910,8 +911,8 @@ archiveReady.then(()=>{
   get('#notice').textContent='Länken kunde inte öppnas. Sök i arkivet för att hitta rätt profil eller spel.'
  }
 }).catch(()=>{archiveSearchFailed=true;get('#notice').textContent='Det gick inte att läsa in arkivet.';refresh()})
-const topRail=get('#top-profiles'),sportSelect=get('#profile-sport'),countrySelect=get('#profile-country')
-let profileSeason='all',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
+const topRail=get('#top-profiles'),editionSelect=get('#profile-edition'),sportSelect=get('#profile-sport'),countrySelect=get('#profile-country')
+let profileSeason='all',profileEdition='',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
 let listPortraitLoader=null;
 async function mountRankPortraits(panel,credit){
@@ -1009,6 +1010,22 @@ topRail.addEventListener('scroll',updateProfileArrows,{passive:true})
 window.addEventListener('resize',updateProfileArrows)
 function profileSportLabel(sport){return sport==='Military Ski Patrol'?'Militärpatrull':t(sport)}
 function medalSportLabels(sports){return [...new Set(sports.map(profileSportLabel).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'sv')).join(' · ')}
+// All editions already available in the small hero manifest; no additional startup fetch.
+// The two played archival editions intentionally absent from that gallery remain independently selectable.
+function profileEditionOptions(games,season='all',locale='sv'){
+ const english={Peking:'Beijing',Pyeongchang:'PyeongChang',Sotji:'Sochi',Turin:'Turin',Aten:'Athens',Moskva:'Moscow',München:'Munich',Rom:'Rome',Helsingfors:'Helsinki',Antwerpen:'Antwerp','St Louis':'St Louis'};
+ const played=[...games,{id:'1956-Equestrian',year:'1956',season:'Summer',city:'Stockholm'},{id:'1906-Summer',year:'1906',season:'Summer',city:'Aten',intercalated:true}];
+ return played.filter(g=>season==='all'||g.season===season).sort((a,b)=>Number(b.year)-Number(a.year)).map(g=>({id:g.id,label:g.year+' · '+(locale==='en'?(english[g.city]||g.city):g.city)+(g.intercalated?(locale==='en'?' (Intercalated)':' (extraspel)'):'')}));
+}
+function profileYearStrings(locale=document.documentElement.lang==='en'?'en':'sv'){
+ return locale==='en'?{all:'All years',label:'Choose Olympic edition',empty:'No medallists found for this selection.',loading:'Loading medal rankings…',failed:'Could not load medal rankings. Reload the page.'}:{all:'Alla år',label:'Välj OS-år',empty:'Inga medaljörer hittades för det här urvalet.',loading:'Läser in medaljligan…',failed:'Medaljligan kunde inte läsas in. Ladda om sidan.'};
+}
+function setProfileEditions(){
+ const locale=document.documentElement.lang==='en'?'en':'sv',copy=profileYearStrings(locale),options=profileEditionOptions(heroGames,profileSeason,locale);
+ if(!options.some(x=>x.id===profileEdition))profileEdition='';
+ editionSelect.replaceChildren(new Option(copy.all,''),...options.map(x=>new Option(x.label,x.id)));
+ editionSelect.setAttribute('aria-label',copy.label);editionSelect.value=profileEdition;
+}
 function setProfileSports(){
  const selected=profileSport
  const options=profileSports.filter(x=>profileSeason==='all'||x.seasons.includes(profileSeason)).sort((a,b)=>profileSportLabel(a.sport).localeCompare(profileSportLabel(b.sport),'sv'))
@@ -1035,12 +1052,13 @@ function setProfileCountries(){
  countrySelect.value=profileCountry
 }
 function rankHomeScope(){
- const key=JSON.stringify([profileSeason,profileSport,profileCountry])
+ const key=JSON.stringify([profileSeason,profileSport,profileCountry,profileEdition])
  if(profileRankings.has(key))return profileRankings.get(key)
  if(!profilesReady)return null
+ const [year,editionSeason]=profileEdition.split('-');
  const ranked=personList.filter(p=>p.summary.total>0)
   .map(p=>{
-   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&matchesNoc(r,profileCountry,true))
+   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&matchesNoc(r,profileCountry,true)&&(!profileEdition||(r.year===year&&(editionSeason==='Equestrian'?r.season==='Summer'&&r.sport==='Equestrianism':r.season===editionSeason&&!(year==='1956'&&editionSeason==='Summer'&&r.sport==='Equestrianism')))))
    const summary=summarizePerson(p,scoped)
    const sports=[...new Set(scoped.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.sport))]
    return {p,summary,sports,countries:summary.nocs}
@@ -1056,14 +1074,14 @@ function renderRankedProfiles(){
   profileObserver?.disconnect()
   for(const card of profileCards)portraitTasks.delete(card)
   profileCards=[];topRail.replaceChildren();get('#profile-status').hidden=false
-  get('#profile-status').textContent='Läser in medaljligan…';requestAnimationFrame(updateProfileArrows)
-  if(profileSport||profileCountry)archiveLoadPromise().catch(()=>{})
+  get('#profile-status').textContent=profileYearStrings().loading;requestAnimationFrame(updateProfileArrows)
+  if(profileEdition||profileSport||profileCountry)archiveLoadPromise().catch(()=>{})
   return
  }
  profileObserver?.disconnect()
  for(const card of profileCards)portraitTasks.delete(card)
- topRail.setAttribute('aria-label',profileLabels[profileSeason]+(profileSport?' · '+profileSportLabel(profileSport):'')+(profileCountry?' · '+profileNocLabel(profileCountry):''))
- get('#profile-status').textContent=ranked.length?'':'Inga medaljörer hittades för det här urvalet.'
+ topRail.setAttribute('aria-label',profileLabels[profileSeason]+(profileEdition?' · '+editionSelect.selectedOptions[0].textContent:'')+(profileSport?' · '+profileSportLabel(profileSport):'')+(profileCountry?' · '+profileNocLabel(profileCountry):''))
+ get('#profile-status').textContent=ranked.length?'':profileYearStrings().empty
  get('#profile-status').hidden=ranked.length>0
  profileCards=ranked.map(({p,summary,sports,countries})=>{
   const card=document.createElement('button');card.type='button';card.dataset.profileId=p.id;card.dataset.medals=summary.total
@@ -1090,9 +1108,11 @@ for(const button of get('#profile-seasons').querySelectorAll('button')){
   if(season===profileSeason)return
   profileSeason=season
   for(const other of get('#profile-seasons').querySelectorAll('button'))other.setAttribute('aria-pressed',String(other===button))
-  setProfileSports();renderRankedProfiles()
+  setProfileEditions();setProfileSports();renderRankedProfiles()
  }
 }
+setProfileEditions()
+editionSelect.onchange=()=>{profileEdition=editionSelect.value;renderRankedProfiles()}
 sportSelect.onchange=()=>{profileSport=sportSelect.value;renderRankedProfiles()}
 countrySelect.onchange=()=>{profileCountry=countrySelect.value;renderRankedProfiles()}
 fetch('./home-profiles.json',{priority:'high'}).then(response=>{
@@ -1105,7 +1125,7 @@ fetch('./home-profiles.json',{priority:'high'}).then(response=>{
  if(!lists.every(k=>Array.isArray(data.lists?.[k])&&data.lists[k].length===PROFILE_LIMIT&&data.lists[k].every(p=>typeof p?.id==='string'&&typeof p.name==='string'&&Number.isSafeInteger(p.total)&&p.total>0&&Array.isArray(p.records)&&Array.isArray(p.sports)&&Array.isArray(p.countries)&&p.countries.every(n=>typeof n==='string'))))throw Error('Profile snapshot records')
  if(!Array.isArray(data.sports)||!data.sports.every(x=>typeof x.sport==='string'&&Array.isArray(x.seasons)))throw Error('Profile snapshot filters')
  if(!Array.isArray(data.countries)||!data.countries.every(x=>typeof x.noc==='string'&&Array.isArray(x.seasons)))throw Error('Profile snapshot filters')
- for(const k of lists)profileRankings.set(JSON.stringify([k,'','']),data.lists[k].map(p=>({p,summary:{total:p.total},sports:p.sports,countries:p.countries})))
+ for(const k of lists)profileRankings.set(JSON.stringify([k,'','','']),data.lists[k].map(p=>({p,summary:{total:p.total},sports:p.sports,countries:p.countries})))
  profileSports=data.sports;profileCountries=data.countries;setProfileSports();setProfileCountries()
  quickProfilesReady=true
  renderRankedProfiles()
@@ -1122,8 +1142,8 @@ archiveReady.then(()=>{
  profileSports=[...bySport].map(([sport,seasons])=>({sport,seasons:[...seasons]}))
  profileCountries=[...byCountry].map(([noc,seasons])=>({noc,seasons:[...seasons]}))
  setProfileSports();setProfileCountries()
- if(!quickProfilesReady||profileSport||profileCountry)renderRankedProfiles()
-}).catch(()=>{if(!quickProfilesReady||profileSport||profileCountry){get('#profile-status').hidden=false;get('#profile-status').textContent='Medaljligan kunde inte läsas in. Ladda om sidan.'}})
+ if(!quickProfilesReady||profileEdition||profileSport||profileCountry)renderRankedProfiles()
+}).catch(()=>{if(!quickProfilesReady||profileEdition||profileSport||profileCountry){get('#profile-status').hidden=false;get('#profile-status').textContent=profileYearStrings().failed}})
 
 
 attachCountries(document.body)

@@ -686,7 +686,7 @@ assert(output.lists.Winter.some(p=>p.id==='id:11943'&&p.total===15),'Verified Bj
 const premium=fs.readFileSync('public/premium.js','utf8');
 const rankingSource=premium.slice(premium.indexOf('function rankHomeScope(){'),premium.indexOf('function renderRankedProfiles(){'));
 const rankedPeople=medalists.map(p=>({...p,summary:api.summarizePerson(p,p.records)}));
-const run=new Function('personList','summarizePerson','profileSeason','profileSport','profileCountry','profileRankings','profilesReady','PROFILE_LIMIT',rankingSource+'return rankHomeScope();');
+const run=new Function('personList','summarizePerson','profileSeason','profileSport','profileCountry','profileRankings','profilesReady','PROFILE_LIMIT','profileEdition',rankingSource+'profileEdition??="";return rankHomeScope();');
 for(const [sport,season,country,id,total] of [['Cross Country Skiing','Winter','','id:11943',15],['Gymnastics','Summer','','id:67046',18],['Cross Country Skiing','Winter','NOR','id:11943',15]]){
  const ranked=run(rankedPeople,api.summarizePerson,season,sport,country,new Map(),true,60);
  assert.equal(ranked.length,60);
@@ -698,10 +698,10 @@ for(const [sport,season,country,id,total] of [['Cross Country Skiing','Winter','
 }
 // Verify exact country/sport/season combinations using the full corrected archive,
 // not the homepage's global top 60. Compare independent medal sets for every card.
-function independentRank(season,sport,noc){
+function independentRank(season,sport,noc,edition=''){
  const a=[];
  for(const p of rankedPeople){
-  const scoped=p.records.filter(r=>(season==='all'||r.season===season)&&(!sport||r.sport===sport)&&(!noc||r.noc===noc));
+  const scoped=p.records.filter(r=>(season==='all'||r.season===season)&&(!sport||r.sport===sport)&&(!noc||r.noc===noc)&&(!edition||(edition==='1956-Equestrian'?r.year==='1956'&&r.season==='Summer'&&r.sport==='Equestrianism':`${r.year}-${r.season}`===edition&&!(edition==='1956-Summer'&&r.sport==='Equestrianism'))));
   const keys=new Set(),m={Gold:0,Silver:0,Bronze:0};
   for(const r of scoped){if(!Object.hasOwn(m,r.medal))continue;const key=[r.year,r.season,r.sport,r.event,r.medal].join('|');if(keys.has(key))continue;keys.add(key);m[r.medal]++}
   if(keys.size)a.push({id:p.id,name:p.name,total:keys.size,g:m.Gold,s:m.Silver,nocs:[...new Set(scoped.map(r=>r.noc).filter(Boolean))]})
@@ -714,6 +714,15 @@ for(const [season,sport,noc] of [['all','','SWE'],['Summer','','SWE'],['Winter',
  assert(actual.every(x=>x.countries.length===1&&x.countries[0]===noc));
  if(noc==='URS'&&sport==='Gymnastics')assert.equal(actual[0].p.id,'id:67046');
  console.log('HOME COUNTRY RANK',season,sport||'all',noc,actual[0]?.p?.name||'empty',actual[0]?.summary?.total||0,actual.length)
+}
+// Real prepared archive: exact selected Games, independent medal deduplication and historical NOC.
+for(const [season,sport,noc,edition] of [['all','','','2026-Winter'],['Winter','','SWE','2026-Winter'],['Winter','','NOR','2026-Winter'],['Summer','','SWE','2024-Summer'],['all','','NOR','1956-Winter'],['Summer','','SWE','1956-Equestrian'],['Summer','','SWE','1956-Summer'],['Summer','Equestrianism','','1956-Equestrian'],['Summer','Equestrianism','','1956-Summer'],['all','','','1906-Summer'],['Winter','Swimming','SWE','2026-Winter']]){
+ const actual=run(rankedPeople,api.summarizePerson,season,sport,noc,new Map(),true,60,edition),expected=independentRank(season,sport,noc,edition);
+ assert.deepEqual(actual.map(x=>[x.p.id,x.summary.total]),expected.map(x=>[x.id,x.total]),edition+' '+sport+' '+noc);
+ if(noc)assert(actual.every(x=>x.countries.length===1&&x.countries[0]===noc));
+ if(edition==='1956-Equestrian')assert(actual.every(x=>x.sports.every(s=>s==='Equestrianism')));
+ if(edition==='1956-Summer')assert(actual.every(x=>!x.sports.includes('Equestrianism')));
+ console.log('HOME EDITION RANK',edition,season,sport||'all',noc||'world',actual[0]?.p?.name||'empty',actual[0]?.summary?.total||0,actual.length);
 }
 const multi=rankedPeople.find(p=>new Set(p.records.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.noc).filter(Boolean)).size>1);
 assert(multi,'Need multi-NOC medalist regression');

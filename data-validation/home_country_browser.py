@@ -41,10 +41,10 @@ with sync_playwright() as pw:
         page.set_viewport_size({'width':width,'height':height})
         dims=page.locator('#profile-seasons').evaluate("""el=>({w:el.getBoundingClientRect().width, left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right, controls:[...el.querySelectorAll('button,select')].map(e=>{let r=e.getBoundingClientRect();return {h:r.height,w:r.width,x:r.x,y:r.y,right:r.right,appearance:getComputedStyle(e).appearance}})})""")
         controls=dims['controls']
-        assert len(controls)==5 and all(c['h']==44 and c['w']>0 for c in controls),dims
-        assert controls[3]['appearance']=='none' and controls[4]['appearance']=='none',dims
+        assert len(controls)==6 and all(c['h']==44 and c['w']>0 for c in controls),dims
+        assert all(c['appearance']=='none' for c in controls[3:]),dims
         assert all(c['x']>=dims['left']-.5 and c['right']<=dims['right']+.5 for c in controls),dims
-        assert abs(controls[3]['y']-controls[4]['y'])<.5,dims
+        assert max(c['y'] for c in controls[3:])-min(c['y'] for c in controls[3:])<.5,dims
         if width>=768: assert max(c['y'] for c in controls)-min(c['y'] for c in controls)<.5,dims
         else: assert controls[3]['y']>controls[0]['y'],dims
         print('HOME VIEWPORT',width,json.dumps(dims),flush=True)
@@ -71,6 +71,36 @@ with sync_playwright() as pw:
     choose('all','','NOR')
     choose('Winter','Cross Country Skiing','SWE')
     choose('Winter','Cross Country Skiing','NOR')
+    edition=page.locator('#profile-edition')
+    assert edition.locator('option[value="2024-Summer"]').count()==0
+    assert edition.locator('option[value="1956-Equestrian"]').count()==0
+    edition.select_option('2026-Winter')
+    def check_edition(season,sp,noc,selected):
+        expected=page.evaluate("""({season,sport,noc,edition})=>personList.filter(p=>p.summary.total).map(p=>{const rows=p.records.filter(r=>(season==='all'||r.season===season)&&(!sport||r.sport===sport)&&(!noc||r.noc===noc)&&(!edition||(edition==='1956-Equestrian'?r.year==='1956'&&r.season==='Summer'&&r.sport==='Equestrianism':r.year+'-'+r.season===edition&&!(edition==='1956-Summer'&&r.sport==='Equestrianism'))));return summarizePerson(p,rows)}).filter(p=>p.total).sort((a,b)=>b.total-a.total||b.g-a.g||b.s-a.s||a.name.localeCompare(b.name,'sv')).slice(0,60).map(p=>({id:p.id,total:p.total,nocs:p.nocs.slice().sort()}))""",{'season':season,'sport':sp,'noc':noc,'edition':selected})
+        expect(rail.locator('button')).to_have_count(len(expected))
+        actual=rail.locator('button').evaluate_all("""cards=>cards.map(c=>({id:c.dataset.profileId,total:+c.dataset.medals,nocs:[...c.querySelectorAll('.profile-noc')].map(n=>n.dataset.noc).sort()}))""")
+        assert actual==expected,(selected,actual[:3],expected[:3])
+        assert rail.evaluate("el=>el.scrollLeft")<=3
+        print('HOME DOM EDITION',selected,sp,noc,actual[0] if actual else None,len(actual),flush=True)
+    check_edition('Winter','Cross Country Skiing','NOR','2026-Winter')
+    page.get_by_role('button',name='Sommar-OS').click()
+    expect(edition).to_have_value('')
+    assert edition.locator('option[value="2026-Winter"]').count()==0
+    assert edition.locator('option[value="1956-Equestrian"]').count()==1
+    assert edition.locator('option[value="1956-Summer"]').count()==1
+    sport.select_option('');country.select_option('SWE')
+    edition.select_option('1956-Equestrian');check_edition('Summer','','SWE','1956-Equestrian')
+    edition.select_option('1956-Summer');check_edition('Summer','','SWE','1956-Summer')
+    edition.select_option('2024-Summer');check_edition('Summer','','SWE','2024-Summer')
+    page.get_by_role('button',name='Totalt',exact=True).click()
+    expect(edition).to_have_value('2024-Summer')
+    assert edition.locator('option[value="1956-Winter"]').count()==1
+    country.select_option('');edition.select_option('2026-Winter');check_edition('all','','','2026-Winter')
+    sport.select_option('Swimming');country.select_option('SWE');check_edition('all','Swimming','SWE','2026-Winter')
+    expect(page.locator('#profile-status')).to_have_text('Inga medaljörer hittades för det här urvalet.')
+    edition.select_option('');sport.select_option('');country.select_option('')
+    expect(rail.locator('.profile-name').first).to_have_text('Michael Phelps')
+    assert rail.locator('button').first.get_attribute('data-medals')=='28'
     choose('Summer','Gymnastics','URS')
     expect(rail.locator('.profile-name').first).to_have_text('Larisa Latynina')
     assert rail.locator('button').first.locator('[data-noc="URS"] img').get_attribute('src').endswith('/urs.svg')
