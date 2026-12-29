@@ -1,6 +1,7 @@
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q127789934: Object.freeze({"id":"kaitlin-shave-qld-rugby","type":"audio","title":"Kaitlin Shave om vägen till Paris-OS i rugbysjua och återhämtningen efter knäskadan","source":"The QLD Rugby Podcast · Acast","language":"Engelska","duration":"31 min","embed":"https://embed.acast.com/65fd58c7c33959001678669f/66e588d32dcefcfc931b72c4"}),
   Q7409369: Object.freeze({"id":"sami-kennedy-sim-challenges","type":"audio","title":"Sami Kennedy-Sim om sin väg tillbaka till OS efter en stroke","source":"Challenges That Change Us · Acast","language":"Engelska","duration":"1 tim 6 min","embed":"https://embed.acast.com/624a4a024a85240012f497d4/64095d3b72ee790011647d78"}),
   Q1176441: Object.freeze({"id":"dave-ryding-unspoken-bravery","type":"audio","title":"Dave Ryding om uthållighet och en lång alpin karriär","source":"Unspoken Bravery · Acast","language":"Engelska","duration":"1 tim 2 min","embed":"https://embed.acast.com/61544772c9076600111f522d/632d97b36f53290013a58df5"}),
   Q217532: Object.freeze({"id":"britt-phelan-unspoken-bravery","type":"audio","title":"Britt Phelan om att våga misslyckas och karriären i skicross","source":"Unspoken Bravery · Acast","language":"Engelska","duration":"40 min","embed":"https://embed.acast.com/61544772c9076600111f522d/617fafb076fb34001333ef89"}),

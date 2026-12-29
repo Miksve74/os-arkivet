@@ -131,6 +131,7 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["155385","Rugby Sevens",["AUS"],"Q127789934","https://embed.acast.com/65fd58c7c33959001678669f/66e588d32dcefcfc931b72c4",undefined,"Engelska"],
  ["136271","Freestyle Skiing",["AUS"],"Q7409369","https://embed.acast.com/624a4a024a85240012f497d4/64095d3b72ee790011647d78",undefined,"Engelska"],
  ["135696","Alpine Skiing",["GBR"],"Q1176441","https://embed.acast.com/61544772c9076600111f522d/632d97b36f53290013a58df5",undefined,"Engelska"],
  ["136266","Alpine Skiing",["CAN"],"Q217532","https://embed.acast.com/61544772c9076600111f522d/617fafb076fb34001333ef89",undefined,"Engelska"],
