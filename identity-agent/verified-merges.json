@@ -41728,6 +41728,231 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "152070",
+      "displayName": "Eva de Goede",
+      "sex": "F",
+      "birthDate": "1989-03-23",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "114028",
+        "url": "https://www.olympedia.org/athletes/114028"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/114028",
+          "evidence": "Unique identity with exact DOB, dimensions and certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.fih.hockey/general/news/iconic-players-in-running-for-fih-hockey-stars-womens-player-of-the-year-2020-21",
+          "evidence": "Official national Olympic committee or federation confirms career and both identity scopes."
+        }
+      ],
+      "aliases": [
+        "Eva Roma Maria de Goede",
+        "Eva de Goede",
+        "Eva Drummond-De Goede"
+      ],
+      "members": [
+        {
+          "id": "26125",
+          "names": [
+            "Eva Roma Maria de Goede"
+          ],
+          "scopes": [
+            [
+              "2008",
+              "Summer",
+              "NED",
+              "Hockey"
+            ],
+            [
+              "2012",
+              "Summer",
+              "NED",
+              "Hockey"
+            ],
+            [
+              "2016",
+              "Summer",
+              "NED",
+              "Hockey"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2008",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Women's Hockey",
+              "age": "19.0",
+              "height": "170.0",
+              "weight": "61.0",
+              "team": "Netherlands",
+              "noc": "NED",
+              "medal": "Gold"
+            },
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Women's Hockey",
+              "age": "23.0",
+              "height": "170.0",
+              "weight": "61.0",
+              "team": "Netherlands",
+              "noc": "NED",
+              "medal": "Gold"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Women's Hockey",
+              "age": "27.0",
+              "height": "170.0",
+              "weight": "61.0",
+              "team": "Netherlands",
+              "noc": "NED",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "152070",
+          "names": [
+            "Eva de Goede"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "NED",
+              "Hockey"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Hockey, Women",
+              "age": "31.0",
+              "height": "170.0",
+              "weight": "61.0",
+              "team": "NED",
+              "noc": "NED",
+              "medal": "Gold"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "142594",
+      "displayName": "Kara Kohler",
+      "sex": "F",
+      "birthDate": "1991-01-20",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126080",
+        "url": "https://www.olympedia.org/athletes/126080"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126080",
+          "evidence": "Unique identity with exact DOB, dimensions and certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/kara-kohler-838686",
+          "evidence": "Official national Olympic committee or federation confirms career and both identity scopes."
+        }
+      ],
+      "aliases": [
+        "Kara Michelle Kohler",
+        "Kara Kohler"
+      ],
+      "members": [
+        {
+          "id": "61977",
+          "names": [
+            "Kara Michelle Kohler"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Rowing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Rowing",
+              "event": "Rowing Women's Quadruple Sculls",
+              "age": "21.0",
+              "height": "188.0",
+              "weight": "82.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Bronze"
+            }
+          ]
+        },
+        {
+          "id": "142594",
+          "names": [
+            "Kara Kohler"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Rowing"
+            ],
+            [
+              "2024",
+              "Summer",
+              "USA",
+              "Rowing"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Rowing",
+              "event": "Rowing Single Sculls, Women",
+              "age": "29.0",
+              "height": "188.0",
+              "weight": "82.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Rowing",
+              "event": "Rowing Single Sculls, Women",
+              "age": "33.0",
+              "height": "188.0",
+              "weight": "82.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }
