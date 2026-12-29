@@ -145,18 +145,18 @@
         "punctuation_or_order_change"
       ],
       "registry_present": false,
-      "status": "open",
       "source_review": {
-        "date": "2026-12-29",
-        "candidate": "Bettina Müller",
         "attested_alternate": "Bettina Müller-Weissina",
         "birth_date": "1973-07-12",
+        "candidate": "Bettina Müller",
+        "date": "2026-12-29",
+        "decision": "Keep open: Olympic used name and federation alternate, DOB, AUT, athletics and Athens 2004 corroborated; independent raw ID scope not checked. No registry promotion.",
         "sources": [
           "https://www.olympedia.org/athletes/104905",
           "https://worldathletics.org/athletes/-/14270835"
-        ],
-        "decision": "Keep open: Olympic used name and federation alternate, DOB, AUT, athletics and Athens 2004 corroborated; independent raw ID scope not checked. No registry promotion."
-      }
+        ]
+      },
+      "status": "open"
     },
     "AZE:70766": {
       "candidates": [
@@ -12591,5 +12591,5 @@
     }
   },
   "schema": 1,
-  "updated": "2026-12-29T18:24:14.220197+00:00"
+  "updated": "2026-12-29T18:33:50.583128+00:00"
 }
