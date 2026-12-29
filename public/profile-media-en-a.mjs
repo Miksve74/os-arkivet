@@ -1,5 +1,16 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "ben-hebert-oh-come-on": ["Ben Hebert om curling och OS-guldet i Vancouver","Oh Come On · Acast","Ben Hebert on curling and Olympic gold in Vancouver"],
+  "tom-walsh-what-a-lad": ["Tom Walsh om kulstötning och sina olympiska erfarenheter","What a Lad · Acast","Tom Walsh on shot put and his Olympic experiences"],
+  "portia-woodman-wickliffe-stronger-than-you-think": ["Portia Woodman-Wickliffe om sin rugbykarriär och de olympiska framgångarna","Stronger Than You Think · Acast","Portia Woodman-Wickliffe on her rugby career and Olympic success"],
+  "tarjei-bo-gukild-johaug": ["Tarjei Bø om livet efter skidskyttekarriären","Gukild & Johaug · Acast","Tarjei Bø on life after his biathlon career"],
+  "helene-olafsen-gukild-johaug": ["Helene Olafsen om snowboardcross och vägen tillbaka efter skador","Gukild & Johaug · Acast","Helene Olafsen on snowboard cross and recovering from injuries"],
+  "marius-bakken-gukild-johaug": ["Marius Bakken om löpning och tröskelträning","Gukild & Johaug · Acast","Marius Bakken on running and threshold training"],
+  "fritz-aanes-gukild-johaug": ["Fritz Aanes om brottarkarriären och vägen till landslagstränare","Gukild & Johaug · Acast","Fritz Aanes on his wrestling career and becoming a national coach"],
+  "jack-woolley-dublin-sport-today": ["Jack Woolley om sin OS-upplevelse i Paris","Dublin Sport Today · Acast","Jack Woolley on his Olympic experience in Paris"],
+  "clayton-young-jake-dearden": ["Clayton Young om maratonträning, återhämtning och tävling","The Jake Dearden Podcast · Acast","Clayton Young on marathon training, recovery and racing"],
+  "katie-boulter-off-the-bench": ["Katie Boulter om tennis och vägen till sitt första OS","Off The Bench: The Women’s Sport Podcast · Acast","Katie Boulter on tennis and the road to her first Olympics"],
+  "tyler-george-inside-curling": ["Tyler George om curling och karriären efter OS-guldet","Inside Curling with Kevin Martin and Jungle Jim Jerome · Acast","Tyler George on curling and his career after Olympic gold"],
   "kaarle-mcculloch-where-do-we-begin": ["Kaarle McCulloch om bancykling och erfarenheterna från Tokyo-OS","Where Do We Begin? · Acast","Kaarle McCulloch on track cycling and her Olympic experience in Tokyo"],
   "graham-delaet-oh-come-on": ["Graham DeLaet om golfkarriären och livet på PGA-touren","Oh Come On · Acast","Graham DeLaet on his golf career and life on the PGA Tour"],
   "paula-badosa-tennis-insider": ["Paula Badosa om tävlingspress, skador och sin tenniskarriär","Tennis Insider Club · Acast","Paula Badosa on competitive pressure, injuries and her tennis career"],

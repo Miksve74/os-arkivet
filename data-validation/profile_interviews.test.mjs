@@ -653,5 +653,16 @@ for(const [id,sport,noc,qid,slug,embed,language] of pooled895Fixtures){
  const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
  assert(body.hidden);await button.click();assert.equal(body.children[0].src,embed,id);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
-for(const held of ['Q783747','Q15906944','Q19877046'])assert(!profileInterview(held));
+const pooled906Fixtures=[["150227","Curling","CAN","Q783747","ben-hebert-oh-come-on","https://embed.acast.com/60f9fbdd20875200143fbeff/622029f157a04a0014e58921","Engelska"],["138697","Athletics","NZL","Q15906944","tom-walsh-what-a-lad","https://embed.acast.com/672025929b2f915baecb63dc/675dd40664b31a647916ba4a","Engelska"],["155362","Rugby Sevens","NZL","Q19877046","portia-woodman-wickliffe-stronger-than-you-think","https://embed.acast.com/68b1c3f735734dc719f23990/68b1c5b235734dc719f2ac78","Engelska"],["135967","Biathlon","NOR","Q120479","tarjei-bo-gukild-johaug","https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69bd37451a160b44db9e798a","Norska"],["88570","Snowboarding","NOR","Q446315","helene-olafsen-gukild-johaug","https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69c5576326c1fb9c07716202","Norska"],["7069","Athletics","NOR","Q4129854","marius-bakken-gukild-johaug","https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69e23aacabe143da5b3df28f","Norska"],["23","Wrestling","NOR","Q1801930","fritz-aanes-gukild-johaug","https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69849eba0ee6c7cf9bf629af","Norska"],["140841","Taekwondo","IRL","Q83809953","jack-woolley-dublin-sport-today","https://embed.acast.com/4b7c6173-3773-4995-aa75-d6ca68e21926/66c98ea51e45124aef5914d0","Engelska"],["145359","Athletics","USA","Q123383395","clayton-young-jake-dearden","https://embed.acast.com/69937398989966fe08ad110d/699f1da9d15b2c2a124500d7","Engelska"],["147510","Tennis","GBR","Q16979848","katie-boulter-off-the-bench","https://embed.acast.com/66742ffe6a132c0011c1108a/667b05293b08446aacf1d3e7","Engelska"],["150210","Curling","USA","Q7860010","tyler-george-inside-curling","https://embed.acast.com/66a3e0096208aa89fe8ada98/67dacad2d79e9e19914531aa","Engelska"]];
+assert.equal(pooled906Fixtures.length,11);
+for(const [id,sport,noc,qid,slug,embed,language] of pooled906Fixtures){
+ const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid,id);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null,id);
+ assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc}]),null,id);
+ assert.equal(profileInterview(qid)?.id,slug,id);assert.equal(profileInterview(qid)?.embed,embed,id);assert.equal(profileInterview(qid)?.language,language,id);assert(validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(p=>p.qid===qid||p.id===slug||p.embed===embed).length,1,id);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);await button.click();assert.equal(body.children[0].src,embed,id);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+
 console.log('PASS 38 additional original player exact guards, unique embeds and open/close/abort cleanup');
