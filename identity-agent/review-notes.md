@@ -397,3 +397,85 @@ Diamond 28171→139291 (2+2, 1B), Stosur 115532→141128 (10+2, 0), Svitolina 11
 
 ### Batch124 — 8 exact strict name-case restorations, 3 verified nonoverlapping career merges
 Name-only scopes and independent NOC/federation references in verifiedResultNames and medalist-deletion-review queue (227/821 reviewed). KJT55487→139570 4 actual starts1S (Tokyo DNF), Maroulis75285→142837 3 starts1G2B, Gray42517→142877 two starts1S. No NOC, event, rank, medal or raw ID edits, no guessed photos/QIDs.
+
+## 2026-12-29 18 UTC Nordic and exact pair review
+- NOR 9170 Hans Beck O83940/Q934302, 1 raw and certified rows, 1932
+- NOR 28772 John Ditlev-Simonsen O61844/Q4845168, 1 raw and certified rows, 1936
+- NOR 28773 Olaf Ditlev-Simonsen O61845/Q7082941, 1 raw and certified rows, 1936
+- NOR 32939 Nils Eriksen O26807/Q658710, 1 raw and certified rows, 1936
+- NOR 36812 Odd Frantzen O26809/Q659759, 1 raw and certified rows, 1936
+- NOR 49469 Rolf Holmberg O26819/Q924826, 1 raw and certified rows, 1936
+- NOR 52428 Magnar Isaksen O26823/Q2480315, 1 raw and certified rows, 1936
+- NOR 55113 Henry Johansen O26828/Q748321, 1 raw and certified rows, 1936
+- NOR 62535 Karsten Konow O62636/Q4895368, 1 raw and certified rows, 1936
+- NOR 65440 Reidar Kvammen O26836/Q2065488, 1 raw and certified rows, 1936
+- NOR 75911 Alf Martinsen O26839/Q2457379, 1 raw and certified rows, 1936
+- NOR 81419 Magdalon Monsen O26841/Q1811357, 1 raw and certified rows, 1936
+- NOR 76420 Charles Mathiesen O95227/Q1065494, 4 raw and certified rows, 1936/1948
+- NOR 87557 Vaadjuv Nyqvist O63157/Q4894999, 1 raw and certified rows, 1936
+- NOR 115874 Hans Struksnæs O63797/Q4845131, 1 raw and certified rows, 1936
+- NOR 119489 Jacob Tullin Thams O98216/Q954466, 3 raw and certified rows, 1924/1928/1936
+- NOR 122899 Alf Tveten O63964/Q4721777, 1 raw and certified rows, 1936
+- NOR 123247 Frithjof Ulleberg O26856/Q2003546, 1 raw and certified rows, 1936
+- NOR 128185 Nordahl Wallem O64084/Q4845074, 1 raw and certified rows, 1936
+- NOR 15853 Arne Brustad O26803/Q426802, 1 raw and certified rows, 1936
+- NOR 49954 Fredrik Horn O26821/Q2480519, 1 raw and certified rows, 1936
+- NOR 45805 Sverre Hansen O26813/Q1820127, 1 raw and certified rows, 1936
+- NOR 79207 Fredrik Meyer O63001/Q5499499, 1 raw and certified rows, 1936
+- NOR 44712 Oddbjørn Hagen O86368/Q471909, 3 raw and certified rows, 1936
+- NOR 49172 Olaf Hoffsbakken O86705/Q530682, 3 raw and certified rows, 1936
+- NOR 15249 Sverre Brodahl O84376/Q2419607, 2 raw and certified rows, 1936
+- NOR 52905 Bjarne Iversen O87408/Q2501481, 2 raw and certified rows, 1936
+- NOR 3775 Reidar Andersen O83601/Q555798, 1 raw and certified rows, 1936
+- NOR 86342 Erling Nilsen O4847/Q597466, 1 raw and certified rows, 1936
+- NOR 120348 Henry Tiller O4864/Q1385747, 1 raw and certified rows, 1936
+- NOR 64204 Georg Krog O88648/Q1505066, 1 raw and certified rows, 1936
+- NOR 86349 Laila Schou Nilsen O82308/Q139283, 4 raw and certified rows, 1936/1948
+- NOR 17029 Thomas Byberg O84517/Q1776472, 1 raw and certified rows, 1948
+- NOR 34175 Sverre Farstad O85630/Q493718, 2 raw and certified rows, 1948
+- NOR 47400 Finn Helgesen O86569/Q492397, 2 raw and certified rows, 1948/1952
+- SWE 66882 Göran Larsson O50425/Q1254816, 2 raw and certified rows, 1952
+- SWE 66969 Åke Lassas O89446/Q270891, 2 raw and certified rows, 1952/1956
+- SWE 70170 Gösta Lindh O27258/Q349568, 1 raw and certified rows, 1952
+- SWE 71015 Gösta Löfgren O27265/Q1370669, 1 raw and certified rows, 1952
+- SWE 86891 Hjördis Nordin O29100/Q3352197, 7 raw and certified rows, 1952
+- SWE 87726 Hans Öberg O95960/Q1583600, 2 raw and certified rows, 1952/1956
+- SWE 105280 Gösta Sandberg O27292/Q1357638, 1 raw and certified rows, 1952
+- SWE 111528 Stig Sjölin O8184/Q3740929, 2 raw and certified rows, 1952/1956
+- SWE 128860 Folke Wassén O64106/Q4352374, 1 raw and certified rows, 1952
+- SWE 128861 Magnus Wassén O64107/Q4352389, 1 raw and certified rows, 1952
+- SWE 32959 Gösta Eriksson O39878/Q376829, 4 raw and certified rows, 1956/1960
+- SWE 41763 Bertil Göransson O39885/Q5780309, 2 raw and certified rows, 1956
+- SWE 57593 Maude Karlén O29094/Q4958067, 7 raw and certified rows, 1956
+- SWE 102424 Eva Rönström O29103/Q4976344, 7 raw and certified rows, 1956
+- SWE 130374 Leif Wikström O64160/Q592964, 1 raw and certified rows, 1956
+- SWE 6604 Kjell Bäckman O84534/Q1783424, 2 raw and certified rows, 1960
+- SWE 12328 Gert Blomé O84184/Q1340360, 2 raw and certified rows, 1960/1964
+- SWE 87566 Bertil Nyström O60103/Q828252, 3 raw and certified rows, 1960/1964/1968
+- SWE 87723 Carl-Göran Öberg O99299/Q1036499, 3 raw and certified rows, 1960/1964/1968
+- SWE 44739 Lennart Häggroth O87278/Q550957, 1 raw and certified rows, 1964
+- SWE 72796 Eilert Määttä O95696/Q1304066, 1 raw and certified rows, 1964
+- SWE 88304 Uno Öhrlund O99305/Q552169, 1 raw and certified rows, 1964
+- SWE 105353 Örjan Sandler O97149/Q4579183, 11 raw and certified rows, 1964/1968/1972/1976/1980
+- SWE 13528 Hasse Börjes O84544/Q3352591, 2 raw and certified rows, 1968/1972
+- SWE 21734 Göran Claeson O84790/Q491086, 4 raw and certified rows, 1968/1972
+- SWE 34729 Björn Ferm O35055/Q879609, 4 raw and certified rows, 1968/1972
+- SWE 49237 Johnny Höglin O87290/Q1702345, 5 raw and certified rows, 1968/1972
+- SWE 1336 Mats Åhlberg O99325/Q552140, 2 raw and certified rows, 1972/1980
+- SWE 72270 Sven-Åke Lundbäck O91953/Q945846, 10 raw and certified rows, 1972/1976/1980
+- SWE 116548 Jörgen Sundelin O63810/Q3066363, 3 raw and certified rows, 1968/1972/1976
+- SWE 119977 Hasse Thomsén O8189/Q255103, 1 raw and certified rows, 1972
+- SWE 35865 Göran Flodström O23408/Q1642908, 2 raw and certified rows, 1976
+- SWE 49246 Leif Högström O23420/Q2360188, 2 raw and certified rows, 1976/1980
+- SWE 111670 Lars-Erik Skiöld O60123/Q348104, 2 raw and certified rows, 1976/1980
+- MERGE 9577→142683 Zhan Beleniuk O136216/Q18129428, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 103209→151319 Ricky Rubio O113572/Q212421, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 8923→151285 Aron Baynes O123737/Q698125, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 130734→138231 Nick Willis O105605/Q9112, 5 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 128283→138697 Tom Walsh O135357/Q15906944, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 131526→155362 Portia Woodman-Wickliffe O131307/Q19877046, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 81491→141612 Telma Monteiro O106385/Q271034, 5 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 13735→152433 Caterina Bosetti O123334/Q1748245, 3 raw and certified rows; both old ID and result bytes preserved.
+- MERGE 107087→141715 Dylan Schmidt O135416/Q24579300, 3 raw and certified rows; both old ID and result bytes preserved.
+- Tarjei Bø 135967 O118590 Q120479 existing merge preserved; 17 raw/cert entries.
+
