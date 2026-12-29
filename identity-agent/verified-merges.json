@@ -40439,6 +40439,115 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "152344",
+      "displayName": "Tom Jaeschke",
+      "sex": "M",
+      "birthDate": "1993-09-04",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "136389",
+        "url": "https://www.olympedia.org/athletes/136389"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/136389",
+          "evidence": "Unique identity with exact DOB, dimensions and three certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/thomas-jaeschke-856919",
+          "evidence": "Official Team USA confirms both Rio and Paris bronze and Tokyo rank10."
+        },
+        {
+          "url": "https://en.volleyballworld.com/volleyball/competitions/olympics-2020/players/143682",
+          "evidence": "International federation player ID143682 same DOB, exact Tokyo campaign."
+        }
+      ],
+      "aliases": [
+        "Tom Jaeschke",
+        "Thomas \"Tom\" Jaeschke",
+        "Thomas Jaeschke",
+        "Thomas John Jaeschke"
+      ],
+      "members": [
+        {
+          "id": "53289",
+          "names": [
+            "Thomas \"Tom\" Jaeschke"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Volleyball"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Men's Volleyball",
+              "age": "22.0",
+              "height": "198.0",
+              "weight": "91.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Bronze"
+            }
+          ]
+        },
+        {
+          "id": "152344",
+          "names": [
+            "Tom Jaeschke"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Volleyball"
+            ],
+            [
+              "2024",
+              "Summer",
+              "USA",
+              "Volleyball"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Volleyball, Men",
+              "age": "26.0",
+              "height": "198.0",
+              "weight": "91.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Volleyball",
+              "event": "Volleyball Volleyball, Men",
+              "age": "30.0",
+              "height": "198.0",
+              "weight": "91.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": "Bronze"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }
