@@ -3,6 +3,7 @@ import {getLocale,setLocale} from '../public/i18n.mjs';
 import {editorialBrief,loadEnglishEditorial} from '../public/profile-editorial-i18n.mjs';
 import {englishEditorialById} from '../public/profile-editorial-en-batch2.mjs';
 import {englishEditorialLeadById} from '../public/profile-editorial-en-leads.mjs';
+import {englishEditorialReviewedStoriesById} from '../public/profile-editorial-en-stories.mjs';
 import {topProfiles} from '../public/top-profiles.mjs';
 import {mount} from '../public/athlete-profile.js';
 setLocale('sv',{reload:false});
@@ -32,6 +33,26 @@ for(const [id,p] of withLeads){
  assert.equal(editorialBrief(p.qid,[entry.sv[0]+'!'],'en',id).language,'sv',id);
 }
 assert(englishEditorialLeadById['94406'].en[0].includes('eight gold medals'));
+// Coverage is complete for EVERY source-authored story, without changing its Swedish paragraph.
+assert.equal(Object.keys(englishEditorialReviewedStoriesById).length,756);
+for(const [id,p] of Object.entries(englishEditorialReviewedStoriesById)){
+ const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
+ assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
+ assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv},id);
+ assert.equal(editorialBrief(p.qid,[...p.sv,'edited'],'en',id).language,'sv',id);
+ assert.equal(editorialBrief('Q0000000',p.sv,'en',id).language,'sv',id);
+ assert.equal(p.sv.length,p.en.length,id);
+}
+let completeStories=0;
+for(const [id,p] of Object.entries(topProfiles)){
+ const story=p.curated?.story?.paragraphs;
+ if(!story?.length)continue;
+ assert.equal(editorialBrief(p.qid,story,'en',id).language,'en',id+' missing English biography');
+ assert.deepEqual(editorialBrief(p.qid,story,'sv',id),{language:'sv',paragraphs:story},id);
+ completeStories++;
+}
+assert(completeStories>=1441);
+console.log('PASS all authored profile introductions and all '+completeStories+' existing editorial stories are translated, exact source and locale guards intact');
 class El{
  constructor(tag='div'){this.tag=tag;this.children=[];this.isConnected=true;this.classList={contains:()=>false,add(){},remove(){}};this.attrs=new Map();this.dataset={};this.ownText='';this.listeners={};}
  set textContent(v){this.ownText=String(v);this.children=[];}get textContent(){return this.ownText+this.children.map(n=>n.textContent).join('');}

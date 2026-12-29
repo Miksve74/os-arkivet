@@ -187,7 +187,8 @@ function uniqueHeight(records){
 let active;
 export function mount(root,context){active?.abort();const controller=new AbortController();active=controller;const signal=controller.signal;const {name,records}=context;const birth=root.querySelector('[data-bio-dates]'),img=root.querySelector('[data-bio-image]'),placeholder=root.querySelector('[data-bio-placeholder]'),body=root.querySelector('[data-bio-body]'),details=root.querySelector('[data-bio-details]'),credits=root.querySelector('[data-bio-credits]');const alive=()=>root.isConnected&&!signal.aborted;const key=records[0]?.id+'|'+name;const profileId=String(records[0]?.canonicalAthleteId||records[0]?.id||'');const height=uniqueHeight(records);let info=null;let request=null;
  function render(){if(!alive())return;birth.textContent=info?.birth?(t('Född','Born')+' '+formatDate(info.birth)+(info.death?' · '+t('Död','Died')+' '+formatDate(info.death):'')):'';if(info?.photo&&!img.getAttribute('src')){const p=info.photo;const frame=img.closest('.athletePortrait');img.alt=photoCreditText(p.caption)||name;if(p.illustration&&!frame.querySelector('.os-profile-photo-note')){const note=document.createElement('span');note.className='os-profile-photo-note';note.textContent=t('Sportbild','Sport illustration');note.title=photoCreditText(p.caption);frame.append(note);}const showPhoto=()=>{if(alive()&&img.naturalWidth>0){placeholder.setAttribute('hidden','');img.hidden=false;frame.classList.add('has-photo');}};img.onload=showPhoto;img.onerror=()=>{img.hidden=true;placeholder.removeAttribute('hidden');frame.classList.remove('has-photo');invalidatePhoto(key);invalidateCanonicalPortrait({name,records},p);credits.hidden=true;console.warn('OS-arkivet portrait request failed',p.src);if(!img.dataset.retried){img.dataset.retried='1';portrait(p.file,signal,250).then(other=>{if(alive()&&other&&other.src!==p.src){info.photo=other;img.removeAttribute('src');render();}}).catch(()=>{});}};img.referrerPolicy='no-referrer';img.src=p.src;if(img.complete&&img.naturalWidth>0)showPhoto();const heading=document.createElement('summary');heading.textContent=t('Bildkälla och licens','Image source and licence')+' · '+p.short;credits.replaceChildren(heading);addLine(credits,t('Bild','Image'),p.file);addLine(credits,t('Fotograf','Photographer'),p.attribution||p.author||t('Ej angiven (public domain)','Not specified (public domain)'));addLine(credits,t('Kreditering','Credit') ,photoCreditText(p.credit));addLine(credits,t('Licens','Licence'),p.short);addLine(credits,t('Licensadress','Licence URL'),p.url);addLine(credits,t('Källa','Source'),p.source);addLine(credits,'Copyright',p.notice);addLine(credits,t('Villkor','Terms'),p.terms);addLine(credits,t('Bearbetning','Modifications') ,photoCreditText(p.edit));addLine(credits,t('Bildtyp','Image type') ,photoCreditText(p.caption));credits.hidden=false;}if(details.open)renderFacts();}
-let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,selectedLanguage=getLocale(),publishedChecked=false;
+let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,selectedLanguage=getLocale(),publishedChecked=false,editorialSettled=getLocale()!=='en';
+ function showEditorial(section,editorial){if(editorial.language!==getLocale()){const note=document.createElement('p');note.className='note';if(!editorialSettled){note.textContent='Loading biography…';section.append(note);return;}note.textContent=editorialLanguageNote(editorial.language);section.append(note);}for(const text of editorial.paragraphs){const paragraph=document.createElement('p');paragraph.textContent=text;section.append(paragraph);}}
  async function translateCurrent(a,allowDownload=false){
   if(translationState==='translating'||!alive())return;
   translationState='translating';translationChecked=a;
@@ -257,8 +258,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  const brief=verifiedBrief(info);
  if(!info.article&&brief){
   title.textContent=t('Källgranskad kortbiografi','Source-verified short biography');
-  const editorial=editorialBrief(info.qid,brief.paragraphs,getLocale(),profileId);if(editorial.language!==getLocale()){const note=document.createElement('p');note.className='note';note.textContent=editorialLanguageNote(editorial.language);section.append(note);}
-  for(const text of editorial.paragraphs){const paragraph=document.createElement('p');paragraph.textContent=text;section.append(paragraph);}
+  showEditorial(section,editorialBrief(info.qid,brief.paragraphs,getLocale(),profileId));
   const sources=document.createElement('details');sources.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent=t('Källor till kortbiografin','Sources for this biography');sources.append(sum);
   for(const source of brief.sources)addLine(sources,sourceLabel(source.label),source.url);
   section.append(sources);
@@ -267,12 +267,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  }else if(!info.article&&info.curated?.story&&typeof info.curated.story.heading==='string'&&Array.isArray(info.curated.story.paragraphs)){
    const {heading,paragraphs}=info.curated.story
    title.textContent=getLocale()==='en'?'Biographical notes':heading
-   const editorial=editorialBrief(info.qid,paragraphs,getLocale(),profileId);if(editorial.language!==getLocale()){const note=document.createElement('p');note.className='note';note.textContent=editorialLanguageNote(editorial.language);section.append(note);}
-   for(const text of editorial.paragraphs){
-     const paragraph=document.createElement('p')
-     paragraph.textContent=text
-     section.append(paragraph)
-   }
+   showEditorial(section,editorialBrief(info.qid,paragraphs,getLocale(),profileId));
    if(info.curated.source)addLine(section,t('Källa','Source'),'Olympedia · '+info.curated.source)
  }
  if(info.qid==='Q19376368'&&!info.article&&!info.curated){for(const txt of editorialBrief(info.qid,[klaeboBiography.intro,klaeboBiography.career]).paragraphs){const p=document.createElement('p');p.textContent=txt;section.append(p);}const src=document.createElement('p');src.className='note';src.textContent=t('Källor: ','Sources: ')+klaeboBiography.source;section.append(src);}
@@ -281,7 +276,7 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  biography(info,records,signal).then(a=>{if(!alive())return;if(a){info.article=a;writeCache(key,{...info,placeRequested:false});}}).catch(()=>{}).finally(()=>{articleLoading=false;if(alive()&&details.open)renderFacts();});}
  function renderFacts(){if(!alive())return;body.replaceChildren();const premium=root.classList.contains('os-athlete-intro');const factsRoot=premium?document.createElement('div'):body;if(premium){factsRoot.className='os-bio-facts';body.append(factsRoot);}addLine(factsRoot,t('Födelseort','Place of birth'),info?.place);addLine(factsRoot,t('Längd','Height'),height);if(info){if(info.birthSourceNote)addLine(factsRoot,t('Födelsedatum – källa','Date of birth – source'),birthSourceText(info.birthSourceNote)+' · '+info.birthSource);renderArticle();}else{const p=document.createElement('p');p.className='note';p.textContent=request?t('Fler personuppgifter hämtas om identiteten kan bekräftas.','More personal details will be retrieved if the identity can be verified.'):t('Inga ytterligare verifierade personuppgifter tillgängliga.','No additional verified personal details available.');body.append(p);}if(info?.placeId&&!info.place&&!info.placeRequested){info.placeRequested=true;entities([info.placeId],signal,'labels').then(([e])=>{if(!alive())return;info.place=label(e);writeCache(key,{...info,placeRequested:false});renderFacts();}).catch(()=>{});}}
  details.addEventListener('toggle',()=>{if(details.open)renderFacts();});root.closest('dialog')?.addEventListener('close',()=>controller.abort(),{once:true});
- if(getLocale()==='en')loadEnglishEditorial().then(loaded=>{if(loaded&&alive()&&details.open)renderFacts();});
+ if(getLocale()==='en')loadEnglishEditorial().then(()=>{editorialSettled=true;if(alive()&&details.open)renderFacts();});
  const seed=verifiedListSeed(records);
  info=verifiedTopProfile(records);if(info){
   if(!info.photo&&seed?.photo)info.photo=seed.photo;

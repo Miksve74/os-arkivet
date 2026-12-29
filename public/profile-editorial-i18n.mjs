@@ -257,11 +257,11 @@ const photoCredits=Object.freeze({
   "Wikimedia Commons · förminskad bild": "Wikimedia Commons · resized image",
   "Agence Rol, 24 maj 1913 · Bibliothèque nationale de France, Rol 29779": "Agence Rol, 24 May 1913 · Bibliothèque nationale de France, Rol 29779"
 });
-let englishById=null,englishLeadById=null,englishPromise=null;
+let englishById=null,englishLeadById=null,englishReviewedStoriesById=null,englishPromise=null;
 export async function loadEnglishEditorial(){
  if(getLocale()!=='en')return false;
  if(englishById)return true;
- if(!englishPromise)englishPromise=Promise.all([import('./profile-editorial-en-batch2.mjs'),import('./profile-editorial-en-leads.mjs')]).then(([mod,leads])=>{englishById=mod.englishEditorialById;englishLeadById=leads.englishEditorialLeadById;return true;}).catch(()=>{englishPromise=null;return false;});
+ if(!englishPromise)englishPromise=Promise.all([import('./profile-editorial-en-batch2.mjs'),import('./profile-editorial-en-leads.mjs'),import('./profile-editorial-en-stories.mjs')]).then(([mod,leads,stories])=>{englishById=mod.englishEditorialById;englishLeadById=leads.englishEditorialLeadById;englishReviewedStoriesById=stories.englishEditorialReviewedStoriesById;return true;}).catch(()=>{englishPromise=null;return false;});
  return englishPromise;
 }
 export function editorialBrief(qid,paragraphs,locale=getLocale(),profileId){
@@ -269,7 +269,9 @@ export function editorialBrief(qid,paragraphs,locale=getLocale(),profileId){
  const leadById=englishLeadById?.[String(profileId||'')];
  const exact=byId&&byId.qid===(qid||null)?byId:null;
  const exactLead=leadById&&leadById.qid===(qid||null)?leadById:null;
- const entries=[exact,exactLead,englishEditorialBriefs[qid]];
+ const storyById=englishReviewedStoriesById?.[String(profileId||'')];
+ const exactStory=storyById&&storyById.qid===(qid||null)?storyById:null;
+ const entries=[exact,exactLead,exactStory,englishEditorialBriefs[qid]];
  const entry=entries.find(x=>x&&Array.isArray(x.sv)&&Array.isArray(x.en)&&Array.isArray(paragraphs)&&paragraphs.length===x.sv.length&&paragraphs.every((p,i)=>p===x.sv[i]));
  return locale==='en'&&entry?{language:'en',paragraphs:entry.en}:{language:'sv',paragraphs};
 }
