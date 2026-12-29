@@ -40548,6 +40548,237 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "138672",
+      "displayName": "Will Claye",
+      "sex": "M",
+      "birthDate": "1991-06-13",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126797",
+        "url": "https://www.olympedia.org/athletes/126797"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126797",
+          "evidence": "Unique identity with exact DOB, dimensions and four certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/will-claye-823489",
+          "evidence": "Official Team USA confirms three Olympic editions and medal results."
+        }
+      ],
+      "aliases": [
+        "William Bundu \"Will\" Claye",
+        "William Bundu Claye",
+        "Will Claye"
+      ],
+      "members": [
+        {
+          "id": "21954",
+          "names": [
+            "William Bundu \"Will\" Claye"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Athletics"
+            ],
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's Long Jump",
+              "age": "21.0",
+              "height": "181.0",
+              "weight": "72.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Bronze"
+            },
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's Triple Jump",
+              "age": "21.0",
+              "height": "181.0",
+              "weight": "72.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Silver"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's Triple Jump",
+              "age": "25.0",
+              "height": "181.0",
+              "weight": "72.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "138672",
+          "names": [
+            "Will Claye"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Triple Jump, Men",
+              "age": "29.0",
+              "height": "181.0",
+              "weight": "72.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "140253",
+      "displayName": "Chase Kalisz",
+      "sex": "M",
+      "birthDate": "1994-03-07",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "136354",
+        "url": "https://www.olympedia.org/athletes/136354"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/136354",
+          "evidence": "Unique identity with exact DOB, dimensions and four certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/chase-kalisz-838134",
+          "evidence": "Official Team USA confirms three Olympic editions and medal results."
+        }
+      ],
+      "aliases": [
+        "Chase Tyler Kalisz",
+        "Chase Kalisz"
+      ],
+      "members": [
+        {
+          "id": "56887",
+          "names": [
+            "Chase Tyler Kalisz"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Swimming"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Swimming",
+              "event": "Swimming Men's 400 metres Individual Medley",
+              "age": "22.0",
+              "height": "193.0",
+              "weight": "86.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "140253",
+          "names": [
+            "Chase Kalisz"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Swimming"
+            ],
+            [
+              "2024",
+              "Summer",
+              "USA",
+              "Swimming"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Swimming",
+              "event": "Swimming 200 metres Individual Medley, Men",
+              "age": "26.0",
+              "height": "193.0",
+              "weight": "86.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            },
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Swimming",
+              "event": "Swimming 400 metres Individual Medley, Men",
+              "age": "26.0",
+              "height": "193.0",
+              "weight": "86.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": "Gold"
+            },
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Swimming",
+              "event": "Swimming 400 metres Individual Medley, Men",
+              "age": "30.0",
+              "height": "193.0",
+              "weight": "86.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }

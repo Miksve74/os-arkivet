@@ -131,6 +131,12 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["148719","Alpine Skiing",["CAN"],"Q109672609","https://embed.acast.com/61544772c9076600111f522d/633e86ac20288b0012d3976f",undefined,"Engelska"],
+ ["58869","Cross Country Skiing",["CAN"],"Q561775","https://embed.acast.com/61544772c9076600111f522d/63087be611fe640013892c91",undefined,"Engelska"],
+ ["135726","Alpine Skiing",["CAN"],"Q18812028","https://embed.acast.com/61544772c9076600111f522d/61ee661967286e0012d893b5",undefined,"Engelska"],
+ ["22862","Rowing",["AUS"],"Q7422210","https://embed.acast.com/609bb525842d91402c3e8a58/6682b0f6ce082b11853a8d1d",undefined,"Engelska"],
+ ["88555","Rowing",["USA"],"Q26254392","https://embed.acast.com/609bb525842d91402c3e8a58/60fb42ab709b3700137285ad",undefined,"Engelska"],
+ ["137563","Equestrianism",["GBR"],"Q272533","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f966c266f49c0ece5c",undefined,"Engelska"],
  ["85824","Equestrianism",["NZL"],"Q506581","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0cf4b4e4276295d761b",undefined,"Engelska"],
  ["122924","Equestrianism",["IRL"],"Q863245","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f89078137c8ac72aec",undefined,"Engelska"],
  ["59596","Equestrianism",["USA"],"Q24088542","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0e6425b86b2c8a3ba84",undefined,"Engelska"],
