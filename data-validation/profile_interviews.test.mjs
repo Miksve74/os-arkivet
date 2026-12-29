@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["102026","Ice Hockey",["SWE"],"Q403372","https://embed.acast.com/9881476d-e25f-4b4f-8dfc-dfcc11d27de1/619eacaaa29d8f0012ee4049?bgColor=61486c&accentColor=F0F2F5",undefined,"Svenska"],
+ ["64265","Ice Hockey",["SWE"],"Q722939","https://embed.acast.com/654e19c86b767e0012aba5b1/69275a75e85b4ee0f92fcb88",undefined,"Svenska"],
+ ["105077","Ice Hockey",["SWE"],"Q707335","https://embed.acast.com/654e19c86b767e0012aba5b1/6718e6a630187dfb6cbca91d",undefined,"Svenska"],
  ["143774","Skeleton",["GBR"],"Q104290722","https://embed.acast.com/5e860ec9f861b1624fa74b40/68b2232a87128a41760900bc",undefined,"Engelska"],
  ["44674","Athletics",["ISL"],"Q2640825","https://embed.acast.com/64f5428d748a04001154cfaa/66bd85d0f499877c94ee02c8?bgColor=866f5a&accentColor=F0F2F5",undefined,"Engelska"],
  ["45031","Athletics",["USA"],"Q727961","https://embed.acast.com/637edd2f571c7c0011b83a32/64c2051c495c9f0011af58df?bgColor=986b53&accentColor=F0F2F5",undefined,"Engelska"],
