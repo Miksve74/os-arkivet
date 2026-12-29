@@ -29,3 +29,5 @@ Media 754 rebase on detached e7c5d501: added exact title/source guards and Engli
 Production bilingual rebase on 440c79b6: 234 new exact source-locked profile biographies and 100 new original media titles, 1314 authored stories/1169 verified, 558 translated + separate Klæbo fallback, remaining 756 all with reviewed English original article title. Total 676 profile media +119 race clips +59 documentaries =854. New exact Rudd and Paki DOB source notes translated, disputed Rudd date still null. Current source and archive identity unchanged.
 
 Next bilingual media source adds three exact Swedish AVKAST original entries and three source-locked English captions/briefs: 1317 authored stories/1172 verified, 561 translated, remaining 756; 679 profile media +119 race clips +59 documentaries =857. No result or merge change.
+
+Optional next group: seven exact Nordic profile briefs source-locked in both languages; three date-conflict cases remain name-only. All 1324 authored stories/1179 verified, 568 translated + separate Klæbo fallback, remaining756 all reviewed English titles; 857 media fully captioned.

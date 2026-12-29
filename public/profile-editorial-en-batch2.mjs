@@ -1,9 +1,6 @@
 // Local editorial translations only; exact archive ID, QID (including null) and Swedish paragraph equality required.
 // This sidecar is loaded on demand only for English profile presentation.
 export const englishEditorialById=Object.freeze({
-  "151594": {"qid":"Q581693","sv":["Svensk handbollsspelare som tog OS-silver i London 2012 och deltog även i Tokyo 2020."],"en":["Swedish handball player who won Olympic silver at London 2012 and also competed at Tokyo 2020."]},
-  "47438": {"qid":"Q5125005","sv":["Svensk handbollsmålvakt som deltog i OS i Los Angeles 1984 och Seoul 1988, där Sverige slutade femma båda gångerna."],"en":["Swedish handball goalkeeper who competed at Los Angeles 1984 and Seoul 1988, with Sweden finishing fifth on both occasions."]},
-  "56914": {"qid":"Q580491","sv":["Svensk handbollsspelare som tog OS-silver i London 2012."],"en":["Swedish handball player who won Olympic silver at London 2012."]},
   "25": {
     "qid": "Q4721616",
     "sv": [
@@ -608,6 +605,15 @@ export const englishEditorialById=Object.freeze({
       "Blokhuijsen won Olympic team pursuit gold and silver in the 5,000 metres at Sochi 2014. He had previously taken bronze in the team pursuit at Vancouver 2010."
     ]
   },
+  "12338": {
+    "qid": "Q1340435",
+    "sv": [
+      "Representerade Sverige i de olympiska spelen 1952."
+    ],
+    "en": [
+      "Represented Sweden at the Olympic Games in 1952."
+    ]
+  },
   "12795": {
     "qid": "Q311546",
     "sv": [
@@ -734,6 +740,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "David Broome is a Welsh showjumper who represented Great Britain at five Olympics between 1960 and 1988. He won individual bronze at Rome 1960 and Mexico City 1968."
+    ]
+  },
+  "15908": {
+    "qid": "Q4895349",
+    "sv": [
+      "Representerade Norge i de olympiska spelen 1928."
+    ],
+    "en": [
+      "Represented Norway at the Olympic Games in 1928."
     ]
   },
   "17039": {
@@ -1225,6 +1240,15 @@ export const englishEditorialById=Object.freeze({
       "Lars Frölander won the 100 metres butterfly at Sydney 2000 and also took silver in the 4 × 200 metres freestyle relay in 1992 and 1996. He competed at six Olympics."
     ]
   },
+  "37302": {
+    "qid": "Q3366104",
+    "sv": [
+      "Representerade Sverige i de olympiska spelen 1952."
+    ],
+    "en": [
+      "Represented Sweden at the Olympic Games in 1952."
+    ]
+  },
   "37375": {
     "qid": "Q2638719",
     "sv": [
@@ -1324,6 +1348,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "Represented Norway at the Olympic Games in 1912."
+    ]
+  },
+  "40715": {
+    "qid": "Q5761081",
+    "sv": [
+      "Representerade Sverige i de olympiska spelen 1952."
+    ],
+    "en": [
+      "Represented Sweden at the Olympic Games in 1952."
     ]
   },
   "41687": {
@@ -1533,6 +1566,15 @@ export const englishEditorialById=Object.freeze({
       "Represented Norway at the Olympic Games in 1920."
     ]
   },
+  "47438": {
+    "qid": "Q5125005",
+    "sv": [
+      "Svensk handbollsmålvakt som deltog i OS i Los Angeles 1984 och Seoul 1988, där Sverige slutade femma båda gångerna."
+    ],
+    "en": [
+      "Swedish handball goalkeeper who competed at Los Angeles 1984 and Seoul 1988, with Sweden finishing fifth on both occasions."
+    ]
+  },
   "47472": {
     "qid": "Q1789219",
     "sv": [
@@ -1639,6 +1681,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "Represented Sweden at the Olympic Games in 1920."
+    ]
+  },
+  "49529": {
+    "qid": "Q183479",
+    "sv": [
+      "Representerade Sverige i de olympiska spelen 1952."
+    ],
+    "en": [
+      "Represented Sweden at the Olympic Games in 1952."
     ]
   },
   "49589": {
@@ -1776,6 +1827,15 @@ export const englishEditorialById=Object.freeze({
       "Represented Norway at the Olympic Games in 1920."
     ]
   },
+  "55188": {
+    "qid": "Q1146839",
+    "sv": [
+      "Representerade Sverige i de olympiska spelen 1952."
+    ],
+    "en": [
+      "Represented Sweden at the Olympic Games in 1952."
+    ]
+  },
   "55269": {
     "qid": "Q277802",
     "sv": [
@@ -1828,6 +1888,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "Kenny Jönsson represented Sweden in ice hockey at the Olympic Games in 1994, 2002 and 2006."
+    ]
+  },
+  "56914": {
+    "qid": "Q580491",
+    "sv": [
+      "Svensk handbollsspelare som tog OS-silver i London 2012."
+    ],
+    "en": [
+      "Swedish handball player who won Olympic silver at London 2012."
     ]
   },
   "56975": {
@@ -3146,6 +3215,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "Represented Sweden at the Olympic Games in 1912."
+    ]
+  },
+  "104908": {
+    "qid": "Q3442149",
+    "sv": [
+      "Representerade Norge i de olympiska spelen 1920 och 1928."
+    ],
+    "en": [
+      "Represented Norway at the Olympic Games in 1920 and 1928."
     ]
   },
   "105077": {
@@ -4795,6 +4873,15 @@ export const englishEditorialById=Object.freeze({
     ],
     "en": [
       "Australian basketball player who competed at Tokyo 2020 and Paris 2024 and won bronze in Tokyo."
+    ]
+  },
+  "151594": {
+    "qid": "Q581693",
+    "sv": [
+      "Svensk handbollsspelare som tog OS-silver i London 2012 och deltog även i Tokyo 2020."
+    ],
+    "en": [
+      "Swedish handball player who won Olympic silver at London 2012 and also competed at Tokyo 2020."
     ]
   },
   "152090": {

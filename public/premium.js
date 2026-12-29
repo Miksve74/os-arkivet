@@ -129,7 +129,8 @@ nav [aria-current=page]{color:#004cad;box-shadow:inset 0 -3px #004cad}
 #profile-seasons button,.profile-filter-selects select{box-sizing:border-box;height:44px;min-height:44px;max-height:44px;border:1px solid #d5deeb;border-radius:22px;color:#334660;background-color:#fff;font:650 13px/1 Arial,sans-serif}
 #profile-seasons button{padding:0 12px;white-space:nowrap;flex:none}
 .profile-filter-selects select{appearance:none;-webkit-appearance:none;-moz-appearance:none;display:block;padding:0 32px 0 12px;min-width:0;width:0;flex:1 1 0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23334660' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:14px;cursor:pointer}
-#profile-edition{flex:1.55 1 0}
+#profile-edition{flex:.75 1 0}
+#profile-edition[data-wide=true]{flex:1.55 1 0}
 .profile-filter-selects select:focus-visible{outline:3px solid #1687ff;outline-offset:2px}
 .profiles .profile-flags{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px;min-height:19px;margin:3px auto 0;max-width:100%}
 .profiles .profile-noc{display:inline-flex;align-items:center;justify-content:center;gap:2px;max-width:100%;line-height:1}
@@ -1032,7 +1033,9 @@ function medalSportLabels(sports){return [...new Set(sports.map(profileSportLabe
 function profileEditionOptions(games,season='all',locale='sv'){
  const english={Peking:'Beijing',Pyeongchang:'PyeongChang',Sotji:'Sochi',Turin:'Turin',Aten:'Athens',Moskva:'Moscow',München:'Munich',Rom:'Rome',Helsingfors:'Helsinki',Antwerpen:'Antwerp','St Louis':'St Louis'};
  const played=[...games,{id:'1956-Equestrian',year:'1956',season:'Summer',city:'Stockholm'},{id:'1906-Summer',year:'1906',season:'Summer',city:'Aten',intercalated:true}];
- return played.filter(g=>season==='all'||g.season===season).sort((a,b)=>Number(b.year)-Number(a.year)).map(g=>({id:g.id,label:g.year+' · '+(locale==='en'?(english[g.city]||g.city):g.city)+(g.intercalated?(locale==='en'?' (Intercalated)':' (extraspel)'):'')}));
+ const filtered=played.filter(g=>season==='all'||g.season===season).sort((a,b)=>Number(b.year)-Number(a.year));
+ const counts=new Map();for(const g of filtered)counts.set(g.year,(counts.get(g.year)||0)+1);
+ return filtered.map(g=>{const city=locale==='en'?(english[g.city]||g.city):g.city,kind=g.id==='1956-Equestrian'?(locale==='en'?'Equestrian Games':'Ryttar-OS'):g.intercalated?(locale==='en'?'Intercalated Games':'Extraspelen'):g.season==='Winter'?(locale==='en'?'Winter Olympics':'Vinter-OS'):(locale==='en'?'Summer Olympics':'Sommar-OS');const wide=counts.get(g.year)>1||!!g.intercalated;return {id:g.id,label:g.year+(counts.get(g.year)>1?' · '+city:g.intercalated?(locale==='en'?' · Intercalated':' · Extraspel'):''),fullLabel:g.year+' · '+city+' · '+kind,wide};});
 }
 function profileYearStrings(locale=document.documentElement.lang==='en'?'en':'sv'){
  return locale==='en'?{all:'All years',label:'Choose Olympic edition',empty:'No medallists found for this selection.',loading:'Loading medal rankings…',failed:'Could not load medal rankings. Reload the page.'}:{all:'Alla år',label:'Välj OS-år',empty:'Inga medaljörer hittades för det här urvalet.',loading:'Läser in medaljligan…',failed:'Medaljligan kunde inte läsas in. Ladda om sidan.'};
@@ -1040,8 +1043,11 @@ function profileYearStrings(locale=document.documentElement.lang==='en'?'en':'sv
 function setProfileEditions(){
  const locale=document.documentElement.lang==='en'?'en':'sv',copy=profileYearStrings(locale),options=profileEditionOptions(heroGames,profileSeason,locale);
  if(!options.some(x=>x.id===profileEdition))profileEdition='';
- editionSelect.replaceChildren(new Option(copy.all,''),...options.map(x=>new Option(x.label,x.id)));
- editionSelect.setAttribute('aria-label',copy.label);editionSelect.value=profileEdition;
+ editionSelect.replaceChildren(new Option(copy.all,''),...options.map(x=>{const option=new Option(x.label,x.id);option.title=x.fullLabel;option.setAttribute('aria-label',x.fullLabel);option.dataset.wide=String(x.wide);return option}));
+ editionSelect.value=profileEdition;syncProfileEditionLabel(copy);
+}
+function syncProfileEditionLabel(copy=profileYearStrings()){
+ const option=editionSelect.selectedOptions[0];editionSelect.dataset.wide=option?.dataset.wide||'false';editionSelect.title=option?.title||copy.all;editionSelect.setAttribute('aria-label',copy.label+(profileEdition?' · '+editionSelect.title:''));
 }
 function setProfileSports(){
  const selected=profileSport
@@ -1097,7 +1103,7 @@ function renderRankedProfiles(){
  }
  profileObserver?.disconnect()
  for(const card of profileCards)portraitTasks.delete(card)
- topRail.setAttribute('aria-label',profileLabels[profileSeason]+(profileEdition?' · '+editionSelect.selectedOptions[0].textContent:'')+(profileSport?' · '+profileSportLabel(profileSport):'')+(profileCountry?' · '+profileNocLabel(profileCountry):''))
+ topRail.setAttribute('aria-label',profileLabels[profileSeason]+(profileEdition?' · '+editionSelect.title:'')+(profileSport?' · '+profileSportLabel(profileSport):'')+(profileCountry?' · '+profileNocLabel(profileCountry):''))
  get('#profile-status').textContent=ranked.length?'':tr("Inga medaljörer hittades för det här urvalet.","No medallists found for this selection.")
  get('#profile-status').hidden=ranked.length>0
  profileCards=ranked.map(({p,summary,sports,countries})=>{
@@ -1129,7 +1135,7 @@ for(const button of get('#profile-seasons').querySelectorAll('button')){
  }
 }
 setProfileEditions()
-editionSelect.onchange=()=>{profileEdition=editionSelect.value;renderRankedProfiles()}
+editionSelect.onchange=()=>{profileEdition=editionSelect.value;syncProfileEditionLabel();renderRankedProfiles()}
 sportSelect.onchange=()=>{profileSport=sportSelect.value;renderRankedProfiles()}
 countrySelect.onchange=()=>{profileCountry=countrySelect.value;renderRankedProfiles()}
 fetch('./home-profiles.json',{priority:'high'}).then(response=>{
