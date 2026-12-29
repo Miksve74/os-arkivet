@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "olaf-tufte-gukild-johaug": ["Olaf Tufte om roddkarriären, motgångar och självförtroende","Gukild & Johaug · Acast","Olaf Tufte on his rowing career, setbacks and self-confidence"],
   "melissa-wu-where-do-we-begin": ["Melissa Wu om simhoppskarriären och OS-bronset i Tokyo","Where Do We Begin? · Acast","Melissa Wu on her diving career and Olympic bronze in Tokyo"],
   "ben-hebert-oh-come-on": ["Ben Hebert om curling och OS-guldet i Vancouver","Oh Come On · Acast","Ben Hebert on curling and Olympic gold in Vancouver"],
   "tom-walsh-what-a-lad": ["Tom Walsh om kulstötning och sina olympiska erfarenheter","What a Lad · Acast","Tom Walsh on shot put and his Olympic experiences"],
