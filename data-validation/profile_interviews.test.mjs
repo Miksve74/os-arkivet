@@ -131,6 +131,13 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["137561","Equestrianism",["GER"],"Q16752978","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0ebffd08c7919ab981c",undefined,"Engelska"],
+ ["137860","Equestrianism",["GBR"],"Q107392183","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0d6c4b70577af3049c4",undefined,"Engelska"],
+ ["60490","Equestrianism",["GBR"],"Q26789904","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0fbc4b70577af30536e",undefined,"Engelska"],
+ ["145066","Equestrianism",["USA"],"Q6660165","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f528f64e4b99252ea3",undefined,"Engelska"],
+ ["129963","Equestrianism",["GBR"],"Q608440","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0ebc4b70577af30513a",undefined,"Engelska"],
+ ["129965","Equestrianism",["GBR"],"Q488264","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f3b059c9b97893b8db",undefined,"Engelska"],
+ ["137946","Equestrianism",["GBR"],"Q107987213","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f8ffd08c7919ab99e0",undefined,"Engelska"],
  ["97051","Equestrianism",["GBR"],"Q1873466","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0f728f64e4b99252efc",undefined,"Engelska"],
  ["14578","Equestrianism",["GBR"],"Q507518","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0c2f20c8d3bdbf77d5c",undefined,"Engelska"],
  ["34285","Equestrianism",["GBR"],"Q95697008","https://embed.acast.com/6841a0a84b4e4276295d6852/6841a0e6b059c9b97893b6e5",undefined,"Engelska"],
@@ -568,3 +575,5 @@ assert.equal(listProfileInterviews().filter(p=>p.embed==="https://embed.acast.co
 
 // The two Sam Watsons have distinct exact profile identities; only the Irish rider has this original podcast.
 assert.equal(verifiedTopProfile([{id:"137879",sport:"Equestrianism",noc:"IRL"}]).qid,"Q56733926");assert.equal(verifiedTopProfile([{id:"137879",sport:"Sport Climbing",noc:"USA"}]),null);assert.equal(verifiedTopProfile([{id:"local-climbing-151370",sport:"Sport Climbing",noc:"USA"}]).qid,"Q114693326");assert.equal(verifiedTopProfile([{id:"local-climbing-151370",sport:"Equestrianism",noc:"IRL"}]),null);assert(!profileInterview("Q114693326"));assert.equal(listProfileInterviews().filter(p=>p.qid==="Q56733926").length,1);assert.equal(verifiedTopProfile([{id:"48283",canonicalAthleteId:"137567",sport:"Equestrianism",noc:"GBR"}]).qid,"Q1038847");assert.equal(verifiedTopProfile([{id:"48283",sport:"Equestrianism",noc:"GBR"}]),null);assert.equal(listProfileInterviews().filter(p=>p.qid==="Q1038847").length,1);
+
+assert(!profileInterview("Q1337633"));assert(!verifiedTopProfile([{id:"14706",sport:"Equestrianism",noc:"GBR"}]));

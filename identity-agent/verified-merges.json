@@ -40354,6 +40354,91 @@
         }
       ],
       "verifiedDate": "2026-12-28"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "138258",
+      "displayName": "Paul Chelimo",
+      "sex": "M",
+      "birthDate": "1990-10-27",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "136259",
+        "url": "https://www.olympedia.org/athletes/136259"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/136259",
+          "evidence": "Unique identity with exact DOB, dimensions and two certified Olympic event scopes."
+        },
+        {
+          "url": "https://www.teamusa.com/news/2021/august/06/paul-chelimo-never-gives-up-5k-bronze-is-high-note-in-tough-year",
+          "evidence": "Official Team USA confirms both Rio silver and Tokyo bronze."
+        }
+      ],
+      "aliases": [
+        "Paul Chelimo",
+        "Paul Kipkemboi Chelimo"
+      ],
+      "members": [
+        {
+          "id": "20133",
+          "names": [
+            "Paul Kipkemboi Chelimo"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics Men's 5,000 metres",
+              "age": "25.0",
+              "height": "175.0",
+              "weight": "57.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Silver"
+            }
+          ]
+        },
+        {
+          "id": "138258",
+          "names": [
+            "Paul Chelimo"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Athletics"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Athletics",
+              "event": "Athletics 5,000 metres, Men",
+              "age": "29.0",
+              "height": "175.0",
+              "weight": "57.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": "Bronze"
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-29"
     }
   ]
 }
