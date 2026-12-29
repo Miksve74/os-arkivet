@@ -131,6 +131,9 @@ for(const [id,sport,noc,qid,embed,year] of media427Fixtures){
 console.log('PASS three newly verified original podcast identities, exact scope and embed cleanup');
 
 const media433Fixtures=[
+ ["127604","Handball",["SWE"],"Q1338811","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/d774a088-e5d8-4e1d-9607-b6d5eb882f51",undefined,"Svenska"],
+ ["121329","Handball",["SWE"],"Q456895","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/4184ced3-3d9c-43b9-850b-fbc2afa1a41b",undefined,"Svenska"],
+ ["57655","Handball",["SWE"],"Q579683","https://embed.acast.com/a73607b1-0e27-4bbc-9283-a5671eb566d9/1ba7fe65-5d89-4b4c-a945-ad2f73b17a5c",undefined,"Svenska"],
  ["141055","Tennis",["FRA"],"Q186429","https://embed.acast.com/656e0dd4f95cc600123fc74b/660d64e28063cc0016d07c3a?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["141033","Tennis",["ARG"],"Q5274812","https://embed.acast.com/656e0dd4f95cc600123fc74b/69f74f068dd960ac619a683d?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
  ["38530","Tennis",["FRA"],"Q258877","https://embed.acast.com/656e0dd4f95cc600123fc74b/69ee4275abe143da5b24ff20?bgColor=213f06&accentColor=F0F2F5",undefined,"Engelska"],
