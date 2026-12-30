@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,4);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,7);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -721,3 +721,18 @@ for(const [id,qid,slug,embed,source] of [["140674","Q34703749","nelly-korda-leav
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS three golf publisher embeds, exact-only allowlist, identity, lazy mount and cleanup');
+
+// Exact three more original publisher Podbean embeds. No general relaxation.
+for (const [id,qid,slug,embed,source,sport,noc] of [["50932","Q1154954","justin-huish-easton-target-archery","https://www.podbean.com/player-v2/?from=embed&i=kddgn-fedb23-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300","Easton Target Archery Podcast · Podbean","Archery","USA"],["8174","Q1369789","jay-barrs-easton-target-archery","https://www.podbean.com/player-v2/?from=embed&i=5wjsr-e8c7f4-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300","Easton Target Archery Podcast · Podbean","Archery","USA"],["141730","Q24689189","bryony-page-supporting-champions","https://www.podbean.com/player-v2/?from=embed&i=i4gbf-16e8811-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=12&size=300","Supporting Champions · Podbean","Gymnastics","GBR"]]) {
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);
+ assert.equal(verifiedTopProfile([{id,sport:'Tennis',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,'Engelska');
+ assert(validPodbeanEmbed(embed));assert(validAudioEmbed(embed));assert(!validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const u=new URL(embed);for(const wrong of [embed.replace('www.podbean.com','evil.example'),embed+'#x',embed+'&x=1',embed.replace(u.searchParams.get('i'),'unknown-episode-pb'),embed.replace('size=300','size=150'),embed.replace('share=1','share=0')]){assert(!validPodbeanEmbed(wrong));assert(!validAudioEmbed(wrong));}
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+assert.equal(verifiedTopProfile([{id:'90546',canonicalAthleteId:'141730',sport:'Gymnastics',noc:'GBR'}])?.qid,'Q24689189');
+console.log('PASS Huish, Barrs and Page original publisher embeds, exact identity and lazy mount/cleanup');

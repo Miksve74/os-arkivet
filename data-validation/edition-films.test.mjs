@@ -267,7 +267,7 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,4);
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,7);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
@@ -287,6 +287,14 @@ for(const [athlete,qid,slug,name,embed] of [["140674","Q34703749","nelly-korda-l
 }
 shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
 console.log('PASS golf interviews in Media, exact athlete filters, lazy official embeds and cleanup');
+
+for (const [athlete,qid,slug,name,embed,sport] of [["50932","Q1154954","justin-huish-easton-target-archery","Justin Huish","https://www.podbean.com/player-v2/?from=embed&i=kddgn-fedb23-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300","Archery"],["8174","Q1369789","jay-barrs-easton-target-archery","Jay Barrs","https://www.podbean.com/player-v2/?from=embed&i=5wjsr-e8c7f4-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300","Archery"],["141730","Q24689189","bryony-page-supporting-champions","Bryony Page","https://www.podbean.com/player-v2/?from=embed&i=i4gbf-16e8811-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=12&size=300","Gymnastics"]]) {
+ shootingSelect.value=sport;shootingSelect.onchange();
+ const matches=filterMedia(all,{kind:'podcast',sport,athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,'media-audio media-podbean');assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS three original archery and trampolining interviews in Media, exact filters and cleanup');
 
 
 // Three confirmed official historical highlights, precise athlete and edition scope, not full race.

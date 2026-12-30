@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "justin-huish-easton-target-archery": ["Justin Huish om OS-dubbeln i Atlanta och sin bågskyttekarriär","Easton Target Archery Podcast · Podbean","Justin Huish on his Atlanta Olympic double and archery career"],
+  "jay-barrs-easton-target-archery": ["Jay Barrs och Brady Ellison om olympiskt bågskytte","Easton Target Archery Podcast · Podbean","Jay Barrs and Brady Ellison on Olympic archery"],
+  "bryony-page-supporting-champions": ["Bryony Page om OS-guldet och vägen dit","Supporting Champions · Podbean","Bryony Page on Olympic gold and the road to it"],
   "nelly-korda-leave-it-in-the-locker-room": ["Nelly Korda om golfspelets regler, speltempo och LPGA-touren","Leave It In The Locker Room · Podbean","Nelly Korda on golf rules, pace of play and the LPGA Tour"],
   "xander-schauffele-drop-zone": ["Xander Schauffele om de två majorsegrarna 2024 och vägen framåt","Drop Zone – GOLF Podcast · Podbean","Xander Schauffele on his two major victories in 2024 and the road ahead"],
   "matt-kuchar-golfs-next-gen": ["Matt Kuchar om ledarskap och nästa generations golfare","Golf’s Next GEN · AJGA · Podbean","Matt Kuchar on leadership and the next generation of golfers"],
