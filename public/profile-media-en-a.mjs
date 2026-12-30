@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "bruce-mouat-rose-curling": ["Bruce Mouat om curling och upplevelser i OS-byn","I've Had A Rosé, Let's Talk About Feelings with Sam Lake · Acast","Bruce Mouat on curling and experiences in the Olympic Village"],
+  "eirik-veras-larsen-peiling": ["Eirik Verås Larsen om vägen från olympisk mästare i kajak till norsk landslagschef i segling","Peiling på Seiling · Acast","Eirik Verås Larsen on his transition from Olympic canoe sprint champion to Norwegian sailing team director"],
   "libby-trickett-healthy-sports-parents": ["Libby Trickett om simkarriären och att stötta unga idrottare","Healthy Sports Parents · Acast","Libby Trickett on her swimming career and supporting young athletes"],
   "crispin-duenas-archery-parent": ["Crispin Duenas om fyra OS i bågskytte och unga idrottares utveckling","The Archery Parent Podcast · Acast","Crispin Duenas on four Olympic Games in archery and young athletes’ development"],
   "vincent-hancock-best-richard-parr": ["Vincent Hancock om OS-gulden i Peking och London och karriären inom olympiskt skytte","Best in the World with Richard Parr · Acast","Vincent Hancock on Olympic gold in Beijing and London and his Olympic shooting career"],
