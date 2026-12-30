@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,883);
+assert.equal(Object.keys(englishEditorialById).length,889);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -88,3 +88,10 @@ console.log('PASS eight Norwegian female identities and exact used names');
 // Nine exact NOR profiles; preserve used names and full aliases.
 for(const [id,name,qid,dob,sports] of [["3692","Anne Nymark Andersen","Q1813814","1972-09-28",["Football"]],["3767","Nina Nymark Andersen","Q1813367","1972-09-28",["Football"]],["18295","Agnete Carlsen","Q1814110","1971-01-15",["Football"]],["116979","Tina Svensson","Q3291314","1966-11-16",["Football"]],["28509","Berit Digre","Q2854541","1967-04-03",["Handball"]],["79493","Kristin Midthun","Q2854895","1961-02-04",["Handball"]],["111282","Karin Singstad","Q2854786","1958-12-29",["Handball"]],["25718","Paul Davis","Q7150166","1958-02-10",["Sailing"]],["81426","Sigurd Monssen","Q3441117","1902-10-10",["Rowing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS nine Norwegian identities and exact used names, distinct twin siblings');
+
+// Six exact NOR profiles; preserve used names and full aliases.
+for(const [id,name,qid,dob,sports] of [["21","Ragnhild Aamodt","Q270489","1980-09-09",["Handball"]],["106414","Johan Sætre","Q947876","1952-01-05",["Ski Jumping"]],["31570","Knut Torbjørn Eggen","Q2465104","1960-11-01",["Football"]],["35685","Svein Fjælberg","Q1786263","1959-01-12",["Football"]],["65436","Atle Kvålsvoll","Q733022","1962-04-10",["Cycling"]],["64221","André Krogsæter","Q3616471","1961-05-12",["Football"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS six Norwegian identities and exact used names, exact locale coverage');
+
+for(const id of ['21','106414'])assert.deepEqual(topProfiles[id].wiki.map(w=>w.lang),['sv','en','no'],id);
+for(const id of ['31570','35685','65436','64221'])assert.deepEqual(topProfiles[id].wiki.map(w=>w.lang),['en','no'],id);
