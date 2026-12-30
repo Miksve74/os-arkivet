@@ -10,6 +10,10 @@ const photos={
 }
 const dedicated={'Alpinism':'alpinism','Badminton':'badminton','Baseball':'baseball','Baseball/Softball':'baseball','Basketball':'basketball','Football':'football','Curling':'curling','Figure Skating':'figure-skating'}
 Object.assign(dedicated,{
+  "Fencing": "fencing-modern",
+  "Biathlon": "biathlon-stadium",
+  "Cross Country Skiing": "cross-country-skiing-wide",
+  "Cross-Country Skiing": "cross-country-skiing-wide",
   "Basque Pelota": "basque-pelota",
   "Tug-Of-War": "tug-of-war",
   "Tug of War": "tug-of-war",
@@ -32,24 +36,24 @@ Object.assign(dedicated,{
   "Breaking": "breaking",
   "Wrestling": "wrestling",
   "Archery": "archery",
-  "Cricket": "cricket",
+  "Cricket": "cricket-history-1900",
   "Freestyle Skiing": "freestyle-skiing",
   "Golf": "golf",
   "Handball": "handball",
   "Hockey": "field-hockey",
   "Field Hockey": "field-hockey",
   "Judo": "judo",
-  "Canoeing": "canoeing",
-  "Canoe": "canoeing",
-  "Canoe Sprint": "canoeing",
+  "Canoeing": "canoeing-kayak",
+  "Canoe": "canoeing-kayak",
+  "Canoe Sprint": "canoeing-kayak",
   "Canoe Slalom": "canoe-slalom",
   "Karate": "karate",
   "Karate Kata": "karate",
   "Karate Kumite": "karate",
-  "Lacrosse": "lacrosse",
+  "Lacrosse": "lacrosse-history-1904",
   "Luge": "luge",
   "Modern Pentathlon": "modern-pentathlon",
-  "Nordic Combined": "nordic-combined",
+  "Nordic Combined": "nordic-combined-v2",
   "Rhythmic Gymnastics": "rhythmic-gymnastics",
   "Rowing": "rowing",
   "Rugby": "rugby-historical",
@@ -88,7 +92,7 @@ Object.assign(dedicated,{
   "Roller Hockey": "roller-hockey",
   "Ice Stock Sport": "ice-stock-sport"
 })
-const historicalSports=new Set(["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Military Ski Patrol","Motorboating","Art Competitions","Polo","Alpinism","Rugby","Ice Stock Sport"])
+const historicalSports=new Set(["Cricket","Lacrosse","Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Military Ski Patrol","Motorboating","Art Competitions","Polo","Alpinism","Rugby","Ice Stock Sport"])
 export function isHistoricalSport(sport){return historicalSports.has(sport)}
 export function sportPhoto(sport){
  if(dedicated[sport])return './sport-images/'+dedicated[sport]+'.webp'

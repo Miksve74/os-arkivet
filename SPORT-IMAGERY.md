@@ -1,6 +1,6 @@
 # Sport illustrations · OS-kollen 2.0
 
-The new AI-generated sport cards are stored as optimized 768×480 WebP files in `public/sport-images/`. Each image has its own sport-specific prompt, no real athlete likeness intended. Contemporary sports use dynamic editorial color; discontinued historic sports use historically informed black-and-white imagery, not authentic archive photos. Reintroduced cricket and lacrosse remain in color. AI labels are visible in both directory and sport detail.
+The new AI-generated sport cards are stored as optimized 768×480 WebP files in `public/sport-images/`. Each image has its own sport-specific prompt, no real athlete likeness intended. Contemporary sports use dynamic editorial color; discontinued historic sports use historically informed black-and-white imagery, not authentic archive photos. Cricket and lacrosse use period black-and-white illustrations of the completed Games (1900 and 1904–1908 respectively); the scheduled LA28 return does not change the historical art. AI labels are visible in both directory and sport detail.
 
 Historical reference points: Olympedia sport histories (Basque pelota, Roque, Aeronautics, Jeu de Paume, Tug-Of-War, Art Competitions). For aeronautics and alpinism, images illustrate the activity rather than suggesting a normal medal competition. Basque pelota depicts the sport, not a historically documented Olympic match. IOC LA28 programme: https://newsroom.olympics.com/record/1285.
 
@@ -79,3 +79,7 @@ All prompts specify editorial sports photography, landscape crops suitable for s
 ## Olympic-symbol removal, 2026-12-30
 
 The 15 AI sport illustrations with visible or partially obscured Olympic rings were individually retouched, with the original sport motif and 768×480 WebP format retained. Visual inspection at native size confirmed removal from all 15: archery, boxing, breaking, canoeing, equestrian, karate, polo, rhythmic-gymnastics, rowing, shooting, skateboarding, table-tennis, taekwondo, weightlifting, wrestling. Other imagery is unchanged. This precaution is not a comprehensive commercial rights clearance.
+
+## 30 December 2026 — revised sport imagery
+
+Seven original generated visuals, 768×480 WebP, all new versioned paths; previous assets remain for reversibility. Cricket and lacrosse depict period sports in black and white and receive the historical AI label, not a claim that the sports are permanently discontinued. Fencing is contemporary; cross-country skiing shows an elite single-sex men’s classic distance race, with numbered bibs, spectators, parallel skis in the grooves, and Norway-inspired red/navy leading an international pack in a scenic wider side-on view; Nordic combined blends a skier and a ski jumper with equal visual weight; biathlon shows the course and target stadium at distance; canoe sprint depicts seated kayakers with double-ended paddles. No Olympic rings, brand marks, or real athlete likeness intended. The original Olympic-edition hero artwork is unchanged.

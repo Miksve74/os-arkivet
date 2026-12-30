@@ -15,7 +15,10 @@ for(const sport of ['Alpine Skiing','Athletics','Biathlon','Cross Country Skiing
 
 for(const sport of ["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Bobsleigh","Bobsled","Table Tennis","Breaking","Archery","Cricket","Freestyle Skiing"]){const path=sportPhoto(sport);assert.ok(path&&existsSync(new URL('../public/'+path.slice(2),import.meta.url)),sport+' art missing')}
 assert.equal(isHistoricalSport('Basque Pelota'),true)
-assert.equal(isHistoricalSport('Cricket'),false)
+assert.equal(isHistoricalSport('Cricket'),true)
+assert.equal(isHistoricalSport('Lacrosse'),true)
+assert.equal(isHistoricalSport('Fencing'),false)
+for(const [sport,asset] of Object.entries({'Cricket':'cricket-history-1900','Lacrosse':'lacrosse-history-1904','Fencing':'fencing-modern','Cross Country Skiing':'cross-country-skiing-wide','Cross-Country Skiing':'cross-country-skiing-wide','Nordic Combined':'nordic-combined-v2','Biathlon':'biathlon-stadium','Canoeing':'canoeing-kayak','Canoe':'canoeing-kayak','Canoe Sprint':'canoeing-kayak'})){assert.equal(sportPhoto(sport),'./sport-images/'+asset+'.webp');assert.ok(existsSync(new URL('../public/'+sportPhoto(sport).slice(2),import.meta.url)));}
 
 for(const sport of ["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Motorboating","Art Competitions","Polo","Alpinism","Bobsleigh","Bobsled","Table Tennis","Boxing","Breaking","Wrestling","Archery","Cricket","Freestyle Skiing","Golf","Handball","Hockey","Field Hockey","Canoeing","Canoe","Canoe Sprint","Canoe Slalom","Lacrosse","Nordic Combined","Rowing","Rugby","Marathon Swimming","Beach Volleyball","3x3 Basketball","Basketball 3x3","Roller Hockey","Ice Stock Sport"]) {const path=sportPhoto(sport);assert.ok(path&&existsSync(new URL('../public/'+path.slice(2),import.meta.url)),sport+' art missing')}
 
