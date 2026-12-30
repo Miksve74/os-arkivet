@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "meagan-duhamel-anything-goes-olympic-team": ["Meagan Duhamel inför lagtävlingen i konståkning vid vinter-OS 2026","Anything GOEs Live · Acast","Meagan Duhamel previews the figure skating team event at the 2026 Winter Olympics"],
+  "gabriella-papadakis-anything-goes-skate-america": ["Gabriella Papadakis om isdansen vid Skate America 2025","Anything GOEs Live · Acast","Gabriella Papadakis on ice dance at Skate America 2025"],
   "atina-ford-inside-curling": ["Atina Ford om det kanadensiska seniormästerskapet i curling","Inside Curling with Kevin Martin & Jim Jerome · Acast","Atina Ford on the Canadian senior curling championship"],
   "josh-kerr-tom-pidcock-high-performance": ["Josh Kerr och Tom Pidcock om OS-medaljerna i Paris 2024","The High Performance Podcast · Acast","Josh Kerr and Tom Pidcock on their Paris 2024 Olympic medals"],
   "axel-sjoblad-lunds-stolthet": ["Axel Sjöblad om handbollskarriären och tiden i LUGI","Lunds Stolthet · Acast","Axel Sjöblad on his handball career and time at LUGI"],

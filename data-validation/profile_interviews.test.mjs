@@ -688,7 +688,9 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  ["111508","Handball","SWE","Q4830358","axel-sjoblad-lunds-stolthet","https://embed.acast.com/5df89d34bb6f44d05631b637/5e7dd15b0148540372eb73da","Svenska"],
  ["102372","Ski Jumping","NOR","Q336461","bjorn-einar-romoren-k-ordet","https://embed.acast.com/6529150dbb4a4d00121beee7/654bc7f6d58e860013a20ca3","Norska"],
  ["36226","Curling","CAN","Q520971","atina-ford-inside-curling","https://embed.acast.com/66a3e0096208aa89fe8ada98/675b7c6665cf55f4474a9e1c","Engelska"],
- ["138216","Athletics","GBR","Q20727716","josh-kerr-tom-pidcock-high-performance","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/66b52f6fa311e6d741395b52","Engelska"]
+ ["138216","Athletics","GBR","Q20727716","josh-kerr-tom-pidcock-high-performance","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/66b52f6fa311e6d741395b52","Engelska"],
+ ["30491","Figure Skating","CAN","Q2036950","meagan-duhamel-anything-goes-olympic-team","https://embed.acast.com/640f95839760530011daa9e1/6984e210e3a23197cb3f86b6","Engelska"],
+ ["135869","Figure Skating","FRA","Q4344606","gabriella-papadakis-anything-goes-skate-america","https://embed.acast.com/640f95839760530011daa9e1/691e39270c464c16bd4cc0e7","Engelska"]
 ]) {
  const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
  assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null);
@@ -698,4 +700,4 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
  assert(body.hidden);await button.click();assert.equal(body.children[0].src,embed);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
-console.log('PASS Nordic original interviews exact identity, distinct episodes, lazy mount and cleanup');
+console.log('PASS recent original interviews exact identity, distinct episodes, lazy mount and cleanup');
