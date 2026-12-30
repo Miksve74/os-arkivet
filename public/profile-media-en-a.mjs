@@ -1,5 +1,10 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "daryll-neita-untapped": ["Daryll Neita om sprintträning och den olympiska karriären","UNTAPPED with Spencer Matthews · Acast","Daryll Neita on sprint training and her Olympic career"],
+  "jonathan-alistair-brownlee-untapped": ["Jonathan och Alistair Brownlee om triathlonkarriärerna, OS-gulden och livet efter elitidrotten","UNTAPPED with Spencer Matthews · Acast","Jonathan and Alistair Brownlee on their triathlon careers, Olympic gold and life after elite sport"],
+  "aaron-grandidier-nkanang-maul-or-nothing": ["Aaron Grandidier-Nkanang om vägen till det franska OS-guldet i rugby","Maul or Nothing · Acast","Aaron Grandidier-Nkanang on his journey to Olympic rugby gold with France"],
+  "sonia-osullivan-eat-sleep-run-repeat": ["Sonia O'Sullivan om världsmästartitlar, OS-silvret och löparkarriären","Eat Sleep Run Repeat · Acast","Sonia O'Sullivan on world titles, Olympic silver and her running career"],
+  "molly-caudery-jake-dearden": ["Molly Caudery om stavhopp, elitträning och den olympiska karriären","The Jake Dearden Podcast · Acast","Molly Caudery on pole vaulting, elite training and her Olympic career"],
   "bjorn-ferry-skidskyttesnack": ["Björn Ferry om livet efter OS-guldet och träning","Skidskyttesnack · Acast","Björn Ferry on life after Olympic gold and training"],
   "nicklas-lidstrom-framgangspodden": ["Nicklas Lidström om hockeykarriären och att prestera på topp","Framgångspodden · Acast","Nicklas Lidström on his ice hockey career and performing at the highest level"],
   "gro-hammerseng-edin-toppidrettspodden": ["Gro Hammerseng-Edin om landslagskarriären och OS-guldet i Peking","Toppidrettspodden · Acast","Gro Hammerseng-Edin on her national team career and Olympic gold in Beijing"],
