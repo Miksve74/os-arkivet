@@ -89,3 +89,6 @@ Owner-supplied original Grok-generated historic alpinism film, compressed by own
 
 ### Alpine skiing film
 Owner-supplied original Grok-generated alpine skiing film, owner-compressed 15.033333 s H.264 yuv420p 1280×720, no audio stream, 2725495 bytes, SHA-256 1ac00989157072330f3a8ba5dd9d2ecb94fe3b9a922c9d3f62628160821212ed. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior as Alpinism; modern AI film label.
+
+### Ski jumping film
+Owner-supplied original Grok-generated ski jumping film, owner-compressed 15.041667 s H.264 yuv420p 1280×720, no audio stream, 2745901 bytes, SHA-256 b2879e6848b0d817e3fa8c2bef10df571ee26068d64ff249d670301e4a7cc867. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior.
