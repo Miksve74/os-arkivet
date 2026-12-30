@@ -686,7 +686,9 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  ['136571','Cross Country Skiing','NOR','Q496267','niklas-dyrhaug-skidnytt','https://embed.acast.com/614aebe33d53080012701c6f/61fbcc08e3f036001373edcb','Svenska/norska'],
  ['6611','Ice Hockey','SWE','Q708671','nicklas-backstrom-nystrom-world-cup','https://embed.acast.com/599e43f9-40ff-4b8c-9738-ec6a6affd0c2/78139395-134e-48ef-95ed-110cc25d0a33','Svenska'],
  ["111508","Handball","SWE","Q4830358","axel-sjoblad-lunds-stolthet","https://embed.acast.com/5df89d34bb6f44d05631b637/5e7dd15b0148540372eb73da","Svenska"],
- ["102372","Ski Jumping","NOR","Q336461","bjorn-einar-romoren-k-ordet","https://embed.acast.com/6529150dbb4a4d00121beee7/654bc7f6d58e860013a20ca3","Norska"]
+ ["102372","Ski Jumping","NOR","Q336461","bjorn-einar-romoren-k-ordet","https://embed.acast.com/6529150dbb4a4d00121beee7/654bc7f6d58e860013a20ca3","Norska"],
+ ["36226","Curling","CAN","Q520971","atina-ford-inside-curling","https://embed.acast.com/66a3e0096208aa89fe8ada98/675b7c6665cf55f4474a9e1c","Engelska"],
+ ["138216","Athletics","GBR","Q20727716","josh-kerr-tom-pidcock-high-performance","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/66b52f6fa311e6d741395b52","Engelska"]
 ]) {
  const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
  assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null);

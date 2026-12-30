@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "atina-ford-inside-curling": ["Atina Ford om det kanadensiska seniormästerskapet i curling","Inside Curling with Kevin Martin & Jim Jerome · Acast","Atina Ford on the Canadian senior curling championship"],
+  "josh-kerr-tom-pidcock-high-performance": ["Josh Kerr och Tom Pidcock om OS-medaljerna i Paris 2024","The High Performance Podcast · Acast","Josh Kerr and Tom Pidcock on their Paris 2024 Olympic medals"],
   "axel-sjoblad-lunds-stolthet": ["Axel Sjöblad om handbollskarriären och tiden i LUGI","Lunds Stolthet · Acast","Axel Sjöblad on his handball career and time at LUGI"],
   "bjorn-einar-romoren-k-ordet": ["Bjørn Einar och Martine Romøren om livet efter cancerbeskedet","K-ordet · Kreftforeningen · Acast","Bjørn Einar and Martine Romøren on life after a cancer diagnosis"],
   "niklas-dyrhaug-skidnytt": ["Niklas Dyrhaug om skidkarriären och OS-uppladdningen inför Peking 2022","Ski(d)nytt med Emilie & Elin · Acast","Niklas Dyrhaug on his skiing career and the build-up to Beijing 2022"],
