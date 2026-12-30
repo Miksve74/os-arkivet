@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,899);
+assert.equal(Object.keys(englishEditorialById).length,908);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -108,3 +108,7 @@ for(const [id,name,qid,dob,noc,aliases] of userAlpine){
 }
 assert.notEqual(topProfiles['73609'].qid,topProfiles['73610'].qid);assert(!topProfiles['73610'].aliases.some(n=>/phil/i.test(n)));assert(!topProfiles['73609'].aliases.some(n=>/steve/i.test(n)));
 console.log('PASS five user-reported alpine biographies and exact article identities, distinct Mahre twins');
+
+// Nine further exact NOR profiles; preserve exact identity and used names.
+for(const [id,name,qid,dob,sports] of [["45152","Asbjørn Halvorsen","Q536531","1898-12-03",["Football"]],["113595","Odd Wang Sørensen","Q3880812","1922-12-22",["Football"]],["114013","Bjørn Spydevold","Q3640642","1918-09-08",["Football"]],["116932","Thorbjørn Svenssen","Q675361","1924-04-22",["Football"]],["74894","Kjetil Mårdalen","Q3103969","1925-01-12",["Nordic Combined"]],["10258","Pål Benum","Q7264627","1935-08-03",["Athletics"]],["11941","Per Bjørang","Q1772981","1948-01-31",["Speed Skating"]],["14728","Steinar Bråten","Q1149755","1962-09-17",["Ski Jumping"]],["8259","Jørgen Barth-Jørgensen","Q21713305","1932-02-15",["Weightlifting"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS nine Norwegian identities and exact used names');
