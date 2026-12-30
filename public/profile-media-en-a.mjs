@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "heather-moyse-peak-performance-life": ["Heather Moyse om vägen till fyra OS och drivkraften bakom guldmedaljerna","Peak Performance Life Podcast · Libsyn","Heather Moyse on her journey to four Olympics and the mindset behind her gold medals"],
+  "greg-barton-peak-paddle-performance": ["Greg Barton om sina OS-guld och utvecklingen av tävlingskajaker","Peak Paddle Performance Podcast · TC Surfski","Greg Barton on his Olympic gold medals and the evolution of racing kayaks"],
   "scott-moir-skate-ontario": ["Scott Moir om sin OS-karriär och samarbetet med Tessa Virtue","Let’s Talk About It · Skate Ontario · Podbean","Scott Moir on his Olympic career and partnership with Tessa Virtue"],
   "chock-bates-beijing-2022-antidoping-2023": ["Madison Chock och Evan Bates om väntan på lagmedaljerna från Peking-OS (2023)","The Anti-Doping Podcast · Partnership for Clean Competition · Libsyn","Madison Chock and Evan Bates on the wait for their Beijing Olympic team medals (2023)"],
   "shaun-white-agrr-olympic-career": ["Shaun White om OS-karriären och livet efter snowboard","AGRR Magazine Podcast · Podbean","Shaun White on his Olympic career and life after competitive snowboarding"],
