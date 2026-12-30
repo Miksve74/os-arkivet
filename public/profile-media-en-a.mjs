@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "stefan-lovgren-vi-snackar-handboll": ["Stefan Lövgren om handbollskarriären och landslaget","Vi snackar Handboll · Acast","Stefan Lövgren on his handball career and the national team"],
+  "martin-frandesjo-inspel-utspel": ["Martin Frändesjö om handbolls-EM 2024 och Sveriges insats","INSPEL OCH UTSPEL - Handboll · Acast","Martin Frändesjö on the 2024 European Handball Championship and Sweden’s performance"],
+  "per-carlen-avkast-special": ["Per Carlén i en personlig dokumentärintervju om livet och sjukdomen","AVKAST – handbollspodden · Acast","Per Carlén in a personal documentary interview about his life and illness"],
   "anyika-onuora-lutalo-muhammad-sportsaid": ["Anyika Onuora och Lutalo Muhammad om stora mästerskap","The SportsAid Vault · Acast","Anyika Onuora and Lutalo Muhammad on major championships"],
   "paula-dunn-sportsaid": ["Paula Dunn och Kadeena Cox om inkludering inom idrotten","The SportsAid Vault · Acast","Paula Dunn and Kadeena Cox on inclusion in sport"],
   "nekoda-smythe-davis-sportsaid": ["Nekoda Smythe-Davis och Chris Shambrook om idrottspsykologi","The SportsAid Vault · Acast","Nekoda Smythe-Davis and Chris Shambrook on sport psychology"],
