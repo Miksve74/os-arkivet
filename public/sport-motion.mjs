@@ -1,0 +1,48 @@
+import {t} from './i18n.mjs';
+import {isHistoricalSport} from './sport-cards.mjs';
+
+// A sport must have its own owner-approved, silent film. Nothing is prefetched
+// on the home page or directory; retain the original still as the poster.
+export const sportMotion=Object.freeze({
+  'Alpinism':'./sport-motion/alpinism.mp4'
+});
+export function mountSportMotion(hero,sport){
+ const src=sportMotion[sport],still=hero?.querySelector('img');
+ if(!src||!still)return ()=>{};
+ const video=document.createElement('video');video.className='sp-hero-video';
+ video.muted=true;video.defaultMuted=true;video.playsInline=true;video.setAttribute('muted','');video.setAttribute('playsinline','');
+ video.preload='none';video.poster=still.getAttribute('src');video.disablePictureInPicture=true;video.controls=false;video.loop=false;video.setAttribute('aria-hidden','true');
+ const control=document.createElement('button');control.type='button';control.className='sp-motion-control';
+ const credit=hero.querySelector('.sp-hero-credit'),stillCredit=credit?.textContent,stillTitle=credit?.title;
+ let visible=false,sourceLoaded=false,disposed=false,userPaused=false,finished=false,wantsPlay=false;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)'),saveData=Boolean(navigator.connection?.saveData);
+ function setControl(){
+  const playing=!video.paused&&!finished&&sourceLoaded;
+  const label=finished?t('Spela filmen igen','Replay film'):playing?t('Pausa filmen','Pause film'):t('Spela filmen','Play film');
+  control.textContent=finished?'↻':playing?'Ⅱ':'▶';control.setAttribute('aria-label',label);control.title=label;
+ }
+ function stillMode(){video.classList.remove('is-visible');if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}}
+ function filmMode(){video.classList.add('is-visible');if(credit){credit.textContent=isHistoricalSport(sport)?t('Historisk AI-film','Historical AI film'):t('AI-film','AI film');credit.title=isHistoricalSport(sport)?t('AI-genererad tidstypisk film, inte autentiskt arkivmaterial.','AI-generated period film, not authentic archive footage.'):t('AI-genererad illustration av sporten.','AI-generated illustration of the sport.');}}
+ function start(manual=false){
+  if(disposed||document.hidden||(!manual&&(!visible||reduce.matches||saveData||userPaused||finished)))return;
+  wantsPlay=true;if(!sourceLoaded){sourceLoaded=true;video.src=src;}
+  if(finished){video.currentTime=0;finished=false;}
+  video.play().catch(()=>{if(!disposed){wantsPlay=false;setControl();}});setControl();
+ }
+ function stop(){wantsPlay=false;video.pause();setControl();}
+ control.onclick=()=>{if(!video.paused||wantsPlay&&!finished){userPaused=true;stop();}else{userPaused=false;start(true);}};
+ video.addEventListener('playing',()=>{if(disposed)return;wantsPlay=true;filmMode();setControl();});
+ video.addEventListener('pause',()=>{wantsPlay=false;setControl();});
+ video.addEventListener('ended',()=>{finished=true;wantsPlay=false;setControl();});
+ video.addEventListener('error',()=>{wantsPlay=false;stillMode();sourceLoaded=false;setControl();});
+ hero.append(video,control);setControl();
+ const observer=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+  visible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=.25);
+  if(visible)start();else stop();
+ },{threshold:[0,.25]}):null;
+ if(observer)observer.observe(hero);else{visible=true;start();}
+ const onVisibility=()=>document.hidden?stop():start();
+ const onMotion=()=>reduce.matches?stop():start();
+ document.addEventListener('visibilitychange',onVisibility);reduce.addEventListener?.('change',onMotion);
+ return ()=>{disposed=true;observer?.disconnect();document.removeEventListener('visibilitychange',onVisibility);reduce.removeEventListener?.('change',onMotion);video.pause();video.removeAttribute('src');video.load();video.remove();control.remove();if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}};
+}

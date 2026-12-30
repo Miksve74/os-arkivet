@@ -45,6 +45,7 @@ node data-validation/ask-ai.test.mjs
 node data-validation/ask-external.test.mjs
 node data-validation/ask-structured.test.mjs
 node data-validation/results-card-loop.test.mjs
+node data-validation/test_sport_motion.mjs
 node data-validation/medalscope-brand.test.mjs
 node --check data-validation/build_world_photos.mjs
 node data-validation/build_world_photos.mjs --selftest

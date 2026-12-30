@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {sportMotion,mountSportMotion} from '../public/sport-motion.mjs';
+assert.deepEqual(Object.keys(sportMotion),['Alpinism']);
+assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
+assert.equal(typeof mountSportMotion(null,'Fencing'),'function');
+const original=readFileSync('public/sport-motion/alpinism.mp4');
+assert.equal(original.length,2709362);
+assert.equal(createHash('sha256').update(original).digest('hex'),'c363404d95e5bde11e1f65db75cce8840c150e95385d4d72dfe90f21a8f9c808');
+const source=readFileSync('public/sport-motion.mjs','utf8'),sw=readFileSync('public/sw.js','utf8');
+assert.match(source,/video\.preload='none'/);assert.match(source,/video\.loop=false/);
+assert.match(source,/prefers-reduced-motion/);assert.match(source,/navigator\.connection\?\.saveData/);
+assert.match(sw,/u\.pathname.startsWith\('\/sport-motion\/'\)&&u\.pathname.endsWith\('\.mp4'\)\)return/);
+assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
+console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');

@@ -1,6 +1,7 @@
 import {t,getLocale} from './i18n.mjs';
 import {exactSportEventAliases} from './sport-event-aliases.mjs';
 import {isHistoricalSport} from './sport-cards.mjs';
+import {mountSportMotion} from './sport-motion.mjs';
 
 // The certified archive stays unchanged. The original renderer remains an explicit fallback.
 export const premiumSportEnabled=sport=>typeof sport==='string'&&sport.trim().length>0;
@@ -58,7 +59,7 @@ export const alpineHistory=Object.freeze({
 });
 
 export function createSportPremium(host,api){
- let state=null,activeSport='',revision=0,mediaPromise=null,labelPromise=null,labels=null;
+ let state=null,activeSport='',revision=0,mediaPromise=null,labelPromise=null,labels=null,stopMotion=()=>{};
  host.className='sport-premium-pilot';host.hidden=true;
  const select=(id,label,options,value)=>'<label for="'+id+'">'+esc(label)+'<select id="'+id+'">'+options.map(([v,l])=>'<option value="'+esc(v)+'"'+(v===value?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>';
  const scope=()=>{const [year='',season='']=state.edition==='all'?[]:state.edition.split('|');return {year,season,country:state.country,event:state.event,sport:state.sport}};
@@ -90,10 +91,12 @@ export function createSportPremium(host,api){
   return state.peopleKind==='all'?p:p.filter(x=>x.total>0);
  }
  function shell(){
+  stopMotion();
   const d=state.data,first=state.options.at(-1),seasons=new Set(state.options.map(e=>e.season));
   const season=seasons.size>1?t('SOMMAR- OCH VINTER-OS','SUMMER AND WINTER OLYMPICS'):seasons.has('Winter')?t('VINTER-OS','WINTER OLYMPICS'):t('SOMMAR-OS','SUMMER OLYMPICS');
   const img=api.photo(state.sport);
   host.innerHTML='<div class="sp-breadcrumb"><button type="button" data-sp-back>'+t('Sporter','Sports')+'</button><span aria-hidden="true">/</span><span>'+esc(api.sport(state.sport))+'</span></div><header class="sp-hero">'+(img?'<img src="'+esc(img)+'" alt="" width="768" height="480" fetchpriority="high">':'')+'<div class="sp-hero-copy"><span class="sp-kicker">'+season+'</span><h1>'+esc(api.sport(state.sport))+'</h1><p>'+t('Sedan ','Since ')+esc(first.year)+' · '+state.options.length+' '+t('OS','Games')+'</p></div>'+(img?'<span class="sp-hero-credit" title="'+esc(isHistoricalSport(state.sport)?t('AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.','AI-generated period illustration, not an authentic historical photograph.'):t('AI-genererad illustration av sporten.','AI-generated illustration of the sport.'))+'">'+esc(isHistoricalSport(state.sport)?t('Historisk AI-bild','Historical AI image'):t('AI-illustration','AI illustration'))+'</span>':'')+'</header><nav class="sp-tabs" role="tablist" aria-label="'+t('Sportens innehåll','Sport sections')+'">'+tabs.map(k=>'<button type="button" role="tab" id="sp-tab-'+k+'" aria-controls="sp-panel" data-sp-tab="'+k+'" aria-selected="false" tabindex="-1">'+esc(tabLabel(k))+'</button>').join('')+'</nav><div class="sp-filters" id="sp-filters"></div><section id="sp-panel" class="sp-panel" role="tabpanel" aria-labelledby="sp-tab-overview" tabindex="-1"></section>';
+  stopMotion=mountSportMotion(host.querySelector('.sp-hero'),state.sport);
   host.querySelector('[data-sp-back]').onclick=()=>api.back();
   const nav=host.querySelector('.sp-tabs');
   nav.addEventListener('keydown',e=>{const b=e.target.closest('[data-sp-tab]');if(!b)return;const i=tabs.indexOf(b.dataset.spTab);let n=e.key==='Home'?0:e.key==='End'?tabs.length-1:e.key==='ArrowRight'?(i+1)%tabs.length:e.key==='ArrowLeft'?(i+tabs.length-1)%tabs.length:-1;if(n<0)return;e.preventDefault();host.querySelector('#sp-tab-'+tabs[n]).focus();setTab(tabs[n]);});
@@ -274,6 +277,6 @@ export function createSportPremium(host,api){
    }
    return true;
   },
-  leave(){if(!activeSport)return;revision++;activeSport='';state=null;host.hidden=true;host.replaceChildren();api.active(false)}
+  leave(){if(!activeSport)return;stopMotion();stopMotion=()=>{};revision++;activeSport='';state=null;host.hidden=true;host.replaceChildren();api.active(false)}
  };
 }
