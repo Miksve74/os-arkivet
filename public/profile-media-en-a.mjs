@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "ct-pan-golfs-next-gen": ["C.T. Pan om sin golfkarriär och utvecklingen av nästa generation","Golf’s Next GEN · AJGA · Podbean","C.T. Pan on his golf career and developing the next generation"],
+  "lydia-ko-drop-zone-rio-silver": ["Lydia Ko om OS-silvret i Rio och förändringarna i sitt golfspel","Drop Zone – GOLF Podcast · Podbean","Lydia Ko on Olympic silver in Rio and changes to her golf game"],
+  "inbee-park-drop-zone-rio-gold": ["Inbee Park om OS-guldet i Rio 2016","Drop Zone – GOLF Podcast · Podbean","Inbee Park on winning Olympic gold at Rio 2016"],
+  "scottie-scheffler-drop-zone-masters-2022": ["Scottie Scheffler om Masterssegern och genombrottet 2022","Drop Zone – GOLF Podcast · Podbean","Scottie Scheffler on his Masters victory and breakthrough in 2022"],
   "justin-huish-easton-target-archery": ["Justin Huish om OS-dubbeln i Atlanta och sin bågskyttekarriär","Easton Target Archery Podcast · Podbean","Justin Huish on his Atlanta Olympic double and archery career"],
   "jay-barrs-easton-target-archery": ["Jay Barrs och Brady Ellison om olympiskt bågskytte","Easton Target Archery Podcast · Podbean","Jay Barrs and Brady Ellison on Olympic archery"],
   "bryony-page-supporting-champions": ["Bryony Page om OS-guldet och vägen dit","Supporting Champions · Podbean","Bryony Page on Olympic gold and the road to it"],

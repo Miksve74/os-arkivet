@@ -267,7 +267,7 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,7);
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,11);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
@@ -295,6 +295,14 @@ for (const [athlete,qid,slug,name,embed,sport] of [["50932","Q1154954","justin-h
 }
 shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
 console.log('PASS three original archery and trampolining interviews in Media, exact filters and cleanup');
+
+shootingSelect.value='Golf';shootingSelect.onchange();
+for (const [athlete,qid,slug,name,embed] of [["140621","Q15913730","ct-pan-golfs-next-gen","C.T. Pan","https://www.podbean.com/player-v2/?from=embed&i=e5nwi-1b5148b-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"],["140676","Q6707639","lydia-ko-drop-zone-rio-silver","Lydia Ko","https://www.podbean.com/player-v2/?from=embed&i=ps9ce-e41d9c-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"],["140693","Q2690977","inbee-park-drop-zone-rio-gold","Inbee Park","https://www.podbean.com/player-v2/?from=embed&i=572ad-e41db6-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"],["147121","Q30161386","scottie-scheffler-drop-zone-masters-2022","Scottie Scheffler","https://www.podbean.com/player-v2/?from=embed&i=2strv-122885b-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"]]) {
+ const matches=filterMedia(all,{kind:'podcast',sport:'Golf',athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,'media-audio media-podbean');assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS four more golf originals in Media, exact filters and cleanup');
 
 
 // Three confirmed official historical highlights, precise athlete and edition scope, not full race.
