@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "anders-mol-toppidrettspodden": ["Anders Mol om beachvolleybollkarriären och samarbetet med Christian Sørum","Toppidrettspodden · Acast","Anders Mol on his beach volleyball career and partnership with Christian Sørum"],
+  "marte-olsbu-roiseland-toppidrettspodden": ["Marte Olsbu Røiseland om skidskyttekarriären och VM-framgångarna 2020","Toppidrettspodden · Acast","Marte Olsbu Røiseland on her biathlon career and world championship successes in 2020"],
   "oddvar-bra-thorkildg": ["Oddvar Brå om skidkarriären, VM-gulden och stavbrottet 1982","ThorkildG · Acast","Oddvar Brå on his skiing career, world titles and the broken pole in 1982"],
   "vegard-ulvang-skidnytt": ["Vegard Ulvang om skidkarriären och vägen till OS i Lillehammer","Ski(d)nytt med Emilie & Elin · Acast","Vegard Ulvang on his skiing career and the road to the Lillehammer Olympics"],
   "ragnhild-haga-skidnytt": ["Ragnhild Haga om tiden efter OS-gulden och Tour de Ski","Ski(d)nytt med Emilie & Elin · Acast","Ragnhild Haga on life after Olympic gold and the Tour de Ski"],
