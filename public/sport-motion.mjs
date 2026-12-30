@@ -6,7 +6,10 @@ import {isHistoricalSport} from './sport-cards.mjs';
 export const sportMotion=Object.freeze({
   'Alpinism':'./sport-motion/alpinism.mp4',
   'Alpine Skiing':'./sport-motion/alpine-skiing.mp4',
-  'Ski Jumping':'./sport-motion/ski-jumping.mp4'
+  'Ski Jumping':'./sport-motion/ski-jumping.mp4',
+  'Badminton':'./sport-motion/badminton.mp4',
+  'Baseball':'./sport-motion/baseball.mp4',
+  'Basketball':'./sport-motion/basketball.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');

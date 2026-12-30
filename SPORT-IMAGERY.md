@@ -92,3 +92,12 @@ Owner-supplied original Grok-generated alpine skiing film, owner-compressed 15.0
 
 ### Ski jumping film
 Owner-supplied original Grok-generated ski jumping film, owner-compressed 15.041667 s H.264 yuv420p 1280×720, no audio stream, 2745901 bytes, SHA-256 b2879e6848b0d817e3fa8c2bef10df571ee26068d64ff249d670301e4a7cc867. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior.
+
+### Badminton film
+Owner-supplied original Grok-generated badminton film, owner-compressed 15.041667 s H.264 yuv420p 1280×720, no audio stream, 2715130 bytes, SHA-256 4704662aa24400ff2ad999bcb660213f5a26e3cb1ed7f9fdbffddb943a770780. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior.
+
+### Baseball film
+Owner-supplied original Grok-generated baseball film, owner-compressed 15.041667 s H.264 yuv420p 1280×720, no audio stream, 2717851 bytes, SHA-256 3070d6b4225f50ed13f43468221a4cd49206cc35948949d2b9ef123396cca40e. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior.
+
+### Basketball film
+Owner-supplied original Grok-generated basketball film, owner-compressed 15.033333 s H.264 yuv420p 1280×720, no audio stream, 2716464 bytes, SHA-256 1d17ed8eaae04e82bc6e563b123c31d66540341de55684ee7be0e26656549b3a. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior.
