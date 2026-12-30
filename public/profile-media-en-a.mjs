@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "andrew-weibrecht-snowbound": ["Andrew Weibrecht om skidkarriären, USA:s alpina landslag och världscupen","Snowbound · Over The Top Media · Acast","Andrew Weibrecht on his skiing career, the US Ski Team and the World Cup"],
+  "steven-nyman-snowbound": ["Steven Nyman om störtloppet och super-G i Beaver Creek och världscupsäsongen","Snowbound · Over The Top Media · Acast","Steven Nyman on the downhill and super-G at Beaver Creek and the World Cup season"],
+  "nate-jones-rocky-road": ["Nate Jones om boxningskarriären och OS-bronset i Atlanta","The Rocky Road · Acast","Nate Jones on his boxing career and Olympic bronze at Atlanta"],
   "shalaya-kipp-science-of-performance": ["Shalaya Kipp om löpfysiologi, löpekonomi och forskning kring prestation","The Science of Performance with Dan Feeney · Acast","Shalaya Kipp on running physiology, running economy and performance research"],
   "karen-carney-gold-minds": ["Karen Carney om fotbollskarriären, Arsenals framgångar och nya utmaningar","Gold Minds with Jessica Ennis-Hill · Acast","Karen Carney on her football career, success at Arsenal and new challenges"],
   "steph-houghton-push-your-peak": ["Steph Houghton om fotbollskarriären och att vara lagkapten","Push Your Peak · Wattbike · Acast","Steph Houghton on her football career and captaincy"],
