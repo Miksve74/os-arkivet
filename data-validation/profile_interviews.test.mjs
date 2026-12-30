@@ -680,4 +680,18 @@ assert.equal(verifiedTopProfile([{id:'3555',sport:'Canoeing',noc:'NOR'}])?.qid,'
 
 // Four verified cross-country publisher originals; joint episode appears once.
 for(const [id,qid,show,guid] of [['14453','Q729348','67b4641cd7f65bb045935186','67e415463f025bbde3d35a46'],['123284','Q370499','614aebe33d53080012701c6f','618c1e326038dc0013271e1f'],['136631','Q100063','614aebe33d53080012701c6f','61d7fcc13ffb1d0012f1f9b0'],['136578','Q3514727','6091572e118baf47a0294dd7','60ca849994c30c0019ad690f']]){assert.equal(verifiedTopProfile([{id,sport:'Cross Country Skiing',noc:'NOR'}])?.qid,qid);assert.equal(profileInterview(qid).embed,`https://embed.acast.com/${show}/${guid}`);assert.equal(verifiedTopProfile([{id,sport:'Canoeing',noc:'NOR'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Cross Country Skiing',noc:'SWE'}]),null);}
-assert.equal(verifiedTopProfile([{id:'136571',sport:'Cross Country Skiing',noc:'NOR'}])?.qid,'Q496267');assert(!profileInterview('Q496267')); // Joint interview is catalogued once, not duplicated.
+assert.equal(verifiedTopProfile([{id:'136571',sport:'Cross Country Skiing',noc:'NOR'}])?.qid,'Q496267');assert.equal(profileInterview('Q496267').embed,'https://embed.acast.com/614aebe33d53080012701c6f/61fbcc08e3f036001373edcb');assert.notEqual(profileInterview('Q496267').embed,'https://embed.acast.com/62d68536e2086b00122dbea8/636e304ea25f4a0011c4b284'); // Dyrhaug now has a different original interview; joint episode remains once.
+
+for (const [id,sport,noc,qid,slug,embed,language] of [
+ ['136571','Cross Country Skiing','NOR','Q496267','niklas-dyrhaug-skidnytt','https://embed.acast.com/614aebe33d53080012701c6f/61fbcc08e3f036001373edcb','Svenska/norska'],
+ ['6611','Ice Hockey','SWE','Q708671','nicklas-backstrom-nystrom-world-cup','https://embed.acast.com/599e43f9-40ff-4b8c-9738-ec6a6affd0c2/78139395-134e-48ef-95ed-110cc25d0a33','Svenska']
+]) {
+ const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null);
+ assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc}]),null);
+ assert.equal(profileInterview(qid)?.id,slug);assert.equal(profileInterview(qid)?.embed,embed);assert.equal(profileInterview(qid)?.language,language);assert(validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(p=>p.qid===qid||p.id===slug||p.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);await button.click();assert.equal(body.children[0].src,embed);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Nordic original interviews exact identity, distinct episodes, lazy mount and cleanup');

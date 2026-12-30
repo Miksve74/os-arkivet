@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "niklas-dyrhaug-skidnytt": ["Niklas Dyrhaug om skidkarriären och OS-uppladdningen inför Peking 2022","Ski(d)nytt med Emilie & Elin · Acast","Niklas Dyrhaug on his skiing career and the build-up to Beijing 2022"],
+  "nicklas-backstrom-nystrom-world-cup": ["Nicklas Bäckström och Henrik Lundqvist om Tre Kronor i World Cup 2016","Nyström World Cup · Expressen · Acast","Nicklas Bäckström and Henrik Lundqvist on Sweden at the 2016 World Cup"],
   "stefan-lovgren-vi-snackar-handboll": ["Stefan Lövgren om handbollskarriären och landslaget","Vi snackar Handboll · Acast","Stefan Lövgren on his handball career and the national team"],
   "martin-frandesjo-inspel-utspel": ["Martin Frändesjö om handbolls-EM 2024 och Sveriges insats","INSPEL OCH UTSPEL - Handboll · Acast","Martin Frändesjö on the 2024 European Handball Championship and Sweden’s performance"],
   "per-carlen-avkast-special": ["Per Carlén i en personlig dokumentärintervju om livet och sjukdomen","AVKAST – handbollspodden · Acast","Per Carlén in a personal documentary interview about his life and illness"],
