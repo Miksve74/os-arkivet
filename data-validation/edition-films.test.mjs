@@ -335,3 +335,19 @@ for (const {id:athlete,qid,slug,name,embed,sport,noc,provider,rows} of media2030
 }
 shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
 console.log('PASS Lin and Willis originals in Media, exact eight result rows, filtering, lazy playback and cleanup');
+
+// Talks at Google original: exact certified results and lazy widget.
+const media2100={"id":"56085","name":"Jackie Joyner-Kersee","qid":"Q209390","sport":"Athletics","noc":"USA","birth":"1962-03-03","slug":"jackie-joyner-kersee-talks-at-google","title":"Jackie Joyner-Kersee om sin OS-karriär och livet efter friidrotten","en":"Jackie Joyner-Kersee on her Olympic career and life after athletics","source":"Talks at Google · Libsyn","provider":"libsyn","duration":"1 tim 2 min","embed":"https://html5-player.libsyn.com/embed/episode/id/20624825/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/f8f9fa/","rows":[["1984-summer-athletics-v1.json","Athletics Women's Long Jump","56085","Jackie Joyner-Kersee",5,"OK","",6.77],["1984-summer-athletics-v1.json","Athletics Women's Heptathlon","56085","Jackie Joyner",2,"OK","Silver",6385],["1988-summer-athletics-v1.json","Athletics Women's Long Jump","56085","Jackie Joyner-Kersee",1,"OK","Gold",7.4],["1988-summer-athletics-v1.json","Athletics Women's Heptathlon","56085","Jackie Joyner-Kersee",1,"OK","Gold",7291],["1992-summer-athletics-v1.json","Athletics Women's Long Jump","56085","Jackie Joyner-Kersee",3,"OK","Bronze",7.07],["1992-summer-athletics-v1.json","Athletics Women's Heptathlon","56085","Jackie Joyner-Kersee",1,"OK","Gold",7044],["1996-summer-athletics-v1.json","Athletics Women's Long Jump","56085","Jackie Joyner-Kersee",3,"OK","Bronze",7],["1996-summer-athletics-v1.json","Athletics Women's Heptathlon","56085","Jackie Joyner-Kersee",null,"DNF","",null]]};
+
+{
+ const {id:athlete,qid,slug,name,embed,sport,noc,provider,rows}=media2100;
+ shootingSelect.value=sport;shootingSelect.onchange();
+ const matches=filterMedia(all,{kind:'podcast',sport,athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,'media-audio media-libsyn');assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+ for(const [file,event,id,certName,rank,status,medal,score] of rows){
+  const d=JSON.parse(readFileSync(new URL('../public/results/'+file,import.meta.url)));const rr=d.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);
+  assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].rank,rr[0].status,rr[0].medal,rr[0].score??null],[certName,noc,rank,status,medal,score]);
+ }
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS Jackie Joyner-Kersee in Media, exact eight result rows and lazy cleanup');

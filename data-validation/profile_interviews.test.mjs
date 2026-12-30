@@ -760,7 +760,7 @@ const {validLibsynEmbed,WILLIS_LIBSYN_EMBED}=await import('../public/profile-int
 const media2030=[{"id":"140681","name":"Xiyu Lin","qid":"Q18821588","sport":"Golf","noc":"CHN","birth":"1996-02-25","old":"70003","slug":"xiyu-lin-golfs-next-gen","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","en":"Xiyu Lin on her Olympic career and opening doors for young golfers","source":"Golf’s Next GEN · AJGA · Podbean","provider":"podbean","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"},{"id":"138231","name":"Nick Willis","qid":"Q9112","sport":"Athletics","noc":"NZL","birth":"1983-04-25","old":"130734","slug":"nick-willis-physical-performance-rio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","en":"Nick Willis on his Olympic 1500 metres bronze at Rio 2016","source":"The Physical Performance Show · Libsyn","provider":"libsyn","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}];
 
 assert.equal(WILLIS_LIBSYN_EMBED,media2030[1].embed);
-assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,1);
+assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,2);
 for(const wrong of [WILLIS_LIBSYN_EMBED.replace('4919436','1'),WILLIS_LIBSYN_EMBED.replace('height/90','height/180'),WILLIS_LIBSYN_EMBED.replace('html5-player.libsyn.com','evil.example'),WILLIS_LIBSYN_EMBED.replace('https:','http:'),WILLIS_LIBSYN_EMBED+'?x=1',WILLIS_LIBSYN_EMBED+'#x',WILLIS_LIBSYN_EMBED.replace('html5-player.','user@html5-player.'),null]) {assert(!validLibsynEmbed(wrong));assert(!validAudioEmbed(wrong));}
 for(const {id,qid,old,sport,noc,birth,slug,source,provider,embed} of media2030){
  const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
@@ -773,3 +773,21 @@ for(const {id,qid,old,sport,noc,birth,slug,source,provider,embed} of media2030){
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider!=='acast')assert.equal(body.children[0].className,'os-interview-'+provider);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Lin and Willis original embeds, identity scope, exact Libsyn URL, lazy open/close/abort');
+
+// Official Talks at Google Libsyn embed, exact issuer-provided URL.
+const {JOYNER_KERSEE_LIBSYN_EMBED}=await import('../public/profile-interviews.mjs');
+const media2100={"id":"56085","name":"Jackie Joyner-Kersee","qid":"Q209390","sport":"Athletics","noc":"USA","birth":"1962-03-03","slug":"jackie-joyner-kersee-talks-at-google","title":"Jackie Joyner-Kersee om sin OS-karriär och livet efter friidrotten","en":"Jackie Joyner-Kersee on her Olympic career and life after athletics","source":"Talks at Google · Libsyn","provider":"libsyn","duration":"1 tim 2 min","embed":"https://html5-player.libsyn.com/embed/episode/id/20624825/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/f8f9fa/"};
+
+assert.equal(JOYNER_KERSEE_LIBSYN_EMBED,media2100.embed);
+for(const wrong of [JOYNER_KERSEE_LIBSYN_EMBED.replace('20624825','1'),JOYNER_KERSEE_LIBSYN_EMBED.replace('height/90','height/180'),JOYNER_KERSEE_LIBSYN_EMBED.replace('f8f9fa','555555'),JOYNER_KERSEE_LIBSYN_EMBED.replace('html5-player.libsyn.com','evil.example'),JOYNER_KERSEE_LIBSYN_EMBED+'?x=1',JOYNER_KERSEE_LIBSYN_EMBED+'#x',null]) {assert(!validLibsynEmbed(wrong));assert(!validAudioEmbed(wrong));}
+{
+ const {id,qid,sport,noc,birth,slug,source,provider,embed}=media2100;
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Tennis',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,'Engelska');
+ assert(validAudioEmbed(embed));assert(validLibsynEmbed(embed));assert(!validPodbeanEmbed(embed));assert(!validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Jackie Joyner-Kersee exact original embed, identity and lazy open/close/abort');

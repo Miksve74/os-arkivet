@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q209390: Object.freeze({"id":"jackie-joyner-kersee-talks-at-google","type":"audio","title":"Jackie Joyner-Kersee om sin OS-karriär och livet efter friidrotten","source":"Talks at Google · Libsyn","language":"Engelska","duration":"1 tim 2 min","embed":"https://html5-player.libsyn.com/embed/episode/id/20624825/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/f8f9fa/"}),
   Q18821588: Object.freeze({"id":"xiyu-lin-golfs-next-gen","type":"audio","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","source":"Golf’s Next GEN · AJGA · Podbean","language":"Engelska","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
   Q9112: Object.freeze({"id":"nick-willis-physical-performance-rio","type":"audio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","source":"The Physical Performance Show · Libsyn","language":"Engelska","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}),
   Q15913730: Object.freeze({"id":"ct-pan-golfs-next-gen","type":"audio","title":"C.T. Pan om sin golfkarriär och utvecklingen av nästa generation","source":"Golf’s Next GEN · AJGA · Podbean","language":"Engelska","duration":"43 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=e5nwi-1b5148b-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
@@ -854,9 +855,10 @@ const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
  "https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
 ]);
 export function validPodbeanEmbed(value){return typeof value==='string'&&reviewedPodbeanEmbeds.includes(value)}
-// Only this publisher-provided Libsyn share URL has been playback-verified.
+// Only these exact publisher-provided Libsyn share URLs have been playback-verified.
 export const WILLIS_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/";
-export function validLibsynEmbed(value){return typeof value==='string'&&value===WILLIS_LIBSYN_EMBED}
+export const JOYNER_KERSEE_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/20624825/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/f8f9fa/";
+export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED].includes(value)}
 export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
