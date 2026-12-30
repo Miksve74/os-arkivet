@@ -4,14 +4,14 @@ import {editorialBrief,loadEnglishEditorial} from '../public/profile-editorial-i
 import {englishEditorialById} from '../public/profile-editorial-en-batch2.mjs';
 import {englishEditorialLeadById} from '../public/profile-editorial-en-leads.mjs';
 import {englishEditorialReviewedStoriesById} from '../public/profile-editorial-en-stories.mjs';
-import {topProfiles} from '../public/top-profiles.mjs';
+import {topProfiles,verifiedTopProfile} from '../public/top-profiles.mjs';
 import {mount} from '../public/athlete-profile.js';
 setLocale('sv',{reload:false});
 assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English sidecar');
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,853);
+assert.equal(Object.keys(englishEditorialById).length,858);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -72,3 +72,7 @@ for(const id of ['150','136632','137790','149103','1017','136452','86841','15590
 assert(!requests.some(x=>x.includes('Qnull')));
 setLocale('sv',{reload:false});const p=topProfiles['150'],r=root();mount(r.r,{name:p.name,records:[{id:'150',sport:p.sport,noc:p.nocs[0]}]});assert(r.nodes.body.textContent.includes(englishEditorialById['150'].sv[0]));
 console.log('PASS exact source-locked profile translations, null QID and wrong ID rejection, English-only lazy loading, real verified/legacy profile mounts, Swedish unchanged');
+
+// Exact Nordic short-used names; multi-discipline Haug is one identity.
+for(const [id,name,qid,dob,sports] of [["46625","Thorleif Haug","Q358213","1894-09-29",["Cross Country Skiing","Nordic Combined","Ski Jumping"]],["88902","Oskar Olsen","Q2889724","1897-10-17",["Speed Skating"]],["90003","Lasse Ottesen","Q669603","1974-04-08",["Ski Jumping"]],["52119","Tommy Ingebrigtsen","Q540119","1977-08-08",["Ski Jumping"]],["48528","Tom Hilde","Q381457","1987-09-22",["Ski Jumping"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS five Nordic identities including three sports for Thorleif Haug');
