@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,889);
+assert.equal(Object.keys(englishEditorialById).length,894);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -95,3 +95,7 @@ console.log('PASS six Norwegian identities and exact used names, exact locale co
 
 for(const id of ['21','106414'])assert.deepEqual(topProfiles[id].wiki.map(w=>w.lang),['sv','en','no'],id);
 for(const id of ['31570','35685','65436','64221'])assert.deepEqual(topProfiles[id].wiki.map(w=>w.lang),['en','no'],id);
+
+// Five further exact NOR profiles; preserve multi-sport identity and used names.
+for(const [id,name,qid,dob,sports] of [["11949","Inger Bjørnbakken","Q445950","1933-12-28",["Alpine Skiing"]],["44895","Erik Håker","Q1353980","1952-03-04",["Alpine Skiing"]],["131086","Bjørn Wirkola","Q540073","1943-08-04",["Ski Jumping","Nordic Combined"]],["115502","Åge Storhaug","Q8077122","1938-04-05",["Gymnastics"]],["56120","Inger Jørgensen","Q6032320","1930-10-30",["Alpine Skiing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS five Norwegian identities and exact used names, multi-sport scope');
