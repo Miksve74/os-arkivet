@@ -46062,6 +46062,100 @@
         }
       ],
       "verifiedDate": "2026-12-30"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "150988",
+      "displayName": "Steph Houghton",
+      "sex": "F",
+      "birthDate": "1988-04-23",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126988",
+        "url": "https://www.olympedia.org/athletes/126988"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126988",
+          "evidence": "Exact date of birth and both Olympic editions, London rank 5 and Tokyo rank 7."
+        },
+        {
+          "url": "https://www.teamgb.com/athlete/steph-houghton/6gn6YfvXPCwG026tm7avBj",
+          "evidence": "Independent official NOC confirms both Olympic Games."
+        },
+        {
+          "url": "https://www.thefa.com/england/womens-seniors/squad/steph-houghton",
+          "evidence": "Official federation profile confirms player identity."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q10871",
+          "evidence": "Direct P8286 Olympedia identifier and birth date match."
+        }
+      ],
+      "aliases": [
+        "Steph Houghton",
+        "Stephanie Jayne \"Steph\" Houghton",
+        "Stephanie Houghton"
+      ],
+      "members": [
+        {
+          "id": "50230",
+          "names": [
+            "Stephanie Jayne \"Steph\" Houghton"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "GBR",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Women's Football",
+              "age": "24.0",
+              "height": "172.0",
+              "weight": "62.0",
+              "team": "Great Britain",
+              "noc": "GBR",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "150988",
+          "names": [
+            "Steph Houghton"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "GBR",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Football, Women",
+              "age": "32.0",
+              "height": "172.0",
+              "weight": "62.0",
+              "team": "GBR",
+              "noc": "GBR",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-30"
     }
   ]
 }

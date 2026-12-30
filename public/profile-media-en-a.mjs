@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "karen-carney-gold-minds": ["Karen Carney om fotbollskarriären, Arsenals framgångar och nya utmaningar","Gold Minds with Jessica Ennis-Hill · Acast","Karen Carney on her football career, success at Arsenal and new challenges"],
+  "steph-houghton-push-your-peak": ["Steph Houghton om fotbollskarriären och att vara lagkapten","Push Your Peak · Wattbike · Acast","Steph Houghton on her football career and captaincy"],
   "seb-coe-josh-kerr-the-story": ["Seb Coe och Josh Kerr om medeldistanslöpning, träningsmetoder och två generationer","The Story · The Times · Acast","Seb Coe and Josh Kerr on middle-distance running, training methods and two generations"],
   "anders-mol-toppidrettspodden": ["Anders Mol om beachvolleybollkarriären och samarbetet med Christian Sørum","Toppidrettspodden · Acast","Anders Mol on his beach volleyball career and partnership with Christian Sørum"],
   "marte-olsbu-roiseland-toppidrettspodden": ["Marte Olsbu Røiseland om skidskyttekarriären och VM-framgångarna 2020","Toppidrettspodden · Acast","Marte Olsbu Røiseland on her biathlon career and world championship successes in 2020"],
