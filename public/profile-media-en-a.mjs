@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "axel-sjoblad-lunds-stolthet": ["Axel Sjöblad om handbollskarriären och tiden i LUGI","Lunds Stolthet · Acast","Axel Sjöblad on his handball career and time at LUGI"],
+  "bjorn-einar-romoren-k-ordet": ["Bjørn Einar och Martine Romøren om livet efter cancerbeskedet","K-ordet · Kreftforeningen · Acast","Bjørn Einar and Martine Romøren on life after a cancer diagnosis"],
   "niklas-dyrhaug-skidnytt": ["Niklas Dyrhaug om skidkarriären och OS-uppladdningen inför Peking 2022","Ski(d)nytt med Emilie & Elin · Acast","Niklas Dyrhaug on his skiing career and the build-up to Beijing 2022"],
   "nicklas-backstrom-nystrom-world-cup": ["Nicklas Bäckström och Henrik Lundqvist om Tre Kronor i World Cup 2016","Nyström World Cup · Expressen · Acast","Nicklas Bäckström and Henrik Lundqvist on Sweden at the 2016 World Cup"],
   "stefan-lovgren-vi-snackar-handboll": ["Stefan Lövgren om handbollskarriären och landslaget","Vi snackar Handboll · Acast","Stefan Lövgren on his handball career and the national team"],
