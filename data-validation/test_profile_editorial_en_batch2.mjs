@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,858);
+assert.equal(Object.keys(englishEditorialById).length,866);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -76,3 +76,7 @@ console.log('PASS exact source-locked profile translations, null QID and wrong I
 // Exact Nordic short-used names; multi-discipline Haug is one identity.
 for(const [id,name,qid,dob,sports] of [["46625","Thorleif Haug","Q358213","1894-09-29",["Cross Country Skiing","Nordic Combined","Ski Jumping"]],["88902","Oskar Olsen","Q2889724","1897-10-17",["Speed Skating"]],["90003","Lasse Ottesen","Q669603","1974-04-08",["Ski Jumping"]],["52119","Tommy Ingebrigtsen","Q540119","1977-08-08",["Ski Jumping"]],["48528","Tom Hilde","Q381457","1987-09-22",["Ski Jumping"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS five Nordic identities including three sports for Thorleif Haug');
+
+// Eight exact NOR profiles; Hedda Berntsen is one athlete in two disciplines.
+for(const [id,name,qid,dob,sports] of [["16458","Hans-Petter Buraas","Q924531","1975-03-20",["Alpine Skiing"]],["10766","Hedda Berntsen","Q262950","1976-04-24",["Alpine Skiing","Freestyle Skiing"]],["43000","Kjersti Grini","Q443791","1971-09-07",["Handball"]],["51016","Mia Hundvin","Q453307","1977-03-07",["Handball"]],["78024","Linda Medalen","Q289097","1965-06-17",["Football"]],["87485","Katja Nyberg","Q237295","1979-08-24",["Handball"]],["9502","Fredrik Bekken","Q3438224","1975-03-11",["Rowing"]],["98931","Anita Rapp","Q1803747","1977-07-24",["Football"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS eight Norwegian identities including both Hedda Berntsen disciplines');
