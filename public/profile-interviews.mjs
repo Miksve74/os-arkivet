@@ -2,6 +2,11 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q59555092: Object.freeze({"id":"harald-ostberg-amundsen-gukild-johaug","type":"audio","title":"Harald Østberg Amundsen om träningen, pressen och vägen tillbaka efter OS","source":"Gukild & Johaug · Acast","language":"Norska","duration":"58 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6a0ecda280978431da8a1508"}),
+
+  Q18604417: Object.freeze({"id":"emil-iversen-gukild-johaug","type":"audio","title":"Emil Iversen om vägen tillbaka till OS-guld och träningsåren","source":"Gukild & Johaug · Acast","language":"Norska","duration":"58 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69b6b3a31b5a7dfbdf04e8ca"}),
+  Q246399: Object.freeze({"id":"pal-golberg-gukild-johaug","type":"audio","title":"Pål Golberg om längdskidkarriären, träningen och livet efter elitidrotten","source":"Gukild & Johaug · Acast","language":"Norska","duration":"44 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6abf8c0c893be0f2ba897058"}),
+
   Q18706450: Object.freeze({"id":"martin-lowstrom-nyenget-gukild-johaug","type":"audio","title":"Martin Løwstrøm Nyenget om längdskidåkningen och livet som småbarnsfar","source":"Gukild & Johaug · Acast","language":"Norska","duration":"45 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6ad8b0483ad7f6855100a274"}),
   Q1026895: Object.freeze({"id":"henrik-kristoffersen-bak-vingene","type":"audio","title":"Henrik Kristoffersen om disciplin, fokus och livet i alpina världseliten","source":"Bak vingene · Acast","language":"Norska","duration":"41 min","embed":"https://embed.acast.com/672220df9d32b8a19324bdec/6ace42336e2a1cf9a4864c47"}),
   Q15268879: Object.freeze({"id":"aleksander-aamodt-kilde-gukild-johaug","type":"audio","title":"Aleksander Aamodt Kilde om comebacken efter kraschen 2024","source":"Gukild & Johaug · Acast","language":"Norska","duration":"55 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6a6b324aaac612ccfc01cc8a"}),

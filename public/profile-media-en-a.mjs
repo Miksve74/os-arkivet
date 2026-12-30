@@ -1,5 +1,10 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "harald-ostberg-amundsen-gukild-johaug": ["Harald Østberg Amundsen om träningen, pressen och vägen tillbaka efter OS","Gukild & Johaug · Acast","Harald Østberg Amundsen on training, pressure and returning after the Olympics"],
+
+  "emil-iversen-gukild-johaug": ["Emil Iversen om vägen tillbaka till OS-guld och träningsåren","Gukild & Johaug · Acast","Emil Iversen on his return to Olympic gold and years of training"],
+  "pal-golberg-gukild-johaug": ["Pål Golberg om längdskidkarriären, träningen och livet efter elitidrotten","Gukild & Johaug · Acast","Pål Golberg on his cross-country skiing career, training and life after elite sport"],
+
   "martin-lowstrom-nyenget-gukild-johaug": ["Martin Løwstrøm Nyenget om längdskidåkningen och livet som småbarnsfar","Gukild & Johaug · Acast","Martin Løwstrøm Nyenget on cross-country skiing and life as a father of young children"],
   "henrik-kristoffersen-bak-vingene": ["Henrik Kristoffersen om disciplin, fokus och livet i alpina världseliten","Bak vingene · Acast","Henrik Kristoffersen on discipline, focus and life at the top of alpine skiing"],
   "aleksander-aamodt-kilde-gukild-johaug": ["Aleksander Aamodt Kilde om comebacken efter kraschen 2024","Gukild & Johaug · Acast","Aleksander Aamodt Kilde on his comeback after the 2024 crash"],

@@ -80,3 +80,5 @@ try{
  delete topProfiles[testid];for(let i=0;i<cases.length;i++)topProfiles[cases[i].id].wiki=priorWiki[i];
  console.log('ORIGINAL VERIFIED BIOGRAPHY FALLBACK PASS: immediate sourced brief, outage/incomplete, full article replaces brief, no direct retries, no remote for local-only identity');
 } finally {delete topProfiles[localId];globalThis.document=oldDocument;globalThis.fetch=oldFetch;}
+// A claimed source-verified story must survive the actual runtime validation.
+{const {topProfiles}=await import('../public/top-profiles.mjs');for(const [id,p] of Object.entries(topProfiles))if(p.curated?.story?.verified)assert(verifiedBrief(p),`Invalid source-reviewed brief ${id}`);}
