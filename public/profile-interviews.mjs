@@ -2,6 +2,9 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q34703749: Object.freeze({"id":"nelly-korda-leave-it-in-the-locker-room","type":"audio","title":"Nelly Korda om golfspelets regler, speltempo och LPGA-touren","source":"Leave It In The Locker Room · Podbean","language":"Engelska","duration":"41 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=efscj-fb67bd-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"}),
+  Q27306341: Object.freeze({"id":"xander-schauffele-drop-zone","type":"audio","title":"Xander Schauffele om de två majorsegrarna 2024 och vägen framåt","source":"Drop Zone – GOLF Podcast · Podbean","language":"Engelska","duration":"34 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=fbfu7-17a9b0f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"}),
+  Q654877: Object.freeze({"id":"matt-kuchar-golfs-next-gen","type":"audio","title":"Matt Kuchar om ledarskap och nästa generations golfare","source":"Golf’s Next GEN · AJGA · Podbean","language":"Engelska","duration":"17 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
   Q262950: Object.freeze({"id":"hedda-berntsen-alsgaard-olafsen","type":"audio","title":"Hedda Berntsen om motivation och idrottspsykologi","source":"Alsgaard & Olafsen · Acast","language":"Norska","duration":"43 min","embed":"https://embed.acast.com/625eb7a1758c840012816f9b/62cd60fa0a6d140013917583"}),
   Q6242: Object.freeze({"id":"marianne-vos-rouleur-tour-femmes","type":"audio","title":"Marianne Vos, Ashleigh Moolman och Ellen van Dijk om Tour de France Femmes 2022","source":"The Rouleur Podcast · Acast","language":"Engelska","duration":"33 min","embed":"https://embed.acast.com/dba8f56e-cd21-4164-a184-2397b4784ead/62e1a583a677bf001344d87e"}),
   Q450237: Object.freeze({"id":"aly-wagner-playing-business","type":"audio","title":"Aly Wagner om damfotbollens utveckling och grundandet av Bay FC","source":"Playing Business · Acast","language":"Engelska","duration":"1 tim 4 min","embed":"https://embed.acast.com/65d8cca34fa56a001631e374/65d8cca827c79b00165f0567"}),
@@ -826,9 +829,14 @@ export function validAcastEmbed(value){
  }catch{return false}
 }
 
-// Exactly one publisher-generated public Podbean embed is reviewed; no arbitrary player routes or parameters.
+// Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
-export function validPodbeanEmbed(value){return typeof value==='string'&&value===SKANAKER_PODBEAN_EMBED}
+const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=efscj-fb67bd-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
+ "https://www.podbean.com/player-v2/?from=embed&i=fbfu7-17a9b0f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300",
+ "https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
+]);
+export function validPodbeanEmbed(value){return typeof value==='string'&&reviewedPodbeanEmbeds.includes(value)}
 export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}

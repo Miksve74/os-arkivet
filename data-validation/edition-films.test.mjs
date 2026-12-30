@@ -267,7 +267,7 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,1);
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,4);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
@@ -280,6 +280,14 @@ assert.equal(pbPlayer.children[0].src,skanaker[0].embed);assert.equal(pbPlayer.c
 assert.equal(pbDialog.children[3].children.length,1);assert.equal(pbDialog.children[3].children[0].textContent,'Visa idrottarprofil');
 pbDialog.close();assert.equal(pbPlayer.children.length,0);
 console.log('PASS Media exact Ragnar Podbean card, no preload, official player, internal profile CTA and close cleanup');
+shootingSelect.value='Golf';shootingSelect.onchange();
+for(const [athlete,qid,slug,name,embed] of [["140674","Q34703749","nelly-korda-leave-it-in-the-locker-room","Nelly Korda","https://www.podbean.com/player-v2/?from=embed&i=efscj-fb67bd-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"],["140619","Q27306341","xander-schauffele-drop-zone","Xander Schauffele","https://www.podbean.com/player-v2/?from=embed&i=fbfu7-17a9b0f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"],["64576","Q654877","matt-kuchar-golfs-next-gen","Matt Kuchar","https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"]]) {
+ const matches=filterMedia(all,{kind:'podcast',sport:'Golf',athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,'media-audio media-podbean');assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS golf interviews in Media, exact athlete filters, lazy official embeds and cleanup');
+
 
 // Three confirmed official historical highlights, precise athlete and edition scope, not full race.
 for(const [edition,id,sport,athlete,noc,golds] of [["1996-Summer","iI22Px-SvE4","Modern Pentathlon","91856","KAZ",1],["1964-Summer","zwVKAVDmgac","Swimming","107383","USA",4],["1960-Summer","FPVdpJZJi-o","Athletics","103298","USA",3]]){

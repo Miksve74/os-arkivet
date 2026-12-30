@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "nelly-korda-leave-it-in-the-locker-room": ["Nelly Korda om golfspelets regler, speltempo och LPGA-touren","Leave It In The Locker Room · Podbean","Nelly Korda on golf rules, pace of play and the LPGA Tour"],
+  "xander-schauffele-drop-zone": ["Xander Schauffele om de två majorsegrarna 2024 och vägen framåt","Drop Zone – GOLF Podcast · Podbean","Xander Schauffele on his two major victories in 2024 and the road ahead"],
+  "matt-kuchar-golfs-next-gen": ["Matt Kuchar om ledarskap och nästa generations golfare","Golf’s Next GEN · AJGA · Podbean","Matt Kuchar on leadership and the next generation of golfers"],
   "hedda-berntsen-alsgaard-olafsen": ["Hedda Berntsen om motivation och idrottspsykologi","Alsgaard & Olafsen · Acast","Hedda Berntsen on motivation and sports psychology"],
   "marianne-vos-rouleur-tour-femmes": ["Marianne Vos, Ashleigh Moolman och Ellen van Dijk om Tour de France Femmes 2022","The Rouleur Podcast · Acast","Marianne Vos, Ashleigh Moolman and Ellen van Dijk on the 2022 Tour de France Femmes"],
   "aly-wagner-playing-business": ["Aly Wagner om damfotbollens utveckling och grundandet av Bay FC","Playing Business · Acast","Aly Wagner on the evolution of women's football and founding Bay FC"],

@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,1);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,4);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -612,7 +612,7 @@ const [pbButton,pbBody]=pbCard.children;assert(pbBody.hidden);assert.equal(pbBod
 await pbButton.click();assert.equal(pbBody.children[0].src,podbeanExpected);assert.equal(pbBody.children[0].className,'os-interview-podbean');assert.equal(pbBody.children[1].textContent,'Mentala Mästare · Podbean');
 await pbButton.click();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
 await pbButton.click();pbController.abort();assert(pbBody.hidden);assert.equal(pbBody.children.length,0);
-console.log('PASS single exact publisher Podbean URL allowlist, wrong URL rejection, identity, lazy mount and cleanup');
+console.log('PASS exact publisher Podbean URL allowlist, wrong URL rejection, identity, lazy mount and cleanup');
 
 // Gagnon interview can only bind to the independently merged canonical profile.
 assert.equal(verifiedTopProfile([{id:"37899",canonicalAthleteId:"143315",sport:"Alpine Skiing",noc:"CAN"}]).qid,"Q263754");
@@ -707,3 +707,17 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
 console.log('PASS recent original interviews exact identity, distinct episodes, lazy mount and cleanup');
 
 assert.equal(verifiedTopProfile([{id:'10766',sport:'Freestyle Skiing',noc:'NOR'}])?.qid,'Q262950');
+
+// Three publisher-issued golf interview embeds; no general Podbean URL relaxation.
+for(const [id,qid,slug,embed,source] of [["140674","Q34703749","nelly-korda-leave-it-in-the-locker-room","https://www.podbean.com/player-v2/?from=embed&i=efscj-fb67bd-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300","Leave It In The Locker Room · Podbean"],["140619","Q27306341","xander-schauffele-drop-zone","https://www.podbean.com/player-v2/?from=embed&i=fbfu7-17a9b0f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300","Drop Zone – GOLF Podcast · Podbean"],["64576","Q654877","matt-kuchar-golfs-next-gen","https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300","Golf’s Next GEN · AJGA · Podbean"]]) {
+ const p=verifiedTopProfile([{id,sport:'Golf',noc:'USA'}]);assert.equal(p?.qid,qid);
+ assert.equal(verifiedTopProfile([{id,sport:'Golf',noc:'NZL'}]),null);
+ assert.equal(verifiedTopProfile([{id,sport:'Tennis',noc:'USA'}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,'Engelska');
+ assert(validPodbeanEmbed(embed));assert(validAudioEmbed(embed));assert(!validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const u=new URL(embed);for(const wrong of [embed.replace('www.podbean.com','evil.example'),embed+'#x',embed+'&x=1',embed.replace(u.searchParams.get('i'),'unknown-episode-pb'),embed.replace('size=300','size=150'),embed.replace('share=1','share=0')]){assert(!validPodbeanEmbed(wrong));assert(!validAudioEmbed(wrong));}
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS three golf publisher embeds, exact-only allowlist, identity, lazy mount and cleanup');
