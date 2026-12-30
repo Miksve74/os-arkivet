@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "nile-wilson-city-island": ["Samtal med OS-bronsmedaljören Nile Wilson och Obi Vincent","City Island PodCast · Acast","Conversation with Olympic bronze medallist Nile Wilson and Obi Vincent"],
+  "kristian-thomas-sportsaid": ["Kristian Thomas och Ali Jawad om hemma-OS i London och stora mästerskap","The SportsAid Vault · Acast","Kristian Thomas and Ali Jawad on the London home Games and major championships"],
+  "kate-howey-sportsaid": ["Kate Howey och Ama Agbeze om att prestera vid stora mästerskap","The SportsAid Vault · Acast","Kate Howey and Ama Agbeze on performing at major championships"],
   "andrew-weibrecht-snowbound": ["Andrew Weibrecht om skidkarriären, USA:s alpina landslag och världscupen","Snowbound · Over The Top Media · Acast","Andrew Weibrecht on his skiing career, the US Ski Team and the World Cup"],
   "steven-nyman-snowbound": ["Steven Nyman om störtloppet och super-G i Beaver Creek och världscupsäsongen","Snowbound · Over The Top Media · Acast","Steven Nyman on the downhill and super-G at Beaver Creek and the World Cup season"],
   "nate-jones-rocky-road": ["Nate Jones om boxningskarriären och OS-bronset i Atlanta","The Rocky Road · Acast","Nate Jones on his boxing career and Olympic bronze at Atlanta"],
