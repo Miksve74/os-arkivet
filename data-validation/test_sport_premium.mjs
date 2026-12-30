@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {premiumSportEnabled,scopedSportRows,orderSportMedals,rankSportPeople} from '../public/sport-premium.mjs';
+import {premiumSportEnabled,scopedSportRows,orderSportMedals,rankSportPeople,canonicalSportEvent,sameSportEvent,sortSportEvents,alpineHistory} from '../public/sport-premium.mjs';
 assert(premiumSportEnabled('Alpine Skiing'));
 for(const sp of ['Athletics','Cross Country Skiing','Judo','Ski Jumping','Alpinism',''])assert(!premiumSportEnabled(sp));
 const match=(r,n)=>r.noc===n;
@@ -22,3 +22,12 @@ const source=fs.readFileSync('public/index.html','utf8'),bridge=fs.readFileSync(
 assert(source.includes("if(!window.osSportPremiumPilot?.($('sport').value))renderSportPage()"));
 assert(bridge.includes('premiumSportEnabled(sp)&&sportPilot.mount'));
 console.log('Sport Premium: exact pilot gate, scoped filtering, ordinal sorting, stable identity grouping and actual alpine certified results PASS');
+
+const alpine=[];for(const f of fs.readdirSync('public/results').filter(f=>f.includes('-alpine-skiing-')&&f.endsWith('.json'))){const d=JSON.parse(fs.readFileSync('public/results/'+f,'utf8'));for(const e of d.events)for(const r of e.rows)alpine.push({...r,event:e.event,year:String(d.year),season:d.season});}
+const raw=new Set(alpine.map(r=>r.event));assert.equal(raw.size,23);assert.equal(new Set([...raw].map(canonicalSportEvent)).size,13);
+for(const gender of ['Men','Women']){const event='Alpine Skiing Combined, '+gender,old="Alpine Skiing "+gender+"'s Combined",team='Alpine Skiing Combined, Team, '+gender;assert(sameSportEvent(event,old));assert(!sameSportEvent(event,team));const medalRows=scopedSportRows(alpine,{event},match).filter(r=>['Gold','Silver','Bronze'].includes(r.medal));assert.equal(medalRows.length,36);assert.deepEqual([...new Set(medalRows.map(r=>r.year))].sort(),['1936','1948','1988','1992','1994','1998','2002','2006','2010','2014','2018','2022']);const teamRows=scopedSportRows(alpine,{event:team},match).filter(r=>['Gold','Silver','Bronze'].includes(r.medal));assert.equal(teamRows.length,6);assert(teamRows.every(r=>r.year==='2026'));if(gender==='Men')assert.deepEqual(['Gold','Silver','Bronze'].map(m=>teamRows.filter(r=>r.medal===m).length),[2,4,0]);}
+assert.deepEqual(sortSportEvents(['b','a','b','c'],x=>({a:'Ö',b:'A',c:'Z'})[x],'sv'),['b','c','a']);
+assert.equal(canonicalSportEvent("Athletics Men's 100 metres"),"Athletics Men's 100 metres");
+console.log('PASS 23 original alpine names -> 13 filter identities; individual combined 12 Games/36 medals each; 2026 team tie preserved; Swedish alphabetical sorting');
+
+assert.equal(alpineHistory.paragraphs.length,4);assert(alpineHistory.paragraphs.every(p=>p.length===2&&p.every(x=>x.length>250)));assert.equal(alpineHistory.milestones.length,14);assert.deepEqual(alpineHistory.milestones.map(m=>m[0]),[...alpineHistory.milestones.map(m=>m[0])].sort());console.log('PASS detailed bilingual history and 14 dated milestones');

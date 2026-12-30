@@ -1,5 +1,5 @@
 import {replayCaption} from './replay-captions-en.mjs';
-import {editionCity,eventLabel,countryName,originalSwedish} from './locale-labels.mjs';
+import {editionCity,eventLabel,countryName,originalSwedish,sportLabel} from './locale-labels.mjs';
 import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
 import {resultScope,resultURL} from './navigation.mjs'
 import {heroGames} from './hero-games.mjs'
@@ -394,6 +394,7 @@ export function mountResults(host,home){
  const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
  const city=id=>editionCity(heroGames.find(g=>g.id===id)?.city||id.split('-')[1])
  const label=id=>city(id)+' '+id.split('-')[0]
+ const localizedSport=raw=>sportLabel(raw,t(raw))
  let all=[],visible=[],highlights=[],pos=0,limit=20,pending
  let stopVideo=null
  new MutationObserver(()=>{if(host.hidden)stopVideo?.()}).observe(host,{attributes:true,attributeFilter:['hidden']})
@@ -468,7 +469,7 @@ export function mountResults(host,home){
    feature.hidden=!row;q('.tools').hidden=!row;q('.hero img').hidden=!row
    if(!row)return
    q('.hero img').src=sportPhoto(row.sport)
-   feature.replaceChildren(text('span','caption',label(row.id)+' · '+t(row.sport)),text('span','mark',row.mark),text('span','winner',row.winner+' →'),text('span','caption',eventLabel(row.event,row.title,row.sport)))
+   feature.replaceChildren(text('span','caption',label(row.id)+' · '+localizedSport(row.sport)),text('span','mark',row.mark),text('span','winner',row.winner+' →'),text('span','caption',eventLabel(row.event,row.title,row.sport)))
    q('.tools').querySelectorAll('button').forEach((btn,i)=>{
      btn.hidden=highlights.length<2
      btn.onclick=()=>{pos=(pos+(i?1:-1)+highlights.length)%highlights.length;banner()}
@@ -477,7 +478,7 @@ export function mountResults(host,home){
  async function expand(row,panel){
    panel.textContent=lt("Hämtar resultat…","Loading results…")
    try{
-     const data=await loadResults(row.year,row.season,row.sport)
+     const [data]=await Promise.all([loadResults(row.year,row.season,row.sport),prepareResultNoteLocale()])
      const e=data.events.find(x=>x.event===row.event)
      if(!e)throw Error('Gren saknas')
      const content=document.createElement('div')
@@ -504,7 +505,7 @@ export function mountResults(host,home){
      box.className='entry';b.className='open';panel.className='panel';panel.hidden=true;panel.id='race-'+(i+start)
      b.setAttribute('aria-controls',panel.id);b.setAttribute('aria-expanded','false')
      const place=text('span','place',''),event=text('span','event','')
-     place.append(text('strong','',label(r.id)),text('span','meta',t(r.sport)))
+     place.append(text('strong','',label(r.id)),text('span','meta',localizedSport(r.sport)))
      event.append(text('strong','',eventLabel(r.event,r.title,r.sport)),text('span','meta',r.date))
      const plus=text('span','plus','+');plus.setAttribute('aria-hidden','true')
      b.append(place,event,text('span','champ',r.winner),text('span','time',r.mark),plus)
@@ -521,7 +522,7 @@ export function mountResults(host,home){
  function render(){
    stopVideo?.()
    const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&(!games.value||x.id===games.value))
-   visible=rows.sort((a,b)=>sort.value==='sport'?t(a.sport).localeCompare(t(b.sport),getFormatLocale())||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
+   visible=rows.sort((a,b)=>sort.value==='sport'?localizedSport(a.sport).localeCompare(localizedSport(b.sport),getFormatLocale())||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
    q('#total').textContent=rows.length+(rows.length===1?lt(" gren"," event"):lt(" grenar"," events"))
    const n=new Set(rows.map(r=>r.sport)).size
    q('#counts').textContent=n+(n===1?lt(" sport"," sport"):lt(" sporter"," sports"))+' · '+new Set(rows.map(r=>r.id)).size+lt(" OS · "," Games · ")+rows.reduce((sum,r)=>sum+r.count,0).toLocaleString(getFormatLocale())+lt(" resultatrader"," result rows")
@@ -531,8 +532,8 @@ export function mountResults(host,home){
    pos=Math.floor(Math.random()*highlights.length)||0;banner()
  }
  function refresh(){
-   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>t(a).localeCompare(t(b),getFormatLocale()))
-   options(sport,sports,lt("Alla sporter","All sports"),t)
+   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>localizedSport(a).localeCompare(localizedSport(b),getFormatLocale()))
+   options(sport,sports,lt("Alla sporter","All sports"),localizedSport)
    const ids=[...new Set(all.filter(r=>!sport.value||sport.value===r.sport).sort(sortDate).map(r=>r.id))]
    options(games,ids,lt("Alla OS","All Games"),label)
    render()

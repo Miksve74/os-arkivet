@@ -32,4 +32,7 @@ assert(html.includes("if(!osLocaleEnglish()||!source)return source"));
 assert(html.includes("import('./result-notes-en.mjs')"));
 assert(html.includes("resultSourceNoteMarkup(d.note)"));
 assert(html.includes("resultSourceNoteMarkup(e.note)"));
+const resultPage=fs.readFileSync('public/result-page.mjs','utf8');
+assert(resultPage.includes('await Promise.all([loadResults(row.year,row.season,row.sport),prepareResultNoteLocale()])'),'Standalone Results must load English notes before rendering');
+assert(resultPage.includes('localizedSport=raw=>sportLabel(raw,t(raw))'),'Standalone Results uses locale-aware sport labels');
 console.log('PASS exact note coverage and unchanged source URLs:',seen.size,rowCount,sourceCount);

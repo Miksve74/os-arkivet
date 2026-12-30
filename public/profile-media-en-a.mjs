@@ -1,5 +1,12 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "henrik-kristoffersen-bak-vingene": ["Henrik Kristoffersen om disciplin, fokus och livet i alpina världseliten","Bak vingene · Acast","Henrik Kristoffersen on discipline, focus and life at the top of alpine skiing"],
+  "aleksander-aamodt-kilde-gukild-johaug": ["Aleksander Aamodt Kilde om comebacken efter kraschen 2024","Gukild & Johaug · Acast","Aleksander Aamodt Kilde on his comeback after the 2024 crash"],
+  "aksel-lund-svindal-utbytte": ["Aksel Lund Svindal om alpinlandslagets vinnarkultur och lärdomar för näringslivet","Utbytte · Acast","Aksel Lund Svindal on the alpine team's winning culture and lessons for business"],
+  "kjetil-jansrud-trygg-av-natur": ["Kjetil Jansrud om alpint, lagkultur och att våga lita på sig själv","Trygg av natur · Acast","Kjetil Jansrud on alpine skiing, team culture and building confidence"],
+  "petter-northug-gukild-johaug": ["Petter Northug om träningen, motgångarna och nya mål","Gukild & Johaug · Acast","Petter Northug on training, setbacks and new goals"],
+  "tiril-eckhoff-hormonelle-frida": ["Tiril Eckhoff om sina erfarenheter av träning och menstruationscykeln i skidskyttet","Hormonelle Frida · Acast","Tiril Eckhoff on her experience of training around the menstrual cycle in biathlon"],
+
   "mina-mobekk-peiling": ["Mina Mobekk och Maya Gysler om iQFOiL, landslaget och framtida OS-ambitioner","Peiling på Seiling · Acast","Mina Mobekk and Maya Gysler on iQFOiL, the national team and future Olympic ambitions"],
   "petter-morland-pedersen-peiling": ["Petter Mørland Pedersen om OS i London 2012 och livet efter elitseglingen","Peiling på Seiling · Acast","Petter Mørland Pedersen on London 2012 and life after elite sailing"],
   "henrik-fagerli-rukke-hallingsport": ["Henrik Fagerli Rukke om skridskokarriären och OS i Pyeongchang","Hallingsport · Acast","Henrik Fagerli Rukke on his speed skating career and PyeongChang 2018"],

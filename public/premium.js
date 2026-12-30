@@ -1264,7 +1264,7 @@ async function playPilotFilm(item){
 }
 const sportPilot=createSportPremium(pilotHost,{
  data:sportData,sport:displaySport,country:displayCountry,editionLabel:displayEdition,
- event:(sport,event)=>osDisplayEvent({sport,event}),photo:sportPhoto,
+ event:(sport,event,title)=>title?(window.osLocaleUi?.eventLabel(event,title,sport)??title):osDisplayEvent({sport,event}),photo:sportPhoto,
  flag:flagHTML,medal:gloryMedalHTML,group:groupNoc,matches:matchesNoc,identity:athleteKey,summarize:summarizePerson,aggregate:aggregateSportAwards,
  back:()=>chooseSport(''),openPerson:openPersonById,openMedalists:openPilotMedalists,
  hasResults:(year,season,sport)=>!!resultFile(year,season,sport),loadResults,prepareNotes:prepareResultNoteLocale,resultHTML:fullResultsHTML,

@@ -11,7 +11,7 @@ import {answerSportMedals,answerRaceCompare} from '../public/ask-v21.mjs'
 const root=process.env.OS_PUBLIC_ROOT||'public'
 const html=fs.readFileSync(root+'/index.html','utf8')
 const manifest=JSON.parse(html.match(/preparedArchive=(\{[^\n]+\})/)?.[1]||'null')
-assert.equal(manifest?.rows,315347,'Use validated built public directory; exact verified Homan duplicate suppression retained')
+assert.equal(manifest?.rows,315315,'Use validated built public directory; verified Homan and false ski cross duplication suppression retained')
 const resultFiles=JSON.parse(html.match(/const resultFiles=(\{[^\n]+?\});/)?.[1]||'null');assert(resultFiles);assert.equal(resultFiles['2016|Summer|Handball'],'./results/2016-summer-handball-v2.json')
 const readPart=url=>JSON.parse(gunzipSync(fs.readFileSync(root+'/'+url.replace(/^\.\//,''))))
 const {editions,medals}=readPart(manifest.metadata),people=new Map(),cache=new Map()

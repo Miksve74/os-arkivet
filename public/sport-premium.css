@@ -175,3 +175,16 @@
  .v2 .sp-film-hero{grid-template-columns:1fr;gap:14px}
  .v2 .sp-panel[data-view="overview"]>section+section{margin-top:20px;padding-top:18px}
 }
+
+/* The competition browser opens results on demand rather than loading every table. */
+.v2 .sp-event-list{border-top:1px solid var(--sp-line)}
+.v2 .sp-event-item{display:block;margin:0;padding:0;border:0;border-bottom:1px solid var(--sp-line);background:#fff;border-radius:0;box-shadow:none}
+.v2 .sp-event-item>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:53px;padding:13px 15px;cursor:pointer;font:700 clamp(15px,1.8vw,18px)/1.3 Arial,sans-serif;color:var(--sp-ink);text-transform:none}
+.v2 .sp-event-item>summary::-webkit-details-marker{display:none}
+.v2 .sp-event-item>summary:hover,.v2 .sp-event-item[open]>summary{background:#f5f7f9}
+.v2 .sp-event-item>summary:focus-visible{outline:2px solid var(--sp-gold);outline-offset:-2px}
+.v2 .sp-event-chevron{display:block;flex:0 0 9px;width:9px;height:9px;border-bottom:2px solid var(--sp-ink);border-right:2px solid var(--sp-ink);transform:rotate(45deg);margin-right:3px;transition:transform .15s ease}
+.v2 .sp-event-item[open] .sp-event-chevron{transform:rotate(225deg)}
+.v2 .sp-event-body{padding:0 8px;min-width:0}
+.v2 .sp-event-item .sp-result-medals{border-bottom:0}
+@media(prefers-reduced-motion:reduce){.v2 .sp-event-chevron{transition:none}}

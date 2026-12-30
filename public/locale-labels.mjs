@@ -20,7 +20,21 @@ export function seasonLabel(raw,svFallback=raw){return getLocale()==='en'?raw:sv
 export function medalLabel(raw,svFallback=raw){return getLocale()==='en'?raw:svFallback;}
 const cities=Object.freeze({'Aten':'Athens','Athina':'Athens','Antwerpen':'Antwerp','Helsingfors':'Helsinki','Rom':'Rome','Roma':'Rome','München':'Munich','Moskva':'Moscow','Peking':'Beijing','Sotji':'Sochi','Franska Alperna':'French Alps','S:t Moritz':'St. Moritz','Sankt Moritz':'St. Moritz','Torino':'Turin','Mexiko City':'Mexico City','Ciudad de México':'Mexico City','Stockholm · ridsport':'Stockholm · equestrian','Stockholm (ridsport)':'Stockholm (equestrian)'});
 export function editionCity(name){return getLocale()==='en'?(cities[name]||name):name;}
-export function eventLabel(raw,svFallback=raw,sport){if(getLocale()!=='en')return svFallback;return sport&&raw?.startsWith(sport+' ')?raw.slice(sport.length+1):raw;}
+// Alpine archive keys vary between historical and modern source editions. Translate only
+// their presentation fallback, never the stored event/key or an existing certified title.
+const alpineSwedish=Object.freeze({'Combined':'Alpin kombination','Downhill':'Störtlopp','Giant Slalom':'Storslalom','Slalom':'Slalom','Super G':'Super-G','Combined, Team':'Lagtävling i alpin kombination'});
+function alpineEventSwedish(label){
+ if(label==='Team, Mixed')return 'Parallellslalom, mixlag';
+ const suffix=label.match(/^(.+), (Men|Women)$/),prefix=label.match(/^(Men|Women)'s (.+)$/);
+ const discipline=suffix?.[1]??prefix?.[2],gender=suffix?.[2]??prefix?.[1];
+ return discipline&&Object.hasOwn(alpineSwedish,discipline)?alpineSwedish[discipline]+(gender==='Men'?', herrar':', damer'):null;
+}
+export function eventLabel(raw,svFallback=raw,sport){
+ const label=sport&&raw?.startsWith(sport+' ')?raw.slice(sport.length+1):raw;
+ if(getLocale()==='en')return label;
+ if(sport==='Alpine Skiing'&&(svFallback===label||svFallback===raw))return alpineEventSwedish(label)||svFallback;
+ return svFallback;
+}
 export const displayNumber=n=>Number(n).toLocaleString(getFormatLocale());
 export function delegationNote(code,sv){if(getLocale()!=='en')return sv;return ({MIX:'Mixed teams: historically documented team membership; athletes retain their own NOC. Multinational club teams may appear among participants, while medals belong to their official NOC. The 1924 honorary award is reported separately.',EOR:'Refugee Olympic Team: ROT (2016), EOR (2020 and 2024). Historical results retain the official code.',ROT:'Refugee Olympic Team: ROT (2016), EOR (2020 and 2024). Historical results retain the official code.',LBN:'Lebanon: earlier results use LIB, later LBN. The same Olympic delegation.',LIB:'Lebanon: earlier results use LIB, later LBN. The same Olympic delegation.'})[code]||sv;}
 export const originalSwedish=(value)=>getLocale()==='en'&&value?'Swedish source text: '+value:value;

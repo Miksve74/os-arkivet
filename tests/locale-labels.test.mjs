@@ -12,6 +12,11 @@ for(const [code,region] of Object.entries(iso))assert.equal(countryName(code,202
 assert.equal(sportLabel('Hockey','Landhockey'),'Landhockey');
 assert.equal(editionCity('Sotji'),'Sotji');
 assert.equal(seasonInfo([{season:'Winter'}]).label,'Vinter-OS');
+// The exact raw dropdown values reported from the Swedish alpine pilot, all editions.
+const alpineEvents=new Set();for(const f of fs.readdirSync('public/results').filter(f=>f.includes('-alpine-skiing-')&&f.endsWith('.json'))){for(const e of JSON.parse(fs.readFileSync('public/results/'+f,'utf8')).events){alpineEvents.add(e.event);const label=e.event.replace(/^Alpine Skiing /,'');const sv=eventLabel(e.event,label,'Alpine Skiing');assert(!/\b(?:Men|Women|Downhill|Giant Slalom|Combined|Team|Mixed)\b/i.test(sv),`${e.event}: ${sv}`);assert.equal(eventLabel(e.event,e.title,'Alpine Skiing'),e.title);}}
+assert.equal(alpineEvents.size,23);assert.equal(eventLabel('Alpine Skiing Combined, Team, Men','Combined, Team, Men','Alpine Skiing'),'Lagtävling i alpin kombination, herrar');
+assert.equal(eventLabel('Alpine Skiing Women\'s Downhill',"Women's Downhill",'Alpine Skiing'),'Störtlopp, damer');
+
 setLocale('en',{reload:false});
 const english=Object.entries(iso).map(([code,region])=>countryName(code,2024,'UNRESOLVED',region));
 assert(!english.includes('UNRESOLVED'));assert.equal(new Set(english).size,english.length);
@@ -29,6 +34,7 @@ assert.equal(sportLabel('Ski Mountaineering','Skidalpinism'),'Ski mountaineering
 assert.equal(editionCity('Sotji'),'Sochi');
 assert.equal(eventLabel('Ice Hockey Ice Hockey, Women','Ishockey damer','Ice Hockey'),'Ice Hockey, Women');
 assert.equal(seasonInfo([{season:'Winter'}]).label,'Winter Olympics');
+for(const raw of alpineEvents)assert.equal(eventLabel(raw,'Swedish fallback','Alpine Skiing'),raw.replace(/^Alpine Skiing /,''));
 const sameSports=new Set('Badminton|BMX freestyle|BMX racing|Boxing|Breaking|Cricket|Curling|Golf|Judo|Karate|Lacrosse|Polo|Racquets|Roque|Rugby|Skeleton|Surfing|Taekwondo|Tennis|Triathlon|Jeu de paume'.split('|'));
 for(const edition of Object.values(editionLocalityDetails))for(const row of Object.values(edition)){
  for(const label of [...row.sports,...row.venues.flatMap(v=>v.sports)]){
