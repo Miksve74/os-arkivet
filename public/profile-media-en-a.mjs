@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "anyika-onuora-lutalo-muhammad-sportsaid": ["Anyika Onuora och Lutalo Muhammad om stora mästerskap","The SportsAid Vault · Acast","Anyika Onuora and Lutalo Muhammad on major championships"],
+  "paula-dunn-sportsaid": ["Paula Dunn och Kadeena Cox om inkludering inom idrotten","The SportsAid Vault · Acast","Paula Dunn and Kadeena Cox on inclusion in sport"],
+  "nekoda-smythe-davis-sportsaid": ["Nekoda Smythe-Davis och Chris Shambrook om idrottspsykologi","The SportsAid Vault · Acast","Nekoda Smythe-Davis and Chris Shambrook on sport psychology"],
   "nile-wilson-city-island": ["Samtal med OS-bronsmedaljören Nile Wilson och Obi Vincent","City Island PodCast · Acast","Conversation with Olympic bronze medallist Nile Wilson and Obi Vincent"],
   "kristian-thomas-sportsaid": ["Kristian Thomas och Ali Jawad om hemma-OS i London och stora mästerskap","The SportsAid Vault · Acast","Kristian Thomas and Ali Jawad on the London home Games and major championships"],
   "kate-howey-sportsaid": ["Kate Howey och Ama Agbeze om att prestera vid stora mästerskap","The SportsAid Vault · Acast","Kate Howey and Ama Agbeze on performing at major championships"],
