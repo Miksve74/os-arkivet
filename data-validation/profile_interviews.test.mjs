@@ -690,7 +690,10 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  ["36226","Curling","CAN","Q520971","atina-ford-inside-curling","https://embed.acast.com/66a3e0096208aa89fe8ada98/675b7c6665cf55f4474a9e1c","Engelska"],
  ["138216","Athletics","GBR","Q20727716","josh-kerr-tom-pidcock-high-performance","https://embed.acast.com/3d30295e-f7fb-5af1-b618-30a8763cc75a/66b52f6fa311e6d741395b52","Engelska"],
  ["30491","Figure Skating","CAN","Q2036950","meagan-duhamel-anything-goes-olympic-team","https://embed.acast.com/640f95839760530011daa9e1/6984e210e3a23197cb3f86b6","Engelska"],
- ["135869","Figure Skating","FRA","Q4344606","gabriella-papadakis-anything-goes-skate-america","https://embed.acast.com/640f95839760530011daa9e1/691e39270c464c16bd4cc0e7","Engelska"]
+ ["135869","Figure Skating","FRA","Q4344606","gabriella-papadakis-anything-goes-skate-america","https://embed.acast.com/640f95839760530011daa9e1/691e39270c464c16bd4cc0e7","Engelska"],
+ ["127534","Cycling","NED","Q6242","marianne-vos-rouleur-tour-femmes","https://embed.acast.com/dba8f56e-cd21-4164-a184-2397b4784ead/62e1a583a677bf001344d87e","Engelska"],
+ ["127873","Football","USA","Q450237","aly-wagner-playing-business","https://embed.acast.com/65d8cca34fa56a001631e374/65d8cca827c79b00165f0567","Engelska"],
+ ["92507","Football","USA","Q181302","christie-pearce-rampone-totally-booked","https://embed.acast.com/dd9bf09f-c85c-5b84-8fc6-ac7c8574cacc/e6d56132-75e7-475b-a3c4-582a55bdda5c","Engelska"]
 ]) {
  const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
  assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null);

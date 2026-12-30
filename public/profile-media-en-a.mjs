@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "marianne-vos-rouleur-tour-femmes": ["Marianne Vos, Ashleigh Moolman och Ellen van Dijk om Tour de France Femmes 2022","The Rouleur Podcast · Acast","Marianne Vos, Ashleigh Moolman and Ellen van Dijk on the 2022 Tour de France Femmes"],
+  "aly-wagner-playing-business": ["Aly Wagner om damfotbollens utveckling och grundandet av Bay FC","Playing Business · Acast","Aly Wagner on the evolution of women's football and founding Bay FC"],
+  "christie-pearce-rampone-totally-booked": ["Christie Pearce-Rampone och Kristine Keane om barn och idrott","Totally Booked with Zibby · Acast","Christie Pearce-Rampone and Kristine Keane on children and sport"],
   "meagan-duhamel-anything-goes-olympic-team": ["Meagan Duhamel inför lagtävlingen i konståkning vid vinter-OS 2026","Anything GOEs Live · Acast","Meagan Duhamel previews the figure skating team event at the 2026 Winter Olympics"],
   "gabriella-papadakis-anything-goes-skate-america": ["Gabriella Papadakis om isdansen vid Skate America 2025","Anything GOEs Live · Acast","Gabriella Papadakis on ice dance at Skate America 2025"],
   "atina-ford-inside-curling": ["Atina Ford om det kanadensiska seniormästerskapet i curling","Inside Curling with Kevin Martin & Jim Jerome · Acast","Atina Ford on the Canadian senior curling championship"],
