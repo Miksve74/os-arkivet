@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,874);
+assert.equal(Object.keys(englishEditorialById).length,883);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -84,3 +84,7 @@ console.log('PASS eight Norwegian identities including both Hedda Berntsen disci
 // Eight exact NOR female profiles; preserve used names and full aliases.
 for(const [id,name,qid,dob,sports] of [["47701","Henriette Henriksen","Q2679722","1970-06-12",["Handball"]],["46636","Margunn Haugenes","Q1813382","1970-01-25",["Football"]],["43796","Ragnhild Gulbrandsen","Q461481","1977-02-22",["Football"]],["31533","Siri Eftedal","Q2679742","1966-05-22",["Handball"]],["24862","Mona Dahle","Q2679724","1970-08-24",["Handball"]],["104294","Tonje Sagstuen","Q1797872","1971-11-17",["Handball"]],["105417","Monica Sandve","Q2152522","1973-12-03",["Handball"]],["3760","Linda Andersen","Q6514942","1969-06-15",["Sailing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS eight Norwegian female identities and exact used names');
+
+// Nine exact NOR profiles; preserve used names and full aliases.
+for(const [id,name,qid,dob,sports] of [["3692","Anne Nymark Andersen","Q1813814","1972-09-28",["Football"]],["3767","Nina Nymark Andersen","Q1813367","1972-09-28",["Football"]],["18295","Agnete Carlsen","Q1814110","1971-01-15",["Football"]],["116979","Tina Svensson","Q3291314","1966-11-16",["Football"]],["28509","Berit Digre","Q2854541","1967-04-03",["Handball"]],["79493","Kristin Midthun","Q2854895","1961-02-04",["Handball"]],["111282","Karin Singstad","Q2854786","1958-12-29",["Handball"]],["25718","Paul Davis","Q7150166","1958-02-10",["Sailing"]],["81426","Sigurd Monssen","Q3441117","1902-10-10",["Rowing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS nine Norwegian identities and exact used names, distinct twin siblings');
