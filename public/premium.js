@@ -934,9 +934,12 @@ const topRail=get('#top-profiles'),editionSelect=get('#profile-edition'),sportSe
 let profileSeason='all',profileEdition='',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
 let listPortraitLoader=null;
+// Closing a profile rechecks already mounted, visible lists from the same licensed thumbnail cache. No new search or network budget.
+$('details').addEventListener('close',()=>{listPortraitLoader?.then(mount=>mount.refresh()).catch(()=>{})});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)listPortraitLoader?.then(mount=>mount.refresh()).catch(()=>{})});
 async function mountRankPortraits(panel,credit){
  if(!panel.isConnected)return;
- if(!listPortraitLoader)listPortraitLoader=Promise.all([import('./list-portraits.mjs?v=2'),import('./athlete-profile.js')]).then(([{createListPortraitLoader},{homePortrait,peekPortrait,subscribePortrait}])=>createListPortraitLoader({lookup:id=>personIndex.get(id),peek:peekPortrait,subscribe:subscribePortrait,resolve:(person,signal)=>homePortrait(person,signal,{list:true})}));
+ if(!listPortraitLoader)listPortraitLoader=Promise.all([import('./list-portraits.mjs?v=3'),import('./athlete-profile.js')]).then(([{createListPortraitLoader},{homePortrait,peekPortrait,subscribePortrait}])=>createListPortraitLoader({lookup:id=>personIndex.get(id),peek:peekPortrait,subscribe:subscribePortrait,resolve:(person,signal)=>homePortrait(person,signal,{list:true})}));
  try{const mount=await listPortraitLoader;if(panel.isConnected)mount(panel,credit)}catch{}
 }
 function mountEditionRankPortraits(panel){

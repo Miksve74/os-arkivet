@@ -32,3 +32,35 @@ const f1=frame('id:20000'),f2=frame('id:20000'),f3=frame('id:20001');mount2(root
 const darya={id:'id:136042',name:'Darya Domracheva',records:[{id:'29305',canonicalAthleteId:'136042',sport:'Biathlon',noc:'BLR'},{id:'136042',canonicalAthleteId:'136042',sport:'Biathlon',noc:'BLR'}]};
 assert.equal(peekPortrait(darya).src,'./athlete-portraits/Q209193.webp');assert.equal(peekPortrait({...darya,records:darya.records.slice().reverse()}).src,'./athlete-portraits/Q209193.webp');assert.equal(verifiedListSeed([...darya.records,{id:'123456',canonicalAthleteId:'136042',sport:'Biathlon',noc:'BLR'}]),null);assert.equal(verifiedListSeed([...darya.records,{...darya.records[0],noc:'SWE'}]),null);
 console.log('Canonical portrait refresh: old/current raw IDs, exact scoped cache, negative memory refresh, visible-only notification, no extra requests, no cross-person leakage PASS');
+
+// Mobile storage quota must not erase the portrait just shown by a verified profile.
+const oldStorage=globalThis.localStorage;
+globalThis.localStorage={getItem:k=>oldStorage.getItem(k),setItem(){throw Error('QuotaExceededError')},removeItem:k=>oldStorage.removeItem(k)};
+const quota={id:'id:72496',name:'Jacques Lüthy',records:[{id:'72496',sport:'Alpine Skiing',noc:'SUI'}]};
+const memoryPhoto={...licensed,src:'https://upload.wikimedia.org/wikipedia/commons/a/a0/ExactSki.jpg',file:'ExactSki.jpg',source:'https://commons.wikimedia.org/wiki/File:ExactSki.jpg'};
+let noticed=[];const dispose=subscribePortrait(id=>noticed.push(id));
+assert(rememberVerifiedPortrait(quota,{qid:'Q999991',photo:memoryPhoto}));
+assert.deepEqual(noticed,['id:72496']);assert.deepEqual(cachedCanonicalPortrait(quota,'Q999991'),memoryPhoto);
+assert.equal(cachedCanonicalPortrait({...quota,records:[{...quota.records[0],noc:'AUT'}]},'Q999991'),null);
+assert(!rememberVerifiedPortrait(quota,{qid:'Q999992',photo:memoryPhoto}));
+assert(!rememberVerifiedPortrait(quota,{qid:'Q999991',photo:{...memoryPhoto,source:'https://example.com/false.jpg'}}));
+assert.equal(peekPortrait(quota).src,memoryPhoto.src);const beforeQuotaReq=requests.length;assert.equal((await homePortrait(quota,new AbortController().signal,{list:true})).src,memoryPhoto.src);assert.equal(requests.length,beforeQuotaReq);
+const deferred={id:'id:21',name:'Ragnhild Aamodt',records:[{id:'21',sport:'Handball',noc:'NOR'}]};
+assert(rememberVerifiedPortrait(deferred,{qid:'Q270489',photo:licensed}));assert.equal(peekPortrait(deferred).src,licensed.src);assert.equal((await homePortrait(deferred,new AbortController().signal,{list:true})).src,licensed.src);assert.equal(requests.length,beforeQuotaReq);
+dispose();globalThis.localStorage=oldStorage;
+
+// A profile may load its image while the list is behind a modal or page is hidden.
+// Closing/returning cache-refresh paints already visible rows without spending any more requests.
+let cachedNow=null,fetches=0,notify2;
+const refreshMount=createListPortraitLoader({lookup:id=>id===quota.id?quota:p(id),peek:person=>person.id===quota.id?cachedNow:null,resolve:async()=>{fetches++;return null},subscribe:fn=>{notify2=fn},observer:FakeObserver,now:()=>1});
+const visible=frame(quota.id),offscreen=frame(quota.id),unrelated=frame('id:9');refreshMount(root(visible,offscreen,unrelated));const io4=observers.at(-1);io4.show(visible);await settle();assert.equal(fetches,1);assert(!visible.image);
+globalThis.document.hidden=true;cachedNow=memoryPhoto;notify2(quota.id);await settle();assert(!visible.image);
+globalThis.document.hidden=false;refreshMount.refresh();await settle();assert.equal(visible.image.url,memoryPhoto.src);assert.equal(visible.image.referrerPolicy,'no-referrer');assert.equal(fetches,1);assert(!offscreen.image&&!unrelated.image);
+console.log('PASS profile portrait sync on close/return, storage failure, deferred cached portrait, scope/license guards and zero extra requests');
+
+// Both surfaces MUST load the same ES module URL; query suffixes create another
+// subscriber/cache singleton and were why an already-loaded profile did not notify the league.
+const {readFileSync}=await import('node:fs');const profileModulePattern=/import\(['"](\.\/athlete-profile\.js[^'"]*)['"]\)/g;
+const profileImports=['../public/index.html','../public/premium.js'].flatMap(file=>[...readFileSync(new URL(file,import.meta.url),'utf8').matchAll(profileModulePattern)].map(m=>m[1]));
+assert(profileImports.length>=3);assert.deepEqual([...new Set(profileImports)],['./athlete-profile.js']);
+console.log('PASS profile and league share one module singleton, no stale query-separated subscriber/cache');

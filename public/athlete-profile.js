@@ -141,6 +141,9 @@ function readCache(key){try{const c=JSON.parse(localStorage.getItem(CACHE)||'{}'
 // A distinct photo cache keys only the canonical archive ID and exact row scope.
 // The resolver must already have verified the entity before writing this cache.
 const PORTRAIT_CACHE='os.profile.portraits.v1',portraitSubscribers=new Set();
+// The currently viewed licensed portrait still reaches lists if mobile storage is full or unavailable.
+const portraitSession=new Map();
+function announcePortrait(person){const scope=portraitScope(person?.records);if(!scope)return;for(const listener of portraitSubscribers)try{listener('id:'+scope.id)}catch{}}
 export function subscribePortrait(listener){portraitSubscribers.add(listener);return ()=>portraitSubscribers.delete(listener);}
 function portraitScope(records){
  const first=records?.[0],id=String(first?.canonicalAthleteId||first?.id||'');
@@ -154,7 +157,7 @@ function verifiedCachedPhoto(photo){
  if(!safeImage(photo.src)&&!/^\.\/athlete-portraits\/Q\d+\.webp$/.test(photo.src))return false;
  return /^(?:Public domain|PDM 1\.0)$/i.test(photo.short)||/^https:\/\/creativecommons\.org\//i.test(photo.url||'');
 }
-function readPortraitCache(){try{return JSON.parse(localStorage.getItem(PORTRAIT_CACHE)||'{}')||{};}catch{return {};}}
+function readPortraitCache(){let disk={};try{disk=JSON.parse(localStorage.getItem(PORTRAIT_CACHE)||'{}')||{};}catch{}for(const [id,item] of portraitSession){if(Date.now()-item.at>=TTL){portraitSession.delete(id);continue;}if(!disk[id]||disk[id].at<=item.at)disk[id]=item;}return disk;}
 export function cachedCanonicalPortrait(person,expectedQid){
  const scope=portraitScope(person?.records);if(!scope)return null;const item=readPortraitCache()[scope.id];
  if(!item||Date.now()-item.at>=TTL||!/^Q\d+$/.test(item.qid||'')||expectedQid&&item.qid!==expectedQid||!Array.isArray(item.scope)||!scope.scope.every(k=>item.scope.includes(k))||!verifiedCachedPhoto(item.photo))return null;
@@ -167,14 +170,15 @@ export function rememberVerifiedPortrait(person,info){
  // Do not infer the identity of a different raw ID or a new sport/NOC from a partial scope.
  // Merge old and new exact scopes only when both were verified for the same entity.
  if(prior?.qid===info.qid&&Date.now()-prior.at<TTL&&Array.isArray(prior.scope))cache[scope.id].scope=[...new Set([...prior.scope,...scope.scope])].sort();
- try{localStorage.setItem(PORTRAIT_CACHE,JSON.stringify(Object.fromEntries(Object.entries(cache).filter(([,v])=>Date.now()-v.at<TTL).sort((a,b)=>b[1].at-a[1].at).slice(0,MAX))));}catch{return false;}
- for(const listener of portraitSubscribers)try{listener('id:'+scope.id)}catch{}
+ portraitSession.delete(scope.id);portraitSession.set(scope.id,cache[scope.id]);while(portraitSession.size>MAX)portraitSession.delete(portraitSession.keys().next().value);
+ try{localStorage.setItem(PORTRAIT_CACHE,JSON.stringify(Object.fromEntries(Object.entries(cache).filter(([,v])=>Date.now()-v.at<TTL).sort((a,b)=>b[1].at-a[1].at).slice(0,MAX))));}catch{}
+ announcePortrait(person);
  return true;
 }
 function invalidateCanonicalPortrait(person,photo){
  const scope=portraitScope(person?.records);if(!scope)return;
  const cache=readPortraitCache(),item=cache[scope.id];if(item?.photo?.src!==photo?.src||!scope.scope.every(k=>item.scope?.includes(k)))return;
- delete cache[scope.id];try{localStorage.setItem(PORTRAIT_CACHE,JSON.stringify(cache));}catch{}
+ delete cache[scope.id];portraitSession.delete(scope.id);try{localStorage.setItem(PORTRAIT_CACHE,JSON.stringify(cache));}catch{}
 }
 function invalidatePhoto(key){try{const c=JSON.parse(localStorage.getItem(CACHE)||'{}');delete c[key];localStorage.setItem(CACHE,JSON.stringify(c));}catch{}}
 function writeCache(key,data){try{const c=JSON.parse(localStorage.getItem(CACHE)||'{}');c[key]={at:Date.now(),data};const entries=Object.entries(c).filter(([,v])=>Date.now()-v.at<TTL).sort((a,b)=>b[1].at-a[1].at).slice(0,MAX);localStorage.setItem(CACHE,JSON.stringify(Object.fromEntries(entries)));}catch{}}
@@ -186,7 +190,7 @@ function uniqueHeight(records){
 }
 let active;
 export function mount(root,context){active?.abort();const controller=new AbortController();active=controller;const signal=controller.signal;const {name,records}=context;const birth=root.querySelector('[data-bio-dates]'),img=root.querySelector('[data-bio-image]'),placeholder=root.querySelector('[data-bio-placeholder]'),body=root.querySelector('[data-bio-body]'),details=root.querySelector('[data-bio-details]'),credits=root.querySelector('[data-bio-credits]');const alive=()=>root.isConnected&&!signal.aborted;const key=records[0]?.id+'|'+name;const profileId=String(records[0]?.canonicalAthleteId||records[0]?.id||'');const height=uniqueHeight(records);let info=null;let request=null;
- function render(){if(!alive())return;birth.textContent=info?.birth?(t('Född','Born')+' '+formatDate(info.birth)+(info.death?' · '+t('Död','Died')+' '+formatDate(info.death):'')):'';if(info?.photo&&!img.getAttribute('src')){const p=info.photo;const frame=img.closest('.athletePortrait');img.alt=photoCreditText(p.caption)||name;if(p.illustration&&!frame.querySelector('.os-profile-photo-note')){const note=document.createElement('span');note.className='os-profile-photo-note';note.textContent=t('Sportbild','Sport illustration');note.title=photoCreditText(p.caption);frame.append(note);}const showPhoto=()=>{if(alive()&&img.naturalWidth>0){placeholder.setAttribute('hidden','');img.hidden=false;frame.classList.add('has-photo');}};img.onload=showPhoto;img.onerror=()=>{img.hidden=true;placeholder.removeAttribute('hidden');frame.classList.remove('has-photo');invalidatePhoto(key);invalidateCanonicalPortrait({name,records},p);credits.hidden=true;console.warn('OS-arkivet portrait request failed',p.src);if(!img.dataset.retried){img.dataset.retried='1';portrait(p.file,signal,250).then(other=>{if(alive()&&other&&other.src!==p.src){info.photo=other;img.removeAttribute('src');render();}}).catch(()=>{});}};img.referrerPolicy='no-referrer';img.src=p.src;if(img.complete&&img.naturalWidth>0)showPhoto();const heading=document.createElement('summary');heading.textContent=t('Bildkälla och licens','Image source and licence')+' · '+p.short;credits.replaceChildren(heading);addLine(credits,t('Bild','Image'),p.file);addLine(credits,t('Fotograf','Photographer'),p.attribution||p.author||t('Ej angiven (public domain)','Not specified (public domain)'));addLine(credits,t('Kreditering','Credit') ,photoCreditText(p.credit));addLine(credits,t('Licens','Licence'),p.short);addLine(credits,t('Licensadress','Licence URL'),p.url);addLine(credits,t('Källa','Source'),p.source);addLine(credits,'Copyright',p.notice);addLine(credits,t('Villkor','Terms'),p.terms);addLine(credits,t('Bearbetning','Modifications') ,photoCreditText(p.edit));addLine(credits,t('Bildtyp','Image type') ,photoCreditText(p.caption));credits.hidden=false;}if(details.open)renderFacts();}
+ function render(){if(!alive())return;birth.textContent=info?.birth?(t('Född','Born')+' '+formatDate(info.birth)+(info.death?' · '+t('Död','Died')+' '+formatDate(info.death):'')):'';if(info?.photo&&!img.getAttribute('src')){const p=info.photo;const frame=img.closest('.athletePortrait');img.alt=photoCreditText(p.caption)||name;if(p.illustration&&!frame.querySelector('.os-profile-photo-note')){const note=document.createElement('span');note.className='os-profile-photo-note';note.textContent=t('Sportbild','Sport illustration');note.title=photoCreditText(p.caption);frame.append(note);}const showPhoto=()=>{if(alive()&&img.naturalWidth>0){placeholder.setAttribute('hidden','');img.hidden=false;frame.classList.add('has-photo');if(verifiedCachedPhoto(p))announcePortrait({name,records});}};img.onload=showPhoto;img.onerror=()=>{img.hidden=true;placeholder.removeAttribute('hidden');frame.classList.remove('has-photo');invalidatePhoto(key);invalidateCanonicalPortrait({name,records},p);credits.hidden=true;console.warn('OS-arkivet portrait request failed',p.src);if(!img.dataset.retried){img.dataset.retried='1';portrait(p.file,signal,250).then(other=>{if(alive()&&other&&other.src!==p.src){info.photo=other;img.removeAttribute('src');render();}}).catch(()=>{});}};img.referrerPolicy='no-referrer';img.src=p.src;if(img.complete&&img.naturalWidth>0)showPhoto();const heading=document.createElement('summary');heading.textContent=t('Bildkälla och licens','Image source and licence')+' · '+p.short;credits.replaceChildren(heading);addLine(credits,t('Bild','Image'),p.file);addLine(credits,t('Fotograf','Photographer'),p.attribution||p.author||t('Ej angiven (public domain)','Not specified (public domain)'));addLine(credits,t('Kreditering','Credit') ,photoCreditText(p.credit));addLine(credits,t('Licens','Licence'),p.short);addLine(credits,t('Licensadress','Licence URL'),p.url);addLine(credits,t('Källa','Source'),p.source);addLine(credits,'Copyright',p.notice);addLine(credits,t('Villkor','Terms'),p.terms);addLine(credits,t('Bearbetning','Modifications') ,photoCreditText(p.edit));addLine(credits,t('Bildtyp','Image type') ,photoCreditText(p.caption));credits.hidden=false;}if(details.open)renderFacts();}
 let articleLoading=false,articleAttempted=false,translationState='',translationChecked=null,selectedLanguage=getLocale(),publishedChecked=false,editorialSettled=getLocale()!=='en';
  function showEditorial(section,editorial){if(editorial.language!==getLocale()){const note=document.createElement('p');note.className='note';if(!editorialSettled){note.textContent='Loading biography…';section.append(note);return;}note.textContent=editorialLanguageNote(editorial.language);section.append(note);}for(const text of editorial.paragraphs){const paragraph=document.createElement('p');paragraph.textContent=text;section.append(paragraph);}}
  async function translateCurrent(a,allowDownload=false){
@@ -280,7 +284,8 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  const seed=verifiedListSeed(records);
  info=verifiedTopProfile(records);if(info){
   if(!info.photo&&seed?.photo)info.photo=seed.photo;
-  const cached=readCache(key);if(/^Q\d+$/.test(info.qid||'')&&cached?.qid===info.qid&&cached.article)info.article=cached.article;
+  if(!info.photo&&/^Q\d+$/.test(info.qid||''))info.photo=cachedCanonicalPortrait({name,records},info.qid);
+  const cached=readCache(key);if(!info.photo&&cached?.qid===info.qid&&verifiedCachedPhoto(cached.photo))info.photo=cached.photo;if(/^Q\d+$/.test(info.qid||'')&&cached?.qid===info.qid&&cached.article)info.article=cached.article;
   if(/^Q\d+$/.test(info.qid||''))mountProfileInterview(details,info.qid,signal);
   render();
   if(!info.photo&&info.deferPortrait!==true&&/^Q\d+$/.test(info.qid||'')){
@@ -307,14 +312,15 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  request=(async()=>{try{const e=await resolve(name,records,signal);if(!e||!alive())return;info={qid:e.id,birth:dateValue(e,'P569'),death:dateValue(e,'P570'),placeId:vals(e,'P19').length===1?vals(e,'P19')[0].id:'',place:'',photo:cachedCanonicalPortrait({name,records},e.id)||knownPhoto(e.id),wiki:wikiPages(e),article:null};render();try{if(!info.photo)info.photo=await resolvePortrait(e,info,name,signal);}catch{}if(alive()){writeCache(key,{...info,placeRequested:false});rememberVerifiedPortrait({name,records},info);render();}}catch{}finally{request=null;if(alive()&&details.open)renderFacts();}})();}
 
 // Synchronous exact archive-scoped lookup for already verified local/profile-cache photos.
-export function peekPortrait(person){const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;const seed=verifiedListSeed(records);if(seed?.photo)return seed.photo;if(local&&(local.deferPortrait===true||!/^Q\d+$/.test(local.qid||'')))return null;const shared=cachedCanonicalPortrait(person,local?.qid);if(shared)return shared;const cached=readCache(records[0]?.id+'|'+name);if(verifiedCachedPhoto(cached?.photo)&&(!local?.qid||cached.qid===local.qid))return cached.photo;if(local?.qid)return knownPhoto(local.qid);if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');return null;}
+export function peekPortrait(person){const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;const seed=verifiedListSeed(records);if(seed?.photo)return seed.photo;if(local&&!/^Q\d+$/.test(local.qid||''))return null;const shared=cachedCanonicalPortrait(person,local?.qid);if(shared)return shared;const cached=readCache(records[0]?.id+'|'+name);if(verifiedCachedPhoto(cached?.photo)&&(!local?.qid||cached.qid===local.qid))return cached.photo;if(local?.deferPortrait===true)return null;if(local?.qid)return knownPhoto(local.qid);if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');return null;}
 // Home rail: reuse the same identity and license checks without opening a biography.
 export async function homePortrait(person,signal=new AbortController().signal,{list=false}={}){
  if(list){const existing=peekPortrait(person);if(existing)return existing;portraitListBudget.set(signal,{remaining:5});}
- const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;const seed=verifiedListSeed(records);if(seed?.photo)return seed.photo;if(local&&(local.deferPortrait===true||!/^Q\d+$/.test(local.qid||'')))return null;
+ const {name,records}=person,local=verifiedTopProfile(records);if(local?.photo)return local.photo;const seed=verifiedListSeed(records);if(seed?.photo)return seed.photo;if(local&&!/^Q\d+$/.test(local.qid||''))return null;
  const key=records[0]?.id+'|'+name,cached=readCache(key),shared=cachedCanonicalPortrait(person,local?.qid);
  if(shared)return shared;
  if(verifiedCachedPhoto(cached?.photo)&&(!local?.qid||cached.qid===local.qid)){if(local?.qid===cached.qid)rememberVerifiedPortrait(person,cached);return cached.photo;}
+ if(local?.deferPortrait===true)return null;
  if(records[0]?.id==='136452'&&name==='Johannes Høsflot Klæbo')return knownPhoto('Q19376368');
  // The reviewed QID may be used only for one canonical identity and its exact sport/NOC scope.
  let portraitSignal=signal,releasePortrait=()=>{};
