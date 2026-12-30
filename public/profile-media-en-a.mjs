@@ -1,5 +1,13 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "bjorn-ferry-skidskyttesnack": ["Björn Ferry om livet efter OS-guldet och träning","Skidskyttesnack · Acast","Björn Ferry on life after Olympic gold and training"],
+  "nicklas-lidstrom-framgangspodden": ["Nicklas Lidström om hockeykarriären och att prestera på topp","Framgångspodden · Acast","Nicklas Lidström on his ice hockey career and performing at the highest level"],
+  "gro-hammerseng-edin-toppidrettspodden": ["Gro Hammerseng-Edin om landslagskarriären och OS-guldet i Peking","Toppidrettspodden · Acast","Gro Hammerseng-Edin on her national team career and Olympic gold in Beijing"],
+  "solveig-gulbrandsen-toppidrettspodden": ["Solveig Gulbrandsen om fotbollskarriären och livet i landslaget","Toppidrettspodden · Acast","Solveig Gulbrandsen on her football career and life in the national team"],
+  "henrik-stenson-framgangspodden": ["Henrik Stenson om golfkarriären och segern i The Open 2016","Framgångspodden · Acast","Henrik Stenson on his golf career and winning The Open in 2016"],
+  "patrik-sjoberg-framgangspodden": ["Patrik Sjöberg om höjdhoppskarriären och utsatthet som barn","Framgångspodden · Acast","Patrik Sjöberg on his high jump career and childhood abuse"],
+  "christina-vukicevic-demidov-toppidrettspodden": ["Christina Vukicevic Demidov om häcklöpning och livet som elitidrottare","Toppidrettspodden · Acast","Christina Vukicevic Demidov on hurdling and life as an elite athlete"],
+  "ato-boldon-mainathlet": ["Ato Boldon om sprintkarriären, OS-medaljerna och livet som expertkommentator","MainAthlet International – The Track & Field Podcast · Acast","Ato Boldon on his sprint career, Olympic medals and life as a commentator"],
   "tommy-fleetwood-rick-shiels": ["Tommy Fleetwood om golfkarriären och Ryder Cup","The Rick Shiels Golf Show · Acast","Tommy Fleetwood on his golf career and the Ryder Cup"],
   "carli-lloyd-football-good-sport": ["Carli Lloyd och andra gäster om livet efter elitidrotten","TED Talks Daily / Good Sport · Acast","Carli Lloyd and other guests on life after elite sport"],
   "tessa-virtue-scott-moir-rethinking": ["Tessa Virtue och Scott Moir om sin isdanskarriär och sitt samarbete","ReThinking · TED/Acast","Tessa Virtue and Scott Moir on their ice dance career and partnership"],

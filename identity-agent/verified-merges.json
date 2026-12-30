@@ -44838,6 +44838,121 @@
         }
       ],
       "verifiedDate": "2026-12-29"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "151962",
+      "displayName": "Mink van der Weerden",
+      "sex": "M",
+      "birthDate": "1988-10-19",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "124891",
+        "url": "https://www.olympedia.org/athletes/124891"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/124891",
+          "evidence": "Exact full name, birth date, three Olympic scopes."
+        },
+        {
+          "url": "https://www.teamnl.org/sporters/mink-van-der-weerden",
+          "evidence": "Official NOC and federation results confirm the same athlete and all Olympic career scopes."
+        },
+        {
+          "url": "https://www.fih.hockey/events/olympic-games/men/2012-mens-olympic-games-155/player/van-der-weerden-mink-2086",
+          "evidence": "Official NOC and federation results confirm the same athlete and all Olympic career scopes."
+        },
+        {
+          "url": "https://www.fih.hockey/events/olympic-games/men/2016-olympic-games-men-433/player/van-der-weerden-mink-2086",
+          "evidence": "Official NOC and federation results confirm the same athlete and all Olympic career scopes."
+        },
+        {
+          "url": "https://www.fih.hockey/events/olympic-games/men/2020-olympic-games-men-1175/player/van-der-weerden-mink-2086",
+          "evidence": "Official NOC and federation results confirm the same athlete and all Olympic career scopes."
+        }
+      ],
+      "aliases": [
+        "Mink van der Weerden",
+        "Mink Alphons van der Weerden"
+      ],
+      "members": [
+        {
+          "id": "124492",
+          "names": [
+            "Mink Alphons van der Weerden"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "NED",
+              "Hockey"
+            ],
+            [
+              "2016",
+              "Summer",
+              "NED",
+              "Hockey"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Men's Hockey",
+              "age": "23.0",
+              "height": "178.0",
+              "weight": "83.0",
+              "team": "Netherlands",
+              "noc": "NED",
+              "medal": "Silver"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Men's Hockey",
+              "age": "27.0",
+              "height": "178.0",
+              "weight": "83.0",
+              "team": "Netherlands",
+              "noc": "NED",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "151962",
+          "names": [
+            "Mink van der Weerden"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "NED",
+              "Hockey"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Hockey",
+              "event": "Hockey Hockey, Men",
+              "age": "31.0",
+              "height": "178.0",
+              "weight": "83.0",
+              "team": "NED",
+              "noc": "NED",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "verifiedDate": "2026-12-30"
     }
   ]
 }
