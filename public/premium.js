@@ -1241,7 +1241,7 @@ function openPilotMedalists(rows,noc,medal,scope){
  const groups=new Map()
  for(const r of hits){const key=[r.year,r.season,r.event,r.noc,r.medal].join('|');let g=groups.get(key);if(!g){g={r,people:new Map()};groups.set(key,g)}if(r.name)g.people.set(athleteKey(r),r.name)}
  const ranked=[...groups.values()].sort((a,b)=>Number(b.r.year)-Number(a.r.year)||collator.compare(osDisplayEvent(a.r),osDisplayEvent(b.r))||({Gold:0,Silver:1,Bronze:2})[a.r.medal]-({Gold:0,Silver:1,Bronze:2})[b.r.medal])
- $('detailBody').innerHTML='<h2>'+flagHTML(noc,true,scope.year)+esc(displayCountry(noc,scope.year))+' · '+esc(medal?displayLabel(medal):tr('Medaljer','Medals'))+'</h2><p class="sp-drill-scope">'+esc([displaySport('Alpine Skiing'),scope.year||tr('Alla OS','All Games'),scope.event?osDisplayEvent({sport:'Alpine Skiing',event:scope.event}):''].filter(Boolean).join(' · '))+'</p>'+ranked.map(g=>'<section class="sp-drill-section"><h3>'+gloryMedalHTML(g.r.medal)+esc(g.r.year+' · '+osDisplayEvent(g.r))+'</h3>'+[...g.people].map(([id,name])=>'<button type="button" class="drill" data-sp-person="'+esc(id)+'">'+esc(name)+'</button>').join('')+'</section>').join('')
+ $('detailBody').innerHTML='<h2>'+flagHTML(noc,true,scope.year)+esc(displayCountry(noc,scope.year))+' · '+esc(medal?displayLabel(medal):tr('Medaljer','Medals'))+'</h2><p class="sp-drill-scope">'+esc([displaySport(scope.sport),scope.year||tr('Alla OS','All Games'),scope.event?osDisplayEvent({sport:scope.sport,event:scope.event}):''].filter(Boolean).join(' · '))+'</p>'+ranked.map(g=>'<section class="sp-drill-section"><h3>'+gloryMedalHTML(g.r.medal)+esc(g.r.year+' · '+osDisplayEvent(g.r))+'</h3>'+[...g.people].map(([id,name])=>'<button type="button" class="drill" data-sp-person="'+esc(id)+'">'+esc(name)+'</button>').join('')+'</section>').join('')
  if(!hits.length)$('detailBody').insertAdjacentHTML('beforeend','<p>'+tr('Inga medaljörer i urvalet.','No medallists in this selection.')+'</p>')
  for(const b of $('detailBody').querySelectorAll('[data-sp-person]'))b.onclick=()=>openPersonById(b.dataset.spPerson)
  if(!$('details').open)$('details').showModal()
@@ -1269,7 +1269,7 @@ const sportPilot=createSportPremium(pilotHost,{
  back:()=>chooseSport(''),openPerson:openPersonById,openMedalists:openPilotMedalists,
  hasResults:(year,season,sport)=>!!resultFile(year,season,sport),loadResults,prepareNotes:prepareResultNoteLocale,resultHTML:fullResultsHTML,
  bindResults:host=>bindResultPeople(host,()=>{$('details').close()}),
- historyHTML:sportHistoryCard,bindHistory:bindSportHistory,
+ historyHTML:sportHistoryCard,bindHistory:bindSportHistory,prepareHistoryLocale:prepareSportHistoryLocale,
  portraits:mountEditionRankPortraits,play:playPilotFilm,
  scope:(s,tab)=>{
   $('season').value=s.season||'';syncYears(s.year||'');syncCountryOptions(s.year,s.season);setCountrySelection(s.country)
@@ -1277,11 +1277,12 @@ const sportPilot=createSportPremium(pilotHost,{
   if(tab==='results')sportResultMode='all'
  },
  active:active=>{
-  if(active){main.dataset.sportPremium='alpine';main.dataset.sportView='detail';if(!document.getElementById('sport-premium-css')){const css=document.createElement('link');css.id='sport-premium-css';css.rel='stylesheet';css.href='./sport-premium.css';document.head.append(css)}}
+  if(active){main.dataset.sportPremium='shared';main.dataset.sportView='detail';if(!document.getElementById('sport-premium-css')){const css=document.createElement('link');css.id='sport-premium-css';css.rel='stylesheet';css.href='./sport-premium.css';document.head.append(css)}}
   else delete main.dataset.sportPremium
  }
 })
-window.osSportPremiumPilot=sp=>premiumSportEnabled(sp)&&sportPilot.mount(sp,{year:$('year').value,season:$('season').value,country:$('country').value,event:sportEventChoice})
+const legacySportLayout=new URLSearchParams(location.search).get('legacySports')==='1';
+window.osSportPremiumPilot=sp=>!legacySportLayout&&premiumSportEnabled(sp)&&sportPilot.mount(sp,{year:$('year').value,season:$('season').value,country:$('country').value,event:sportEventChoice})
 document.body.addEventListener('os-reset',()=>{if(mode!=='sports'||!premiumSportEnabled($('sport').value))sportPilot.leave()})
 
 let sportSeason='',returnSport=''

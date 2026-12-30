@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q18706450: Object.freeze({"id":"martin-lowstrom-nyenget-gukild-johaug","type":"audio","title":"Martin Løwstrøm Nyenget om längdskidåkningen och livet som småbarnsfar","source":"Gukild & Johaug · Acast","language":"Norska","duration":"45 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6ad8b0483ad7f6855100a274"}),
   Q1026895: Object.freeze({"id":"henrik-kristoffersen-bak-vingene","type":"audio","title":"Henrik Kristoffersen om disciplin, fokus och livet i alpina världseliten","source":"Bak vingene · Acast","language":"Norska","duration":"41 min","embed":"https://embed.acast.com/672220df9d32b8a19324bdec/6ace42336e2a1cf9a4864c47"}),
   Q15268879: Object.freeze({"id":"aleksander-aamodt-kilde-gukild-johaug","type":"audio","title":"Aleksander Aamodt Kilde om comebacken efter kraschen 2024","source":"Gukild & Johaug · Acast","language":"Norska","duration":"55 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6a6b324aaac612ccfc01cc8a"}),
   Q50670: Object.freeze({"id":"aksel-lund-svindal-utbytte","type":"audio","title":"Aksel Lund Svindal om alpinlandslagets vinnarkultur och lärdomar för näringslivet","source":"Utbytte · Acast","language":"Norska","duration":"45 min","embed":"https://embed.acast.com/9c1e79e5-486c-583b-87a4-7143db337327/66f50d45b6670e0c397cf8e8"}),

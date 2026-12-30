@@ -388,6 +388,11 @@ async function historyPhoto(file){
  })().catch(()=>null);
  historyPhotoCache.set(file,p);return p;
 }
+async function prepareSportHistoryLocale(){
+ if(!osLocaleEnglish())return;
+ if(!localeSportHistoryPromise)localeSportHistoryPromise=import('./sport-history-en.mjs').then(m=>localeSportHistory=m).catch(()=>null);
+ return localeSportHistoryPromise;
+}
 function bindSportHistory(root){
  for(const panel of root.querySelectorAll('.sportHistory')){
   if(panel.dataset.bound)continue;panel.dataset.bound='1';

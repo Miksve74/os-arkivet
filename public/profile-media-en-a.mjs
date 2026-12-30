@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "martin-lowstrom-nyenget-gukild-johaug": ["Martin Løwstrøm Nyenget om längdskidåkningen och livet som småbarnsfar","Gukild & Johaug · Acast","Martin Løwstrøm Nyenget on cross-country skiing and life as a father of young children"],
   "henrik-kristoffersen-bak-vingene": ["Henrik Kristoffersen om disciplin, fokus och livet i alpina världseliten","Bak vingene · Acast","Henrik Kristoffersen on discipline, focus and life at the top of alpine skiing"],
   "aleksander-aamodt-kilde-gukild-johaug": ["Aleksander Aamodt Kilde om comebacken efter kraschen 2024","Gukild & Johaug · Acast","Aleksander Aamodt Kilde on his comeback after the 2024 crash"],
   "aksel-lund-svindal-utbytte": ["Aksel Lund Svindal om alpinlandslagets vinnarkultur och lärdomar för näringslivet","Utbytte · Acast","Aksel Lund Svindal on the alpine team's winning culture and lessons for business"],

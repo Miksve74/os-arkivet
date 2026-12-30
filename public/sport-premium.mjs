@@ -1,8 +1,8 @@
 import {t,getLocale} from './i18n.mjs';
+import {exactSportEventAliases} from './sport-event-aliases.mjs';
 
-// The first design pilot is deliberately limited to Alpine Skiing. The archive's
-// original sport renderer remains the fallback for every other sport.
-export const premiumSportEnabled=sport=>sport==='Alpine Skiing';
+// The certified archive stays unchanged. The original renderer remains an explicit fallback.
+export const premiumSportEnabled=sport=>typeof sport==='string'&&sport.trim().length>0;
 const tabs=['overview','results','medals','athletes','history'];
 const tabLabel=key=>({overview:t('Översikt','Overview'),results:t('Resultat','Results'),medals:t('Medaljliga','Medal table'),athletes:t('Olympier','Olympians'),history:t('Historik','History')})[key];
 const MEDALS=[['g','Gold',()=>t('Guld','Gold')],['s','Silver',()=>t('Silver','Silver')],['b','Bronze',()=>t('Brons','Bronze')],['total','',()=>t('Totalt','Total')]];
@@ -12,7 +12,7 @@ const cmp=(a,b)=>b.g-a.g||b.s-a.s||b.b-a.b;
 const empty=message=>'<p class="sp-empty">'+esc(message)+'</p>';
 // The 1936–2014 and 2018+ datasets use two spellings for the same individual
 // alpine events. Only the view filter key is normalized; raw records stay immutable.
-export const canonicalSportEvent=raw=>String(raw??'').replace(/^Alpine Skiing (Men|Women)'s (Combined|Downhill|Giant Slalom|Slalom|Super G)$/,'Alpine Skiing $2, $1');
+export const canonicalSportEvent=raw=>exactSportEventAliases[raw]||String(raw??'').replace(/^Alpine Skiing (Men|Women)'s (Combined|Downhill|Giant Slalom|Slalom|Super G)$/,'Alpine Skiing $2, $1');
 export const sameSportEvent=(a,b)=>canonicalSportEvent(a)===canonicalSportEvent(b);
 export const scopedSportRows=(rows,{year='',season='',country='',event=''},matches)=>
  rows.filter(r=>(!year||r.year===year)&&(!season||r.season===season)&&(!country||matches(r,country))&&(!event||sameSportEvent(r.event,event)));
@@ -57,11 +57,12 @@ export const alpineHistory=Object.freeze({
 });
 
 export function createSportPremium(host,api){
- let state=null,activeSport='',revision=0,mediaPromise=null;
+ let state=null,activeSport='',revision=0,mediaPromise=null,labelPromise=null,labels=null;
  host.className='sport-premium-pilot';host.hidden=true;
  const select=(id,label,options,value)=>'<label for="'+id+'">'+esc(label)+'<select id="'+id+'">'+options.map(([v,l])=>'<option value="'+esc(v)+'"'+(v===value?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>';
- const scope=()=>{const [year='',season='']=state.edition==='all'?[]:state.edition.split('|');return {year,season,country:state.country,event:state.event}};
- const scopeText=()=>{const s=scope();return [s.year?api.editionLabel({year:s.year,season:s.season}):t('Alla OS','All Games'),s.country?api.country(s.country):'',s.event?api.event(state.sport,s.event):''].filter(Boolean).join(' · ')};
+ const scope=()=>{const [year='',season='']=state.edition==='all'?[]:state.edition.split('|');return {year,season,country:state.country,event:state.event,sport:state.sport}};
+ const displayEvent=(event,title)=>{if(title||getLocale()==='en'||state.sport==='Alpine Skiing')return api.event(state.sport,event,title);const raw=state.rawAliases?.get(event);const v=labels?.[state.sport]?.[event]||labels?.[state.sport]?.[raw];return (Array.isArray(v)?v[1][state.edition]||v[0]:v)||api.event(state.sport,event);};
+ const scopeText=()=>{const s=scope();return [s.year?api.editionLabel({year:s.year,season:s.season}):t('Alla OS','All Games'),s.country?api.country(s.country):'',s.event?displayEvent(s.event):''].filter(Boolean).join(' · ')};
  const title=(name,action='')=>'<div class="sp-section-heading"><h2>'+esc(name)+'</h2>'+action+'</div>';
  const more=(target,label)=>'<button type="button" class="sp-text-button" data-sp-target="'+target+'">'+esc(label)+' <span aria-hidden="true">›</span></button>';
  const medalHeaders=(sort,direction)=>MEDALS.map(([k,,label])=>'<th scope="col"'+(sort===k?' aria-sort="'+direction+'"':'')+'><button type="button" data-sort="'+k+'" title="'+esc(t('Sortera efter ','Sort by ')+label())+'" aria-label="'+esc(t('Sortera efter ','Sort by ')+label())+'">'+esc(label())+'</button></th>').join('');
@@ -100,14 +101,15 @@ export function createSportPremium(host,api){
  }
  function buildFilters(){
   const s=scope(),base=state.data.rows.filter(r=>(!s.year||r.year===s.year)&&(!s.season||r.season===s.season));
-  const events=sortSportEvents(base.map(r=>canonicalSportEvent(r.event)),e=>api.event(state.sport,e),getLocale());
+  state.rawAliases=new Map();for(const r of base){const canonical=canonicalSportEvent(r.event);if(canonical!==r.event)state.rawAliases.set(canonical,r.event)}
+  const events=sortSportEvents(base.map(r=>canonicalSportEvent(r.event)),e=>displayEvent(e),getLocale());
   if(!events.includes(state.event))state.event='';
   const scoped=state.event?base.filter(r=>sameSportEvent(r.event,state.event)):base;
   const nocs=[...new Set(scoped.map(r=>api.group(r.noc)).filter(Boolean))].sort((a,b)=>api.country(a,s.year).localeCompare(api.country(b,s.year),getLocale()));
   if(!nocs.includes(state.country))state.country='';
   const editions=(state.tab==='results'?[]:[['all',t('Alla OS','All Games')]]).concat(state.options.map(e=>[key(e),state.options.filter(x=>x.year===e.year).length>1?api.editionLabel(e):e.year]));
   const filters=host.querySelector('#sp-filters');
-  filters.innerHTML=select('sp-year',t('OS-år','Games'),editions,state.edition)+select('sp-country',t('Land','Country'),[['',t('Alla nationer','All nations')],...nocs.map(n=>[n,api.country(n,s.year)])],state.country)+select('sp-event',t('Gren','Event'),[['',t('Alla grenar','All events')],...events.map(e=>[e,api.event(state.sport,e)])],state.event);
+  filters.innerHTML=select('sp-year',t('OS-år','Games'),editions,state.edition)+select('sp-country',t('Land','Country'),[['',t('Alla nationer','All nations')],...nocs.map(n=>[n,api.country(n,s.year)])],state.country)+select('sp-event',t('Gren','Event'),[['',t('Alla grenar','All events')],...events.map(e=>[e,displayEvent(e)])],state.event);
   filters.querySelector('#sp-year').onchange=e=>{state.edition=e.target.value;state.event='';state.peopleLimit=60;buildFilters();renderPanel()};
   filters.querySelector('#sp-country').onchange=e=>{state.country=e.target.value;state.peopleLimit=60;sync();renderPanel()};
   filters.querySelector('#sp-event').onchange=e=>{state.event=e.target.value;state.peopleLimit=60;buildFilters();renderPanel()};
@@ -148,7 +150,7 @@ export function createSportPremium(host,api){
   for(const r of rows){const event=canonicalSportEvent(r.event);let ev=groups.get(event);if(!ev){ev=new Map();groups.set(event,ev)}const k=r.year+'|'+r.season+'|'+r.medal+'|'+r.noc;let g=ev.get(k);if(!g){g={medal:r.medal,noc:r.noc,people:new Map(),year:r.year};ev.set(k,g)}g.people.set(api.identity(r),r.name)}
   const byMedal={Gold:0,Silver:1,Bronze:2};
   if(!groups.size){panel.innerHTML=empty(t('Inga medaljörer i urvalet.','No medallists in the selection.'));return}
-  eventAccordion(panel,[...groups.keys()],event=>api.event(state.sport,event),(body,event)=>{
+  eventAccordion(panel,[...groups.keys()],event=>displayEvent(event),(body,event)=>{
    body.innerHTML='<article class="sp-result-medals">'+[...groups.get(event).values()].sort((a,b)=>Number(b.year)-Number(a.year)||byMedal[a.medal]-byMedal[b.medal]).map(g=>'<div class="sp-result-medallist">'+api.medal(g.medal)+'<span>'+api.flag(g.noc,false,g.year)+esc(api.country(g.noc,g.year))+'</span><div>'+[...g.people].map(([id,name])=>'<button type="button" class="sp-text-button" data-sp-person="'+esc(id)+'">'+esc(name)+'</button>').join('')+'</div></div>').join('')+'</article>';
    bindPanel(body);
   },scope().event);
@@ -174,6 +176,7 @@ export function createSportPremium(host,api){
  }
  // The overview is an editorial entry point, not a second statistics page.
  const editorialDiscipline=event=>{
+  if(state.sport!=='Alpine Skiing')return displayEvent(event);
   const label=String(event).replace(/^Alpine Skiing /,'').replace(/^(Men's|Women's) /,'').replace(/, (Men|Women)$/,'');
   const short={'Combined':t('Kombination','Combined'),'Combined, Team':t('Lagkombination','Team combined'),'Downhill':t('Störtlopp','Downhill'),'Giant Slalom':t('Storslalom','Giant slalom'),'Slalom':'Slalom','Super G':'Super-G','Team, Mixed':t('Mixat lag','Mixed team'),'ski cross':t('Skicross','Ski cross')};
   return short[label]||api.event(state.sport,event);
@@ -188,7 +191,16 @@ export function createSportPremium(host,api){
    return '<button class="sp-editorial-person" type="button" data-sp-person="'+esc(r.id)+'"><span class="portrait-star-thumb sp-editorial-portrait" data-portrait-id="'+esc(r.id)+'" data-portrait-name="'+esc(r.name)+'" aria-hidden="true"></span><span class="sp-editorial-copy"><strong>'+esc(r.name)+'</strong><span class="sp-editorial-meta">'+esc(r.nocs.map(n=>api.country(n,scope().year)).join(' · ')+' · '+years.join(', '))+'</span><span class="sp-editorial-medals">'+esc(medals)+(disciplines.length?' · '+esc(disciplines.join(', ')):'')+'</span></span></button>';
   }).join('')+'</div>';
  }
+ async function overviewHistoryFor(panel,token){
+  await api.prepareHistoryLocale();
+  if(token!==revision||!panel.isConnected)return;
+  const template=document.createElement('template');template.innerHTML=api.historyHTML(state.sport,scope().year,scope().season);
+  const items=[...template.content.querySelectorAll('.historyTimeline li')].slice(0,3);
+  if(!items.length){panel.hidden=true;return}
+  const ol=document.createElement('ol');ol.className='sp-editorial-timeline';ol.append(...items);panel.replaceChildren(ol);
+ }
  function overviewHistory(){
+  if(state.sport!=='Alpine Skiing')return '<div data-sp-history-preview></div>';
   // Exact reviewed milestones already used by the full Alpine Skiing history.
   const milestones=[
    ['1936',t('Alpin kombination debuterade i Garmisch-Partenkirchen.','Alpine combined debuted at Garmisch-Partenkirchen.')],
@@ -211,7 +223,7 @@ export function createSportPremium(host,api){
   const s=scope();panel.innerHTML=title(t('Olympisk historia','Olympic history'))+'<div class="sp-history"></div><div class="sp-history-stat"></div>';
   const content=panel.querySelector('.sp-history'),stats=panel.querySelector('.sp-history-stat');
   content.innerHTML=api.historyHTML(state.sport,s.year,s.season);const details=content.querySelector('details');if(details)details.open=true;
-  const simplifyHistory=()=>{const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.alpineEditorial)return;editorial.dataset.alpineEditorial='1';
+  const simplifyHistory=()=>{if(state.sport!=='Alpine Skiing')return;const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.alpineEditorial)return;editorial.dataset.alpineEditorial='1';
    const intro=editorial.querySelector(':scope > p');if(intro){const fragment=document.createDocumentFragment();for(const [sv,en] of alpineHistory.paragraphs){const p=document.createElement('p');p.textContent=t(sv,en);fragment.append(p)}intro.replaceWith(fragment)}
    const timeline=editorial.querySelector('.historyTimeline');if(timeline)timeline.innerHTML=alpineHistory.milestones.map(([year,sv,en])=>'<li><strong>'+esc(year)+'</strong><span>'+esc(t(sv,en))+'</span></li>').join('');
    const source=editorial.querySelector(':scope > small');if(source)source.textContent=t('Källor: IOK:s historiska OS-program, Olympedia och FIS.','Sources: IOC historical Olympic programmes, Olympedia and FIS.');
@@ -241,19 +253,25 @@ export function createSportPremium(host,api){
    const people=rankSportPeople(getRows(),api.identity,api.summarize).filter(p=>p.total>0);
    panel.innerHTML='<section class="sp-overview-medals">'+title(t('Medaljliga','Medal table'),more('medals',t('Hela medaljligan','Full medal table')))+rankTable(awards(),{preview:true})+'</section><section class="sp-overview-editorial"><div class="sp-editorial-profiles">'+title(t('Främsta olympier','Leading Olympians'))+overviewPeople(people)+more('athletes',t('Alla olympier','All Olympians'))+'</div><div class="sp-editorial-history">'+title(t('Olympisk historia','Olympic history'))+overviewHistory()+more('history',t('Hela historien','Full history'))+'</div></section><section class="sp-featured"></section>';
    featured(panel.querySelector('.sp-featured'),token);
+   const preview=panel.querySelector('[data-sp-history-preview]');if(preview)overviewHistoryFor(preview,token);
   }
   bindPanel(panel);
  }
  return {
   mount(sport,initial={}){
    if(!premiumSportEnabled(sport))return false;
-   const data=api.data(sport);if(!data)return false;
+   const data=api.data(sport);if(!data?.editions?.size)return false;
    if(activeSport!==sport||!state){
     const options=[...data.editions.values()].sort((a,b)=>Number(b.year)-Number(a.year)||a.season.localeCompare(b.season));
     const requested=options.find(e=>e.year===initial.year&&(!initial.season||e.season===initial.season));
     state={sport,data,options,edition:key(requested||options[0]),country:initial.country||'',event:canonicalSportEvent(initial.event),tab:initial.event?'results':'overview',resultKind:'all',peopleKind:'medals',peopleLimit:60,medalSort:{key:'g',direction:'descending'},peopleSort:{key:'total',direction:'descending'},historyKind:'edition'};
    }
-   activeSport=sport;host.hidden=false;api.active(true);shell();return true;
+   activeSport=sport;host.hidden=false;api.active(true);shell();
+   if(getLocale()==='sv'&&sport!=='Alpine Skiing'&&!labels){
+    labelPromise??=import('./sport-event-labels-sv.mjs').then(m=>labels=m.sportEventSwedish).catch(()=>null);
+    labelPromise.then(ready=>{if(ready&&activeSport===sport&&state&&getLocale()==='sv'){buildFilters();renderPanel()}});
+   }
+   return true;
   },
   leave(){if(!activeSport)return;revision++;activeSport='';state=null;host.hidden=true;host.replaceChildren();api.active(false)}
  };

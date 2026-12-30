@@ -1,11 +1,11 @@
-/* Sport Premium pilot only. Never alter the directory or any other sport. */
-.v2 main[data-sport-premium="alpine"] #sectionTop,
-.v2 main[data-sport-premium="alpine"] #sportTools,
-.v2 main[data-sport-premium="alpine"] #summary,
-.v2 main[data-sport-premium="alpine"] #results,
-.v2 main[data-sport-premium="alpine"] #count,
-.v2 main[data-sport-premium="alpine"] #more,
-.v2 main[data-sport-premium="alpine"] #chartbox{display:none!important}
+/* Shared Sport Premium detail renderer. The sports directory and legacy fallback remain intact. */
+.v2 main[data-sport-premium="shared"] #sectionTop,
+.v2 main[data-sport-premium="shared"] #sportTools,
+.v2 main[data-sport-premium="shared"] #summary,
+.v2 main[data-sport-premium="shared"] #results,
+.v2 main[data-sport-premium="shared"] #count,
+.v2 main[data-sport-premium="shared"] #more,
+.v2 main[data-sport-premium="shared"] #chartbox{display:none!important}
 .v2 .sport-premium-pilot[hidden]{display:none!important}
 .v2 .sport-premium-pilot{--sp-ink:#0c1c30;--sp-muted:#596579;--sp-gold:#a88543;--sp-line:#dce1e7;color:var(--sp-ink);font:15px/1.5 Arial,sans-serif;max-width:1180px;min-width:0;margin:0 auto 42px;overflow:clip;overflow-clip-margin:0}
 .v2 .sport-premium-pilot *{box-sizing:border-box}
