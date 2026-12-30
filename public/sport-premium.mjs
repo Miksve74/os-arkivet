@@ -37,7 +37,7 @@ export function createSportPremium(host,api){
  }
  function rankTable(rows,{people=false,preview=false}={}){
   const ord=people?state.peopleSort:state.medalSort,sorted=orderSportMedals(rows,ord.key,ord.direction);
-  const limited=preview?sorted.slice(0,5):people?sorted.slice(0,state.peopleLimit):sorted;
+  const limited=preview?sorted.slice(0,3):people?sorted.slice(0,state.peopleLimit):sorted;
   if(!limited.length)return empty(people?t('Inga olympier matchar urvalet.','No Olympians match the selection.'):t('Inga medaljer i urvalet.','No medals in the selection.'));
   let previous=null,rank=0;
   const body=limited.map((r,i)=>{
@@ -112,12 +112,38 @@ export function createSportPremium(host,api){
   try{const [d]=await Promise.all([api.loadResults(s.year,s.season,state.sport),api.prepareNotes()]);if(token!==revision||!out.isConnected)return;out.innerHTML=api.resultHTML(d,s.country,s.event);api.bindResults(out);}
   catch{if(token===revision&&out.isConnected)out.innerHTML=empty(t('Resultaten kunde inte läsas in. Försök igen.','Results could not be loaded. Please try again.'))}
  }
+ // The overview is an editorial entry point, not a second statistics page.
+ const editorialDiscipline=event=>{
+  const label=String(event).replace(/^Alpine Skiing /,'').replace(/^(Men's|Women's) /,'').replace(/, (Men|Women)$/,'');
+  const short={'Combined':t('Kombination','Combined'),'Combined, Team':t('Lagkombination','Team combined'),'Downhill':t('Störtlopp','Downhill'),'Giant Slalom':t('Storslalom','Giant slalom'),'Slalom':'Slalom','Super G':'Super-G','Team, Mixed':t('Mixat lag','Mixed team'),'ski cross':t('Skicross','Ski cross')};
+  return short[label]||api.event(state.sport,event);
+ };
+ function overviewPeople(rows){
+  const ranked=orderSportMedals(rows,'total','descending').slice(0,3);
+  if(!ranked.length)return empty(t('Inga medaljörer i urvalet.','No medallists in the selection.'));
+  return '<div class="sp-profile-list">'+ranked.map(r=>{
+   const years=[...new Set(r.records.map(x=>x.year))].sort((a,b)=>Number(a)-Number(b));
+   const medals=[[r.g,t('guld','gold')],[r.s,'silver'],[r.b,t('brons','bronze')]].filter(([n])=>n).map(([n,l])=>n+' '+l).join(', ');
+   const disciplines=[...new Set(r.records.filter(x=>['Gold','Silver','Bronze'].includes(x.medal)).map(x=>editorialDiscipline(x.event)))];
+   return '<button class="sp-editorial-person" type="button" data-sp-person="'+esc(r.id)+'"><span class="portrait-star-thumb sp-editorial-portrait" data-portrait-id="'+esc(r.id)+'" data-portrait-name="'+esc(r.name)+'" aria-hidden="true"></span><span class="sp-editorial-copy"><strong>'+esc(r.name)+'</strong><span class="sp-editorial-meta">'+esc(r.nocs.map(n=>api.country(n,scope().year)).join(' · ')+' · '+years.join(', '))+'</span><span class="sp-editorial-medals">'+esc(medals)+(disciplines.length?' · '+esc(disciplines.join(', ')):'')+'</span></span></button>';
+  }).join('')+'</div>';
+ }
+ function overviewHistory(){
+  // Exact reviewed milestones already used by the full Alpine Skiing history.
+  const milestones=[
+   ['1936',t('Alpin kombination debuterade i Garmisch-Partenkirchen.','Alpine combined debuted at Garmisch-Partenkirchen.')],
+   ['1948',t('Störtlopp och slalom blev egna medaljgrenar.','Downhill and slalom became separate medal events.')],
+   ['1952',t('Storslalom tillkom i Oslo.','Giant slalom was added in Oslo.')]
+  ];
+  return '<ol class="sp-editorial-timeline">'+milestones.map(([y,copy])=>'<li><strong>'+y+'</strong><span>'+esc(copy)+'</span></li>').join('')+'</ol>';
+ }
  async function featured(panel,token){
   if(!mediaPromise)mediaPromise=Promise.all([import('./media-page.mjs'),import('./media-editorial-i18n.mjs')]).then(([m,labels])=>({items:m.mediaEntries(),...labels})).catch(()=>null);
-  const loaded=await mediaPromise;if(!loaded)return;const {items:media,mediaTitle,mediaDuration,mediaEdition}=loaded;if(token!==revision||!panel.isConnected)return;
+  const loaded=await mediaPromise;if(!loaded)return;const {items:media,mediaTitle,mediaDescription,mediaDuration,mediaEdition}=loaded;if(token!==revision||!panel.isConnected)return;
   const s=scope();const matches=media.filter(x=>x.sport===state.sport&&x.kind==='clip'&&/^[A-Za-z0-9_-]{11}$/.test(x.id));
   const list=[...matches].sort((a,b)=>Number(String(b.year)===s.year)-Number(String(a.year)===s.year)).slice(0,2);if(!list.length){panel.remove();return}
-  panel.innerHTML=title(t('Utvalda filmer','Featured films'))+'<div class="sp-featured-list">'+list.map((x,i)=>'<button type="button" class="sp-film" data-sp-film="'+i+'"><span class="sp-film-image"><img src="https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true" class="sp-play-triangle"></span></span><span><strong>'+esc(mediaTitle(x))+'</strong><small>'+esc([mediaEdition(x.edition),mediaDuration(x.duration),x.source].filter(Boolean).join(' · '))+'</small></span></button>').join('')+'</div>';
+  const x=list[0], description=mediaDescription(x);
+  panel.innerHTML=title(t('Utvalda filmer','Featured films'))+'<button type="button" class="sp-film sp-film-hero" data-sp-film="0"><span class="sp-film-image"><img src="https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true" class="sp-play-triangle"></span></span><span class="sp-film-copy"><span class="sp-film-kicker">'+t('FILM','FILM')+'</span><strong>'+esc(mediaTitle(x))+'</strong>'+(description?'<span class="sp-film-description">'+esc(description)+'</span>':'')+'<small>'+esc([mediaDuration(x.duration),mediaEdition(x.edition),x.source].filter(Boolean).join(' · '))+'</small></span></button>'+(list.length>1?'<button type="button" class="sp-text-button sp-film-related" data-sp-film="1">'+esc(mediaTitle(list[1]))+' <span aria-hidden="true">›</span></button>':'');
   for(const img of panel.querySelectorAll('.sp-film-image img')){img.addEventListener('error',()=>{if(img.dataset.fallback){img.remove();return}img.dataset.fallback='1';const fallback=api.photo(state.sport);if(fallback)img.src=fallback;else img.remove()},{once:false});if(img.complete&&!img.naturalWidth)img.dispatchEvent(new Event('error'));}
   for(const b of panel.querySelectorAll('[data-sp-film]'))b.onclick=()=>api.play(list[Number(b.dataset.spFilm)]);
  }
@@ -148,7 +174,7 @@ export function createSportPremium(host,api){
   }else if(state.tab==='history'){history(panel,token);return}
   else{
    const people=rankSportPeople(getRows(),api.identity,api.summarize).filter(p=>p.total>0);
-   panel.innerHTML='<section>'+title(t('Medaljliga','Medal table'),more('medals',t('Hela medaljligan','Full medal table')))+rankTable(awards(),{preview:true})+'</section><section>'+title(t('Främsta olympier','Leading Olympians'),more('athletes',t('Alla olympier','All Olympians')))+rankTable(people,{people:true,preview:true})+'</section><section class="sp-featured"></section><div class="sp-overview-bottom">'+more('results',t('Tävlingsresultat','Competition results'))+more('history',t('Olympisk historia','Olympic history'))+'</div>';
+   panel.innerHTML='<section class="sp-overview-medals">'+title(t('Medaljliga','Medal table'),more('medals',t('Hela medaljligan','Full medal table')))+rankTable(awards(),{preview:true})+'</section><section class="sp-overview-editorial"><div class="sp-editorial-profiles">'+title(t('Främsta olympier','Leading Olympians'))+overviewPeople(people)+more('athletes',t('Alla olympier','All Olympians'))+'</div><div class="sp-editorial-history">'+title(t('Olympisk historia','Olympic history'))+overviewHistory()+more('history',t('Hela historien','Full history'))+'</div></section><section class="sp-featured"></section>';
    featured(panel.querySelector('.sp-featured'),token);
   }
   bindPanel(panel);
