@@ -667,3 +667,7 @@ Shiffrin 135750←109730 and Eckhoff 136054←31342 remain existing verified can
 - Held 89869 Per-Olof Östrand: 6 exact SWE swimming results, O50503/Q2549334, but O gives 30 June 1930 and SOK/WD 13 June 1930. No forced birth date or article association; name independently supported.
 - Held 4842 René Araou: exact 1924 FRA rugby silver, O17865/Q3106937; independent primary federation/NOC not yet found.
 - Held 111685 Bjørn Skjærpe: separate previously noted exact DOB conflict. No name-only merge.
+
+### 30 Dec 2026 10:00 UTC — two GBR middle-distance profiles
+- Seb Coe 22207, Q188502/68969, DOB1956-09-29, GBR Athletics, exact 1980 800m S (rank2) and 1500m G (rank1), 1984 800m S (rank2) and 1500m G (rank1). Raw exact four Sebastian Newbold "Seb" Coe entries, existing certificate uses Seb Coe (retained) with reviewed alias. World Athletics, IOC, Olympedia and Wikidata exact.
+- Josh Kerr 138216, Q20727716/143104, DOB1997-10-08, GBR Athletics, exact 2020 1500m B rank3 and 2024 1500m S rank2. Raw/cert names already exact. World Athletics, Olympedia, Wikidata. No results changed.

@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q188502: Object.freeze({"id":"seb-coe-josh-kerr-the-story","type":"audio","title":"Seb Coe och Josh Kerr om medeldistanslöpning, träningsmetoder och två generationer","source":"The Story · The Times · Acast","language":"Engelska","duration":"24 min","embed":"https://embed.acast.com/35669120-6056-4c38-8f33-80df7112e8df/6b16a0e84ffd8682d0e94d18"}),
   Q65122698: Object.freeze({"id":"anders-mol-toppidrettspodden","type":"audio","title":"Anders Mol om beachvolleybollkarriären och samarbetet med Christian Sørum","source":"Toppidrettspodden · Acast","language":"Norska","duration":"1 tim 10 min","embed":"https://embed.acast.com/60da1068e4fde0001a30db0e/67d7fc082dc3c43482ae7a76"}),
   Q1902948: Object.freeze({"id":"marte-olsbu-roiseland-toppidrettspodden","type":"audio","title":"Marte Olsbu Røiseland om skidskyttekarriären och VM-framgångarna 2020","source":"Toppidrettspodden · Acast","language":"Norska","duration":"57 min","embed":"https://embed.acast.com/60da1068e4fde0001a30db0e/60da20cf33262b0019239691"}),
   Q729348: Object.freeze({"id":"oddvar-bra-thorkildg","title":"Oddvar Brå om skidkarriären, VM-gulden och stavbrottet 1982","source":"ThorkildG · Acast","language":"Norska","duration":"1 tim 38 min","embed":"https://embed.acast.com/67b4641cd7f65bb045935186/67e415463f025bbde3d35a46","type":"audio"}),

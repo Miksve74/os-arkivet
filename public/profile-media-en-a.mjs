@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "seb-coe-josh-kerr-the-story": ["Seb Coe och Josh Kerr om medeldistanslöpning, träningsmetoder och två generationer","The Story · The Times · Acast","Seb Coe and Josh Kerr on middle-distance running, training methods and two generations"],
   "anders-mol-toppidrettspodden": ["Anders Mol om beachvolleybollkarriären och samarbetet med Christian Sørum","Toppidrettspodden · Acast","Anders Mol on his beach volleyball career and partnership with Christian Sørum"],
   "marte-olsbu-roiseland-toppidrettspodden": ["Marte Olsbu Røiseland om skidskyttekarriären och VM-framgångarna 2020","Toppidrettspodden · Acast","Marte Olsbu Røiseland on her biathlon career and world championship successes in 2020"],
   "oddvar-bra-thorkildg": ["Oddvar Brå om skidkarriären, VM-gulden och stavbrottet 1982","ThorkildG · Acast","Oddvar Brå on his skiing career, world titles and the broken pole in 1982"],
