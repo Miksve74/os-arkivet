@@ -2,6 +2,8 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q440940: Object.freeze({"id":"scott-moir-skate-ontario","type":"audio","title":"Scott Moir om sin OS-karriär och samarbetet med Tessa Virtue","source":"Let’s Talk About It · Skate Ontario · Podbean","language":"Engelska","duration":"58 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=t5q9f-1a3ecac-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"}),
+  Q457792: Object.freeze({"id":"chock-bates-beijing-2022-antidoping-2023","type":"audio","title":"Madison Chock och Evan Bates om väntan på lagmedaljerna från Peking-OS (2023)","source":"The Anti-Doping Podcast · Partnership for Clean Competition · Libsyn","language":"Engelska","duration":"49 min","embed":"https://html5-player.libsyn.com/embed/episode/id/27174051/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}),
   Q288656: Object.freeze({"id":"shaun-white-agrr-olympic-career","type":"audio","title":"Shaun White om OS-karriären och livet efter snowboard","source":"AGRR Magazine Podcast · Podbean","language":"Engelska","duration":"32 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
   Q30812: Object.freeze({"id":"petra-kvitova-wta-miami-2023","type":"audio","title":"Petra Kvitová om sin 30:e WTA-titel i Miami 2023","source":"WTA Insider Podcast · Libsyn","language":"Engelska","duration":"11 min","embed":"https://html5-player.libsyn.com/embed/episode/id/26418423/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}),
   Q1386629: Object.freeze({"id":"mikael-lofgren-torsbytalks","type":"audio","title":"Mikael Löfgren om skidskyttekarriären och OS i Albertville","source":"Torsbytalks · Podbean","language":"Svenska","duration":"46 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=izpyh-f0b6b3-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"}),
@@ -845,6 +847,7 @@ export function validAcastEmbed(value){
 // Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
 const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=t5q9f-1a3ecac-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=izpyh-f0b6b3-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
@@ -864,7 +867,8 @@ export function validPodbeanEmbed(value){return typeof value==='string'&&reviewe
 export const WILLIS_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/";
 export const JOYNER_KERSEE_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/20624825/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/f8f9fa/";
 export const KVITOVA_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/26418423/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
-export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED].includes(value)}
+export const CHOCK_BATES_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/27174051/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
+export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED,CHOCK_BATES_LIBSYN_EMBED].includes(value)}
 export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}

@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "scott-moir-skate-ontario": ["Scott Moir om sin OS-karriär och samarbetet med Tessa Virtue","Let’s Talk About It · Skate Ontario · Podbean","Scott Moir on his Olympic career and partnership with Tessa Virtue"],
+  "chock-bates-beijing-2022-antidoping-2023": ["Madison Chock och Evan Bates om väntan på lagmedaljerna från Peking-OS (2023)","The Anti-Doping Podcast · Partnership for Clean Competition · Libsyn","Madison Chock and Evan Bates on the wait for their Beijing Olympic team medals (2023)"],
   "shaun-white-agrr-olympic-career": ["Shaun White om OS-karriären och livet efter snowboard","AGRR Magazine Podcast · Podbean","Shaun White on his Olympic career and life after competitive snowboarding"],
   "petra-kvitova-wta-miami-2023": ["Petra Kvitová om sin 30:e WTA-titel i Miami 2023","WTA Insider Podcast · Libsyn","Petra Kvitová on her 30th WTA title in Miami in 2023"],
   "mikael-lofgren-torsbytalks": ["Mikael Löfgren om skidskyttekarriären och OS i Albertville","Torsbytalks · Podbean","Mikael Löfgren on his biathlon career and the Albertville Olympics"],
