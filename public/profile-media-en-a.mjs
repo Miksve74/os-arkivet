@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "shalaya-kipp-science-of-performance": ["Shalaya Kipp om löpfysiologi, löpekonomi och forskning kring prestation","The Science of Performance with Dan Feeney · Acast","Shalaya Kipp on running physiology, running economy and performance research"],
   "karen-carney-gold-minds": ["Karen Carney om fotbollskarriären, Arsenals framgångar och nya utmaningar","Gold Minds with Jessica Ennis-Hill · Acast","Karen Carney on her football career, success at Arsenal and new challenges"],
   "steph-houghton-push-your-peak": ["Steph Houghton om fotbollskarriären och att vara lagkapten","Push Your Peak · Wattbike · Acast","Steph Houghton on her football career and captaincy"],
   "seb-coe-josh-kerr-the-story": ["Seb Coe och Josh Kerr om medeldistanslöpning, träningsmetoder och två generationer","The Story · The Times · Acast","Seb Coe and Josh Kerr on middle-distance running, training methods and two generations"],
