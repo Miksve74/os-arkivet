@@ -267,7 +267,7 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,11);
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,12);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
@@ -320,3 +320,18 @@ for(const [edition,id,sport,athlete,noc,golds] of [["1996-Summer","iI22Px-SvE4",
 }
 for(const held of ['OLa_T_LC_Zk','vSrRDOWue2I'])assert(!all.some(x=>x.id===held))
 console.log('PASS three 29 Dec Mikael-confirmed historical highlights with exact certified gold scopes and lazy edition player; two unconfirmed excluded')
+
+// Two verified original interviews in Media; exact certified results and lazy widget.
+const media2030=[{"id":"140681","name":"Xiyu Lin","qid":"Q18821588","sport":"Golf","noc":"CHN","birth":"1996-02-25","old":"70003","slug":"xiyu-lin-golfs-next-gen","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","en":"Xiyu Lin on her Olympic career and opening doors for young golfers","source":"Golf’s Next GEN · AJGA · Podbean","provider":"podbean","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300","rows":[["2016-summer-golf-v1.json","Golf Women's Individual","70003","Lin Xiyu",38,"OK","",289],["2020-summer-golf-v1.json","Golf Individual, Women","140681","Janet Lin",9,"OK","",274],["2024-summer-golf-v1.json","Golf Individual, Women","140681","Janet Lin",3,"OK","Bronze",281]]},{"id":"138231","name":"Nick Willis","qid":"Q9112","sport":"Athletics","noc":"NZL","birth":"1983-04-25","old":"130734","slug":"nick-willis-physical-performance-rio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","en":"Nick Willis on his Olympic 1500 metres bronze at Rio 2016","source":"The Physical Performance Show · Libsyn","provider":"libsyn","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/","rows":[["2004-summer-athletics-v1.json","Athletics Men's 1,500 metres","130734","Nick Willis",null,"AC","",null],["2008-summer-athletics-v1.json","Athletics Men's 1,500 metres","130734","Nick Willis",2,"OK","Silver",null],["2012-summer-athletics-v1.json","Athletics Men's 1,500 metres","130734","Nicholas Willis",9,"OK","",null],["2016-summer-athletics-v1.json","Athletics Men's 1,500 metres","130734","Nick Willis",3,"OK","Bronze",null],["2020-summer-athletics-v1.json","Athletics 1,500 metres, Men","138231","Nick Willis",null,"AC","",null]]}];
+
+for (const {id:athlete,qid,slug,name,embed,sport,noc,provider,rows} of media2030){
+ shootingSelect.value=sport;shootingSelect.onchange();
+ const matches=filterMedia(all,{kind:'podcast',sport,athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,provider==='acast'?'media-audio':'media-audio media-'+provider);assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+ for(const [file,event,id,certName,rank,status,medal,score] of rows){
+  const d=JSON.parse(readFileSync(new URL('../public/results/'+file,import.meta.url)));const rr=d.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);
+  assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].rank,rr[0].status,rr[0].medal,rr[0].score??null],[certName,noc,rank,status,medal,score]);
+ }
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS Lin and Willis originals in Media, exact eight result rows, filtering, lazy playback and cleanup');

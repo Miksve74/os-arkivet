@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "xiyu-lin-golfs-next-gen": ["Xiyu Lin om OS-karriären och vägen fram för unga golfare","Golf’s Next GEN · AJGA · Podbean","Xiyu Lin on her Olympic career and opening doors for young golfers"],
+  "nick-willis-physical-performance-rio": ["Nick Willis om OS-bronset på 1 500 meter i Rio 2016","The Physical Performance Show · Libsyn","Nick Willis on his Olympic 1500 metres bronze at Rio 2016"],
   "ct-pan-golfs-next-gen": ["C.T. Pan om sin golfkarriär och utvecklingen av nästa generation","Golf’s Next GEN · AJGA · Podbean","C.T. Pan on his golf career and developing the next generation"],
   "lydia-ko-drop-zone-rio-silver": ["Lydia Ko om OS-silvret i Rio och förändringarna i sitt golfspel","Drop Zone – GOLF Podcast · Podbean","Lydia Ko on Olympic silver in Rio and changes to her golf game"],
   "inbee-park-drop-zone-rio-gold": ["Inbee Park om OS-guldet i Rio 2016","Drop Zone – GOLF Podcast · Podbean","Inbee Park on winning Olympic gold at Rio 2016"],

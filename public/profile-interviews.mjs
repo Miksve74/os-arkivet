@@ -2,6 +2,8 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q18821588: Object.freeze({"id":"xiyu-lin-golfs-next-gen","type":"audio","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","source":"Golf’s Next GEN · AJGA · Podbean","language":"Engelska","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
+  Q9112: Object.freeze({"id":"nick-willis-physical-performance-rio","type":"audio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","source":"The Physical Performance Show · Libsyn","language":"Engelska","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}),
   Q15913730: Object.freeze({"id":"ct-pan-golfs-next-gen","type":"audio","title":"C.T. Pan om sin golfkarriär och utvecklingen av nästa generation","source":"Golf’s Next GEN · AJGA · Podbean","language":"Engelska","duration":"43 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=e5nwi-1b5148b-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"}),
   Q6707639: Object.freeze({"id":"lydia-ko-drop-zone-rio-silver","type":"audio","title":"Lydia Ko om OS-silvret i Rio och förändringarna i sitt golfspel","source":"Drop Zone – GOLF Podcast · Podbean","language":"Engelska","duration":"32 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=ps9ce-e41d9c-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"}),
   Q2690977: Object.freeze({"id":"inbee-park-drop-zone-rio-gold","type":"audio","title":"Inbee Park om OS-guldet i Rio 2016","source":"Drop Zone – GOLF Podcast · Podbean","language":"Engelska","duration":"24 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=572ad-e41db6-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"}),
@@ -839,6 +841,7 @@ export function validAcastEmbed(value){
 // Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
 const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=e5nwi-1b5148b-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=ps9ce-e41d9c-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=572ad-e41db6-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300",
@@ -851,7 +854,10 @@ const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
  "https://www.podbean.com/player-v2/?from=embed&i=4kp5h-1b58b25-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
 ]);
 export function validPodbeanEmbed(value){return typeof value==='string'&&reviewedPodbeanEmbeds.includes(value)}
-export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)}
+// Only this publisher-provided Libsyn share URL has been playback-verified.
+export const WILLIS_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/";
+export function validLibsynEmbed(value){return typeof value==='string'&&value===WILLIS_LIBSYN_EMBED}
+export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
 
@@ -896,6 +902,7 @@ const style=`
 .os-interview iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:8px;background:#081527}
 .os-interview-audio iframe{height:190px;min-height:0;aspect-ratio:auto;background:#f4f8ff}
 .os-interview-audio iframe.os-interview-podbean{height:300px;min-height:300px}
+.os-interview-audio iframe.os-interview-libsyn{height:90px;min-height:90px}
 .os-interview .os-interview-credit{display:block;margin:7px 3px 0}
 .os-interview .os-interview-status{margin:4px 3px 0;padding:12px;background:#e8eff9;border-radius:8px;font-size:14px}
 @media(max-width:475px){.os-interview .os-interview-toggle{padding:12px}.os-interview .os-interview-body{padding:0 8px 8px}}
@@ -950,9 +957,9 @@ export function mountProfileInterview(before,qid,signal){
   frame.title=mediaTitle(clip);
   frame.referrerPolicy='strict-origin-when-cross-origin';
   if(audio){
-   // Use Acast's official player, not a copied audio file or a link out.
+   // Use the original publisher's official player, not a copied audio file or a link out.
    frame.allow='autoplay';
-   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';
+   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';else if(validLibsynEmbed(clip.embed))frame.className='os-interview-libsyn';
   }else{
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
    frame.allowFullscreen=true;
