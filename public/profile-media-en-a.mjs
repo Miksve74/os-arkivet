@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "libby-trickett-healthy-sports-parents": ["Libby Trickett om simkarriären och att stötta unga idrottare","Healthy Sports Parents · Acast","Libby Trickett on her swimming career and supporting young athletes"],
+  "crispin-duenas-archery-parent": ["Crispin Duenas om fyra OS i bågskytte och unga idrottares utveckling","The Archery Parent Podcast · Acast","Crispin Duenas on four Olympic Games in archery and young athletes’ development"],
+  "vincent-hancock-best-richard-parr": ["Vincent Hancock om OS-gulden i Peking och London och karriären inom olympiskt skytte","Best in the World with Richard Parr · Acast","Vincent Hancock on Olympic gold in Beijing and London and his Olympic shooting career"],
   "daryll-neita-untapped": ["Daryll Neita om sprintträning och den olympiska karriären","UNTAPPED with Spencer Matthews · Acast","Daryll Neita on sprint training and her Olympic career"],
   "jonathan-alistair-brownlee-untapped": ["Jonathan och Alistair Brownlee om triathlonkarriärerna, OS-gulden och livet efter elitidrotten","UNTAPPED with Spencer Matthews · Acast","Jonathan and Alistair Brownlee on their triathlon careers, Olympic gold and life after elite sport"],
   "aaron-grandidier-nkanang-maul-or-nothing": ["Aaron Grandidier-Nkanang om vägen till det franska OS-guldet i rugby","Maul or Nothing · Acast","Aaron Grandidier-Nkanang on his journey to Olympic rugby gold with France"],
