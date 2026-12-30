@@ -639,12 +639,12 @@
     },
     "COR": {
       "added": 0,
-      "attempts": 41,
+      "attempts": 42,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-30T03:28:47.442867+00:00",
+      "last_run": "2026-12-30T11:14:40.857756+00:00",
       "quality_version": 2,
       "raw_ids": 36,
       "reference_people": 0,
@@ -899,12 +899,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 50,
+      "attempts": 51,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-29T22:53:03.049355+00:00",
+      "last_run": "2026-12-30T11:14:40.857756+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -2251,12 +2251,12 @@
     },
     "ROT": {
       "added": 0,
-      "attempts": 41,
+      "attempts": 42,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-30T03:28:47.442867+00:00",
+      "last_run": "2026-12-30T11:14:40.857756+00:00",
       "quality_version": 2,
       "raw_ids": 10,
       "reference_people": 0,
@@ -2953,12 +2953,12 @@
     },
     "VNM": {
       "added": 0,
-      "attempts": 41,
+      "attempts": 42,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-29T22:53:03.049355+00:00",
+      "last_run": "2026-12-30T11:14:40.857756+00:00",
       "quality_version": 2,
       "raw_ids": 39,
       "reference_people": 0,
@@ -2966,12 +2966,12 @@
     },
     "WIF": {
       "added": 0,
-      "attempts": 41,
+      "attempts": 42,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2026-12-30T03:28:47.442867+00:00",
+      "last_run": "2026-12-30T11:14:40.857756+00:00",
       "quality_version": 2,
       "raw_ids": 13,
       "reference_people": 0,
@@ -3059,7 +3059,7 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2026-12-30T03:41:42.279011+00:00",
+    "created": "2026-12-30T11:14:40.857756+00:00",
     "errors": [],
     "held": 0
   },
@@ -3095,75 +3095,6 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "1546",
-        "matches": [
-          {
-            "candidate": "Eirini Aϊndili",
-            "event": "Rhythmic Gymnastics Women's Group",
-            "medal": "Bronze",
-            "noc": "GRE",
-            "original": "Eirini Andili",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/67567",
-            "sport": "Gymnastics",
-            "supplement": "public/results/2000-summer-gymnastics-v1.json",
-            "year": "2000"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "2715",
-        "matches": [
-          {
-            "candidate": "Émile Ali Khan",
-            "event": "Athletics Men's 4 x 100 metres Relay",
-            "medal": "Silver",
-            "noc": "FRA",
-            "original": "mile Ali Khan",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/57175",
-            "sport": "Athletics",
-            "supplement": "public/results/1920-summer-athletics-v1.json",
-            "year": "1920"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "4564",
-        "matches": [
-          {
-            "candidate": "Edvard Antonijevič",
-            "event": "Gymnastics Men's Team All-Around",
-            "medal": "Bronze",
-            "noc": "YUG",
-            "original": "Edvard Antonijevi",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/70075",
-            "sport": "Gymnastics",
-            "supplement": "public/results/1928-summer-gymnastics-v1.json",
-            "year": "1928"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
         "id": "4842",
         "matches": [
           {
@@ -3172,29 +3103,6 @@
             "medal": "Silver",
             "noc": "FRA",
             "original": "Ren Araou",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/31513",
-            "sport": "Rugby",
-            "supplement": "public/results/1924-summer-rugby-v1.json",
-            "year": "1924"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "5128",
-        "matches": [
-          {
-            "candidate": "Dumitru Armășel",
-            "event": "Rugby Men's Rugby",
-            "medal": "Bronze",
-            "noc": "ROU",
-            "original": "Dumitru Armel",
             "season": "Summer",
             "sourcePage": "https://www.olympedia.org/results/31513",
             "sport": "Rugby",
@@ -3292,6 +3200,98 @@
             "sport": "Gymnastics",
             "supplement": "public/results/1920-summer-gymnastics-v1.json",
             "year": "1920"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "9067",
+        "matches": [
+          {
+            "candidate": "Clément Beaud",
+            "event": "Football Men's Football",
+            "medal": "Gold",
+            "noc": "CMR",
+            "original": "Clment Beaud",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/34161",
+            "sport": "Football",
+            "supplement": "public/results/2000-summer-football-v1.json",
+            "year": "2000"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "9262",
+        "matches": [
+          {
+            "candidate": "André Becquet",
+            "event": "Hockey Men's Hockey",
+            "medal": "Bronze",
+            "noc": "BEL",
+            "original": "Andr Becquet",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/35511",
+            "sport": "Hockey",
+            "supplement": "public/results/1920-summer-hockey-v1.json",
+            "year": "1920"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "9318",
+        "matches": [
+          {
+            "candidate": "Félix Bédouret",
+            "event": "Football Men's Football",
+            "medal": "Silver",
+            "noc": "SUI",
+            "original": "Flix Bdouret",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/33584",
+            "sport": "Football",
+            "supplement": "public/results/1924-summer-football-v1.json",
+            "year": "1924"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "9391",
+        "matches": [
+          {
+            "candidate": "Louis Béguet",
+            "event": "Rugby Men's Rugby",
+            "medal": "Silver",
+            "noc": "FRA",
+            "original": "Louis Bguet",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/31513",
+            "sport": "Rugby",
+            "supplement": "public/results/1924-summer-rugby-v1.json",
+            "year": "1924"
           }
         ],
         "medalCount": 1
