@@ -33,7 +33,7 @@ export function createSportPremium(host,api){
  const getRows=()=>scopedSportRows(state.data.rows,scope(),api.matches);
  function awards(){const s=scope();return api.aggregate(state.data.awards.filter(a=>!s.event||a.event===s.event),{...s,byNation:true})}
  function toggleSort(kind,k){
-  const cur=state[kind];state[kind]={key:k,direction:cur.key===k&&cur.direction==='descending'?'ascending':'descending'};renderPanel();
+  const cur=state[kind];state[kind]={key:k,direction:cur.key===k&&cur.direction==='descending'?'ascending':'descending'};renderPanel();host.querySelector((kind==='peopleSort'?'.sp-athletes-table':'.sp-medals-table')+' button[data-sort='+k+']')?.focus({preventScroll:true});
  }
  function rankTable(rows,{people=false,preview=false}={}){
   const ord=people?state.peopleSort:state.medalSort,sorted=orderSportMedals(rows,ord.key,ord.direction);
@@ -70,7 +70,7 @@ export function createSportPremium(host,api){
   const scoped=state.event?base.filter(r=>r.event===state.event):base;
   const nocs=[...new Set(scoped.map(r=>api.group(r.noc)).filter(Boolean))].sort((a,b)=>api.country(a,s.year).localeCompare(api.country(b,s.year),getLocale()));
   if(!nocs.includes(state.country))state.country='';
-  const editions=(state.tab==='results'?[]:[['all',t('Alla OS','All Games')]]).concat(state.options.map(e=>[key(e),api.editionLabel(e)]));
+  const editions=(state.tab==='results'?[]:[['all',t('Alla OS','All Games')]]).concat(state.options.map(e=>[key(e),state.options.filter(x=>x.year===e.year).length>1?api.editionLabel(e):e.year]));
   const filters=host.querySelector('#sp-filters');
   filters.innerHTML=select('sp-year',t('OS-år','Games'),editions,state.edition)+select('sp-country',t('Land','Country'),[['',t('Alla nationer','All nations')],...nocs.map(n=>[n,api.country(n,s.year)])],state.country)+select('sp-event',t('Gren','Event'),[['',t('Alla grenar','All events')],...events.map(e=>[e,api.event(state.sport,e)])],state.event);
   filters.querySelector('#sp-year').onchange=e=>{state.edition=e.target.value;state.event='';state.peopleLimit=60;buildFilters();renderPanel()};
@@ -117,7 +117,8 @@ export function createSportPremium(host,api){
   const loaded=await mediaPromise;if(!loaded)return;const {items:media,mediaTitle,mediaDuration,mediaEdition}=loaded;if(token!==revision||!panel.isConnected)return;
   const s=scope();const matches=media.filter(x=>x.sport===state.sport&&x.kind==='clip'&&/^[A-Za-z0-9_-]{11}$/.test(x.id));
   const list=[...matches].sort((a,b)=>Number(String(b.year)===s.year)-Number(String(a.year)===s.year)).slice(0,2);if(!list.length){panel.remove();return}
-  panel.innerHTML=title(t('Utvalda filmer','Featured films'))+'<div class="sp-featured-list">'+list.map((x,i)=>'<button type="button" class="sp-film" data-sp-film="'+i+'"><span class="sp-film-image"><img src="https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></span><span><strong>'+esc(mediaTitle(x))+'</strong><small>'+esc([mediaEdition(x.edition),mediaDuration(x.duration),x.source].filter(Boolean).join(' · '))+'</small></span></button>').join('')+'</div>';
+  panel.innerHTML=title(t('Utvalda filmer','Featured films'))+'<div class="sp-featured-list">'+list.map((x,i)=>'<button type="button" class="sp-film" data-sp-film="'+i+'"><span class="sp-film-image"><img src="https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true" class="sp-play-triangle"></span></span><span><strong>'+esc(mediaTitle(x))+'</strong><small>'+esc([mediaEdition(x.edition),mediaDuration(x.duration),x.source].filter(Boolean).join(' · '))+'</small></span></button>').join('')+'</div>';
+  for(const img of panel.querySelectorAll('.sp-film-image img')){img.addEventListener('error',()=>{if(img.dataset.fallback){img.remove();return}img.dataset.fallback='1';const fallback=api.photo(state.sport);if(fallback)img.src=fallback;else img.remove()},{once:false});if(img.complete&&!img.naturalWidth)img.dispatchEvent(new Event('error'));}
   for(const b of panel.querySelectorAll('[data-sp-film]'))b.onclick=()=>api.play(list[Number(b.dataset.spFilm)]);
  }
  async function history(panel,token){

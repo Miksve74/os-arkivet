@@ -21,7 +21,7 @@
 .v2 .sp-hero h1{font:700 clamp(29px,5.3vw,58px)/1.07 Arial,sans-serif;letter-spacing:-.035em;color:#fff;text-transform:none;margin:0;text-wrap:balance}
 .v2 .sp-hero p{margin:8px 0 0;color:#e8edf4;font:400 clamp(13px,1.8vw,20px)/1.3 Arial,sans-serif}
 .v2 .sp-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;background:#fff;border-bottom:1px solid var(--sp-line);padding:10px 0 7px;position:sticky;top:0;z-index:5}
-.v2 .sp-tabs button{min-width:0;min-height:44px;background:white;border:1px solid transparent;color:var(--sp-ink);border-radius:4px;font:700 clamp(12px,1.6vw,15px)/1.2 Arial,sans-serif;padding:9px 5px;white-space:normal;overflow-wrap:normal;letter-spacing:0}
+.v2 .sp-tabs button{display:grid;place-items:center;text-align:center;min-width:0;min-height:44px;background:white;border:1px solid transparent;color:var(--sp-ink);border-radius:4px;font:700 clamp(12px,1.6vw,15px)/1.2 Arial,sans-serif;padding:9px 5px;white-space:normal;overflow-wrap:normal;letter-spacing:0}
 .v2 .sp-tabs button[aria-selected="true"]{background:var(--sp-ink);color:#fff;border-color:var(--sp-ink)}
 .v2 .sp-tabs button:hover:not([aria-selected="true"]){background:#f0f3f6}
 .v2 .sp-tabs button:focus-visible,.v2 .sp-text-button:focus-visible,.v2 .sp-table button:focus-visible{outline:2px solid #aa8740;outline-offset:2px}
@@ -81,7 +81,7 @@
 .v2 .sp-film{border:0;background:transparent;text-align:left;display:flex;gap:12px;color:var(--sp-ink);padding:0;min-width:0;align-items:center}
 .v2 .sp-film-image{position:relative;display:grid;place-items:center;aspect-ratio:16/9;width:42%;min-width:68px;flex:none;background:#132b44;border-radius:3px;overflow:hidden}
 .v2 .sp-film-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
-.v2 .sp-film-image span{position:relative;color:white;border:1px solid #fff9;border-radius:50%;background:#0b1c2fb0;padding:5px 8px;font-size:13px}
+.v2 .sp-film-image .sp-play-triangle{position:relative;display:grid;place-items:center;width:34px;height:34px;color:white;border:1px solid #fff9;border-radius:50%;background:#0b1c2fb0}.v2 .sp-play-triangle::before{content:'';width:0;height:0;border-left:10px solid white;border-top:6px solid transparent;border-bottom:6px solid transparent;transform:translateX(1px)}
 .v2 .sp-film strong{display:block;line-height:1.3;font-size:14px}
 .v2 .sp-film small{display:block;color:var(--sp-muted);margin:5px 0;font-size:12px}
 .v2 .sp-overview-bottom{margin-top:24px;border-top:1px solid var(--sp-line);display:flex;justify-content:space-between;gap:10px}
