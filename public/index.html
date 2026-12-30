@@ -32,11 +32,12 @@ function resultNoteText(value){
 }
 function resultNoteMarkup(value){
  const source=String(value??''),shown=resultNoteText(source);
+ if(!osLocaleEnglish())return esc(source);
  return '<span'+(shown!==source?' title="'+esc(source)+'"':'')+'>'+esc(shown)+'</span>';
 }
 function resultSourceNoteMarkup(value){
  if(!value)return '';
- return '<p class="note result-source-note">'+resultNoteMarkup(value)+'</p>';
+ return '<p class="note'+(osLocaleEnglish()?' result-source-note':'')+'">'+resultNoteMarkup(value)+'</p>';
 }
 
 function osDisplayCountry(code,year){return window.osLocaleUi?.country(code,year)??countryName(code,year)}
