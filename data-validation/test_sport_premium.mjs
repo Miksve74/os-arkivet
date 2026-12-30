@@ -33,3 +33,12 @@ assert(!sameSportEvent("Athletics Men's 100 metres","Athletics 200 metres, Men")
 console.log('PASS 23 original alpine names -> 13 filter identities; individual combined 12 Games/36 medals each; 2026 team tie preserved; Swedish alphabetical sorting');
 
 assert.equal(alpineHistory.paragraphs.length,4);assert(alpineHistory.paragraphs.every(p=>p.length===2&&p.every(x=>x.length>250)));assert.equal(alpineHistory.milestones.length,14);assert.deepEqual(alpineHistory.milestones.map(m=>m[0]),[...alpineHistory.milestones.map(m=>m[0])].sort());console.log('PASS detailed bilingual history and 14 dated milestones');
+
+// Paris 1900 amateur pelota: no match took place. Olympedia event 28505.
+const {sportEditorialEn}=await import('../public/sport-history-en.mjs');
+assert.deepEqual(sportEditorialEn['Basque Pelota'].slice(1),["1900|The Spanish pair took first prize in Paris after the French pair withdrew. The match was never played."]);
+const editorialLine=source.split('const sportEditorial=')[1].split('\n')[0];
+assert(editorialLine.includes('"Basque Pelota":['));
+assert(editorialLine.includes("1900|Det spanska paret tog förstapriset i Paris sedan det franska paret dragit sig ur. Matchen spelades aldrig."));
+assert(!editorialLine.includes("1900|Pelota ingick i det tidiga olympiska programmet i Paris."));
+console.log('PASS exact bilingual Basque pelota historical timeline; not a played match');

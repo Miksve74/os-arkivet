@@ -558,7 +558,7 @@ export const sportEditorialEn=Object.freeze({
   ],
   "Basque Pelota": [
     "Basque pelota is a family of ball games in which the ball is often struck against a wall with the hand or equipment.",
-    "1900|Pelota featured in the early Olympic programme in Paris."
+    "1900|The Spanish pair took first prize in Paris after the French pair withdrew. The match was never played."
   ],
   "Art Competitions": [
     "Art competitions combined sport with artistic works in architecture, literature, music, painting and sculpture.",

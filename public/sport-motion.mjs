@@ -9,7 +9,8 @@ export const sportMotion=Object.freeze({
   'Ski Jumping':'./sport-motion/ski-jumping.mp4',
   'Badminton':'./sport-motion/badminton.mp4',
   'Baseball':'./sport-motion/baseball.mp4',
-  'Basketball':'./sport-motion/basketball.mp4'
+  'Basketball':'./sport-motion/basketball.mp4',
+  'Basque Pelota':'./sport-motion/basque-pelota.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
