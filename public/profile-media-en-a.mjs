@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "shaun-white-agrr-olympic-career": ["Shaun White om OS-karriären och livet efter snowboard","AGRR Magazine Podcast · Podbean","Shaun White on his Olympic career and life after competitive snowboarding"],
+  "petra-kvitova-wta-miami-2023": ["Petra Kvitová om sin 30:e WTA-titel i Miami 2023","WTA Insider Podcast · Libsyn","Petra Kvitová on her 30th WTA title in Miami in 2023"],
   "mikael-lofgren-torsbytalks": ["Mikael Löfgren om skidskyttekarriären och OS i Albertville","Torsbytalks · Podbean","Mikael Löfgren on his biathlon career and the Albertville Olympics"],
   "jackie-joyner-kersee-talks-at-google": ["Jackie Joyner-Kersee om sin OS-karriär och livet efter friidrotten","Talks at Google · Libsyn","Jackie Joyner-Kersee on her Olympic career and life after athletics"],
   "xiyu-lin-golfs-next-gen": ["Xiyu Lin om OS-karriären och vägen fram för unga golfare","Golf’s Next GEN · AJGA · Podbean","Xiyu Lin on her Olympic career and opening doors for young golfers"],

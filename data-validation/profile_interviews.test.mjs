@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,13);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,14);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -760,7 +760,7 @@ const {validLibsynEmbed,WILLIS_LIBSYN_EMBED}=await import('../public/profile-int
 const media2030=[{"id":"140681","name":"Xiyu Lin","qid":"Q18821588","sport":"Golf","noc":"CHN","birth":"1996-02-25","old":"70003","slug":"xiyu-lin-golfs-next-gen","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","en":"Xiyu Lin on her Olympic career and opening doors for young golfers","source":"Golf’s Next GEN · AJGA · Podbean","provider":"podbean","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"},{"id":"138231","name":"Nick Willis","qid":"Q9112","sport":"Athletics","noc":"NZL","birth":"1983-04-25","old":"130734","slug":"nick-willis-physical-performance-rio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","en":"Nick Willis on his Olympic 1500 metres bronze at Rio 2016","source":"The Physical Performance Show · Libsyn","provider":"libsyn","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}];
 
 assert.equal(WILLIS_LIBSYN_EMBED,media2030[1].embed);
-assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,2);
+assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,3);
 for(const wrong of [WILLIS_LIBSYN_EMBED.replace('4919436','1'),WILLIS_LIBSYN_EMBED.replace('height/90','height/180'),WILLIS_LIBSYN_EMBED.replace('html5-player.libsyn.com','evil.example'),WILLIS_LIBSYN_EMBED.replace('https:','http:'),WILLIS_LIBSYN_EMBED+'?x=1',WILLIS_LIBSYN_EMBED+'#x',WILLIS_LIBSYN_EMBED.replace('html5-player.','user@html5-player.'),null]) {assert(!validLibsynEmbed(wrong));assert(!validAudioEmbed(wrong));}
 for(const {id,qid,old,sport,noc,birth,slug,source,provider,embed} of media2030){
  const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
@@ -807,3 +807,22 @@ const media2130={"id":"71016","name":"Mikael Löfgren","qid":"Q1386629","sport":
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Mikael Löfgren exact original embed, identity and lazy open/close/abort');
+
+// Shaun White and Petra Kvitová: exact publisher episodes and canonical verified aliases.
+const {KVITOVA_LIBSYN_EMBED}=await import('../public/profile-interviews.mjs');
+const media2200=[{"id":"136786","old":"130018","name":"Shaun White","qid":"Q288656","sport":"Snowboarding","noc":"USA","birth":"1986-09-03","slug":"shaun-white-agrr-olympic-career","title":"Shaun White om OS-karriären och livet efter snowboard","en":"Shaun White on his Olympic career and life after competitive snowboarding","source":"AGRR Magazine Podcast · Podbean","provider":"podbean","duration":"32 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"},{"id":"141101","old":"65461","name":"Petra Kvitová","qid":"Q30812","sport":"Tennis","noc":"CZE","birth":"1990-03-08","slug":"petra-kvitova-wta-miami-2023","title":"Petra Kvitová om sin 30:e WTA-titel i Miami 2023","en":"Petra Kvitová on her 30th WTA title in Miami in 2023","source":"WTA Insider Podcast · Libsyn","provider":"libsyn","duration":"11 min","embed":"https://html5-player.libsyn.com/embed/episode/id/26418423/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}];
+
+assert.equal(KVITOVA_LIBSYN_EMBED,media2200[1].embed);
+for(const wrong of [KVITOVA_LIBSYN_EMBED.replace('26418423','1'),KVITOVA_LIBSYN_EMBED.replace('height/90','height/180'),KVITOVA_LIBSYN_EMBED.replace('000000','ffffff'),KVITOVA_LIBSYN_EMBED+'?x=1',KVITOVA_LIBSYN_EMBED+'#x'])assert(!validAudioEmbed(wrong));
+for (const {id,old,qid,sport,noc,birth,slug,source,provider,embed} of media2200){
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id:old,canonicalAthleteId:id,sport,noc}])?.qid,qid);
+ assert.equal(verifiedTopProfile([{id:old,canonicalAthleteId:id,sport,noc:'JPN'}]),null);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,'Engelska');
+ assert(validAudioEmbed(embed));assert.equal(validPodbeanEmbed(embed),provider==='podbean');assert.equal(validLibsynEmbed(embed),provider==='libsyn');assert(!validAcastEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-'+provider);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Shaun White and Petra Kvitová exact original embeds, identity and lazy open/close/abort');

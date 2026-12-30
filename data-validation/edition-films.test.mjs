@@ -267,7 +267,7 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,13);
+assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,14);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
@@ -367,3 +367,18 @@ const media2130={"id":"71016","name":"Mikael Löfgren","qid":"Q1386629","sport":
 }
 shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
 console.log('PASS Mikael Löfgren in Media, exact ten result rows and lazy cleanup');
+
+// Exact original Shaun White and Petra Kvitová interviews in Media.
+const media2200=[{"id":"136786","old":"130018","name":"Shaun White","qid":"Q288656","sport":"Snowboarding","noc":"USA","birth":"1986-09-03","slug":"shaun-white-agrr-olympic-career","title":"Shaun White om OS-karriären och livet efter snowboard","en":"Shaun White on his Olympic career and life after competitive snowboarding","source":"AGRR Magazine Podcast · Podbean","provider":"podbean","duration":"32 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300","rows":[["2006-winter-snowboarding-v1.json","Snowboarding Men's Halfpipe","130018","Shaun White",1,"OK","Gold",46.8],["2010-winter-snowboarding-v1.json","Snowboarding Men's Halfpipe","130018","Shaun White",1,"OK","Gold",48.4],["2014-winter-snowboarding-v1.json","Snowboarding Men's Halfpipe","130018","Shaun White",4,"OK","",null],["2018-winter-snowboarding-v1.json","Snowboarding Halfpipe, Men","136786","Shaun White",1,"OK","Gold",97.75],["2022-winter-snowboarding-v1.json","Snowboarding Halfpipe, Men","136786","Shaun White",4,"OK","",85.0]]},{"id":"141101","old":"65461","name":"Petra Kvitová","qid":"Q30812","sport":"Tennis","noc":"CZE","birth":"1990-03-08","slug":"petra-kvitova-wta-miami-2023","title":"Petra Kvitová om sin 30:e WTA-titel i Miami 2023","en":"Petra Kvitová on her 30th WTA title in Miami in 2023","source":"WTA Insider Podcast · Libsyn","provider":"libsyn","duration":"11 min","embed":"https://html5-player.libsyn.com/embed/episode/id/26418423/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/","rows":[["2008-summer-tennis-v1.json","Tennis Women's Doubles","65461","Petra Kvitov",17,"OK","",null],["2012-summer-tennis-v1.json","Tennis Women's Singles","65461","Petra Kvitov",5,"OK","",null],["2016-summer-tennis-v1.json","Tennis Women's Singles","65461","Petra Kvitov",3,"OK","Bronze",null],["2020-summer-tennis-v1.json","Tennis Singles, Women","141101","Petra Kvitová",null,"AC","",null]]}];
+
+for (const {id:athlete,qid,slug,name,embed,sport,noc,provider,rows} of media2200){
+ shootingSelect.value=sport;shootingSelect.onchange();
+ const matches=filterMedia(all,{kind:'podcast',sport,athlete,query:name});assert.equal(matches.length,1);const item=matches[0];assert.equal(item.qid,qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(all.filter(x=>x.id===slug||x.embed===embed).length,1);
+ pbSearch.value=name;pbSearch.oninput();assert.equal(titles().length,1);assert.equal(titles()[0],item.title);assert.equal(pbPlayer.children.length,0);gridMedia.children[0].children[0].click();assert.equal(pbPlayer.children[0].src,embed);assert.equal(pbPlayer.children[0].className,'media-audio media-'+provider);assert.equal(pbDialog.children[3].children.length,1);pbDialog.close();assert.equal(pbPlayer.children.length,0);
+ for(const [file,event,id,certName,rank,status,medal,score] of rows){
+  const d=JSON.parse(readFileSync(new URL('../public/results/'+file,import.meta.url)));const rr=d.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);
+  assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].rank,rr[0].status,rr[0].medal,rr[0].score??null],[certName,noc,rank,status,medal,score]);
+ }
+}
+shootingSelect.value='';pbSearch.value='';shootingSelect.onchange();
+console.log('PASS Shaun White and Petra Kvitová in Media, exact nine result rows and lazy cleanup');
