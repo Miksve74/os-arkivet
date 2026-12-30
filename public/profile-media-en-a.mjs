@@ -1,5 +1,10 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "oddvar-bra-thorkildg": ["Oddvar Brå om skidkarriären, VM-gulden och stavbrottet 1982","ThorkildG · Acast","Oddvar Brå on his skiing career, world titles and the broken pole in 1982"],
+  "vegard-ulvang-skidnytt": ["Vegard Ulvang om skidkarriären och vägen till OS i Lillehammer","Ski(d)nytt med Emilie & Elin · Acast","Vegard Ulvang on his skiing career and the road to the Lillehammer Olympics"],
+  "ragnhild-haga-skidnytt": ["Ragnhild Haga om tiden efter OS-gulden och Tour de Ski","Ski(d)nytt med Emilie & Elin · Acast","Ragnhild Haga on life after Olympic gold and the Tour de Ski"],
+  "didrik-tonseth-niklas-dyrhaug-gympodden": ["Didrik Tønseth och Niklas Dyrhaug om karriär, träning och OS-satsning","Gympodden med Lasse&Fredrik · Acast","Didrik Tønseth and Niklas Dyrhaug on their careers, training and Olympic ambitions"],
+
   "harald-ostberg-amundsen-gukild-johaug": ["Harald Østberg Amundsen om träningen, pressen och vägen tillbaka efter OS","Gukild & Johaug · Acast","Harald Østberg Amundsen on training, pressure and returning after the Olympics"],
 
   "emil-iversen-gukild-johaug": ["Emil Iversen om vägen tillbaka till OS-guld och träningsåren","Gukild & Johaug · Acast","Emil Iversen on his return to Olympic gold and years of training"],

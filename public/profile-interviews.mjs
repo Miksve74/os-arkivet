@@ -2,6 +2,11 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q729348: Object.freeze({"id":"oddvar-bra-thorkildg","title":"Oddvar Brå om skidkarriären, VM-gulden och stavbrottet 1982","source":"ThorkildG · Acast","language":"Norska","duration":"1 tim 38 min","embed":"https://embed.acast.com/67b4641cd7f65bb045935186/67e415463f025bbde3d35a46","type":"audio"}),
+  Q370499: Object.freeze({"id":"vegard-ulvang-skidnytt","title":"Vegard Ulvang om skidkarriären och vägen till OS i Lillehammer","source":"Ski(d)nytt med Emilie & Elin · Acast","language":"Svenska/norska","duration":"1 tim 38 min","embed":"https://embed.acast.com/614aebe33d53080012701c6f/618c1e326038dc0013271e1f","type":"audio"}),
+  Q100063: Object.freeze({"id":"ragnhild-haga-skidnytt","title":"Ragnhild Haga om tiden efter OS-gulden och Tour de Ski","source":"Ski(d)nytt med Emilie & Elin · Acast","language":"Svenska/norska","duration":"1 tim 9 min","embed":"https://embed.acast.com/614aebe33d53080012701c6f/61d7fcc13ffb1d0012f1f9b0","type":"audio"}),
+  Q3514727: Object.freeze({"id":"didrik-tonseth-niklas-dyrhaug-gympodden","title":"Didrik Tønseth och Niklas Dyrhaug om karriär, träning och OS-satsning","source":"Gympodden med Lasse&Fredrik · Acast","language":"Norska","duration":"41 min","embed":"https://embed.acast.com/6091572e118baf47a0294dd7/60ca849994c30c0019ad690f","type":"audio"}),
+
   Q59555092: Object.freeze({"id":"harald-ostberg-amundsen-gukild-johaug","type":"audio","title":"Harald Østberg Amundsen om träningen, pressen och vägen tillbaka efter OS","source":"Gukild & Johaug · Acast","language":"Norska","duration":"58 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/6a0ecda280978431da8a1508"}),
 
   Q18604417: Object.freeze({"id":"emil-iversen-gukild-johaug","type":"audio","title":"Emil Iversen om vägen tillbaka till OS-guld och träningsåren","source":"Gukild & Johaug · Acast","language":"Norska","duration":"58 min","embed":"https://embed.acast.com/68d6ddef60e4b2ea7d46017f/69b6b3a31b5a7dfbdf04e8ca"}),
