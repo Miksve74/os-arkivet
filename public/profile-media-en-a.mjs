@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "hedda-berntsen-alsgaard-olafsen": ["Hedda Berntsen om motivation och idrottspsykologi","Alsgaard & Olafsen · Acast","Hedda Berntsen on motivation and sports psychology"],
   "marianne-vos-rouleur-tour-femmes": ["Marianne Vos, Ashleigh Moolman och Ellen van Dijk om Tour de France Femmes 2022","The Rouleur Podcast · Acast","Marianne Vos, Ashleigh Moolman and Ellen van Dijk on the 2022 Tour de France Femmes"],
   "aly-wagner-playing-business": ["Aly Wagner om damfotbollens utveckling och grundandet av Bay FC","Playing Business · Acast","Aly Wagner on the evolution of women's football and founding Bay FC"],
   "christie-pearce-rampone-totally-booked": ["Christie Pearce-Rampone och Kristine Keane om barn och idrott","Totally Booked with Zibby · Acast","Christie Pearce-Rampone and Kristine Keane on children and sport"],

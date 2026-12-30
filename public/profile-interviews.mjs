@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q262950: Object.freeze({"id":"hedda-berntsen-alsgaard-olafsen","type":"audio","title":"Hedda Berntsen om motivation och idrottspsykologi","source":"Alsgaard & Olafsen · Acast","language":"Norska","duration":"43 min","embed":"https://embed.acast.com/625eb7a1758c840012816f9b/62cd60fa0a6d140013917583"}),
   Q6242: Object.freeze({"id":"marianne-vos-rouleur-tour-femmes","type":"audio","title":"Marianne Vos, Ashleigh Moolman och Ellen van Dijk om Tour de France Femmes 2022","source":"The Rouleur Podcast · Acast","language":"Engelska","duration":"33 min","embed":"https://embed.acast.com/dba8f56e-cd21-4164-a184-2397b4784ead/62e1a583a677bf001344d87e"}),
   Q450237: Object.freeze({"id":"aly-wagner-playing-business","type":"audio","title":"Aly Wagner om damfotbollens utveckling och grundandet av Bay FC","source":"Playing Business · Acast","language":"Engelska","duration":"1 tim 4 min","embed":"https://embed.acast.com/65d8cca34fa56a001631e374/65d8cca827c79b00165f0567"}),
   Q181302: Object.freeze({"id":"christie-pearce-rampone-totally-booked","type":"audio","title":"Christie Pearce-Rampone och Kristine Keane om barn och idrott","source":"Totally Booked with Zibby · Acast","language":"Engelska","duration":"36 min","embed":"https://embed.acast.com/dd9bf09f-c85c-5b84-8fc6-ac7c8574cacc/e6d56132-75e7-475b-a3c4-582a55bdda5c"}),

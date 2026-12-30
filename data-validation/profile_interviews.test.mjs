@@ -693,7 +693,8 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  ["135869","Figure Skating","FRA","Q4344606","gabriella-papadakis-anything-goes-skate-america","https://embed.acast.com/640f95839760530011daa9e1/691e39270c464c16bd4cc0e7","Engelska"],
  ["127534","Cycling","NED","Q6242","marianne-vos-rouleur-tour-femmes","https://embed.acast.com/dba8f56e-cd21-4164-a184-2397b4784ead/62e1a583a677bf001344d87e","Engelska"],
  ["127873","Football","USA","Q450237","aly-wagner-playing-business","https://embed.acast.com/65d8cca34fa56a001631e374/65d8cca827c79b00165f0567","Engelska"],
- ["92507","Football","USA","Q181302","christie-pearce-rampone-totally-booked","https://embed.acast.com/dd9bf09f-c85c-5b84-8fc6-ac7c8574cacc/e6d56132-75e7-475b-a3c4-582a55bdda5c","Engelska"]
+ ["92507","Football","USA","Q181302","christie-pearce-rampone-totally-booked","https://embed.acast.com/dd9bf09f-c85c-5b84-8fc6-ac7c8574cacc/e6d56132-75e7-475b-a3c4-582a55bdda5c","Engelska"],
+ ["10766","Alpine Skiing","NOR","Q262950","hedda-berntsen-alsgaard-olafsen","https://embed.acast.com/625eb7a1758c840012816f9b/62cd60fa0a6d140013917583","Norska"]
 ]) {
  const profile=verifiedTopProfile([{id,sport,noc}]);assert.equal(profile?.qid,qid);
  assert.equal(verifiedTopProfile([{id,sport,noc:'ZZZ'}]),null);
@@ -704,3 +705,5 @@ for (const [id,sport,noc,qid,slug,embed,language] of [
  assert(body.hidden);await button.click();assert.equal(body.children[0].src,embed);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS recent original interviews exact identity, distinct episodes, lazy mount and cleanup');
+
+assert.equal(verifiedTopProfile([{id:'10766',sport:'Freestyle Skiing',noc:'NOR'}])?.qid,'Q262950');
