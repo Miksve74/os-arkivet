@@ -864,3 +864,18 @@ for (const {id,qid,sport,noc,birth,slug,source,provider,embed} of media2300){
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-'+provider);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Heather Moyse and Greg Barton exact original embeds, identity and lazy open/close/abort');
+
+// Two original Nordic sailing interviews: exact distinct careers and source embeds.
+const media2330=[{"id":"71267","name":"Fredrik Lööf","qid":"Q3542729","sport":"Sailing","noc":"SWE","birth":"1969-12-13","slug":"fredrik-loof-seilmagasinet","title":"Fredrik Lööf om livet efter OS-guldet och att stötta unga seglare","en":"Fredrik Lööf on life after Olympic gold and supporting young sailors","source":"SEILmagasinet Podcast med Mikkel Thommessen · Acast","language":"Svenska/norska","duration":"20 min","embed":"https://embed.acast.com/5fc4911ab7f5454ffe663e0a/62d1279518f3d2001296ee0e"},{"id":"72290","name":"Peder Lunde, Jr.","qid":"Q352657","sport":"Sailing","noc":"NOR","birth":"1942-02-09","slug":"peder-lunde-jr-seilmagasinet","title":"Peder Lunde jr. om OS-medaljerna och livet som seglare","en":"Peder Lunde Jr. on his Olympic medals and a lifetime of sailing","source":"SEILmagasinet Podcast med Mikkel Thommessen · Acast","language":"Norska","duration":"27 min","embed":"https://embed.acast.com/5fc4911ab7f5454ffe663e0a/663e85d1cede820013224064"}];
+
+assert.equal(verifiedTopProfile([{id:'72291',sport:'Sailing',noc:'NOR'}])?.qid,'Q352649');assert(!profileInterview('Q352649'));
+for (const {id,qid,sport,noc,birth,slug,source,language,embed} of media2330){
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert(validAcastEmbed(embed));assert(!validPodbeanEmbed(embed));assert(!validLibsynEmbed(embed));assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Lööf/Lunde Jr. exact Acast original embeds, identity and lazy open/close/abort');

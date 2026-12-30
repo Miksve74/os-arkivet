@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "fredrik-loof-seilmagasinet": ["Fredrik Lööf om livet efter OS-guldet och att stötta unga seglare","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Fredrik Lööf on life after Olympic gold and supporting young sailors"],
+  "peder-lunde-jr-seilmagasinet": ["Peder Lunde jr. om OS-medaljerna och livet som seglare","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Peder Lunde Jr. on his Olympic medals and a lifetime of sailing"],
   "heather-moyse-peak-performance-life": ["Heather Moyse om vägen till fyra OS och drivkraften bakom guldmedaljerna","Peak Performance Life Podcast · Libsyn","Heather Moyse on her journey to four Olympics and the mindset behind her gold medals"],
   "greg-barton-peak-paddle-performance": ["Greg Barton om sina OS-guld och utvecklingen av tävlingskajaker","Peak Paddle Performance Podcast · TC Surfski","Greg Barton on his Olympic gold medals and the evolution of racing kayaks"],
   "scott-moir-skate-ontario": ["Scott Moir om sin OS-karriär och samarbetet med Tessa Virtue","Let’s Talk About It · Skate Ontario · Podbean","Scott Moir on his Olympic career and partnership with Tessa Virtue"],
