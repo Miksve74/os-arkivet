@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,894);
+assert.equal(Object.keys(englishEditorialById).length,899);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -99,3 +99,12 @@ for(const id of ['31570','35685','65436','64221'])assert.deepEqual(topProfiles[i
 // Five further exact NOR profiles; preserve multi-sport identity and used names.
 for(const [id,name,qid,dob,sports] of [["11949","Inger Bjørnbakken","Q445950","1933-12-28",["Alpine Skiing"]],["44895","Erik Håker","Q1353980","1952-03-04",["Alpine Skiing"]],["131086","Bjørn Wirkola","Q540073","1943-08-04",["Ski Jumping","Nordic Combined"]],["115502","Åge Storhaug","Q8077122","1938-04-05",["Gymnastics"]],["56120","Inger Jørgensen","Q6032320","1930-10-30",["Alpine Skiing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS five Norwegian identities and exact used names, multi-sport scope');
+
+// User reports: exact bilingual article titles, and no twin conflation.
+const userAlpine=[["73609","Phil Mahre","Q41601","1957-05-10","USA",["Phillip Ferdinand \"Phil\" Mahre","Phillip Ferdinand Mahre","Phillip Mahre"]],["73610","Steve Mahre","Q41616","1957-05-10","USA",["Steven Irving \"Steve\" Mahre","Steven Irving Mahre","Steven Mahre"]],["48722","Ernst Hinterseer","Q694596","1932-02-28","AUT",[]],["107286","Othmar Schneider","Q695766","1928-08-27","AUT",["Otmar Schneider"]],["131603","Frank Wörndl","Q68296","1959-06-28","FRG",["Frank-Christian Wrndl","Frank-Christian Wörndl","Frank Worndl","Frank Woerndl","Frank Wrndl"]]];
+
+for(const [id,name,qid,dob,noc,aliases] of userAlpine){
+ const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);assert.equal(p.sport,'Alpine Skiing',id);assert.deepEqual(p.nocs,[noc],id);assert.deepEqual(p.wiki,[{lang:'sv',title:name},{lang:'en',title:name}],id);assert.equal(verifiedTopProfile([{id,sport:'Alpine Skiing',noc}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:'Alpine Skiing',noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Tennis',noc}]),null,id);for(const alias of aliases)assert(p.aliases.includes(alias),id);
+}
+assert.notEqual(topProfiles['73609'].qid,topProfiles['73610'].qid);assert(!topProfiles['73610'].aliases.some(n=>/phil/i.test(n)));assert(!topProfiles['73609'].aliases.some(n=>/steve/i.test(n)));
+console.log('PASS five user-reported alpine biographies and exact article identities, distinct Mahre twins');
