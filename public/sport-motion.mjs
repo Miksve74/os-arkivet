@@ -4,7 +4,8 @@ import {isHistoricalSport} from './sport-cards.mjs';
 // A sport must have its own owner-approved, silent film. Nothing is prefetched
 // on the home page or directory; retain the original still as the poster.
 export const sportMotion=Object.freeze({
-  'Alpinism':'./sport-motion/alpinism.mp4'
+  'Alpinism':'./sport-motion/alpinism.mp4',
+  'Alpine Skiing':'./sport-motion/alpine-skiing.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');

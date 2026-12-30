@@ -86,3 +86,6 @@ Seven original generated visuals, 768×480 WebP, all new versioned paths; previo
 
 ### Alpinism film pilot
 Owner-supplied original Grok-generated historic alpinism film, compressed by owner in ChatGPT, 15.041667 s, H.264 yuv420p 1280×720, no audio stream, 2709362 bytes, SHA-256 c363404d95e5bde11e1f65db75cce8840c150e95385d4d72dfe90f21a8f9c808. Copy unchanged; play once when the sports detail is visible, retain the still poster and historical AI label, pause when hidden, accessible replay/pause, respect reduced motion and save-data; no fetching on the home page/directory. No hard looping jump (the opening and final frames differ).
+
+### Alpine skiing film
+Owner-supplied original Grok-generated alpine skiing film, owner-compressed 15.033333 s H.264 yuv420p 1280×720, no audio stream, 2725495 bytes, SHA-256 1ac00989157072330f3a8ba5dd9d2ecb94fe3b9a922c9d3f62628160821212ed. Copied unchanged with same lazy, silent, play-once, pause/replay and reduced-motion behavior as Alpinism; modern AI film label.
