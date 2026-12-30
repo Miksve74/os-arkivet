@@ -8,8 +8,8 @@ import {listEditionFilms} from '../public/edition-films.mjs';
 import {replayCaption} from '../public/replay-captions-en.mjs';
 import {mediaTitle,mediaDescription} from '../public/media-editorial-i18n.mjs';
 import {photoCreditText} from '../public/profile-editorial-i18n.mjs';
-const all={...englishProfileMedia,...englishProfileMediaA};assert.equal(Object.keys(all).length,814);
-const items=listProfileInterviews();assert.equal(items.length,814);
+const all={...englishProfileMedia,...englishProfileMediaA};assert.equal(Object.keys(all).length,815);
+const items=listProfileInterviews();assert.equal(items.length,815);
 setLocale('en',{reload:false});for(const item of items){assert.equal(mediaTitle(item),all[item.id][2]);assert.equal(mediaTitle({...item,source:'Unknown'}),item.title);assert.equal(mediaTitle({...item,title:item.title+'?'}),item.title+'?');}
 const docs=listEditionFilms();assert.equal(docs.length,62);for(const item of docs){assert.notEqual(mediaTitle(item),item.title);assert.notEqual(mediaDescription(item),item.description);assert.equal(mediaTitle({...item,title:item.title+'?'}),item.title+'?');}
 const clips=listRaceReplays();assert.equal(clips.length,119);for(const item of clips){const en=replayCaption(item);assert(en);assert.equal(mediaTitle(item),en.title);assert.equal(mediaDescription(item),en.description);assert.equal(mediaTitle({...item,key:'other'}),item.title);}

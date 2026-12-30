@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mikael-lofgren-torsbytalks": ["Mikael Löfgren om skidskyttekarriären och OS i Albertville","Torsbytalks · Podbean","Mikael Löfgren on his biathlon career and the Albertville Olympics"],
   "jackie-joyner-kersee-talks-at-google": ["Jackie Joyner-Kersee om sin OS-karriär och livet efter friidrotten","Talks at Google · Libsyn","Jackie Joyner-Kersee on her Olympic career and life after athletics"],
   "xiyu-lin-golfs-next-gen": ["Xiyu Lin om OS-karriären och vägen fram för unga golfare","Golf’s Next GEN · AJGA · Podbean","Xiyu Lin on her Olympic career and opening doors for young golfers"],
   "nick-willis-physical-performance-rio": ["Nick Willis om OS-bronset på 1 500 meter i Rio 2016","The Physical Performance Show · Libsyn","Nick Willis on his Olympic 1500 metres bronze at Rio 2016"],

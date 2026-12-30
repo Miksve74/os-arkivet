@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,12);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,13);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -791,3 +791,19 @@ for(const wrong of [JOYNER_KERSEE_LIBSYN_EMBED.replace('20624825','1'),JOYNER_KE
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Jackie Joyner-Kersee exact original embed, identity and lazy open/close/abort');
+
+// Torsbytalks: source-reviewed exact episode and canonical biathlon profile.
+const media2130={"id":"71016","name":"Mikael Löfgren","qid":"Q1386629","sport":"Biathlon","noc":"SWE","birth":"1969-09-02","slug":"mikael-lofgren-torsbytalks","title":"Mikael Löfgren om skidskyttekarriären och OS i Albertville","en":"Mikael Löfgren on his biathlon career and the Albertville Olympics","source":"Torsbytalks · Podbean","provider":"podbean","duration":"46 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=izpyh-f0b6b3-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"};
+
+{
+ const {id,qid,sport,noc,birth,slug,source,embed}=media2130;
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Tennis',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,'Svenska');
+ assert(validAudioEmbed(embed));assert(validPodbeanEmbed(embed));assert(!validAcastEmbed(embed));assert(!validLibsynEmbed(embed));
+ for(const wrong of [embed.replace('izpyh-f0b6b3-pb','other'),embed.replace('square=1','square=0'),embed.replace('size=300','size=150'),embed+'#x'])assert(!validAudioEmbed(wrong));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Mikael Löfgren exact original embed, identity and lazy open/close/abort');
