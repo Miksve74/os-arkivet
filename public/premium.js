@@ -14,6 +14,7 @@ import {attachDossiers} from './dossiers.mjs?v=profile-event-popup-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import * as heroGallery from './hero-games.mjs'
 import {decorateSport,sportVisual,sportPhoto} from './sport-cards.mjs'
+import {createSportPremium,premiumSportEnabled} from './sport-premium.mjs'
 // An older cached gallery remains a valid static fallback if its motion manifest is absent.
 const {heroGames,heroMotionScenes={},stepHero,lookupHero,editionKey}=heroGallery
 initLocale()
@@ -1228,6 +1229,61 @@ $('sportSearch').before(sportFilters)
 $('sportDirectoryTools').querySelector('.note')?.remove()
 $('sportPeriod').before(sportDetailVisual)
 $('sportPeriod').after(sportNav)
+
+// Sport Premium pilot uses the same canonical data/results/portraits and leaves
+// other sports untouched until the user approves the layout.
+const pilotHost=document.createElement('section')
+pilotHost.id='sport-premium'
+pilotHost.hidden=true
+$('sportTools').after(pilotHost)
+function openPilotMedalists(rows,noc,medal,scope){
+ const hits=rows.filter(r=>matchesNoc(r,noc,true)&&['Gold','Silver','Bronze'].includes(r.medal)&&(!medal||r.medal===medal))
+ const groups=new Map()
+ for(const r of hits){const key=[r.year,r.season,r.event,r.noc,r.medal].join('|');let g=groups.get(key);if(!g){g={r,people:new Map()};groups.set(key,g)}if(r.name)g.people.set(athleteKey(r),r.name)}
+ const ranked=[...groups.values()].sort((a,b)=>Number(b.r.year)-Number(a.r.year)||collator.compare(osDisplayEvent(a.r),osDisplayEvent(b.r))||({Gold:0,Silver:1,Bronze:2})[a.r.medal]-({Gold:0,Silver:1,Bronze:2})[b.r.medal])
+ $('detailBody').innerHTML='<h2>'+flagHTML(noc,true,scope.year)+esc(displayCountry(noc,scope.year))+' · '+esc(medal?displayLabel(medal):tr('Medaljer','Medals'))+'</h2><p class="sp-drill-scope">'+esc([displaySport('Alpine Skiing'),scope.year||tr('Alla OS','All Games'),scope.event?osDisplayEvent({sport:'Alpine Skiing',event:scope.event}):''].filter(Boolean).join(' · '))+'</p>'+ranked.map(g=>'<section class="sp-drill-section"><h3>'+gloryMedalHTML(g.r.medal)+esc(g.r.year+' · '+osDisplayEvent(g.r))+'</h3>'+[...g.people].map(([id,name])=>'<button type="button" class="drill" data-sp-person="'+esc(id)+'">'+esc(name)+'</button>').join('')+'</section>').join('')
+ if(!hits.length)$('detailBody').insertAdjacentHTML('beforeend','<p>'+tr('Inga medaljörer i urvalet.','No medallists in this selection.')+'</p>')
+ for(const b of $('detailBody').querySelectorAll('[data-sp-person]'))b.onclick=()=>openPersonById(b.dataset.spPerson)
+ if(!$('details').open)$('details').showModal()
+ $('details').scrollTop=0
+}
+async function playPilotFilm(item){
+ if(!/^[A-Za-z0-9_-]{11}$/.test(item.id)||item.kind!=='clip')return
+ const {mediaTitle,mediaDuration,mediaEdition}=await import('./media-editorial-i18n.mjs')
+ if(mode!=='sports'||!premiumSportEnabled($('sport').value))return
+ const dialog=document.createElement('dialog');dialog.className='sp-film-dialog';dialog.setAttribute('aria-labelledby','sp-film-title')
+ const close=document.createElement('button');close.type='button';close.className='sp-film-close';close.textContent=tr('Stäng ×','Close ×');close.onclick=()=>dialog.close()
+ const title=document.createElement('h2');title.id='sp-film-title';title.textContent=mediaTitle(item)
+ const frame=document.createElement('iframe');frame.title=mediaTitle(item);frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
+ const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',hl:getLocale()})
+ if(item.start>0)params.set('start',String(item.start));if(item.end>0)params.set('end',String(item.end))
+ frame.src='https://www.youtube-nocookie.com/embed/'+item.id+'?'+params
+ const credit=document.createElement('p');credit.textContent=[item.source,mediaEdition(item.edition),mediaDuration(item.duration)].filter(Boolean).join(' · ')
+ dialog.append(close,title,frame,credit);document.body.append(dialog)
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.showModal();close.focus()
+}
+const sportPilot=createSportPremium(pilotHost,{
+ data:sportData,sport:displaySport,country:displayCountry,editionLabel:displayEdition,
+ event:(sport,event)=>osDisplayEvent({sport,event}),photo:sportPhoto,
+ flag:flagHTML,medal:gloryMedalHTML,group:groupNoc,matches:matchesNoc,identity:athleteKey,summarize:summarizePerson,aggregate:aggregateSportAwards,
+ back:()=>chooseSport(''),openPerson:openPersonById,openMedalists:openPilotMedalists,
+ hasResults:(year,season,sport)=>!!resultFile(year,season,sport),loadResults,prepareNotes:prepareResultNoteLocale,resultHTML:fullResultsHTML,
+ bindResults:host=>bindResultPeople(host,()=>{$('details').close()}),
+ historyHTML:sportHistoryCard,bindHistory:bindSportHistory,
+ portraits:mountEditionRankPortraits,play:playPilotFilm,
+ scope:(s,tab)=>{
+  $('season').value=s.season||'';syncYears(s.year||'');syncCountryOptions(s.year,s.season);setCountrySelection(s.country)
+  sportEditionChoice=s.year?s.year+'|'+s.season:'';sportEventChoice=s.event
+  if(tab==='results')sportResultMode='all'
+ },
+ active:active=>{
+  if(active){main.dataset.sportPremium='alpine';main.dataset.sportView='detail';if(!document.getElementById('sport-premium-css')){const css=document.createElement('link');css.id='sport-premium-css';css.rel='stylesheet';css.href='./sport-premium.css';document.head.append(css)}}
+  else delete main.dataset.sportPremium
+ }
+})
+window.osSportPremiumPilot=sp=>premiumSportEnabled(sp)&&sportPilot.mount(sp,{year:$('year').value,season:$('season').value,country:$('country').value,event:sportEventChoice})
+document.body.addEventListener('os-reset',()=>{if(mode!=='sports'||!premiumSportEnabled($('sport').value))sportPilot.leave()})
+
 let sportSeason='',returnSport=''
 function narrowSports(){
  const tiles=Array.from($('results').querySelectorAll('[data-sport]'))
