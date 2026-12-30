@@ -123,8 +123,8 @@ function board(panel,rows,api,state,prefs){
    const btn=action('',()=>people?api.open(r.id):api.openCountry(r.noc))
    btn.className='stat-entry'
    const name=el('span','stat-name')
-   const flags=el('span','')
-   flags.innerHTML=(people?r.nocs:[r.noc]).map(code=>api.flag(code)).join('')
+   const flags=el('span','stat-flags')
+   flags.innerHTML=(people?r.nocs:[r.noc]).map(code=>api.flag(code,false)).join('')
    name.append(flags,el('strong','',people?r.name:api.countryName(r.noc)))
    if(people)name.append(el('small','',r.sports.map(api.translate).join(' · ')))
    btn.append(el('span','',r.rank),name)

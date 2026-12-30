@@ -75,3 +75,7 @@ All prompts specify editorial sports photography, landscape crops suitable for s
 - ["weightlifting","adult Olympic weightlifter completing overhead snatch with properly plated barbell on platform, feet planted, championship arena"]
 - ["skateboarding","elite skateboarder executing an aerial trick above concrete park bowl, board and helmet visible, outdoor park competition"]
 - ["equestrian","equestrian show-jumping rider in helmet, classic competition jacket and boots, riding a horse over colorful obstacle in outdoor arena"]
+
+## Olympic-symbol removal, 2026-12-30
+
+The 15 AI sport illustrations with visible or partially obscured Olympic rings were individually retouched, with the original sport motif and 768×480 WebP format retained. Visual inspection at native size confirmed removal from all 15: archery, boxing, breaking, canoeing, equestrian, karate, polo, rhythmic-gymnastics, rowing, shooting, skateboarding, table-tennis, taekwondo, weightlifting, wrestling. Other imagery is unchanged. This precaution is not a comprehensive commercial rights clearance.

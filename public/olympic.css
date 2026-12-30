@@ -694,9 +694,10 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .stat-head{font:bold 13px/1.3 Arial,sans-serif;border-top:2px solid #082343;color:#435874}
 .v2 .stat-key{color:#004fae;font-weight:bold}
 .v2 .stat-name{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 8px;overflow-wrap:anywhere}
-.v2 .stat-name>span{grid-row:1/span 2;display:flex;flex-wrap:wrap;max-width:38px}
-.v2 .stat-name .flag.large{width:32px;height:23px;margin:0}
-.v2 .stat-name .flag.large img{width:100%;height:100%;object-fit:contain}
+.v2 .stat-name>.stat-flags{grid-row:1/span 2;display:flex;flex-wrap:wrap;width:30px;max-width:30px;gap:3px;align-items:center}
+.v2 .stat-name .flag{display:inline-flex;flex:none;width:28px;height:19px;min-width:0;max-width:28px;max-height:19px;margin:0;overflow:hidden}
+.v2 .stat-name .flag-silk{display:inline-flex;flex:none;width:28px;height:19px;max-width:28px;max-height:19px;min-width:0;overflow:hidden}
+.v2 .stat-name .flag img{display:block;width:28px;height:19px;min-width:0;max-width:28px;max-height:19px;object-fit:contain}
 .v2 .stat-name small{grid-column:2;color:#506178;font-size:13px}
 .v2 button.stat-entry:hover{background:#f1f6fc}
 .v2 button.stat-entry:hover strong{text-decoration:underline}
@@ -722,7 +723,8 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .stat-entry{grid-template-columns:22px minmax(0,1fr) repeat(4,clamp(35px,10.5vw,55px));font-size:13px;padding:12px 0}
 .v2 .stat-head{font-size:11px}
 .v2 .stat-name{display:block}
-.v2 .stat-name .flag.large{width:24px;height:18px;margin:0 0 4px}
+.v2 .stat-name>.stat-flags{display:inline-flex;width:auto;max-width:100%;margin-right:5px;vertical-align:middle;gap:3px}
+.v2 .stat-name .flag,.v2 .stat-name .flag-silk,.v2 .stat-name .flag img{width:22px;height:15px;max-width:22px;max-height:15px}
 .v2 .stat-name small{display:block;font-size:12px}
 .v2 .stat-names strong{display:block}
 .v2 .stat-names .flag{display:block;margin-bottom:8px}

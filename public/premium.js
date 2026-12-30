@@ -1353,7 +1353,7 @@ mountInsights({
   show()
   topbar.scrollIntoView()
  },
- flag:code=>flagHTML(code,true),translate:displayLabel,open:id=>openPersonById(id)
+ flag:(code,large=true)=>flagHTML(code,large),translate:displayLabel,open:id=>openPersonById(id)
 })
 
 function addShare(anchor,target){

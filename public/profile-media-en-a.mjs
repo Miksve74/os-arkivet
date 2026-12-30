@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mina-mobekk-peiling": ["Mina Mobekk och Maya Gysler om iQFOiL, landslaget och framtida OS-ambitioner","Peiling på Seiling · Acast","Mina Mobekk and Maya Gysler on iQFOiL, the national team and future Olympic ambitions"],
+  "petter-morland-pedersen-peiling": ["Petter Mørland Pedersen om OS i London 2012 och livet efter elitseglingen","Peiling på Seiling · Acast","Petter Mørland Pedersen on London 2012 and life after elite sailing"],
+  "henrik-fagerli-rukke-hallingsport": ["Henrik Fagerli Rukke om skridskokarriären och OS i Pyeongchang","Hallingsport · Acast","Henrik Fagerli Rukke on his speed skating career and PyeongChang 2018"],
   "bruce-mouat-rose-curling": ["Bruce Mouat om curling och upplevelser i OS-byn","I've Had A Rosé, Let's Talk About Feelings with Sam Lake · Acast","Bruce Mouat on curling and experiences in the Olympic Village"],
   "eirik-veras-larsen-peiling": ["Eirik Verås Larsen om vägen från olympisk mästare i kajak till norsk landslagschef i segling","Peiling på Seiling · Acast","Eirik Verås Larsen on his transition from Olympic canoe sprint champion to Norwegian sailing team director"],
   "libby-trickett-healthy-sports-parents": ["Libby Trickett om simkarriären och att stötta unga idrottare","Healthy Sports Parents · Acast","Libby Trickett on her swimming career and supporting young athletes"],

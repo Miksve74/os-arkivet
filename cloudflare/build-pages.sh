@@ -69,6 +69,7 @@ node tests/english-editorial.test.mjs
 node data-validation/test_profile_locale.mjs
 node data-validation/test_profile_editorial_en_batch2.mjs
 node data-validation/test_locale_cache.mjs
+node data-validation/test_result_notes_locale.mjs
 node data-validation/test_profile_media_locale.mjs
 node tests/world-map-locale.test.mjs
 node tests/legacy-presentation-addendum.test.mjs

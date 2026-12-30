@@ -15,6 +15,30 @@ const iso={"AFG":"AF","ALB":"AL","ALG":"DZ","AND":"AD","ANG":"AO","ANT":"AG","AR
 // Presentation-only locale bridge, populated by the premium module. Classic bridge stays Swedish.
 function osLocaleEnglish(){return window.osLocaleUi?.getLocale()==='en'}
 function osUi(sv,en){return window.osLocaleUi?.t(sv,en)??sv}
+
+// Translations are presentation-only. The certified Swedish/source notes remain byte-for-byte unchanged.
+// Load the large English sidecar only when opening a result view in English.
+let enResultNotes=null,enResultNotesLoad=null;
+function prepareResultNoteLocale(){
+ if(!osLocaleEnglish()||enResultNotes)return Promise.resolve();
+ if(!enResultNotesLoad)enResultNotesLoad=import('./result-notes-en.mjs').then(m=>{enResultNotes=m.resultNotesEnglish;}).catch(err=>{enResultNotesLoad=null;console.warn('English result notes unavailable',err)});
+ return enResultNotesLoad;
+}
+function resultNoteText(value){
+ const source=String(value??'');
+ if(!osLocaleEnglish()||!source)return source;
+ if(enResultNotes&&Object.hasOwn(enResultNotes,source))return enResultNotes[source];
+ return source;
+}
+function resultNoteMarkup(value){
+ const source=String(value??''),shown=resultNoteText(source);
+ return '<span'+(shown!==source?' title="'+esc(source)+'"':'')+'>'+esc(shown)+'</span>';
+}
+function resultSourceNoteMarkup(value){
+ if(!value)return '';
+ return '<p class="note result-source-note">'+resultNoteMarkup(value)+'</p>';
+}
+
 function osDisplayCountry(code,year){return window.osLocaleUi?.country(code,year)??countryName(code,year)}
 function osDisplaySport(raw){return window.osLocaleUi?.sport(raw)??t(raw)}
 function osDisplaySeason(raw){return window.osLocaleUi?.season(raw)??t(raw)}
@@ -535,22 +559,22 @@ function medalOnlyBadgeHTML(value){
  }
  function teamRosterHTML(rows,ordered=false,showDetails=true,noc=''){
   const members=rows.slice();if(ordered)members.sort((a,b)=>(a.teamOrder??Infinity)-(b.teamOrder??Infinity));
-  const list='<div class="team-roster-list"'+(members.length>6?' tabindex="0" role="region" aria-label="'+osUi('Laguppställning','Team roster')+'"':'')+'>'+members.map(r=>'<div class="team-member">'+(ordered&&r.teamOrder!=null?'<span class="team-order">'+esc(r.teamOrder)+'.</span>':'')+'<span>'+resultPerson(r)+(r.noc!==noc&&r.noc?'<small class="team-member-noc"> '+esc(r.noc)+'</small>':'')+(showDetails&&r.historicalDetail?'<small class="team-member-detail">'+esc(r.historicalDetail)+'</small>':'')+'</span></div>').join('')+'</div>';
+  const list='<div class="team-roster-list"'+(members.length>6?' tabindex="0" role="region" aria-label="'+osUi('Laguppställning','Team roster')+'"':'')+'>'+members.map(r=>'<div class="team-member">'+(ordered&&r.teamOrder!=null?'<span class="team-order">'+esc(r.teamOrder)+'.</span>':'')+'<span>'+resultPerson(r)+(r.noc!==noc&&r.noc?'<small class="team-member-noc"> '+esc(r.noc)+'</small>':'')+(showDetails&&r.historicalDetail?'<small class="team-member-detail">'+resultNoteMarkup(r.historicalDetail)+'</small>':'')+'</span></div>').join('')+'</div>';
   return members.length>6?'<details class="team-roster"><summary><span>'+members.length+osUi(' deltagare',' participants')+'</span><span class="team-roster-action" aria-hidden="true"></span></summary>'+list+'</details>':list;
  }
  function teamResultsHTML(e,country='',year,sport=''){
   const groups=new Map();for(const r of e.rows){if(!groups.has(r.noc))groups.set(r.noc,[]);groups.get(r.noc).push(r)}
   const teams=[...groups.values()].map(rows=>({rows,r:teamSortRow(rows)})).sort((a,b)=>compareTeamRows(a.r,b.r));
   const show=teams.filter(g=>matchesNoc(g.r,country)),qual=teams.some(g=>g.r.teamQualification);
-  return '<article class="sportResult fullResultEvent"><h3>'+esc(window.osLocaleUi?.eventLabel(e.event,e.title,sport)??e.title)+'</h3><p class="note">'+esc(e.date)+' · '+teams.length+osUi(" lag · ",teams.length===1?" team · ":" teams · ")+e.rows.length+osUi(' åkare',e.rows.length===1?' competitor':' competitors')+'</p><div class="fullResultScroll"><table class="fullResultTable competition-result-table team-result-table"><thead><tr><th>'+osUi("Plats","Place")+'</th><th>'+osUi("Nation","Nation")+'</th><th>'+osUi("Laguppställning","Team roster")+'</th><th>'+osUi("Lagtid","Team time")+'</th>'+(qual?'<th>'+osUi("Kval (plats/tid)","Qualification (place/time)")+'</th>':'')+'</tr></thead><tbody>'+show.map(g=>{const r=g.r;return '<tr><td class="fullResultPlace">'+resultBadgeHTML(r)+'</td><td>'+teamNationHTML(r.noc,'',year)+'</td><td>'+teamRosterHTML(g.rows,true,false,r.noc)+'</td><td>'+esc(r.teamStage==='qualification'?osUi("Ej till final","Did not reach the final"):resultTime(r))+'</td>'+(qual?'<td>'+esc(r.teamQualification?r.teamQualification.rank+' · '+String(r.teamQualification.time).replace('.',osUi(',','.')):'–')+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>'+(show.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+(e.note?'<p class="note">'+esc((osLocaleEnglish()?'Original result-source note: ':'')+e.note)+'</p>':'')+'</article>';
+  return '<article class="sportResult fullResultEvent"><h3>'+esc(window.osLocaleUi?.eventLabel(e.event,e.title,sport)??e.title)+'</h3><p class="note">'+esc(e.date)+' · '+teams.length+osUi(" lag · ",teams.length===1?" team · ":" teams · ")+e.rows.length+osUi(' åkare',e.rows.length===1?' competitor':' competitors')+'</p><div class="fullResultScroll"><table class="fullResultTable competition-result-table team-result-table"><thead><tr><th>'+osUi("Plats","Place")+'</th><th>'+osUi("Nation","Nation")+'</th><th>'+osUi("Laguppställning","Team roster")+'</th><th>'+osUi("Lagtid","Team time")+'</th>'+(qual?'<th>'+osUi("Kval (plats/tid)","Qualification (place/time)")+'</th>':'')+'</tr></thead><tbody>'+show.map(g=>{const r=g.r;return '<tr><td class="fullResultPlace">'+resultBadgeHTML(r)+'</td><td>'+teamNationHTML(r.noc,'',year)+'</td><td>'+teamRosterHTML(g.rows,true,false,r.noc)+'</td><td>'+esc(r.teamStage==='qualification'?osUi("Ej till final","Did not reach the final"):resultTime(r))+'</td>'+(qual?'<td>'+esc(r.teamQualification?r.teamQualification.rank+' · '+String(r.teamQualification.time).replace('.',osUi(',','.')):'–')+'</td>':'')+'</tr>'}).join('')+'</tbody></table></div>'+(show.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+resultSourceNoteMarkup(e.note)+'</article>';
  }
  function historicAthensTeams(e,country,year,sport=''){
   const groups=new Map();
   for(const [i,r] of e.rows.entries()){const t=r.historicalTeam||{key:'unassigned-'+i,noc:r.noc,name:''};let g=groups.get(t.key);if(!g){g={...t,rows:[]};groups.set(t.key,g)}g.rows.push(r)}
   const selected=[...groups.values()].map(g=>({...g,r:teamSortRow(g.rows)})).filter(g=>!country||matchesNoc(g.noc,country)||g.rows.some(r=>matchesNoc(r,country))).sort((a,b)=>compareTeamRows(a.r,b.r));const marked=e.resultType!=='rank',tokyoGym=e.resultProfile==='tokyo-2020-gymnastics-team'||e.resultProfile==='tokyo-2020-gymnastics-group';
   return '<article class="sportResult fullResultEvent"><h3>'+esc(window.osLocaleUi?.eventLabel(e.event,e.title,sport)??e.title)+'</h3><p class="note">'+esc(e.date)+' · '+(e.resultProfile==='tokyo-2020-equestrian'?new Set(e.rows.map(r=>r.noc)).size:groups.size)+osUi(" lag/par · "," teams/pairs · ")+e.rows.length+(e.historicalEntryList?osUi(" deltagar-/startposter"," participation/start records"):osUi(" namngivna deltagare"," named participants"))+'</p><div class="fullResultScroll"><table class="fullResultTable competition-result-table team-result-table"><thead><tr><th>'+osUi("Plats","Place")+'</th><th>'+osUi("Nation / lag","Nation / team")+'</th><th>'+osUi("Deltagare","Participants")+'</th>'+(marked?'<th>'+esc((e.resultLabel?osUi(e.resultLabel,({Poäng:'Points',Tid:'Time',Placering:'Place',Resultat:'Result'})[e.resultLabel]||e.resultLabel):null)||(e.resultType==='score'?osUi("Poäng","Points"):osUi("Tid","Time")))+'</th>':'')+'</tr></thead><tbody>'+selected.map(g=>{
-   const r=g.r;return '<tr><td class="fullResultPlace">'+(tokyoGym&&r.status==='AC'?'<span class="team-status">'+esc(r.historicalDetail)+'</span>':resultBadgeHTML(r))+'</td><td>'+teamNationHTML(g.noc,g.name,year)+'</td><td>'+teamRosterHTML(g.rows,false,!tokyoGym,g.noc)+'</td>'+(marked?'<td class="fullResultTime">'+esc(resultTime(r))+'</td>':'')+'</tr>';
-  }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+(e.note?'<p class="note">'+esc((osLocaleEnglish()?'Original result-source note: ':'')+e.note)+'</p>':'')+'</article>';
+   const r=g.r;return '<tr><td class="fullResultPlace">'+(tokyoGym&&r.status==='AC'?'<span class="team-status">'+resultNoteMarkup(r.historicalDetail)+'</span>':resultBadgeHTML(r))+'</td><td>'+teamNationHTML(g.noc,g.name,year)+'</td><td>'+teamRosterHTML(g.rows,false,!tokyoGym,g.noc)+'</td>'+(marked?'<td class="fullResultTime">'+esc(resultTime(r))+'</td>':'')+'</tr>';
+  }).join('')+'</tbody></table></div>'+(selected.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+resultSourceNoteMarkup(e.note)+'</article>';
  }
 function resolveScopedResultPerson(r,d,e){
  // Only exact certified Paris USA speed-climbing row maps to distinct local identity, Irish original ID unchanged.
@@ -598,10 +622,10 @@ function fullResultsHTML(d,country='',event=''){
    if(e.rows.some(r=>r.historicalTeam?.key))return historicAthensTeams(e,country,d.year,d.sport);
   const all=e.rows,rows=all.filter(r=>matchesNoc(r,country)).sort(compareResultRows);
   const athens=parisHistorical||e.resultProfile==='athens-1896-athletics'||e.resultProfile==='athens-1896-results',withHeats=athens&&all.some(r=>r.heat),withDetails=(parisHistorical||e.resultProfile==='athens-1896-results'||(e.resultProfile?.startsWith('tokyo-2020-')||e.resultProfile==='paris-2024-verified'||e.resultProfile==='milano-cortina-2026-verified'||e.resultProfile==='beijing-2022-verified'||e.resultProfile==='pyeongchang-2018-verified'||e.resultProfile==='vancouver-2010-verified'||e.resultProfile==='sochi-2014-sliding-jumping-verified'||e.resultProfile==='sochi-2014-final-verified'))&&all.some(r=>r.historicalDetail);
-  function heatLabel(r){if(!r.heat)return '–';const h=r.heat;return 'Heat '+h.number+(h.rank?osUi(" · plats "," · place ")+h.rank:'')+(h.time?' · '+String(h.time).replace('.',','):'');}
+  function heatLabel(r){if(!r.heat)return '–';const h=r.heat;return 'Heat '+h.number+(h.rank?osUi(" · plats "," · place ")+h.rank:'')+(h.time?' · '+String(h.time).replace('.',osUi(',','.')):'');}
   const started=all.filter(r=>r.status!=='DNS').length,finished=all.filter(r=>r.status==='OK').length;const rankOnly=e.detailLevel==='classification'||e.resultType==='rank';
-  return '<article class="sportResult fullResultEvent"><h3>'+esc(window.osLocaleUi?.eventLabel(e.event,e.title,d.sport)??e.title)+'</h3><p class="note">'+esc(e.date)+' · '+(e.historicalEntryList?all.length+osUi(" deltagar-/startposter"," participation/start records"):started+osUi(" startande",started===1?" starter":" starters"))+' · '+finished+(athens?osUi(" med känd slutplacering"," with known final placing"):osUi(" fullföljde"," finished"))+'</p>'+(e.detailLevel==='classification'?'<p class="note">'+osUi("Officiella slutplaceringar · detaljerade resultat kompletteras senare.","Official final placings · detailed results will be completed later.")+'</p>':'')+'<div class="fullResultScroll"><table class="fullResultTable competition-result-table individual-result-table"><thead><tr><th>'+osUi("Plats","Place")+'</th><th>'+osUi("Idrottare","Athlete")+'</th><th>'+osUi("Nation","Nation")+'</th>'+(rankOnly?'':'<th>'+esc((e.resultLabel?osUi(e.resultLabel,({Poäng:'Points',Tid:'Time',Placering:'Place',Resultat:'Result'})[e.resultLabel]||e.resultLabel):null)||(e.resultType==='score'?osUi("Poäng","Points"):osUi("Tid","Time")))+'</th>')+(withHeats?'<th>'+osUi("Försök","Heats")+'</th>':'')+(withDetails?'<th>'+osUi("Notering","Original result note")+'</th>':'')+'</tr></thead><tbody>'+rows.map(r=>'<tr><td class="fullResultPlace">'+resultBadgeHTML(r)+'</td><td class="result-athlete">'+resultPerson(r)+'</td><td class="result-nation-cell"><span class="fullResultNation">'+flagHTML(r.noc,false,d.year)+esc(r.noc)+'</span></td>'+(rankOnly?'':'<td class="fullResultTime">'+esc(resultTime(r))+'</td>')+(withHeats?'<td class="fullResultTime">'+esc(heatLabel(r))+'</td>':'')+(withDetails?'<td>'+esc(r.historicalDetail||'–')+'</td>':'')+'</tr>').join('')+'</tbody></table></div>'+(rows.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+(e.note?'<p class="note">'+esc((osLocaleEnglish()?'Original result-source note: ':'')+e.note)+'</p>':'')+'</article>';
- }).join('')+'<p class="note">'+esc(osLocaleEnglish()&&d.note?'Original result-source note: '+d.note:d.note)+'</p><p class="note">'+osUi('Källa: ','Source: ')+esc(d.source)+'</p>';
+  return '<article class="sportResult fullResultEvent"><h3>'+esc(window.osLocaleUi?.eventLabel(e.event,e.title,d.sport)??e.title)+'</h3><p class="note">'+esc(e.date)+' · '+(e.historicalEntryList?all.length+osUi(" deltagar-/startposter"," participation/start records"):started+osUi(" startande",started===1?" starter":" starters"))+' · '+finished+(athens?osUi(" med känd slutplacering"," with known final placing"):osUi(" fullföljde"," finished"))+'</p>'+(e.detailLevel==='classification'?'<p class="note">'+osUi("Officiella slutplaceringar · detaljerade resultat kompletteras senare.","Official final placings · detailed results will be completed later.")+'</p>':'')+'<div class="fullResultScroll"><table class="fullResultTable competition-result-table individual-result-table"><thead><tr><th>'+osUi("Plats","Place")+'</th><th>'+osUi("Idrottare","Athlete")+'</th><th>'+osUi("Nation","Nation")+'</th>'+(rankOnly?'':'<th>'+esc((e.resultLabel?osUi(e.resultLabel,({Poäng:'Points',Tid:'Time',Placering:'Place',Resultat:'Result'})[e.resultLabel]||e.resultLabel):null)||(e.resultType==='score'?osUi("Poäng","Points"):osUi("Tid","Time")))+'</th>')+(withHeats?'<th>'+osUi("Försök","Heats")+'</th>':'')+(withDetails?'<th>'+osUi("Notering","Result note")+'</th>':'')+'</tr></thead><tbody>'+rows.map(r=>'<tr><td class="fullResultPlace">'+resultBadgeHTML(r)+'</td><td class="result-athlete">'+resultPerson(r)+'</td><td class="result-nation-cell"><span class="fullResultNation">'+flagHTML(r.noc,false,d.year)+esc(r.noc)+'</span></td>'+(rankOnly?'':'<td class="fullResultTime">'+esc(resultTime(r))+'</td>')+(withHeats?'<td class="fullResultTime">'+esc(heatLabel(r))+'</td>':'')+(withDetails?'<td>'+resultNoteMarkup(r.historicalDetail||'–')+'</td>':'')+'</tr>').join('')+'</tbody></table></div>'+(rows.length?'':'<p class="note">'+osUi("Inga resultat för vald nation.","No results for the selected nation.")+'</p>')+resultSourceNoteMarkup(e.note)+'</article>';
+ }).join('')+resultSourceNoteMarkup(d.note)+'<p class="note">'+osUi('Källa: ','Source: ')+esc(d.source)+'</p>';
 }
 function bindResultPeople(root,onBack){
  for(const b of root.querySelectorAll('[data-result-person]'))b.onclick=()=>{openPersonById(b.dataset.resultPerson);if(onBack){const back=document.createElement('button');back.type='button';back.className='back';back.textContent=osUi("← Tillbaka till resultaten","← Back to results");back.onclick=onBack;$('detailBody').prepend(back);}};
@@ -615,7 +639,7 @@ function sportResultControls(sp,found){
 }
 function renderFullSportResults(sp,found,country,event){
  const root=$('results'),marker=document.createElement('div');marker.textContent=osUi("Hämtar tävlingsresultat…","Loading competition results…");root.replaceChildren(marker);$('more').hidden=true;$('count').textContent='';
- loadResults(found.year,found.season,sp).then(d=>{
+ Promise.all([loadResults(found.year,found.season,sp),prepareResultNoteLocale()]).then(([d])=>{
   if(!marker.isConnected)return;
   marker.innerHTML=fullResultsHTML(d,country,event);$('count').textContent=d.events.filter(e=>!event||e.event===event).reduce((n,e)=>n+e.rows.filter(r=>matchesNoc(r,country)).length,0)+osUi(" resultatposter"," result records");
   bindResultPeople(marker,()=>{$('details').close();show()});
@@ -664,7 +688,7 @@ async function openProfileEvent(record,trigger,label){
  let html='';
  try{
   if(resultFile(record.year,record.season,record.sport)){
-   const d=await loadResults(record.year,record.season,record.sport);
+   const [d]=await Promise.all([loadResults(record.year,record.season,record.sport),prepareResultNoteLocale()]);
    const event=d.events.find(e=>e.event===record.event);
    if(event){title.textContent=(osLocaleEnglish()?osDisplayEvent({sport:d.sport,event:event.event}):event.title)||title.textContent;html=fullResultsHTML({...d,events:[event],source:event.source||d.source});}
   }
