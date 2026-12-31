@@ -288,7 +288,6 @@ export function createSportPremium(host,api){
    const intro=editorial.querySelector(':scope > p');if(intro){const fragment=document.createDocumentFragment();for(const [sv,en] of alpineHistory.paragraphs){const p=document.createElement('p');p.textContent=t(sv,en);fragment.append(p)}intro.replaceWith(fragment)}
    const timeline=editorial.querySelector('.historyTimeline');if(timeline)timeline.innerHTML=alpineHistory.milestones.map(([year,sv,en])=>'<li><strong>'+esc(year)+'</strong><span>'+esc(t(sv,en))+'</span></li>').join('');
    const source=editorial.querySelector(':scope > small');if(source)source.textContent=t('Källor: IOK:s historiska OS-program, Olympedia och FIS.','Sources: IOC historical Olympic programmes, Olympedia and FIS.');
-   const facts=content.querySelectorAll('.historyFacts');if(facts.length){facts[0].remove();const scoped=content.querySelector('.historyFacts');if(scoped){const names=[t('Deltagare','Athletes'),t('Nationer','Countries'),t('Medaljgrenar','Medal events')];[...scoped.querySelectorAll('span')].forEach((el,i)=>{if(names[i])el.textContent=names[i]})}}
   };
   simplifyHistory();const observer=new MutationObserver(simplifyHistory);observer.observe(content,{childList:true});api.bindHistory(content);
   const per=api.aggregate(state.data.awards.filter(a=>!s.event||sameSportEvent(a.event,s.event)),{country:s.country,season:'',year:'',editions:state.options});

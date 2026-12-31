@@ -14,7 +14,8 @@ import {attachDossiers} from './dossiers.mjs?v=profile-event-popup-1'
 import {searchIndex,rankPeople,shareUrl,readShareTarget} from './discover.mjs'
 import * as heroGallery from './hero-games.mjs'
 import {decorateSport,sportVisual,sportPhoto} from './sport-cards.mjs'
-import {createSportPremium,premiumSportEnabled} from './sport-premium.mjs'
+import {createSportPremium,premiumSportEnabled,canonicalSportEvent} from './sport-premium.mjs'
+setHistoryEventNormalizer(canonicalSportEvent)
 // An older cached gallery remains a valid static fallback if its motion manifest is absent.
 const {heroGames,heroMotionScenes={},stepHero,lookupHero,editionKey}=heroGallery
 initLocale()

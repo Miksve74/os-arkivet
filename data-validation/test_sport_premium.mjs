@@ -68,3 +68,22 @@ console.log('PASS detailed bilingual Basque pelota history and non-medal demonst
 const la28Editorial=JSON.parse(editorialLine.replace(/;$/,''));
 for(const sport of ['Cricket','Lacrosse']){assert(la28Editorial[sport].at(-1).startsWith('2028|Planerad återkomst'));assert(sportEditorialEn[sport].at(-1).startsWith('2028|Planned return'));assert(la28Editorial[sport].at(-1).endsWith('(LA28).'));assert(sportEditorialEn[sport].at(-1).endsWith('(LA28).'));}
 console.log('LA28 confirmed future programme milestones only, SV and EN PASS');
+
+// History must count the same exact identities as the event picker, without
+// changing raw names or merging historically distinct competitions.
+const vm=await import('node:vm');
+const historyCode=source.slice(source.indexOf('let historyCache='),source.indexOf('function historyNum('));
+assert(historyCode.includes('setHistoryEventNormalizer'));
+const sandbox={athleteKey:r=>r.id};vm.createContext(sandbox);
+vm.runInContext(historyCode,sandbox);
+const historicalBob=["Bobsleigh Men's Four/Five","Bobsleigh Men's Four","Bobsleigh Four, Men","Bobsleigh Men's Two","Bobsleigh Two, Men","Bobsleigh Women's Two","Bobsleigh Two, Women","Bobsleigh Monobob, Women"].map((event,i)=>({event,id:String(i),year:i===0?'1924':i%2?'2026':'2014',season:'Winter',noc:'USA',medal:'Gold',sex:'M'}));
+const bobData={rows:historicalBob};
+assert.equal(sandbox.historyStats(bobData).eventCount,8); // even an early cache is invalidated
+sandbox.setHistoryEventNormalizer(canonicalSportEvent);
+assert.equal(sandbox.historyStats(bobData).eventCount,5);
+assert.equal(sandbox.historyStats(bobData).editions.get('2026|Winter').medalEvents.size,4);
+assert.notEqual(canonicalSportEvent(historicalBob[0].event),canonicalSportEvent(historicalBob[1].event));
+assert.deepEqual(historicalBob.map(r=>r.event),["Bobsleigh Men's Four/Five","Bobsleigh Men's Four","Bobsleigh Four, Men","Bobsleigh Men's Two","Bobsleigh Two, Men","Bobsleigh Women's Two","Bobsleigh Two, Women","Bobsleigh Monobob, Women"]);
+assert(bridge.includes('setHistoryEventNormalizer(canonicalSportEvent)'));
+assert(source.includes('historyFactsYear')&&source.includes('historyFactsSelected')&&source.includes('events across all Games'));
+console.log('PASS history event canonicalization across all sports, 8 bobsleigh labels -> 5 identities, year heading and distinct historical four/five preserved');
