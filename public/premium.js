@@ -165,6 +165,18 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 @media (min-width:651px) and (max-width:850px){header{height:clamp(72px,10vw,90px)}nav:not(#section-nav){flex-wrap:wrap;gap:4px;padding-block:4px 10px}.main-links{flex-basis:100%}.main-links button{font-size:clamp(13px,1.8vw,16px)}nav input[type=search]{width:100%;margin:0}}
 @media (max-width:650px){header{height:clamp(66px,10vw,90px)}#menu{display:block}.main-links{display:none}nav:not(#section-nav){display:flex;padding-top:8px;padding-bottom:10px}nav input[type=search]{width:100%;margin:0}#drawer:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}#drawer button{text-align:left;overflow-wrap:anywhere;font-size:15px}#section-nav{gap:12px}#section-nav button,#section-nav a{font-size:13px}}
 @media (min-width:651px){#drawer{display:none!important}}
+/* Shared navigation selection: precisely the dark navy used by Sport Premium.
+   Replace the previous blue underline while preserving focus and mobile layout. */
+.main-links{gap:clamp(4px,.75vw,12px)}
+.main-links button,#drawer button,#section-nav :is(button,a){border-radius:4px;padding-inline:clamp(5px,.7vw,10px);text-decoration:none;box-shadow:none}
+.main-links button:hover,#drawer button:hover,#section-nav :is(button,a):hover{text-decoration:none;background:#eef2f6}
+.main-links button[aria-current=page],#drawer button[aria-current=page],#section-nav :is(button,a)[aria-current=page]{background:#0c1c30;color:#fff;text-decoration:none;box-shadow:none}
+.main-links button[aria-current=page]:hover,#drawer button[aria-current=page]:hover,#section-nav :is(button,a)[aria-current=page]:hover{background:#0c1c30}
+#section-nav{gap:clamp(5px,1vw,12px);padding-block:3px}
+#section-nav :is(button,a){min-height:44px;padding-inline:10px}
+#drawer button{padding-inline:10px}
+#locale-switch button[aria-pressed=true],#profile-seasons button[aria-pressed=true]{color:#fff;background:#0c1c30;border-color:#0c1c30;text-decoration:none;box-shadow:none;border-radius:4px}
+#locale-switch button:hover,#profile-seasons button:hover{text-decoration:none}
 /* Lightweight Milano Cortina illustration pilot: stationary copy, decorative layers only. */
 article.milano-motion{overflow:hidden}
 .milano-motion-layer{position:absolute;background-position:0 0;background-size:100% 100%;background-repeat:no-repeat;transform-origin:0 0;pointer-events:none}
@@ -281,7 +293,9 @@ mediaPage.hidden=true;mediaPage.id='media-page';mediaPage.setAttribute('role','m
 root.after(resultPage,mediaPage)
 let startResults,startMedia,resultOrigin
 let navKey='games',lastContext='',lastCountrySignature='',detailContext=''
-const originalArchiveSearch=$('q').placeholder
+const originalArchiveSearch=tr('Sök namn, sport, land eller år','Search name, sport, country or year')
+const countrySearchLabel=tr('Sök land','Search countries')
+const archiveSearchLabel=tr('Sök','Search')
 const countryDirectory=document.createElement('section');countryDirectory.id='country-directory';countryDirectory.hidden=true
 $('results').before(countryDirectory)
 const sectionActions=document.createElement('div');sectionActions.className='nav3-actions';sectionActions.hidden=true
@@ -312,8 +326,8 @@ function actualKey(){
 }
 function countryDirectoryView(on){
  countryDirectory.hidden=!on;main.classList.toggle('nav3-country-directory',on)
- if(!on){if($('q').placeholder===tr("Sök land eller landskod","Search country or NOC code"))$('q').placeholder=originalArchiveSearch;return}
- $('heading').textContent=tr('Länder','Countries');$('q').placeholder=tr("Sök land eller landskod","Search country or NOC code")
+ if(!on){if($('q').placeholder===countrySearchLabel)$('q').placeholder=originalArchiveSearch;if($('q').getAttribute('aria-label')===countrySearchLabel)$('q').setAttribute('aria-label',archiveSearchLabel);return}
+ $('heading').textContent=tr('Länder','Countries');$('q').placeholder=countrySearchLabel;$('q').setAttribute('aria-label',countrySearchLabel)
  const signature=JSON.stringify([$('year').value,$('season').value,$('sport').value,$('q').value,Array.from($('country').options).map(o=>o.value)])
  if(signature===lastCountrySignature)return
  lastCountrySignature=signature

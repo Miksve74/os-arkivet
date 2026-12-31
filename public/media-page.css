@@ -15,7 +15,7 @@
 #media-page .media-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
 #media-page .media-tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:#eaf0f6;border:1px solid #dfe6ef;border-radius:8px;flex:1}
 #media-page .media-tabs button{border:0;background:transparent;flex:1;padding:12px 8px;white-space:nowrap;font-weight:700;color:#35495f;border-radius:5px}
-#media-page .media-tabs button[aria-pressed=true]{background:#004cad;color:white}
+#media-page .media-tabs button[aria-pressed=true]{background:#0c1c30;color:white;box-shadow:none;text-decoration:none}
 #media-page .media-back,#media-page .media-reset{border:0;background:none;color:#004cad;font-weight:700;padding:10px 4px;white-space:nowrap}
 #media-page .media-filters{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
 #media-page .media-filters input,#media-page select{min-height:44px;background:white;border:1px solid #c6d2e0;border-radius:6px;padding:9px 10px;width:100%;min-width:0}

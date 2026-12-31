@@ -1076,3 +1076,21 @@ html[lang=en] .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[dat
 
 /* Technical archive row counts remain live for assistive technology only. */
 .v2 #count.os-technical-count,.v2 #details .os-result-count,.v2 #details .os-athlete-intro .profileFacts>span:nth-child(2){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap!important;border:0!important}
+
+/* One active-tab treatment across statistics, sports, athlete filters and
+   country menus; leave cards, medal sort headings, navigation links and
+   map markers otherwise untouched. */
+.v2 :is(.os-games,.os-seasons,.rankTabs,#charttools,#favtools,.stat-menu,.stat-choice) button:is([aria-pressed=true],.active),
+.v2 main[data-sport-view=directory] .os-seasons button[aria-pressed=true],
+.v2 #details .os-result-filters button[aria-pressed=true],
+.v2 .country-content .os-columns button[aria-pressed=true],
+.v2 #details .os-edition[aria-pressed=true],
+.v2 #details:has(.os-athlete-intro) .os-edition[aria-pressed=true],
+.v2 #details:has(.os-athlete-intro) .os-edition-all[aria-pressed=true],
+.v2 #details .career-stop[aria-pressed=true]{
+ background:#0c1c30;color:#fff;border-color:#0c1c30;box-shadow:none;text-decoration:none;border-radius:4px
+}
+.v2 #details:has(.os-athlete-intro) .os-edition[aria-pressed=true] .os-edition-breakdown{color:#fff}
+.v2 :is(.stat-menu,.stat-choice,#charttools) button{padding-inline:10px;border-radius:4px}
+.v2 #worldMapPanel .wm-yeargame[aria-pressed=true]{background:#0c1c30;color:#fff;border-color:#0c1c30;text-decoration:none;border-radius:4px}
+.v2 #worldMapPanel .wm-regions button[aria-pressed=true],.v2 #worldMapPanel .wm-regions button[aria-pressed=true]:hover{background:#0c1c30;color:#fff;border-color:#dcecff}

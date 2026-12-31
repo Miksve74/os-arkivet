@@ -96,6 +96,7 @@ node data-validation/rooney-media-2030.test.mjs
 node data-validation/faulds-media-2100.test.mjs
 node data-validation/tall-poppy-media-2130.test.mjs
 node data-validation/media-banner-motion.test.mjs
+node data-validation/nav-premium-2155.test.mjs
 node data-validation/test_locale_cache.mjs
 node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check

@@ -20,7 +20,8 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
  filters.setAttribute('role','group')
  filters.setAttribute('aria-label',lt("Filtrera olympiska spel efter säsong","Filter Olympic Games by season"))
  searchWrap.before(filters)
- const originalPlaceholder=search.placeholder
+ const originalPlaceholder=lt('Sök namn, sport, land eller år','Search name, sport, country or year')
+ const gamePlaceholder=lt('Sök värdstad eller år','Search host city or year')
  for(const [value,title] of [['',lt("Alla spel","All Games")],['Summer',lt("Sommar-OS","Summer Olympics")],['Winter',lt("Vinter-OS","Winter Olympics")]]){
   const button=document.createElement('button')
   button.type='button';button.value=value;button.textContent=title
@@ -68,11 +69,11 @@ export function mountGameDirectory({main,search,searchWrap,season,results,future
  function update(){
   if(getMode()!=='games'){
    delete main.dataset.gameView
-   filters.hidden=true;search.placeholder=originalPlaceholder
+   filters.hidden=true;if(search.placeholder===gamePlaceholder)search.placeholder=originalPlaceholder
    return
   }
   main.dataset.gameView='directory'
-  filters.hidden=false;search.placeholder=lt("Sök värdstad eller år","Search host city or year")
+  filters.hidden=false;search.placeholder=gamePlaceholder
   for(const b of filters.children)b.setAttribute('aria-pressed',String(season.value===b.value))
   const games=getGames()
   if(games.length)results.replaceChildren(grid(games))

@@ -13,3 +13,6 @@
 .v2 .stat-menu{display:none}
 .v2 main[data-nav3-view=comparisons] .os-compare-slot:not([hidden]){display:block}
 @media(max-width:600px){.v2 .nav3-country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v2 .nav3-country-grid button{font-size:13px;padding:8px;gap:6px}}
+
+/* The country directory has no redundant blue bar under its contextual menu. */
+.v2 main.nav3-country-directory #sectionTop{border-top:0;border-bottom:1px solid #dce1e7}

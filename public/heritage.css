@@ -198,3 +198,8 @@ main .heritage-source-group p,main .heritage-source-group ul{margin:4px 0;color:
 main .heritage-source-group ul{padding-left:20px}
 main .heritage-visually-hidden,main #oddTimelineCount,main .sport-group small{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap!important;border:0!important}
 @media(max-width:760px){main article{grid-template-areas:"heading" "media" "copy" "results" "steps"}main .heritage-result-deck{gap:12px}main .heritage-result-deck details>summary{padding:11px 14px;font-size:17px}main .heritage-result-deck .history-table,main .heritage-result-deck .archive-data table{font-size:13px}main .heritage-result-deck td,main .heritage-result-deck th{padding:8px 7px}main .archive-tools{flex-wrap:wrap}}
+
+/* Match the selected tab to MedalScope while preserving the historical archive's editorial paper typography. */
+main .odd-view-nav{gap:8px;padding:4px 0}
+main .odd-view-nav button{min-height:44px;padding:10px 14px;margin:0;border:1px solid transparent;border-radius:4px;text-align:center}
+main .odd-view-nav button[aria-pressed=true],main .odd-view-nav button[aria-pressed=true]:hover{background:#0c1c30;color:#fff;border-color:#0c1c30;text-decoration:none}
