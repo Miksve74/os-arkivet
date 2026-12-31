@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Create uniform 16:9 sport film display copies, with originals never overwritten.
+
+Owner-approved 2026-12-31: smooth panoramic widening confined to outer edges;
+keep central region unchanged and every source frame, no crop, no added audio.
+Run locally with ffmpeg/ffprobe and numpy after each new approved original.
+`--check` verifies exact input/output/poster hashes, actual dimensions and timing.
+"""
+import argparse, hashlib, json, math, subprocess, tempfile
+from pathlib import Path
+from fractions import Fraction
+from concurrent.futures import ThreadPoolExecutor
+import numpy as np
+ROOT=Path(__file__).resolve().parents[1]/'public'
+TARGET=ROOT/'sport-motion-formats.mjs'
+PREFIX='// Uniform 16:9 display copies and matching first frames from approved original films.\n// Generated locally; original MP4 bytes and directory illustrations are unchanged.\nexport const sportMotionFormats=Object.freeze('
+MAX_BYTES=3_900_000
+METHOD='panorama-edge-v1'
+
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def probe(path):
+ return json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height,display_aspect_ratio,nb_frames,duration,r_frame_rate,avg_frame_rate,codec_name','-of','json',str(path)]))['streams'][0]
+def ratio(info):
+ w,h=info['width'],info['height'];a,b=map(int,(info.get('display_aspect_ratio') or f'{w}:{h}').split(':'));g=math.gcd(a,b);return a//g,b//g
+
+def maps(w,h,wd,hd,td):
+ # Existing library is 720px tall. Keep the centre scaled only by uniform
+ # source-height normalisation if a future film uses another resolution.
+ assert h==hd and w<wd, (w,h,wd,hd)
+ delta=(wd-w)/2;E=int(w*.22);L=E+delta;d0=2*E/L-1;assert d0>0
+ x=np.arange(wd,dtype=np.float64)
+ m=np.where(x<L,d0*x+(1-d0)*x*x/(2*L),x-delta)
+ r=wd-1-x;right=d0*r+(1-d0)*r*r/(2*L)
+ m=np.where(r<L,w-1-right,m);m=np.clip(np.rint(m),0,w-1).astype('>u2')
+ ym=np.broadcast_to(np.arange(h,dtype='>u2')[:,None],(hd,wd));xm=np.broadcast_to(m[None,:],(hd,wd))
+ # No folding/crop; all input x positions occur, monotonic map, central x identity.
+ assert (np.diff(m.astype(int))>=0).all() and set(m.astype(int))==set(range(w))
+ assert np.array_equal(m[math.ceil(L):math.floor(wd-L)].astype(int),np.rint(x[math.ceil(L):math.floor(wd-L)]-delta).astype(int))
+ for name,arr in [('xmap',xm),('ymap',ym)]:
+  p=td/(name+'.pgm');p.write_bytes(f'P5\n{wd} {hd}\n65535\n'.encode()+arr.astype('>u2').tobytes())
+
+def render(film,info,output):
+ w,h=info['width'],info['height'];frames=int(info['nb_frames']);duration=float(info['duration']);fr=info['r_frame_rate'];wd,hd=1280,720
+ output.parent.mkdir(parents=True,exist_ok=True)
+ with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
+  td=Path(tmp);maps(w,h,wd,hd,td)
+  args=['ffmpeg','-hide_banner','-loglevel','error','-filter_complex_threads','2','-i',str(film),'-loop','1','-framerate',fr,'-i',str(td/'xmap.pgm'),'-loop','1','-framerate',fr,'-i',str(td/'ymap.pgm'),'-filter_complex','[0:v]setsar=1[v];[v][1:v][2:v]remap[out]','-map','[out]','-frames:v',str(frames),'-an','-fps_mode','passthrough','-c:v','libx264','-threads','2','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart']
+  # The approved preview used CRF 20; Web display caps throughput so the
+  # app still loads only one compact file. Re-encode only when size necessitates.
+  rate=max(500,int((MAX_BYTES-150000)*8/duration/1000))
+  temporary=td/'out.mp4'
+  subprocess.run(args+['-crf','20','-maxrate',f'{rate}k','-bufsize',f'{rate*2}k','-y',str(temporary)],check=True)
+  if temporary.stat().st_size>MAX_BYTES:
+   # Prefer deterministic bounded bitrate with a fresh two-pass encode.
+   br=int(rate*.95);log=str(td/'pass');subprocess.run(args+['-b:v',f'{br}k','-pass','1','-passlogfile',log,'-f','null','-y','/dev/null'],check=True)
+   subprocess.run(args+['-b:v',f'{br}k','-pass','2','-passlogfile',log,'-y',str(temporary)],check=True)
+  assert temporary.stat().st_size<=MAX_BYTES,(film.name,temporary.stat().st_size)
+  di=probe(temporary);assert ratio(di)==(16,9) and int(di['nb_frames'])==frames,(film.name,di,info)
+  assert abs(float(di['duration'])-duration)<=max(.025,1/float(Fraction(info['avg_frame_rate']))+.001),(film.name,di,info)
+  output.parent.mkdir(parents=True,exist_ok=True);temporary.replace(output)
+
+def build_one(film,old,check):
+ info=probe(film);w,h=info['width'],info['height'];a,b=ratio(info);source='./'+film.relative_to(ROOT).as_posix();source_sha=sha(film)
+ display=film if (a,b)==(16,9) else ROOT/'sport-motion/wide'/film.name
+ poster=ROOT/'sport-motion/posters'/f'{film.stem}.webp';p=old.get(source)
+ original={'ratio':[a,b],'width':w,'height':h,'sha256':source_sha,'frames':int(info['nb_frames']),'duration':float(info['duration'])}
+ valid=isinstance(p,dict) and p.get('original')==original and p.get('method')==(METHOD if display!=film else 'original') and display.is_file() and poster.is_file() and p.get('displaySha256')==sha(display) and p.get('posterSha256')==sha(poster)
+ if not valid:
+  assert not check,f'Stale or missing display copy: {film.name}'
+  if display!=film: render(film,info,display)
+  poster.parent.mkdir(parents=True,exist_ok=True)
+  subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-i',str(display),'-frames:v','1','-vf','setsar=1','-c:v','libwebp','-quality','82','-y',str(poster)],check=True)
+ di=probe(display);pi=probe(poster);assert ratio(di)==(16,9) and (pi['width'],pi['height'])==(di['width'],di['height']);assert int(di['nb_frames'])==original['frames'];assert abs(float(di['duration'])-original['duration'])<=max(.025,1/float(Fraction(info['avg_frame_rate']))+.001)
+ assert sha(film)==source_sha and (display==film or display.stat().st_size<=MAX_BYTES)
+ print('PASS',film.name,f'{w}x{h}→{di["width"]}x{di["height"]}',original['frames'],f'{float(di["duration"]):.6f}s',display.stat().st_size,flush=True)
+ return source,{'method':METHOD if display!=film else 'original','original':original,'src':'./'+display.relative_to(ROOT).as_posix(),'width':di['width'],'height':di['height'],'displaySha256':sha(display),'poster':'./'+poster.relative_to(ROOT).as_posix(),'posterSha256':sha(poster)}
+
+def build(check=False,jobs=2):
+ old=json.JSONDecoder().raw_decode(TARGET.read_text().split('Object.freeze(',1)[1])[0] if TARGET.is_file() else {}
+ films=sorted((ROOT/'sport-motion').glob('*.mp4'))+[ROOT/'os-kollen-results-loop.mp4']
+ with ThreadPoolExecutor(max_workers=jobs) as pool: result=dict(pool.map(lambda f:build_one(f,old,check),films))
+ text=PREFIX+json.dumps(result,indent=2,ensure_ascii=False)+');\n'
+ if check:assert TARGET.read_text()==text,'Display format manifest drift'
+ else:TARGET.write_text(text)
+ print(f'PASS {len(result)} actual 16:9 display films, matching first frames, exact source hashes and frame counts',flush=True)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');p.add_argument('--jobs',type=int,default=2);args=p.parse_args();build(args.check,args.jobs)

@@ -1,8 +1,9 @@
 import {t} from './i18n.mjs';
 import {isHistoricalSport} from './sport-cards.mjs';
+import {sportMotionFormats} from './sport-motion-formats.mjs';
 
 // A sport must have its own owner-approved, silent film. Nothing is prefetched
-// on the home page or directory; retain the original still as the poster.
+// on the home page or directory. The detail hero uses the exact film first frame.
 export const sportMotion=Object.freeze({
   'Alpinism':'./sport-motion/alpinism.mp4',
   'Alpine Skiing':'./sport-motion/alpine-skiing.mp4',
@@ -42,11 +43,20 @@ export const sportMotion=Object.freeze({
   'Biathlon':'./sport-motion/biathlon.mp4',
   'Cricket':'./sport-motion/cricket.mp4'
 });
+// Use known display metadata, not loadedmetadata: no format jump at playback.
+export function sportMotionPresentation(sport){
+ const originalSrc=sportMotion[sport],format=sportMotionFormats[originalSrc];
+ if(!format)return null;
+ const {src,width,height,poster}=format;
+ return {src,ratio:'16 / 9',width,height,poster,originalSrc};
+}
 export function mountSportMotion(hero,sport){
- const src=sportMotion[sport],still=hero?.querySelector('img');
- if(!src||!still)return ()=>{};
- // A fixed 16:9 media box is reserved even before playback or on reduced-motion/data-saving devices.
- hero.classList.add('sp-hero-motion');
+ const presentation=sportMotionPresentation(sport),still=hero?.querySelector('img');
+ if(!presentation||!still)return ()=>{};
+ const {src,ratio,poster}=presentation;
+ // Reserve the same display frame before the first paint, even if motion is disabled.
+ hero.classList.add('sp-hero-motion');hero.style.setProperty('--sp-film-ratio',ratio);
+ if(still.getAttribute('src')!==poster)still.setAttribute('src',poster);
  const video=document.createElement('video');video.className='sp-hero-video';
  video.muted=true;video.defaultMuted=true;video.playsInline=true;video.setAttribute('muted','');video.setAttribute('playsinline','');
  video.preload='none';video.poster=still.getAttribute('src');video.disablePictureInPicture=true;video.controls=false;video.loop=false;video.setAttribute('aria-hidden','true');
@@ -82,5 +92,5 @@ export function mountSportMotion(hero,sport){
  const onVisibility=()=>document.hidden?stop():start();
  const onMotion=()=>reduce.matches?stop():start();
  document.addEventListener('visibilitychange',onVisibility);reduce.addEventListener?.('change',onMotion);
- return ()=>{disposed=true;observer?.disconnect();document.removeEventListener('visibilitychange',onVisibility);reduce.removeEventListener?.('change',onMotion);video.pause();video.removeAttribute('src');video.load();video.remove();control.remove();hero.classList.remove('sp-hero-motion');if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}};
+ return ()=>{disposed=true;observer?.disconnect();document.removeEventListener('visibilitychange',onVisibility);reduce.removeEventListener?.('change',onMotion);video.pause();video.removeAttribute('src');video.load();video.remove();control.remove();hero.classList.remove('sp-hero-motion');hero.style.removeProperty('--sp-film-ratio');if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}};
 }

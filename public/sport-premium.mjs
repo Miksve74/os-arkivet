@@ -1,7 +1,7 @@
 import {t,getLocale} from './i18n.mjs';
 import {exactSportEventAliases} from './sport-event-aliases.mjs';
 import {isHistoricalSport} from './sport-cards.mjs';
-import {mountSportMotion} from './sport-motion.mjs';
+import {mountSportMotion,sportMotionPresentation} from './sport-motion.mjs';
 
 // The certified archive stays unchanged. The original renderer remains an explicit fallback.
 export const premiumSportEnabled=sport=>typeof sport==='string'&&sport.trim().length>0;
@@ -124,8 +124,10 @@ export function createSportPremium(host,api){
   stopMotion();
   const d=state.data,first=state.options.at(-1),seasons=new Set(state.options.map(e=>e.season));
   const season=seasons.size>1?t('SOMMAR- OCH VINTER-OS','SUMMER AND WINTER OLYMPICS'):seasons.has('Winter')?t('VINTER-OS','WINTER OLYMPICS'):t('SOMMAR-OS','SUMMER OLYMPICS');
-  const img=api.photo(state.sport);
-  host.innerHTML='<div class="sp-breadcrumb"><button type="button" data-sp-back>'+t('Sporter','Sports')+'</button><span aria-hidden="true">/</span><span>'+esc(api.sport(state.sport))+'</span></div><header class="sp-hero">'+(img?'<img src="'+esc(img)+'" alt="" width="768" height="480" fetchpriority="high">':'')+'<div class="sp-hero-copy"><span class="sp-kicker">'+season+'</span><h1>'+esc(api.sport(state.sport))+'</h1><p>'+t('Sedan ','Since ')+esc(first.year)+' · '+state.options.length+' '+t('OS','Games')+'</p></div>'+(img?'<span class="sp-hero-credit" title="'+esc(isHistoricalSport(state.sport)?t('AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.','AI-generated period illustration, not an authentic historical photograph.'):t('AI-genererad illustration av sporten.','AI-generated illustration of the sport.'))+'">'+esc(isHistoricalSport(state.sport)?t('Historisk AI-bild','Historical AI image'):t('AI-illustration','AI illustration'))+'</span>':'')+'</header><nav class="sp-tabs" role="tablist" aria-label="'+t('Sportens innehåll','Sport sections')+'">'+tabs.map(k=>'<button type="button" role="tab" id="sp-tab-'+k+'" aria-controls="sp-panel" data-sp-tab="'+k+'" aria-selected="false" tabindex="-1">'+esc(tabLabel(k))+'</button>').join('')+'</nav><div class="sp-filters" id="sp-filters"></div><section id="sp-panel" class="sp-panel" role="tabpanel" aria-labelledby="sp-tab-overview" tabindex="-1"></section>';
+  const motion=sportMotionPresentation(state.sport),img=motion?.poster||api.photo(state.sport);
+  const heroClass=motion?'sp-hero sp-hero-motion':'sp-hero',heroStyle=motion?' style="--sp-film-ratio:'+esc(motion.ratio)+'"':'';
+  const imageWidth=motion?.width||768,imageHeight=motion?.height||480;
+  host.innerHTML='<div class="sp-breadcrumb"><button type="button" data-sp-back>'+t('Sporter','Sports')+'</button><span aria-hidden="true">/</span><span>'+esc(api.sport(state.sport))+'</span></div><header class="'+heroClass+'"'+heroStyle+'>'+(img?'<img src="'+esc(img)+'" alt="" width="'+imageWidth+'" height="'+imageHeight+'" fetchpriority="high">':'')+'<div class="sp-hero-copy"><span class="sp-kicker">'+season+'</span><h1>'+esc(api.sport(state.sport))+'</h1><p>'+t('Sedan ','Since ')+esc(first.year)+' · '+state.options.length+' '+t('OS','Games')+'</p></div>'+(img?'<span class="sp-hero-credit" title="'+esc(isHistoricalSport(state.sport)?t('AI-genererad tidstypisk illustration, inte ett autentiskt historiskt fotografi.','AI-generated period illustration, not an authentic historical photograph.'):t('AI-genererad illustration av sporten.','AI-generated illustration of the sport.'))+'">'+esc(isHistoricalSport(state.sport)?t('Historisk AI-bild','Historical AI image'):t('AI-illustration','AI illustration'))+'</span>':'')+'</header><nav class="sp-tabs" role="tablist" aria-label="'+t('Sportens innehåll','Sport sections')+'">'+tabs.map(k=>'<button type="button" role="tab" id="sp-tab-'+k+'" aria-controls="sp-panel" data-sp-tab="'+k+'" aria-selected="false" tabindex="-1">'+esc(tabLabel(k))+'</button>').join('')+'</nav><div class="sp-filters" id="sp-filters"></div><section id="sp-panel" class="sp-panel" role="tabpanel" aria-labelledby="sp-tab-overview" tabindex="-1"></section>';
   stopMotion=mountSportMotion(host.querySelector('.sp-hero'),state.sport);
   host.querySelector('[data-sp-back]').onclick=()=>api.back();
   const nav=host.querySelector('.sp-tabs');
