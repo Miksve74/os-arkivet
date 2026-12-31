@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "steinar-hoen-kompodden": ["Steinar Hoen om Bislett Games och internationell friidrott","Kompodden · Kommunikasjonsforeningen · Acast","Steinar Hoen on the Bislett Games and international athletics"],
+  "rune-hoydahl-gode-dager": ["Rune Høydahl om sin karriär inom mountainbike","Gode Dager · Acast","Rune Høydahl on his mountain biking career"],
+  "linn-kristin-riegelhuth-koren-gode-dager": ["Linn-Kristin Riegelhuth Koren om att växa upp som elitidrottare","Gode Dager · Acast","Linn-Kristin Riegelhuth Koren on growing up as an elite athlete"],
   "lara-hamilton-challenges-that-change-us": ["Lara Hamilton om skidalpinismen och vägen mot OS 2026","Challenges That Change Us · Ali Flynn · Acast","Lara Hamilton on ski mountaineering and her road to the 2026 Olympics"],
   "ann-kristin-aarones-typisk-uavgjort": ["Ann Kristin Aarønes om norsk damfotboll och VM-guldet 1995","Typisk Uavgjort · iÅlesund · Acast","Ann Kristin Aarønes on Norwegian women’s football and the 1995 World Cup title"],
   "mattias-ohlund-holmgren-moter": ["Mattias Öhlund om hockeykarriären, OS-guldet och livet i NHL","Holmgren Möter – Niklas Holmgren · Acast","Mattias Öhlund on his hockey career, Olympic gold and life in the NHL"],
