@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,993);
+assert.equal(Object.keys(englishEditorialById).length,1002);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -148,3 +148,7 @@ console.log('PASS seven Norwegian canoeing, luge, alpine, Nordic combined and sp
 // Eight exact NOR ice hockey profiles; preserve exact identity and used names.
 for(const [id,name,qid,dob,sports] of [["71873","Øivind Løsåmoen","Q8079200","1957-10-13",["Ice Hockey"]],["41153","Jørn Goldstein","Q6321619","1953-03-27",["Ice Hockey"]],["523","Trond Abrahamsen","Q3429646","1960-07-16",["Ice Hockey"]],["36586","Stephen Foyn","Q8837457","1959-06-23",["Ice Hockey"]],["83870","Geir Myhre","Q5530190","1954-04-07",["Ice Hockey"]],["55128","Roy Johansen","Q3430142","1960-04-27",["Ice Hockey"]],["69754","Sven Lien","Q7652028","1958-08-04",["Ice Hockey"]],["126218","Frank Vestreng","Q5490104","1961-08-19",["Ice Hockey"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS eight Norwegian ice hockey identities');
+
+// Nine exact NOR 1988–1998 profiles; preserve exact identity and used names.
+for(const [id,name,qid,dob,sports] of [["71865","Frode Løberg","Q977847","1963-01-23",["Biathlon"]],["86542","Håkon Nissen-Lie","Q21771463","1964-03-26",["Sailing"]],["106404","Erik Johan Sæbø","Q19372746","1964-12-14",["Cycling"]],["111597","Atle Skårdal","Q757346","1966-02-17",["Alpine Skiing"]],["10403","Øyvind Berg","Q329882","1971-03-10",["Ski Jumping"]],["114910","Bjørn Stenersen","Q2905225","1970-02-09",["Cycling"]],["121587","Anette Tønsberg","Q4761754","1970-04-02",["Speed Skating"]],["125355","Atle Vårvik","Q4816905","1965-12-12",["Speed Skating"]],["18307","Øystein Carlsen","Q8079316","1973-04-30",["Short Track Speed Skating"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS nine Norwegian 1988–1998 identities');
