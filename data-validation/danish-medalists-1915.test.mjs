@@ -6,7 +6,13 @@ import {englishEditorialById} from '../public/profile-editorial-en-batch2.mjs';
 const {cases,pins,hold}=JSON.parse(fs.readFileSync(new URL('./danish-medalists-1915.json',import.meta.url),'utf8'));
 const queue=JSON.parse(fs.readFileSync('name-audit/medalist-deletion-review-queue.json','utf8'));
 const gitHash=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
-for(const [path,sha] of Object.entries(pins))assert.equal(gitHash(fs.readFileSync(path)),sha,path);
+// The reviewed registry is append-only. Pin the exact historical 571 groups
+// rather than refusing all later, independently verified identity additions.
+for(const [path,sha] of Object.entries(pins)){
+ const raw=fs.readFileSync(path);if(path==='identity-agent/verified-merges.json'){
+  const r=JSON.parse(raw);assert(r.merges.length>=571);assert.equal(gitHash(Buffer.from(JSON.stringify({schema:r.schema,merges:r.merges.slice(0,571)},null,2)+'\n')),sha,path+' historical prefix');
+ }else assert.equal(gitHash(raw),sha,path);
+}
 const html=fs.readFileSync('public/index.html','utf8');
 const start=html.indexOf('const verifiedResultNames=');
 const end=html.indexOf('function buildPersonIndex(',start);

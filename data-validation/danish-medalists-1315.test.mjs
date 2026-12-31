@@ -7,7 +7,9 @@ const pins={"2008-summer-cycling":"6aee155081a4b05ddfecd405ebaec7292be689b4","20
 const gitHash=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 const certs=new Map();
 for(const [file,sha] of Object.entries(pins)){const b=fs.readFileSync('public/results/'+file+'-v1.json');assert.equal(gitHash(b),sha,file);certs.set(file,JSON.parse(b))}
-const raw=fs.readFileSync('identity-agent/verified-merges.json');assert.equal(gitHash(raw),'8cf7f73cb50b8100b13bd4236d74754c9211a030');
+// Keep the original 571 groups bit-pinned in their canonical serialized form;
+// subsequent verified groups may be appended, never rewrite the earlier ledger.
+const raw=fs.readFileSync('identity-agent/verified-merges.json');const oldRegistry=JSON.parse(raw);assert(oldRegistry.merges.length>=571);assert.equal(gitHash(Buffer.from(JSON.stringify({schema:oldRegistry.schema,merges:oldRegistry.merges.slice(0,571)},null,2)+'\n')),'8cf7f73cb50b8100b13bd4236d74754c9211a030');
 const registry=new Map(JSON.parse(raw).merges.map(p=>[p.canonicalId,p]));
 // Exact physical certificate rows are compared to independently reviewed career scopes.
 // No results, merge registry or raw source changed.

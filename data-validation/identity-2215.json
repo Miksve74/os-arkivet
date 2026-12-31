@@ -1,0 +1,612 @@
+{
+  "cases": [
+    {
+      "id": "138998",
+      "name": "Faith Kipyegon",
+      "sex": "F",
+      "sport": "Athletics",
+      "noc": "KEN",
+      "dob": "1994-01-10",
+      "qid": "Q3064656",
+      "oid": "127094",
+      "members": [
+        "59542",
+        "138998"
+      ],
+      "aliases": [
+        "Faith Chepngetich Kibiegon",
+        "Faith Chepngetich Kipyegon",
+        "Faith Chepng'etich Kipyegon",
+        "Kipyegon Faith Chepngetich"
+      ],
+      "primary": "https://worldathletics.org/athletes/-/14413305",
+      "primaryLabel": "World Athletics",
+      "evidence": "World Athletics athlete profile confirms date of birth and KEN; official 2012 heats and 2024 championship reports verify all five competing starts and four medals.",
+      "extra": [
+        [
+          "https://worldathletics.org/results/olympic-games/2012/the-xxx-olympic-games-6999193/women/1500-metres/round-1/result",
+          "Official London 2012 preliminary 1500 metres results verify the older identity, 4:08.78."
+        ],
+        [
+          "https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/paris-2024-olympics-report-women-1500m",
+          "Three consecutive Olympic golds 2016, 2020 and 2024 in the 1500 metres."
+        ],
+        [
+          "https://www.worldathletics.org/competitions/olympic-games/the-xxxiii-the-olympic-games-7153115/results/women/5000-metres/final/result",
+          "Paris 2024 5000 metres final silver, second place in 14:29.60."
+        ]
+      ],
+      "sv": [
+        "Faith Kipyegon debuterade vid OS i London 2012. Hon vann 1 500 meter i Rio 2016, Tokyo 2020 och Paris 2024, där hon även tog silver på 5 000 meter. Hon blev den första kvinnan att vinna tre raka olympiska guld i samma friidrottsgren på bana."
+      ],
+      "en": [
+        "Faith Kipyegon made her Olympic debut at London 2012. She won the 1500 metres at Rio 2016, Tokyo 2020 and Paris 2024, where she also took silver in the 5000 metres. She became the first woman to win three consecutive Olympic golds in the same track discipline."
+      ],
+      "certs": [
+        [
+          "2012-summer-athletics",
+          "59542",
+          "Athletics Women's 1,500 metres",
+          "Faith Kipyegon",
+          "KEN",
+          null,
+          "AC",
+          ""
+        ],
+        [
+          "2016-summer-athletics",
+          "59542",
+          "Athletics Women's 1,500 metres",
+          "Kipyegon Faith Chepngetich",
+          "KEN",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2020-summer-athletics",
+          "138998",
+          "Athletics 1,500 metres, Women",
+          "Faith Kipyegon",
+          "KEN",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2024-summer-athletics",
+          "138998",
+          "Athletics 1,500 metres, Women",
+          "Faith Kipyegon",
+          "KEN",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2024-summer-athletics",
+          "138998",
+          "Athletics 5,000 metres, Women",
+          "Faith Kipyegon",
+          "KEN",
+          2,
+          "OK",
+          "Silver"
+        ]
+      ],
+      "olympedia": "https://www.olympedia.org/athletes/127094",
+      "wikidata": "https://www.wikidata.org/wiki/Q3064656",
+      "raw": [
+        {
+          "name": "Faith Chepngetich Kibiegon",
+          "sex": "F",
+          "age": "18.0",
+          "height": "157.0",
+          "weight": "43.0",
+          "team": "Kenya",
+          "games": "2012 Summer",
+          "year": "2012",
+          "season": "Summer",
+          "city": "London",
+          "sport": "Athletics",
+          "event": "Athletics Women's 1,500 metres",
+          "medal": "",
+          "id": "59542",
+          "noc": "KEN"
+        },
+        {
+          "name": "Faith Chepngetich Kibiegon",
+          "sex": "F",
+          "age": "22.0",
+          "height": "157.0",
+          "weight": "43.0",
+          "team": "Kenya",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Athletics",
+          "event": "Athletics Women's 1,500 metres",
+          "medal": "Gold",
+          "id": "59542",
+          "noc": "KEN"
+        },
+        {
+          "name": "Faith Kipyegon",
+          "sex": "F",
+          "age": "26.0",
+          "height": "157.0",
+          "weight": "43.0",
+          "team": "KEN",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Athletics",
+          "event": "Athletics 1,500 metres, Women",
+          "medal": "Gold",
+          "id": "138998",
+          "noc": "KEN"
+        },
+        {
+          "name": "Faith Kipyegon",
+          "sex": "F",
+          "age": "30.0",
+          "height": "157.0",
+          "weight": "43.0",
+          "team": "KEN",
+          "games": "2024 Summer",
+          "year": "2024",
+          "season": "Summer",
+          "city": "Paris",
+          "sport": "Athletics",
+          "event": "Athletics 1,500 metres, Women",
+          "medal": "Gold",
+          "id": "138998",
+          "noc": "KEN"
+        },
+        {
+          "name": "Faith Kipyegon",
+          "sex": "F",
+          "age": "30.0",
+          "height": "157.0",
+          "weight": "43.0",
+          "team": "KEN",
+          "games": "2024 Summer",
+          "year": "2024",
+          "season": "Summer",
+          "city": "Paris",
+          "sport": "Athletics",
+          "event": "Athletics 5,000 metres, Women",
+          "medal": "Silver",
+          "id": "138998",
+          "noc": "KEN"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/127094",
+          "evidence": "Single Olympedia athlete, same exact date of birth and complete Olympic competing event scopes."
+        },
+        {
+          "url": "https://worldathletics.org/athletes/-/14413305",
+          "evidence": "World Athletics athlete profile confirms date of birth and KEN; official 2012 heats and 2024 championship reports verify all five competing starts and four medals."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q3064656",
+          "evidence": "Exact date of birth and Olympedia P8286 agree; English and Swedish article titles verified."
+        },
+        {
+          "url": "https://worldathletics.org/results/olympic-games/2012/the-xxx-olympic-games-6999193/women/1500-metres/round-1/result",
+          "evidence": "Official London 2012 preliminary 1500 metres results verify the older identity, 4:08.78."
+        },
+        {
+          "url": "https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/paris-2024-olympics-report-women-1500m",
+          "evidence": "Three consecutive Olympic golds 2016, 2020 and 2024 in the 1500 metres."
+        },
+        {
+          "url": "https://www.worldathletics.org/competitions/olympic-games/the-xxxiii-the-olympic-games-7153115/results/women/5000-metres/final/result",
+          "evidence": "Paris 2024 5000 metres final silver, second place in 14:29.60."
+        }
+      ]
+    },
+    {
+      "id": "145375",
+      "name": "Kenenisa Bekele",
+      "sex": "M",
+      "sport": "Athletics",
+      "noc": "ETH",
+      "dob": "1982-06-13",
+      "qid": "Q9119",
+      "oid": "105689",
+      "members": [
+        "9487",
+        "145375"
+      ],
+      "aliases": [
+        "Kenenisa Bekele Beyecha"
+      ],
+      "primary": "https://worldathletics.org/athletes/ethiopia/kenenisa-bekele-14181357",
+      "primaryLabel": "World Athletics",
+      "evidence": "World Athletics profile matches exact birth, ETH and track/marathon career. Paris official pre-race athlete biography records four Olympic medals and London fourth; official results lists Paris marathon rank39.",
+      "extra": [
+        [
+          "https://assets.aws.worldathletics.org/document/66b69c32e402659d478dd196.pdf#page=8",
+          "Paris Olympic marathon athlete biography verifies his 2004 10,000 gold and 5000 silver, 2008 double gold, 2012 10,000 fourth."
+        ],
+        [
+          "https://worldathletics.org/records/toplists/road-running/marathon/all/men/senior/2024?ageCategory=senior&bestResultsOnly=false&eventId=10229634&maxResultsByCountry=all&page=9&regionType=world",
+          "Official World Athletics 2024 toplist gives Kenenisa Bekele, date of birth, ETH and Paris 10 August 2024 result 2:12:24 rank39."
+        ]
+      ],
+      "sv": [
+        "Kenenisa Bekele vann 10 000 meter vid OS i Aten 2004 och tog dessutom silver på 5 000 meter. I Peking 2008 vann han båda distanserna. Efter fjärdeplatsen på 10 000 meter i London 2012 satsade han på maraton och återvände till OS i Paris 2024."
+      ],
+      "en": [
+        "Kenenisa Bekele won the 10,000 metres and took silver in the 5000 metres at Athens 2004. He won both distances at Beijing 2008. After fourth place in the 10,000 metres at London 2012, he moved into marathon running and returned to the Olympics at Paris 2024."
+      ],
+      "certs": [
+        [
+          "2004-summer-athletics",
+          "9487",
+          "Athletics Men's 10,000 metres",
+          "Kenenisa Bekele",
+          "ETH",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2004-summer-athletics",
+          "9487",
+          "Athletics Men's 5,000 metres",
+          "Kenenisa Bekele",
+          "ETH",
+          2,
+          "OK",
+          "Silver"
+        ],
+        [
+          "2008-summer-athletics",
+          "9487",
+          "Athletics Men's 10,000 metres",
+          "Kenenisa Bekele",
+          "ETH",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2008-summer-athletics",
+          "9487",
+          "Athletics Men's 5,000 metres",
+          "Kenenisa Bekele",
+          "ETH",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "2012-summer-athletics",
+          "9487",
+          "Athletics Men's 10,000 metres",
+          "Kenenisa Bekele",
+          "ETH",
+          4,
+          "OK",
+          ""
+        ],
+        [
+          "2024-summer-athletics",
+          "145375",
+          "Athletics Marathon, Men",
+          "Kenenisa Bekele",
+          "ETH",
+          39,
+          "OK",
+          ""
+        ]
+      ],
+      "olympedia": "https://www.olympedia.org/athletes/105689",
+      "wikidata": "https://www.wikidata.org/wiki/Q9119",
+      "raw": [
+        {
+          "name": "Kenenisa Bekele Beyecha",
+          "sex": "M",
+          "age": "22.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "Ethiopia",
+          "games": "2004 Summer",
+          "year": "2004",
+          "season": "Summer",
+          "city": "Athina",
+          "sport": "Athletics",
+          "event": "Athletics Men's 10,000 metres",
+          "medal": "Gold",
+          "id": "9487",
+          "noc": "ETH"
+        },
+        {
+          "name": "Kenenisa Bekele Beyecha",
+          "sex": "M",
+          "age": "22.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "Ethiopia",
+          "games": "2004 Summer",
+          "year": "2004",
+          "season": "Summer",
+          "city": "Athina",
+          "sport": "Athletics",
+          "event": "Athletics Men's 5,000 metres",
+          "medal": "Silver",
+          "id": "9487",
+          "noc": "ETH"
+        },
+        {
+          "name": "Kenenisa Bekele Beyecha",
+          "sex": "M",
+          "age": "26.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "Ethiopia",
+          "games": "2008 Summer",
+          "year": "2008",
+          "season": "Summer",
+          "city": "Beijing",
+          "sport": "Athletics",
+          "event": "Athletics Men's 10,000 metres",
+          "medal": "Gold",
+          "id": "9487",
+          "noc": "ETH"
+        },
+        {
+          "name": "Kenenisa Bekele Beyecha",
+          "sex": "M",
+          "age": "26.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "Ethiopia",
+          "games": "2008 Summer",
+          "year": "2008",
+          "season": "Summer",
+          "city": "Beijing",
+          "sport": "Athletics",
+          "event": "Athletics Men's 5,000 metres",
+          "medal": "Gold",
+          "id": "9487",
+          "noc": "ETH"
+        },
+        {
+          "name": "Kenenisa Bekele Beyecha",
+          "sex": "M",
+          "age": "30.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "Ethiopia",
+          "games": "2012 Summer",
+          "year": "2012",
+          "season": "Summer",
+          "city": "London",
+          "sport": "Athletics",
+          "event": "Athletics Men's 10,000 metres",
+          "medal": "",
+          "id": "9487",
+          "noc": "ETH"
+        },
+        {
+          "name": "Kenenisa Bekele",
+          "sex": "M",
+          "age": "42.0",
+          "height": "165.0",
+          "weight": "56.0",
+          "team": "ETH",
+          "games": "2024 Summer",
+          "year": "2024",
+          "season": "Summer",
+          "city": "Paris",
+          "sport": "Athletics",
+          "event": "Athletics Marathon, Men",
+          "medal": "",
+          "id": "145375",
+          "noc": "ETH"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/105689",
+          "evidence": "Single Olympedia athlete, same exact date of birth and complete Olympic competing event scopes."
+        },
+        {
+          "url": "https://worldathletics.org/athletes/ethiopia/kenenisa-bekele-14181357",
+          "evidence": "World Athletics profile matches exact birth, ETH and track/marathon career. Paris official pre-race athlete biography records four Olympic medals and London fourth; official results lists Paris marathon rank39."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q9119",
+          "evidence": "Exact date of birth and Olympedia P8286 agree; English and Swedish article titles verified."
+        },
+        {
+          "url": "https://assets.aws.worldathletics.org/document/66b69c32e402659d478dd196.pdf#page=8",
+          "evidence": "Paris Olympic marathon athlete biography verifies his 2004 10,000 gold and 5000 silver, 2008 double gold, 2012 10,000 fourth."
+        },
+        {
+          "url": "https://worldathletics.org/records/toplists/road-running/marathon/all/men/senior/2024?ageCategory=senior&bestResultsOnly=false&eventId=10229634&maxResultsByCountry=all&page=9&regionType=world",
+          "evidence": "Official World Athletics 2024 toplist gives Kenenisa Bekele, date of birth, ETH and Paris 10 August 2024 result 2:12:24 rank39."
+        }
+      ]
+    },
+    {
+      "id": "142153",
+      "name": "Leonie Beck",
+      "sex": "F",
+      "sport": "Swimming",
+      "noc": "GER",
+      "dob": "1997-05-27",
+      "qid": "Q26260726",
+      "oid": "130415",
+      "members": [
+        "9176",
+        "142153"
+      ],
+      "aliases": [
+        "Leonie Antonia Beck"
+      ],
+      "primary": "https://www.teamdeutschland.de/team/details/leonie-antonia-beck",
+      "primaryLabel": "Team Deutschland",
+      "evidence": "German NOC uses full name Leonie Antonia Beck with exact birth date and all three Olympic Games. European Aquatics and her own account explicitly link Rio pool swimming to Tokyo marathon; Olympedia and 2024 NOC confirm Paris.",
+      "extra": [
+        [
+          "https://europeanaquatics.org/doha-2024-open-water-champion-leonie-beck-steps-up-paris-preparations/",
+          "European Aquatics verifies Rio 25th 800 metres freestyle and Tokyo 5th 10km marathon."
+        ],
+        [
+          "https://www.usaswimming.org/docs/default-source/timesdocuments/meet-results/olympic-games/2016-olympic-games.pdf#page=27",
+          "Official Rio result book gives BECK Leonie Antonia GER rank25 in the 800 metres freestyle."
+        ],
+        [
+          "https://leonie-beck.de/ueber-mich",
+          "Athlete herself describes first Games in 2016 pool and second Tokyo 2020 in open water."
+        ],
+        [
+          "https://www.worldaquatics.com/athletes/1000669/leonie-beck/",
+          "World Aquatics same identity covers pool and open water."
+        ]
+      ],
+      "sv": [
+        "Leonie Beck simmade 800 meter frisim vid OS i Rio 2016 och bytte därefter till öppet vatten. På 10 kilometer blev hon femma i Tokyo 2020 och nia i Paris 2024. Vid VM 2023 i Fukuoka vann hon både fem och tio kilometer."
+      ],
+      "en": [
+        "Leonie Beck swam the 800 metres freestyle at Rio 2016 before switching to open water. In the 10-kilometre marathon she finished fifth at Tokyo 2020 and ninth at Paris 2024. At the 2023 World Championships in Fukuoka, she won both the five- and ten-kilometre races."
+      ],
+      "certs": [
+        [
+          "2016-summer-swimming",
+          "9176",
+          "Swimming Women's 800 metres Freestyle",
+          "Leonie Antonia Beck",
+          "GER",
+          null,
+          "AC",
+          ""
+        ],
+        [
+          "2020-summer-swimming",
+          "142153",
+          "Marathon Swimming 10 kilometres, Women",
+          "Leonie Beck",
+          "GER",
+          5,
+          "OK",
+          ""
+        ],
+        [
+          "2024-summer-swimming",
+          "142153",
+          "Marathon Swimming 10 kilometres, Women",
+          "Leonie Beck",
+          "GER",
+          9,
+          "OK",
+          ""
+        ]
+      ],
+      "olympedia": "https://www.olympedia.org/athletes/130415",
+      "wikidata": "https://www.wikidata.org/wiki/Q26260726",
+      "raw": [
+        {
+          "name": "Leonie Antonia Beck",
+          "sex": "F",
+          "age": "19.0",
+          "height": "184.0",
+          "weight": "62.0",
+          "team": "Germany",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Swimming",
+          "event": "Swimming Women's 800 metres Freestyle",
+          "medal": "",
+          "id": "9176",
+          "noc": "GER"
+        },
+        {
+          "name": "Leonie Beck",
+          "sex": "F",
+          "age": "23.0",
+          "height": "184.0",
+          "weight": "62.0",
+          "team": "GER",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Swimming",
+          "event": "Marathon Swimming 10 kilometres, Women",
+          "medal": "",
+          "id": "142153",
+          "noc": "GER"
+        },
+        {
+          "name": "Leonie Beck",
+          "sex": "F",
+          "age": "27.0",
+          "height": "184.0",
+          "weight": "62.0",
+          "team": "GER",
+          "games": "2024 Summer",
+          "year": "2024",
+          "season": "Summer",
+          "city": "Paris",
+          "sport": "Swimming",
+          "event": "Marathon Swimming 10 kilometres, Women",
+          "medal": "",
+          "id": "142153",
+          "noc": "GER"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/130415",
+          "evidence": "Single Olympedia athlete, same exact date of birth and complete Olympic competing event scopes."
+        },
+        {
+          "url": "https://www.teamdeutschland.de/team/details/leonie-antonia-beck",
+          "evidence": "German NOC uses full name Leonie Antonia Beck with exact birth date and all three Olympic Games. European Aquatics and her own account explicitly link Rio pool swimming to Tokyo marathon; Olympedia and 2024 NOC confirm Paris."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q26260726",
+          "evidence": "Exact date of birth and Olympedia P8286 agree; English and Swedish article titles verified."
+        },
+        {
+          "url": "https://europeanaquatics.org/doha-2024-open-water-champion-leonie-beck-steps-up-paris-preparations/",
+          "evidence": "European Aquatics verifies Rio 25th 800 metres freestyle and Tokyo 5th 10km marathon."
+        },
+        {
+          "url": "https://www.usaswimming.org/docs/default-source/timesdocuments/meet-results/olympic-games/2016-olympic-games.pdf#page=27",
+          "evidence": "Official Rio result book gives BECK Leonie Antonia GER rank25 in the 800 metres freestyle."
+        },
+        {
+          "url": "https://leonie-beck.de/ueber-mich",
+          "evidence": "Athlete herself describes first Games in 2016 pool and second Tokyo 2020 in open water."
+        },
+        {
+          "url": "https://www.worldaquatics.com/athletes/1000669/leonie-beck/",
+          "evidence": "World Aquatics same identity covers pool and open water."
+        }
+      ]
+    }
+  ],
+  "pins": {
+    "2012-summer-athletics": "2e22b27bb3755db8e89bf7b9127f05ecbfa8f9fc",
+    "2016-summer-athletics": "447c12aba4a3d129bc1631e13a3bb2b864c0389e",
+    "2020-summer-athletics": "e1b10ee1d56222add9be726ef2eaf52ea46f3d49",
+    "2024-summer-athletics": "a10cbe1248909a7ec847b3b855c5dd40bb386ddc",
+    "2004-summer-athletics": "21f59267f704b3c8f48a429ac70ac86f44b4d501",
+    "2008-summer-athletics": "fcf3248f5fa6437a38940d8c9e8ddfafd65f6c5d",
+    "2016-summer-swimming": "42e2ee0256740b3e4981362745b9654144ac303d",
+    "2020-summer-swimming": "41c63435f9f81b575db7e4bd38c34c0636e31d3f",
+    "2024-summer-swimming": "e694595276531cacaf79001c73821eec1d8f5fbe"
+  }
+}
