@@ -193,6 +193,14 @@ function bindCountryPicker(picker,search,country){
  search.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const q=norm(search.value.trim());if(!q){choose('');return}const hits=countryOptions.filter(o=>o.value&&matchesCountry(o,q));const exact=hits.find(o=>norm(countryName(o.value))===q||norm(osDisplayCountry(o.value))===q||norm(o.value)===q);if(exact||hits.length===1)choose((exact||hits[0]).value);else picker.focus();}else if(e.key==='ArrowDown'){e.preventDefault();picker.focus();}else if(e.key==='Escape'){search.value='';rebuild();}};
  picker.onchange=()=>choose(picker.value);
 }
+function rankingPresentation({season,year,sport,order,total,limit}){
+ const games=season==='Summer'?osUi('Sommar-OS','Summer Olympics'):season==='Winter'?osUi('Vinter-OS','Winter Olympics'):osUi('Sommar- och vinter-OS','Summer and Winter Olympics');
+ const rule=order==='gold'?osUi('Guld, därefter silver och brons.','Gold, then silver and bronze.'):osUi('Totalt antal medaljer, därefter guld, silver och brons.','Total medals, then gold, silver and bronze.');
+ const note=[games,year,sport?osDisplaySport(sport):'',rule].filter(Boolean).join(' · ')+' '+osUi('Lika resultat delar placering. Medaljdata kvalitetssäkras fortfarande.','Tied results share a rank. Medal data continues to be verified.');
+ const format=new Intl.NumberFormat(osLocaleEnglish()?'en-GB':'sv-SE');
+ const noun=total===1?osUi('medaljör','medallist'):osUi('medaljörer','medallists');
+ return {note,count:format.format(total)+' '+noun+' · '+osUi('visar','showing')+' '+format.format(Math.min(limit,total))};
+}
 function renderRankings(){
  const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value,terms=nameQueryTerms($('q').value);
  const key=JSON.stringify([country,season,year,sport,terms,rankingOrder]);
@@ -202,8 +210,9 @@ function renderRankings(){
  for(const b of $('rankingTools').querySelectorAll('[data-rank-order]')){const active=b.dataset.rankOrder===rankingOrder;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));b.onclick=()=>{rankingOrder=b.dataset.rankOrder;limit=60;show()}}
  bindCountryPicker($('rankCountry'),$('rankCountryQuery'),country);
  $('heading').innerHTML=(country?flagHTML(country,true)+esc(osDisplayCountry(country))+' – ':'')+osUi('Mest framgångsrika olympier','Most successful Olympians')+(sport?' · '+esc(osDisplaySport(sport)):'');
- $('rankNote').textContent=(season?t(season)+'-OS':'Sommar- och vinter-OS')+(year?' · '+year:'')+(sport?' · '+osDisplaySport(sport):'')+' · '+(rankingOrder==='gold'?'Guld, därefter silver och brons.':'Totalt antal medaljer, därefter guld, silver och brons.')+' Lika resultat delar placering. Medaljdata kvalitetssäkras fortfarande.';
- $('count').textContent=list.length.toLocaleString('sv-SE')+' medaljörer · visar '+Math.min(limit,list.length);
+ const labels=rankingPresentation({season,year,sport,order:rankingOrder,total:list.length,limit});
+ $('rankNote').textContent=labels.note;
+ $('count').textContent=labels.count;
  $('results').innerHTML=list.length?'<table class="rankingTable athleteSportTable"><thead><tr><th>#</th><th>Idrottare</th><th>Sport</th><th class="rankNumber">OS</th><th class="rankNumber" title="Guld">🥇</th><th class="rankNumber" title="Silver">🥈</th><th class="rankNumber" title="Brons">🥉</th><th class="rankNumber">Totalt</th></tr></thead><tbody>'+list.slice(0,limit).map(p=>'<tr tabindex="0" data-person-id="'+esc(p.id)+'"><td>'+p.rank+'</td><td><span class="rankAthlete">'+p.nocs.map(c=>flagHTML(c)).join('')+esc(p.name)+'</span></td>'+athleteSportCell(p.id,country)+'<td class="rankNumber">'+p.games+'</td><td class="rankNumber">'+p.g+'</td><td class="rankNumber">'+p.s+'</td><td class="rankNumber">'+p.b+'</td><td class="rankNumber rankTotal">'+p.total+'</td></tr>').join('')+'</tbody></table>':'Inga medaljörer för valda filter.';
  for(const tr of $('results').querySelectorAll('[data-person-id]')){tr.onclick=()=>openPersonById(tr.dataset.personId);tr.onkeydown=e=>{if(e.key==='Enter')tr.click()}}
  $('more').hidden=list.length<=limit;
