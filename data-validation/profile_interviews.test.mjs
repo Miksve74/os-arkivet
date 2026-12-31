@@ -760,7 +760,7 @@ const {validLibsynEmbed,WILLIS_LIBSYN_EMBED}=await import('../public/profile-int
 const media2030=[{"id":"140681","name":"Xiyu Lin","qid":"Q18821588","sport":"Golf","noc":"CHN","birth":"1996-02-25","old":"70003","slug":"xiyu-lin-golfs-next-gen","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","en":"Xiyu Lin on her Olympic career and opening doors for young golfers","source":"Golf’s Next GEN · AJGA · Podbean","provider":"podbean","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"},{"id":"138231","name":"Nick Willis","qid":"Q9112","sport":"Athletics","noc":"NZL","birth":"1983-04-25","old":"130734","slug":"nick-willis-physical-performance-rio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","en":"Nick Willis on his Olympic 1500 metres bronze at Rio 2016","source":"The Physical Performance Show · Libsyn","provider":"libsyn","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}];
 
 assert.equal(WILLIS_LIBSYN_EMBED,media2030[1].embed);
-assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,7);
+assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,9);
 for(const wrong of [WILLIS_LIBSYN_EMBED.replace('4919436','1'),WILLIS_LIBSYN_EMBED.replace('height/90','height/180'),WILLIS_LIBSYN_EMBED.replace('html5-player.libsyn.com','evil.example'),WILLIS_LIBSYN_EMBED.replace('https:','http:'),WILLIS_LIBSYN_EMBED+'?x=1',WILLIS_LIBSYN_EMBED+'#x',WILLIS_LIBSYN_EMBED.replace('html5-player.','user@html5-player.'),null]) {assert(!validLibsynEmbed(wrong));assert(!validAudioEmbed(wrong));}
 for(const {id,qid,old,sport,noc,birth,slug,source,provider,embed} of media2030){
  const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
@@ -928,3 +928,20 @@ for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='podbean')assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Silivaș/Baugé original embeds, identity and lazy open/close/abort');
+
+// Publisher-original two distinct US ski mountaineering episodes.
+const media0130=[{"id":"149114","name":"Anna Gibson","qid":"Q136384620","sport":"Ski Mountaineering","noc":"USA","birth":"1999-05-07","slug":"anna-gibson-cam-smith-freetrail-olympic","title":"Anna Gibson och Cam Smith inför skidalpinismens OS-debut 2026","en":"Anna Gibson and Cam Smith ahead of ski mountaineering’s Olympic debut in 2026","source":"The Freetrail Podcast · Dylan Bowman · Libsyn","language":"Engelska","duration":"1 tim 13 min","provider":"libsyn","embed":"https://html5-player.libsyn.com/embed/episode/id/39998740/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"},{"id":"149099","name":"Cam Smith","qid":"Q137714385","sport":"Ski Mountaineering","noc":"USA","birth":"1995-09-18","slug":"cam-smith-freetrail-mountain","title":"Cam Smith om sin väg in i skidalpinism och bergslöpning","en":"Cam Smith on his path into ski mountaineering and mountain running","source":"The Freetrail Podcast · Dylan Bowman · Libsyn","language":"Engelska","duration":"1 tim 17 min","provider":"libsyn","embed":"https://html5-player.libsyn.com/embed/episode/id/22132562/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}];
+
+const {GIBSON_SMITH_LIBSYN_EMBED,CAM_SMITH_LIBSYN_EMBED}=await import('../public/profile-interviews.mjs');
+assert.equal(GIBSON_SMITH_LIBSYN_EMBED,media0130[0].embed);assert.equal(CAM_SMITH_LIBSYN_EMBED,media0130[1].embed);
+for(const wrong of [GIBSON_SMITH_LIBSYN_EMBED.replace('39998740','1'),CAM_SMITH_LIBSYN_EMBED.replace('22132562','1'),CAM_SMITH_LIBSYN_EMBED+'?x=1'])assert(!validAudioEmbed(wrong));
+for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media0130){
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert(!validPodbeanEmbed(embed));assert(validLibsynEmbed(embed));assert(!validAcastEmbed(embed));assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Gibson/Smith distinct original embeds, identity and lazy open/close/abort');

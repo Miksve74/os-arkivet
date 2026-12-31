@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "anna-gibson-cam-smith-freetrail-olympic": ["Anna Gibson och Cam Smith inför skidalpinismens OS-debut 2026","The Freetrail Podcast · Dylan Bowman · Libsyn","Anna Gibson and Cam Smith ahead of ski mountaineering’s Olympic debut in 2026"],
+  "cam-smith-freetrail-mountain": ["Cam Smith om sin väg in i skidalpinism och bergslöpning","The Freetrail Podcast · Dylan Bowman · Libsyn","Cam Smith on his path into ski mountaineering and mountain running"],
   "daniela-silivas-dance-dad-la28": ["Daniela Silivaș om gymnastiken, Seoul 1988 och vägen till OS-gulden","Dance Dad with John Corella · Podbean","Daniela Silivaș on gymnastics, Seoul 1988 and the road to Olympic gold"],
   "gregory-bauge-glad-one": ["Grégory Baugé om bancyklingen och övergången från medaljör till tränare","The GLAD ONE Podcast · Acast","Grégory Baugé on track cycling and his transition from medallist to coach"],
   "mads-kaggestad-ella-gjomle-antidoping": ["Mads Kaggestad och Ella Gjømle Berg om utövarperspektivet på antidopning","Antidoping Norge · Antidoping-podden · Acast","Mads Kaggestad and Ella Gjømle Berg on athletes’ perspectives on anti-doping"],
