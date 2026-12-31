@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "rikke-horlykke-handbold-legenderne": ["Rikke Hørlykke om OS-guldet 2004 och handbollskarriärens höjdpunkter och motgångar","Håndbold Legenderne · Lars Rasmussen/Pluto TV · Acast","Rikke Hørlykke on Olympic gold in 2004 and the highs and lows of her handball career"],
+  "camilla-andersen-duften-af-harpiks": ["Camilla Andersen om vägen till landslaget och handbollens stora mästerskap","Duften af Harpiks · Radioteket · Libsyn","Camilla Andersen on her path to the national team and handball’s major championships"],
+  "josephine-touray-duften-af-harpiks": ["Josephine Touray om OS 2004 och minnen från handbollskarriären","Duften af Harpiks · Radioteket · Libsyn","Josephine Touray on the 2004 Olympics and memories from her handball career"],
+  "jesper-noddesbo-duften-af-harpiks": ["Jesper Nøddesbo om handbollskarriären och tiden i Barcelona","Duften af Harpiks · Radioteket · Libsyn","Jesper Nøddesbo on his handball career and time at Barcelona"],
   "rene-holten-poulsen-den-nye-standard": ["René Holten Poulsen om motivation och verkligheten bakom elitidrotten","Den Nye Standard · Acast","René Holten Poulsen on motivation and the reality of elite sport"],
   "hans-lindberg-handbold-legenderne": ["Hans Lindberg om handbollskarriären och livet i landslaget","Håndbold Legenderne · Lars Rasmussen/Pluto TV · Acast","Hans Lindberg on his handball career and life with the national team"],
   "karin-mortensen-duften-af-harpiks": ["Karin Mortensen om landslagsdebuten och OS-gulden 2000 och 2004","Duften af Harpiks · Radioteket · Libsyn","Karin Mortensen on her national team debut and Olympic golds in 2000 and 2004"],

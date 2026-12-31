@@ -48,6 +48,23 @@ const profiles=new Function(profilesSource.replaceAll('export ','')+';return top
 const {frontProfilePatches}=require('./front_profile_patches.cjs');
 const effectivePatches=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
 const nameAudit=api.applyResultNameCorrections(records,effectivePatches);
+// Four exact Danish handball media profiles: every raw identity scope and physical certified row.
+for(const c of require('./danish-media-1530.json').cases){
+ const rows=records.filter(r=>r.id===c.id);
+ assert.equal(rows.length,c.rows.length,c.id);
+ assert(!nameAudit.unresolved.includes(c.id),c.id);
+ assert(rows.every(r=>r.name===c.name&&r.originalName===c.orig&&r.noc==='DEN'&&r.team==='Denmark'&&r.sport==='Handball'&&r.season==='Summer'),c.id);
+ assert(c.aliases.every(a=>rows.every(r=>r.nameAliases.includes(a))),c.id);
+ assert.equal(profiles[c.id].qid,c.qid,c.id);
+ for(const [file,id,event,certName,rank,medal] of c.rows){
+  const rr=rows.filter(r=>r.year===file.slice(0,4)&&r.event===event);
+  assert.equal(rr.length,1,id);assert.equal(rr[0].medal,medal,id);
+  const cert=JSON.parse(fs.readFileSync('public/results/'+file+'-v1.json'));
+  const cr=cert.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);
+  assert.equal(cr.length,1,id);assert.deepEqual([cr[0].name,cr[0].noc,cr[0].rank,cr[0].status,cr[0].medal],[certName,'DEN',rank,'OK',medal],id);
+ }
+}
+
 // Three Canadian 2002 curling medalists, exact original source and independent identity.
 for(const c of require('./canadian-curling-media-1430.json').cases){
  const rows=records.filter(r=>r.id===c.id);assert.equal(rows.length,1,c.id);
