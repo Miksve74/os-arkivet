@@ -331,7 +331,7 @@ function updateSection(){
   lastContext=section;contextual.replaceChildren()
   for(const [key,label] of sections[section]||[]){
    const b=document.createElement(key==='forgotten'?'a':'button');b.textContent=label
-   if(key==='forgotten')b.href='./udda-os-grenar.html';else {b.type='button';b.dataset.go=key}
+   if(key==='forgotten')b.href='./udda-os-grenar.html?lang='+getLocale();else {b.type='button';b.dataset.go=key}
    contextual.append(b)
   }
  }

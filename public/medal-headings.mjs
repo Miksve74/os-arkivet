@@ -71,7 +71,7 @@ export function attachMedalHeadings(doc=document){
  let scheduled=false
  function schedule(row){if(row)pending.add(row)}
  function collect(node){
-  if(node.nodeType!==1)return
+  if(node?.nodeType!==1)return
   const head=node.closest('thead')
   if(head){for(const row of head.rows)schedule(row);return}
   for(const row of node.querySelectorAll('thead tr'))schedule(row)
