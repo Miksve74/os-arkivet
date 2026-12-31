@@ -33,6 +33,19 @@ export function rankSportPeople(rows,identity,summarize){
 // IOC: https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-programme-of-the-Olympic-Winter-Games.pdf
 // FIS: https://www.fis-ski.com/alpine-skiing/news/2025-26/swiss-delight-as-von-allmen-and-nef-win-team-combined-olympic-title
 // FIS: https://www.fis-ski.com/alpine-skiing/news/2021-22/beijing-2022-johannes-strolz-wins-alpine-combined-and-creates-olympic-history
+// Reviewed Olympic honorary prizes, not competitive climbing events.
+// The requested original Wikipedia article is linked only on this history tab.
+export const alpinismHistory=Object.freeze({
+ reference:"https://en.wikipedia.org/wiki/Alpinism_at_the_Olympic_Games",
+ milestones:[
+  ["1924","Deltagarna i 1922 års Everestexpedition hedrades med olympiskt guld vid avslutningen i Chamonix.","Members of the 1922 Everest expedition were honoured with Olympic gold at the closing ceremony in Chamonix."],
+  ["1928","Inget alpinismpris delades ut.","No alpinism prize was awarded."],
+  ["1932","Franz och Toni Schmid fick guld för den första bestigningen av Matterhorns nordvägg 1931. Toni tilldelades sitt pris postumt.","Franz and Toni Schmid received gold for the first ascent of the Matterhorn's north face in 1931. Toni's award was posthumous."],
+  ["1936","Günter och Hettie Dyhrenfurth från Schweiz fick det sista alpinismguldet för sina Himalayaexpeditioner. Hettie hade nått 7 442 meter 1934.","Günter and Hettie Dyhrenfurth of Switzerland received the last alpinism gold for their Himalayan expeditions. Hettie had reached 7,442 metres in 1934."],
+  ["1946","IOK tog bort alpinismpriset från OS-programmet.","The IOC removed the alpinism prize from the Olympic programme."]
+ ],
+ sources:["https://www.olympedia.org/results/900027","https://www.olympedia.org/editions/10/sports/APN","https://www.olympedia.org/results/900056","https://www.olympedia.org/results/900062","https://www.olympedia.org/editions/11/sports/APN"]
+});
 export const alpineHistory=Object.freeze({
  paragraphs:[
  ['Alpin skidåkning växte fram i Alperna under det tidiga 1900-talet, när skidåkning utför utvecklades från färdsätt till tävlingssport. Den brittiske pionjären Arnold Lunn bidrog till att forma slalomen och driva frågan om en plats på det olympiska programmet. De första alpina världsmästerskapen hölls i Mürren 1931. Fem år senare gjorde sporten OS-debut i Garmisch-Partenkirchen, där både kvinnor och män tävlade i kombination av störtlopp och slalom.','Alpine skiing emerged in the Alps in the early twentieth century as downhill skiing developed from a means of travel into a competitive sport. British pioneer Arnold Lunn helped shape slalom racing and campaigned for Olympic inclusion. The first Alpine World Championships were held in Mürren in 1931. Five years later the sport made its Olympic debut at Garmisch-Partenkirchen, where men and women competed in a combination of downhill and slalom.'],
@@ -227,7 +240,21 @@ export function createSportPremium(host,api){
   const s=scope();panel.innerHTML=title(t('Olympisk historia','Olympic history'))+'<div class="sp-history"></div><div class="sp-history-stat"></div>';
   const content=panel.querySelector('.sp-history'),stats=panel.querySelector('.sp-history-stat');
   content.innerHTML=api.historyHTML(state.sport,s.year,s.season);const details=content.querySelector('details');if(details)details.open=true;
-  const simplifyHistory=()=>{if(state.sport!=='Alpine Skiing')return;const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.alpineEditorial)return;editorial.dataset.alpineEditorial='1';
+  const simplifyHistory=()=>{
+   if(state.sport==='Alpinism'){
+    const editorial=content.querySelector('.historyContent');
+    if(!editorial||editorial.dataset.alpinismEditorial)return;
+    editorial.dataset.alpinismEditorial='1';
+    const intro=editorial.querySelector(':scope > p');
+    if(intro){
+     const link=document.createElement('a');link.className='sp-history-reference';link.href=alpinismHistory.reference;link.target='_blank';link.rel='noopener noreferrer';link.dataset.noTranslate='';
+     link.innerHTML='<span>'+esc(t('Läs mer: Alpinism vid OS','Read more: Alpinism at the Olympic Games'))+'</span><span class="sp-history-reference-source">'+esc(t('Wikipedia · engelska','Wikipedia'))+' <span aria-hidden="true">↗</span></span>';
+     intro.after(link);
+    }
+    const timeline=editorial.querySelector('.historyTimeline');if(timeline)timeline.innerHTML=alpinismHistory.milestones.map(([year,sv,en])=>'<li><strong>'+esc(year)+'</strong><span data-no-translate>'+esc(t(sv,en))+'</span></li>').join('');
+    return;
+   }
+   if(state.sport!=='Alpine Skiing')return;const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.alpineEditorial)return;editorial.dataset.alpineEditorial='1';
    const intro=editorial.querySelector(':scope > p');if(intro){const fragment=document.createDocumentFragment();for(const [sv,en] of alpineHistory.paragraphs){const p=document.createElement('p');p.textContent=t(sv,en);fragment.append(p)}intro.replaceWith(fragment)}
    const timeline=editorial.querySelector('.historyTimeline');if(timeline)timeline.innerHTML=alpineHistory.milestones.map(([year,sv,en])=>'<li><strong>'+esc(year)+'</strong><span>'+esc(t(sv,en))+'</span></li>').join('');
    const source=editorial.querySelector(':scope > small');if(source)source.textContent=t('Källor: IOK:s historiska OS-program, Olympedia och FIS.','Sources: IOC historical Olympic programmes, Olympedia and FIS.');

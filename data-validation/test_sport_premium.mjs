@@ -42,3 +42,15 @@ assert(editorialLine.includes('"Basque Pelota":['));
 assert(editorialLine.includes("1900|Det spanska paret tog förstapriset i Paris sedan det franska paret dragit sig ur. Matchen spelades aldrig."));
 assert(!editorialLine.includes("1900|Pelota ingick i det tidiga olympiska programmet i Paris."));
 console.log('PASS exact bilingual Basque pelota historical timeline; not a played match');
+
+// Original article linked from alpinism history alone; specific award years and
+// source-reviewed milestones are independent of archive filter and medal totals.
+const {alpinismHistory}=await import('../public/sport-premium.mjs');
+assert.equal(alpinismHistory.reference,'https://en.wikipedia.org/wiki/Alpinism_at_the_Olympic_Games');
+assert.deepEqual(alpinismHistory.milestones.map(x=>x[0]),['1924','1928','1932','1936','1946']);
+assert(alpinismHistory.milestones.every(x=>x[1]&&x[2]));
+assert.equal(alpinismHistory.sources.length,5);
+const sportRenderer=fs.readFileSync('public/sport-premium.mjs','utf8');
+assert(sportRenderer.includes("if(state.sport==='Alpinism')"));
+assert(sportRenderer.includes("link.target='_blank';link.rel='noopener noreferrer'"));
+console.log('PASS alpinism: exact Wikipedia article, bilingual source-reviewed history, no change to medal data');
