@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion} from '../public/sport-motion.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -34,6 +34,8 @@ assert.equal(sportMotion["Boxing"],'./sport-motion/boxing.mp4');
 {const b=readFileSync('public/sport-motion/boxing.mp4');assert.equal(b.length,3655994);assert.equal(createHash('sha256').update(b).digest('hex'),'d08e7a3a36f698f1c75289ebeadf5f5e4db344f5d336961f2d034102da371fa1');}
 assert.equal(sportMotion["Golf"],'./sport-motion/golf.mp4');
 {const b=readFileSync('public/sport-motion/golf.mp4');assert.equal(b.length,3608397);assert.equal(createHash('sha256').update(b).digest('hex'),'932648d21895f8086ad07c462d772e5c37a4f5e54049f667c812f4d7076eadad');}
+for(const sport of ['Synchronized Swimming','Synchronised Swimming','Artistic Swimming'])assert.equal(sportMotion[sport],'./sport-motion/artistic-swimming.mp4');
+{const b=readFileSync('public/sport-motion/artistic-swimming.mp4');assert.equal(b.length,3557761);assert.equal(createHash('sha256').update(b).digest('hex'),'13642e5705274ffb22e4d13955d7b67fadfda6c1e948495e703240f2289fb5be');}
 assert.equal(typeof mountSportMotion(null,'Fencing'),'function');
 const original=readFileSync('public/sport-motion/alpinism.mp4');
 assert.equal(original.length,2709362);
@@ -51,5 +53,6 @@ assert(!sw.includes('basque-pelota.mp4'));
 assert(!sw.includes('table-tennis.mp4'));
 assert(!sw.includes('boxing.mp4'));
 assert(!sw.includes('golf.mp4'));
+assert(!sw.includes('artistic-swimming.mp4'));
 assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
 console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');

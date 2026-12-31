@@ -13,7 +13,10 @@ export const sportMotion=Object.freeze({
   'Basque Pelota':'./sport-motion/basque-pelota.mp4',
   'Table Tennis':'./sport-motion/table-tennis.mp4',
   'Boxing':'./sport-motion/boxing.mp4',
-  'Golf':'./sport-motion/golf.mp4'
+  'Golf':'./sport-motion/golf.mp4',
+  'Synchronized Swimming':'./sport-motion/artistic-swimming.mp4',
+  'Synchronised Swimming':'./sport-motion/artistic-swimming.mp4',
+  'Artistic Swimming':'./sport-motion/artistic-swimming.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
