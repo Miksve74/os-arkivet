@@ -37,7 +37,9 @@ export const sportMotion=Object.freeze({
   'Luge':'./sport-motion/luge.mp4',
   'Short Track Speed Skating':'./sport-motion/short-track.mp4',
   'Ski Mountaineering':'./sport-motion/ski-mountaineering.mp4',
-  'Skeleton':'./sport-motion/skeleton.mp4'
+  'Skeleton':'./sport-motion/skeleton.mp4',
+  'Snowboarding':'./sport-motion/snowboarding.mp4',
+  'Biathlon':'./sport-motion/biathlon.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
