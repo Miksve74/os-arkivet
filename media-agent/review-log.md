@@ -2285,3 +2285,5 @@ Full authorized original snapshot pinned identical; all five exact raw and physi
 Four distinct original rights-holder embeds, no audio downloads or rehosting. Intended stage-only counts 1057 catalogue, 876 profile interviews, 1686 reviewed biographies, 2221 profile seeds and 31 sport hero films, certified archive untouched. No extra production publication.
 
 2026-12-31 16:15 UTC — Peja Lindholm previously reviewed original (see prior HOLD and exact RSS/embed/player test), released upon exact coach-only correction and old link preservation. Verified Swedish competitor 70185/Q1375907, actual starts 1998/2002/2006, no medals. New profile catalogue one item; staging only.
+
+2026-12-31 16:30 UTC — Four original curling interviews, confirmed producer site actual player clock 1→4 and pause4 in each, exact RSS GUID, source, duration and date in data-validation/curling-media-1630.json. NOC/IF, exact P8286/P569, six cert rows unchanged. Joan McCusker 77432, George Karrys 57732, Erika Brown 15516, Andrea Schöpp 107452. Julie Skinner/Georgina Wheatcroft already in catalog and skipped. No duplicate or media rehost; no current public release.
