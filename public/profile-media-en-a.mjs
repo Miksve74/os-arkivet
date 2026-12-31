@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "rene-holten-poulsen-den-nye-standard": ["René Holten Poulsen om motivation och verkligheten bakom elitidrotten","Den Nye Standard · Acast","René Holten Poulsen on motivation and the reality of elite sport"],
+  "hans-lindberg-handbold-legenderne": ["Hans Lindberg om handbollskarriären och livet i landslaget","Håndbold Legenderne · Lars Rasmussen/Pluto TV · Acast","Hans Lindberg on his handball career and life with the national team"],
+  "karin-mortensen-duften-af-harpiks": ["Karin Mortensen om landslagsdebuten och OS-gulden 2000 och 2004","Duften af Harpiks · Radioteket · Libsyn","Karin Mortensen on her national team debut and Olympic golds in 2000 and 2004"],
   "georgina-wheatcroft-curling-legends": ["Georgina Wheatcroft om curlingkarriären och vägen till OS-bronset 2002","Curling Legends Podcast · Kevin Palmer · Libsyn","Georgina Wheatcroft on her curling career and road to Olympic bronze in 2002"],
   "julie-skinner-curling-legends": ["Julie Skinner om curlingkarriären, återkomsten och OS-bronset","Curling Legends Podcast · Kevin Palmer · Libsyn","Julie Skinner on her curling career, comeback and Olympic bronze"],
   "don-bartlett-curling-legends": ["Don Bartlett om OS-erfarenheterna och curlingens stora rivaliteter","Curling Legends Podcast · Kevin Palmer · Libsyn","Don Bartlett on his Olympic experiences and curling's great rivalries"],

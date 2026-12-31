@@ -48,6 +48,19 @@ export function heritageTranslator(dictionary){
 export async function mountHeritageLocale(doc=document){
  const locale=initLocale();
  if(locale!=='en')return null; // no translation data or observer for Swedish visitors
+ // The international edition contains the same historical data, but its
+ // presentation is not Sweden-centric. Keep every authored section in SV.
+ const swedenOnly=new Set(['Svensk och nordisk koppling','Sverige och medaljörer']);
+ for(const heading of doc.querySelectorAll('#entries article .copy h3')){
+  if(!swedenOnly.has(heading.textContent.trim()))continue;
+  for(let n=heading;n&&(n===heading||n.tagName!=='H3');n=n.nextElementSibling){
+   // Section bodies are the article's introductory paragraphs/lists only.
+   // Preserve later historical tables, archive controls and sources.
+   if(n!==heading&&['DETAILS','FIGURE','TABLE','H4'].includes(n.tagName))break;
+   n.hidden=true;n.classList.add('heritage-sweden-only');
+  }
+ }
+ const medalTab=doc.getElementById('oddSwedenView');if(medalTab){medalTab.hidden=true;medalTab.classList.add('heritage-sweden-only');}
  const {heritageEnglish}=await import('./heritage-en.mjs');
  const translate=heritageTranslator(heritageEnglish);
  const ignore=node=>!!node?.closest?.('script,style,textarea,.medal-heading-original,[data-no-translate]');

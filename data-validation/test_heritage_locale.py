@@ -19,11 +19,14 @@ with sync_playwright() as pw:
    if urllib.parse.urlsplit(url).netloc!=origin:return route.abort()
    if 'archiveBridge=1' in url:
     # Mock bridge response verifies presentation alone; the live source dataset is NOT available here.
-    assert 'lang=en' in url
     fixture={'rows':[{'year':1912,'event':'Tug-Of-War','name':'Exact Athlete Name Å','noc':'SWE','medal':'Gold'}],
              'verified':[{'year':1912,'event':'Tug-Of-War','title':'Tug of war','detailLevel':'classification','source':'QA fixture','rows':[{'rank':1,'name':'Exact Athlete Name Å','noc':'SWE','score':'1'}]}],
              'failed':[]}
-    return route.fulfill(status=200,content_type='text/html',body='<script>window.osArchiveReady=Promise.resolve({query:async()=>('+json.dumps(fixture)+')})</script>')
+    event="Fencing Men's Foil, Masters, Individual"
+    fencing={'rows':[{'year':1896,'event':event,'name':'Exact Athlete Name Å','noc':'GRE','medal':'Gold'},{'year':1900,'event':event,'name':'Exact Athlete Name É','noc':'FRA','medal':'Gold'}],
+      'verified':[{'year':1896,'event':event,'title':'Florett för fäktmästare, herrar','detailLevel':'classification','source':'QA fixture','rows':[{'rank':1,'name':'Exact Athlete Name Å','noc':'GRE'}]},
+       {'year':1900,'event':event,'title':'Florett individuellt, fäktmästare','detailLevel':'classification','source':'QA fixture','rows':[{'rank':1,'name':'Exact Athlete Name É','noc':'FRA'}]}],'failed':[]}
+    return route.fulfill(status=200,content_type='text/html',body='<script>window.osArchiveReady=Promise.resolve({query:async(request)=>request.sport==="Fencing"?('+json.dumps(fencing)+'):('+json.dumps(fixture)+')})</script>')
    route.continue_()
   page.route('**/*',route_qa)
   def width_ok():assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),width
@@ -34,6 +37,20 @@ with sync_playwright() as pw:
   assert page.locator('h1').inner_text()=='Udda OS-grenar'
   assert len([r for r in requests if r.endswith('/heritage-en.mjs')])==0,'SV downloaded English dictionary'
   assert page.locator('article').count()==173
+  assert page.locator('#oddSwedenView').is_visible()
+  assert page.locator('article h3').filter(has_text=re.compile(r'^(Svensk och nordisk koppling|Sverige och medaljörer)$')).count()==173
+  assert page.locator('.heritage-sweden-only').count()==0
+  page.locator('#oddSwedenView').click()
+  assert page.locator('#oddMedalsPanel').is_visible() and page.locator('#oddMedalsBody .odd-medal-group').count()>0
+  page.locator('#oddBookView').click()
+  page.locator('#query').fill('Florett för fäktmästare');page.locator('#query').press('Enter')
+  sv_archive=page.locator('article:not([hidden]) .archive').first
+  sv_archive.locator('summary').click();sv_archive.locator('.archive-data h4').first.wait_for()
+  assert sv_archive.locator('.archive-data h4').all_text_contents()==['1896 · Florett för fäktmästare, herrar','1900 · Florett individuellt, fäktmästare']
+  sv_archive.locator('select').nth(2).select_option('medals')
+  assert 'Florett för fäktmästare, herrar' in sv_archive.inner_text() and 'Florett individuellt, fäktmästare' in sv_archive.inner_text()
+  assert 'Exact Athlete Name Å' in sv_archive.inner_text()
+  page.locator('#resetFilters').click()
   snapshot=page.evaluate("""oddRecords.map(r=>({title:r.title,type:r.type,season:r.season,sport:r.sport,years:r.years,medals:r.medals}))""")
   # The same bookmark key survives a language change.
   page.locator('#query').fill('Roque');page.locator('#query').press('Enter')
@@ -47,6 +64,17 @@ with sync_playwright() as pw:
   assert page.locator('#season option').all_text_contents()==['All','Summer','Winter']
   assert page.locator('#season option').evaluate_all("(opts)=>opts.map(o=>o.value)")==['Alla','Sommar','Vinter']
   assert page.locator('article:not([hidden])').count()==173
+  assert not page.locator('#oddSwedenView').is_visible()
+  assert page.locator('article h3.heritage-sweden-only[hidden]').count()==173
+  assert page.locator('article .heritage-sweden-only:visible').count()==0
+  page.locator('#query').fill('Foil for fencing masters');page.locator('#query').press('Enter')
+  en_archive=page.locator('article:not([hidden]) .archive').first
+  en_archive.locator('summary').click();en_archive.locator('.archive-data h4').first.wait_for()
+  assert en_archive.locator('.archive-data h4').all_text_contents()==["1896 · Men's Foil, Masters, Individual","1900 · Men's Foil, Masters, Individual"]
+  en_archive.locator('select').nth(2).select_option('medals')
+  assert "Men's Foil, Masters, Individual" in en_archive.inner_text()
+  assert 'Florett' not in en_archive.inner_text() and 'Exact Athlete Name Å' in en_archive.inner_text()
+  page.locator('#resetFilters').click()
   assert page.evaluate("""oddRecords.map(r=>({title:r.title,type:r.type,season:r.season,sport:r.sport,years:r.years,medals:r.medals}))""")==snapshot
   assert page.locator('article h2').evaluate_all("(els)=>new Set(els.map(e=>e.textContent)).size")==173
   width_ok();page.screenshot(path=str(out/f'en-{width}-overview.png'))
@@ -65,7 +93,7 @@ with sync_playwright() as pw:
   assert card.locator('.historical-results summary').first.inner_text()=='Historical medallists and results'
   card.locator('.historical-results summary').first.click()
   assert 'Danish-Swedish mixed team' in card.locator('.historical-results').first.inner_text()
-  assert 'Adolf Bergman' in card.inner_text()
+  assert 'Adolf Bergman' in card.text_content() and 'Adolf Bergman' not in card.inner_text()
   width_ok();page.screenshot(path=str(out/f'en-{width}-tug.png'))
   # Actual historical result names and NOC codes survive English display.
   archive=card.locator('.archive').first
@@ -88,11 +116,12 @@ with sync_playwright() as pw:
   assert '173 of 173 articles' in page.locator('#oddTimelineCount').inner_text()
   width_ok()
   page.locator('#oddMedalsPanel').wait_for(state='hidden')
-  page.locator('#oddSwedenView').click()
-  assert page.locator('#oddMedalsBody .odd-medal-group').count()>0
-  assert 'Swedish sports medal results' in page.locator('#oddMedalsCount').inner_text()
-  width_ok();page.screenshot(path=str(out/f'en-{width}-medals.png'))
+  assert not page.locator('#oddSwedenView').is_visible()
+  # Even a programmatic click on the hidden button cannot open the Swedish-only view.
+  page.locator('#oddSwedenView').evaluate('(b)=>b.click()')
+  assert not page.locator('#oddMedalsPanel').is_visible()
+  width_ok()
   assert not errors,errors
-  print(f'PASS {width}px SV and EN, all 173 canonical article scopes and medal snapshots unchanged, filters, English search, bookmark, timeline and Swedish medals',flush=True)
+  print(f'PASS {width}px SV and EN, all 173 canonical article scopes and medal snapshots unchanged, filters, English search, bookmark, timeline, both languages of result names, Swedish-only sections and medals',flush=True)
   context.close()
  browser.close()

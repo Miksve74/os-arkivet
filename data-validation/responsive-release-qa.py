@@ -38,7 +38,7 @@ with sync_playwright() as pw:
    page.set_default_timeout(25000)
    page.goto(f'{base}/?view=media&lang={lang}',wait_until='domcontentloaded')
    expect(page.locator('html')).to_have_attribute('lang',lang)
-   page.wait_for_function("(document.querySelectorAll('.media-card').length+(document.body.firstElementChild?.shadowRoot?.querySelectorAll('.media-card').length||0))===1046",timeout=60000)
+   page.wait_for_function("(document.querySelectorAll('.media-card').length+(document.body.firstElementChild?.shadowRoot?.querySelectorAll('.media-card').length||0))===1049",timeout=60000)
    expect(page.locator('.media-content')).to_be_visible()
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(w,lang,'media overflow')
    search=page.locator('.media-content input[type=search]').first

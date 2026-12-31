@@ -44,6 +44,7 @@ node data-validation/test_biography_translation.mjs
 node data-validation/test_biography_languages.mjs
 node data-validation/test_biography_curated_fallback.mjs
 node data-validation/test_odd_archive.cjs
+node data-validation/heritage-archive-labels.test.mjs
 node --check public/world-map.mjs
 node data-validation/test_world_map.mjs
 node data-validation/edition-films.test.mjs
@@ -81,6 +82,7 @@ node data-validation/test_profile_locale.mjs
 node data-validation/test_profile_editorial_en_batch2.mjs
 node data-validation/medalist-names-1415.test.mjs
 node data-validation/canadian-curling-media-1430.test.mjs
+node data-validation/danish-media-1500.test.mjs
 node data-validation/test_locale_cache.mjs
 node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check

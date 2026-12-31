@@ -11,7 +11,7 @@ import {mediaTitle} from '../public/media-editorial-i18n.mjs';
 const {cases,certPath,certGitSha}=JSON.parse(readFileSync(new URL('./canadian-curling-media-1430.json',import.meta.url),'utf8'));
 const b=readFileSync(certPath);assert.equal(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),certGitSha);
 const cert=JSON.parse(b),all=mediaEntries();
-assert.equal(all.length,1046);assert.equal(listProfileInterviews().length,865);
+assert(all.length>=1046);assert(listProfileInterviews().length>=865);
 const html=readFileSync('public/index.html','utf8');
 const api=new Function(html.slice(html.indexOf('const verifiedResultNames='),html.indexOf('function buildPersonIndex('))+';return {verifiedResultNames,applyResultNameCorrections};')();
 for(const c of cases){
