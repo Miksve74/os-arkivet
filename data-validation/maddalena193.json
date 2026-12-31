@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "id": "137406",
+      "name": "Sagen Maddalena",
+      "qid": "Q107642965",
+      "oid": "147243",
+      "dob": "1993-08-16",
+      "nocs": [
+        "USA"
+      ],
+      "sport": "Shooting",
+      "aliases": [],
+      "rows": [
+        {
+          "id": "137406",
+          "name": "Sagen Maddalena",
+          "sex": "F",
+          "age": "26.0",
+          "height": "163.0",
+          "weight": "",
+          "team": "USA",
+          "noc": "USA",
+          "year": "2020",
+          "season": "Summer",
+          "sport": "Shooting",
+          "event": "Shooting Small-Bore Rifle, Three Positions (50 metres), Women",
+          "medal": ""
+        },
+        {
+          "id": "137406",
+          "name": "Sagen Maddalena",
+          "sex": "F",
+          "age": "30.0",
+          "height": "163.0",
+          "weight": "",
+          "team": "USA",
+          "noc": "USA",
+          "year": "2024",
+          "season": "Summer",
+          "sport": "Shooting",
+          "event": "Shooting Air Rifle (10 metres), Women",
+          "medal": ""
+        },
+        {
+          "id": "137406",
+          "name": "Sagen Maddalena",
+          "sex": "F",
+          "age": "30.0",
+          "height": "163.0",
+          "weight": "",
+          "team": "",
+          "noc": "",
+          "year": "2024",
+          "season": "Summer",
+          "sport": "Shooting",
+          "event": "Shooting Air Rifle, Team (10 metres), Mixed",
+          "medal": ""
+        },
+        {
+          "id": "137406",
+          "name": "Sagen Maddalena",
+          "sex": "F",
+          "age": "30.0",
+          "height": "163.0",
+          "weight": "",
+          "team": "USA",
+          "noc": "USA",
+          "year": "2024",
+          "season": "Summer",
+          "sport": "Shooting",
+          "event": "Shooting Small-Bore Rifle, Three Positions (50 metres), Women",
+          "medal": "Silver"
+        }
+      ],
+      "cert": [
+        [
+          "2020-summer-shooting",
+          "137406",
+          "Shooting Small-Bore Rifle, Three Positions (50 metres), Women",
+          "Sagen Maddalena",
+          5,
+          "",
+          "USA"
+        ],
+        [
+          "2024-summer-shooting",
+          "137406",
+          "Shooting Air Rifle (10 metres), Women",
+          "Sagen Maddalena",
+          4,
+          "",
+          "USA"
+        ],
+        [
+          "2024-summer-shooting",
+          "137406",
+          "Shooting Air Rifle, Team (10 metres), Mixed",
+          "Sagen Maddalena",
+          18,
+          "",
+          "USA"
+        ],
+        [
+          "2024-summer-shooting",
+          "137406",
+          "Shooting Small-Bore Rifle, Three Positions (50 metres), Women",
+          "Sagen Maddalena",
+          2,
+          "Silver",
+          "USA"
+        ]
+      ],
+      "source": "https://www.teamusa.com/profiles/sagen-maddalena-863895",
+      "media": {
+        "id": "sagen-maddalena-keep-flame-alive",
+        "type": "audio",
+        "title": "Sagen Maddalena om OS-silvret och upplevelserna i Paris 2024",
+        "source": "Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn",
+        "language": "Engelska",
+        "duration": "52:18",
+        "embed": "https://html5-player.libsyn.com/embed/episode/id/33831422/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/2041796/render-playlist/no/custom-color/000000/",
+        "qid": "Q107642965",
+        "en": "Sagen Maddalena on Olympic silver and her experiences in Paris 2024",
+        "guid": "62ba8d48-25d6-4cd5-96e2-b8075da910ff",
+        "url": "https://flamealivepod.libsyn.com/olympic-silver-medalist-sagen-maddalena-on-shooting-at-paris-2024",
+        "feed": "https://flamealivepod.libsyn.com/rss",
+        "date": "2024-11-07T16:17:00Z",
+        "playback": "2026-12-31 17:05 UTC 00:01→00:04, paused 00:04"
+      }
+    }
+  ],
+  "pins": {
+    "2020-summer-shooting": "6968b74aa35ac587330737df861dd48de8940af4",
+    "2024-summer-shooting": "c104a370009f857d2db29a627990cea4fcfbc908"
+  },
+  "repair": {
+    "id": "137406",
+    "name": "Sagen Maddalena",
+    "year": "2024",
+    "season": "Summer",
+    "sport": "Shooting",
+    "event": "Shooting Air Rifle, Team (10 metres), Mixed",
+    "noc": "USA",
+    "medal": "",
+    "action": "update",
+    "source": "https://www.teamusa.com/profiles/sagen-maddalena-863895",
+    "source2": "https://backoffice.issf-sports.org/getfile.aspx?file=OG-Paris-2024-Results-Book.pdf&iist=183&inst=529&mod=docf&pane=1#page=91",
+    "resultFile": "2024-summer-shooting-v1.json",
+    "rank": 18,
+    "score": 624.9,
+    "detail": "Kval",
+    "teamKey": "USA 1",
+    "teamLabel": "United States 1",
+    "sex": "F",
+    "age": "30.0",
+    "verified_193_maddalena_country": true
+  }
+}

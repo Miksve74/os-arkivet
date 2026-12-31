@@ -1695,5 +1695,6 @@ export const englishProfileMediaA=Object.freeze({
   "erika-brown-curling-legends": ["Erika Brown om curlingkarriären från Calgary 1988 till Sotji 2014","Curling Legends Podcast · Kevin Palmer · Libsyn","Erika Brown on her curling career from Calgary 1988 to Sochi 2014"],
   "andrea-schoepp-curling-legends": ["Andrea Schöpp om två VM-titlar och sina olympiska erfarenheter","Curling Legends Podcast · Kevin Palmer · Libsyn","Andrea Schöpp on two world titles and her Olympic experiences"],
   "ginny-thrasher-keep-flame-alive": ["Ginny Thrasher om OS-guldet i Rio och sportskyttets krav","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Ginny Thrasher on Olympic gold in Rio and the demands of shooting sport"],
-  "shiva-keshavan-keep-flame-alive": ["Shiva Keshavan om sin olympiska rodelkarriär och vägen till spelen","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Shiva Keshavan on his Olympic luge career and his journey to the Games"]
+  "shiva-keshavan-keep-flame-alive": ["Shiva Keshavan om sin olympiska rodelkarriär och vägen till spelen","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Shiva Keshavan on his Olympic luge career and his journey to the Games"],
+  "sagen-maddalena-keep-flame-alive": ["Sagen Maddalena om OS-silvret och upplevelserna i Paris 2024","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Sagen Maddalena on Olympic silver and her experiences in Paris 2024"]
 });
