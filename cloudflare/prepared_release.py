@@ -47,16 +47,18 @@ def validate_public():
     def walk(v):
         if isinstance(v,str) and v.startswith("./archive-data/"):
             p=public/v[2:]; name=p.name
-            require(re.fullmatch(r"[a-f0-9]{64}\.json(?:\.gz)?",name) is not None,"Unsafe archive path")
-            b=p.read_bytes();require(sha(b)==name.split(".")[0],"Prepared archive content hash mismatch")
-            files[v]=json.loads(gzip.decompress(b) if name.endswith(".gz") else b)
+            runtime=re.fullmatch(r"identity-runtime-([a-f0-9]{64})\.mjs",name)
+            digest=re.fullmatch(r"([a-f0-9]{64})\.json(?:\.gz)?",name)
+            require((runtime or digest) is not None and v=="./archive-data/"+name,"Unsafe archive path")
+            b=p.read_bytes();require(sha(b)==(runtime or digest).group(1),"Prepared archive content hash mismatch")
+            if digest:files[v]=json.loads(gzip.decompress(b) if name.endswith(".gz") else b)
         elif isinstance(v,dict):
             for x in v.values():walk(x)
         elif isinstance(v,list):
             for x in v:walk(x)
     walk(m)
     require(sum(len(d["rows"]) for d in files.values() if isinstance(d,dict) and "keys" in d and "rows" in d)==315315,"Unexpected lossless archive row count")
-    require(len(list(public.rglob("*")))<22000,"Unexpected file count")
+    require(sum(p.is_file() for p in public.rglob("*"))<=20000,"Unexpected file count")
     require(all(p.stat().st_size<=MAX for p in public.rglob("*") if p.is_file()),"Pages file too large")
 def seal(source,baseline_dir,logs):
     require(not PACKAGE.exists(),"Refuse to overwrite an existing sealed package")
