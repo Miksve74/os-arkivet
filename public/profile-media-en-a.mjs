@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mathias-gidsel-duften-af-harpiks": ["Mathias Gidsel om idrottskarriären och att hantera nervositet","Duften af Harpiks · Radioteket · Libsyn","Mathias Gidsel on his sporting career and handling nerves"],
+  "simon-pytlick-duften-af-harpiks": ["Simon Pytlick om sin roll i det danska landslaget","Duften af Harpiks · Radioteket · Libsyn","Simon Pytlick on his role in the Danish national team"],
+  "emil-nielsen-duften-af-harpiks": ["Emil Nielsen om vägen till det danska handbollslandslaget","Duften af Harpiks · Radioteket · Libsyn","Emil Nielsen on his path to the Danish national handball team"],
+  "thomas-arnoldsen-duften-af-harpiks": ["Thomas Arnoldsen om genombrottet och OS-guldet i Paris 2024","Duften af Harpiks · Radioteket · Libsyn","Thomas Arnoldsen on his breakthrough and Olympic gold at Paris 2024"],
   "rikke-horlykke-handbold-legenderne": ["Rikke Hørlykke om OS-guldet 2004 och handbollskarriärens höjdpunkter och motgångar","Håndbold Legenderne · Lars Rasmussen/Pluto TV · Acast","Rikke Hørlykke on Olympic gold in 2004 and the highs and lows of her handball career"],
   "camilla-andersen-duften-af-harpiks": ["Camilla Andersen om vägen till landslaget och handbollens stora mästerskap","Duften af Harpiks · Radioteket · Libsyn","Camilla Andersen on her path to the national team and handball’s major championships"],
   "josephine-touray-duften-af-harpiks": ["Josephine Touray om OS 2004 och minnen från handbollskarriären","Duften af Harpiks · Radioteket · Libsyn","Josephine Touray on the 2004 Olympics and memories from her handball career"],

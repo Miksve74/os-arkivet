@@ -48,6 +48,23 @@ const profiles=new Function(profilesSource.replaceAll('export ','')+';return top
 const {frontProfilePatches}=require('./front_profile_patches.cjs');
 const effectivePatches=frontProfilePatches(records,nameData,profiles,api.resolveVerifiedNamePatches);
 const nameAudit=api.applyResultNameCorrections(records,effectivePatches);
+// Four 2024 Danish handball profiles; unchanged exact 2020/24 source and certified scope.
+for(const c of require('./danish-media-1600.json').cases){
+ const rows=records.filter(r=>r.id===c.id);
+ assert.equal(rows.length,c.rows.length,c.id);
+ assert(!nameAudit.unresolved.includes(c.id),c.id);
+ assert(rows.every(r=>r.name===c.name&&r.noc==='DEN'&&r.team==='DEN'&&r.sport==='Handball'&&r.season==='Summer'),c.id);
+ assert(c.aliases.every(a=>rows.every(r=>r.nameAliases?.includes(a))),c.id);
+ assert.equal(profiles[c.id].qid,c.qid,c.id);
+ for(const [file,id,event,certName,rank,medal] of c.rows){
+  const rr=rows.filter(r=>r.year===file.slice(0,4)&&r.event===event);
+  assert.equal(rr.length,1,id);assert.equal(rr[0].medal,medal,id);
+  const cert=JSON.parse(fs.readFileSync('public/results/'+file+'-v1.json'));
+  const cr=cert.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);
+  assert.equal(cr.length,1,id);assert.deepEqual([cr[0].name,cr[0].noc,cr[0].rank,cr[0].status,cr[0].medal],[certName,'DEN',rank,'OK',medal],id);
+ }
+}
+
 // Four exact Danish handball media profiles: every raw identity scope and physical certified row.
 for(const c of require('./danish-media-1530.json').cases){
  const rows=records.filter(r=>r.id===c.id);
@@ -584,7 +601,7 @@ for(const [id,name,qid,noc,sport,birth,precision,expected] of [["1546","Eirini A
 console.log("FOUR HISTORICAL NAME RESTORATIONS, EXACT ELEVEN ROWS, QID/BIRTH AND MEDALS UNCHANGED PASS");
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1682); // Later independently verified Norwegian and Danish additions: exact 24 new profiles, checked by subsequent career/biography fixtures.
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1686); // Later independently verified Norwegian and Danish additions: exact 24 new profiles, checked by subsequent career/biography fixtures.
 {const r=records.filter(r=>r.id==='18402');assert.equal(r.length,1);assert.equal(r[0].name,'Karen Carney');assert.equal(r[0].noc,'GBR');assert.equal(r[0].year,'2012');assert.equal(r[0].medal,'');const h=records.filter(r=>(r.canonicalAthleteId||r.id)==='150988');assert.equal(h.length,2);assert.deepEqual(h.map(r=>r.id).sort(),['150988','50230']);assert.deepEqual(h.map(r=>r.year).sort(),['2012','2020']);assert(h.every(r=>r.name==='Steph Houghton'&&r.noc==='GBR'&&r.sport==='Football'&&!r.medal));assert.equal(api.verifiedProfileIds.get('50230'),'150988');console.log('CARNEY AND HOUGHTON exact London/Tokyo careers and legacy link PASS');}
 for(const [id,name,qid,noc,sports,count,medals,dob] of [["113614","Sverre Sørsdal","Q3041802","NOR",["Boxing"],3,["Bronze","Silver"],"1900-08-05"],["115917","Thoralf Strømstad","Q972628","NOR",["Cross Country Skiing","Nordic Combined"],2,["Silver","Silver"],"1897-01-13"],["70795","Roar Ljøkelsøy","Q434872","NOR",["Ski Jumping"],10,["Bronze","Bronze"],"1976-05-31"],["128026","Kåre Walberg","Q940495","NOR",["Ski Jumping"],2,["Bronze"],"1912-07-03"],["129056","Ola Wærhaug","Q456503","NOR",["Biathlon"],4,["Silver"],"1937-12-24"],["89898","Einar Østby","Q2565190","NOR",["Cross Country Skiing"],6,["Silver"],"1935-09-17"],["54345","Bjørg Eva Jensen","Q445499","NOR",["Speed Skating"],6,["Gold"],"1960-02-15"],["103139","Frode Rønning","Q651649","NOR",["Speed Skating"],6,["Bronze"],"1959-07-07"],["89902","Østen Østensen","Q8079243","NOR",["Shooting"],10,["Bronze","Bronze","Silver","Silver","Silver"],"1878-08-12"],["60606","Shalaya Kipp","Q7487147","USA",["Athletics"],1,[],"1990-08-19"]]){const rr=records.filter(r=>r.id===id);const p=profiles[id];assert.equal(rr.length,count,id);assert(rr.every(r=>r.name===name&&r.noc===noc&&sports.includes(r.sport)),id);assert.deepEqual(rr.map(r=>r.medal).filter(Boolean).sort(),medals.slice().sort(),id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);assert(p.verifiedName&&p.curated.story.verified&&p.wiki.some(w=>w.lang==="en"),id);}
 {const r=records.filter(r=>(r.canonicalAthleteId||r.id)==="136457");assert.equal(r.length,5);assert(r.every(x=>x.name==="Len Väljas"&&x.noc==="CAN"&&x.sport==="Cross Country Skiing"&&!x.medal));assert.equal(api.verifiedProfileIds.get("124007"),"136457");assert(profiles["136457"].curated.story.verified)}
