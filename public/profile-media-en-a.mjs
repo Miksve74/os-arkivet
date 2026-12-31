@@ -1693,5 +1693,7 @@ export const englishProfileMediaA=Object.freeze({
   "joan-mccusker-curling-legends": ["Joan McCusker om vägen till OS-guldet 1998 och laget kring Sandra Schmirler","Curling Legends Podcast · Kevin Palmer · Libsyn","Joan McCusker on the road to Olympic gold in 1998 and Sandra Schmirler’s team"],
   "george-karrys-curling-legends": ["George Karrys om OS-silvret 1998 och historien bakom The Curling News","Curling Legends Podcast · Kevin Palmer · Libsyn","George Karrys on Olympic silver in 1998 and the history of The Curling News"],
   "erika-brown-curling-legends": ["Erika Brown om curlingkarriären från Calgary 1988 till Sotji 2014","Curling Legends Podcast · Kevin Palmer · Libsyn","Erika Brown on her curling career from Calgary 1988 to Sochi 2014"],
-  "andrea-schoepp-curling-legends": ["Andrea Schöpp om två VM-titlar och sina olympiska erfarenheter","Curling Legends Podcast · Kevin Palmer · Libsyn","Andrea Schöpp on two world titles and her Olympic experiences"]
+  "andrea-schoepp-curling-legends": ["Andrea Schöpp om två VM-titlar och sina olympiska erfarenheter","Curling Legends Podcast · Kevin Palmer · Libsyn","Andrea Schöpp on two world titles and her Olympic experiences"],
+  "ginny-thrasher-keep-flame-alive": ["Ginny Thrasher om OS-guldet i Rio och sportskyttets krav","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Ginny Thrasher on Olympic gold in Rio and the demands of shooting sport"],
+  "shiva-keshavan-keep-flame-alive": ["Shiva Keshavan om sin olympiska rodelkarriär och vägen till spelen","Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","Shiva Keshavan on his Olympic luge career and his journey to the Games"]
 });
