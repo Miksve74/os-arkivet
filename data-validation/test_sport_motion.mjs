@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion} from '../public/sport-motion.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey','Luge','Short Track Speed Skating','Ski Mountaineering']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -64,11 +64,15 @@ assert.equal(sportMotion['Figure Skating'],'./sport-motion/figure-skating.mp4');
 {const b=readFileSync('public/sport-motion/figure-skating.mp4');assert.equal(b.length,3548397);assert.equal(createHash('sha256').update(b).digest('hex'),'f9522f3e100d3590f115804a90d267499fb746b9027a2d7e09808742b43664c4');}
 assert.equal(sportMotion['Ice Hockey'],'./sport-motion/ice-hockey.mp4');
 {const b=readFileSync('public/sport-motion/ice-hockey.mp4');assert.equal(b.length,3628692);assert.equal(createHash('sha256').update(b).digest('hex'),'11861a7926645b46920b1f72fc7fa14e6bfaaa9a91d9c71dc61eb4d587874c81');}
-assert.equal(sportMotion.Luge,undefined);
+assert.equal(sportMotion.Luge,'./sport-motion/luge.mp4');
+{const b=readFileSync('public/sport-motion/luge.mp4');assert.equal(b.length,3695308);assert.equal(createHash('sha256').update(b).digest('hex'),'2421294dd2bbe9cb34615995c6c76a2357880a7d465b40ff6164967e912f05d0');}
 assert.equal(sportMotion.Skeleton,undefined);
 assert.equal(sportMotion['Rhythmic Gymnastics'],undefined);
 assert.equal(sportMotion['Trampoline Gymnastics'],undefined);
-assert.equal(sportMotion['Short Track Speed Skating'],undefined);
+assert.equal(sportMotion['Short Track Speed Skating'],'./sport-motion/short-track.mp4');
+{const b=readFileSync('public/sport-motion/short-track.mp4');assert.equal(b.length,3626652);assert.equal(createHash('sha256').update(b).digest('hex'),'aac02a6c30858eedb483e719ccc465179e961d42855ec88a146818e3b007da0e');}
+assert.equal(sportMotion['Ski Mountaineering'],'./sport-motion/ski-mountaineering.mp4');
+{const b=readFileSync('public/sport-motion/ski-mountaineering.mp4');assert.equal(b.length,3646455);assert.equal(createHash('sha256').update(b).digest('hex'),'ab13a4f6807a2551f2056674d58bc5cf56479101188405db339a272724294e28');}
 assert.equal(typeof mountSportMotion(null,'Fencing'),'function');
 const original=readFileSync('public/sport-motion/alpinism.mp4');
 assert.equal(original.length,2709362);
@@ -99,6 +103,9 @@ assert(!sw.includes('nordic-combined.mp4'));
 assert(!sw.includes('bobsleigh.mp4'));
 assert(!sw.includes('figure-skating.mp4'));
 assert(!sw.includes('ice-hockey.mp4'));
+assert(!sw.includes('luge.mp4'));
+assert(!sw.includes('short-track.mp4'));
+assert(!sw.includes('ski-mountaineering.mp4'));
 assert.match(sw,/u\.pathname==='\/os-kollen-results-loop\.mp4'\|\|u\.pathname==='\/os-kollen-media-rewind\.mp4'\)return/);
 assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
 console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');
