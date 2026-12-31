@@ -2,6 +2,9 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q434241: Object.freeze({"id":"tristan-gale-legacy-battle","type":"audio","title":"Tristan Gale om det första olympiska damguldet i skeleton och sin karriär","source":"Legacy Battle · Michael Adams · RSS.com","language":"Engelska","duration":"43:48","embed":"https://player.rss.com/legacybattle/367332?theme=default&v=3"}),
+  Q20747301: Object.freeze({"id":"morolake-akinosun-disrupting","type":"audio","title":"Morolake Akinosun om stafettguldet i Rio och sitt liv efter friidrotten","source":"Disrupting with Ashley Holt · RSS.com","language":"Engelska","duration":"36:24","embed":"https://player.rss.com/disruptingwithashley/1380653?theme=default&v=3"}),
+  Q482977: Object.freeze({"id":"mark-mckoy-upper-league","type":"audio","title":"Mark McKoy om elitidrott, arbetsdisciplin och livet efter tävlingskarriären","source":"Upper League · Julia Zoger · RSS.com","language":"Engelska","duration":"55:42","embed":"https://player.rss.com/test-pod821/3294902?theme=default&v=3"}),
   Q24579300: Object.freeze({"id":"dylan-schmidt-tall-poppy-talk","type":"audio","title":"Dylan Schmidt om OS-bronset i Tokyo och trampolinkarriären","source":"Tall Poppy Talk · Grace Lewis · RSS.com","language":"Engelska","duration":"36:59","embed":"https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3"}),
   Q1351518: Object.freeze({"id":"eric-murray-tall-poppy-talk","type":"audio","title":"Eric Murray om två OS-guld och samarbetet med Hamish Bond","source":"Tall Poppy Talk · Grace Lewis · RSS.com","language":"Engelska","duration":"1:30:04","embed":"https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3"}),
   Q7325630: Object.freeze({"id":"richard-faulds-best-richard-parr","type":"audio","title":"Richard Faulds om OS-guldet i Sydney och pressen som regerande olympisk mästare","source":"Best in the World with Richard Parr · Acast","language":"Engelska","duration":"43:45","embed":"https://embed.acast.com/7b53a94e-0d15-4ffe-92bd-93bab69a181a/f783d362-6e60-4be8-8f77-aa5bf2cb88d6?bgColor=0b1f3a&accentColor=F0F2F5"}),
@@ -959,7 +962,7 @@ export function validLibsynEmbed(value){return typeof value==='string'&&["https:
 export const BARTON_POWERPRESS_EMBED="https://tcsurfski.com/?powerpress_embed=2575-podcast&powerpress_player=mediaelement-audio";
 export function validPowerpressEmbed(value){return typeof value==='string'&&value===BARTON_POWERPRESS_EMBED}
 // Only exact RSS.com publisher Share embeds with demonstrated playback.
-const reviewedRssEmbeds=Object.freeze(["https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3","https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3"]);
+const reviewedRssEmbeds=Object.freeze(["https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3","https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3","https://player.rss.com/legacybattle/367332?theme=default&v=3","https://player.rss.com/disruptingwithashley/1380653?theme=default&v=3","https://player.rss.com/test-pod821/3294902?theme=default&v=3"]);
 export function validRssEmbed(value){return typeof value==='string'&&reviewedRssEmbeds.includes(value)}
 export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)||validPowerpressEmbed(value)||validRssEmbed(value)}
 

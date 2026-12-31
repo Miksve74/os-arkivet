@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "tristan-gale-legacy-battle": ["Tristan Gale om det första olympiska damguldet i skeleton och sin karriär","Legacy Battle · Michael Adams · RSS.com","Tristan Gale on the first women’s Olympic skeleton gold and her career"],
+  "morolake-akinosun-disrupting": ["Morolake Akinosun om stafettguldet i Rio och sitt liv efter friidrotten","Disrupting with Ashley Holt · RSS.com","Morolake Akinosun on the Rio relay gold and life beyond athletics"],
+  "mark-mckoy-upper-league": ["Mark McKoy om elitidrott, arbetsdisciplin och livet efter tävlingskarriären","Upper League · Julia Zoger · RSS.com","Mark McKoy on elite sport, work ethic and life after competition"],
   "dylan-schmidt-tall-poppy-talk": ["Dylan Schmidt om OS-bronset i Tokyo och trampolinkarriären","Tall Poppy Talk · Grace Lewis · RSS.com","Dylan Schmidt on Olympic bronze in Tokyo and his trampoline career"],
   "eric-murray-tall-poppy-talk": ["Eric Murray om två OS-guld och samarbetet med Hamish Bond","Tall Poppy Talk · Grace Lewis · RSS.com","Eric Murray on two Olympic gold medals and his partnership with Hamish Bond"],
   "richard-faulds-best-richard-parr": ["Richard Faulds om OS-guldet i Sydney och pressen som regerande olympisk mästare","Best in the World with Richard Parr · Acast","Richard Faulds on Olympic gold in Sydney and the pressure of being defending champion"],

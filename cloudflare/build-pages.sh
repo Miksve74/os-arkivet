@@ -95,6 +95,7 @@ node data-validation/maddalena193.test.mjs
 node data-validation/rooney-media-2030.test.mjs
 node data-validation/faulds-media-2100.test.mjs
 node data-validation/tall-poppy-media-2130.test.mjs
+node data-validation/rss-olympians-2200.test.mjs
 node data-validation/media-banner-motion.test.mjs
 node data-validation/nav-premium-2155.test.mjs
 node data-validation/test_locale_cache.mjs
