@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mads-kaggestad-ella-gjomle-antidoping": ["Mads Kaggestad och Ella Gjømle Berg om utövarperspektivet på antidopning","Antidoping Norge · Antidoping-podden · Acast","Mads Kaggestad and Ella Gjømle Berg on athletes’ perspectives on anti-doping"],
+  "hellen-obiri-ali-on-the-run-boston": ["Hellen Obiri, Conner Mantz och Dakotah Popehn inför Boston Marathon 2025","Ali on the Run Show · Libsyn","Hellen Obiri, Conner Mantz and Dakotah Popehn ahead of the 2025 Boston Marathon"],
   "bode-miller-thirty-minute-mentors": ["Bode Miller om sin alpina karriär och att prestera under press","Thirty Minute Mentors · Adam Mendler · Libsyn","Bode Miller on his alpine skiing career and performing under pressure"],
   "leontien-van-moorsel-inspiratie": ["Leontien van Moorsel om cykelkarriären, återhämtning och livet efter elitidrotten","Inspiratie uit het zwarte gat · Acast","Leontien van Moorsel on her cycling career, recovery and life after elite sport"],
   "fredrik-loof-seilmagasinet": ["Fredrik Lööf om livet efter OS-guldet och att stötta unga seglare","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Fredrik Lööf on life after Olympic gold and supporting young sailors"],

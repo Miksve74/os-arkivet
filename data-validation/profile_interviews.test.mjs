@@ -760,7 +760,7 @@ const {validLibsynEmbed,WILLIS_LIBSYN_EMBED}=await import('../public/profile-int
 const media2030=[{"id":"140681","name":"Xiyu Lin","qid":"Q18821588","sport":"Golf","noc":"CHN","birth":"1996-02-25","old":"70003","slug":"xiyu-lin-golfs-next-gen","title":"Xiyu Lin om OS-karriären och vägen fram för unga golfare","en":"Xiyu Lin on her Olympic career and opening doors for young golfers","source":"Golf’s Next GEN · AJGA · Podbean","provider":"podbean","duration":"42 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=7gy8u-1ba57b6-pb&square=1&share=1&download=0&fonts=Trebuchet%20MS&skin=f6f6f6&font-color=000000&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300"},{"id":"138231","name":"Nick Willis","qid":"Q9112","sport":"Athletics","noc":"NZL","birth":"1983-04-25","old":"130734","slug":"nick-willis-physical-performance-rio","title":"Nick Willis om OS-bronset på 1 500 meter i Rio 2016","en":"Nick Willis on his Olympic 1500 metres bronze at Rio 2016","source":"The Physical Performance Show · Libsyn","provider":"libsyn","duration":"55 min","embed":"https://html5-player.libsyn.com/embed/episode/id/4919436/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/87A93A/"}];
 
 assert.equal(WILLIS_LIBSYN_EMBED,media2030[1].embed);
-assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,6);
+assert.equal(listProfileInterviews().filter(p=>validLibsynEmbed(p.embed)).length,7);
 for(const wrong of [WILLIS_LIBSYN_EMBED.replace('4919436','1'),WILLIS_LIBSYN_EMBED.replace('height/90','height/180'),WILLIS_LIBSYN_EMBED.replace('html5-player.libsyn.com','evil.example'),WILLIS_LIBSYN_EMBED.replace('https:','http:'),WILLIS_LIBSYN_EMBED+'?x=1',WILLIS_LIBSYN_EMBED+'#x',WILLIS_LIBSYN_EMBED.replace('html5-player.','user@html5-player.'),null]) {assert(!validLibsynEmbed(wrong));assert(!validAudioEmbed(wrong));}
 for(const {id,qid,old,sport,noc,birth,slug,source,provider,embed} of media2030){
  const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
@@ -896,3 +896,20 @@ for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='libsyn')assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Miller/Van Moorsel exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Kaggestad and Obiri interviews, exact career scope.
+const media0030=[{"id":"56639","name":"Mads Kaggestad","qid":"Q938893","sport":"Cycling","noc":"NOR","birth":"1977-02-22","slug":"mads-kaggestad-ella-gjomle-antidoping","title":"Mads Kaggestad och Ella Gjømle Berg om utövarperspektivet på antidopning","en":"Mads Kaggestad and Ella Gjømle Berg on athletes’ perspectives on anti-doping","source":"Antidoping Norge · Antidoping-podden · Acast","language":"Norska","duration":"19 min","provider":"acast","embed":"https://embed.acast.com/5ece4e1d6bdd224ca43e7d36/64a7ee4ec632c000126edb33","members":["56639"]},{"id":"139033","name":"Hellen Obiri","qid":"Q438827","sport":"Athletics","noc":"KEN","birth":"1989-12-13","slug":"hellen-obiri-ali-on-the-run-boston","title":"Hellen Obiri, Conner Mantz och Dakotah Popehn inför Boston Marathon 2025","en":"Hellen Obiri, Conner Mantz and Dakotah Popehn ahead of the 2025 Boston Marathon","source":"Ali on the Run Show · Libsyn","language":"Engelska","duration":"48 min","provider":"libsyn","embed":"https://html5-player.libsyn.com/embed/episode/id/36300550/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/","members":["139033","87792"]}];
+
+const {OBIRI_LIBSYN_EMBED}=await import('../public/profile-interviews.mjs');
+assert.equal(OBIRI_LIBSYN_EMBED,media0030[1].embed);
+assert(!validLibsynEmbed(OBIRI_LIBSYN_EMBED.replace('36300550','1')));
+for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media0030){
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert(!validPodbeanEmbed(embed));assert.equal(validLibsynEmbed(embed),provider==='libsyn');assert.equal(validAcastEmbed(embed),provider==='acast');assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='libsyn')assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Kaggestad/Obiri original embeds, identity and lazy open/close/abort');
