@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q435141: Object.freeze({"id":"katie-smith-her-business-playbook","type":"audio","title":"Katie Smith om basketkarriären och övergången till tränaryrket","source":"Her Business Playbook · Podbean","language":"Engelska","duration":"38:08","embed":"https://www.podbean.com/player-v2/?from=embed&i=4qftk-1a72e9c-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=150"}),
   Q1677822: Object.freeze({"id":"jacqueline-pfeifer-spiel-satz","type":"audio","title":"Jacqueline Pfeifer om skeleton och uppladdningen inför vinter-OS 2026","source":"Spiel Satz & Siegerland · Chris Cramer & Tom Schirmer · Podbean","language":"Tyska","duration":"34:12","embed":"https://www.podbean.com/player-v2/?from=embed&i=22kb8-1a31b06-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300"}),
   Q289826: Object.freeze({"id":"annemiek-van-vleuten-drive","type":"audio","title":"Annemiek van Vleuten om cykelkarriären och vägen tillbaka efter Rio 2016","source":"Mark Tuitert Drive Podcast · Podbean","language":"Nederländska","duration":"1:04:35","embed":"https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150"}),
   Q922529: Object.freeze({"id":"lasse-norman-leth-forhjulslir","type":"audio","title":"Lasse Norman Leth om bancyklingen och satsningen mot Tokyo 2020","source":"Forhjulslir · Anders Mielke · Libsyn","language":"Danska","duration":"18:38","embed":"https://html5-player.libsyn.com/embed/episode/id/12226235/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/1067201/render-playlist/no/custom-color/000000/"}),
@@ -886,6 +887,7 @@ export function validAcastEmbed(value){
 // Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
 const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=4qftk-1a72e9c-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=150",
  "https://www.podbean.com/player-v2/?from=embed&i=22kb8-1a31b06-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=&rtl=0&logo_link=&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150",
  "https://www.podbean.com/player-v2/?from=embed&i=esfxn-1b220dc-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",

@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,18);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,19);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -1125,3 +1125,12 @@ console.log('PASS Annemiek van Vleuten exact Podbean embed, identity and lifecyc
  const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Jacqueline Pfeifer exact original Podbean embed and lifecycle');
+
+// Publisher-original Katie Smith interview; exact identity and official embed.
+{
+ const qid='Q435141',id='112322',sport='Basketball',embed="https://www.podbean.com/player-v2/?from=embed&i=4qftk-1a72e9c-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=150";
+ const p=verifiedTopProfile([{id,sport,noc:'USA'}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,'1974-06-04');assert.equal(verifiedTopProfile([{id,sport,noc:'CAN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Curling',noc:'USA'}]),null);
+ const item=profileInterview(qid);assert.deepEqual(item,{"id":"katie-smith-her-business-playbook","type":"audio","title":"Katie Smith om basketkarriären och övergången till tränaryrket","source":"Her Business Playbook · Podbean","language":"Engelska","duration":"38:08","embed":"https://www.podbean.com/player-v2/?from=embed&i=4qftk-1a72e9c-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=150"});assert(validAudioEmbed(embed));assert(validPodbeanEmbed(embed));assert(!validAcastEmbed(embed));assert(!validLibsynEmbed(embed));assert(!validAudioEmbed(embed.replace('size=150','size=300')));assert.equal(listProfileInterviews().filter(x=>x.id===item.id||x.qid===qid||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Katie Smith exact official Podbean embed and lifecycle');

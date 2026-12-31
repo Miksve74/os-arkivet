@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "katie-smith-her-business-playbook": ["Katie Smith om basketkarriären och övergången till tränaryrket","Her Business Playbook · Podbean","Katie Smith on her basketball career and transition to coaching"],
   "jacqueline-pfeifer-spiel-satz": ["Jacqueline Pfeifer om skeleton och uppladdningen inför vinter-OS 2026","Spiel Satz & Siegerland · Chris Cramer & Tom Schirmer · Podbean","Jacqueline Pfeifer on skeleton and preparing for the 2026 Winter Olympics"],
   "annemiek-van-vleuten-drive": ["Annemiek van Vleuten om cykelkarriären och vägen tillbaka efter Rio 2016","Mark Tuitert Drive Podcast · Podbean","Annemiek van Vleuten on her cycling career and comeback after Rio 2016"],
   "lasse-norman-leth-forhjulslir": ["Lasse Norman Leth om bancyklingen och satsningen mot Tokyo 2020","Forhjulslir · Anders Mielke · Libsyn","Lasse Norman Leth on track cycling and his preparations for Tokyo 2020"],
