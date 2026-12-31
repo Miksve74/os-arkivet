@@ -89,7 +89,8 @@ def seal(source,baseline_dir,logs):
             for n in sorted(files):
                 p=ROOT/n;require(p.is_file() and not p.is_symlink(),"Missing output "+n)
                 b=p.read_bytes();require(len(b)<=MAX,"File too large "+n);info[n]={"sha256":sha(b),"size":len(b)}
-                z.writestr(n,b)
+                entry=zipfile.ZipInfo(n,date_time=(1980,1,1,0,0,0));entry.compress_type=zipfile.ZIP_DEFLATED;entry.external_attr=0o100644<<16
+                z.writestr(entry,b,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
         parts=[]
         with zpath.open("rb") as f:
             i=0
