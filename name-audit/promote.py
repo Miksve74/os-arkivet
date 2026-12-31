@@ -3,6 +3,9 @@
 import argparse,csv,json,re,hashlib,unicodedata
 from collections import defaultdict,Counter
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from cloudflare.pooled_freeze import defer_ci_stage_write
 from mass import deleted,tokens,estimated_birth
 from coverage import QUALITY_VERSION,sufficient,complete_country,update_queue,metrics
 RX=re.compile(r'(const verifiedResultNames=)(\[[\s\S]*?\]);(\s*function applyResultNameCorrections)')
@@ -142,6 +145,11 @@ def main():
     if x.select:print(','.join(select(x.csv,state)));return
     report=load(x.report,None)
     if not report:raise ValueError('Missing report')
+    # The existing workflow resets to current staging before calling this.
+    # Keep the original /tmp report artifact; do not mutate a sealed source tree.
+    if defer_ci_stage_write():
+        print('Deferred name promotion during pooled release freeze; report retained')
+        return
     html=x.html.read_text(encoding='utf-8');m=RX.search(html)
     if not m:raise ValueError('Missing verified registry')
     patches=json.loads(m[2]);ids,names=raw_index(x.csv)

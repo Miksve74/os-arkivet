@@ -71,10 +71,12 @@ jobs:
             for attempt in 1 2 3; do
               git fetch origin agent-staging
               git reset --hard origin/agent-staging
+              if python3 cloudflare/pooled_freeze.py --ci-defer; then pushed=true; break; fi
               python3 name-audit/promote.py --csv /tmp/os-athletes.csv --report /tmp/name-audit-report.json
               node name-quality/release-test.cjs
               git add public/index.html name-audit/progress.json name-audit/review-queue.json
               if git diff --cached --quiet; then pushed=true; break; fi
+              if python3 cloudflare/pooled_freeze.py --ci-defer; then pushed=true; break; fi
               git commit -m "Name audit: validated letter restorations and country checkpoint"
               if git push origin HEAD:agent-staging; then pushed=true; break; fi
             done

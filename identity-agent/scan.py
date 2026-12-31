@@ -4,6 +4,9 @@ import argparse,csv,hashlib,itertools,json,re,unicodedata
 from collections import defaultdict,Counter
 from difflib import SequenceMatcher
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from cloudflare.pooled_freeze import defer_ci_stage_write
 
 MEDALS={'Gold','Silver','Bronze'}
 TRANS=str.maketrans({'ø':'o','ł':'l','ð':'d','þ':'th','æ':'ae','ß':'ss','œ':'oe','đ':'d','ı':'i'})
@@ -196,6 +199,11 @@ if __name__=='__main__':
     if a.selftest:selftest()
     else:
         d=run(a.base,a.source,a.root,a.prepared)
+        # Full candidate artifact is still produced; defer only the tracked
+        # summary write while the release needs an immutable source tree.
+        if a.summary and defer_ci_stage_write():
+            print('Deferred tracked identity summary during pooled release freeze; candidate artifact retained')
+            a.summary=None
         for path,val in [(a.out,d),(a.summary,{k:v for k,v in d.items() if k!='candidates'})]:
             if path:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(val,indent=2,ensure_ascii=False)+'\n')
         print('IDENTITY SCAN',json.dumps(d['summary'],ensure_ascii=False))

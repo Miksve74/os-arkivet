@@ -96,6 +96,7 @@ node tests/world-map-locale.test.mjs
 node tests/legacy-presentation-addendum.test.mjs
 node data-validation/list-portrait-seeds.test.mjs
 python3 cloudflare/test_source_backup.py
+python3 cloudflare/test_pooled_freeze.py
 
 # An optional existing PRIVATE snapshot must match every independently
 # trusted digest in the repo lock. Incomplete locks or corrupt files are fatal.
