@@ -5,7 +5,7 @@ const photos={
  'Cross Country Skiing':'2018-Winter','Cross-Country Skiing':'2018-Winter',
  'Cycling':'2012-Summer','Cycling Track':'2012-Summer','Track Cycling':'2012-Summer',
  'Diving':'1992-Summer','Fencing':'1900-Summer','Gymnastics':'1988-Summer','Artistic Gymnastics':'1988-Summer',
- 'Ice Hockey':'2006-Winter','Ski Jumping':'1972-Winter','Speed Skating':'1988-Winter',
+ 'Ice Hockey':'2006-Winter','Ski Jumping':'1972-Winter',
  'Swimming':'2024-Summer'
 }
 const dedicated={'Alpinism':'alpinism','Badminton':'badminton','Baseball':'baseball','Baseball/Softball':'baseball','Basketball':'basketball','Football':'football','Curling':'curling','Figure Skating':'figure-skating'}
@@ -60,6 +60,7 @@ Object.assign(dedicated,{
   "Rugby Sevens": "rugby-sevens",
   "Sailing": "sailing",
   "Shooting": "shooting",
+  "Speed Skating": "speed-skating",
   "Short Track Speed Skating": "short-track",
   "Skeleton": "skeleton",
   "Ski Mountaineering": "ski-mountaineering",

@@ -32,3 +32,9 @@ assert.equal(isHistoricalSport('Military Ski Patrol'),true)
 assert.equal(sportPhoto('Roque'),'./sport-images/roque.webp');
 assert.equal(isHistoricalSport('Roque'),true);
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/roque.webp',import.meta.url))).digest('hex'),'88edf2118b12f1fb50a5a3688116dc881c7433e1dedd97f5392ac81f8e54356e');
+
+// Owner-approved female long-track skating hero, not the unrelated Calgary edition or short-track asset.
+assert.equal(sportPhoto('Speed Skating'),'./sport-images/speed-skating.webp');
+assert.equal(isHistoricalSport('Speed Skating'),false);
+assert.equal(sportPhoto('Short Track Speed Skating'),'./sport-images/short-track.webp');
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/speed-skating.webp',import.meta.url))).digest('hex'),'e5e92b5f2ceb15a9d38d9f6e51622a5a059172a8842308f5e7d0b454dd3e8c11');
