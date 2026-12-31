@@ -20,7 +20,8 @@ export const sportMotion=Object.freeze({
   'Equestrianism':'./sport-motion/equestrianism.mp4',
   'Equestrian':'./sport-motion/equestrianism.mp4',
   'Cross Country Skiing':'./sport-motion/cross-country-skiing.mp4',
-  'Cross-Country Skiing':'./sport-motion/cross-country-skiing.mp4'
+  'Cross-Country Skiing':'./sport-motion/cross-country-skiing.mp4',
+  'Roque':'./sport-motion/roque.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');

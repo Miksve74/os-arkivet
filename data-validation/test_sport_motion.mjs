@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion} from '../public/sport-motion.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -40,6 +40,9 @@ for(const sport of ["Equestrianism", "Equestrian"])assert.equal(sportMotion[spor
 {const b=readFileSync('public/sport-motion/equestrianism.mp4');assert.equal(b.length,3695950);assert.equal(createHash('sha256').update(b).digest('hex'),'bd40047531d17ca4c15157bdcd01255013341811ee537b284223aa70f8fe9c2f');}
 for(const sport of ["Cross Country Skiing", "Cross-Country Skiing"])assert.equal(sportMotion[sport],'./sport-motion/cross-country-skiing.mp4');
 {const b=readFileSync('public/sport-motion/cross-country-skiing.mp4');assert.equal(b.length,3647031);assert.equal(createHash('sha256').update(b).digest('hex'),'d660e4b2e74eefd5b4daa20df7daaf822061e06f673730a64bd163e0ab7cbf18');}
+assert.equal(sportMotion.Roque,'./sport-motion/roque.mp4');
+assert.equal(sportMotion.Croquet,undefined);
+{const b=readFileSync('public/sport-motion/roque.mp4');assert.equal(b.length,3643280);assert.equal(createHash('sha256').update(b).digest('hex'),'86aa0e5647d23ef8bd0d510a7a39a709bdd575bfcf6ed48c998e5d384dfe9b36');}
 assert.equal(typeof mountSportMotion(null,'Fencing'),'function');
 const original=readFileSync('public/sport-motion/alpinism.mp4');
 assert.equal(original.length,2709362);
@@ -60,5 +63,6 @@ assert(!sw.includes('golf.mp4'));
 assert(!sw.includes('artistic-swimming.mp4'));
 assert(!sw.includes('equestrianism.mp4'));
 assert(!sw.includes('cross-country-skiing.mp4'));
+assert(!sw.includes('roque.mp4'));
 assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
 console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');
