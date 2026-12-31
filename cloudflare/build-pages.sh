@@ -77,8 +77,20 @@ node data-validation/test_profile_media_locale.mjs
 node tests/world-map-locale.test.mjs
 node tests/legacy-presentation-addendum.test.mjs
 node data-validation/list-portrait-seeds.test.mjs
+python3 cloudflare/test_source_backup.py
 
-curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
+# An optional existing PRIVATE snapshot must match every independently
+# trusted digest in the repo lock. Incomplete locks or corrupt files are fatal.
+# Never fall back to another network route on a failed local verification.
+private_source="${OS_KOLLEN_PRIVATE_SOURCE_DIR:-}"
+if [[ -n "$private_source" ]]; then
+  python3 cloudflare/source_backup.py copy "$private_source" "$tmp/pinned-source"
+  cp "$tmp/pinned-source/athlete_events_through_2026.csv" "$tmp/athletes.csv"
+  cp "$tmp/pinned-source/medal_table_summary.csv" "$tmp/medals.csv"
+  cp "$tmp/pinned-source/edition_metadata.csv" "$tmp/editions.csv"
+else
+  curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
+fi
 python3 data-validation/build_corrections.py "$tmp/athletes.csv" public/medal-corrections.json
 
 # In normal operation both previous production files are mandatory.
@@ -114,8 +126,10 @@ node data-validation/build_result_coverage.cjs "$tmp/prior-coverage.json"
 OS_KOLLEN_PRODUCTION_URL="$base" node data-validation/build_world_photos.mjs
 node data-validation/prepared_archive.cjs
 # Use the same immutable dataset revision for all three source tables.
-curl --fail --retry 2 -L "${csv_url%/*}/medal_table_summary.csv" -o "$tmp/medals.csv"
-curl --fail --retry 2 -L "${csv_url%/*}/edition_metadata.csv" -o "$tmp/editions.csv"
+if [[ -z "$private_source" ]]; then
+  curl --fail --retry 2 -L "${csv_url%/*}/medal_table_summary.csv" -o "$tmp/medals.csv"
+  curl --fail --retry 2 -L "${csv_url%/*}/edition_metadata.csv" -o "$tmp/editions.csv"
+fi
 node data-validation/build_home_payload.cjs "$tmp/athletes.csv" "$tmp/medals.csv" "$tmp/editions.csv"
 # Ask 2.0 evaluates real certified results and prepared archive; run after generation.
 node data-validation/ask-v2.test.mjs
