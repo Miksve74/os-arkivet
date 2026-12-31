@@ -2,6 +2,8 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q24579300: Object.freeze({"id":"dylan-schmidt-tall-poppy-talk","type":"audio","title":"Dylan Schmidt om OS-bronset i Tokyo och trampolinkarriären","source":"Tall Poppy Talk · Grace Lewis · RSS.com","language":"Engelska","duration":"36:59","embed":"https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3"}),
+  Q1351518: Object.freeze({"id":"eric-murray-tall-poppy-talk","type":"audio","title":"Eric Murray om två OS-guld och samarbetet med Hamish Bond","source":"Tall Poppy Talk · Grace Lewis · RSS.com","language":"Engelska","duration":"1:30:04","embed":"https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3"}),
   Q7325630: Object.freeze({"id":"richard-faulds-best-richard-parr","type":"audio","title":"Richard Faulds om OS-guldet i Sydney och pressen som regerande olympisk mästare","source":"Best in the World with Richard Parr · Acast","language":"Engelska","duration":"43:45","embed":"https://embed.acast.com/7b53a94e-0d15-4ffe-92bd-93bab69a181a/f783d362-6e60-4be8-8f77-aa5bf2cb88d6?bgColor=0b1f3a&accentColor=F0F2F5"}),
   Q785876: Object.freeze({"id":"martyn-rooney-giving-the-game-away","type":"audio","title":"Martyn Rooney om OS-bronset i Peking och mästerskapens med- och motgångar","source":"GIVING THE GAME AWAY · Cam Scott & Joel Barber · Acast","language":"Engelska","duration":"58:13","embed":"https://embed.acast.com/603cd13c7d68c97d6dfcc460/603cd146153cf417a143e04a"}),
   Q107642965: Object.freeze({"id":"sagen-maddalena-keep-flame-alive","type":"audio","title":"Sagen Maddalena om OS-silvret och upplevelserna i Paris 2024","source":"Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","language":"Engelska","duration":"52:18","embed":"https://html5-player.libsyn.com/embed/episode/id/33831422/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/2041796/render-playlist/no/custom-color/000000/"}),
@@ -956,7 +958,10 @@ export function validLibsynEmbed(value){return typeof value==='string'&&["https:
 // This exact original embed is shared by the TC Surfski publisher. No other PowerPress URL is accepted.
 export const BARTON_POWERPRESS_EMBED="https://tcsurfski.com/?powerpress_embed=2575-podcast&powerpress_player=mediaelement-audio";
 export function validPowerpressEmbed(value){return typeof value==='string'&&value===BARTON_POWERPRESS_EMBED}
-export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)||validPowerpressEmbed(value)}
+// Only exact RSS.com publisher Share embeds with demonstrated playback.
+const reviewedRssEmbeds=Object.freeze(["https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3","https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3"]);
+export function validRssEmbed(value){return typeof value==='string'&&reviewedRssEmbeds.includes(value)}
+export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)||validPowerpressEmbed(value)||validRssEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
 
@@ -1003,6 +1008,7 @@ const style=`
 .os-interview-audio iframe.os-interview-podbean{height:300px;min-height:300px}
 .os-interview-audio iframe.os-interview-libsyn{height:90px;min-height:90px}
 .os-interview-audio iframe.os-interview-powerpress{height:44px;min-height:44px;background:#fff}
+.os-interview-audio iframe.os-interview-rss{height:202px;min-height:202px;background:#fff}
 .os-interview .os-interview-credit{display:block;margin:7px 3px 0}
 .os-interview .os-interview-status{margin:4px 3px 0;padding:12px;background:#e8eff9;border-radius:8px;font-size:14px}
 @media(max-width:475px){.os-interview .os-interview-toggle{padding:12px}.os-interview .os-interview-body{padding:0 8px 8px}}
@@ -1059,7 +1065,7 @@ export function mountProfileInterview(before,qid,signal){
   if(audio){
    // Use the original publisher's official player, not a copied audio file or a link out.
    frame.allow='autoplay';
-   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';else if(validLibsynEmbed(clip.embed))frame.className='os-interview-libsyn';else if(validPowerpressEmbed(clip.embed))frame.className='os-interview-powerpress';
+   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';else if(validLibsynEmbed(clip.embed))frame.className='os-interview-libsyn';else if(validPowerpressEmbed(clip.embed))frame.className='os-interview-powerpress';else if(validRssEmbed(clip.embed))frame.className='os-interview-rss';
   }else{
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
    frame.allowFullscreen=true;

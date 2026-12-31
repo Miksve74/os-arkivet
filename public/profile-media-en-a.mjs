@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "dylan-schmidt-tall-poppy-talk": ["Dylan Schmidt om OS-bronset i Tokyo och trampolinkarriären","Tall Poppy Talk · Grace Lewis · RSS.com","Dylan Schmidt on Olympic bronze in Tokyo and his trampoline career"],
+  "eric-murray-tall-poppy-talk": ["Eric Murray om två OS-guld och samarbetet med Hamish Bond","Tall Poppy Talk · Grace Lewis · RSS.com","Eric Murray on two Olympic gold medals and his partnership with Hamish Bond"],
   "richard-faulds-best-richard-parr": ["Richard Faulds om OS-guldet i Sydney och pressen som regerande olympisk mästare","Best in the World with Richard Parr · Acast","Richard Faulds on Olympic gold in Sydney and the pressure of being defending champion"],
   "martyn-rooney-giving-the-game-away": ["Martyn Rooney om OS-bronset i Peking och mästerskapens med- och motgångar","GIVING THE GAME AWAY · Cam Scott & Joel Barber · Acast","Martyn Rooney on Olympic bronze in Beijing and the highs and lows of championship racing"],
   "mathias-gidsel-duften-af-harpiks": ["Mathias Gidsel om idrottskarriären och att hantera nervositet","Duften af Harpiks · Radioteket · Libsyn","Mathias Gidsel on his sporting career and handling nerves"],
