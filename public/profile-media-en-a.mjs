@@ -1688,5 +1688,6 @@ export const englishProfileMediaA=Object.freeze({
     "Maggie Coles-Lyster om bancykling, VM och framtidsmål",
     "Short Track Talk · Acast",
     "Maggie Coles-Lyster on track cycling, the World Championships and future goals"
-  ]
+  ],
+  "peja-lindholm-curling-legends": ["Peja Lindholm om curlingkarriären och tiden som tränare","Curling Legends Podcast · Kevin Palmer · Libsyn","Peja Lindholm on his curling career and time as a coach"]
 });

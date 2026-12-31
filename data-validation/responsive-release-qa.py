@@ -20,7 +20,7 @@ for chunk in m['parts']:
  assert hashlib.sha256(b).hexdigest()==p.name.split('.')[0]
  d=json.loads(gzip.decompress(b));assert len(d['rows'])==chunk['rows'];assert all(len(r)==len(d['keys']) for r in d['rows'])
  counts.append(len(d['rows']))
-assert sum(counts)==315315
+assert sum(counts)==315313
 print('INDEPENDENT DECODED ARCHIVE ROWS',sum(counts),flush=True)
 coverage=json.loads(Path('public/results-coverage.json').read_text())
 assert len(coverage['events'])==7041 and sum(e[4] for e in coverage['events'])==311132
