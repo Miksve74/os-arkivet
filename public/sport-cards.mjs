@@ -64,7 +64,7 @@ Object.assign(dedicated,{
   "Short Track Speed Skating": "short-track",
   "Skeleton": "skeleton",
   "Ski Mountaineering": "ski-mountaineering",
-  "Snowboarding": "snowboarding",
+  "Snowboarding": "snowboard-halfpipe",
   "Softball": "softball",
   "Sport Climbing": "sport-climbing",
   "Surfing": "surfing",

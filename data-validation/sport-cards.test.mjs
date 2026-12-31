@@ -53,3 +53,9 @@ assert.equal(sportPhoto('Luge'),'./sport-images/luge.webp');
 assert.equal(sportPhoto('Skeleton'),'./sport-images/skeleton.webp');
 assert.equal(isHistoricalSport('Bobsleigh'),false);
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/bobsleigh-competition.webp',import.meta.url))).digest('hex'),'7b5d2c408f2cbe088061f0b64766c005c2bf817908ecee6fed6c497d7bedafe1');
+
+// Owner-approved authentic snowboard halfpipe approach, all rings removed.
+assert.equal(sportPhoto('Snowboarding'),'./sport-images/snowboard-halfpipe.webp');
+assert.equal(isHistoricalSport('Snowboarding'),false);
+assert.equal(sportPhoto('Freestyle Skiing'),'./sport-images/freestyle-skiing.webp');
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/snowboard-halfpipe.webp',import.meta.url))).digest('hex'),'a3fe4c9eb73dfac622c50cc32a7872dce7a1527ea9e78c9a1996f98c73e94e9c');
