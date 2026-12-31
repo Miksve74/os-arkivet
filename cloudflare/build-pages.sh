@@ -10,6 +10,16 @@ base="${OS_KOLLEN_PRODUCTION_URL:-https://os-kollen.pages.dev}"
 anchor=2df80b0c7a98b133421532097f9a261c7032944a
 csv_url=https://raw.githubusercontent.com/moderndive/olympicAthletes/aa4e1b61718cb8c2e698d2b81ce75737e8c6d87a/data-raw/athlete_events_through_2026.csv
 
+# The locally verified private-source build can be sealed for the two remote
+# builds. The package contains only the generated public app assets; it is
+# bound to every source tree entry. A mismatch fails closed with no raw fetch.
+if [[ -z "${OS_KOLLEN_PRIVATE_SOURCE_DIR:-}" && -f cloudflare/prepared-release/manifest.json ]]; then
+  curl -fsSL --retry 2 "$base/medal-corrections.json" -o "$tmp/prior-medals.json"
+  curl -fsSL --retry 2 "$base/results-coverage.json" -o "$tmp/prior-coverage.json"
+  python3 cloudflare/prepared_release.py install "$tmp/prior-coverage.json" "$tmp/prior-medals.json" "$GITHUB_SHA"
+  exit 0
+fi
+
 mkdir -p public/flags/modern
 npm pack flag-icons@7.5.0 --pack-destination $tmp --silent
 tar -xzf $tmp/flag-icons-7.5.0.tgz -C $tmp package/flags/4x3 package/LICENSE
