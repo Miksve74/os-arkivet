@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "richard-faulds-best-richard-parr": ["Richard Faulds om OS-guldet i Sydney och pressen som regerande olympisk mästare","Best in the World with Richard Parr · Acast","Richard Faulds on Olympic gold in Sydney and the pressure of being defending champion"],
   "martyn-rooney-giving-the-game-away": ["Martyn Rooney om OS-bronset i Peking och mästerskapens med- och motgångar","GIVING THE GAME AWAY · Cam Scott & Joel Barber · Acast","Martyn Rooney on Olympic bronze in Beijing and the highs and lows of championship racing"],
   "mathias-gidsel-duften-af-harpiks": ["Mathias Gidsel om idrottskarriären och att hantera nervositet","Duften af Harpiks · Radioteket · Libsyn","Mathias Gidsel on his sporting career and handling nerves"],
   "simon-pytlick-duften-af-harpiks": ["Simon Pytlick om sin roll i det danska landslaget","Duften af Harpiks · Radioteket · Libsyn","Simon Pytlick on his role in the Danish national team"],

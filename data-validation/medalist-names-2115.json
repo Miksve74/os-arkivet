@@ -1,0 +1,155 @@
+{
+  "pins": {
+    "public/results/1960-summer-canoeing-v1.json": "2774f85b55c9ba185e2e2b241dbd41ca099423d0",
+    "public/results/1960-summer-athletics-v1.json": "6888df6c108725b9f819265d292c3f5c737cc6e0",
+    "public/results/1964-summer-athletics-v1.json": "839dbf89df9453d542303ab2641c3f97a297268d",
+    "identity-agent/verified-merges.json": "8cf7f73cb50b8100b13bd4236d74754c9211a030"
+  },
+  "cases": [
+    {
+      "id": "113577",
+      "original": "Helmuth Nyborg Srensen",
+      "name": "Helmuth Nyborg Sørensen",
+      "noc": "DEN",
+      "sport": "Canoeing",
+      "qid": "Q5709847",
+      "olympediaId": "9461",
+      "dob": "1937-01-05",
+      "aliases": [
+        "Helmuth Nyborg Srensen",
+        "Helmuth Nyborg",
+        "Helmuth Sørensen",
+        "Helmuth Sørensen Nyborg"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Helmuth Nyborg"
+        },
+        {
+          "lang": "en",
+          "title": "Helmuth Nyborg"
+        }
+      ],
+      "o": "https://www.olympedia.org/athletes/9461",
+      "ind": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=104",
+      "other": "https://arkiv.dk/vis/5787926",
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "DEN",
+          "Canoeing",
+          1
+        ]
+      ],
+      "bio": [
+        "Helmuth Nyborg Sørensen tävlade i kanot vid OS i Rom 1960. Tillsammans med Erik Hansen, Arne Høyer och Erling Jessen tog han brons i den danska kajakstafetten på 4 × 500 meter. Han representerade Skovshoved Kano og Kajak Klub."
+      ],
+      "bioen": [
+        "Helmuth Nyborg Sørensen competed in canoeing at Rome 1960. Alongside Erik Hansen, Arne Høyer and Erling Jessen, he won bronze in the Danish 4 × 500 metres kayak relay. He represented Skovshoved Kano og Kajak Klub."
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q5709847",
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Relay 4 x 500 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Helmuth Nyborg Sørensen",
+          "path": "public/results/1960-summer-canoeing-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "73383",
+      "original": "Arthur Barrington \"Barry\" Magee",
+      "name": "Barry Magee",
+      "noc": "NZL",
+      "sport": "Athletics",
+      "qid": "Q509868",
+      "olympediaId": "74324",
+      "dob": "1934-02-06",
+      "aliases": [
+        "Arthur Barrington \"Barry\" Magee",
+        "Arthur Barrington Magee",
+        "Arthur Barry Magee"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Barry Magee"
+        },
+        {
+          "lang": "en",
+          "title": "Barry Magee"
+        }
+      ],
+      "o": "https://www.olympedia.org/athletes/74324",
+      "ind": "https://olympic.org.nz/athletes/barry-magee",
+      "other": "https://olympic.org.nz/news/the-black-singlet-the-golden-era-1952-64",
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "NZL",
+          "Athletics",
+          2
+        ],
+        [
+          "1964",
+          "Summer",
+          "NZL",
+          "Athletics",
+          1
+        ]
+      ],
+      "bio": [
+        "Barry Magee representerade Nya Zeeland i friidrott vid OS 1960 och 1964. I Rom vann han brons i maraton bakom Abebe Bikila och Rhadi Ben Abdesselam. Magee tränades av Arthur Lydiard och ingick även i det nyzeeländska lag som slog världsrekord på 4 × en engelsk mil 1961."
+      ],
+      "bioen": [
+        "Barry Magee represented New Zealand in athletics at the 1960 and 1964 Olympic Games. In Rome he won marathon bronze behind Abebe Bikila and Rhadi Ben Abdesselam. Coached by Arthur Lydiard, Magee was also part of the New Zealand team that set a world record in the four-by-one-mile relay in 1961."
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q509868",
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 10,000 metres",
+          "medal": "",
+          "rank": 26,
+          "status": "OK",
+          "certifiedName": "Barry Magee",
+          "path": "public/results/1960-summer-athletics-v1.json"
+        },
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's Marathon",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Barry Magee",
+          "path": "public/results/1960-summer-athletics-v1.json"
+        },
+        {
+          "year": "1964",
+          "season": "Summer",
+          "sport": "Athletics",
+          "event": "Athletics Men's 10,000 metres",
+          "medal": "",
+          "rank": 23,
+          "status": "OK",
+          "certifiedName": "Barry Magee",
+          "path": "public/results/1964-summer-athletics-v1.json"
+        }
+      ]
+    }
+  ],
+  "hold": []
+}

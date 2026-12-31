@@ -19118,7 +19118,7 @@
     {
       "id": "113577",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Helmuth Nyborg Srensen",
@@ -19132,7 +19132,14 @@
           "supplement": "public/results/1960-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255147"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Helmuth Nyborg Sørensen",
+        "source": "https://www.olympedia.org/athletes/9461",
+        "independentSource": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=104",
+        "scope": "1960 Canoeing Men's Kayak Relay 4 x 500 metres: rank 3, OK, Bronze; exact full raw ID and primary NOC roster; archive authority full name and direct P8286/P569; display only."
+      }
     },
     {
       "id": "113586",
