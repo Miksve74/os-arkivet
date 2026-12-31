@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,1046);
+assert.equal(Object.keys(englishEditorialById).length,1047);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -210,3 +210,35 @@ for(const c of newMedalists){
  setLocale('sv',{reload:false});const w=root();mount(w.r,{name:c.name,records});assert(w.nodes.body.textContent.includes(englishEditorialById[c.id].sv[0]),c.id);
 }
 console.log('PASS nine new exact medalist profiles, aliases and Swedish/English mounts');
+
+// A verified editorial introduction requested for Finch remains before the
+// exact Wikipedia article after the article loads, without duplicates.
+const finch=topProfiles['35388'];assert.equal(finch.qid,'Q900745');assert.equal(finch.birth.iso,'1888-08-04');
+assert.deepEqual(finch.wiki,[{lang:'en',title:'George Finch (chemist)'}]);
+assert.equal(verifiedTopProfile([{id:'35388',noc:'GBR',sport:'Alpinism'}]),null);
+assert.equal(verifiedTopProfile([{id:'35388',noc:'AUS',sport:'Alpine Skiing'}]),null);
+const synthetic='An identity-verified Wikipedia biography contains further information about this Australian chemist and mountaineer, including his long academic career. This additional article must remain visible after the local introduction.';
+for(const locale of ['sv','en']){
+ setLocale(locale,{reload:false});
+ const {mount:mountFinch}=await import('../public/athlete-profile.js?finch-'+locale);
+ const r=root();const requested=[];
+ globalThis.fetch=async input=>{
+  const u=String(input);requested.push(u);
+  if(u.includes('en.wikipedia.org/w/api.php')&&new URL(u).searchParams.get('titles')==='George Finch (chemist)'){
+   return new Response(JSON.stringify({query:{pages:[{title:'George Finch (chemist)',pageprops:{wikibase_item:'Q900745'},lastrevid:1381928157,fullurl:'https://en.wikipedia.org/wiki/George_Finch_(chemist)',extract:synthetic}],rightsinfo:{url:'https://creativecommons.org/licenses/by-sa/4.0/deed.en',text:'CC BY-SA 4.0'}}}));
+  }
+  return new Response('',{status:404});
+ };
+ finch.deferPortrait=true;
+ try{
+  mountFinch(r.r,{name:finch.name,records:[{id:'35388',sport:'Alpinism',noc:'AUS',year:'1924',season:'Winter',event:'Alpinism Mixed Alpinism',medal:'Gold'}]});
+  const lead=englishEditorialById['35388'][locale][0];
+  for(let i=0;i<80&&!r.nodes.body.textContent.includes(synthetic);i++)await new Promise(r=>setTimeout(r,5));
+  const body=r.nodes.body.textContent;
+  assert(body.includes(lead),locale+' lead');assert(body.includes(synthetic),locale+' article');
+  assert(body.indexOf(lead)<body.indexOf(synthetic),locale+' introduction before Wikipedia');assert.equal(body.split(lead).length,2,locale+' no duplicate introduction');
+  assert(requested.some(u=>u.includes('en.wikipedia.org/w/api.php')));
+  assert(!requested.some(u=>u.includes('sv.wikipedia.org/w/api.php')));
+ }finally{delete finch.deferPortrait;}
+}
+console.log('PASS Finch: exact QID and scope, source-verified gold explanation retained before Wikipedia in both languages');

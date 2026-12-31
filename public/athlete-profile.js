@@ -214,6 +214,20 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
  }
  function renderArticle(){if(!details.open||!info||!alive())return;
  const section=document.createElement('section');section.className='bioArticle';const title=document.createElement('h3');title.textContent=t('Biografi och karriär','Biography and career');section.append(title);if(root.classList.contains('os-athlete-intro'))body.append(section);else body.prepend(section);
+ const brief=verifiedBrief(info),prependBrief=brief?.beforeArticle===true;
+ function renderVerifiedBrief(){
+  showEditorial(section,editorialBrief(info.qid,brief.paragraphs,getLocale(),profileId));
+  const sources=document.createElement('details');sources.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent=t('Källor till kortbiografin','Sources for this biography');sources.append(sum);
+  for(const source of brief.sources)addLine(sources,sourceLabel(source.label),source.url);
+  section.append(sources);
+ }
+ // Editorial context that is missing from the source article may be explicitly
+ // reviewed as an introduction. Retain the full Wikipedia article below it.
+ if(prependBrief){
+  const h=document.createElement('h4');h.textContent=brief.leadHeading?.[getLocale()]||t('Källgranskad kortbiografi','Source-verified short biography');section.append(h);
+  renderVerifiedBrief();
+  if(info.article){const h=document.createElement('h4');h.textContent='Wikipedia';section.append(h);}
+ }
  if(info.article&&!publishedChecked){
   publishedChecked=true;const qid=info.qid;
   biography(info,records,signal).then(article=>{
@@ -259,13 +273,11 @@ let articleLoading=false,articleAttempted=false,translationState='',translationC
   for(const paragraph of String(a.text||'').split(/\n+/).filter(Boolean)){const heading=paragraph.match(/^\s*={2,6}\s*(.*?)\s*={2,6}\s*$/);const p=document.createElement(heading?'h4':'p');p.textContent=heading?heading[1]:paragraph;section.append(p);}
  }
  const source=view?.source||a;const src=document.createElement('details');src.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent=t('Källa och textlicens','Source and text licence');src.append(sum);addLine(src,t('Källa','Source'),'Wikipedia: '+source.title+' · '+source.url);addLine(src,t('Licens','Licence'),source.license+' · '+source.licenseUrl);addLine(src,t('Artikelversion','Article revision'),String(source.revision||''));addLine(src,t('Bearbetning','Modifications'),source.sourceVersion===BIOGRAPHY_SOURCE_VERSION?t('Urval av originalartikelns biografiska avsnitt; tabeller, listor och källförteckningar utelämnade.','Selected biographical sections of the original article; tables, lists and references omitted.')+(source.truncated?t(' Texten har kortats vid meningsgränser.',' Text truncated at sentence boundaries.'):''):t('Artikelutdrag, återgivet som ren text och vid behov förkortat.','Article extract in plain text, shortened where necessary.'));if(view?.method)addLine(src,t('Översättning','Translation'),translationMethodText(view.method)+t(' · svenska · CC BY-SA enligt originalets licens.',' · Swedish · CC BY-SA under the original licence.'));section.append(src);if(a.sourceVersion===BIOGRAPHY_SOURCE_VERSION)return;}
- const brief=verifiedBrief(info);
  if(!info.article&&brief){
-  title.textContent=t('Källgranskad kortbiografi','Source-verified short biography');
-  showEditorial(section,editorialBrief(info.qid,brief.paragraphs,getLocale(),profileId));
-  const sources=document.createElement('details');sources.className='bioArticleSource';const sum=document.createElement('summary');sum.textContent=t('Källor till kortbiografin','Sources for this biography');sources.append(sum);
-  for(const source of brief.sources)addLine(sources,sourceLabel(source.label),source.url);
-  section.append(sources);
+  if(!prependBrief){
+   title.textContent=t('Källgranskad kortbiografi','Source-verified short biography');
+   renderVerifiedBrief();
+  }
   // A verified local-only identity has no reviewed remote article ID. Do not query by name.
   if(!/^Q\d+$/.test(info.qid||''))return;
  }else if(!info.article&&info.curated?.story&&typeof info.curated.story.heading==='string'&&Array.isArray(info.curated.story.paragraphs)){
