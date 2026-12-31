@@ -306,7 +306,18 @@
         "ambiguous_reference"
       ],
       "registry_present": false,
-      "status": "open"
+      "status": "open",
+      "source_review": {
+        "candidate": "François De Pauw",
+        "attested_alternate": "Francois de Pauw",
+        "birth_date": "1926-12-28",
+        "date": "2026-12-31",
+        "decision": "Keep open: Olympedia and FIBA agree on DOB, BEL, basketball and London 1948; both queued labels share the same external ID. Exact raw scope and collision checks remain outstanding; no promotion.",
+        "sources": [
+          "https://www.olympedia.org/athletes/5975",
+          "https://www.fiba.basketball/en/players/192995-francois-de-pauw"
+        ]
+      }
     },
     "BEL:55023": {
       "candidates": [
