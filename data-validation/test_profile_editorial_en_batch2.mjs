@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,978);
+assert.equal(Object.keys(englishEditorialById).length,985);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -140,3 +140,7 @@ console.log('PASS ten Norwegian athletics/sailing/canoeing identities and exact 
 // Ten further exact NOR Los Angeles/Seoul/Barcelona profiles; preserve exact identity and used names.
 for(const [id,name,qid,dob,sports] of [["64100","Ingrid Kristiansen","Q256770","1956-03-21",["Athletics"]],["66848","Unni Larsen","Q2496632","1959-03-23",["Cycling"]],["106674","Lisa Scheibert","Q21590810","1963-09-22",["Rowing"]],["45796","Rolf Morgan Hansen","Q11998272","1961-06-21",["Cycling"]],["5614","Javid Aslam","Q10706370","1963-01-26",["Boxing"]],["6009","Simen Auseth","Q9337023","1963-04-08",["Boxing"]],["111855","Jan Skyttesæter","Q16187313","1956-04-08",["Archery"]],["67458","Wenche Lægraid","Q16196120","1965-03-04",["Canoeing"]],["103142","Lars Rønningen","Q455026","1965-11-24",["Wrestling"]],["88047","Hans Petter Ødegård","Q15222592","1959-06-16",["Cycling"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS ten Norwegian Los Angeles/Seoul/Barcelona identities and exact used names');
+
+// Seven further exact NOR canoeing, luge, alpine, Nordic combined and speed skating profiles; preserve exact identity and used names.
+for(const [id,name,qid,dob,sports] of [["55070","Frank Johannesen","Q5487549","1959-07-08",["Canoeing"]],["65459","Geir Kvillum","Q5530181","1959-05-06",["Canoeing"]],["26","Agnes Aanonsen","Q3431840","1966-11-19",["Luge"]],["113610","Odd Sørli","Q7077442","1954-11-29",["Alpine Skiing"]],["14438","Hallstein Bøgseth","Q1571940","1954-07-08",["Nordic Combined"]],["87531","Bjørn Nyland","Q4919906","1962-10-08",["Speed Skating"]],["50421","Edel Therese Høiseth","Q1027645","1966-01-27",["Speed Skating"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS seven Norwegian canoeing, luge, alpine, Nordic combined and speed skating identities');
