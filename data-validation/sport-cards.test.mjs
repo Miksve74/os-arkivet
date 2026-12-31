@@ -45,3 +45,11 @@ assert.equal(isHistoricalSport('Nordic Combined'),false);
 assert.equal(sportPhoto('Cross Country Skiing'),'./sport-images/cross-country-skiing-wide.webp');
 assert.equal(sportPhoto('Ski Jumping'),'./olympic-heroes/1972-Winter.webp');
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/nordic-combined-skate.webp',import.meta.url))).digest('hex'),'75740fdbb4328fbc40320db618491d02f4969a267c9493f09719fb00239d0111');
+
+// Owner-approved authentic competition bobsleigh image; unrelated sliding sports untouched.
+assert.equal(sportPhoto('Bobsleigh'),'./sport-images/bobsleigh-competition.webp');
+assert.equal(sportPhoto('Bobsled'),'./sport-images/bobsleigh-competition.webp');
+assert.equal(sportPhoto('Luge'),'./sport-images/luge.webp');
+assert.equal(sportPhoto('Skeleton'),'./sport-images/skeleton.webp');
+assert.equal(isHistoricalSport('Bobsleigh'),false);
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/bobsleigh-competition.webp',import.meta.url))).digest('hex'),'7b5d2c408f2cbe088061f0b64766c005c2bf817908ecee6fed6c497d7bedafe1');
