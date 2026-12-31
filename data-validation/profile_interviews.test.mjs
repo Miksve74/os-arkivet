@@ -962,3 +962,20 @@ for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='libsyn')assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Laffont/Thompson exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Belle Trace interviews; confirmed historic NOCs and canonical Guigou.
+const media0230=[{"id":"157227","name":"Guillaume Cizeron","qid":"Q5616031","sport":"Figure Skating","nocs":["FRA"],"birth":"1994-11-12","ids":["157227","135869"],"slug":"guillaume-cizeron-gabriella-papadakis-belle-trace","title":"Guillaume Cizeron och Gabriella Papadakis om isdans och OS-guldet i Peking 2022","en":"Guillaume Cizeron and Gabriella Papadakis on ice dance and Olympic gold at Beijing 2022","source":"Belle Trace – Florence Masnada · Acast","language":"Franska","duration":"54 min","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/638ccf0eac0ab600122215d8"},{"id":"151549","name":"Michaël Guigou","qid":"Q445935","sport":"Handball","nocs":["FRA"],"birth":"1982-01-28","ids":["151549","43698"],"slug":"michael-guigou-belle-trace","title":"Michaël Guigou om fransk handboll, OS-gulden och ledarskap","en":"Michaël Guigou on French handball, Olympic gold and leadership","source":"Belle Trace – Florence Masnada · Acast","language":"Franska","duration":"50 min","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/6394b8cb28c3c900110851d1"},{"id":"131154","name":"Katarina Witt","qid":"Q58028","sport":"Figure Skating","nocs":["GDR","GER"],"birth":"1965-12-03","ids":["131154"],"slug":"katarina-witt-belle-trace","title":"Katarina Witt om konståkning, OS-guld och pressen under kalla kriget","en":"Katarina Witt on figure skating, Olympic gold and the pressure of the Cold War","source":"Belle Trace – Florence Masnada · Acast","language":"Engelska","duration":"19 min","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/65cf63a80357880016689098"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed} of media0230){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert(validAcastEmbed(embed));assert(!validPodbeanEmbed(embed));assert(!validLibsynEmbed(embed));assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+assert.equal(verifiedTopProfile([{id:'43698',canonicalAthleteId:'151549',sport:'Handball',noc:'FRA'}])?.qid,'Q445935');
+assert.equal(verifiedTopProfile([{id:'135869',sport:'Figure Skating',noc:'FRA'}])?.qid,'Q4344606');
+assert.equal(profileInterview('Q4344606').id,'gabriella-papadakis-anything-goes-skate-america');
+console.log('PASS Belle Trace Cizeron/Papadakis, Guigou and Witt exact originals, identity, lazy open/close/abort');

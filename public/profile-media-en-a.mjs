@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "guillaume-cizeron-gabriella-papadakis-belle-trace": ["Guillaume Cizeron och Gabriella Papadakis om isdans och OS-guldet i Peking 2022","Belle Trace – Florence Masnada · Acast","Guillaume Cizeron and Gabriella Papadakis on ice dance and Olympic gold at Beijing 2022"],
+  "michael-guigou-belle-trace": ["Michaël Guigou om fransk handboll, OS-gulden och ledarskap","Belle Trace – Florence Masnada · Acast","Michaël Guigou on French handball, Olympic gold and leadership"],
+  "katarina-witt-belle-trace": ["Katarina Witt om konståkning, OS-guld och pressen under kalla kriget","Belle Trace – Florence Masnada · Acast","Katarina Witt on figure skating, Olympic gold and the pressure of the Cold War"],
   "perrine-laffont-extraterrien": ["Perrine Laffont om puckelpist, laganda och ambitioner","Extraterrien – Sport · Acast","Perrine Laffont on moguls, teamwork and ambition"],
   "marielle-thompson-low-pressure": ["Marielle Thompson om skicross och det kanadensiska landslagets framgångar","Low Pressure Podcast · Libsyn","Marielle Thompson on ski cross and the Canadian national team’s success"],
   "anna-gibson-cam-smith-freetrail-olympic": ["Anna Gibson och Cam Smith inför skidalpinismens OS-debut 2026","The Freetrail Podcast · Dylan Bowman · Libsyn","Anna Gibson and Cam Smith ahead of ski mountaineering’s Olympic debut in 2026"],
