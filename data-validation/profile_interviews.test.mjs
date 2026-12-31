@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,16);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,17);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -1107,3 +1107,12 @@ for(const [qid,id,sport,birth,slug,sv,en,source,duration,embed] of [["Q922529","
  const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-libsyn');await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Danish publisher exact embeds, identity and lazy open/close/abort');
+
+// Publisher-generated Podbean player, exact identity and locale.
+{
+ const qid='Q289826',id='143001',sport='Cycling',embed="https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150";
+ const p=verifiedTopProfile([{id,sport,noc:'NED'}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,'1982-10-08');assert.equal(verifiedTopProfile([{id,sport,noc:'DEN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Curling',noc:'NED'}]),null);
+ const item=profileInterview(qid);assert.deepEqual(item,{"id":"annemiek-van-vleuten-drive","type":"audio","title":"Annemiek van Vleuten om cykelkarriären och vägen tillbaka efter Rio 2016","source":"Mark Tuitert Drive Podcast · Podbean","language":"Nederländska","duration":"1:04:35","embed":"https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150"});assert(validAudioEmbed(embed));assert(validPodbeanEmbed(embed));assert(!validAcastEmbed(embed));assert(!validLibsynEmbed(embed));assert(!validAudioEmbed(embed.replace('size=150','size=300')));assert.equal(listProfileInterviews().filter(x=>x.id===item.id||x.qid===qid||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[0].className,'os-interview-podbean');await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Annemiek van Vleuten exact Podbean embed, identity and lifecycle');

@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "annemiek-van-vleuten-drive": ["Annemiek van Vleuten om cykelkarriären och vägen tillbaka efter Rio 2016","Mark Tuitert Drive Podcast · Podbean","Annemiek van Vleuten on her cycling career and comeback after Rio 2016"],
   "lasse-norman-leth-forhjulslir": ["Lasse Norman Leth om bancyklingen och satsningen mot Tokyo 2020","Forhjulslir · Anders Mielke · Libsyn","Lasse Norman Leth on track cycling and his preparations for Tokyo 2020"],
   "henrik-mollgaard-duften-af-harpiks": ["Henrik Møllgaard om karriären och två decennier i danska landslaget","Duften af Harpiks · Radioteket · Libsyn","Henrik Møllgaard on his career and two decades with the Danish national team"],
   "pal-trulsen-curling-legends": ["Pål Trulsen om curlingkarriären och OS-guldet 2002", "Curling Legends Podcast · Kevin Palmer · Libsyn", "Pål Trulsen on his curling career and Olympic gold in 2002"],

@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q289826: Object.freeze({"id":"annemiek-van-vleuten-drive","type":"audio","title":"Annemiek van Vleuten om cykelkarriären och vägen tillbaka efter Rio 2016","source":"Mark Tuitert Drive Podcast · Podbean","language":"Nederländska","duration":"1:04:35","embed":"https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150"}),
   Q922529: Object.freeze({"id":"lasse-norman-leth-forhjulslir","type":"audio","title":"Lasse Norman Leth om bancyklingen och satsningen mot Tokyo 2020","source":"Forhjulslir · Anders Mielke · Libsyn","language":"Danska","duration":"18:38","embed":"https://html5-player.libsyn.com/embed/episode/id/12226235/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/1067201/render-playlist/no/custom-color/000000/"}),
   Q1565607: Object.freeze({"id":"henrik-mollgaard-duften-af-harpiks","type":"audio","title":"Henrik Møllgaard om karriären och två decennier i danska landslaget","source":"Duften af Harpiks · Radioteket · Libsyn","language":"Danska","duration":"42:25","embed":"https://html5-player.libsyn.com/embed/episode/id/35834430/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/1587887/render-playlist/no/custom-color/000000/"}),
   Q1367063: Object.freeze({"id":"pal-trulsen-curling-legends","type":"audio","title":"Pål Trulsen om curlingkarriären och OS-guldet 2002","source":"Curling Legends Podcast · Kevin Palmer · Libsyn","language":"Engelska","duration":"43:22","embed":"https://html5-player.libsyn.com/embed/episode/id/6271233/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/557847/render-playlist/no/custom-color/555555/"}),
@@ -884,6 +885,7 @@ export function validAcastEmbed(value){
 // Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
 const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=qg879-e0002a-pb&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=150",
  "https://www.podbean.com/player-v2/?from=embed&i=esfxn-1b220dc-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=t5q9f-1a3ecac-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
