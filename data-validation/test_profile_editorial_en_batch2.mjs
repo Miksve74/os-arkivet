@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,985);
+assert.equal(Object.keys(englishEditorialById).length,993);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -144,3 +144,7 @@ console.log('PASS ten Norwegian Los Angeles/Seoul/Barcelona identities and exact
 // Seven further exact NOR canoeing, luge, alpine, Nordic combined and speed skating profiles; preserve exact identity and used names.
 for(const [id,name,qid,dob,sports] of [["55070","Frank Johannesen","Q5487549","1959-07-08",["Canoeing"]],["65459","Geir Kvillum","Q5530181","1959-05-06",["Canoeing"]],["26","Agnes Aanonsen","Q3431840","1966-11-19",["Luge"]],["113610","Odd Sørli","Q7077442","1954-11-29",["Alpine Skiing"]],["14438","Hallstein Bøgseth","Q1571940","1954-07-08",["Nordic Combined"]],["87531","Bjørn Nyland","Q4919906","1962-10-08",["Speed Skating"]],["50421","Edel Therese Høiseth","Q1027645","1966-01-27",["Speed Skating"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS seven Norwegian canoeing, luge, alpine, Nordic combined and speed skating identities');
+
+// Eight exact NOR ice hockey profiles; preserve exact identity and used names.
+for(const [id,name,qid,dob,sports] of [["71873","Øivind Løsåmoen","Q8079200","1957-10-13",["Ice Hockey"]],["41153","Jørn Goldstein","Q6321619","1953-03-27",["Ice Hockey"]],["523","Trond Abrahamsen","Q3429646","1960-07-16",["Ice Hockey"]],["36586","Stephen Foyn","Q8837457","1959-06-23",["Ice Hockey"]],["83870","Geir Myhre","Q5530190","1954-04-07",["Ice Hockey"]],["55128","Roy Johansen","Q3430142","1960-04-27",["Ice Hockey"]],["69754","Sven Lien","Q7652028","1958-08-04",["Ice Hockey"]],["126218","Frank Vestreng","Q5490104","1961-08-19",["Ice Hockey"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS eight Norwegian ice hockey identities');
