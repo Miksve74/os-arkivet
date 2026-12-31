@@ -2,6 +2,8 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q237283: Object.freeze({"id":"daniela-silivas-dance-dad-la28","type":"audio","title":"Daniela Silivaș om gymnastiken, Seoul 1988 och vägen till OS-gulden","source":"Dance Dad with John Corella · Podbean","language":"Engelska","duration":"55 min","embed":"https://www.podbean.com/player-v2/?from=embed&i=esfxn-1b220dc-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"}),
+  Q553634: Object.freeze({"id":"gregory-bauge-glad-one","type":"audio","title":"Grégory Baugé om bancyklingen och övergången från medaljör till tränare","source":"The GLAD ONE Podcast · Acast","language":"Franska","duration":"1 tim 7 min","embed":"https://embed.acast.com/64ca6f7806bb6f0011901426/66242ff809a932001210af8c"}),
   Q938893: Object.freeze({"id":"mads-kaggestad-ella-gjomle-antidoping","type":"audio","title":"Mads Kaggestad och Ella Gjømle Berg om utövarperspektivet på antidopning","source":"Antidoping Norge · Antidoping-podden · Acast","language":"Norska","duration":"19 min","embed":"https://embed.acast.com/5ece4e1d6bdd224ca43e7d36/64a7ee4ec632c000126edb33"}),
   Q438827: Object.freeze({"id":"hellen-obiri-ali-on-the-run-boston","type":"audio","title":"Hellen Obiri, Conner Mantz och Dakotah Popehn inför Boston Marathon 2025","source":"Ali on the Run Show · Libsyn","language":"Engelska","duration":"48 min","embed":"https://html5-player.libsyn.com/embed/episode/id/36300550/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}),
   Q2129: Object.freeze({"id":"bode-miller-thirty-minute-mentors","type":"audio","title":"Bode Miller om sin alpina karriär och att prestera under press","source":"Thirty Minute Mentors · Adam Mendler · Libsyn","language":"Engelska","duration":"30 min","embed":"https://html5-player.libsyn.com/embed/episode/id/18419705/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}),
@@ -855,6 +857,7 @@ export function validAcastEmbed(value){
 // Only exact publisher-generated, playback-verified public Podbean embeds are allowed; no arbitrary player routes or parameters.
 export const SKANAKER_PODBEAN_EMBED="https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300";
 const reviewedPodbeanEmbeds=Object.freeze([SKANAKER_PODBEAN_EMBED,
+ "https://www.podbean.com/player-v2/?from=embed&i=esfxn-1b220dc-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=t5q9f-1a3ecac-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=28k5p-148f47f-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=c73a3a&size=300",
  "https://www.podbean.com/player-v2/?from=embed&i=izpyh-f0b6b3-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300",

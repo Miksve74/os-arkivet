@@ -604,7 +604,7 @@ const {validAcastEmbed,validPodbeanEmbed,validAudioEmbed,SKANAKER_PODBEAN_EMBED,
 const podbeanExpected='https://www.podbean.com/player-v2/?from=embed&i=q4v4m-95e5e5-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300';
 assert.equal(SKANAKER_PODBEAN_EMBED,podbeanExpected);assert(validPodbeanEmbed(podbeanExpected));assert(validAudioEmbed(podbeanExpected));assert(!validAcastEmbed(podbeanExpected));
 for(const invalid of [podbeanExpected.replace('www.podbean.com','evil.example'),podbeanExpected.replace('https:','http:'),podbeanExpected.replace('player-v2/','embed/'),podbeanExpected.replace('q4v4m-95e5e5-pb','other'),podbeanExpected.replace('share=1','share=0'),podbeanExpected.replace('download=1','download=0'),podbeanExpected.replace('size=300','size=400'),podbeanExpected+'&x=1',podbeanExpected+'#x',podbeanExpected.replace('www.podbean.com','user@www.podbean.com'),podbeanExpected.replace('from=embed&i=q4v4m-95e5e5-pb','i=q4v4m-95e5e5-pb&from=embed'),'javascript:alert(1)',null]){assert(!validPodbeanEmbed(invalid));assert(!validAudioEmbed(invalid))}
-assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,15);
+assert.equal(listProfileInterviews().filter(p=>validPodbeanEmbed(p.embed)).length,16);
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'SWE'}]).qid,'Q1335226');
 assert.equal(verifiedTopProfile([{id:'111582',sport:'Shooting',noc:'NOR'}]),null);
 const pbController=new AbortController(), pbCard=mountProfileInterview(new Element('details'),'Q1335226',pbController.signal);
@@ -913,3 +913,18 @@ for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='libsyn')assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Kaggestad/Obiri original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Silivaș and Baugé interviews, exact career scope.
+const media0100=[{"id":"110459","name":"Daniela Silivaș","qid":"Q237283","sport":"Gymnastics","noc":"ROU","birth":"1972-05-09","slug":"daniela-silivas-dance-dad-la28","title":"Daniela Silivaș om gymnastiken, Seoul 1988 och vägen till OS-gulden","en":"Daniela Silivaș on gymnastics, Seoul 1988 and the road to Olympic gold","source":"Dance Dad with John Corella · Podbean","language":"Engelska","duration":"55 min","provider":"podbean","embed":"https://www.podbean.com/player-v2/?from=embed&i=esfxn-1b220dc-pb&square=1&share=1&download=1&fonts=Arial&skin=1&font-color=auto&rtl=0&logo_link=episode_page&btn-skin=7&size=300"},{"id":"8729","name":"Grégory Baugé","qid":"Q553634","sport":"Cycling","noc":"FRA","birth":"1985-01-31","slug":"gregory-bauge-glad-one","title":"Grégory Baugé om bancyklingen och övergången från medaljör till tränare","en":"Grégory Baugé on track cycling and his transition from medallist to coach","source":"The GLAD ONE Podcast · Acast","language":"Franska","duration":"1 tim 7 min","provider":"acast","embed":"https://embed.acast.com/64ca6f7806bb6f0011901426/66242ff809a932001210af8c"}];
+
+assert(!validAudioEmbed(media0100[0].embed.replace('esfxn-1b220dc-pb','not-reviewed')));
+for (const {id,qid,sport,noc,birth,slug,source,language,embed,provider} of media0100){
+ const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert.equal(validPodbeanEmbed(embed),provider==='podbean');assert(!validLibsynEmbed(embed));assert.equal(validAcastEmbed(embed),provider==='acast');assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='podbean')assert.equal(body.children[0].className,'os-interview-podbean');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Silivaș/Baugé original embeds, identity and lazy open/close/abort');
