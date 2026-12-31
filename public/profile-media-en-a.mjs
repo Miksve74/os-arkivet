@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mattias-ohlund-holmgren-moter": ["Mattias Öhlund om hockeykarriären, OS-guldet och livet i NHL","Holmgren Möter – Niklas Holmgren · Acast","Mattias Öhlund on his hockey career, Olympic gold and life in the NHL"],
+  "michael-thelven-holmgren-moter": ["Michael Thelvén om Djurgården, Boston Bruins och livet som hockeyexpert","Holmgren Möter – Niklas Holmgren · Acast","Michael Thelvén on Djurgården, the Boston Bruins and his career as a hockey analyst"],
+  "stefan-ornskog-bla-vibbar": ["Stefan Örnskog om OS-guldet i Lillehammer 1994 och åren i HV71","Blå Vibbar · Daniel Högberg · Libsyn","Stefan Örnskog on Olympic gold at Lillehammer 1994 and his years at HV71"],
   "mats-naslund-femtefemman": ["Mats Näslund om hockeykarriären, Stanley Cup och återkomsten till NHL","Femtefemman · Acast","Mats Näslund on his hockey career, the Stanley Cup and his return to the NHL"],
   "hakan-sodergren-sporthuset": ["Håkan Södergren om hockeyminnen, Tre Kronor och karriären som tv-expert","Sporthuset · Acast","Håkan Södergren on hockey memories, Sweden’s national team and his broadcasting career"],
   "giles-scott-seilmagasinet": ["Giles Scott om Finnjollen, OS-guldet i Rio och uppladdningen inför Tokyo","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Giles Scott on Finn sailing, Olympic gold in Rio and preparing for Tokyo"],
