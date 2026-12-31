@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "perrine-laffont-extraterrien": ["Perrine Laffont om puckelpist, laganda och ambitioner","Extraterrien – Sport · Acast","Perrine Laffont on moguls, teamwork and ambition"],
+  "marielle-thompson-low-pressure": ["Marielle Thompson om skicross och det kanadensiska landslagets framgångar","Low Pressure Podcast · Libsyn","Marielle Thompson on ski cross and the Canadian national team’s success"],
   "anna-gibson-cam-smith-freetrail-olympic": ["Anna Gibson och Cam Smith inför skidalpinismens OS-debut 2026","The Freetrail Podcast · Dylan Bowman · Libsyn","Anna Gibson and Cam Smith ahead of ski mountaineering’s Olympic debut in 2026"],
   "cam-smith-freetrail-mountain": ["Cam Smith om sin väg in i skidalpinism och bergslöpning","The Freetrail Podcast · Dylan Bowman · Libsyn","Cam Smith on his path into ski mountaineering and mountain running"],
   "daniela-silivas-dance-dad-la28": ["Daniela Silivaș om gymnastiken, Seoul 1988 och vägen till OS-gulden","Dance Dad with John Corella · Podbean","Daniela Silivaș on gymnastics, Seoul 1988 and the road to Olympic gold"],
