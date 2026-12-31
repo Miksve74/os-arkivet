@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import {sportPhoto,seasonInfo,isHistoricalSport} from '../public/sport-cards.mjs'
-import {existsSync} from 'node:fs'
+import {existsSync,readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
 assert.equal(sportPhoto('Alpine Skiing'),'./olympic-heroes/2010-Winter.webp')
 assert.equal(sportPhoto('Alpinism'),'./sport-images/alpinism-historical.webp')
 assert.equal(sportPhoto('Badminton'),'./sport-images/badminton.webp')
@@ -26,3 +27,8 @@ for(const sport of ["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roq
 
 assert.equal(sportPhoto('Military Ski Patrol'),'./sport-images/military-patrol.webp')
 assert.equal(isHistoricalSport('Military Ski Patrol'),true)
+
+// Owner-approved December 31 historical roque reference, same existing route and AI label.
+assert.equal(sportPhoto('Roque'),'./sport-images/roque.webp');
+assert.equal(isHistoricalSport('Roque'),true);
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/roque.webp',import.meta.url))).digest('hex'),'88edf2118b12f1fb50a5a3688116dc881c7433e1dedd97f5392ac81f8e54356e');
