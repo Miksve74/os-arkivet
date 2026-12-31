@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,1022);
+assert.equal(Object.keys(englishEditorialById).length,1028);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -163,3 +163,24 @@ console.log("PASS eight Norwegian medalists, exact identity and real Swedish/Eng
 // Four further Norway identities: exact verified article routes and real locale mounts.
 for(const [id,name,qid,dob,sport,aliases,wiki] of [["112552","John Snersrud","Q2709704","1902-10-07","Nordic Combined",["John Andersen Snersrud","Jon Snersrud","Jon Andersen Snersud","John Snertsrud"],[{"lang":"sv","title":"Jon Snersrud"},{"lang":"en","title":"Jon Snersrud"},{"lang":"no","title":"Jon Snersrud"}]],["11940","Lars Bjønness","Q4576905","1963-07-27","Rowing",["Lars Bjnnes","Lars Bjønnes","Lars Bjoenness","Lars Bjonness"],[{"lang":"sv","title":"Lars Bjønness"},{"lang":"en","title":"Lars Bjønness"},{"lang":"no","title":"Lars Bjønness"}]],["112873","Trine Hattestad","Q234488","1966-04-18","Athletics",["Elsa Katrine \"Trine\" Solberg-Hattestad","Trine Solberg","Trine Solberg-Hattestad","Elsa Katrine Solberg"],[{"lang":"sv","title":"Trine Hattestad"},{"lang":"en","title":"Trine Hattestad"},{"lang":"no","title":"Trine Hattestad"}]],["24864","Gunn-Rita Dahle Flesjå","Q256830","1973-02-10","Cycling",["Gunn Rita Dahle-Flesj","Gunn Rita Dahle","Gunn Rita Dahle-Flesjå","Gunn-Rita Dahle Flesjaa","Gunn-Rita Dahle","Gunn Rita Dahle Flesjå"],[{"lang":"sv","title":"Gunn-Rita Dahle"},{"lang":"en","title":"Gunn-Rita Dahle Flesjå"},{"lang":"no","title":"Gunn-Rita Dahle Flesjå"}]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);assert.deepEqual(p.nocs,["NOR"],id);assert.deepEqual(p.wiki,wiki,id);assert.deepEqual(p.aliases,aliases,id);assert.equal(verifiedTopProfile([{id,sport,noc:"NOR"}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport,noc:"SWE"}]),null,id);assert.equal(verifiedTopProfile([{id,sport:"Wrong sport",noc:"NOR"}]),null,id);assert(p.curated.story.verified&&p.deferPortrait&&p.photo===null,id);setLocale("en",{reload:false});const v=root();mount(v.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:"NOR"}]});await new Promise(r=>setTimeout(r,20));assert(v.nodes.body.textContent.includes(englishEditorialById[id].en[0]),id);setLocale("sv",{reload:false});const w=root();mount(w.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:"NOR"}]});assert(w.nodes.body.textContent.includes(englishEditorialById[id].sv[0]),id);}
 console.log("PASS four further Norwegian medalists, exact identity and real Swedish/English profile mounts");
+
+// Six exact NOR medalists. Test actual bilingual profile mounts, aliases and country/sport guard.
+for(const [id,name,qid,dob,sport,rawAlias,certAlias,wikiTitle,langs] of [
+ ['28395','Jørn Didriksen','Q1562514','1953-08-27','Speed Skating','Jrn Didriksen','Jørn Didriksen','Jørn Didriksen',['sv','en','no']],
+ ['35169','Ole Gunnar Fidjestøl','Q740508','1960-03-21','Ski Jumping','Ole Gunnar Fidjestl','Ole Fidjestol','Ole Gunnar Fidjestøl',['sv','en','no']],
+ ['11950','Dag Bjørndalen','Q1157160','1970-04-02','Biathlon','Dag Bjrndalen','Dag Bjoerndalen','Dag Bjørndalen',['en','no']],
+ ['111596','Halldor Skard, Jr.','Q2701519','1973-04-11','Nordic Combined','Halldor Skard, Jr.','Halldor Jr Skard','Halldor Skard',['en','no']],
+ ['121340','Tore Torvbråten','Q1996154','1968-01-28','Curling','Tore Torvbrten','Tore Torvbraaten','Tore Torvbråten',['sv','en','no']],
+ ['43397','Audun Grønvold','Q759064','1976-02-28','Freestyle Skiing','Audun Grnvold','Audun Grønvold','Audun Grønvold',['sv','en','no']]
+]){
+  const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);
+  assert.deepEqual(p.nocs,['NOR']);assert.deepEqual(p.wiki,langs.map(lang=>({lang,title:wikiTitle})),id);
+  for(const a of [rawAlias,certAlias])assert(a===p.name||p.aliases.includes(a),id);
+  assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);
+  assert.equal(verifiedTopProfile([{id,sport,noc:'SWE'}]),null,id);
+  assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);
+  assert(p.curated.story.verified&&p.deferPortrait&&p.photo===null,id);
+  setLocale('en',{reload:false});const v=root();mount(v.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'NOR'}]});await new Promise(r=>setTimeout(r,20));assert(v.nodes.body.textContent.includes(englishEditorialById[id].en[0]),id);
+  setLocale('sv',{reload:false});const w=root();mount(w.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'NOR'}]});assert(w.nodes.body.textContent.includes(englishEditorialById[id].sv[0]),id);
+}
+console.log('PASS six further Norwegian medalists, exact identity and real Swedish/English profile mounts');

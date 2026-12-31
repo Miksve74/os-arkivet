@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import {topProfiles,verifiedTopProfile} from '../public/top-profiles.mjs';
+import {englishEditorialById} from '../public/profile-editorial-en-batch2.mjs';
+const pins={"public/results/1976-winter-speed-skating-v1.json":"c749b04772b39b80cb40bc69f010c7d39d79b2c2","public/results/1984-winter-ski-jumping-v1.json":"bc2517215d6fd49414e90dfdd576878a65dba4fd","public/results/1988-winter-ski-jumping-v1.json":"cff2893bc460b4cb14038a47809d1d9c06d29255","public/results/1998-winter-biathlon-v1.json":"a415f75950a70723c78fa3f0aff589febbd88d1c","public/results/1998-winter-nordic-combined-v1.json":"f1812bab7f9a8d8d0f95663e72a5839d3ca9aa73","public/results/1998-winter-curling-v1.json":"560befbdef66b7d11d83819ca8bdca93b226cf7c","public/results/2010-winter-freestyle-skiing-v1.json":"b7e0f503f5c35ecc62e5f35318513f351701be29"};
+const gitHash=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+for(const [path,sha] of Object.entries(pins))assert.equal(gitHash(fs.readFileSync(path)),sha,path);
+const raw=fs.readFileSync('name-audit/norwegian-used-name-review.json.gz');
+assert.equal(gitHash(raw),'205abbb29a75219727dec9b8c67d862a3a3a262e');
+const g=new Map(JSON.parse(gunzipSync(raw)).groups.map(x=>[x.id,x]));
+const scopes=[["28395","Jørn Didriksen","Q1562514","1953-08-27",["Speed Skating"],[["1976","Winter","Speed Skating","Speed Skating Men's 1,000 metres","Norway","Silver","Jrn Didriksen","Jørn Didriksen",2,"OK","public/results/1976-winter-speed-skating-v1.json","M","22.0","179.0","76.0"]]],["35169","Ole Gunnar Fidjestøl","Q740508","1960-03-21",["Ski Jumping"],[["1984","Winter","Ski Jumping","Ski Jumping Men's Large Hill, Individual","Norway","","Ole Gunnar Fidjestl","Ole Gunnar Fidjestøl",31,"OK","public/results/1984-winter-ski-jumping-v1.json","M","23.0","188.0","78.0"],["1988","Winter","Ski Jumping","Ski Jumping Men's Large Hill, Team","Norway","Bronze","Ole Gunnar Fidjestl","Ole Fidjestol",3,"OK","public/results/1988-winter-ski-jumping-v1.json","M","27.0","188.0","78.0"],["1988","Winter","Ski Jumping","Ski Jumping Men's Normal Hill, Individual","Norway","","Ole Gunnar Fidjestl","Ole Fidjestol",22,"OK","public/results/1988-winter-ski-jumping-v1.json","M","27.0","188.0","78.0"]]],["11950","Dag Bjørndalen","Q1157160","1970-04-02",["Biathlon"],[["1998","Winter","Biathlon","Biathlon Men's 20 kilometres","Norway","","Dag Bjrndalen","Dag Bjoerndalen",10,"OK","public/results/1998-winter-biathlon-v1.json","M","27.0","175.0","73.0"],["1998","Winter","Biathlon","Biathlon Men's 4 x 7.5 kilometres Relay","Norway","Silver","Dag Bjrndalen","Dag Bjoerndalen",2,"OK","public/results/1998-winter-biathlon-v1.json","M","27.0","175.0","73.0"]]],["111596","Halldor Skard, Jr.","Q2701519","1973-04-11",["Nordic Combined"],[["1998","Winter","Nordic Combined","Nordic Combined Men's Individual","Norway","","Halldor Skard, Jr.","Halldor Jr Skard",null,"DNF","public/results/1998-winter-nordic-combined-v1.json","M","24.0","178.0","63.0"],["1998","Winter","Nordic Combined","Nordic Combined Men's Team","Norway","Gold","Halldor Skard, Jr.","Halldor Jr Skard",1,"OK","public/results/1998-winter-nordic-combined-v1.json","M","24.0","178.0","63.0"]]],["121340","Tore Torvbråten","Q1996154","1968-01-28",["Curling"],[["1998","Winter","Curling","Curling Men's Curling","Norway","Bronze","Tore Torvbrten","Tore Torvbraaten",3,"OK","public/results/1998-winter-curling-v1.json","M","30.0","187.0","84.0"]]],["43397","Audun Grønvold","Q759064","1976-02-28",["Freestyle Skiing"],[["2010","Winter","Freestyle Skiing","Freestyle Skiing Men's Ski Cross","Norway","Bronze","Audun Grnvold","Audun Grønvold",3,"OK","public/results/2010-winter-freestyle-skiing-v1.json","M","33.0","186.0","88.0"]]]];
+let n=0;
+for(const [id,name,qid,dob,[sport],rows] of scopes){
+ const p=topProfiles[id];assert.equal(p.name,name);assert.equal(p.qid,qid);assert.equal(p.birth.iso,dob);assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}]).qid,qid);
+ assert.deepEqual(englishEditorialById[id].sv,p.curated.story.paragraphs);
+ const actual=g.get(id).scopeMatches;assert.equal(actual.length,rows.length,id);
+ const normalized=actual.map(r=>[r.year,r.season,r.sport,r.event,r.team,r.medal,r.original,r.candidate,r.rank,r.resultStatus,r.sources[0],r.sex,r.age,r.height,r.weight]);assert.deepEqual(normalized,rows,id);
+ for(const [year,season,sp,event,team,medal,rawName,certName,rank,status,path] of rows){
+   const b=JSON.parse(fs.readFileSync(path));assert.equal(String(b.year),year);assert.equal(b.season,season);assert.equal(b.sport,sp);
+   const c=b.events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(x=>x.id===id);assert.equal(c.length,1,id);assert.deepEqual([c[0].name,c[0].noc,c[0].rank,c[0].status,c[0].medal],[certName,'NOR',rank,status,medal],id);n++;
+ }
+}
+assert.equal(n,10);console.log('PASS six Norwegian medalists: 10 pinned scoped raw/certificate records, exact hashes and identities');
