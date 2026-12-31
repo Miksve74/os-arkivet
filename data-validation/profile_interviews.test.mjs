@@ -1008,3 +1008,17 @@ for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of medi
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);if(provider==='libsyn')assert.equal(body.children[0].className,'os-interview-libsyn');assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Öhlund, Thelvén and Örnskog exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Australian skimo and Norwegian football interviews.
+const media0400=[{"id":"149123","name":"Lara Hamilton","qid":"Q137920389","sport":"Ski Mountaineering","nocs":["AUS"],"birth":"1998-06-10","ids":["149123"],"slug":"lara-hamilton-challenges-that-change-us","title":"Lara Hamilton om skidalpinismen och vägen mot OS 2026","en":"Lara Hamilton on ski mountaineering and her road to the 2026 Olympics","source":"Challenges That Change Us · Ali Flynn · Acast","language":"Engelska","duration":"59 min","provider":"acast","embed":"https://embed.acast.com/624a4a024a85240012f497d4/693cbf549bb376c45d720d1c"},{"id":"37","name":"Ann Kristin Aarønes","qid":"Q270197","sport":"Football","nocs":["NOR"],"birth":"1973-01-19","ids":["37"],"slug":"ann-kristin-aarones-typisk-uavgjort","title":"Ann Kristin Aarønes om norsk damfotboll och VM-guldet 1995","en":"Ann Kristin Aarønes on Norwegian women’s football and the 1995 World Cup title","source":"Typisk Uavgjort · iÅlesund · Acast","language":"Norska","duration":"44 min","provider":"acast","embed":"https://embed.acast.com/69b17f72a9beefe722d6df91/6a29345e74e72c6295dd4e0f"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of media0400){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert.equal(validAcastEmbed(embed),provider==="acast");assert(!validPodbeanEmbed(embed));assert.equal(validLibsynEmbed(embed),provider==="libsyn");assert(!validPowerpressEmbed(embed));if(provider==="libsyn")assert(!validAudioEmbed(embed.replace("9396194","9396195")));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Hamilton and Aarønes exact original embeds, identity and lazy open/close/abort');

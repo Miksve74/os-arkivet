@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "lara-hamilton-challenges-that-change-us": ["Lara Hamilton om skidalpinismen och vägen mot OS 2026","Challenges That Change Us · Ali Flynn · Acast","Lara Hamilton on ski mountaineering and her road to the 2026 Olympics"],
+  "ann-kristin-aarones-typisk-uavgjort": ["Ann Kristin Aarønes om norsk damfotboll och VM-guldet 1995","Typisk Uavgjort · iÅlesund · Acast","Ann Kristin Aarønes on Norwegian women’s football and the 1995 World Cup title"],
   "mattias-ohlund-holmgren-moter": ["Mattias Öhlund om hockeykarriären, OS-guldet och livet i NHL","Holmgren Möter – Niklas Holmgren · Acast","Mattias Öhlund on his hockey career, Olympic gold and life in the NHL"],
   "michael-thelven-holmgren-moter": ["Michael Thelvén om Djurgården, Boston Bruins och livet som hockeyexpert","Holmgren Möter – Niklas Holmgren · Acast","Michael Thelvén on Djurgården, the Boston Bruins and his career as a hockey analyst"],
   "stefan-ornskog-bla-vibbar": ["Stefan Örnskog om OS-guldet i Lillehammer 1994 och åren i HV71","Blå Vibbar · Daniel Högberg · Libsyn","Stefan Örnskog on Olympic gold at Lillehammer 1994 and his years at HV71"],
