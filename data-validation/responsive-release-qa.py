@@ -3,7 +3,7 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from threading import Thread
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
-import json,re,hashlib,gzip,os
+import json,re,hashlib,gzip,os,subprocess
 from urllib.parse import quote
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -25,6 +25,11 @@ print('INDEPENDENT DECODED ARCHIVE ROWS',sum(counts),flush=True)
 coverage=json.loads(Path('public/results-coverage.json').read_text())
 assert len(coverage['events'])==7041 and sum(e[4] for e in coverage['events'])==311132
 print('CERTIFIED COVERAGE EXACT',len(coverage['events']),sum(e[4] for e in coverage['events']),flush=True)
+# Check the actual rendered catalogue against the authoritative current module, never a stale release number.
+media_count=int(subprocess.check_output(['node','--input-type=module','-e',"import {mediaEntries} from './public/media-page.mjs';console.log(mediaEntries().length)"],text=True).strip())
+assert media_count>=1062
+print('EXPECTED CURRENT MEDIA COUNT',media_count,flush=True)
+
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.environ.get('OS_KOLLEN_QA_CHROMIUM','/tmp/chromium'))
  for w,h in [(390,844),(768,1024),(1366,920)]:
@@ -38,7 +43,7 @@ with sync_playwright() as pw:
    page.set_default_timeout(25000)
    page.goto(f'{base}/?view=media&lang={lang}',wait_until='domcontentloaded')
    expect(page.locator('html')).to_have_attribute('lang',lang)
-   page.wait_for_function("(document.querySelectorAll('.media-card').length+(document.body.firstElementChild?.shadowRoot?.querySelectorAll('.media-card').length||0))===1049",timeout=60000)
+   page.wait_for_function("(n)=>(document.querySelectorAll('.media-card').length+(document.body.firstElementChild?.shadowRoot?.querySelectorAll('.media-card').length||0))===n",arg=media_count,timeout=60000)
    expect(page.locator('.media-content')).to_be_visible()
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(w,lang,'media overflow')
    search=page.locator('.media-content input[type=search]').first
@@ -49,6 +54,15 @@ with sync_playwright() as pw:
    expect(p).to_have_count(1)
    assert '35152530' in p.get_attribute('src')
    # Close the actual app dialog via its own control, not by modifying state.
+   page.keyboard.press('Escape')
+   expect(p).to_have_count(0)
+   # A newly reviewed exact Olympic interview must be searchable and use its publisher iframe.
+   search.fill('Joan McCusker')
+   expect(page.locator('.media-card')).to_have_count(1)
+   page.locator('.media-card button').click()
+   p=page.locator('iframe.media-libsyn')
+   expect(p).to_have_count(1)
+   assert '6296989' in p.get_attribute('src')
    page.keyboard.press('Escape')
    expect(p).to_have_count(0)
    page.goto(f'{base}/?view=sports&lang={lang}',wait_until='domcontentloaded')
