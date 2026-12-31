@@ -27,6 +27,53 @@ export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='
  return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition||item.editionLabels?.includes(edition))&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language,mediaTitle(item),mediaDescription(item),mediaEdition(item.edition),mediaLanguage(item.language)].join(' ')).includes(word)))
 }
 const el=(tag,cls='',value='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;return node}
+// The same approved silent animation used on the home Media card. Keep its
+// source unassigned until the hero is visible; never play behind a clip/dialog.
+export const MEDIA_BANNER_MOTION='./os-kollen-media-rewind.mp4';
+export function mountMediaBannerMotion({hero,host,dialog,doc=globalThis.document,win=globalThis.window}){
+ if(!hero||!host||!dialog||!win?.IntersectionObserver||!win?.MutationObserver||!win?.matchMedia||!doc?.addEventListener)return {sync(){},dispose(){}};
+ const reduced=win.matchMedia('(prefers-reduced-motion: reduce)');
+ const saveData=()=>Boolean(win.navigator?.connection?.saveData);
+ let visible=false,failed=false,disposed=false,video=null,pending=false,token=0;
+ const active=()=>!disposed&&!failed&&visible&&!host.hidden&&!dialog.open&&!doc.hidden&&!reduced.matches&&!saveData();
+ function pause(){
+  token++;pending=false;
+  if(video){video.pause();video.style.opacity='0'}
+ }
+ function remove(){
+  pause();
+  if(video){const old=video;video=null;old.removeAttribute('src');old.load();old.remove()}
+ }
+ function fail(){failed=true;remove()}
+ function sync(){
+  if(!active()){
+   if(host.hidden||disposed||reduced.matches||saveData())remove();
+   else if(video)pause();
+   return;
+  }
+  if(pending)return;
+  if(!video){
+   video=doc.createElement('video');video.className='media-hero-motion';video.muted=true;video.defaultMuted=true;video.loop=true;video.playsInline=true;video.preload='none';
+   video.setAttribute('muted','');video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true');
+   video.tabIndex=-1;video.disablePictureInPicture=true;video.poster='./media-banner.webp';video.style.opacity='0';
+   const mounted=video;video.addEventListener('error',()=>{if(video===mounted)fail()});hero.prepend(video);video.src=MEDIA_BANNER_MOTION;
+  }
+  if(!video.paused&&!video.ended){video.style.opacity='1';return}
+  const current=++token;pending=true;
+  let playing;try{playing=video.play()}catch{if(current===token)fail();return}
+  Promise.resolve(playing).then(()=>{
+   if(current!==token)return;
+   pending=false;if(active()&&video)video.style.opacity='1';else pause();
+  },()=>{if(current===token){pending=false;fail()}});
+ }
+ const observer=new win.IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=.12);sync()},{threshold:[0,.12]});
+ observer.observe(hero);
+ const mutation=new win.MutationObserver(sync);mutation.observe(host,{attributes:true,attributeFilter:['hidden']});mutation.observe(dialog,{attributes:true,attributeFilter:['open']});
+ doc.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',sync);if(!reduced.addEventListener)reduced.addListener?.(sync);
+ win.navigator?.connection?.addEventListener?.('change',sync);
+ return {sync,dispose(){disposed=true;observer.disconnect();mutation.disconnect();doc.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);if(!reduced.removeEventListener)reduced.removeListener?.(sync);win.navigator?.connection?.removeEventListener?.('change',sync);remove()}};
+}
+
 export function mountMedia(host,{home,sportLabel,profile,event,game}){
  if(!document.getElementById('os-media-css')){
   const css=document.createElement('link');css.id='os-media-css';css.rel='stylesheet';css.href='./media-page.css';document.head.append(css)
@@ -64,6 +111,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  dialog.addEventListener('close',()=>{player.replaceChildren();if(opener?.isConnected&&!host.hidden)opener.focus();opener=null})
  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
  content.append(header,filters,count,grid);host.replaceChildren(hero,content,dialog)
+ const bannerMotion=mountMediaBannerMotion({hero,host,dialog});
  function play(item,button){
   opener=button;title.textContent=mediaTitle(item);credit.textContent=[item.source,mediaLanguage(item.language),mediaDuration(item.duration),mediaEdition(item.edition)].filter(Boolean).join(' · ')
   const frame=el('iframe');frame.title=mediaTitle(item);frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true
@@ -84,7 +132,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
    const ids=item.editionIds||[item.editionId]
    ids.forEach((id,i)=>relatedButton(ids.length>1?t('Visa ','View ')+mediaEdition(item.editionLabels[i]):t("Visa OS-sidan","View Games page"),()=>game(id)))
   }else if(item.athleteId)relatedButton(t("Visa idrottarprofil","View athlete profile"),()=>profile(item.athleteId))
-  dialog.showModal();close.focus()
+  dialog.showModal();bannerMotion.sync();close.focus()
  }
  function render(){
   const visible=filterMedia(items,{kind,edition:year.value,sport:sport.value,athlete:athlete.value,query:search.value})
@@ -101,5 +149,5 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   grid.replaceChildren(frag)
  }
  render()
- return {close(){if(dialog.open)dialog.close();player.replaceChildren()}}
+ return {close(){if(dialog.open)dialog.close();player.replaceChildren();bannerMotion.sync()}}
 }
