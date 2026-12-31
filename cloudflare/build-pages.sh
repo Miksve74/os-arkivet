@@ -91,6 +91,7 @@ node data-validation/swedish-curling-1615.test.mjs
 node data-validation/curling-media-1630.test.mjs
 node data-validation/flame-media-1700.test.mjs
 node data-validation/maddalena193.test.mjs
+node data-validation/rooney-media-2030.test.mjs
 node data-validation/test_locale_cache.mjs
 node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check

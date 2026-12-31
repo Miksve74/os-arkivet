@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q785876: Object.freeze({"id":"martyn-rooney-giving-the-game-away","type":"audio","title":"Martyn Rooney om OS-bronset i Peking och mästerskapens med- och motgångar","source":"GIVING THE GAME AWAY · Cam Scott & Joel Barber · Acast","language":"Engelska","duration":"58:13","embed":"https://embed.acast.com/603cd13c7d68c97d6dfcc460/603cd146153cf417a143e04a"}),
   Q107642965: Object.freeze({"id":"sagen-maddalena-keep-flame-alive","type":"audio","title":"Sagen Maddalena om OS-silvret och upplevelserna i Paris 2024","source":"Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","language":"Engelska","duration":"52:18","embed":"https://html5-player.libsyn.com/embed/episode/id/33831422/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/2041796/render-playlist/no/custom-color/000000/"}),
 
   Q26224845: Object.freeze({"id":"ginny-thrasher-keep-flame-alive","type":"audio","title":"Ginny Thrasher om OS-guldet i Rio och sportskyttets krav","source":"Keep the Flame Alive · Jill Jaracz & Alison Brown · Libsyn","language":"Engelska","duration":"1:10:35","embed":"https://html5-player.libsyn.com/embed/episode/id/19184270/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/2041796/render-playlist/no/custom-color/000000/"}),

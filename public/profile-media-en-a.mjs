@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "martyn-rooney-giving-the-game-away": ["Martyn Rooney om OS-bronset i Peking och mästerskapens med- och motgångar","GIVING THE GAME AWAY · Cam Scott & Joel Barber · Acast","Martyn Rooney on Olympic bronze in Beijing and the highs and lows of championship racing"],
   "mathias-gidsel-duften-af-harpiks": ["Mathias Gidsel om idrottskarriären och att hantera nervositet","Duften af Harpiks · Radioteket · Libsyn","Mathias Gidsel on his sporting career and handling nerves"],
   "simon-pytlick-duften-af-harpiks": ["Simon Pytlick om sin roll i det danska landslaget","Duften af Harpiks · Radioteket · Libsyn","Simon Pytlick on his role in the Danish national team"],
   "emil-nielsen-duften-af-harpiks": ["Emil Nielsen om vägen till det danska handbollslandslaget","Duften af Harpiks · Radioteket · Libsyn","Emil Nielsen on his path to the Danish national handball team"],
