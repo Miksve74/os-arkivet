@@ -82,6 +82,7 @@ node data-validation/test_profile_locale.mjs
 node data-validation/test_profile_editorial_en_batch2.mjs
 node data-validation/medalist-names-1415.test.mjs
 node data-validation/danish-medalists-1915.test.mjs
+node data-validation/danish-medalists-2015.test.mjs
 node data-validation/canadian-curling-media-1430.test.mjs
 node data-validation/danish-media-1500.test.mjs
 node data-validation/danish-media-1530.test.mjs

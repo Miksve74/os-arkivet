@@ -1,0 +1,292 @@
+{
+  "pins": {
+    "public/results/1948-summer-football-v1.json": "99dfbadb02496898a9abf219530fe3797d6927fa",
+    "public/results/1948-summer-rowing-v1.json": "8f4225cf365a9e8fa6fc25f5a0bc81c94de656fa",
+    "public/results/1952-summer-rowing-v1.json": "9223a7c21e7d42c8652ea3fdf708eb7f8a4a91d3",
+    "public/results/1952-summer-boxing-v1.json": "5bf8e1c607f2e8e8b84c14742c54b19d034254b5",
+    "public/results/1912-summer-gymnastics-v1.json": "92bf094b4a9d220e6c7292e08e727bfcc9e2a33f",
+    "identity-agent/verified-merges.json": "8cf7f73cb50b8100b13bd4236d74754c9211a030"
+  },
+  "cases": [
+    {
+      "id": "90178",
+      "original": "Knud Brge Overgaard",
+      "name": "Knud Børge Overgaard",
+      "noc": "DEN",
+      "sport": "Football",
+      "qid": "Q10537642",
+      "olympediaId": "24680",
+      "dob": "1918-03-21",
+      "aliases": [
+        "Knud Brge Overgaard",
+        "Knud Borge Overgaard"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Knud Børge Overgaard"
+        },
+        {
+          "lang": "en",
+          "title": "Knud Børge Overgaard"
+        },
+        {
+          "lang": "no",
+          "title": "Knud Børge Overgaard"
+        }
+      ],
+      "scopes": [
+        [
+          "1948",
+          "Summer",
+          "DEN",
+          "Football",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1948",
+          "season": "Summer",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Knud Børge Overgaard",
+          "rawTeam": "Denmark",
+          "path": "public/results/1948-summer-football-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "107537",
+      "original": "Helge Muxoll Schrder",
+      "name": "Helge Muxoll Schrøder",
+      "noc": "DEN",
+      "sport": "Rowing",
+      "qid": "Q3366444",
+      "olympediaId": "36598",
+      "dob": "1924-11-27",
+      "aliases": [
+        "Helge Muxoll Schrder",
+        "Helge Muxoll Schroder",
+        "Helge Muxoll Schröder",
+        "Helge Schroeder",
+        "Helge Schrøder"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Helge Muxoll Schrøder"
+        },
+        {
+          "lang": "no",
+          "title": "Helge Muxoll Schrøder"
+        }
+      ],
+      "scopes": [
+        [
+          "1948",
+          "Summer",
+          "DEN",
+          "Rowing",
+          1
+        ],
+        [
+          "1952",
+          "Summer",
+          "DEN",
+          "Rowing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1948",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Men's Coxless Fours",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Helge Muxoll Schrøder",
+          "rawTeam": "Denmark",
+          "path": "public/results/1948-summer-rowing-v1.json"
+        },
+        {
+          "year": "1952",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Men's Coxed Eights",
+          "medal": "",
+          "rank": null,
+          "status": "AC",
+          "certifiedName": "Helge Muxoll Schrøder",
+          "rawTeam": "Denmark",
+          "path": "public/results/1952-summer-rowing-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "56148",
+      "original": "Viktor Jrgensen",
+      "name": "Viktor Jørgensen",
+      "noc": "DEN",
+      "sport": "Boxing",
+      "qid": "Q3365508",
+      "olympediaId": "1725",
+      "dob": "1924-06-12",
+      "aliases": [
+        "Viktor Jrgensen",
+        "Viktor Jorgensen",
+        "Victor Jørgensen",
+        "Victor Jörgensen",
+        "Victor Jorgensen"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Victor Jørgensen"
+        },
+        {
+          "lang": "en",
+          "title": "Victor Jørgensen"
+        },
+        {
+          "lang": "no",
+          "title": "Victor Jørgensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1952",
+          "Summer",
+          "DEN",
+          "Boxing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1952",
+          "season": "Summer",
+          "sport": "Boxing",
+          "event": "Boxing Men's Welterweight",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Viktor Jørgensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1952-summer-boxing-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "21265",
+      "original": "Sren Peter Christensen",
+      "name": "Søren Peter Christensen",
+      "noc": "DEN",
+      "sport": "Gymnastics",
+      "qid": "Q1809057",
+      "olympediaId": "29618",
+      "dob": "1884-10-30",
+      "aliases": [
+        "Sren Peter Christensen",
+        "Soren Peter Christensen",
+        "Søren Peter Kristensen"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Søren Peter Christensen"
+        },
+        {
+          "lang": "en",
+          "title": "Søren Peter Christensen"
+        },
+        {
+          "lang": "no",
+          "title": "Søren Peter Christensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1912",
+          "Summer",
+          "DEN",
+          "Gymnastics",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1912",
+          "season": "Summer",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Team All-Around, Swedish System",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Søren Peter Christensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1912-summer-gymnastics-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "113556",
+      "original": "Aksel Srensen",
+      "name": "Aksel Sørensen",
+      "noc": "DEN",
+      "sport": "Gymnastics",
+      "qid": "Q3442598",
+      "olympediaId": "29710",
+      "dob": "1891-10-05",
+      "aliases": [
+        "Aksel Srensen",
+        "Aksel Sorensen"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Aksel Sørensen"
+        },
+        {
+          "lang": "en",
+          "title": "Aksel Sørensen"
+        },
+        {
+          "lang": "no",
+          "title": "Aksel Sørensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1912",
+          "Summer",
+          "DEN",
+          "Gymnastics",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1912",
+          "season": "Summer",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Team All-Around, Swedish System",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Aksel Sørensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1912-summer-gymnastics-v1.json"
+        }
+      ]
+    }
+  ],
+  "hold": [
+    "45720"
+  ]
+}

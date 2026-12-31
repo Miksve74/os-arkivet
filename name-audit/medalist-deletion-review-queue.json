@@ -9772,7 +9772,7 @@
     {
       "id": "21265",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Sren Peter Christensen",
@@ -9786,7 +9786,14 @@
           "supplement": "public/results/1912-summer-gymnastics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/70057"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Søren Peter Christensen",
+        "source": "https://www.olympedia.org/athletes/29618",
+        "independentSource": "https://digital.la84.org/digital/api/collection/p17103coll8/id/10973/download#page=1",
+        "scope": "1912 Gymnastics Men's Team All-Around, Swedish System: OK, rank 2, Silver. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary NOC/federation or official report, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "21593",
@@ -12430,7 +12437,14 @@
           "supplement": "public/results/1920-summer-hockey-v1.json",
           "sourcePage": "https://www.olympedia.org/results/35511"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "status": "hold_source_conflict",
+        "scope": "HOLD: exact archive 1920 field hockey silver and Olympedia/WD DOB 1879-10-06 and P8286=18366; no independent federation/NOC or original report roster recovered this pass. Distinct from geologist Q108476097. No name or result change.",
+        "source": "https://www.olympedia.org/athletes/18366",
+        "independentSource": "https://www.wikidata.org/wiki/Q1813039"
+      }
     },
     {
       "id": "46054",
@@ -13415,7 +13429,7 @@
     {
       "id": "56148",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Viktor Jrgensen",
@@ -13429,7 +13443,14 @@
           "supplement": "public/results/1952-summer-boxing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/22629"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Viktor Jørgensen",
+        "source": "https://www.olympedia.org/athletes/1725",
+        "independentSource": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=36",
+        "scope": "1952 Boxing Men's Welterweight: OK, rank 3, Bronze. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary NOC/federation or official report, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "56215",
@@ -17050,7 +17071,7 @@
     {
       "id": "90178",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Knud Brge Overgaard",
@@ -17064,7 +17085,14 @@
           "supplement": "public/results/1948-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33663"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Knud Børge Overgaard",
+        "source": "https://www.olympedia.org/athletes/24680",
+        "independentSource": "https://www.dbu.dk/landshold/landsholdsdatabasen/PlayerInfo/2751",
+        "scope": "1948 Football Men's Football: OK, rank 3, Bronze. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary NOC/federation or official report, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "90284",
@@ -18403,7 +18431,7 @@
     {
       "id": "107537",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Helge Muxoll Schrder",
@@ -18417,7 +18445,14 @@
           "supplement": "public/results/1948-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/158055"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Helge Muxoll Schrøder",
+        "source": "https://www.olympedia.org/athletes/36598",
+        "independentSource": "https://worldrowing.com/athlete/27142",
+        "scope": "1948 Rowing Men's Coxless Fours: OK, rank 2, Silver; 1952 Rowing Men's Coxed Eights: AC, rank None, no medal. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary NOC/federation or official report, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "107542",
@@ -19057,7 +19092,7 @@
     {
       "id": "113556",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Aksel Srensen",
@@ -19071,7 +19106,14 @@
           "supplement": "public/results/1912-summer-gymnastics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/70057"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Aksel Sørensen",
+        "source": "https://www.olympedia.org/athletes/29710",
+        "independentSource": "https://digital.la84.org/digital/api/collection/p17103coll8/id/10973/download#page=1",
+        "scope": "1912 Gymnastics Men's Team All-Around, Swedish System: OK, rank 2, Silver. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary NOC/federation or official report, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "113577",
