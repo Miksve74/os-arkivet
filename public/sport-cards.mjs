@@ -14,7 +14,7 @@ Object.assign(dedicated,{
   "Biathlon": "biathlon-stadium",
   "Cross Country Skiing": "cross-country-skiing-wide",
   "Cross-Country Skiing": "cross-country-skiing-wide",
-  "Basque Pelota": "basque-pelota",
+  "Basque Pelota": "basque-pelota-pre-serve",
   "Tug-Of-War": "tug-of-war",
   "Tug of War": "tug-of-war",
   "Aeronautics": "aeronautics",

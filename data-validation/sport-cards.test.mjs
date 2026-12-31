@@ -59,3 +59,8 @@ assert.equal(sportPhoto('Snowboarding'),'./sport-images/snowboard-halfpipe.webp'
 assert.equal(isHistoricalSport('Snowboarding'),false);
 assert.equal(sportPhoto('Freestyle Skiing'),'./sport-images/freestyle-skiing.webp');
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/snowboard-halfpipe.webp',import.meta.url))).digest('hex'),'a3fe4c9eb73dfac622c50cc32a7872dce7a1527ea9e78c9a1996f98c73e94e9c');
+
+// Owner-approved Basque Pelota pre-serve illustration, preserving historical AI label.
+assert.equal(sportPhoto('Basque Pelota'),'./sport-images/basque-pelota-pre-serve.webp');
+assert.equal(isHistoricalSport('Basque Pelota'),true);
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/basque-pelota-pre-serve.webp',import.meta.url))).digest('hex'),'af96cc7697b302c1580482a05e44eebc326d47bf3727bdb9e71c087dfeac6cc4');

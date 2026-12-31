@@ -24,10 +24,11 @@ assert.equal(sportMotion['Basketball'],'./sport-motion/basketball.mp4');
 const basketball=readFileSync('public/sport-motion/basketball.mp4');
 assert.equal(basketball.length,2716464);
 assert.equal(createHash('sha256').update(basketball).digest('hex'),'1d17ed8eaae04e82bc6e563b123c31d66540341de55684ee7be0e26656549b3a');
+// Owner-approved replacement from the corrected reference. Prior film no longer used.
 assert.equal(sportMotion['Basque Pelota'],'./sport-motion/basque-pelota.mp4');
 const basque=readFileSync('public/sport-motion/basque-pelota.mp4');
-assert.equal(basque.length,2734190);
-assert.equal(createHash('sha256').update(basque).digest('hex'),'c070132c46a2f6d189afec95bf38474a00df1e7cdf813d3781f64e4e0d193f7e');
+assert.equal(basque.length,3703869);
+assert.equal(createHash('sha256').update(basque).digest('hex'),'927c192a11ccc26198cce532c61f1ef726534c6c43854533f1f2d0a56172bb5e');
 assert.equal(sportMotion["Table Tennis"],'./sport-motion/table-tennis.mp4');
 {const b=readFileSync('public/sport-motion/table-tennis.mp4');assert.equal(b.length,3578661);assert.equal(createHash('sha256').update(b).digest('hex'),'b23c23eaf373bb7261e94bb04023a5d1e9fba9fc549615512b28c4765a778071');}
 assert.equal(sportMotion["Boxing"],'./sport-motion/boxing.mp4');
