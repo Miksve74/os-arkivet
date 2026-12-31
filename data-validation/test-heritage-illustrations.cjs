@@ -7,6 +7,8 @@ class Node {
  remove(){if(this.parent)this.parent.children=this.parent.children.filter(x=>x!==this);this.parent=null;}
  matches(s){return s.startsWith('.')?this.className.split(' ').includes(s.slice(1)):this.tag===s}
  querySelector(s){let direct=s.startsWith(':scope > ');let v=direct?s.slice(9):s;for(const child of this.children){if(child.matches(v))return child;if(!direct){let n=child.querySelector(v);if(n)return n;}}return null;}
+ get childNodes(){return this.children;}
+ querySelectorAll(selectors){const out=[];for(const selector of selectors.split(',')){const s=selector.trim(),direct=s.startsWith(':scope > '),v=direct?s.slice(9):s;for(const child of this.children){if(child.matches(v)&&!out.includes(child))out.push(child);if(!direct)for(const hit of child.querySelectorAll(v))if(!out.includes(hit))out.push(hit);}}return out;}
  addEventListener(name, fn){this.events[name]=fn;}
 }
 const path=require('node:path');

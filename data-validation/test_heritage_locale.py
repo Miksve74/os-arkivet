@@ -8,7 +8,7 @@ base=os.environ.get('HERITAGE_URL','http://127.0.0.1:8765/udda-os-grenar.html')
 out=Path(os.environ.get('HERITAGE_QA_DIR','/tmp/heritage-locale-qa'));out.mkdir(parents=True,exist_ok=True)
 with sync_playwright() as pw:
  browser=pw.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}),args=['--no-sandbox'])
- for width,height in [(1280,900),(390,844)]:
+ for width,height in [(1280,900),(820,1180),(390,844)]:
   context=browser.new_context(viewport={'width':width,'height':height},service_workers='block',reduced_motion='reduce')
   page=context.new_page();errors=[];requests=[]
   page.on('pageerror',lambda e: errors.append(e.stack or str(e)))
@@ -19,7 +19,7 @@ with sync_playwright() as pw:
    if urllib.parse.urlsplit(url).netloc!=origin:return route.abort()
    if 'archiveBridge=1' in url:
     # Mock bridge response verifies presentation alone; the live source dataset is NOT available here.
-    fixture={'rows':[{'year':1912,'event':'Tug-Of-War','name':'Exact Athlete Name Å','noc':'SWE','medal':'Gold'}],
+    fixture={'rows':[{'year':1912,'event':'Tug-Of-War','name':'Exact Athlete Name Å','noc':'SWE','medal':'Gold'},{'year':1900,'event':'Tug-Of-War','name':'Other Participant É','noc':'FRA','medal':''}],
              'verified':[{'year':1912,'event':'Tug-Of-War','title':'Tug of war','detailLevel':'classification','source':'QA fixture','rows':[{'rank':1,'name':'Exact Athlete Name Å','noc':'SWE','score':'1'}]}],
              'failed':[]}
     event="Fencing Men's Foil, Masters, Individual"
@@ -47,7 +47,8 @@ with sync_playwright() as pw:
   sv_archive=page.locator('article:not([hidden]) .archive').first
   sv_archive.locator('summary').click();sv_archive.locator('.archive-data h4').first.wait_for()
   assert sv_archive.locator('.archive-data h4').all_text_contents()==['1896 · Florett för fäktmästare, herrar','1900 · Florett individuellt, fäktmästare']
-  sv_archive.locator('select').nth(2).select_option('medals')
+  assert sv_archive.locator('select').count()==2
+  assert sv_archive.locator('summary').inner_text()=='Tävlingsresultat'
   assert 'Florett för fäktmästare, herrar' in sv_archive.inner_text() and 'Florett individuellt, fäktmästare' in sv_archive.inner_text()
   assert 'Exact Athlete Name Å' in sv_archive.inner_text()
   page.locator('#resetFilters').click()
@@ -71,7 +72,8 @@ with sync_playwright() as pw:
   en_archive=page.locator('article:not([hidden]) .archive').first
   en_archive.locator('summary').click();en_archive.locator('.archive-data h4').first.wait_for()
   assert en_archive.locator('.archive-data h4').all_text_contents()==["1896 · Men's Foil, Masters, Individual","1900 · Men's Foil, Masters, Individual"]
-  en_archive.locator('select').nth(2).select_option('medals')
+  assert en_archive.locator('select').count()==2
+  assert en_archive.locator('summary').inner_text()=='Competition results'
   assert "Men's Foil, Masters, Individual" in en_archive.inner_text()
   assert 'Florett' not in en_archive.inner_text() and 'Exact Athlete Name Å' in en_archive.inner_text()
   page.locator('#resetFilters').click()
@@ -90,7 +92,7 @@ with sync_playwright() as pw:
   assert card.locator('h2').inner_text()=='Tug of war'
   assert card.locator('h3').first.inner_text()=='History and origins'
   assert card.locator('.heritage-illustration figcaption').inner_text()=='AI-generated historical illustration · not an archive photograph.'
-  assert card.locator('.historical-results summary').first.inner_text()=='Historical medallists and results'
+  assert card.locator('.historical-results summary').first.inner_text()=='Medallists'
   card.locator('.historical-results summary').first.click()
   assert 'Danish-Swedish mixed team' in card.locator('.historical-results').first.inner_text()
   assert 'Adolf Bergman' in card.text_content() and 'Adolf Bergman' not in card.inner_text()
@@ -100,9 +102,25 @@ with sync_playwright() as pw:
   archive.locator('summary').click()
   archive.locator('[data-no-translate]').first.wait_for()
   assert 'Exact Athlete Name Å' in archive.inner_text() and 'SWE' in archive.inner_text()
-  assert 'Verified placings; detailed results may be missing.' in archive.inner_text()
-  assert archive.locator('select').count()==3
-  assert 'All archive records' in archive.inner_text()
+  assert 'Times and scores may be unavailable.' in archive.inner_text()
+  assert archive.locator('select').count()==2
+  assert 'All archive records' not in archive.inner_text() and 'verified event/year result lists' not in archive.inner_text()
+  assert 'Other Participant É' in archive.inner_text() and 'Final placings are unavailable.' in archive.inner_text()
+  assert card.locator('.heritage-result-deck > details').evaluate_all('(nodes)=>nodes.map(n=>n.className)')==['historical-results','archive','heritage-sources']
+  assert card.locator('.heritage-article-head .quality-mark').is_hidden()
+  sources=card.locator('.heritage-sources')
+  assert sources.locator('summary').inner_text()=='Sources' and sources.locator('.heritage-source-content').is_hidden()
+  assert 'QA fixture' not in archive.inner_text()
+  sources.locator('summary').click()
+  assert 'QA fixture' in sources.inner_text() and 'Olympedia' in sources.inner_text()
+  width_ok();page.screenshot(path=str(out/f'en-{width}-expanded.png'))
+  sources.locator('summary').click()
+  archive.locator('select').nth(0).select_option('1900')
+  assert 'Other Participant É' in archive.inner_text() and 'Exact Athlete Name Å' not in archive.inner_text()
+  archive.locator('select').nth(0).select_option('')
+  archive.locator('select').nth(1).select_option('SWE')
+  assert 'Exact Athlete Name Å' in archive.inner_text() and 'Other Participant É' not in archive.inner_text()
+  archive.locator('select').nth(1).select_option('')
   archive.locator('summary').click()
 
   page.locator('#resetFilters').click()

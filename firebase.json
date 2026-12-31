@@ -116,6 +116,15 @@
         ]
       },
       {
+        "source": "/{sport-cards.mjs,sport-motion.mjs,sport-premium.mjs,sport-premium.css,heritage-locale.mjs,heritage-en.mjs}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
         "source": "/heritage.css",
         "headers": [
           {

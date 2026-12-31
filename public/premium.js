@@ -260,10 +260,14 @@ $('coveragePanel').hidden=true
 const archiveStatus=$('status')
 function showArchiveStatus(){
  // Retain genuine loading and incomplete/error messages; omit the redundant successful-import line.
- archiveStatus.hidden=/^\d[\d\s]* unika idrottare · /.test(archiveStatus.textContent)
+ archiveStatus.hidden=/^\d[\d\s,.]* (?:unika idrottare|unique athletes) · /i.test(archiveStatus.textContent)
 }
 new MutationObserver(showArchiveStatus).observe(archiveStatus,{childList:true,characterData:true,subtree:true})
 showArchiveStatus()
+const editionResultCount=$('count')
+const updateTechnicalCount=()=>editionResultCount.classList.toggle('os-technical-count',/^\s*[\d\s,.]+ (?:poster|resultatposter|resultatpost|records|result records|result record)\s*$/i.test(editionResultCount.textContent))
+new MutationObserver(updateTechnicalCount).observe(editionResultCount,{childList:true,characterData:true,subtree:true})
+updateTechnicalCount()
 for(const item of $('gameTools').querySelectorAll('details.gameSection')){
  const summary=item.querySelector('summary')
  if(item.querySelector('#futureGames'))summary.textContent=tr("Kommande olympiska spel","Upcoming Olympic Games")

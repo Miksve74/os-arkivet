@@ -197,3 +197,14 @@
 .v2 .sp-event-body{padding:0 8px;min-width:0}
 .v2 .sp-event-item .sp-result-medals{border-bottom:0}
 @media(prefers-reduced-motion:reduce){.v2 .sp-event-chevron{transition:none}}
+
+/* Approved sport films retain their entire original frame. Dedicated motion heroes are
+   16:9 at all viewport sizes; non-16:9 source files get unobtrusive edge bands, never a crop
+   or stretch. Reserve the same composition for the poster before playback and on fallback. */
+.v2 .sp-hero.sp-hero-motion{width:100%;aspect-ratio:16/9;min-height:0;max-height:none;align-items:flex-end;background:#101b28}
+.v2 .sp-hero.sp-hero-motion>img,.v2 .sp-hero.sp-hero-motion>.sp-hero-video{object-fit:contain;object-position:center}
+.v2 .sp-hero.sp-hero-motion::after{background:linear-gradient(0deg,rgba(8,24,43,.88) 0%,rgba(8,24,43,.48) 14%,transparent 42%)}
+.v2 .sp-hero.sp-hero-motion .sp-hero-copy{padding:clamp(12px,2.7vw,32px);max-width:83%;text-shadow:0 1px 5px #000b}
+.v2 .sp-hero.sp-hero-motion h1{font-size:clamp(24px,4vw,48px)}
+.v2 .sp-hero.sp-hero-motion .sp-kicker{margin-bottom:5px;padding-bottom:5px}
+.v2 .sp-hero.sp-hero-motion .sp-hero-copy p{margin-top:5px;font-size:clamp(12px,1.8vw,16px)}

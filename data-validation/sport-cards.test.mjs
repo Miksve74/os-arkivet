@@ -57,10 +57,24 @@ assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-i
 // Owner-approved authentic snowboard halfpipe approach, all rings removed.
 assert.equal(sportPhoto('Snowboarding'),'./sport-images/snowboard-halfpipe.webp');
 assert.equal(isHistoricalSport('Snowboarding'),false);
-assert.equal(sportPhoto('Freestyle Skiing'),'./sport-images/freestyle-skiing.webp');
+assert.equal(sportPhoto('Freestyle Skiing'),'./sport-images/freestyle-skiing-film-poster.webp');
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/snowboard-halfpipe.webp',import.meta.url))).digest('hex'),'a3fe4c9eb73dfac622c50cc32a7872dce7a1527ea9e78c9a1996f98c73e94e9c');
 
 // Owner-approved Basque Pelota pre-serve illustration, preserving historical AI label.
 assert.equal(sportPhoto('Basque Pelota'),'./sport-images/basque-pelota-pre-serve.webp');
 assert.equal(isHistoricalSport('Basque Pelota'),true);
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/basque-pelota-pre-serve.webp',import.meta.url))).digest('hex'),'af96cc7697b302c1580482a05e44eebc326d47bf3727bdb9e71c087dfeac6cc4');
+
+// Poster and directory thumbnail must both use the same opening still from the approved sport film.
+// This also applies to the split Artistic Gymnastics archive label; rhythmic/trampoline remain independent.
+for (const [sport,asset,digest] of [
+ ['Freestyle Skiing','freestyle-skiing-film-poster','01302a8aa0656ff8616ec34626dda1875941dd8c4ae20a01debf35003b4fce70'],
+ ['Gymnastics','gymnastics-film-poster','ece9253f7cfafba4f5c055ac0b5a48c13b22d8a3e19262a51118142953d13252'],
+ ['Artistic Gymnastics','gymnastics-film-poster','ece9253f7cfafba4f5c055ac0b5a48c13b22d8a3e19262a51118142953d13252']
+]) {
+ assert.equal(sportPhoto(sport),'./sport-images/'+asset+'.webp');
+ assert.equal(createHash('sha256').update(readFileSync(new URL('../public/'+sportPhoto(sport).slice(2),import.meta.url))).digest('hex'),digest);
+}
+assert.equal(sportPhoto('Rhythmic Gymnastics'),'./sport-images/rhythmic-gymnastics.webp');
+assert.equal(sportPhoto('Trampoline Gymnastics'),'./sport-images/trampoline.webp');
+console.log('PASS matching opening frames for freestyle and artistic gymnastics and unaffected separate gymnastics disciplines');

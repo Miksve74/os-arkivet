@@ -121,3 +121,12 @@ assert(!sw.includes('cricket.mp4'));
 assert.match(sw,/u\.pathname==='\/os-kollen-results-loop\.mp4'\|\|u\.pathname==='\/os-kollen-media-rewind\.mp4'\)return/);
 assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
 console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');
+
+// Film heroes reserve the uncropped screen before playing; static sports keep their banner layout.
+const css=readFileSync('public/sport-premium.css','utf8');
+assert.match(source,/hero\.classList\.add\('sp-hero-motion'\)/);
+assert.match(source,/video\.remove\(\);control\.remove\(\);hero\.classList\.remove\('sp-hero-motion'\)/);
+assert.match(css,/\.v2 \.sp-hero\.sp-hero-motion\{width:100%;aspect-ratio:16\/9;min-height:0;max-height:none;/);
+assert.match(css,/\.v2 \.sp-hero\.sp-hero-motion>img,\.v2 \.sp-hero\.sp-hero-motion>\.sp-hero-video\{object-fit:contain;object-position:center\}/);
+assert.equal(sportMotion['Fencing'],undefined);
+console.log('PASS 16:9 motion hero reservation, no cropping/stretching and untouched static sports');

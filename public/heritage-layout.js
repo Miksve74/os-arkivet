@@ -1089,6 +1089,74 @@
       },{once:true});
     }else media.append(originalFigure);
     article.prepend(head,media);
+    // Presentation only: the native detail elements and every result row are
+    // retained. Move them below the editorial story into one full-width section.
+    const resultDeck=document.createElement('div');
+    resultDeck.className='heritage-result-deck';
+    const sources=document.createElement('details');
+    sources.className='heritage-sources';
+    const sourceButton=document.createElement('summary');sourceButton.textContent='Källor';
+    const sourceBody=document.createElement('div');sourceBody.className='heritage-source-content';
+    sources.append(sourceButton,sourceBody);
+    const notes=document.createElement('div');notes.className='heritage-source-group heritage-result-notes';
+    const notesHeading=document.createElement('h4');notesHeading.textContent='Om resultatlistorna';notes.append(notesHeading);
+    // Old pipeline status is internal. Keep the factual caveats and citations
+    // available, but don't surface build-progress boilerplate on a sports page.
+    for(const node of head.querySelectorAll('.quality-mark,.audit-mark'))node.hidden=true;
+    const cleanHistoryNote=value=>String(value).replace(/^(?:Källa: historiska tävlingsregister(?: och Pekings officiella resultatbok)?|Historiskt kontrollerade medaljörer|Historiska medaljresultat enligt källan|Medaljresultat från historiska register)\.\s*/u,'').replace(/Fullständig verifierad resultatintegration(?: i OS-arkivet)? återstår\.\s*/gu,'').replace(/;\s*fullständig verifierad resultatintegration återstår\.\s*/gu,'. ').trim();
+    for(const detail of copy.querySelectorAll(':scope > .historical-results')){
+      const summary=detail.querySelector(':scope > summary');
+      const labels={
+       'Historiska medaljörer och resultat':'Medaljörer',
+       'Historiska medaljörer':'Medaljörer',
+       'Historiska uppvisningsresultat':'Uppvisningsresultat',
+       'Historiska uppvisningsuppgifter':'Uppvisningsresultat',
+       'Historiska hederspristagare':'Hederspristagare',
+       'Historiskt program och dokumenterade resultat':'Program och resultat',
+       'Historiska sidotävlingsresultat (urval)':'Sidotävlingar (urval)',
+       'Historiska matchpar – urval, utan bevarade slutplaceringar':'Matchpar (urval)',
+       'Historiska konstmedaljer – två svenska guldtävlingar i urval':'Konstmedaljer (urval)',
+      };
+      if(summary&&labels[summary.textContent.trim()])summary.textContent=labels[summary.textContent.trim()];
+      for(const note of [...detail.querySelectorAll('.history-note')]){
+       const original=note.textContent.trim(),clean=cleanHistoryNote(original);
+       if(clean!==original||original.startsWith('Källa:')||original.startsWith('Referens:')){
+        const citation=note.cloneNode(true);citation.classList.remove('history-note');
+        citation.textContent=original.replace(/Fullständig verifierad resultatintegration(?: i OS-arkivet)? återstår\.\s*/gu,'').replace(/;\s*fullständig verifierad resultatintegration återstår\.\s*/gu,'. ').trim();
+        // Keep the source and reservation accessible in the source panel.
+        notes.append(citation);
+        if(clean&&!clean.startsWith('Referens:')&&!clean.startsWith('Källa:'))note.textContent=clean;
+        else note.remove();
+       }
+      }
+      resultDeck.append(detail);
+    }
+    for(const archive of copy.querySelectorAll(':scope > .archive')){
+      const summary=archive.querySelector(':scope > summary');if(summary)summary.textContent='Tävlingsresultat';
+      resultDeck.append(archive);
+    }
+    // Move the existing source nodes, including image rights, rather than
+    // deleting citations. The photo's caption/attribution still stays visible.
+    for(const original of [...copy.querySelectorAll(':scope > .source,:scope > .event-sources'),...media.querySelectorAll('figure .source')]){
+      const group=document.createElement('div');group.className='heritage-source-group';
+      const h=document.createElement('h4');h.textContent=original.querySelector(':scope > summary')?.textContent.trim()||'Källor';
+      group.append(h);
+      for(const node of [...original.childNodes])if(node.nodeName!=='SUMMARY'){
+        // Retain editorial/rights metadata internally without displaying the dated audit boilerplate.
+        if(node.nodeType===1&&/^Faktagenomgång 2026-12-09\./u.test(node.textContent.trim()))node.hidden=true;
+        group.append(node);
+      }
+      original.remove();sourceBody.append(group);
+    }
+    if(notes.childNodes.length>1)sourceBody.append(notes);
+    // All articles have references; an archive-only card can later add live
+    // result citations to this same panel.
+    if(sourceBody.childNodes.length||resultDeck.querySelector('.archive')){
+      sources.addEventListener('toggle',()=>{if(sources.open){const archive=resultDeck.querySelector('.archive');if(archive)archiveLoad(archive)}});
+      resultDeck.append(sources);
+    }
+    if(resultDeck.childNodes.length)article.append(resultDeck);
+
   }
   document.documentElement.classList.add('heritage-edition');
 })();

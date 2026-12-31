@@ -45,6 +45,8 @@ export const sportMotion=Object.freeze({
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
  if(!src||!still)return ()=>{};
+ // A fixed 16:9 media box is reserved even before playback or on reduced-motion/data-saving devices.
+ hero.classList.add('sp-hero-motion');
  const video=document.createElement('video');video.className='sp-hero-video';
  video.muted=true;video.defaultMuted=true;video.playsInline=true;video.setAttribute('muted','');video.setAttribute('playsinline','');
  video.preload='none';video.poster=still.getAttribute('src');video.disablePictureInPicture=true;video.controls=false;video.loop=false;video.setAttribute('aria-hidden','true');
@@ -80,5 +82,5 @@ export function mountSportMotion(hero,sport){
  const onVisibility=()=>document.hidden?stop():start();
  const onMotion=()=>reduce.matches?stop():start();
  document.addEventListener('visibilitychange',onVisibility);reduce.addEventListener?.('change',onMotion);
- return ()=>{disposed=true;observer?.disconnect();document.removeEventListener('visibilitychange',onVisibility);reduce.removeEventListener?.('change',onMotion);video.pause();video.removeAttribute('src');video.load();video.remove();control.remove();if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}};
+ return ()=>{disposed=true;observer?.disconnect();document.removeEventListener('visibilitychange',onVisibility);reduce.removeEventListener?.('change',onMotion);video.pause();video.removeAttribute('src');video.load();video.remove();control.remove();hero.classList.remove('sp-hero-motion');if(credit){credit.textContent=stillCredit;credit.title=stillTitle;}};
 }

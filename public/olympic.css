@@ -1073,3 +1073,6 @@ html[lang=en] .v2 :is(#results,#detailBody,#profile-event-dialog) .team-rank[dat
 @media(max-width:560px){.v2 #detailBody .edition-athletes .edition-person{width:54%}.v2 #detailBody .edition-athletes .edition-person-link{gap:5px}}
 .v2 #detailBody .edition-athletes .editionMedalScroll :is(td,th):nth-child(n+2){text-align:center;white-space:nowrap}
 .v2 #detailBody .edition-athletes .editionMedalScroll th:first-child{text-align:left}
+
+/* Technical archive row counts remain live for assistive technology only. */
+.v2 #count.os-technical-count,.v2 #details .os-result-count,.v2 #details .os-athlete-intro .profileFacts>span:nth-child(2){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap!important;border:0!important}
