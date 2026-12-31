@@ -326,18 +326,33 @@ function actualKey(){
  return mode
 }
 function countryDirectoryView(on){
- countryDirectory.hidden=!on;main.classList.toggle('nav3-country-directory',on)
- if(!on){if($('q').placeholder===countrySearchLabel)$('q').placeholder=originalArchiveSearch;if($('q').getAttribute('aria-label')===countrySearchLabel)$('q').setAttribute('aria-label',archiveSearchLabel);return}
- $('heading').textContent=tr('Länder','Countries');$('q').placeholder=countrySearchLabel;$('q').setAttribute('aria-label',countrySearchLabel)
- const signature=JSON.stringify([$('year').value,$('season').value,$('sport').value,$('q').value,Array.from($('country').options).map(o=>o.value)])
+ const input=$('q');countryDirectory.hidden=!on;main.classList.toggle('nav3-country-directory',on)
+ if(!on){
+  if(input.dataset.searchScope==='country'){
+   delete input.dataset.searchScope;lastCountrySignature='';input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls','suggestions');closeSuggestions()
+  }
+  if(input.placeholder===countrySearchLabel)input.placeholder=originalArchiveSearch;if(input.getAttribute('aria-label')===countrySearchLabel)input.setAttribute('aria-label',archiveSearchLabel);return
+ }
+ if(input.dataset.searchScope!=='country'){
+  input.dataset.searchScope='country';closeSuggestions();$('suggestions').replaceChildren();input.setAttribute('role','searchbox');input.removeAttribute('aria-autocomplete');input.setAttribute('aria-controls','country-directory');input.removeAttribute('aria-expanded')
+ }
+ $('heading').textContent=tr('Länder','Countries');input.placeholder=countrySearchLabel;input.setAttribute('aria-label',countrySearchLabel)
+ const signature=JSON.stringify([$('year').value,$('season').value,$('sport').value,input.value,Array.from($('country').options).map(o=>o.value)])
  if(signature===lastCountrySignature)return
  lastCountrySignature=signature
- const query=norm($('q').value.trim()),options=Array.from($('country').options).filter(o=>o.value&&(!query||norm(o.textContent+' '+displayCountry(o.value)+' '+osDelegations.alias(o.value)).includes(query)))
+ const query=norm(input.value.trim()),options=Array.from($('country').options).filter(o=>o.value).map(o=>({code:o.value,label:displayCountry(o.value),terms:norm(o.textContent+' '+displayCountry(o.value)+' '+osDelegations.alias(o.value))})).filter(o=>!query||o.terms.includes(query))
+ // The visible country names, rather than the source language, set alphabetical
+ // order. Prefix matches are first (Sweden and Switzerland for "Sw").
+ const priority=o=>!query?0:norm(o.label)===query?0:norm(o.label).startsWith(query)?1:2
+ options.sort((a,b)=>priority(a)-priority(b)||a.label.localeCompare(b.label,getFormatLocale()))
  const heading=document.createElement('h2');heading.textContent=tr("Alla länder (","All countries (")+options.length+')'
  const grid=document.createElement('div');grid.className='nav3-country-grid'
- for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.value,true);b.append(document.createTextNode(displayCountry(o.value)));b.onclick=()=>selectCountryPortrait(o.value);grid.append(b)}
+ for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.code,true);b.append(document.createTextNode(o.label));b.onclick=()=>selectCountryPortrait(o.code);grid.append(b)}
  countryDirectory.replaceChildren(heading,grid)
 }
+// Filter only the country grid, synchronously even on its first character.
+// The separate header search and athlete-directory suggestions are unchanged.
+$('q').addEventListener('input',()=>{if($('q').dataset.searchScope==='country')countryDirectoryView(true)})
 function updateSection(){
  const onHome=!get('#home').hidden, current=detailContext||actualKey(), section=onHome&&!detailContext?'':sectionOf(current), contextual=get('#section-nav')
  get('#locale-switch').hidden=!onHome||!!detailContext
