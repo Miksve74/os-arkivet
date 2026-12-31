@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,1028);
+assert.equal(Object.keys(englishEditorialById).length,1034);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -184,3 +184,15 @@ for(const [id,name,qid,dob,sport,rawAlias,certAlias,wikiTitle,langs] of [
   setLocale('sv',{reload:false});const w=root();mount(w.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'NOR'}]});assert(w.nodes.body.textContent.includes(englishEditorialById[id].sv[0]),id);
 }
 console.log('PASS six further Norwegian medalists, exact identity and real Swedish/English profile mounts');
+
+// Danish identities: exact existing canonical merge, historical aliases and actual bilingual profile mounts.
+for(const [id,name,qid,dob,sport,memberIds,aliases,wiki] of [["148529","Michael Mørkøv","Q447816","1985-04-30","Cycling",["148529","82764"],["Michael Mrkv (-Christiansen)","Michael Mørkøv Christensen","Michael Morkov","Michael Moerkoev"],[{"lang":"sv","title":"Michael Mørkøv"},{"lang":"en","title":"Michael Mørkøv"},{"lang":"no","title":"Michael Mørkøv"}]],["154422","Hans Lindberg","Q707444","1981-08-01","Handball",["70066","154422"],["Hans Ottar Lindberg","Hans Óttar Lindberg Tómasson"],[{"lang":"sv","title":"Hans Lindberg (handbollsspelare)"},{"lang":"en","title":"Hans Lindberg"},{"lang":"no","title":"Hans Lindberg"}]],["142898","Jakob Fuglsang","Q507962","1985-03-22","Cycling",["37463","142898"],["Jakob Diemer Fuglsang"],[{"lang":"sv","title":"Jakob Fuglsang"},{"lang":"en","title":"Jakob Fuglsang"},{"lang":"no","title":"Jakob Fuglsang"}]],["147907","René Holten Poulsen","Q2718117","1988-11-28","Canoeing",["96559","147907"],["Ren Holten Poulsen","René Poulsen","Rene Holten Poulsen","Rene Poulsen"],[{"lang":"sv","title":"René Holten Poulsen"},{"lang":"en","title":"René Holten Poulsen"},{"lang":"no","title":"René Holten Poulsen"}]],["111995","Sara Slott Petersen","Q7421741","1987-04-09","Athletics",["111995","139205"],["Sara Slott-Bruun Petersen","Sara Petersen","Sara Slott Bruun Petersen"],[{"lang":"sv","title":"Sara Petersen"},{"lang":"en","title":"Sara Petersen (hurdler)"},{"lang":"no","title":"Sara Petersen"}]],["156837","Frederik Madsen","Q23008098","1998-01-22","Cycling",["73250","156837"],["Frederik Rodenberg Madsen","Frederik Rodenberg"],[{"lang":"sv","title":"Frederik Rodenberg"},{"lang":"en","title":"Frederik Rodenberg"},{"lang":"no","title":"Frederik Rodenberg"}]]]){
+ const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);
+ assert.deepEqual(p.nocs,['DEN']);assert.deepEqual(p.aliases,aliases,id);assert.deepEqual(p.wiki,wiki,id);
+ for(const member of memberIds){assert.equal(verifiedTopProfile([{id:member,canonicalAthleteId:id,sport,noc:'DEN'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id:member,canonicalAthleteId:id,sport,noc:'NOR'}]),null,id);}
+ assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'DEN'}]),null,id);
+ assert(p.curated.story.verified&&p.deferPortrait&&p.photo===null,id);
+ setLocale('en',{reload:false});const v=root();mount(v.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'DEN'}]});await new Promise(r=>setTimeout(r,20));assert(v.nodes.body.textContent.includes(englishEditorialById[id].en[0]),id);
+ setLocale('sv',{reload:false});const w=root();mount(w.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'DEN'}]});assert(w.nodes.body.textContent.includes(englishEditorialById[id].sv[0]),id);
+}
+console.log('PASS six Danish medalist canonical profiles, aliases and actual Swedish/English mounts');
