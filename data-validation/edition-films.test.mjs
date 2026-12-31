@@ -267,7 +267,8 @@ console.log('PASS new Spitz 200m freestyle exact event/athlete medal and existin
 
 const skanaker=filterMedia(all,{kind:'podcast',sport:'Shooting',athlete:'111582',query:'Ragnar Skanåker'});
 assert.equal(skanaker.length,1);assert.equal(skanaker[0].qid,'Q1335226');assert.equal(skanaker[0].source,'Mentala Mästare · Podbean');
-assert.equal(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).length,16);
+// Explicit reviewed Podbean catalogue, including the three source-tested additions.
+assert.deepEqual(all.filter(x=>x.embed?.startsWith('https://www.podbean.com/')).map(x=>x.id).sort(),["annemiek-van-vleuten-drive","bryony-page-supporting-champions","ct-pan-golfs-next-gen","daniela-silivas-dance-dad-la28","inbee-park-drop-zone-rio-gold","jacqueline-pfeifer-spiel-satz","jay-barrs-easton-target-archery","justin-huish-easton-target-archery","katie-smith-her-business-playbook","lydia-ko-drop-zone-rio-silver","matt-kuchar-golfs-next-gen","mikael-lofgren-torsbytalks","nelly-korda-leave-it-in-the-locker-room","ragnar-skanaker-mentala-mastare","scott-moir-skate-ontario","scottie-scheffler-drop-zone-masters-2022","shaun-white-agrr-olympic-career","xander-schauffele-drop-zone","xiyu-lin-golfs-next-gen"]);
 select.value='';tabs.children.find(t=>t.dataset.kind==='podcast').click();
 const pbSearch=mediaContent.children[1].children[0];pbSearch.value='Ragnar Skanåker';pbSearch.oninput();
 assert.equal(titles().length,1);assert.equal(titles()[0],skanaker[0].title);
