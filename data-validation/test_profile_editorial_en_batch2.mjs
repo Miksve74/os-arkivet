@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,928);
+assert.equal(Object.keys(englishEditorialById).length,938);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -120,3 +120,7 @@ console.log('PASS ten Norwegian football identities and exact used names');
 // Ten further exact NOR Athens and Beijing profiles; preserve exact identity and used names.
 for(const [id,name,qid,dob,sports] of [["40658","Andreas Gjersøe","Q4755432","1976-08-06",["Canoeing"]],["86925","Jacob Norenberg","Q6119050","1979-06-08",["Canoeing"]],["847","Morten Adamsen","Q15621036","1981-09-10",["Rowing"]],["123233","Hans Olav Uldal","Q13635642","1982-12-16",["Athletics"]],["56639","Mads Kaggestad","Q938893","1977-02-22",["Cycling"]],["40656","Cathrine Gjerpen","Q11963293","1987-09-18",["Sailing"]],["43877","Christopher Gundersen","Q5112450","1983-10-16",["Sailing"]],["57869","Ruth Kasirye","Q455113","1982-06-10",["Weightlifting"]],["61885","Alexandra Koefoed","Q11957320","1978-03-25",["Sailing"]],["121167","Sturla Torkildsen","Q7629073","1981-07-18",["Fencing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
 console.log('PASS ten Norwegian Athens and Beijing identities and exact used names');
+
+// Ten further exact NOR Nagano/Turin/Sochi/Rio profiles; preserve exact identity and used names.
+for(const [id,name,qid,dob,sports] of [["1145","Maia Agerup","Q25434624","1995-06-22",["Sailing"]],["16172","Tiril Bue","Q25435135","1993-04-26",["Sailing"]],["81206","Maria Mollestad","Q26209319","1992-07-23",["Sailing"]],["92640","Isabelle Pedersen","Q1026444","1992-01-27",["Athletics"]],["115492","Signe Marie Store","Q24034664","1995-08-23",["Wrestling"]],["47886","Remi Hereide","Q7311770","1973-03-25",["Speed Skating"]],["103870","Brigt Rykkje","Q330750","1975-06-16",["Speed Skating"]],["31341","Stian Eckhoff","Q1349730","1979-09-03",["Biathlon"]],["32640","Hilde-Katrine Engeli","Q1966942","1988-08-04",["Snowboarding"]],["56203","Didrik Bastian Juell","Q1210647","1990-02-22",["Freestyle Skiing"]]]){const p=topProfiles[id];assert.equal(p.name,name,id);assert.equal(p.qid,qid,id);assert.equal(p.birth.iso,dob,id);for(const sport of sports)assert.equal(verifiedTopProfile([{id,sport,noc:'NOR'}])?.qid,qid,id);assert.equal(verifiedTopProfile([{id,sport:sports[0],noc:'SWE'}]),null,id);assert.equal(verifiedTopProfile([{id,sport:'Wrong sport',noc:'NOR'}]),null,id);}
+console.log('PASS ten Norwegian Nagano/Turin/Sochi/Rio identities and exact used names');
