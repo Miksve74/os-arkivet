@@ -1036,3 +1036,17 @@ for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of medi
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Hoen, Høydahl and Riegelhuth Koren exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original two German-language Olympic interviews.
+const media0500=[{"id":"107199","name":"Martin Schmitt","qid":"Q44713","sport":"Ski Jumping","nocs":["GER"],"birth":"1978-01-29","ids":["107199"],"slug":"martin-schmitt-hambuchen-friends","title":"Martin Schmitt om backhoppningen och OS-guldet 2002","en":"Martin Schmitt on ski jumping and his 2002 Olympic gold","source":"Hambüchen & Friends · Eurosport · Acast","language":"Tyska","duration":"33 min","provider":"acast","embed":"https://embed.acast.com/61e68c2ad9ce860012706146/62066b863172080012d887c0"},{"id":"106347","name":"Aljona Savchenko","qid":"Q57518","sport":"Figure Skating","nocs":["UKR","GER"],"birth":"1984-01-19","ids":["106347"],"slug":"aljona-savchenko-hambuchen-friends","title":"Aljona Savchenko om vägen till OS-guldet i paråkning 2018","en":"Aljona Savchenko on her journey to Olympic pairs gold in 2018","source":"Hambüchen & Friends · Eurosport · Acast","language":"Tyska","duration":"36 min","provider":"acast","embed":"https://embed.acast.com/61e68c2ad9ce860012706146/6210d0d13443010014c05b0a"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of media0500){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert.equal(validAcastEmbed(embed),provider==="acast");assert(!validPodbeanEmbed(embed));assert.equal(validLibsynEmbed(embed),provider==="libsyn");assert(!validPowerpressEmbed(embed));if(provider==="libsyn")assert(!validAudioEmbed(embed.replace("9396194","9396195")));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Schmitt and Savchenko exact original embeds, identity and lazy open/close/abort');

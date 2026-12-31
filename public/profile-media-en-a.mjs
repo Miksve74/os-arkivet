@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "martin-schmitt-hambuchen-friends": ["Martin Schmitt om backhoppningen och OS-guldet 2002","Hambüchen & Friends · Eurosport · Acast","Martin Schmitt on ski jumping and his 2002 Olympic gold"],
+  "aljona-savchenko-hambuchen-friends": ["Aljona Savchenko om vägen till OS-guldet i paråkning 2018","Hambüchen & Friends · Eurosport · Acast","Aljona Savchenko on her journey to Olympic pairs gold in 2018"],
   "steinar-hoen-kompodden": ["Steinar Hoen om Bislett Games och internationell friidrott","Kompodden · Kommunikasjonsforeningen · Acast","Steinar Hoen on the Bislett Games and international athletics"],
   "rune-hoydahl-gode-dager": ["Rune Høydahl om sin karriär inom mountainbike","Gode Dager · Acast","Rune Høydahl on his mountain biking career"],
   "linn-kristin-riegelhuth-koren-gode-dager": ["Linn-Kristin Riegelhuth Koren om att växa upp som elitidrottare","Gode Dager · Acast","Linn-Kristin Riegelhuth Koren on growing up as an elite athlete"],
