@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion} from '../public/sport-motion.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -47,6 +47,18 @@ assert.equal(sportMotion.Curling,'./sport-motion/curling.mp4');
 {const b=readFileSync('public/sport-motion/curling.mp4');assert.equal(b.length,3507177);assert.equal(createHash('sha256').update(b).digest('hex'),'abe74075202f979ef2311ce02d746859b9de06ece2d4f473a3086d37eaa4f9b9');}
 {const b=readFileSync('public/os-kollen-results-loop.mp4');assert.equal(b.length,610001);assert.equal(createHash('sha256').update(b).digest('hex'),'d16ab263eb1366395dca9038a5448821c5323de2e78f60b64a320fab925ccd3d');}
 {const b=readFileSync('public/sport-motion/roque.mp4');assert.equal(b.length,3643280);assert.equal(createHash('sha256').update(b).digest('hex'),'86aa0e5647d23ef8bd0d510a7a39a709bdd575bfcf6ed48c998e5d384dfe9b36');}
+assert.equal(sportMotion['Gymnastics'],'./sport-motion/gymnastics.mp4');
+assert.equal(sportMotion['Artistic Gymnastics'],'./sport-motion/gymnastics.mp4');
+{const b=readFileSync('public/sport-motion/gymnastics.mp4');assert.equal(b.length,3634146);assert.equal(createHash('sha256').update(b).digest('hex'),'f14d3cafb1e1e551955a6b559b96ae97d6fe467aa93e8aaf77d7d7d4e6326a2a');}
+assert.equal(sportMotion['Freestyle Skiing'],'./sport-motion/freestyle-skiing.mp4');
+{const b=readFileSync('public/sport-motion/freestyle-skiing.mp4');assert.equal(b.length,3545970);assert.equal(createHash('sha256').update(b).digest('hex'),'774490b32293d06a5a4103cb05b4ff1503a136caab8ba555841108746b7ff6a6');}
+assert.equal(sportMotion['Wrestling'],'./sport-motion/wrestling.mp4');
+{const b=readFileSync('public/sport-motion/wrestling.mp4');assert.equal(b.length,3474521);assert.equal(createHash('sha256').update(b).digest('hex'),'2628c50da77f1686bd430aef04f64635860e1da30edcf56e25524058f7683adb');}
+assert.equal(sportMotion['Speed Skating'],'./sport-motion/speed-skating.mp4');
+{const b=readFileSync('public/sport-motion/speed-skating.mp4');assert.equal(b.length,3597446);assert.equal(createHash('sha256').update(b).digest('hex'),'5b3ca24ca900f3a785519c5c24c20fdb5e1a25d1bb7b85ac90fce79567e6e3b4');}
+assert.equal(sportMotion['Rhythmic Gymnastics'],undefined);
+assert.equal(sportMotion['Trampoline Gymnastics'],undefined);
+assert.equal(sportMotion['Short Track Speed Skating'],undefined);
 assert.equal(typeof mountSportMotion(null,'Fencing'),'function');
 const original=readFileSync('public/sport-motion/alpinism.mp4');
 assert.equal(original.length,2709362);
@@ -69,6 +81,10 @@ assert(!sw.includes('equestrianism.mp4'));
 assert(!sw.includes('cross-country-skiing.mp4'));
 assert(!sw.includes('roque.mp4'));
 assert(!sw.includes('curling.mp4'));
+assert(!sw.includes('gymnastics.mp4'));
+assert(!sw.includes('freestyle-skiing.mp4'));
+assert(!sw.includes('wrestling.mp4'));
+assert(!sw.includes('speed-skating.mp4'));
 assert.match(sw,/u\.pathname==='\/os-kollen-results-loop\.mp4'\|\|u\.pathname==='\/os-kollen-media-rewind\.mp4'\)return/);
 assert(!sw.slice(0,sw.indexOf("self.addEventListener('install'")).includes('alpinism.mp4'));
 console.log('PASS exact owner-supplied silent film, scoped motion mapping, lazy/range and accessibility guards');
