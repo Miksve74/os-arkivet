@@ -979,3 +979,18 @@ assert.equal(verifiedTopProfile([{id:'43698',canonicalAthleteId:'151549',sport:'
 assert.equal(verifiedTopProfile([{id:'135869',sport:'Figure Skating',noc:'FRA'}])?.qid,'Q4344606');
 assert.equal(profileInterview('Q4344606').id,'gabriella-papadakis-anything-goes-skate-america');
 console.log('PASS Belle Trace Cizeron/Papadakis, Guigou and Witt exact originals, identity, lazy open/close/abort');
+
+// Publisher-original Swedish hockey and Finn sailor interviews.
+const media0300=[{"id":"84626","name":"Mats Näslund","qid":"Q742452","sport":"Ice Hockey","nocs":["SWE"],"birth":"1959-10-31","ids":["84626"],"slug":"mats-naslund-femtefemman","title":"Mats Näslund om hockeykarriären, Stanley Cup och återkomsten till NHL","en":"Mats Näslund on his hockey career, the Stanley Cup and his return to the NHL","source":"Femtefemman · Acast","language":"Svenska","duration":"1 tim 18 min","embed":"https://embed.acast.com/9881476d-e25f-4b4f-8dfc-dfcc11d27de1/61faf338567b9f0013c19262"},{"id":"112706","name":"Håkan Södergren","qid":"Q1339803","sport":"Ice Hockey","nocs":["SWE"],"birth":"1959-06-14","ids":["112706"],"slug":"hakan-sodergren-sporthuset","title":"Håkan Södergren om hockeyminnen, Tre Kronor och karriären som tv-expert","en":"Håkan Södergren on hockey memories, Sweden’s national team and his broadcasting career","source":"Sporthuset · Acast","language":"Svenska","duration":"1 tim 9 min","embed":"https://embed.acast.com/651a7761ebbe5d00111d5805/681272d5f3c711a5d0223d2e"},{"id":"143185","name":"Giles Scott","qid":"Q20063711","sport":"Sailing","nocs":["GBR"],"birth":"1987-06-23","ids":["108000","143185"],"slug":"giles-scott-seilmagasinet","title":"Giles Scott om Finnjollen, OS-guldet i Rio och uppladdningen inför Tokyo","en":"Giles Scott on Finn sailing, Olympic gold in Rio and preparing for Tokyo","source":"SEILmagasinet Podcast med Mikkel Thommessen · Acast","language":"Engelska","duration":"22 min","embed":"https://embed.acast.com/5fc4911ab7f5454ffe663e0a/619e8d80a107c40013869207"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed} of media0300){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert(validAcastEmbed(embed));assert(!validPodbeanEmbed(embed));assert(!validLibsynEmbed(embed));assert(!validPowerpressEmbed(embed));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+assert.equal(verifiedTopProfile([{id:'108000',canonicalAthleteId:'143185',sport:'Sailing',noc:'GBR'}])?.qid,'Q20063711');
+console.log('PASS Näslund, Södergren and Scott exact original embeds, identity and lazy open/close/abort');

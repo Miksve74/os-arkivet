@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mats-naslund-femtefemman": ["Mats Näslund om hockeykarriären, Stanley Cup och återkomsten till NHL","Femtefemman · Acast","Mats Näslund on his hockey career, the Stanley Cup and his return to the NHL"],
+  "hakan-sodergren-sporthuset": ["Håkan Södergren om hockeyminnen, Tre Kronor och karriären som tv-expert","Sporthuset · Acast","Håkan Södergren on hockey memories, Sweden’s national team and his broadcasting career"],
+  "giles-scott-seilmagasinet": ["Giles Scott om Finnjollen, OS-guldet i Rio och uppladdningen inför Tokyo","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Giles Scott on Finn sailing, Olympic gold in Rio and preparing for Tokyo"],
   "guillaume-cizeron-gabriella-papadakis-belle-trace": ["Guillaume Cizeron och Gabriella Papadakis om isdans och OS-guldet i Peking 2022","Belle Trace – Florence Masnada · Acast","Guillaume Cizeron and Gabriella Papadakis on ice dance and Olympic gold at Beijing 2022"],
   "michael-guigou-belle-trace": ["Michaël Guigou om fransk handboll, OS-gulden och ledarskap","Belle Trace – Florence Masnada · Acast","Michaël Guigou on French handball, Olympic gold and leadership"],
   "katarina-witt-belle-trace": ["Katarina Witt om konståkning, OS-guld och pressen under kalla kriget","Belle Trace – Florence Masnada · Acast","Katarina Witt on figure skating, Olympic gold and the pressure of the Cold War"],
