@@ -615,7 +615,7 @@ const labels=Object.freeze({
   "Historisk arkivfilm · färglagd": "Historical archive footage · Colourised",
   "Nationell OS-återblick": "National Olympic retrospective"
 });
-const languages=Object.freeze({"Svenska":"Swedish","Engelska":"English","Norska":"Norwegian","Svenska/norska":"Swedish/Norwegian","Danska":"Danish","Finska":"Finnish","Tyska":"German","Franska":"French","Spanska":"Spanish","Italienska":"Italian","Japanska":"Japanese","Kinesiska":"Chinese","Ryska":"Russian","Originalspråk":"Original language"});
+const languages=Object.freeze({"Svenska":"Swedish","Engelska":"English","Norska":"Norwegian","Svenska/norska":"Swedish/Norwegian","Danska":"Danish","Nederländska":"Dutch","Finska":"Finnish","Tyska":"German","Franska":"French","Spanska":"Spanish","Italienska":"Italian","Japanska":"Japanese","Kinesiska":"Chinese","Ryska":"Russian","Originalspråk":"Original language"});
 const cities=Object.freeze({"Aten":"Athens","Peking":"Beijing","Sotji":"Sochi","Moskva":"Moscow","Rom":"Rome","München":"Munich","Helsingfors":"Helsinki","Antwerpen":"Antwerp","S:t Moritz":"St Moritz","Montréal":"Montreal"});
 
 function profileMediaTitle(item){const row=englishProfileMedia[item?.id]||englishProfileMediaA[item?.id];return row&&row[0]===item.title&&row[1]===item.source?row[2]:null;}

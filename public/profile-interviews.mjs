@@ -2,6 +2,8 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q2129: Object.freeze({"id":"bode-miller-thirty-minute-mentors","type":"audio","title":"Bode Miller om sin alpina karriär och att prestera under press","source":"Thirty Minute Mentors · Adam Mendler · Libsyn","language":"Engelska","duration":"30 min","embed":"https://html5-player.libsyn.com/embed/episode/id/18419705/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/"}),
+  Q234158: Object.freeze({"id":"leontien-van-moorsel-inspiratie","type":"audio","title":"Leontien van Moorsel om cykelkarriären, återhämtning och livet efter elitidrotten","source":"Inspiratie uit het zwarte gat · Acast","language":"Nederländska","duration":"36 min","embed":"https://embed.acast.com/68de67adcedc54691eb89677/69020f86fc950e90d2a22b71"}),
   Q3542729: Object.freeze({"id":"fredrik-loof-seilmagasinet","type":"audio","title":"Fredrik Lööf om livet efter OS-guldet och att stötta unga seglare","source":"SEILmagasinet Podcast med Mikkel Thommessen · Acast","language":"Svenska/norska","duration":"20 min","embed":"https://embed.acast.com/5fc4911ab7f5454ffe663e0a/62d1279518f3d2001296ee0e"}),
   Q352657: Object.freeze({"id":"peder-lunde-jr-seilmagasinet","type":"audio","title":"Peder Lunde jr. om OS-medaljerna och livet som seglare","source":"SEILmagasinet Podcast med Mikkel Thommessen · Acast","language":"Norska","duration":"27 min","embed":"https://embed.acast.com/5fc4911ab7f5454ffe663e0a/663e85d1cede820013224064"}),
   Q289780: Object.freeze({"id":"heather-moyse-peak-performance-life","type":"audio","title":"Heather Moyse om vägen till fyra OS och drivkraften bakom guldmedaljerna","source":"Peak Performance Life Podcast · Libsyn","language":"Engelska","duration":"54 min","embed":"https://html5-player.libsyn.com/embed/episode/id/41659440/height/90/theme/custom/thumbnail/no/direction/backward/render-playlist/no/custom-color/7f7769/"}),
@@ -873,7 +875,8 @@ export const JOYNER_KERSEE_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/e
 export const KVITOVA_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/26418423/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
 export const CHOCK_BATES_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/27174051/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
 export const MOYSE_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/41659440/height/90/theme/custom/thumbnail/no/direction/backward/render-playlist/no/custom-color/7f7769/";
-export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED,CHOCK_BATES_LIBSYN_EMBED,MOYSE_LIBSYN_EMBED].includes(value)}
+export const MILLER_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/18419705/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
+export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED,CHOCK_BATES_LIBSYN_EMBED,MOYSE_LIBSYN_EMBED,MILLER_LIBSYN_EMBED].includes(value)}
 // This exact original embed is shared by the TC Surfski publisher. No other PowerPress URL is accepted.
 export const BARTON_POWERPRESS_EMBED="https://tcsurfski.com/?powerpress_embed=2575-podcast&powerpress_player=mediaelement-audio";
 export function validPowerpressEmbed(value){return typeof value==='string'&&value===BARTON_POWERPRESS_EMBED}

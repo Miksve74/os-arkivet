@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "bode-miller-thirty-minute-mentors": ["Bode Miller om sin alpina karriär och att prestera under press","Thirty Minute Mentors · Adam Mendler · Libsyn","Bode Miller on his alpine skiing career and performing under pressure"],
+  "leontien-van-moorsel-inspiratie": ["Leontien van Moorsel om cykelkarriären, återhämtning och livet efter elitidrotten","Inspiratie uit het zwarte gat · Acast","Leontien van Moorsel on her cycling career, recovery and life after elite sport"],
   "fredrik-loof-seilmagasinet": ["Fredrik Lööf om livet efter OS-guldet och att stötta unga seglare","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Fredrik Lööf on life after Olympic gold and supporting young sailors"],
   "peder-lunde-jr-seilmagasinet": ["Peder Lunde jr. om OS-medaljerna och livet som seglare","SEILmagasinet Podcast med Mikkel Thommessen · Acast","Peder Lunde Jr. on his Olympic medals and a lifetime of sailing"],
   "heather-moyse-peak-performance-life": ["Heather Moyse om vägen till fyra OS och drivkraften bakom guldmedaljerna","Peak Performance Life Podcast · Libsyn","Heather Moyse on her journey to four Olympics and the mindset behind her gold medals"],
