@@ -1064,3 +1064,17 @@ for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of medi
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Ingrid Kristiansen exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Norwegian-language Olympic retrospective.
+const media0700=[{"id":"14852","name":"Espen Bredesen","qid":"Q542821","sport":"Ski Jumping","nocs":["NOR"],"birth":"1968-02-02","ids":["14852"],"slug":"espen-bredesen-subjektiv-idrett","title":"Espen Bredesen om V-stilen och OS-guldet i Lillehammer 1994","en":"Espen Bredesen on the V-style and his Olympic gold at Lillehammer 1994","source":"Subjektiv idrett · Acast","language":"Norska","duration":"42:17","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65c810562cea4f001719733e","provider":"acast"},{"id":"80725","name":"Magnus Moan","qid":"Q370579","sport":"Nordic Combined","nocs":["NOR"],"birth":"1983-08-26","ids":["80725"],"slug":"magnus-moan-subjektiv-idrett","title":"Magnus Moan om OS-karriären och den nordiska kombinationens framtid","en":"Magnus Moan on his Olympic career and the future of Nordic combined","source":"Subjektiv idrett · Acast","language":"Norska","duration":"55:38","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65e3d740cedd730017cc420d","provider":"acast"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of media0700){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert.equal(validAcastEmbed(embed),provider==="acast");assert(!validPodbeanEmbed(embed));assert.equal(validLibsynEmbed(embed),provider==="libsyn");assert(!validPowerpressEmbed(embed));if(provider==="libsyn")assert(!validAudioEmbed(embed.replace("9396194","9396195")));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Bredesen and Moan exact original embeds, identity and lazy open/close/abort');

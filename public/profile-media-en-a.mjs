@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "espen-bredesen-subjektiv-idrett": ["Espen Bredesen om V-stilen och OS-guldet i Lillehammer 1994","Subjektiv idrett · Acast","Espen Bredesen on the V-style and his Olympic gold at Lillehammer 1994"],
+  "magnus-moan-subjektiv-idrett": ["Magnus Moan om OS-karriären och den nordiska kombinationens framtid","Subjektiv idrett · Acast","Magnus Moan on his Olympic career and the future of Nordic combined"],
   "ingrid-kristiansen-hennes-verden": ["Ingrid Kristiansen om världsrekorden, OS och löparkarriären","Hennes Verden · Acast","Ingrid Kristiansen on world records, the Olympics and her running career"],
   "martin-schmitt-hambuchen-friends": ["Martin Schmitt om backhoppningen och OS-guldet 2002","Hambüchen & Friends · Eurosport · Acast","Martin Schmitt on ski jumping and his 2002 Olympic gold"],
   "aljona-savchenko-hambuchen-friends": ["Aljona Savchenko om vägen till OS-guldet i paråkning 2018","Hambüchen & Friends · Eurosport · Acast","Aljona Savchenko on her journey to Olympic pairs gold in 2018"],
