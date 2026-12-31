@@ -16,7 +16,11 @@ export const sportMotion=Object.freeze({
   'Golf':'./sport-motion/golf.mp4',
   'Synchronized Swimming':'./sport-motion/artistic-swimming.mp4',
   'Synchronised Swimming':'./sport-motion/artistic-swimming.mp4',
-  'Artistic Swimming':'./sport-motion/artistic-swimming.mp4'
+  'Artistic Swimming':'./sport-motion/artistic-swimming.mp4',
+  'Equestrianism':'./sport-motion/equestrianism.mp4',
+  'Equestrian':'./sport-motion/equestrianism.mp4',
+  'Cross Country Skiing':'./sport-motion/cross-country-skiing.mp4',
+  'Cross-Country Skiing':'./sport-motion/cross-country-skiing.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
