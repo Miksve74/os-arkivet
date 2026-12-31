@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q1367063: Object.freeze({"id":"pal-trulsen-curling-legends","type":"audio","title":"Pål Trulsen om curlingkarriären och OS-guldet 2002","source":"Curling Legends Podcast · Kevin Palmer · Libsyn","language":"Engelska","duration":"43:22","embed":"https://html5-player.libsyn.com/embed/episode/id/6271233/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/557847/render-playlist/no/custom-color/555555/"}),
   Q4816905: Object.freeze({"id":"atle-varvik-donald-drakta","type":"audio","title":"Atle Vårvik om skridskodräkten inför OS i Lillehammer 1994","source":"#mislykka · Acast","language":"Norska","duration":"1:03:37","embed":"https://embed.acast.com/64f858b8ebd79000110bbd3f/64f861f66a8f910011ac925a"}),
   Q542821: Object.freeze({"id":"espen-bredesen-subjektiv-idrett","type":"audio","title":"Espen Bredesen om V-stilen och OS-guldet i Lillehammer 1994","source":"Subjektiv idrett · Acast","language":"Norska","duration":"42:17","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65c810562cea4f001719733e"}),
   Q370579: Object.freeze({"id":"magnus-moan-subjektiv-idrett","type":"audio","title":"Magnus Moan om OS-karriären och den nordiska kombinationens framtid","source":"Subjektiv idrett · Acast","language":"Norska","duration":"55:38","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65e3d740cedd730017cc420d"}),
@@ -910,7 +911,8 @@ export const GIBSON_SMITH_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/ep
 export const CAM_SMITH_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/22132562/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
 export const THOMPSON_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/30979823/height/90/theme/custom/thumbnail/no/direction/backward/render-playlist/no/custom-color/3f5e5e/";
 export const ORNSKOG_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/9396194/height/90/theme/custom/thumbnail/yes/direction/forward/render-playlist/no/custom-color/000000/";
-export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED,CHOCK_BATES_LIBSYN_EMBED,MOYSE_LIBSYN_EMBED,MILLER_LIBSYN_EMBED,OBIRI_LIBSYN_EMBED,GIBSON_SMITH_LIBSYN_EMBED,CAM_SMITH_LIBSYN_EMBED,THOMPSON_LIBSYN_EMBED,ORNSKOG_LIBSYN_EMBED].includes(value)}
+export const TRULSEN_LIBSYN_EMBED="https://html5-player.libsyn.com/embed/episode/id/6271233/height/90/theme/custom/thumbnail/yes/direction/forward/tdest_id/557847/render-playlist/no/custom-color/555555/";
+export function validLibsynEmbed(value){return typeof value==='string'&&[WILLIS_LIBSYN_EMBED,JOYNER_KERSEE_LIBSYN_EMBED,KVITOVA_LIBSYN_EMBED,CHOCK_BATES_LIBSYN_EMBED,MOYSE_LIBSYN_EMBED,MILLER_LIBSYN_EMBED,OBIRI_LIBSYN_EMBED,GIBSON_SMITH_LIBSYN_EMBED,CAM_SMITH_LIBSYN_EMBED,THOMPSON_LIBSYN_EMBED,ORNSKOG_LIBSYN_EMBED,TRULSEN_LIBSYN_EMBED].includes(value)}
 // This exact original embed is shared by the TC Surfski publisher. No other PowerPress URL is accepted.
 export const BARTON_POWERPRESS_EMBED="https://tcsurfski.com/?powerpress_embed=2575-podcast&powerpress_player=mediaelement-audio";
 export function validPowerpressEmbed(value){return typeof value==='string'&&value===BARTON_POWERPRESS_EMBED}
