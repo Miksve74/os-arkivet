@@ -31,7 +31,9 @@ export const sportMotion=Object.freeze({
   'Speed Skating':'./sport-motion/speed-skating.mp4',
   'Nordic Combined':'./sport-motion/nordic-combined.mp4',
   'Bobsleigh':'./sport-motion/bobsleigh.mp4',
-  'Bobsled':'./sport-motion/bobsleigh.mp4'
+  'Bobsled':'./sport-motion/bobsleigh.mp4',
+  'Figure Skating':'./sport-motion/figure-skating.mp4',
+  'Ice Hockey':'./sport-motion/ice-hockey.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
