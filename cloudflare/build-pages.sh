@@ -80,6 +80,7 @@ node tests/english-editorial.test.mjs
 node data-validation/test_profile_locale.mjs
 node data-validation/test_profile_editorial_en_batch2.mjs
 node data-validation/medalist-names-1415.test.mjs
+node data-validation/canadian-curling-media-1430.test.mjs
 node data-validation/test_locale_cache.mjs
 node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check

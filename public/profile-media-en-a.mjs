@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "georgina-wheatcroft-curling-legends": ["Georgina Wheatcroft om curlingkarriären och vägen till OS-bronset 2002","Curling Legends Podcast · Kevin Palmer · Libsyn","Georgina Wheatcroft on her curling career and road to Olympic bronze in 2002"],
+  "julie-skinner-curling-legends": ["Julie Skinner om curlingkarriären, återkomsten och OS-bronset","Curling Legends Podcast · Kevin Palmer · Libsyn","Julie Skinner on her curling career, comeback and Olympic bronze"],
+  "don-bartlett-curling-legends": ["Don Bartlett om OS-erfarenheterna och curlingens stora rivaliteter","Curling Legends Podcast · Kevin Palmer · Libsyn","Don Bartlett on his Olympic experiences and curling's great rivalries"],
   "michael-moerkoev-bak-lane": ["Michael Mørkøv om cykelkarriären och livet efter tävlandet","Forhjulslir · Bak Lane · Libsyn","Michael Mørkøv on his cycling career and life after racing"],
   "jakob-fuglsang-bak-lane": ["Jakob Fuglsang om cykelkarriären och cykelsportens utveckling","Forhjulslir · Bak Lane · Libsyn","Jakob Fuglsang on his cycling career and the evolution of cycling"],
   "frederik-madsen-forhjulslir-tokyo": ["Frederik Madsen och danska banlandslaget inför Tokyo 2020","Forhjulslir · Anders Mielke · Libsyn","Frederik Madsen and the Danish track team preparing for Tokyo 2020"],
