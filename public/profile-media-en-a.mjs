@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "atle-varvik-donald-drakta": ["Atle Vårvik om skridskodräkten inför OS i Lillehammer 1994","#mislykka · Acast","Atle Vårvik on the speed-skating suit developed for Lillehammer 1994"],
   "espen-bredesen-subjektiv-idrett": ["Espen Bredesen om V-stilen och OS-guldet i Lillehammer 1994","Subjektiv idrett · Acast","Espen Bredesen on the V-style and his Olympic gold at Lillehammer 1994"],
   "magnus-moan-subjektiv-idrett": ["Magnus Moan om OS-karriären och den nordiska kombinationens framtid","Subjektiv idrett · Acast","Magnus Moan on his Olympic career and the future of Nordic combined"],
   "ingrid-kristiansen-hennes-verden": ["Ingrid Kristiansen om världsrekorden, OS och löparkarriären","Hennes Verden · Acast","Ingrid Kristiansen on world records, the Olympics and her running career"],

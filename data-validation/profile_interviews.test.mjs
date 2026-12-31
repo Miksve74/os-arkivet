@@ -1078,3 +1078,13 @@ for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of medi
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Bredesen and Moan exact original embeds, identity and lazy open/close/abort');
+
+
+// Publisher-original interview with Atle Vårvik, exact identity-bound.
+{
+ const qid='Q4816905',id='125355',sport='Speed Skating',embed='https://embed.acast.com/64f858b8ebd79000110bbd3f/64f861f66a8f910011ac925a',slug='atle-varvik-donald-drakta';
+ const p=verifiedTopProfile([{id,sport,noc:'NOR'}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,'1965-12-12');assert.equal(verifiedTopProfile([{id,sport,noc:'SWE'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Short Track Speed Skating',noc:'NOR'}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,'#mislykka · Acast');assert.equal(item.language,'Norska');assert(validAcastEmbed(embed));assert(validAudioEmbed(embed));assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,item.source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Vårvik exact original embed, identity and lazy open/close/abort');

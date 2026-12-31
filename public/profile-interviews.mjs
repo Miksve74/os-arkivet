@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q4816905: Object.freeze({"id":"atle-varvik-donald-drakta","type":"audio","title":"Atle Vårvik om skridskodräkten inför OS i Lillehammer 1994","source":"#mislykka · Acast","language":"Norska","duration":"1:03:37","embed":"https://embed.acast.com/64f858b8ebd79000110bbd3f/64f861f66a8f910011ac925a"}),
   Q542821: Object.freeze({"id":"espen-bredesen-subjektiv-idrett","type":"audio","title":"Espen Bredesen om V-stilen och OS-guldet i Lillehammer 1994","source":"Subjektiv idrett · Acast","language":"Norska","duration":"42:17","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65c810562cea4f001719733e"}),
   Q370579: Object.freeze({"id":"magnus-moan-subjektiv-idrett","type":"audio","title":"Magnus Moan om OS-karriären och den nordiska kombinationens framtid","source":"Subjektiv idrett · Acast","language":"Norska","duration":"55:38","embed":"https://embed.acast.com/633eeed2fc7f5a0012ad28b2/65e3d740cedd730017cc420d"}),
   Q256770: Object.freeze({"id":"ingrid-kristiansen-hennes-verden","type":"audio","title":"Ingrid Kristiansen om världsrekorden, OS och löparkarriären","source":"Hennes Verden · Acast","language":"Norska","duration":"53:41","embed":"https://embed.acast.com/6abf678e01239e8aeef117ac/6abf67b7893be0f2ba7c689b"}),
