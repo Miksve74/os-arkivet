@@ -22,7 +22,8 @@ export const sportMotion=Object.freeze({
   'Cross Country Skiing':'./sport-motion/cross-country-skiing.mp4',
   'Cross-Country Skiing':'./sport-motion/cross-country-skiing.mp4',
   'Roque':'./sport-motion/roque.mp4',
-  'Athletics':'./os-kollen-results-loop.mp4'
+  'Athletics':'./os-kollen-results-loop.mp4',
+  'Curling':'./sport-motion/curling.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');
