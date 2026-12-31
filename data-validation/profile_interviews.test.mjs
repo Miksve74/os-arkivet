@@ -1050,3 +1050,17 @@ for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of medi
  assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
 }
 console.log('PASS Schmitt and Savchenko exact original embeds, identity and lazy open/close/abort');
+
+// Publisher-original Norwegian-language Olympic retrospective.
+const media0530=[{"id":"64100","name":"Ingrid Kristiansen","qid":"Q256770","sport":"Athletics","nocs":["NOR"],"birth":"1956-03-21","ids":["64100"],"slug":"ingrid-kristiansen-hennes-verden","title":"Ingrid Kristiansen om världsrekorden, OS och löparkarriären","en":"Ingrid Kristiansen on world records, the Olympics and her running career","source":"Hennes Verden · Acast","language":"Norska","duration":"53:41","embed":"https://embed.acast.com/6abf678e01239e8aeef117ac/6abf67b7893be0f2ba7c689b","provider":"acast"}];
+
+for (const {id,qid,sport,nocs,birth,slug,source,language,embed,provider} of media0530){
+ for(const noc of nocs){const p=verifiedTopProfile([{id,sport,noc}]);assert.equal(p?.qid,qid);assert.equal(p.birth.iso,birth);}
+ assert.equal(verifiedTopProfile([{id,sport,noc:'JPN'}]),null);assert.equal(verifiedTopProfile([{id,sport:'Swimming',noc:nocs[0]}]),null);
+ const item=profileInterview(qid);assert.equal(item.id,slug);assert.equal(item.embed,embed);assert.equal(item.source,source);assert.equal(item.language,language);
+ assert(validAudioEmbed(embed));assert.equal(validAcastEmbed(embed),provider==="acast");assert(!validPodbeanEmbed(embed));assert.equal(validLibsynEmbed(embed),provider==="libsyn");assert(!validPowerpressEmbed(embed));if(provider==="libsyn")assert(!validAudioEmbed(embed.replace("9396194","9396195")));
+ assert.equal(listProfileInterviews().filter(x=>x.qid===qid||x.id===slug||x.embed===embed).length,1);
+ const controller=new AbortController();const card=mountProfileInterview(new Element('details'),qid,controller.signal);const [button,body]=card.children;
+ assert(body.hidden);assert.equal(body.children.length,0);await button.click();assert.equal(body.children[0].src,embed);assert.equal(body.children[1].textContent,source);await button.click();assert(body.hidden);assert.equal(body.children.length,0);await button.click();controller.abort();assert(body.hidden);assert.equal(body.children.length,0);
+}
+console.log('PASS Ingrid Kristiansen exact original embeds, identity and lazy open/close/abort');

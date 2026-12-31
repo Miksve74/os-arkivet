@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "ingrid-kristiansen-hennes-verden": ["Ingrid Kristiansen om världsrekorden, OS och löparkarriären","Hennes Verden · Acast","Ingrid Kristiansen on world records, the Olympics and her running career"],
   "martin-schmitt-hambuchen-friends": ["Martin Schmitt om backhoppningen och OS-guldet 2002","Hambüchen & Friends · Eurosport · Acast","Martin Schmitt on ski jumping and his 2002 Olympic gold"],
   "aljona-savchenko-hambuchen-friends": ["Aljona Savchenko om vägen till OS-guldet i paråkning 2018","Hambüchen & Friends · Eurosport · Acast","Aljona Savchenko on her journey to Olympic pairs gold in 2018"],
   "steinar-hoen-kompodden": ["Steinar Hoen om Bislett Games och internationell friidrott","Kompodden · Kommunikasjonsforeningen · Acast","Steinar Hoen on the Bislett Games and international athletics"],

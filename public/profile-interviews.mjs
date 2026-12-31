@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q256770: Object.freeze({"id":"ingrid-kristiansen-hennes-verden","type":"audio","title":"Ingrid Kristiansen om världsrekorden, OS och löparkarriären","source":"Hennes Verden · Acast","language":"Norska","duration":"53:41","embed":"https://embed.acast.com/6abf678e01239e8aeef117ac/6abf67b7893be0f2ba7c689b"}),
   Q44713: Object.freeze({"id":"martin-schmitt-hambuchen-friends","type":"audio","title":"Martin Schmitt om backhoppningen och OS-guldet 2002","source":"Hambüchen & Friends · Eurosport · Acast","language":"Tyska","duration":"33 min","embed":"https://embed.acast.com/61e68c2ad9ce860012706146/62066b863172080012d887c0"}),
   Q57518: Object.freeze({"id":"aljona-savchenko-hambuchen-friends","type":"audio","title":"Aljona Savchenko om vägen till OS-guldet i paråkning 2018","source":"Hambüchen & Friends · Eurosport · Acast","language":"Tyska","duration":"36 min","embed":"https://embed.acast.com/61e68c2ad9ce860012706146/6210d0d13443010014c05b0a"}),
   Q947814: Object.freeze({"id":"steinar-hoen-kompodden","type":"audio","title":"Steinar Hoen om Bislett Games och internationell friidrott","source":"Kompodden · Kommunikasjonsforeningen · Acast","language":"Norska","duration":"54 min","embed":"https://embed.acast.com/64e46e675fcb340011bafcdd/6a16ab798ff41815a8c7249d"}),
