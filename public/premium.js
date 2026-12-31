@@ -296,6 +296,7 @@ let startResults,startMedia,resultOrigin
 let navKey='games',lastContext='',lastCountrySignature='',detailContext=''
 const originalArchiveSearch=tr('Sök namn, sport, land eller år','Search name, sport, country or year')
 const countrySearchLabel=tr('Sök land','Search countries')
+const athleteSearchLabel=tr('Sök idrottare','Search athletes')
 const archiveSearchLabel=tr('Sök','Search')
 const countryDirectory=document.createElement('section');countryDirectory.id='country-directory';countryDirectory.hidden=true
 $('results').before(countryDirectory)
@@ -353,6 +354,14 @@ function countryDirectoryView(on){
 // Filter only the country grid, synchronously even on its first character.
 // The separate header search and athlete-directory suggestions are unchanged.
 $('q').addEventListener('input',()=>{if($('q').dataset.searchScope==='country')countryDirectoryView(true)})
+// Give the person directories their own concise, localized label while
+// preserving their existing autocomplete and filter behaviour.
+function athleteDirectorySearchView(on){
+ const input=$('q')
+ if(on){input.placeholder=athleteSearchLabel;input.setAttribute('aria-label',athleteSearchLabel);return}
+ if(input.placeholder===athleteSearchLabel)input.placeholder=originalArchiveSearch
+ if(input.getAttribute('aria-label')===athleteSearchLabel)input.setAttribute('aria-label',archiveSearchLabel)
+}
 function updateSection(){
  const onHome=!get('#home').hidden, current=detailContext||actualKey(), section=onHome&&!detailContext?'':sectionOf(current), contextual=get('#section-nav')
  get('#locale-switch').hidden=!onHome||!!detailContext
@@ -373,6 +382,7 @@ function updateSection(){
  for(const b of contextual.querySelectorAll('button')){if(b.dataset.go===activeTab(current))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
  const showCountries=!main.hidden&&current==='nations'&&!$('country').value
  countryDirectoryView(showCountries)
+ athleteDirectorySearchView(!main.hidden&&!showCountries&&['people','winners'].includes(actualKey()))
  main.dataset.nav3View=current
  sectionActions.hidden=main.hidden||worldMapActive||!['medals','history','rankings','board','comparisons'].includes(current)
  if(!sectionActions.hidden){

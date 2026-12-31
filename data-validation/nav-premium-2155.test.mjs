@@ -31,3 +31,21 @@ assert(src.includes("delete input.dataset.searchScope;lastCountrySignature='';in
 assert(src.includes("$('q').addEventListener('input',()=>{if($('q').dataset.searchScope==='country')countryDirectoryView(true)})"));
 assert(html.includes("if(id==='q'&&$('q').dataset.searchScope==='country')return;timer=setTimeout"));
 console.log('PASS scoped country search disables athlete suggestions and stale selection; other search suggestions remain available');
+
+
+// Both athlete-directory labels are concise in either locale, without taking
+// ownership of the country, Games, or global search controls.
+const labelStart=src.indexOf('function athleteDirectorySearchView(on){'),labelEnd=src.indexOf('function updateSection(){',labelStart);
+assert(labelStart>=0&&labelEnd>labelStart);
+assert(src.includes("athleteSearchLabel=tr('Sök idrottare','Search athletes')"));
+for(const [athlete,archive,aria,country,game] of [['Sök idrottare','Sök namn, sport, land eller år','Sök','Sök land','Sök värdstad eller år'],['Search athletes','Search name, sport, country or year','Search','Search countries','Search host city or year']]){
+ const attrs=new Map([['aria-label',aria],['role','combobox'],['aria-autocomplete','list'],['aria-controls','suggestions']]);
+ const control={placeholder:archive,value:'Gunde Svan',getAttribute:k=>attrs.get(k),setAttribute:(k,v)=>attrs.set(k,v)};
+ const render=new Function('$','athleteSearchLabel','originalArchiveSearch','archiveSearchLabel',src.slice(labelStart,labelEnd)+';return athleteDirectorySearchView')(()=>control,athlete,archive,aria);
+ render(true);assert.equal(control.placeholder,athlete);assert.equal(attrs.get('aria-label'),athlete);assert.equal(control.value,'Gunde Svan');assert.equal(attrs.get('role'),'combobox');assert.equal(attrs.get('aria-controls'),'suggestions');
+ render(false);assert.equal(control.placeholder,archive);assert.equal(attrs.get('aria-label'),aria);
+ render(true);control.placeholder=country;attrs.set('aria-label',country);render(false);assert.equal(control.placeholder,country);assert.equal(attrs.get('aria-label'),country);
+ render(true);control.placeholder=game;render(false);assert.equal(control.placeholder,game);assert.equal(attrs.get('aria-label'),aria);
+}
+assert(src.includes("athleteDirectorySearchView(!main.hidden&&!showCountries&&['people','winners'].includes(actualKey()))"));
+console.log('PASS concise localized athlete search label for both athlete views; country, Games, global search and autocomplete preserved.');
