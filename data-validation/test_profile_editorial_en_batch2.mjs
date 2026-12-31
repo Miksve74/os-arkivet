@@ -11,7 +11,7 @@ assert.equal(await loadEnglishEditorial(),false,'Swedish must never load English
 for(const [id,p] of Object.entries(englishEditorialById)) assert.deepEqual(editorialBrief(p.qid,p.sv,'sv',id),{language:'sv',paragraphs:p.sv});
 setLocale('en',{reload:false});
 assert.equal(await loadEnglishEditorial(),true);
-assert.equal(Object.keys(englishEditorialById).length,1034);
+assert.equal(Object.keys(englishEditorialById).length,1043);
 for(const [id,p] of Object.entries(englishEditorialById)){
  const source=topProfiles[id];assert(source,id);assert.deepEqual(source.curated.story.paragraphs,p.sv,id);assert.equal(source.qid||null,p.qid,id);
  assert.deepEqual(editorialBrief(p.qid,p.sv,'en',id),{language:'en',paragraphs:p.en},id);
@@ -196,3 +196,17 @@ for(const [id,name,qid,dob,sport,memberIds,aliases,wiki] of [["148529","Michael 
  setLocale('sv',{reload:false});const w=root();mount(w.r,{name,records:[{id,canonicalAthleteId:id,sport,noc:'DEN'}]});assert(w.nodes.body.textContent.includes(englishEditorialById[id].sv[0]),id);
 }
 console.log('PASS six Danish medalist canonical profiles, aliases and actual Swedish/English mounts');
+
+const newMedalists=JSON.parse((await import('node:fs')).readFileSync(new URL('./medalist-names-1415.json',import.meta.url),'utf8')).cases;
+for(const c of newMedalists){
+ const p=topProfiles[c.id];assert.equal(p.name,c.name,c.id);assert.equal(p.qid,c.qid,c.id);assert.equal(p.birth.iso,c.dob,c.id);
+ assert.deepEqual(p.nocs,[c.noc]);assert.deepEqual(p.aliases,c.aliases,c.id);assert.deepEqual(p.wiki,c.wiki,c.id);
+ const records=[{id:c.id,sport:c.sport,noc:c.noc}];
+ assert.equal(verifiedTopProfile(records)?.qid,c.qid,c.id);
+ assert.equal(verifiedTopProfile([{...records[0],noc:'NOR'}]),null,c.id);
+ assert.equal(verifiedTopProfile([{...records[0],sport:'Wrong sport'}]),null,c.id);
+ assert(p.curated.story.verified&&p.deferPortrait&&p.photo===null,c.id);
+ setLocale('en',{reload:false});const v=root();mount(v.r,{name:c.name,records});await new Promise(r=>setTimeout(r,20));assert(v.nodes.body.textContent.includes(englishEditorialById[c.id].en[0]),c.id);
+ setLocale('sv',{reload:false});const w=root();mount(w.r,{name:c.name,records});assert(w.nodes.body.textContent.includes(englishEditorialById[c.id].sv[0]),c.id);
+}
+console.log('PASS nine new exact medalist profiles, aliases and Swedish/English mounts');
