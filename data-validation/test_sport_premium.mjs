@@ -54,3 +54,12 @@ const sportRenderer=fs.readFileSync('public/sport-premium.mjs','utf8');
 assert(sportRenderer.includes("if(state.sport==='Alpinism')"));
 assert(sportRenderer.includes("link.target='_blank';link.rel='noopener noreferrer'"));
 console.log('PASS alpinism: exact Wikipedia article, bilingual source-reviewed history, no change to medal data');
+
+// Expanded editorial account of the medal event and three non-medal demonstrations.
+const {pelotaHistory}=await import('../public/sport-premium.mjs');
+assert.equal(pelotaHistory.paragraphs.length,3);
+assert.deepEqual(pelotaHistory.milestones.map(x=>x[0]),['1900','1924','1929','1968','1992']);
+assert(pelotaHistory.paragraphs[1][0].includes('utan att en boll spelades')&&pelotaHistory.paragraphs[1][1].includes('without a point being played'));
+assert(pelotaHistory.paragraphs[2][0].includes('inte som officiella olympiska medaljer')&&pelotaHistory.paragraphs[2][1].includes('do not count as official Olympic medals'));
+assert(pelotaHistory.sources.includes('https://www.olympedia.org/results/28505'));
+console.log('PASS detailed bilingual Basque pelota history and non-medal demonstration distinction');

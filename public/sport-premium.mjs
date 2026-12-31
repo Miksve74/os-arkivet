@@ -46,6 +46,23 @@ export const alpinismHistory=Object.freeze({
  ],
  sources:["https://www.olympedia.org/results/900027","https://www.olympedia.org/editions/10/sports/APN","https://www.olympedia.org/results/900056","https://www.olympedia.org/results/900062","https://www.olympedia.org/editions/11/sports/APN"]
 });
+// Basque pelota's only official medal event and the later non-medal
+// demonstrations are distinct. Do not count demonstration years in archive totals.
+export const pelotaHistory=Object.freeze({
+ paragraphs:[
+  ["Baskisk pelota har sina rötter i äldre europeiska bollspel och har utvecklats till en stark idrottstradition i Baskien på båda sidor om gränsen mellan Spanien och Frankrike. Pelota är ett samlingsnamn för flera olika spel. Bollen slås vanligen mot en vägg på en bana, en frontón, med handen, racket eller annat redskap. I den spektakulära varianten cesta punta används en lång, böjd flätad korg för att fånga och kasta iväg bollen.","Basque pelota has its roots in older European ball games and developed into a distinctive sporting tradition in the Basque Country on both sides of the border between Spain and France. Pelota encompasses several different games, usually played against a wall on a court known as a frontón, using the hand, a racket or another implement. In the spectacular cesta punta discipline, players use a long, curved wicker basket to catch and propel the ball."],
+  ["Sportens enda officiella olympiska medaljgren hölls i samband med Paris 1900, i Neuilly-sur-Seine. Ett spanskt par, Francisco Villota och José de Amézola, skulle möta ett franskt par i spel med cesta. Fransmännen drog sig dock ur innan matchen, och spanjorerna fick förstapriset utan att en boll spelades. I den olympiska medaljhistoriken räknas det som Spaniens enda guld i baskisk pelota.","The sport's sole official Olympic medal event was scheduled at Neuilly-sur-Seine during Paris 1900. Spain's Francisco Villota and José de Amézola were due to face a French pair in a cesta event. The French team withdrew before the match, so the Spaniards received first prize without a point being played. The Olympic medal record counts it as Spain's only gold in Basque pelota."],
+  ["Pelota återkom som uppvisningssport vid OS i Paris 1924, Mexico City 1968 och Barcelona 1992. De tre upplagorna innehöll verkligt spel i flera varianter, men resultaten räknas inte som officiella olympiska medaljer. I Barcelona deltog även kvinnor, i dubbel i frontenis. Det internationella förbundet FIPV bildades 1929 i Buenos Aires, och sporten har fortsatt en internationell tävlingsverksamhet utanför OS.","Pelota returned as a demonstration sport at Paris 1924, Mexico City 1968 and Barcelona 1992. Actual matches took place in several disciplines at those Games, but the results do not count as official Olympic medals. Barcelona also featured women competing in frontenis doubles. The international federation, FIPV, was founded in Buenos Aires in 1929, and international competition has continued outside the Games."]
+ ],
+ milestones:[
+  ["1900","Villota och Amézola fick guld efter det franska parets återbud. Matchen spelades aldrig.","Villota and Amézola received gold after the French pair withdrew. The match was never played."],
+  ["1924","Pelota visades upp vid OS i Paris utan officiella medaljer.","Pelota was demonstrated at the Paris Games without official medals."],
+  ["1929","Det internationella pelotaförbundet FIPV bildades i Buenos Aires.","The international pelota federation, FIPV, was founded in Buenos Aires."],
+  ["1968","Pelota återkom som uppvisningssport i Mexico City.","Pelota returned as a demonstration sport in Mexico City."],
+  ["1992","Barcelona arrangerade den tredje olympiska uppvisningen; kvinnor deltog i frontenis.","Barcelona hosted the third Olympic demonstration; women competed in frontenis."]
+ ],
+ sources:["https://en.wikipedia.org/wiki/Basque_pelota_at_the_Summer_Olympics","https://www.olympedia.org/sports/PEL","https://www.olympedia.org/results/28505","https://www.olympedia.org/editions/8/sports/PEL","https://www.olympedia.org/editions/17/sports/PEL","https://www.olympedia.org/editions/23/sports/PEL","https://www.olympedia.org/organizations/45","https://www.fipv.net/torneos"]
+});
 export const alpineHistory=Object.freeze({
  paragraphs:[
  ['Alpin skidåkning växte fram i Alperna under det tidiga 1900-talet, när skidåkning utför utvecklades från färdsätt till tävlingssport. Den brittiske pionjären Arnold Lunn bidrog till att forma slalomen och driva frågan om en plats på det olympiska programmet. De första alpina världsmästerskapen hölls i Mürren 1931. Fem år senare gjorde sporten OS-debut i Garmisch-Partenkirchen, där både kvinnor och män tävlade i kombination av störtlopp och slalom.','Alpine skiing emerged in the Alps in the early twentieth century as downhill skiing developed from a means of travel into a competitive sport. British pioneer Arnold Lunn helped shape slalom racing and campaigned for Olympic inclusion. The first Alpine World Championships were held in Mürren in 1931. Five years later the sport made its Olympic debut at Garmisch-Partenkirchen, where men and women competed in a combination of downhill and slalom.'],
@@ -241,6 +258,17 @@ export function createSportPremium(host,api){
   const content=panel.querySelector('.sp-history'),stats=panel.querySelector('.sp-history-stat');
   content.innerHTML=api.historyHTML(state.sport,s.year,s.season);const details=content.querySelector('details');if(details)details.open=true;
   const simplifyHistory=()=>{
+   if(state.sport==='Basque Pelota'){
+    const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.pelotaEditorial)return;
+    editorial.dataset.pelotaEditorial='1';
+    const intro=editorial.querySelector(':scope > p');
+    if(intro){const fragment=document.createDocumentFragment();for(const [sv,en] of pelotaHistory.paragraphs){const p=document.createElement('p');p.dataset.noTranslate='';p.textContent=t(sv,en);fragment.append(p)}intro.replaceWith(fragment);}
+    const timeline=editorial.querySelector('.historyTimeline');if(timeline)timeline.innerHTML=pelotaHistory.milestones.map(([year,sv,en])=>'<li><strong>'+esc(year)+'</strong><span data-no-translate>'+esc(t(sv,en))+'</span></li>').join('');
+    // The old blue 1900 callout repeated the same result in the new introduction and timeline.
+    editorial.querySelector('.historyEdition')?.remove();
+    const source=editorial.querySelector(':scope > small');if(source){source.dataset.noTranslate='';source.textContent=t('Källor: Olympedia, FIPV och Wikipedia. Uppvisningar ingår inte i medaljstatistiken.','Sources: Olympedia, FIPV and Wikipedia. Demonstrations are excluded from medal statistics.');}
+    return;
+   }
    if(state.sport==='Alpinism'){
     const editorial=content.querySelector('.historyContent');
     if(!editorial||editorial.dataset.alpinismEditorial)return;
