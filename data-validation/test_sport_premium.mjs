@@ -63,3 +63,8 @@ assert(pelotaHistory.paragraphs[1][0].includes('utan att en boll spelades')&&pel
 assert(pelotaHistory.paragraphs[2][0].includes('inte som officiella olympiska medaljer')&&pelotaHistory.paragraphs[2][1].includes('do not count as official Olympic medals'));
 assert(pelotaHistory.sources.includes('https://www.olympedia.org/results/28505'));
 console.log('PASS detailed bilingual Basque pelota history and non-medal demonstration distinction');
+
+// Future Olympic programme milestones are explicitly plans, never certified results.
+const la28Editorial=JSON.parse(editorialLine.replace(/;$/,''));
+for(const sport of ['Cricket','Lacrosse']){assert(la28Editorial[sport].at(-1).startsWith('2028|Planerad återkomst'));assert(sportEditorialEn[sport].at(-1).startsWith('2028|Planned return'));assert(la28Editorial[sport].at(-1).endsWith('(LA28).'));assert(sportEditorialEn[sport].at(-1).endsWith('(LA28).'));}
+console.log('LA28 confirmed future programme milestones only, SV and EN PASS');

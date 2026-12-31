@@ -501,7 +501,8 @@ export const sportEditorialEn=Object.freeze({
   ],
   "Cricket": [
     "Cricket is played with a bat, ball and wickets. Teams alternate batting and fielding.",
-    "1900|Only two teams played the Olympic cricket match in Paris."
+    "1900|Only two teams played the Olympic cricket match in Paris.",
+    "2028|Planned return at Los Angeles in the T20 format, for both men and women (LA28)."
   ],
   "Sport Climbing": [
     "Sport climbing comprises lead, bouldering and speed, among other disciplines.",
@@ -542,7 +543,8 @@ export const sportEditorialEn=Object.freeze({
   "Lacrosse": [
     "Lacrosse originates with the Indigenous peoples of North America. Players catch and throw the ball using netted sticks.",
     "1904|Olympic medal tournament in St. Louis.",
-    "1908|Second Olympic medal tournament in London."
+    "1908|Second Olympic medal tournament in London.",
+    "2028|Planned return at Los Angeles in the six-a-side Sixes format, for both men and women (LA28)."
   ],
   "Motorboating": [
     "Motorboating is one of the few examples of Olympic competition using mechanically propelled craft.",
