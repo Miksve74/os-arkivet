@@ -19,7 +19,7 @@ assert.equal(isHistoricalSport('Basque Pelota'),true)
 assert.equal(isHistoricalSport('Cricket'),true)
 assert.equal(isHistoricalSport('Lacrosse'),true)
 assert.equal(isHistoricalSport('Fencing'),false)
-for(const [sport,asset] of Object.entries({'Cricket':'cricket-history-1900','Lacrosse':'lacrosse-history-1904','Fencing':'fencing-modern','Cross Country Skiing':'cross-country-skiing-wide','Cross-Country Skiing':'cross-country-skiing-wide','Nordic Combined':'nordic-combined-v2','Biathlon':'biathlon-stadium','Canoeing':'canoeing-kayak','Canoe':'canoeing-kayak','Canoe Sprint':'canoeing-kayak'})){assert.equal(sportPhoto(sport),'./sport-images/'+asset+'.webp');assert.ok(existsSync(new URL('../public/'+sportPhoto(sport).slice(2),import.meta.url)));}
+for(const [sport,asset] of Object.entries({'Cricket':'cricket-history-1900','Lacrosse':'lacrosse-history-1904','Fencing':'fencing-modern','Cross Country Skiing':'cross-country-skiing-wide','Cross-Country Skiing':'cross-country-skiing-wide','Nordic Combined':'nordic-combined-skate','Biathlon':'biathlon-stadium','Canoeing':'canoeing-kayak','Canoe':'canoeing-kayak','Canoe Sprint':'canoeing-kayak'})){assert.equal(sportPhoto(sport),'./sport-images/'+asset+'.webp');assert.ok(existsSync(new URL('../public/'+sportPhoto(sport).slice(2),import.meta.url)));}
 
 for(const sport of ["Basque Pelota","Tug-Of-War","Tug of War","Aeronautics","Roque","Croquet","Jeu De Paume","Jeu de Paume","Racquets","Military Patrol","Motorboating","Art Competitions","Polo","Alpinism","Bobsleigh","Bobsled","Table Tennis","Boxing","Breaking","Wrestling","Archery","Cricket","Freestyle Skiing","Golf","Handball","Hockey","Field Hockey","Canoeing","Canoe","Canoe Sprint","Canoe Slalom","Lacrosse","Nordic Combined","Rowing","Rugby","Marathon Swimming","Beach Volleyball","3x3 Basketball","Basketball 3x3","Roller Hockey","Ice Stock Sport"]) {const path=sportPhoto(sport);assert.ok(path&&existsSync(new URL('../public/'+path.slice(2),import.meta.url)),sport+' art missing')}
 
@@ -38,3 +38,10 @@ assert.equal(sportPhoto('Speed Skating'),'./sport-images/speed-skating.webp');
 assert.equal(isHistoricalSport('Speed Skating'),false);
 assert.equal(sportPhoto('Short Track Speed Skating'),'./sport-images/short-track.webp');
 assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/speed-skating.webp',import.meta.url))).digest('hex'),'e5e92b5f2ceb15a9d38d9f6e51622a5a059172a8842308f5e7d0b454dd3e8c11');
+
+// Owner-approved skating-technique Nordic Combined hero, scoped to Nordic Combined only.
+assert.equal(sportPhoto('Nordic Combined'),'./sport-images/nordic-combined-skate.webp');
+assert.equal(isHistoricalSport('Nordic Combined'),false);
+assert.equal(sportPhoto('Cross Country Skiing'),'./sport-images/cross-country-skiing-wide.webp');
+assert.equal(sportPhoto('Ski Jumping'),'./olympic-heroes/1972-Winter.webp');
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/nordic-combined-skate.webp',import.meta.url))).digest('hex'),'75740fdbb4328fbc40320db618491d02f4969a267c9493f09719fb00239d0111');

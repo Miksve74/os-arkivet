@@ -28,7 +28,8 @@ export const sportMotion=Object.freeze({
   'Artistic Gymnastics':'./sport-motion/gymnastics.mp4',
   'Freestyle Skiing':'./sport-motion/freestyle-skiing.mp4',
   'Wrestling':'./sport-motion/wrestling.mp4',
-  'Speed Skating':'./sport-motion/speed-skating.mp4'
+  'Speed Skating':'./sport-motion/speed-skating.mp4',
+  'Nordic Combined':'./sport-motion/nordic-combined.mp4'
 });
 export function mountSportMotion(hero,sport){
  const src=sportMotion[sport],still=hero?.querySelector('img');

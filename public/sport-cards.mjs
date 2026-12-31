@@ -53,7 +53,7 @@ Object.assign(dedicated,{
   "Lacrosse": "lacrosse-history-1904",
   "Luge": "luge",
   "Modern Pentathlon": "modern-pentathlon",
-  "Nordic Combined": "nordic-combined-v2",
+  "Nordic Combined": "nordic-combined-skate",
   "Rhythmic Gymnastics": "rhythmic-gymnastics",
   "Rowing": "rowing",
   "Rugby": "rugby-historical",
