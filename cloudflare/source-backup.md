@@ -4,7 +4,7 @@ MedalScope's three original input CSVs come from one immutable upstream reposito
 
 ## Status
 
-The athlete-input SHA-256 digest is already independently pinned in the identity audit. The other two trusted digests are not yet available. No complete source backup has been created and the opt-in path is **disabled by the incomplete lock**. Do not populate those digests merely by hashing an unverified set of local candidate files. They must be established through an authorised, independent source or a previously verified original-source artifact.
+An original snapshot was supplied by the owner on 31 December 2026 after downloading the exact pinned revision. The large athlete CSV (41,939,893 bytes) matches the independently pinned SHA-256 digest. The other two files (111,968 and 8,848 bytes) were independently validated byte-for-byte against the GitHub blob identifiers for the same repository and immutable commit: `b26a9ed4a7033e1fc48e849a4244d93a58a5a03c` (medals) and `1b3ed631b5abbe285476144df3767c94c49202de` (editions). Only after these independent Git object comparisons were the SHA-256 digests added to the lock. The private snapshot and the owner’s original attachment copies are retained outside this public repository; no input CSV is distributed with the app.
 
 ## Once an authorised original snapshot is available
 
@@ -14,4 +14,4 @@ The athlete-input SHA-256 digest is already independently pinned in the identity
 4. Keep two authorised private copies, one separate from the build environment. Protect their availability and never overwrite a verified revision. Grant the build environment read-only access to the snapshot only through an approved private storage mechanism.
 5. The build may then set `OS_KOLLEN_PRIVATE_SOURCE_DIR` to the verified snapshot directory. It verifies all three hashes and copies the input to its private temporary directory. If this path is set and verification fails, the build fails; it does not fall back to the network. The ordinary pinned source path is unchanged if no private snapshot is configured.
 
-This change only prepares the backup mechanism. The full source lock and actual data are still needed, and production publication still requires the existing previous-archive baseline, full result/medal validation, independent decoded archive parity, and bilingual responsive UI tests.
+The lock is now complete and the local snapshot has been checked and backed up. Remote build access to a private snapshot must be configured separately. Production publication still requires the existing previous-archive baseline, full result/medal validation, independent decoded archive parity, and bilingual responsive UI tests.
