@@ -12826,7 +12826,7 @@
     {
       "id": "50429",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Arne Hyer",
@@ -12840,7 +12840,14 @@
           "supplement": "public/results/1960-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255147"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Arne Høyer",
+        "source": "https://www.olympedia.org/athletes/9436",
+        "independentSource": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=104",
+        "scope": "1960 Canoeing Men's Kayak Relay 4 x 500 metres: rank 3, Bronze. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary Danish NOC/federation, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "50495",
@@ -13337,7 +13344,7 @@
     {
       "id": "56137",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Paul Lindemark Jrgensen",
@@ -13351,7 +13358,14 @@
           "supplement": "public/results/1968-summer-sailing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/9837"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Paul Lindemark Jørgensen",
+        "source": "https://www.olympedia.org/athletes/62539",
+        "independentSource": "https://dansksejlunion.dk/dansk-sejlunion/historie/danske-ol-sejlere-gennem-tiden",
+        "scope": "1960 Sailing Mixed Three Person Keelboat: rank 6, non-medal; 1968 Sailing Mixed Three Person Keelboat: rank 2, Silver. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary Danish NOC/federation, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "56141",
@@ -16946,7 +16960,7 @@
     {
       "id": "89651",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hans-Henrik rsted",
@@ -16960,7 +16974,14 @@
           "supplement": "public/results/1980-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/154420"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Hans-Henrik Ørsted",
+        "source": "https://www.olympedia.org/athletes/17292",
+        "independentSource": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=61",
+        "scope": "1980 Cycling Men's Individual Pursuit, 4,000 metres: rank 3, Bronze. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary Danish NOC/federation, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "89869",
@@ -18114,7 +18135,14 @@
           "supplement": "public/results/1992-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/154738"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "status": "hold_source_conflict",
+        "scope": "HOLD 1992 medal attribution: raw/certified rows give bronze to Michael Sandstød, but Danish NOC historical medal list excludes him; CyclingWorld identifies him as qualification rider who did not receive medal. Check original 1992 official report and medal eligibility rules before any name/profile or medal change.",
+        "source": "https://www.olympedia.org/athletes/16439",
+        "independentSource": "https://www.ol.dk/media/qfzfivrr/ol-teambog-2024.pdf#page=61"
+      }
     },
     {
       "id": "105562",
@@ -19067,7 +19095,7 @@
     {
       "id": "113586",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrn Srensen",
@@ -19081,7 +19109,14 @@
           "supplement": "public/results/1960-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33739"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "preferredName": "Jørn Sørensen",
+        "source": "https://www.olympedia.org/athletes/24699",
+        "independentSource": "https://www.dbu.dk/landshold/landsholdsdatabasen/PlayerInfo/3022/",
+        "scope": "1960 Football Men's Football: rank 2, Silver. Exact full raw ID (including team, NOC and all Games), unchanged certified physical rows, independently reviewed primary Danish NOC/federation, exact P8286 and P569. Display only."
+      }
     },
     {
       "id": "113602",
@@ -19100,7 +19135,14 @@
           "supplement": "public/results/1996-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/154878"
         }
-      ]
+      ],
+      "review": {
+        "date": "2026-12-31",
+        "status": "hold_source_conflict",
+        "scope": "HOLD career result discrepancy: exact P8286 O16775, P569 1965-04-20 and 1996 road silver; Sydney 2000 official report page 27 gives 59th, current exact raw/certified scope gives 58th. Do not edit positions or promote until official revised result/ranking reason reviewed.",
+        "source": "https://www.olympedia.org/athletes/16775",
+        "independentSource": "https://digital.la84.org/digital/api/collection/p17103coll8/id/49125/page/0/inline/p17103coll8_49125_0#page=27"
+      }
     },
     {
       "id": "113639",
@@ -21657,5 +21699,5 @@
       }
     }
   ],
-  "reviewedCount": 294
+  "reviewedCount": 458
 }

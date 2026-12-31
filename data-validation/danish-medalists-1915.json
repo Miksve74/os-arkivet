@@ -1,0 +1,220 @@
+{
+  "pins": {
+    "public/results/1960-summer-canoeing-v1.json": "2774f85b55c9ba185e2e2b241dbd41ca099423d0",
+    "public/results/1960-summer-sailing-v1.json": "f5da115390820bb3fe45b632a0b2accd1063189b",
+    "public/results/1968-summer-sailing-v1.json": "0031a9e3ae74f5dee54e67f932c54cbe98088c72",
+    "public/results/1980-summer-cycling-v1.json": "da9c389f544548d76b9988b346d750e829cd2169",
+    "public/results/1960-summer-football-v1.json": "69e0906e9297d4b63aa55717a8f82be30b264ad3",
+    "identity-agent/verified-merges.json": "8cf7f73cb50b8100b13bd4236d74754c9211a030"
+  },
+  "cases": [
+    {
+      "id": "50429",
+      "original": "Arne Hyer",
+      "name": "Arne Høyer",
+      "noc": "DEN",
+      "sport": "Canoeing",
+      "qid": "Q4498904",
+      "olympediaId": "9436",
+      "dob": "1928-11-09",
+      "aliases": [
+        "Arne Hyer",
+        "Arne Hoyer"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Arne Høyer"
+        },
+        {
+          "lang": "en",
+          "title": "Arne Høyer"
+        }
+      ],
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "DEN",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Relay 4 x 500 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "certifiedName": "Arne Høyer",
+          "rawTeam": "Denmark",
+          "path": "public/results/1960-summer-canoeing-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "56137",
+      "original": "Paul Lindemark Jrgensen",
+      "name": "Paul Lindemark Jørgensen",
+      "noc": "DEN",
+      "sport": "Sailing",
+      "qid": "Q28805538",
+      "olympediaId": "62539",
+      "dob": "1916-07-29",
+      "aliases": [
+        "Paul Lindemark Jrgensen",
+        "Paul L. Jørgensen",
+        "Paul Lindemark-Jørgensen",
+        "Paul Lindemark Jorgensen"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Paul Lindemark Jørgensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "DEN",
+          "Sailing",
+          1
+        ],
+        [
+          "1968",
+          "Summer",
+          "DEN",
+          "Sailing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Sailing",
+          "event": "Sailing Mixed Three Person Keelboat",
+          "medal": "",
+          "rank": 6,
+          "certifiedName": "Paul L. Jørgensen",
+          "rawTeam": "Chok",
+          "path": "public/results/1960-summer-sailing-v1.json"
+        },
+        {
+          "year": "1968",
+          "season": "Summer",
+          "sport": "Sailing",
+          "event": "Sailing Mixed Three Person Keelboat",
+          "medal": "Silver",
+          "rank": 2,
+          "certifiedName": "Paul Lindemark Jørgensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1968-summer-sailing-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "89651",
+      "original": "Hans-Henrik rsted",
+      "name": "Hans-Henrik Ørsted",
+      "noc": "DEN",
+      "sport": "Cycling",
+      "qid": "Q611893",
+      "olympediaId": "17292",
+      "dob": "1954-12-13",
+      "aliases": [
+        "Hans-Henrik rsted",
+        "Hans-Henrik Orsted"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Hans-Henrik Ørsted"
+        },
+        {
+          "lang": "en",
+          "title": "Hans-Henrik Ørsted"
+        },
+        {
+          "lang": "no",
+          "title": "Hans-Henrik Ørsted"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "DEN",
+          "Cycling",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Individual Pursuit, 4,000 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "certifiedName": "Hans-Henrik Ørsted",
+          "rawTeam": "Denmark",
+          "path": "public/results/1980-summer-cycling-v1.json"
+        }
+      ]
+    },
+    {
+      "id": "113586",
+      "original": "Jrn Srensen",
+      "name": "Jørn Sørensen",
+      "noc": "DEN",
+      "sport": "Football",
+      "qid": "Q2740426",
+      "olympediaId": "24699",
+      "dob": "1936-10-17",
+      "aliases": [
+        "Jrn Srensen",
+        "Jorn Sorensen"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Jørn Sørensen"
+        },
+        {
+          "lang": "en",
+          "title": "Jørn Sørensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "DEN",
+          "Football",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "rank": 2,
+          "certifiedName": "Jørn Sørensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1960-summer-football-v1.json"
+        }
+      ]
+    }
+  ],
+  "hold": [
+    "105411",
+    "113602"
+  ]
+}
