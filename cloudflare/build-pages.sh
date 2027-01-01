@@ -182,6 +182,7 @@ if [[ -z "$private_source" ]]; then
   curl --fail --retry 2 -L "${csv_url%/*}/edition_metadata.csv" -o "$tmp/editions.csv"
 fi
 node data-validation/build_home_payload.cjs "$tmp/athletes.csv" "$tmp/medals.csv" "$tmp/editions.csv"
+node data-validation/identity-curling-fallback.test.mjs
 # Ask 2.0 evaluates real certified results and prepared archive; run after generation.
 node data-validation/ask-v2.test.mjs
 node data-validation/ask-v21.test.mjs

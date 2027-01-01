@@ -1138,7 +1138,13 @@ assert(output.lists.all.find(x=>x.id==='id:67046').countries.includes('URS'));
 assert(output.countries.some(x=>x.noc==='SWE')&&output.countries.some(x=>x.noc==='NOR')&&output.countries.some(x=>x.noc==='URS'));
 
 const patchLoad="(preparedFallback?Promise.resolve(preparedFallback.names):fetch('./athlete-name-patches.json',{priority:'low'}).then(x=>{if(!x.ok)throw Error('Name patches unavailable');return x.json()}))";
-const noInline=html.replace(names,'let verifiedResultNames=[];')
+// Exact curling role evidence is needed only for a raw archive fallback, not
+// on the prepared homepage. Keep the 2026 and historical guards themselves
+// in the browser, and carry their unchanged evidence in the hashed fallback.
+const mixedEvidence=slice('const verifiedMixedCurling2026=','\nfunction removeVerifiedMixedCurling2026(');
+const historicalMixedEvidence=slice('const verifiedHistoricalMixedCurling=','\nfunction removeVerifiedHistoricalMixedCurling(');
+const curlingRoles={current:JSON.parse(mixedEvidence.slice('const verifiedMixedCurling2026='.length).replace(/;$/,'')),historical:JSON.parse(historicalMixedEvidence.slice('const verifiedHistoricalMixedCurling='.length).replace(/;$/,''))};
+const noInline=html.replace(names,'let verifiedResultNames=[];').replace(mixedEvidence,'let verifiedMixedCurling2026;').replace(historicalMixedEvidence,'let verifiedHistoricalMixedCurling;')
  .replace('<meta charset="utf-8">','<meta charset="utf-8"><link rel="preload" href="./ski.webp" as="image" fetchpriority="high"><link rel="preload" href="./home-profiles.json" as="fetch" crossorigin fetchpriority="high">')
  .replace("return x})]).then(r=>","return x}),"+patchLoad+"]).then(r=>")
  .replace("return r[0]?.status==='fulfilled'&&r[3]?.status==='fulfilled'","return r[0]?.status==='fulfilled'&&r[3]?.status==='fulfilled'&&r[4]?.status==='fulfilled'")
@@ -1158,7 +1164,7 @@ const namesSource=slice('function nameSearchForms(','function nameSearchText(');
 const slowNameSearch=new Function(namesSource.split('\n').filter(line=>!line.includes('const folded=raw.replace')).join('\n')+'return nameSearchForms;')();
 const examples=['Zou Shiming','JOHN O’NEIL','M. J. Smith, II','Jose Alvarez','Östberg','Klaebo','Klæbo','Kläbo','Łukasz','中文','A B','   ','A-B','A\tB','ß'];
 for(const example of examples)assert.deepEqual(api.nameSearchForms(example),slowNameSearch(example));
-const prepared=prepareArchive({records,medals,editions,registry,repairs,reallocations,delegations,corrections,names:effectivePatches,identityMap:api.verifiedProfileIds,people:[...index.values()],nameForms:api.personNameForms,nameTerms:api.nameQueryTerms,summarize:api.summarizePerson});
+const prepared=prepareArchive({records,medals,editions,registry,repairs,reallocations,delegations,corrections,names:effectivePatches,curlingRoles,identityMap:api.verifiedProfileIds,people:[...index.values()],nameForms:api.personNameForms,nameTerms:api.nameQueryTerms,summarize:api.summarizePerson});
 let built=injectIdentityRegistry(noInline,registry,repairs,reallocations);
 // Keep the exact runtime function bodies in a hash-addressed module, loaded only
 // if the prepared archive fails. The normal home/prepared path never fetches it.
@@ -1169,7 +1175,7 @@ prepared.identityRuntime=writeIdentityRuntime();
 built=built.slice(0,evidenceFrom)+'let reviewedIdentityRegistry,reviewedIdentityResultRepairs,reviewedEventReallocations,identityRuntime;\n'+built.slice(evidenceTo);
 const fallbackCheck="if(preparedFallback.schema!==1)throw Error('Ogiltiga arkivkorrigeringar');";
 assert.equal(built.split(fallbackCheck).length,2);
-built=built.replace(fallbackCheck,fallbackCheck+"reviewedIdentityRegistry=preparedFallback.registry;reviewedIdentityResultRepairs=preparedFallback.repairs;reviewedEventReallocations=preparedFallback.reallocations;identityRuntime=await import(preparedArchive.identityRuntime);");
+built=built.replace(fallbackCheck,fallbackCheck+"if(!preparedFallback.curlingRoles?.current?.before||!Array.isArray(preparedFallback.curlingRoles?.historical))throw Error('Verifierade curlingresultat saknar källunderlag');verifiedMixedCurling2026=preparedFallback.curlingRoles.current;verifiedHistoricalMixedCurling=preparedFallback.curlingRoles.historical;reviewedIdentityRegistry=preparedFallback.registry;reviewedIdentityResultRepairs=preparedFallback.repairs;reviewedEventReallocations=preparedFallback.reallocations;identityRuntime=await import(preparedArchive.identityRuntime);");
 for(const key of ['applyVerifiedEventReallocations','applyVerifiedIdentityRepairs','applyVerifiedIdentityMerges']){assert.equal(built.split(key+'(').length,2);built=built.replace(key+'(','identityRuntime.'+key+'(');}
 const mergeStart='const identityAudit=identityRuntime.applyVerifiedIdentityMerges(athletes,reviewedIdentityRegistry,verifiedProfileIds);';assert.equal(built.split(mergeStart).length,2);
 built=built.replace(mergeStart,"const delegationPhase=identityRuntime.partitionVerifiedDelegationEdits(preparedFallback.delegations);const preMergeAudit=identityRuntime.applyVerifiedDelegationEdits(athletes,delegationPhase.early);if(preMergeAudit.unresolved.length)throw Error('Held exact OAR pre-merge edits');"+mergeStart);
@@ -1181,6 +1187,8 @@ assert.equal(built.split('const preparedArchive=null;').length,2);
 built=built.replace('const preparedArchive=null;','const preparedArchive='+JSON.stringify(prepared)+';');
 const versioned=versionResultAssets(built,fs.readFileSync('public/premium.js','utf8'),fs.readFileSync('public/result-page.mjs','utf8'));
 assert(Buffer.byteLength(versioned.html)<500000,'Home HTML must not contain identity evidence data');
+assert(!versioned.html.includes(mixedEvidence)&&!versioned.html.includes(historicalMixedEvidence));
+console.log('Verified exact mixed curling evidence externalized to immutable raw fallback; slim HTML bytes',Buffer.byteLength(versioned.html));
 fs.writeFileSync('public/premium.js',versioned.premium);
 fs.writeFileSync('public/index.html',versioned.html);
 console.log('HOME_PAYLOAD',JSON.stringify({namePatches:effectivePatches.length,before:Buffer.byteLength(html),after:Buffer.byteLength(noInline),profiles:Buffer.byteLength(JSON.stringify(output))}));
