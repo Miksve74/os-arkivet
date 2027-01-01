@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "heather-oreilly-us-soccer-hall-of-fame": ["Heather O’Reilly om OS, VM och invalet i fotbollens Hall of Fame","U.S. Soccer Podcast · U.S. Soccer · Apple Podcasts","Heather O’Reilly on the Olympics, World Cup and Hall of Fame induction"],
+  "darrell-pace-easton-archery": ["Darrell Pace om sin OS-karriär och ett liv inom bågskytte","Easton Archery Podcast · Apple Podcasts","Darrell Pace on his Olympic career and a life in archery"],
   "cindy-parlow-cone-adweek": ["Cindy Parlow Cone om vägen till ordförandeposten och lika villkor inom amerikansk fotboll","Adweek’s Most Powerful Women in Sports · Acast","Cindy Parlow Cone on her path to U.S. Soccer president and equal pay"],
   "kenny-jonsson-talkin-isles": ["Kenny Jönsson om NHL-karriären och tiden i Islanders","Talkin’ Isles · New York Islanders · Apple Podcasts","Kenny Jönsson on his NHL career and life with the Islanders"],
   "ariel-torres-apex-karate": ["Ariel Torres om OS-kvalet och karaten i Tokyo","Apex Karate Performance Podcast · Apple Podcasts","Ariel Torres on Olympic qualifying and karate in Tokyo"],
