@@ -882,3 +882,16 @@ const bytes=fs.readFileSync('public/results/'+g.certifiedOriginal.file),crypto=r
  }
  assert.equal(fixture.cases.reduce((n,c)=>n+c.certs.length,0),14);console.log('PASS three exact Kipyegon, Bekele, Beck pairs, 14 immutable certified rows and atomic scope rejection');
 }
+
+// 01:15 UTC identity review: three exact non-overlapping careers, with old
+// result IDs and all certified race data intact. No heuristic merge on names.
+{
+ const fixture=JSON.parse(fs.readFileSync('data-validation/identity-0115.json','utf8')),reg=JSON.parse(fs.readFileSync('identity-agent/verified-merges.json','utf8'));
+ const crypto=require('node:crypto'),groups=reg.merges.filter(g=>fixture.cases.some(c=>c.id===g.canonicalId));assert.equal(groups.length,3);
+ for(const c of fixture.cases){const g=groups.find(g=>g.canonicalId===c.id);assert(g);assert.equal(g.sex,c.sex);assert.equal(g.birthDate,c.dob);assert.equal(g.externalId.id,c.oid);assert.deepEqual(g.members.map(m=>m.id).sort(),[...c.members].sort());
+  const before=clone(c.raw),after=clone(before),map=new Map();const result=applyVerifiedIdentityMerges(after,{schema:1,merges:[g]},map);assert.deepEqual(result.held,[]);assert.equal(result.mappedIds,1);assert.equal(result.applied[0].rows,before.length);assert(after.every(r=>r.name===c.name&&r.canonicalAthleteId===c.id&&r.nameAliases.includes(r.originalName)));for(const row of before){const r=after.find(a=>a.id===row.id&&a.event===row.event&&a.year===row.year);assert(r);for(const k of Object.keys(row).filter(k=>k!=='name'))assert.equal(r[k],row[k],k);assert.equal(map.get(row.id),c.id)}
+  const corrupt=clone(before);corrupt[0].noc='XXX';assert.equal(applyVerifiedIdentityMerges(corrupt,{schema:1,merges:[g]},new Map()).held.length,1);assert(corrupt.every(r=>!r.canonicalAthleteId));
+  for(const [file,id,event,name,noc,rank,status,medal] of c.certs){const b=fs.readFileSync('public/results/'+file+'-v1.json');assert.equal(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),fixture.pins[file]);const rr=JSON.parse(b).events.filter(e=>e.event===event).flatMap(e=>e.rows).filter(r=>r.id===id);assert.equal(rr.length,1);assert.deepEqual([rr[0].name,rr[0].noc,rr[0].rank,rr[0].status,rr[0].medal],[name,noc,rank,status,medal])}
+ }
+ assert.equal(fixture.cases.reduce((n,c)=>n+c.certs.length,0),11);console.log('PASS three exact Edin, Scharback, King pairs, 11 immutable certified rows and atomic scope rejection');
+}

@@ -46588,6 +46588,367 @@
         }
       ],
       "verifiedDate": "2026-12-31"
+    },
+    {
+      "status": "verified",
+      "canonicalId": "150214",
+      "displayName": "Niklas Edin",
+      "sex": "M",
+      "birthDate": "1985-07-06",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "118916",
+        "url": "https://www.olympedia.org/athletes/118916"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/118916",
+          "evidence": "Unique full name Johan Niklas Edin, exact birth date and SWE curling career."
+        },
+        {
+          "url": "https://olympicteamsweden.se/idrottare/idrottare/n/niklas-edin.html",
+          "evidence": "Exact DOB and all five Games 2010 rank4, 2014 bronze, 2018 silver, 2022 gold, 2026 rank9."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1849097",
+          "evidence": "Exact Olympedia P8286 and P569, Swedish and English sitelinks."
+        }
+      ],
+      "members": [
+        {
+          "id": "31411",
+          "names": [
+            "Johan Niklas Edin"
+          ],
+          "scopes": [
+            [
+              "2010",
+              "Winter",
+              "SWE",
+              "Curling"
+            ],
+            [
+              "2014",
+              "Winter",
+              "SWE",
+              "Curling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2010",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Men's Curling",
+              "age": "24.0",
+              "height": "171.0",
+              "weight": "80.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": ""
+            },
+            {
+              "year": "2014",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Men's Curling",
+              "age": "28.0",
+              "height": "171.0",
+              "weight": "80.0",
+              "team": "Sweden",
+              "noc": "SWE",
+              "medal": "Bronze"
+            }
+          ]
+        },
+        {
+          "id": "150214",
+          "names": [
+            "Niklas Edin"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "SWE",
+              "Curling"
+            ],
+            [
+              "2022",
+              "Winter",
+              "SWE",
+              "Curling"
+            ],
+            [
+              "2026",
+              "Winter",
+              "SWE",
+              "Curling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2018",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "32.0",
+              "height": "171.0",
+              "weight": "80.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Silver"
+            },
+            {
+              "year": "2022",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "36.0",
+              "height": "171.0",
+              "weight": "80.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Gold"
+            },
+            {
+              "year": "2026",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "40.0",
+              "height": "171.0",
+              "weight": "80.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": ""
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Johan Niklas Edin",
+        "Niklas Edin"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "155944",
+      "displayName": "Sofia Scharback",
+      "sex": "F",
+      "birthDate": "1993-04-09",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "138165",
+        "url": "https://www.olympedia.org/athletes/138165"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/138165",
+          "evidence": "Exact birth date, name used at each Games, 2018 gold, 2022 bronze, 2026 gold."
+        },
+        {
+          "url": "https://sok.se/idrottare/idrottare/s/sofia-scharback.html",
+          "evidence": "Former Mabergs, same exact DOB and SWE curling Olympic medals at three Games."
+        },
+        {
+          "url": "https://results.worldcurling.org/Person/Details/6239",
+          "evidence": "Same person under both names, official World Curling Olympic results."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q29017126",
+          "evidence": "Exact Olympedia P8286, P569 and Swedish/English sitelinks."
+        }
+      ],
+      "members": [
+        {
+          "id": "150265",
+          "names": [
+            "Sofia Mabergs"
+          ],
+          "scopes": [
+            [
+              "2018",
+              "Winter",
+              "SWE",
+              "Curling"
+            ],
+            [
+              "2022",
+              "Winter",
+              "SWE",
+              "Curling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2018",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Women",
+              "age": "24.0",
+              "height": "160.0",
+              "weight": "58.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Gold"
+            },
+            {
+              "year": "2022",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Women",
+              "age": "28.0",
+              "height": "160.0",
+              "weight": "58.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Bronze"
+            }
+          ]
+        },
+        {
+          "id": "155944",
+          "names": [
+            "Sofia Scharback"
+          ],
+          "scopes": [
+            [
+              "2026",
+              "Winter",
+              "SWE",
+              "Curling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2026",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Women",
+              "age": "32.0",
+              "height": "160.0",
+              "weight": "58.0",
+              "team": "SWE",
+              "noc": "SWE",
+              "medal": "Gold"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Sofia Mabergs",
+        "Sofia Scharback",
+        "Sofia Mabergs-Scharback",
+        "Bygg Ida Sofia Mabergs"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "155358",
+      "displayName": "Tyla King",
+      "sex": "F",
+      "birthDate": "1994-07-01",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "131313",
+        "url": "https://www.olympedia.org/athletes/131313"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/131313",
+          "evidence": "Exact DOB and both names across NZL Rugby Sevens 2016 silver, 2020 gold and 2024 gold."
+        },
+        {
+          "url": "https://olympic.org.nz/athletes/tyla-king",
+          "evidence": "Official New Zealand Olympic Committee verifies former Nathan-Wong and the same three medal-winning teams and birth year."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q26209341",
+          "evidence": "Exact Olympedia P8286, DOB and current English sitelink; former and current NOC IDs."
+        }
+      ],
+      "members": [
+        {
+          "id": "84689",
+          "names": [
+            "Tyla Nathan-Wong"
+          ],
+          "scopes": [
+            [
+              "2016",
+              "Summer",
+              "NZL",
+              "Rugby Sevens"
+            ],
+            [
+              "2020",
+              "Summer",
+              "NZL",
+              "Rugby Sevens"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Rugby Sevens",
+              "event": "Rugby Sevens Women's Rugby Sevens",
+              "age": "22.0",
+              "height": "163.0",
+              "weight": "58.0",
+              "team": "New Zealand",
+              "noc": "NZL",
+              "medal": "Silver"
+            },
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Rugby Sevens",
+              "event": "Rugby Sevens Rugby Sevens, Women",
+              "age": "26.0",
+              "height": "163.0",
+              "weight": "58.0",
+              "team": "NZL",
+              "noc": "NZL",
+              "medal": "Gold"
+            }
+          ]
+        },
+        {
+          "id": "155358",
+          "names": [
+            "Tyla King"
+          ],
+          "scopes": [
+            [
+              "2024",
+              "Summer",
+              "NZL",
+              "Rugby Sevens"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2024",
+              "season": "Summer",
+              "sport": "Rugby Sevens",
+              "event": "Rugby Sevens Rugby Sevens, Women",
+              "age": "30.0",
+              "height": "163.0",
+              "weight": "58.0",
+              "team": "NZL",
+              "noc": "NZL",
+              "medal": "Gold"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Tyla Nathan-Wong",
+        "Tyla King",
+        "Tyla Nathan-Wong-King"
+      ]
     }
   ]
 }
