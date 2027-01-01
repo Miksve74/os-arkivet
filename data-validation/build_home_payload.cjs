@@ -669,7 +669,7 @@ for(const [id,name,qid,noc,sport,birth,precision,expected] of [["1546","Eirini A
 console.log("FOUR HISTORICAL NAME RESTORATIONS, EXACT ELEVEN ROWS, QID/BIRTH AND MEDALS UNCHANGED PASS");
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1797); // Three additional verified curated stories.
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1799); // Two additional verified curated stories.
 {const {cases}=require('./medalist-names-1915.json');let checked=0;
  for(const c of cases){const rr=records.filter(r=>r.id===c.id);assert.equal(rr.length,c.rows.length,c.id);assert(rr.every(r=>r.name===c.name&&r.noc===c.noc&&(r.originalName===c.original||r.nameAliases?.includes(c.original))),c.id);assert.equal(profiles[c.id].qid,c.qid);assert.equal(profiles[c.id].birth.iso,c.dob);
  for(const e of c.rows){const h=rr.filter(r=>r.year===e.year&&r.season===e.season&&r.sport===e.sport&&r.event===e.event);assert.equal(h.length,1,c.id+' '+e.event);assert.deepEqual([h[0].team,h[0].medal],[e.rawTeam,e.medal],c.id);checked++}}
@@ -681,6 +681,10 @@ assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(prof
  assert.deepEqual([polo[0].name,polo[0].noc,polo[0].year,polo[0].season,polo[0].sport,polo[0].event,polo[0].team,polo[0].medal],[w.Name,w.NOC,w.Year,w.Season,w.Sport,w.Event,w.Team,w.Medal],w.ID);
  assert.notEqual(polo[0].canonicalAthleteId,'19403');assert.notEqual(api.verifiedProfileIds.get(w.ID),'19403');assert.notEqual(profiles[w.ID]?.qid,profiles['19403'].qid);
  assert.equal(checked,3);console.log('MEDALIST NAMES 2014: three exact source-reviewed names and physical result rows, teams/NOCs/medals unchanged; distinct water-polo ID PASS');}
+{const {cases}=require('./medalist-names-2114.json');let checked=0;
+ for(const c of cases){const rr=records.filter(r=>r.id===c.id);assert.equal(rr.length,c.rows.length,c.id);assert(rr.every(r=>r.name===c.name&&r.noc===c.noc&&(r.originalName===c.original||r.nameAliases?.includes(c.original))),c.id);assert.equal(profiles[c.id].qid,c.qid);assert.equal(profiles[c.id].birth.iso,c.dob);
+ for(const e of c.rows){const h=rr.filter(r=>r.year===e.year&&r.season===e.season&&r.sport===e.sport&&r.event===e.event);assert.equal(h.length,1,c.id+' '+e.event);assert.deepEqual([h[0].team,h[0].medal],[e.rawTeam,e.medal],c.id);checked++}}
+ assert.equal(checked,2);console.log('MEDALIST NAMES 2114: two exact source-reviewed names and physical result rows, teams/NOCs/medals unchanged PASS');}
 // Martyn Rooney: media-only profile seed; preserve all six original competitive records.
 { const id='102439', rr=records.filter(r=>r.id===id);assert.equal(rr.length,6);assert(rr.every(r=>r.noc==='GBR'&&r.sport==='Athletics'&&r.season==='Summer'));assert.deepEqual(rr.map(r=>r.medal).filter(Boolean),['Bronze']);assert.deepEqual([...new Set(rr.map(r=>r.year))].sort(),['2008','2012','2016']);assert.equal(profiles[id].qid,'Q785876');assert.equal(profiles[id].birth.iso,'1987-04-03'); }
 // Richard Faulds: exact five competitive entries and only display/name alias changes.

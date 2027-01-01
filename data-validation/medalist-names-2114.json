@@ -1,0 +1,159 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1976-summer-rowing-v1.json": "3e018bedb24b053dff49b86232ec9e5226f124d2",
+    "public/results/1980-summer-cycling-v1.json": "da9c389f544548d76b9988b346d750e829cd2169"
+  },
+  "cases": [
+    {
+      "id": "31745",
+      "original": "Thea Einder",
+      "name": "Thea Einöder",
+      "noc": "FRG",
+      "sport": "Rowing",
+      "qid": "Q2415624",
+      "olympediaId": "37683",
+      "dob": "1951-06-08",
+      "aliases": [
+        "Thea Einder",
+        "Thea Einoder",
+        "Thea Einoeder",
+        "Thea Straube"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Thea Einöder"
+        },
+        {
+          "lang": "en",
+          "title": "Thea Einöder"
+        }
+      ],
+      "scopes": [
+        [
+          "1976",
+          "Summer",
+          "FRG",
+          "Rowing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1976",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxless Pairs",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Thea Einöder",
+          "rawTeam": "West Germany",
+          "path": "public/results/1976-summer-rowing-v1.json"
+        }
+      ],
+      "rawRows": [
+        {
+          "ID": "31745",
+          "Name": "Thea Einder",
+          "Sex": "F",
+          "Age": "25.0",
+          "Height": "177.0",
+          "Weight": "66.0",
+          "Team": "West Germany",
+          "NOC": "FRG",
+          "Games": "1976 Summer",
+          "Year": "1976",
+          "Season": "Summer",
+          "City": "Montreal",
+          "Sport": "Rowing",
+          "Event": "Rowing Women's Coxless Pairs",
+          "Medal": "Bronze"
+        }
+      ],
+      "evidence": "Exact one raw and one physical certified 1976 Summer FRG women's coxless pairs bronze, rank 3, 4:02.35. World Rowing verifies date of birth and historical RFA Olympic result; Bavarian history museum identifies the athlete and later surname Straube. P8286 and P569 day precision agree with Olympedia and independent IF; preserve all aliases and historical FRG.",
+      "sources": [
+        "https://www.olympedia.org/athletes/37683",
+        "https://www.wikidata.org/wiki/Q2415624",
+        "https://worldrowing.com/athlete/2998",
+        "https://portale.hdbg.de/olympia/sportlerinnen-und-sportler/1976-thea-straube-einoeder-u-edith-eckbauer"
+      ]
+    },
+    {
+      "id": "19413",
+      "original": "Teodor ern",
+      "name": "Teodor Černý",
+      "noc": "TCH",
+      "sport": "Cycling",
+      "qid": "Q3390991",
+      "olympediaId": "13866",
+      "dob": "1957-01-18",
+      "aliases": [
+        "Teodor ern",
+        "Teodor Cerny",
+        "Theodor Černý",
+        "Theodor Cerny"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Teodor Černý"
+        },
+        {
+          "lang": "en",
+          "title": "Teodor Černý"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "TCH",
+          "Cycling",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Teodor Černý",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1980-summer-cycling-v1.json"
+        }
+      ],
+      "rawRows": [
+        {
+          "ID": "19413",
+          "Name": "Teodor ern",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "173.0",
+          "Weight": "74.0",
+          "Team": "Czechoslovakia",
+          "NOC": "TCH",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "Medal": "Bronze"
+        }
+      ],
+      "evidence": "Exact one raw and one physical certified 1980 Summer TCH men's 4,000 m team pursuit bronze rank 3. Czech NOC uses Teodor; Czech Cycling Federation verifies 18 January 1957 under Theodor. Olympedia and Wikidata P8286/P569 day precision agree with the federation; a secondary commercial site gives 12 January, not preferred over primary federation. Preserve original and Teodor/Theodor transliterations, historical TCH and all result fields.",
+      "sources": [
+        "https://www.olympedia.org/athletes/13866",
+        "https://www.wikidata.org/wiki/Q3390991",
+        "https://www.czechcyclingfederation.com/svaz/osobnosti-cyklistiky-2/",
+        "https://www.olympijskytym.cz/athlete/teodor-cerny"
+      ]
+    }
+  ]
+}
