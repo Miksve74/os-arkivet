@@ -142,6 +142,7 @@ node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check
 node data-validation/test_sport_premium.mjs
 node data-validation/test_profile_media_locale.mjs
+node data-validation/olympic-clips-1939.test.mjs
 node tests/world-map-locale.test.mjs
 node tests/legacy-presentation-addendum.test.mjs
 node data-validation/list-portrait-seeds.test.mjs
