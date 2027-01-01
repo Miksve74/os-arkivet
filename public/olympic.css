@@ -108,7 +108,6 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .sportDirectory .sportTile{border:0;border-radius:0;border-bottom:1px solid #ccdaeb;padding:15px 6px}
 .v2 .sportTile strong{font-size:19px}
 .v2 .sportTile small{font-size:14px}
-.v2 .sportTile .sportArrow{color:#004cad;font-size:27px}
 .v2 #sportPeriod{font-weight:bold;letter-spacing:.02em}
 @media(max-width:540px){.v2 .os-leaders button{display:grid;align-items:center;grid-template-columns:30px 52px 1fr;padding:9px 12px}.v2 .os-leaders strong{margin:0;font-size:18px}.v2 .os-breakdown{grid-column:2/-1}.v2 .os-nation{padding:15px}.v2 .os-seasons button{font-size:14px;padding:8px}}
 
@@ -209,7 +208,6 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .os-sport-copy{min-width:0;flex:1}
 .v2 .sportTile .os-sport-copy strong{font:700 17px/1.18 Arial,sans-serif;overflow-wrap:anywhere;letter-spacing:-.02em;color:#071733}
 .v2 .sportTile .os-sport-copy small{color:#52647c;font:13px/1.3 Arial,sans-serif;margin:6px 0 0;white-space:normal}
-.v2 .sportTile .os-sport-content .sportArrow{flex:none;color:#004cad;font:700 18px/1 Arial,sans-serif;margin-left:auto}
 .v2 main[data-sport-view=detail] #sportBack{border:0;background:#eaf1fa;color:#004cad;min-height:44px;margin-bottom:12px;letter-spacing:0}
 .v2 .os-sport-detail-visual{border-radius:8px;overflow:hidden}
 .v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:3.3/1;min-height:140px;max-height:300px}
@@ -220,7 +218,7 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 main[data-sport-view=detail] .sportResult{border-color:#d6e0ec;border-radius:8px;padding:16px}
 .v2 main[data-sport-view=detail] .contextFilters{border-radius:8px;padding:12px}
 @media(max-width:950px){.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .sportTile .os-sport-content .sportArrow{font-size:16px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
+@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
 @media(prefers-reduced-motion:reduce){.v2 main[data-sport-view=directory] .sportTile{transition:none}}
 
 /* Athlete dossier: a compact editorial identity panel, Olympic career and results. */

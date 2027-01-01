@@ -147,9 +147,7 @@ export function decorateSport(tile,editions,iconHTML){
  const content=elt('span','os-sport-content')
  const copy=elt('span','os-sport-copy')
  copy.append(elt('strong','',label),elt('small','',meta))
- const arrow=elt('span','sportArrow','↗')
- arrow.setAttribute('aria-hidden','true')
- content.append(copy,arrow)
+ content.append(copy)
  tile.replaceChildren(visual,content)
  tile.dataset.premiumCard='true'
  tile.setAttribute('aria-label',[label,info.label,meta].filter(Boolean).join(', '))
