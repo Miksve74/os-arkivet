@@ -109,6 +109,7 @@ node data-validation/media-0400.test.mjs
 node data-validation/media-0430.test.mjs
 node data-validation/media-0500.test.mjs
 node data-validation/media-0800.test.mjs
+node data-validation/media-0830.test.mjs
 node data-validation/identity-kim-split.test.mjs
 node data-validation/media-banner-motion.test.mjs
 node data-validation/nav-premium-2155.test.mjs

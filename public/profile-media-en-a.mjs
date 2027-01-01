@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "donna-vekic-tennis-insider": ["Donna Vekić om OS-silvret i Paris och livet på tennistouren","Tennis Insider Club · Acast","Donna Vekić on her Olympic silver in Paris and life on the tennis tour"],
+  "alex-corretja-tennis-insider": ["Àlex Corretja om tenniskarriären, världstoppen och tränarskapet","Tennis Insider Club · Acast","Àlex Corretja on his tennis career, the world’s top players and coaching"],
+  "sloane-stephens-tennis-insider": ["Sloane Stephens om US Open-segern och vägen genom elittennisen","Tennis Insider Club · Acast","Sloane Stephens on winning the US Open and her career in elite tennis"],
+  "ons-jabeur-tennis-insider": ["Ons Jabeur om vägen från Tunisien till tre Grand Slam-finaler","Tennis Insider Club · Acast","Ons Jabeur on her journey from Tunisia to three Grand Slam finals"],
   "malia-metella-extraterrien": ["Malia Metella om simkarriären och utmaningen vid Titicacasjön","Extraterrien · Acast","Malia Metella on her swimming career and the Lake Titicaca challenge"],
   "isabelle-blanc-belle-trace": ["Isabelle Blanc om snowboardkarriären och OS-guldet 2002","Belle Trace avec Florence Masnada · Acast","Isabelle Blanc on her snowboarding career and Olympic gold in 2002"],
   "carole-montillet-belle-trace": ["Carole Montillet om OS-guldet i störtlopp 2002","Eurosport · Belle Trace avec Florence Masnada · Acast","Carole Montillet on her 2002 Olympic downhill gold"],
