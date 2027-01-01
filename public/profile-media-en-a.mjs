@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "tabitha-stoecker-gym-session": ["Tabitha Stoecker om OS-guldet och lärdomar från idrottskarriären","The Gym Session · Acast","Tabitha Stoecker on Olympic gold and lessons from her sporting career"],
+  "jeremy-wariner-citius-mag": ["Jeremy Wariner om OS-karriären, tränarrollen och 400 meter","CITIUS MAG Podcast · Apple Podcasts","Jeremy Wariner on his Olympic career, coaching and the 400 metres"],
+  "christine-sinclair-epicenter": ["Christine Sinclair om fotbollskarriären, ledarskap och livet efter tävlandet","Epicenter of Women’s Sports with Karina LeBlanc · Apple Podcasts","Christine Sinclair on her football career, leadership and life after competition"],
   "eirin-maria-kvandal-balcerski": ["Eirin Maria Kvandal om backhoppningen, skadorna och sin första världscupseger","BalcerSki podcast · Acast","Eirin Maria Kvandal on ski jumping, injuries and her first World Cup win"],
   "thomas-wassberg-maratonpodden": ["Thomas Wassberg om skidkarriären, OS-debuten och livet efter tävlandet","Maratonpodden · Petra Månström · Acast","Thomas Wassberg on his skiing career, Olympic debut and life after competition"],
   "ingemar-stenmark-vintersportpodden": ["Ingemar Stenmark om den alpina karriären och tiden i världseliten","Vintersportpodden · Acast","Ingemar Stenmark on his alpine skiing career and life at the top"],
