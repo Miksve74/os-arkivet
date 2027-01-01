@@ -37,6 +37,9 @@ function check(category,text,expected,opts={}){
 check('exact','Hur många medaljer har Michael Phelps?',['28 medaljer','23 guld, 3 silver, 2 brons'])
 check('exact','Hur många medaljer har Sarah Sjostrom?',['6 medaljer','3 guld, 2 silver, 1 brons'])
 check('exact','Hur många medaljer har Marit Bjorgen?',['15 medaljer','8 guld, 4 silver, 3 brons'])
+// Reviewed used names must display correctly while the exact full source names still resolve.
+check('exact','Hur många medaljer har Thomas Lars Wassberg?',['Thomas Wassberg','4 medaljer','4 guld'])
+check('exact','Hur många medaljer har Jan Ingemar Stenmark?',['Ingemar Stenmark','3 medaljer','2 guld, 0 silver, 1 brons'])
 for(const [term,name,fact] of [
  ['Phelps','Michael Phelps','28 medaljer'],['Björgen','Marit Bjørgen','15 medaljer'],['Sjöström','Sarah Sjöström','6 medaljer'],
  ['Svan','Gunde Svan','6 medaljer'],['Kalla','Charlotte Kalla','9 medaljer'],
@@ -67,7 +70,7 @@ assert.equal(result.status,'ok');assert.match(result.message,/Sarah Sjöström: 
 check('wordOrder','2024, hur många medaljer tog Sverige?',['11 medaljer'])
 check('wordOrder','2024 hur många medaljer tog Sverige i friidrott?',['1 guld, 0 silver, 0 brons'])
 a=check('rank','Vilken idrottare har flest silver från Sverige i längdskidor?',['Charlotte Kalla','6 silver'])
-a=check('rank','Och guld?',['Sixten Jernberg','4 guld','Gunde Svan','Thomas Lars Wassberg'],{previous:a.q})
+a=check('rank','Och guld?',['Sixten Jernberg','4 guld','Gunde Svan','Thomas Wassberg'],{previous:a.q})
 check('rank','Och Norge?',['Johannes Klæbo','11 guld'],{previous:a.q})
 check('race','Jämför vinnartiderna på damernas 100 meter 2020 och 2024',['Elaine Thompson-Herah','Julien Alfred','0,11'])
 check('race','Vem vann damernas 100 meter 2024?',['Julien Alfred'])
