@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "emma-coburn-fueling-forward": ["Emma Coburn om hinderlöpning, tävlingsnerver och kost vid OS","The Fueling Forward Podcast · Maddie Alm · RSS.com","Emma Coburn on steeplechase, race-day nerves and nutrition at the Olympics"],
+  "chandra-crawford-matt-schichter-2010": ["Chandra Crawford om sprintguldet i Turin och vägen mot Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Chandra Crawford on sprint gold in Turin and the road to Vancouver 2010"],
+  "jeff-pain-matt-schichter-2010": ["Jeff Pain om skeleton, OS-silvret i Turin och Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Jeff Pain on skeleton, Olympic silver in Turin and Vancouver 2010"],
+  "stefan-read-matt-schichter-2010": ["Stefan Read om backhoppningen och uppladdningen inför Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Stefan Read on ski jumping and preparing for Vancouver 2010"],
   "mellisa-hollingsworth-matt-schichter-2010": ["Mellisa Hollingsworth om OS-bronset i Turin och vägen mot Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Mellisa Hollingsworth on Olympic bronze in Turin and the road to Vancouver 2010"],
   "pierre-lueders-matt-schichter-2010": ["Pierre Lueders om bobkarriären och OS på hemmaplan 2010","Matt Schichter Interviews · Apple Podcasts","Pierre Lueders on his bobsleigh career and the home Olympics in 2010"],
   "zina-kocher-matt-schichter-2010": ["Zina Kocher inför OS i Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Zina Kocher ahead of the Vancouver 2010 Olympics"],
