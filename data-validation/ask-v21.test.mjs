@@ -63,7 +63,7 @@ const source=process.env.OS_PREPARED_ROWS
 const readPart=url=>JSON.parse(gunzipSync(fs.readFileSync(root+'/'+url.replace(/^\.\//,''))))
 let rows=[],editions,medals,metadata=false
 if(source){rows=JSON.parse(fs.readFileSync(source));const index=fs.readFileSync(root+'/index.html','utf8').match(/preparedArchive=(\{[^\n]+\})/)?.[1];if(index){({editions,medals}=readPart(JSON.parse(index).metadata));metadata=true}}
-else{const index=JSON.parse(fs.readFileSync(root+'/index.html','utf8').match(/preparedArchive=(\{[^\n]+\})/)?.[1]||'null');assert.ok(index&&index.rows>=315313,'Use validated built public directory');({editions,medals}=readPart(index.metadata));metadata=true;for(const item of index.parts){const part=readPart(item.url);for(const row of part.rows)rows.push(Object.fromEntries(part.keys.map((k,i)=>[k,row[i]])))}assert.equal(rows.length,index.rows)}
+else{const index=JSON.parse(fs.readFileSync(root+'/index.html','utf8').match(/preparedArchive=(\{[^\n]+\})/)?.[1]||'null');assert.ok(index&&index.rows===315287,'Use validated built public directory');({editions,medals}=readPart(index.metadata));metadata=true;for(const item of index.parts){const part=readPart(item.url);for(const row of part.rows)rows.push(Object.fromEntries(part.keys.map((k,i)=>[k,row[i]])))}assert.equal(rows.length,index.rows)}
 if(!editions)editions=[...new Map(rows.map(r=>[r.year+'|'+r.season,{year:r.year,season:r.season,city:r.city}])).values()]
 const people=new Map()
 for(const r of rows){const id='id:'+(r.canonicalAthleteId||r.id);if(!people.has(id))people.set(id,{id,name:r.name,records:[]});people.get(id).records.push(r)}

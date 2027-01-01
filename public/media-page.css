@@ -1,14 +1,14 @@
-#media-page{color:#0b203b;font:16px/1.45 Arial,sans-serif;background:#fff}
+#media-page{--media-gutter:clamp(16px,3vw,42px);color:#0b203b;font:16px/1.45 Arial,sans-serif;background:#fff}
 #media-page[hidden],#media-page [hidden]{display:none!important}
 #media-page *{box-sizing:border-box}
-#media-page .media-hero{position:relative;display:flex;align-items:center;min-height:clamp(240px,34vw,460px);background:#091e35 url('./media-banner.webp') center/cover no-repeat;color:#fff;padding:clamp(24px,5vw,80px);isolation:isolate;overflow:hidden}
+#media-page .media-hero{position:relative;display:flex;align-items:center;width:calc(100% - var(--media-gutter) - var(--media-gutter));max-width:calc(1500px - var(--media-gutter) - var(--media-gutter));margin:0 auto;border-radius:0;min-height:clamp(240px,34vw,460px);background:#091e35 url('./media-banner.webp') center/cover no-repeat;color:#fff;padding:clamp(24px,5vw,80px);isolation:isolate;overflow:hidden}
 #media-page .media-hero-motion{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:-2;pointer-events:none;transition:opacity .2s ease}
 @media(prefers-reduced-motion:reduce){#media-page .media-hero-motion{display:none!important}}
 #media-page .media-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,20,37,.9),rgba(5,20,37,.35) 52%,transparent 80%);z-index:-1}
 #media-page .media-hero h1{font-family:OSDisplay,Arial,sans-serif;text-transform:uppercase;font-size:clamp(58px,9vw,132px);line-height:.95;color:#fff;margin:0 0 16px}
 #media-page .media-hero p{font-size:clamp(16px,2.1vw,25px);max-width:360px;line-height:1.35;margin:0;font-weight:600}
 #media-page .media-ai{position:absolute;bottom:10px;right:14px;background:#0a1c30d9;padding:3px 7px;border-radius:3px;font-size:11px}
-#media-page .media-content{max-width:1500px;margin:auto;padding:26px clamp(16px,3vw,42px) 48px}
+#media-page .media-content{max-width:1500px;margin:auto;padding:26px var(--media-gutter) 48px}
 #media-page button,#media-page select,#media-page input{font:inherit;color:inherit}
 #media-page button{cursor:pointer}
 #media-page button:focus-visible,#media-page select:focus-visible,#media-page input:focus-visible{outline:3px solid #1976cf;outline-offset:3px}

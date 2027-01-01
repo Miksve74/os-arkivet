@@ -70,6 +70,7 @@ python3 name-audit/test_promote.py
 python3 name-audit/swedish-used-name-review.py --selftest
 node results-pipeline/import.cjs --selftest
 node identity-agent/test.cjs
+node data-validation/identity-curling-mixed-2026.test.mjs
 node identity-agent/delegation.test.cjs
 node data-validation/delegations.test.cjs
 node data-validation/countries.test.mjs

@@ -20,7 +20,7 @@ for chunk in m['parts']:
  assert hashlib.sha256(b).hexdigest()==p.name.split('.')[0]
  d=json.loads(gzip.decompress(b));assert len(d['rows'])==chunk['rows'];assert all(len(r)==len(d['keys']) for r in d['rows'])
  counts.append(len(d['rows']))
-assert sum(counts)==315313
+assert sum(counts)==315287
 print('INDEPENDENT DECODED ARCHIVE ROWS',sum(counts),flush=True)
 coverage=json.loads(Path('public/results-coverage.json').read_text())
 assert len(coverage['events'])==7041 and sum(e[4] for e in coverage['events'])==311132
@@ -46,6 +46,12 @@ with sync_playwright() as pw:
    page.wait_for_function("(n)=>(document.querySelectorAll('.media-card').length+(document.body.firstElementChild?.shadowRoot?.querySelectorAll('.media-card').length||0))===n",arg=media_count,timeout=60000)
    expect(page.locator('.media-content')).to_be_visible()
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(w,lang,'media overflow')
+   hero=page.locator('.media-hero');grid=page.locator('.media-grid');tabs=page.locator('.media-tabs')
+   expect(hero).to_be_visible();expect(grid).to_be_visible();expect(tabs).to_be_visible()
+   hb=hero.bounding_box();gb=grid.bounding_box();tb=tabs.bounding_box()
+   assert max(abs(hb['x']-gb['x']),abs(hb['width']-gb['width']),abs(hb['x']-tb['x']),abs(hb['width']-tb['width']))<=1,(w,lang,hb,gb,tb)
+   assert hero.evaluate("(h)=>['borderTopLeftRadius','borderTopRightRadius','borderBottomLeftRadius','borderBottomRightRadius'].every(k=>getComputedStyle(h)[k]==='0px')"),(w,lang,'media hero corners')
+
    search=page.locator('.media-content input[type=search]').first
    search.fill('Jakob Fuglsang')
    expect(page.locator('.media-card')).to_have_count(1)
