@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "oliver-zeidler-rowingcast": ["Oliver Zeidler om vägen från simning till världstoppen i rodd","RowingCast · Xavier Aniton & Cory Henderson · RSS.com","Oliver Zeidler on his journey from swimming to world-class rowing"],
+  "craig-heap-misbehave": ["Craig Heap om gymnastikkarriären, OS och uthållighet","Misbehave · Laura Weaving & Sarah Callender · RSS.com","Craig Heap on his gymnastics career, the Olympics and resilience"],
+  "danny-casper-inside-curling": ["Danny Casper om curlingkarriären och OS i Milano Cortina","Inside Curling with Kevin Martin & Jim Jerome · Acast","Danny Casper on his curling career and the Milano Cortina Olympics"],
+  "megan-rapinoe-design-matters": ["Megan Rapinoe om fotbollskarriären, OS och VM","Design Matters with Debbie Millman · Acast","Megan Rapinoe on her football career, the Olympics and the World Cup"],
   "jason-myslicki-matt-schichter-2010": ["Jason Myslicki om nordisk kombination och OS på hemmaplan 2010","Matt Schichter Interviews · Apple Podcasts","Jason Myslicki on Nordic combined and the home Olympics in 2010"],
   "conner-mantz-from-the-logo": ["Conner Mantz om maraton, OS i Paris och mental uthållighet","From The Logo with Jimmer Fredette · RSS.com","Conner Mantz on the marathon, the Paris Olympics and mental resilience"],
   "james-ellington-champ-contender": ["James Ellington om sprintkarriären, OS-stafetten i Rio och vägen tillbaka","The Champ & Contender Podcast · Joseph J Jones & Fabian Collymore · RSS.com","James Ellington on his sprint career, the Rio Olympic relay and his comeback"],
