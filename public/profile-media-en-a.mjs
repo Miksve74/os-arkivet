@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "janel-jorgensen-lisa-wexler": ["Janel Jorgensen om OS-silvret och arbetet för cancerforskning","The Lisa Wexler Show · Acast","Janel Jorgensen on her Olympic silver and supporting cancer research"],
+  "jacob-peters-propulsion-swimming": ["Jacob Peters om OS och vägen vidare mot kortbane-VM","Propulsion Swimming Podcast · Acast","Jacob Peters on the Olympics and preparing for the short-course worlds"],
   "matt-lindland-wrestling-mindset": ["Matt Lindland om grekisk-romersk brottning och rollen som tränare","Wrestling Mindset · Acast","Matt Lindland on Greco-Roman wrestling and his role as a coach"],
   "mike-zadick-wrestling-mindset": ["Mike Zadick om brottarkarriären, familjelivet och ledarskap","Wrestling Mindset · Acast","Mike Zadick on his wrestling career, family life and leadership"],
   "jden-cox-wrestling-mindset": ["J’den Cox om att övervinna rädsla och vägen genom elitbrottningen","Wrestling Mindset · Acast","J’den Cox on overcoming fear and his career in elite wrestling"],
