@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "sonke-rothenberger-horse-podcast": ["Sönke Rothenberger om dressyr, Cosmo och vägen till toppen","The Horse Podcast · Rebecca Ashton · Apple Podcasts","Sönke Rothenberger on dressage, Cosmo and the road to the top"],
+  "anders-jarryd-linus-pa-baslinjen": ["Anders Järryd om 59 dubbeltitlar med 19 olika partners","Linus på baslinjen · Apple Podcasts","Anders Järryd on winning 59 doubles titles with 19 different partners"],
+  "samuel-pahlsson-kempis-corner": ["Samuel Påhlsson om vägen till OS-guld och Stanley Cup","Kempis Corner · Peter Kempe · Apple Podcasts","Samuel Påhlsson on the road to Olympic gold and the Stanley Cup"],
+  "lars-ivarsson-vasteras-ik": ["Lars Ivarsson om hockeykarriären och livet som ledare","Västerås IK · Apple Podcasts","Lars Ivarsson on his ice hockey career and life as a coach"],
   "heather-oreilly-us-soccer-hall-of-fame": ["Heather O’Reilly om OS, VM och invalet i fotbollens Hall of Fame","U.S. Soccer Podcast · U.S. Soccer · Apple Podcasts","Heather O’Reilly on the Olympics, World Cup and Hall of Fame induction"],
   "darrell-pace-easton-archery": ["Darrell Pace om sin OS-karriär och ett liv inom bågskytte","Easton Archery Podcast · Apple Podcasts","Darrell Pace on his Olympic career and a life in archery"],
   "cindy-parlow-cone-adweek": ["Cindy Parlow Cone om vägen till ordförandeposten och lika villkor inom amerikansk fotboll","Adweek’s Most Powerful Women in Sports · Acast","Cindy Parlow Cone on her path to U.S. Soccer president and equal pay"],
