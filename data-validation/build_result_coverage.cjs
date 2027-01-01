@@ -15,7 +15,10 @@ function collect(html,read,index=[]){
    const first=e.rows.find(r=>r.rank===1&&r.status==='OK')
    const winner=first?.historicalTeam?.name||(first?.teamSize?first.noc:first?.name||'')
    const mark=first?.time?first.time.replace('.',','):first?.score!=null?String(first.score).replace('.',',')+(e.resultProfile==='athens-1896-athletics'||e.resultLabel==='Höjd (m)'?' m':e.resultLabel==='Vikt (kg)'?' kg':e.resultLabel==='Distans (km)'?' km':e.resultProfile==='tokyo-2020-golf'&&e.resultLabel==='Slag'?' slag':e.resultProfile==='tokyo-2020-equestrian'&&e.resultLabel==='Poäng (%)'?' %':e.resultProfile==='paris-2024-verified'?({'Slag':' slag','Poäng (%)':' %','Meter':' m','Kilo':' kg'}[e.resultLabel]||' p'):' p'):''
-   index.push({year:d.year,season:d.season,id:d.year+'-'+d.season,sport:d.sport,event:e.event,title:e.title||e.event,date:e.date||'',count:e.rows.length,winner,mark})
+   // Presentation metadata only: the displayed winner is the very same certified
+   // first OK row used above. Never infer a country from an athlete's name.
+   const winnerNoc=first?.historicalTeam?.noc||first?.noc||'';
+   index.push({year:d.year,season:d.season,id:d.year+'-'+d.season,sport:d.sport,event:e.event,title:e.title||e.event,date:e.date||'',count:e.rows.length,winner,mark,...(/^[A-Z]{3}$/.test(winnerNoc)?{winnerNoc}:{}),...(first?.historicalTeam||first?.teamSize?{winnerTeam:true}:{})})
    const item=[d.year,d.season,d.sport,e.event,e.rows.length];
    assert(!seen.has(keyOf(item)),'duplicate event: '+e.event);
    seen.add(keyOf(item));events.push(item);
@@ -52,8 +55,11 @@ function selfTest(){
  const data={schema:1,year:'1924',season:'Winter',sport:'Cross Country Skiing',events:[{event:'18 km',rows:[{},{}]}]};
  assert.deepEqual(collect('const resultFiles={"1924|Winter|Cross Country Skiing":"./results/test.json"};',()=>JSON.stringify(data)),[['1924','Winter','Cross Country Skiing','18 km',2]]);
  assert.throws(()=>collect('const resultFiles={"1924|Winter|Cross Country Skiing":"./results/test.json"};',()=>JSON.stringify({...data,events:[...data.events,...data.events]})));
+ const scoped={schema:1,year:'1924',season:'Winter',sport:'Cross Country Skiing',events:[{event:'18 km',rows:[{rank:1,status:'OK',name:'Winner',noc:'NOR',time:'25:00.0'},{rank:2,status:'OK',noc:'SWE'}]},{event:'50 km',rows:[{rank:1,status:'DSQ',name:'Wrong',noc:'ZZZ'},{rank:1,status:'OK',name:'Right',noc:'FIN'}]},{event:'Relay',rows:[{rank:1,status:'OK',noc:'MIX',historicalTeam:{noc:'URS',name:'Historical team'}}]}]};
+ const idx=[];collect('const resultFiles={"1924|Winter|Cross Country Skiing":"./results/test.json"};',()=>JSON.stringify(scoped),idx);
+ assert.deepEqual(idx.map(r=>[r.winner,r.winnerNoc,r.winnerTeam||false]),[['Winner','NOR',false],['Right','FIN',false],['Historical team','URS',true]]);
  const aged=snapshot([a,b],corrected,'2027-01-06T21:00:00Z','e');assert.equal(aged.history.length,0);
- console.log('RESULT COVERAGE: 7 tests passed');
+ console.log('RESULT COVERAGE: 8 tests passed; winner flags derive only from exact certified first OK row');
 }
 if(require.main===module){
  selfTest();

@@ -1,0 +1,161 @@
+/* MedalScope statistics: presentation scoped to new standalone views. */
+#statistics-page[hidden]{display:none!important}
+#statistics-page{--stat-ink:#12233e;--stat-navy:#142c4d;--stat-rule:#dfe5ec;--stat-soft:#edf2f7;--stat-text:#64788f;box-sizing:border-box;max-width:1370px;margin:0 auto;padding:clamp(20px,3vw,36px) max(3vw,12px) 34px;color:var(--stat-ink);font:16px/1.35 Arial,sans-serif;background:white;min-width:0}
+#statistics-page *{box-sizing:border-box;min-width:0}
+#statistics-page button,#statistics-page select,#statistics-page input{font:inherit;color:inherit;margin:0}
+#statistics-page button{cursor:pointer;background:none;border:0;border-radius:4px;padding:0;min-height:44px}
+#statistics-page button:focus-visible,#statistics-page select:focus-visible,#statistics-page input:focus-visible,#statistics-page summary:focus-visible{outline:2px solid #1a78cf;outline-offset:3px}
+#statistics-page [hidden]{display:none!important}
+#statistics-page .stat-title{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 20px}
+#statistics-page .stat-title h1{font:750 clamp(28px,4.2vw,40px)/1.08 Arial,sans-serif;letter-spacing:-.045em;color:var(--stat-ink);text-transform:none;margin:0}
+#statistics-page .stat-segment{display:inline-flex;align-items:stretch;gap:3px;padding:4px;background:#edf2f7;border:1px solid #dce5ef;border-radius:7px;max-width:100%;margin:0 0 16px}
+#statistics-page .stat-title .stat-segment{margin:0}
+#statistics-page .stat-segment button{font:650 clamp(13px,1.5vw,16px)/1.15 Arial,sans-serif;padding:9px clamp(10px,2vw,22px);min-height:44px;white-space:normal;color:#526881;flex:1}
+#statistics-page .stat-segment button[aria-pressed=true]{background:var(--stat-navy);color:white}
+#statistics-page .stat-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
+#statistics-page .stat-filter-grid[data-columns="4"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+#statistics-page .stat-field{display:flex;flex-direction:column;gap:6px;margin:0}
+#statistics-page .stat-field-label{font:650 13px/1.25 Arial,sans-serif;color:var(--stat-text)}
+#statistics-page select,#statistics-page input{appearance:none;-webkit-appearance:none;height:46px;min-height:46px;max-height:46px;width:100%;min-width:0;border:1px solid #cbd6e3;border-radius:5px;background-color:white;box-shadow:none;padding:0 14px;font:600 16px/1.2 Arial,sans-serif}
+#statistics-page select{padding-right:29px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2312233e' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:14px}
+#statistics-page .stat-inline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 15px}
+#statistics-page .stat-search{width:min(44%,450px);position:relative;display:flex;align-items:center}
+#statistics-page .stat-search input{font-weight:500;padding-left:40px}
+#statistics-page .stat-search-icon{position:absolute;left:13px;width:20px;height:20px;color:#75869a;pointer-events:none}
+#statistics-page .stat-search-icon svg{width:20px;height:20px}
+#statistics-page .stat-inline .stat-link{margin-left:auto;color:#536d8b;font-size:14px;font-weight:650;padding:0 7px;white-space:nowrap}
+#statistics-page .stat-content{display:grid;gap:16px}
+#statistics-page .stat-table-wrap{border:1px solid var(--stat-rule);border-radius:6px;overflow:auto;max-width:100%;background:white}
+#statistics-page .stat-table{border-collapse:collapse;table-layout:auto;margin:0;width:100%;font-variant-numeric:tabular-nums;color:var(--stat-ink);background:white}
+#statistics-page .stat-table th,#statistics-page .stat-table td{padding:7px 12px;vertical-align:middle;border:0;text-align:left;background:white;color:inherit}
+#statistics-page .stat-table thead th{height:48px;color:white;background:var(--stat-navy);font-weight:700;font-size:14px;text-transform:none;white-space:normal}
+#statistics-page .stat-table tbody tr:not(:last-child)>*{border-bottom:1px solid #e6ebf0}
+#statistics-page .stat-table tbody tr:hover>*{background:#f7f9fc}
+#statistics-page .stat-table td{height:48px;font-weight:600}
+#statistics-page .stat-table .stat-rank{color:#65758a;font-weight:550;width:44px;text-align:center;padding-left:7px;padding-right:7px}
+#statistics-page .stat-table th.stat-rank{color:#d6e0ec}
+#statistics-page .stat-table .stat-number{text-align:right;white-space:nowrap;width:clamp(55px,9%,90px);font-variant-numeric:tabular-nums;padding-right:clamp(8px,1.3vw,15px)}
+#statistics-page .stat-table .stat-total{background:#eff4f9;font-weight:800}
+#statistics-page .stat-table thead .stat-total{background:#223c5b}
+#statistics-page .stat-sort{display:inline-flex;align-items:center;justify-content:flex-end;gap:4px;color:white;min-height:36px;width:100%}
+#statistics-page .stat-sort:hover{background:#203e5e}
+#statistics-page .stat-sort-arrow{font-size:13px;color:#e5c46e}
+#statistics-page .stat-medal-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;vertical-align:middle}
+#statistics-page .stat-medal-icon img{width:26px;height:26px;object-fit:contain;display:block}
+#statistics-page .stat-medal-icon img+img{margin-left:-8px}
+#statistics-page .stat-country,#statistics-page .stat-person{width:100%;display:flex;align-items:center;text-align:left;gap:11px;color:var(--stat-ink);font-weight:700;line-height:1.15;min-height:44px;background:none}
+#statistics-page .stat-country:hover,#statistics-page .stat-person:hover,#statistics-page .stat-medal-value:hover{text-decoration:underline;text-underline-offset:2px}
+#statistics-page .stat-country-name{display:flex;align-items:center;gap:12px}
+#statistics-page .stat-country-name strong{overflow-wrap:anywhere}
+#statistics-page .stat-flag{display:inline-flex;flex:none;align-items:center;line-height:0}
+#statistics-page .stat-flag .flag{margin:0!important;vertical-align:middle;flex:none;width:34px!important;height:24px!important}
+#statistics-page .stat-flag .flag .flag-silk{width:100%!important;height:100%!important;display:inline-flex!important;line-height:0}
+#statistics-page .stat-flag .flag img{width:100%!important;height:100%!important;display:block!important;object-fit:contain;margin:0!important}
+#statistics-page .stat-person{gap:9px;font-size:15px}
+#statistics-page .stat-photo{width:38px;height:38px;flex:none;display:inline-flex;align-items:center;justify-content:center;background:#edf2f7;border-radius:4px;overflow:hidden}
+#statistics-page .stat-photo:empty:before{content:'';display:block;width:17px;height:18px;background:#adbccc;clip-path:polygon(25% 0,75% 0,75% 42%,100% 70%,100% 100%,0 100%,0 70%,25% 42%);border-radius:50% 50% 15% 15%}
+#statistics-page .stat-photo img{width:100%;height:100%;object-fit:cover}
+#statistics-page .stat-person-copy{display:grid;gap:3px}
+#statistics-page .stat-person-copy strong{overflow-wrap:anywhere}
+#statistics-page .stat-person-meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap;color:#718096;font:500 12px/1.2 Arial,sans-serif}
+#statistics-page .stat-person-meta .stat-flag .flag{width:20px!important;height:14px!important}
+#statistics-page .stat-medal-value{font-weight:650;width:100%;text-align:right;color:var(--stat-ink);min-height:44px}
+#statistics-page .stat-table-footer{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+#statistics-page .stat-more{min-height:44px;border:1px solid #cbd6e3;border-radius:5px;padding:9px 16px;font-weight:700;font-size:14px;color:#1b3d63;white-space:nowrap;background:white;margin-left:auto}
+#statistics-page .stat-info{font-size:13px;color:#66798f;max-width:680px}
+#statistics-page .stat-info summary{cursor:pointer;min-height:36px;line-height:1.3;padding:10px 0}
+#statistics-page .stat-info p,#statistics-page .stat-info ul{margin:4px 0 10px;overflow-wrap:anywhere}
+#statistics-page .stat-info li{margin:5px 0}
+#statistics-page .stat-empty{padding:28px 14px!important;color:#64788f;text-align:center!important;font-weight:500}
+#statistics-page .stat-compare-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#statistics-page .stat-compare-pick{border:1px solid #dce5ef;border-radius:6px;padding:clamp(12px,2vw,22px);display:flex;align-items:center;gap:12px;min-height:88px}
+#statistics-page .stat-compare-pick>.stat-flag .flag{width:46px!important;height:32px!important}
+#statistics-page .stat-compare-pick .stat-field{flex:1}
+#statistics-page .stat-compare-pick select{border:0;padding:0 22px 0 0;background-position:right 4px center;height:44px;font:700 clamp(16px,2vw,20px)/1.2 Arial,sans-serif}
+#statistics-page .stat-compare-pick .stat-field-label{font-size:11px}
+#statistics-page .stat-compare-total{flex:none;display:grid;justify-items:end;font-variant-numeric:tabular-nums}
+#statistics-page .stat-compare-total strong{font:750 clamp(22px,3vw,32px)/1 Arial,sans-serif;letter-spacing:-.03em}
+#statistics-page .stat-compare-total span{font-size:12px;color:#78899d;margin-top:3px}
+#statistics-page .stat-comparison-chart,#statistics-page .stat-trend{border:1px solid #dce5ef;border-radius:6px;padding:clamp(14px,2.4vw,25px)}
+#statistics-page .stat-comparison-chart h2,#statistics-page .stat-chart-head h2{margin:0 0 14px;font:750 clamp(20px,2.5vw,25px)/1.1 Arial,sans-serif;letter-spacing:-.035em;text-transform:none}
+#statistics-page .stat-compare-legend,#statistics-page .stat-chart-legend{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 20px;font-size:13px;color:#536980}
+#statistics-page .stat-compare-legend span,#statistics-page .stat-chart-legend span{display:inline-flex;align-items:center;gap:6px}
+#statistics-page .stat-dot,#statistics-page .stat-trend-color{width:10px;height:10px;border-radius:50%;display:inline-block}
+#statistics-page .stat-series-0{background:#183b64}
+#statistics-page .stat-series-1{background:#ae5d56}
+#statistics-page .stat-bar-row{display:grid;grid-template-columns:75px minmax(0,1fr);align-items:center;gap:16px;margin:14px 0;font-size:15px}
+#statistics-page .stat-bar-pair{display:grid;gap:7px}
+#statistics-page .stat-bar-track{height:23px;background:#f0f3f6;border-radius:3px;position:relative;display:flex;align-items:center}
+#statistics-page .stat-bar{height:100%;border-radius:3px;display:flex;justify-content:flex-end;align-items:center;color:white;min-width:0}
+#statistics-page .stat-bar-number{font-variant-numeric:tabular-nums;font:700 13px/1 Arial,sans-serif;margin:0 7px}
+#statistics-page .stat-small-bar .stat-bar-number{color:var(--stat-ink);flex:none}
+#statistics-page .stat-compare-axis{margin:8px 0 20px 91px;display:flex;justify-content:space-between;color:#8090a2;font-size:12px;font-variant-numeric:tabular-nums}
+#statistics-page .stat-comparison-summary{border-top:1px solid #e5ebf1;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:#526a85;font-size:14px}
+#statistics-page .stat-comparison-summary strong{font-size:17px;color:#183858;text-align:right}
+#statistics-page .stat-history-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#statistics-page .stat-history-fact{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 8px;padding:12px;background:#edf3f8;border-radius:5px}
+#statistics-page .stat-history-fact strong{font-size:clamp(18px,3vw,31px);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+#statistics-page .stat-history-fact>span:last-child{grid-column:2;font-size:12px;font-weight:600;color:#627891}
+#statistics-page .stat-best{margin:0;color:#6b7c91;font-size:14px}
+#statistics-page .stat-best strong{color:var(--stat-ink)}
+#statistics-page .stat-chart-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#statistics-page .stat-chart-head .stat-segment{margin:0 0 12px}
+#statistics-page .stat-color-g{background:#ba9651}#statistics-page .stat-color-s{background:#a3b1c0}#statistics-page .stat-color-b{background:#916c59}
+#statistics-page .stat-trend-rail{display:flex;align-items:stretch;gap:6px;overflow:auto;padding:2px 2px 10px;scrollbar-color:#b9c9d8 #eef2f6}
+#statistics-page .stat-column{display:grid;grid-template-rows:25px 155px 18px 16px;align-items:center;justify-items:center;flex:0 0 52px;font:600 12px/1 Arial,sans-serif;border:1px solid transparent;padding:4px 2px;color:#354e6e}
+#statistics-page .stat-column[aria-pressed=true]{background:#eef3f8;border-color:#c5d4e4}
+#statistics-page .stat-stack{height:100%;width:26px;display:flex;flex-direction:column-reverse;justify-content:flex-start;background:#f0f3f7;border-radius:3px 3px 0 0;overflow:hidden}
+#statistics-page .stat-stack span{display:block;width:100%;flex:none}
+#statistics-page .stat-column>small{font-size:10px;color:#78899b}
+#statistics-page .stat-chart-readout{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;border-top:1px solid #e2e8ef;padding-top:13px;font-size:13px;color:#5e7289}
+#statistics-page .stat-chart-readout strong{color:#193858;font-size:15px}
+@media(max-width:720px){
+ #statistics-page .stat-filter-grid,#statistics-page .stat-filter-grid[data-columns="4"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #statistics-page .stat-search{width:min(74%,400px)}
+ #statistics-page .stat-inline:not(:has(.stat-link:not([hidden]))) .stat-search{width:100%}
+ #statistics-page .stat-filter-grid[data-columns="3"] .stat-field:last-child{grid-column:1/-1}
+ #statistics-page .stat-table th,#statistics-page .stat-table td{padding-left:6px;padding-right:6px;font-size:14px}
+ #statistics-page .stat-table .stat-number{width:54px;padding-right:6px}
+ #statistics-page .stat-table .stat-rank{width:29px;padding-left:4px;padding-right:4px}
+ #statistics-page .stat-person{font-size:14px;gap:6px}
+ #statistics-page .stat-photo{width:32px;height:32px}
+ #statistics-page .stat-country-name{gap:7px}
+ #statistics-page .stat-flag .flag{width:25px!important;height:18px!important}
+ #statistics-page .stat-person-meta{font-size:11px;gap:4px}
+ #statistics-page .stat-person-meta .stat-flag .flag{width:17px!important;height:12px!important}
+ #statistics-page .stat-medal-icon img{width:23px;height:23px}
+ #statistics-page .stat-total .stat-medal-icon img{width:20px;height:20px}
+ #statistics-page .stat-compare-pick{gap:7px;padding:12px}
+ #statistics-page .stat-compare-pick>.stat-flag .flag{width:35px!important;height:24px!important}
+ #statistics-page .stat-history-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #statistics-page .stat-title .stat-segment{width:100%}
+ #statistics-page .stat-controls-new>.stat-segment{display:flex}
+}
+@media(max-width:460px){
+ #statistics-page{padding:18px 12px 26px}
+ #statistics-page .stat-title{gap:10px;margin-bottom:15px}
+ #statistics-page .stat-table th,#statistics-page .stat-table td{padding:6px 4px;font-size:13px}
+ #statistics-page .stat-table .stat-number{width:40px;padding-right:4px}
+ #statistics-page .stat-athletes .stat-number{width:34px}
+ #statistics-page .stat-table .stat-rank{width:22px;font-size:12px}
+ #statistics-page .stat-athletes .stat-photo{width:26px;height:26px}
+ #statistics-page .stat-person{font-size:13px;gap:5px}
+ #statistics-page .stat-person-meta{font-size:10px}
+ #statistics-page .stat-table .stat-sort{min-height:44px}
+ #statistics-page .stat-medal-icon img{width:20px;height:20px}
+ #statistics-page .stat-total .stat-medal-icon img{width:15px;height:15px}
+ #statistics-page .stat-medal-icon img+img{margin-left:-6px}
+ #statistics-page .stat-sort-arrow{font-size:9px}
+ #statistics-page .stat-country-name strong{font-size:13px}
+ #statistics-page .stat-country-name{gap:5px}
+ #statistics-page .stat-country-name .flag{width:20px!important;height:14px!important}
+ #statistics-page .stat-compare-picks{grid-template-columns:1fr;gap:8px}
+ #statistics-page .stat-compare-pick{min-height:70px}
+ #statistics-page .stat-bar-row{grid-template-columns:53px minmax(0,1fr);gap:10px;font-size:13px}
+ #statistics-page .stat-compare-axis{margin-left:63px}
+ #statistics-page .stat-compare-legend{gap:10px}
+ #statistics-page .stat-segment button{padding:9px 8px}
+ #statistics-page .stat-more{white-space:normal}
+}
+
+#statistics-page .stat-sources footer{padding:0;margin:0;font:13px/1.5 Arial,sans-serif;color:#66798f;background:white;border:0;text-align:left;overflow-wrap:anywhere}#statistics-page .stat-aux:not(:empty){margin-top:7px}

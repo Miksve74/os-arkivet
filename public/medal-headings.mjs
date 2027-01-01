@@ -49,6 +49,8 @@ function decorate(th,kind){
  }
 }
 export function decorateMedalRow(row){
+ // A view which serves its own approved art and sort indicator owns the header.
+ if(row.closest?.('table[data-medal-heading-owner]'))return;
  const cells=[...row.cells].filter(th=>th.tagName==='TH')
  const kinds=cells.map(kindOf)
  // Totalt means medals only when the same heading row contains the medal

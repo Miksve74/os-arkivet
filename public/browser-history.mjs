@@ -1,7 +1,7 @@
 // Same-document history for user-visible routes. Filter changes update a route;
 // changing pages or opening a detail creates an entry. Never trap Back at home.
 export function routeIdentity(route){
- const base=[route.page,route.page==='archive'?route.key:'',route.page==='archive'&&route.key==='sports'?route.filters?.sport||'':'',route.page==='archive'&&['nations','sweden','medals'].includes(route.key)?route.filters?.country||'':'',route.page==='results'?route.result?.event||route.result?.lopp||'':'',route.page==='media'?route.media?.item??'':''];
+ const base=[route.page,route.page==='archive'?route.key:route.page==='statistics'?route.statistics?.view||'medals':'',route.page==='archive'&&route.key==='sports'?route.filters?.sport||'':'',route.page==='archive'&&['nations','sweden','medals'].includes(route.key)?route.filters?.country||'':'',route.page==='results'?route.result?.event||route.result?.lopp||'':'',route.page==='media'?route.media?.item??'':''];
  const m=route.modal;return JSON.stringify(m?[...base,m.type,m.id||'',m.label||'',m.code||'',m.medal||'',m.sport||'',m.scope?.year||'',m.scope?.season||'',m.scope?.event||'']:base)
 }
 export function routeURL(route,{locale='sv',legacySports=false,path='/'}={}){
@@ -10,7 +10,8 @@ export function routeURL(route,{locale='sv',legacySports=false,path='/'}={}){
  if(route.modal?.type==='person')add('person',route.modal.id);
  else if(route.modal?.type==='edition')add('edition',route.modal.id);
  else if(route.page==='media')p.set('view','media');
- else if(route.page==='results'){p.set('view','results');for(const k of ['edition','sport','event','lopp'])add(k,route.result?.[k])}
+ else if(route.page==='results'){p.set('view','results');for(const k of ['edition','sport','event','lopp','season','sort'])add(k,route.result?.[k]);if(route.result?.explicitAll)add('all','1')}
+ else if(route.page==='statistics'){const f=route.statistics||{};add('view',f.view||'medals');add('year',f.year||'all');for(const k of ['season','sport','nation','order','direction','countryA','countryB','gameA','gameB','chart','selectedGame'])add(k,f[k])}
  else if(route.page==='archive'){
   const f=route.filters||{};
   if(route.key==='world'){p.set('world','1');add('game',route.worldGame)}

@@ -83,6 +83,8 @@ node data-validation/list-portraits.test.mjs
 node data-validation/exact-reviewed-portrait.test.mjs
 node data-validation/home_profile_edition.test.mjs
 node data-validation/browser-history.test.mjs
+node data-validation/navigation.test.mjs
+node data-validation/statistics-premium.test.mjs
 node tests/locale-labels.test.mjs
 node tests/english-history.test.mjs
 node tests/english-editorial.test.mjs

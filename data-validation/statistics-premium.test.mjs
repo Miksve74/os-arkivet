@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {rankStatistics,normalizeStatisticsState,statisticsYears,cumulativeHistory,statisticsKey} from '../public/statistics-premium.mjs';
+import {sections,sectionOf,activeTab,initialNavigation} from '../public/navigation.mjs';
+import {setLocale} from '../public/i18n.mjs';
+const a={noc:'USA',name:'USA',g:1248,s:1024,b:898,total:3170},b={noc:'NOR',name:'Norge',g:230,s:201,b:188,total:619},c={noc:'SWE',name:'Sverige',g:228,s:243,b:256,total:727},zero={noc:'ZZZ',name:'No medals',g:0,s:0,b:0,total:0};
+const rows=[a,b,c,zero],snapshot=JSON.stringify(rows);
+assert.deepEqual(rankStatistics(rows).map(r=>[r.noc,r.rank]),[['USA',1],['NOR',2],['SWE',3]]);
+assert.deepEqual(rankStatistics(rows,'total').map(r=>[r.noc,r.rank]),[['USA',1],['SWE',2],['NOR',3]]);
+assert.deepEqual(rankStatistics(rows,'s').map(r=>r.noc),['USA','SWE','NOR']);
+assert.deepEqual(rankStatistics(rows,'b',1).map(r=>r.noc),['NOR','SWE','USA']);
+assert.equal(JSON.stringify(rows),snapshot,'raw rows must not mutate');
+assert.deepEqual(rankStatistics([{...a,noc:'A',name:'A'},{...a,noc:'B',name:'B'},c]).map(x=>x.rank),[1,1,3]);
+assert.equal(statisticsKey('board'),'medals');assert.equal(statisticsKey('stats'),'history');assert.equal(statisticsKey('unknown'),'medals');
+const s=normalizeStatisticsState({view:'rankings',year:'2026',season:'Winter',sport:'Cross Country Skiing',nation:'SWE',limit:40,order:'total',query:'Svan',direction:1});
+assert.deepEqual([s.view,s.year,s.season,s.sport,s.nation,s.limit,s.order,s.query,s.direction],['rankings','2026','Winter','Cross Country Skiing','SWE',40,'total','Svan',1]);
+assert.equal(normalizeStatisticsState({year:'bad',season:'no',limit:-1,order:'bad'},{year:'2026'}).year,'');
+assert.equal(normalizeStatisticsState({year:'',limit:5},{year:'2026'}).year,'');
+const games=[{year:'1956',season:'Summer',city:'Melbourne'},{year:'1956',season:'Summer',city:'Stockholm'},{year:'1956',season:'Winter',city:'Cortina'},{year:'2024',season:'Summer',city:'Paris'},{year:'2026',season:'Winter',city:'Milano Cortina'}];
+assert.deepEqual(statisticsYears(games,'Winter'),[['2026','2026 · Milano Cortina'],['1956','1956 · Cortina']]);
+assert.deepEqual(statisticsYears(games,'Summer'),[['2024','2024 · Paris'],['1956','1956']]);
+const history=[{year:'1980',g:1,s:2,b:3,total:6},{year:'1984',g:2,s:1,b:0,total:3}];assert.deepEqual(cumulativeHistory(history).map(r=>[r.g,r.s,r.b,r.total]),[[1,2,3,6],[3,3,3,9]]);assert.equal(history[1].total,3);
+assert.equal(sections.results.length,3);for(const key of ['medals','rankings','board','history','comparisons','compare-games'])assert.equal(sectionOf(key),'results');assert.equal(activeTab('rankings'),'medals');assert.equal(activeTab('comparisons'),'history');
+for(const lang of ['sv','en']){
+ setLocale(lang,{reload:false});const i=initialNavigation(new URLSearchParams('view=rankings&year=2026&nation=SWE&season=Winter&order=total'));
+ assert.deepEqual(i,{key:'rankings',scope:{statistics:{nation:'SWE',year:'2026',season:'Winter',order:'total'}}});
+}
+const js=readFileSync('public/premium.js','utf8'),result=readFileSync('public/result-page.mjs','utf8');
+assert(js.includes("athletes:filters=>rankOlympians(personList,filters,'gold')"));
+assert(js.includes('aggregateSportAwards(sportData(sport)?.awards||[]'));
+assert(js.includes('historyRows(medals,country,season,year)'));
+assert(js.includes('statisticsAwardScope=modal.statisticsScope'));
+assert(result.includes('loadResults(row.year,row.season,row.sport)'));
+assert(result.includes('e=data.events.find(x=>x.event===row.event)'));
+assert(result.includes("if(edition==='1956-Equestrian')"));
+assert(result.includes("feature.onclick"));assert(result.includes('replayCard(panel,clip)'));
+console.log('PASS three statistics routes, exact immutable ranking/medal sources and ties, season/year filters, legacy deep links and cumulative history, source-preserving result catalogue');
