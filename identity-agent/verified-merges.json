@@ -20742,6 +20742,22 @@
         {
           "url": "https://results.worldcurling.org/Person/Details/5564",
           "evidence": "World Curling confirms athlete competed in 2014, 2018 and 2022 under Switzerland; bronze 2018."
+        },
+        {
+          "url": "https://worldcurling.org/2026/02/mico2026-men-bronze/",
+          "evidence": "World Curling confirms same Swiss athlete on bronze-medal 2026 team."
+        },
+        {
+          "url": "https://www.swissolympic.ch/fr/a-propos-de-swiss-olympic/news-medias/communiques-de-presse/2025/Erste-Olympia-Selektionen--Die-Schweizer-Curling-Teams-f-r-Milano-Cortina-2026-sind-bekannt",
+          "evidence": "Swiss Olympic confirms 2018 medallist is at fourth Olympics in 2026."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q15732401",
+          "evidence": "Exact O128485 and DOB match, both language sitelinks."
+        },
+        {
+          "url": "https://results.worldcurling.org/championship/Details/825",
+          "evidence": "World Curling official 2026 tournament standings confirm the same named fourth player on the Swiss bronze-medal team."
         }
       ],
       "members": [
@@ -20763,12 +20779,39 @@
               "SUI",
               "Curling"
             ]
+          ],
+          "exactRows": [
+            {
+              "year": "2018",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "26.0",
+              "height": "172.0",
+              "weight": "71.0",
+              "team": "SUI",
+              "noc": "SUI",
+              "medal": "Bronze"
+            },
+            {
+              "year": "2022",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "30.0",
+              "height": "172.0",
+              "weight": "71.0",
+              "team": "SUI",
+              "noc": "SUI",
+              "medal": ""
+            }
           ]
         },
         {
           "id": "107854",
           "names": [
-            "Benoît Schwarz"
+            "Benoît Schwarz",
+            "Benot Schwarz"
           ],
           "scopes": [
             [
@@ -20777,12 +20820,55 @@
               "SUI",
               "Curling"
             ]
+          ],
+          "exactRows": [
+            {
+              "year": "2014",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Men's Curling",
+              "age": "22.0",
+              "height": "172.0",
+              "weight": "",
+              "team": "Switzerland",
+              "noc": "SUI",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "155911",
+          "names": [
+            "Benoît Schwarz-van Berkel"
+          ],
+          "scopes": [
+            [
+              "2026",
+              "Winter",
+              "SUI",
+              "Curling"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2026",
+              "season": "Winter",
+              "sport": "Curling",
+              "event": "Curling Team, Men",
+              "age": "34.0",
+              "height": "172.0",
+              "weight": "71.0",
+              "team": "SUI",
+              "noc": "SUI",
+              "medal": "Bronze"
+            }
           ]
         }
       ],
       "aliases": [
         "Benoît Schwarz",
-        "Benoît Schwarz-van Berkel"
+        "Benoît Schwarz-van Berkel",
+        "Benot Schwarz"
       ]
     },
     {
@@ -47650,6 +47736,120 @@
       "aliases": [
         "Christine Sinclair",
         "Christine Margaret Sinclair"
+      ]
+    },
+    {
+      "status": "verified",
+      "canonicalId": "150908",
+      "displayName": "Megan Rapinoe",
+      "sex": "F",
+      "birthDate": "1985-07-05",
+      "externalId": {
+        "namespace": "Olympedia",
+        "id": "126530",
+        "url": "https://www.olympedia.org/athletes/126530"
+      },
+      "sources": [
+        {
+          "url": "https://www.olympedia.org/athletes/126530",
+          "evidence": "Unique Olympedia athlete, same birth date and exact Olympic career, including every reviewed event and medal."
+        },
+        {
+          "url": "https://www.ussoccer.com/players/r/megan-rapinoe",
+          "evidence": "US Soccer exact birth date and three Olympic Games, 2012 gold and 2020 bronze."
+        },
+        {
+          "url": "https://www.teamusa.com/profiles/megan-rapinoe-876533",
+          "evidence": "US NOC career results all three Games and corresponding medals."
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q260725",
+          "evidence": "Direct Olympedia P8286 and date of birth P569 match; svwiki and enwiki."
+        },
+        {
+          "url": "https://www.ussoccer.com/stories/2023/08/uswnt-legend-megan-rapinoe-to-play-final-international-match-on-sept-24-in-chicago",
+          "evidence": "US Soccer confirms three Olympic tournaments, London gold, Tokyo bronze, and consecutive World Cups 2015 and 2019."
+        }
+      ],
+      "members": [
+        {
+          "id": "98926",
+          "names": [
+            "Megan Anna Rapinoe"
+          ],
+          "scopes": [
+            [
+              "2012",
+              "Summer",
+              "USA",
+              "Football"
+            ],
+            [
+              "2016",
+              "Summer",
+              "USA",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2012",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Women's Football",
+              "age": "27.0",
+              "height": "168.0",
+              "weight": "60.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": "Gold"
+            },
+            {
+              "year": "2016",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Women's Football",
+              "age": "31.0",
+              "height": "168.0",
+              "weight": "60.0",
+              "team": "United States",
+              "noc": "USA",
+              "medal": ""
+            }
+          ]
+        },
+        {
+          "id": "150908",
+          "names": [
+            "Megan Rapinoe"
+          ],
+          "scopes": [
+            [
+              "2020",
+              "Summer",
+              "USA",
+              "Football"
+            ]
+          ],
+          "exactRows": [
+            {
+              "year": "2020",
+              "season": "Summer",
+              "sport": "Football",
+              "event": "Football Football, Women",
+              "age": "35.0",
+              "height": "168.0",
+              "weight": "60.0",
+              "team": "USA",
+              "noc": "USA",
+              "medal": "Bronze"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Megan Rapinoe",
+        "Megan Anna Rapinoe"
       ]
     }
   ]
