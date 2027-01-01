@@ -1,0 +1,195 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/2004-summer-equestrianism-v1.json": "a6554b97327793c0462b58d225e67cdc67d0b70b",
+    "public/results/2016-summer-equestrianism-v1.json": "7d03d9f8e7058108421198a42a9d479286ac2474",
+    "public/results/1976-summer-football-v1.json": "3e659fb9524d9932fbd11e38ed9420c012f91348"
+  },
+  "cases": [
+    {
+      "id": "23466",
+      "original": "Didier Courrges",
+      "name": "Didier Courrèges",
+      "noc": "FRA",
+      "sport": "Equestrianism",
+      "qid": "Q780492",
+      "olympediaId": "106941",
+      "dob": "1960-06-15",
+      "aliases": [
+        "Didier Courrges",
+        "Didier Courreges"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Didier Courrèges"
+        },
+        {
+          "lang": "en",
+          "title": "Didier Courrèges"
+        }
+      ],
+      "scopes": [
+        [
+          "2004",
+          "Summer",
+          "FRA",
+          "Equestrianism",
+          2
+        ]
+      ],
+      "rows": [
+        {
+          "year": "2004",
+          "season": "Summer",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Three-Day Event, Individual",
+          "medal": "",
+          "rank": 25,
+          "certifiedName": "Didier Courrèges",
+          "rawTeam": "France",
+          "path": "public/results/2004-summer-equestrianism-v1.json"
+        },
+        {
+          "year": "2004",
+          "season": "Summer",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Three-Day Event, Team",
+          "medal": "Gold",
+          "rank": 1,
+          "certifiedName": "Didier Courrèges",
+          "rawTeam": "France",
+          "path": "public/results/2004-summer-equestrianism-v1.json"
+        }
+      ],
+      "evidence": "Exact 2004 FRA eventing individual 25 and team gold (Debat D’Estruval), two raw and two physical certified rows. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/106941",
+        "https://www.wikidata.org/wiki/Q780492",
+        "https://www.equipedefrance.com/athlete/didier-courreges"
+      ]
+    },
+    {
+      "id": "102858",
+      "original": "Snke Rothenberger",
+      "name": "Sönke Rothenberger",
+      "noc": "GER",
+      "sport": "Equestrianism",
+      "qid": "Q25712442",
+      "olympediaId": "134155",
+      "dob": "1994-10-14",
+      "aliases": [
+        "Snke Rothenberger",
+        "Sonke Rothenberger",
+        "Soenke Rothenberger"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Sönke Rothenberger"
+        },
+        {
+          "lang": "en",
+          "title": "Sönke Rothenberger"
+        }
+      ],
+      "scopes": [
+        [
+          "2016",
+          "Summer",
+          "GER",
+          "Equestrianism",
+          2
+        ]
+      ],
+      "rows": [
+        {
+          "year": "2016",
+          "season": "Summer",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Dressage, Individual",
+          "medal": "",
+          "rank": 19,
+          "certifiedName": "Sönke Rothenberger",
+          "rawTeam": "Germany",
+          "path": "public/results/2016-summer-equestrianism-v1.json"
+        },
+        {
+          "year": "2016",
+          "season": "Summer",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Dressage, Team",
+          "medal": "Gold",
+          "rank": 1,
+          "certifiedName": "Sönke Rothenberger",
+          "rawTeam": "Germany",
+          "path": "public/results/2016-summer-equestrianism-v1.json"
+        }
+      ],
+      "evidence": "Exact 2016 GER dressage individual 19 and team gold (Cosmo), two raw and two physical certified rows. Paris 2024 reserve only per German NOC; Sven and Gonnelien Rothenberger are distinct IDs and athletes. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/134155",
+        "https://www.wikidata.org/wiki/Q25712442",
+        "https://www.teamdeutschland.de/team/details/soenke-rothenberger",
+        "https://inside.fei.org/system/files/Rio_2016_Equestrian_Results_Book_V1.1.pdf#page=88",
+        "https://inside.fei.org/system/files/Rio_2016_Equestrian_Results_Book_V1.1.pdf#page=63"
+      ]
+    },
+    {
+      "id": "29529",
+      "original": "Hans-Jrgen Drner",
+      "name": "Hans-Jürgen Dörner",
+      "noc": "GDR",
+      "sport": "Football",
+      "qid": "Q702324",
+      "olympediaId": "25308",
+      "dob": "1951-01-25",
+      "aliases": [
+        "Hans-Jrgen Drner",
+        "Hans-Jurgen Dorner",
+        "Hans-Juergen Doerner",
+        "Dixie Dörner"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Hans-Jürgen Dörner"
+        },
+        {
+          "lang": "en",
+          "title": "Hans-Jürgen Dörner"
+        }
+      ],
+      "scopes": [
+        [
+          "1976",
+          "Summer",
+          "GDR",
+          "Football",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1976",
+          "season": "Summer",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "certifiedName": "Hans-Jürgen Dörner",
+          "rawTeam": "East Germany",
+          "path": "public/results/1976-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Exact 1976 GDR football gold, one raw and one physical certified row. Preserve historical GDR; distinct from Rainer Drner 29530. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/25308",
+        "https://www.wikidata.org/wiki/Q702324",
+        "https://datencenter.dfb.de/personen/dixie-doerner/spieler",
+        "https://datencenter.dfb.de/datencenter/olympische-spiele/1976-in-montreal/halbfinale/udssr-olympia-ddr-olymp-1736484",
+        "https://inside.fifa.com/de/news/trauer-um-ddr-legende-dixie-doerner"
+      ]
+    }
+  ]
+}

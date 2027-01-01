@@ -9926,7 +9926,7 @@
     {
       "id": "23466",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Didier Courrges",
@@ -9940,7 +9940,14 @@
           "supplement": "public/results/2004-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/185518"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Didier Courrèges",
+        "source": "https://www.olympedia.org/athletes/106941",
+        "independentSource": "https://www.equipedefrance.com/athlete/didier-courreges",
+        "scope": "Exact 2004 FRA eventing individual 25 and team gold (Debat D’Estruval), two raw and two physical certified rows. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results."
+      }
     },
     {
       "id": "23631",
@@ -10511,7 +10518,7 @@
     {
       "id": "29529",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hans-Jrgen Drner",
@@ -10525,7 +10532,14 @@
           "supplement": "public/results/1976-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33902"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Hans-Jürgen Dörner",
+        "source": "https://www.olympedia.org/athletes/25308",
+        "independentSource": "https://datencenter.dfb.de/personen/dixie-doerner/spieler",
+        "scope": "Exact 1976 GDR football gold, one raw and one physical certified row. Preserve historical GDR; distinct from Rainer Drner 29530. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results."
+      }
     },
     {
       "id": "29835",
@@ -18009,7 +18023,7 @@
     {
       "id": "102858",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Snke Rothenberger",
@@ -18023,7 +18037,14 @@
           "supplement": "public/results/2016-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/358431"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Sönke Rothenberger",
+        "source": "https://www.olympedia.org/athletes/134155",
+        "independentSource": "https://www.teamdeutschland.de/team/details/soenke-rothenberger",
+        "scope": "Exact 2016 GER dressage individual 19 and team gold (Cosmo), two raw and two physical certified rows. Paris 2024 reserve only per German NOC; Sven and Gonnelien Rothenberger are distinct IDs and athletes. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results."
+      }
     },
     {
       "id": "102896",
