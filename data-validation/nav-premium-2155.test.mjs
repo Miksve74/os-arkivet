@@ -49,3 +49,18 @@ for(const [athlete,archive,aria,country,game] of [['Sök idrottare','Sök namn, 
 }
 assert(src.includes("athleteDirectorySearchView(!main.hidden&&!showCountries&&['people','winners'].includes(actualKey()))"));
 console.log('PASS concise localized athlete search label for both athlete views; country, Games, global search and autocomplete preserved.');
+
+
+// The legacy athlete dropdown must localize its hint and metadata while the country guard stays.
+const legacyStart=html.indexOf('function refreshSuggestions()'),legacyEnd=html.indexOf("$('q').addEventListener('input',refreshSuggestions)",legacyStart);
+const suggest=html.slice(legacyStart,legacyEnd);
+assert(suggest.includes("osUi('Idrottare · välj för att öppna profilen','Athletes · choose to open profile')"));
+assert(suggest.includes('p.summary.nocs.map(c=>osDisplayCountry(c))'));assert(suggest.includes('osDisplaySport(r.sport)'));
+for(const locale of ['sv','en']){
+ const q={dataset:{},value:'Gunde Svan',setAttribute(){},removeAttribute(){}}, box={hidden:true,innerHTML:''}; const $=id=>id==='q'?q:box;
+ const candidate={name:'Gunde Svan',summary:{nocs:['SWE']},records:[{sport:'Cross Country Skiing'}]};
+ const render=new Function('$','document','findSuggestions','closeSuggestions','flagHTML','esc','osUi','osDisplayCountry','osDisplaySport','unique',
+ 'let suggestionRows=[],suggestionActive=-1;'+suggest+';return refreshSuggestions;')($,{activeElement:q},()=>[candidate],()=>{box.hidden=true},()=>'',String,(sv,en)=>locale==='sv'?sv:en,()=>locale==='sv'?'Sverige':'Sweden',()=>locale==='sv'?'Längdskidor':'Cross-country skiing',xs=>[...new Set(xs)]);
+ render();assert.equal(box.hidden,false);assert(box.innerHTML.includes(locale==='sv'?'Sverige · Längdskidor':'Sweden · Cross-country skiing'));assert(box.innerHTML.includes(locale==='sv'?'Idrottare · välj för att öppna profilen':'Athletes · choose to open profile'));q.dataset.searchScope='country';render();assert.equal(box.hidden,true);
+}
+console.log('PASS bilingual legacy athlete dropdown hint, country/sport metadata and country guard');

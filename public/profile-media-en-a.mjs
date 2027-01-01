@@ -1,5 +1,13 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "daniela-moroz-up-on-foil": ["Daniela Moroz om foil, utrustning och kitesegling","Up On Foil · Matthias Kaufmann · RSS.com","Daniela Moroz on foils, equipment and kite sailing"],
+  "krishna-stanton-local-legends": ["Krishna Stanton om långdistanslöpning och sin karriär","Local Legends in Running · Oli Jones · RSS.com","Krishna Stanton on distance running and her career"],
+  "deena-kastor-mike-safo": ["Deena Kastor om långdistanslöpning och OS-karriären","Mike Safo · RSS.com","Deena Kastor on distance running and her Olympic career"],
+  "sandi-morris-boundless-podcast": ["Sandi Morris om jakten på guld och livet som stavhoppare","The Boundless Podcast · Dr Ferrin Peterson · RSS.com","Sandi Morris on chasing gold and life as a pole vaulter"],
+  "jonna-andersson-womens-soccer-podcast": ["Jonna Andersson om Chelsea, Emma Hayes och OS-framgångarna","The Women’s Soccer Podcast · Liam Greco · RSS.com","Jonna Andersson on Chelsea, Emma Hayes and Olympic success"],
+  "kimberley-woods-question-and-answer": ["Kimberley Woods om kanotslalom och sin tävlingskarriär","Q&A with S&A · Aintree Group · RSS.com","Kimberley Woods on canoe slalom and her competitive career"],
+  "samantha-peszek-not-in-a-huff": ["Samantha Peszek om gymnastiken och livet efter OS","Not in a Huff · Jackson Huff · RSS.com","Samantha Peszek on gymnastics and life after the Olympics"],
+  "leonie-beck-not-in-a-huff": ["Leonie Beck om simning i öppet vatten och den olympiska karriären","Not in a Huff · Jackson Huff · RSS.com","Leonie Beck on open-water swimming and her Olympic career"],
   "tristan-gale-legacy-battle": ["Tristan Gale om det första olympiska damguldet i skeleton och sin karriär","Legacy Battle · Michael Adams · RSS.com","Tristan Gale on the first women’s Olympic skeleton gold and her career"],
   "morolake-akinosun-disrupting": ["Morolake Akinosun om stafettguldet i Rio och sitt liv efter friidrotten","Disrupting with Ashley Holt · RSS.com","Morolake Akinosun on the Rio relay gold and life beyond athletics"],
   "mark-mckoy-upper-league": ["Mark McKoy om elitidrott, arbetsdisciplin och livet efter tävlingskarriären","Upper League · Julia Zoger · RSS.com","Mark McKoy on elite sport, work ethic and life after competition"],
