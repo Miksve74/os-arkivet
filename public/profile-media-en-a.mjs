@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "coralie-balmy-belle-trace": ["Coralie Balmy om OS-bronset i London, simning och livet efter tävlingarna","Eurosport · Belle Trace avec Florence Masnada · Acast","Coralie Balmy on her London Olympic bronze, swimming and life after competition"],
+  "siraba-dembele-belle-trace": ["Siraba Dembélé om OS-silvret i Rio, ledarskap och handbollskarriären","Eurosport · Belle Trace avec Florence Masnada · Acast","Siraba Dembélé on Olympic silver in Rio, leadership and her handball career"],
+  "ali-traore-belle-trace": ["Ali Traoré om basketkarriären, OS i London och vägen till tränarrollen","Eurosport · Belle Trace avec Florence Masnada · Acast","Ali Traoré on his basketball career, London 2012 and becoming a coach"],
+  "yohann-diniz-belle-trace": ["Yohann Diniz om gångrekord, världsmästartiteln och fyra OS","Eurosport · Belle Trace avec Florence Masnada · Acast","Yohann Diniz on race walking records, his world title and four Olympics"],
   "guy-drut-belle-trace": ["Guy Drut om häcklöparkarriären och OS-guldet i Montréal 1976","Eurosport · Belle Trace avec Florence Masnada · Acast","Guy Drut on his hurdling career and Olympic gold at Montreal 1976"],
   "franck-piccard-belle-trace": ["Franck Piccard om sina OS-medaljer i Calgary och Albertville","Eurosport · Belle Trace avec Florence Masnada · Acast","Franck Piccard on his Olympic medals in Calgary and Albertville"],
   "jess-davis-savner-modern-pentathlon-press": ["Jessica Savner (Jess Davis) om modern femkamp och OS i Paris","Modern Pentathlon Press · Cassandra Steptoe & Danielle Martin · RSS.com","Jessica Savner (Jess Davis) on modern pentathlon and the Paris Olympics"],
