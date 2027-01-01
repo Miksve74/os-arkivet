@@ -1,4 +1,5 @@
 import {getLocale,t as tr,getFormatLocale,setLocale,initLocale} from './i18n.mjs'
+import {readDefaultYear,storePreferences,preferredEdition,addCombinedYears,scopedYear,yearScope} from './preferences.mjs'
 import {localizeArchiveControls,observeArchivePresentation} from './archive-static-i18n.mjs'
 import * as localeLabels from './locale-labels.mjs'
 import {primaryLinks as links,sections,sectionOf,activeTab,routeKey,resultScope,resultURL,initialNavigation} from './navigation.mjs'
@@ -67,7 +68,27 @@ header{height:clamp(62px,8vw,95px);border-bottom:1px solid #ddd}
 @media(max-width:400px){#logo{font-size:clamp(18px,5.6vw,23px);gap:6px}#logo .brand-mark{--brand-size:46px}}
 
 h1{font:clamp(36px,6vw,78px)/.89 OSDisplay,Impact,sans-serif;letter-spacing:-.03em;text-transform:uppercase;-webkit-text-stroke:.025em;transform:skew(-4deg)}
-#locale-switch{display:inline-flex;align-items:center;gap:3px;margin-left:auto;margin-right:10px;font:700 12px Arial,sans-serif;color:#667483;white-space:nowrap}#locale-switch button{min-width:34px;min-height:44px;color:#667483;font-size:12px;font-weight:650}#locale-switch button[aria-pressed=true]{color:#102d45;text-decoration:underline;text-underline-offset:4px}#locale-switch span{color:#bcc5cd}#locale-switch[hidden]{display:none!important}@media(max-width:390px){#locale-switch{gap:1px;margin-right:4px}#locale-switch button{min-width:28px}#logo{font-size:clamp(28px,8.5vw,36px)}}.ask-language-note{font:13px/1.35 Arial,sans-serif;margin:8px 0 0;color:#516278}
+#settings-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:0 12px;color:#18324b;flex:none;margin-left:auto;border:1px solid #d6dfe7;border-radius:8px;font:650 13px/1 Arial,sans-serif;background:#fff}
+#settings-button svg{width:24px;height:24px;margin:0;color:currentColor;flex:none}
+#settings-button:hover,#settings-button:focus-visible{background:#edf3f7;text-decoration:none;border-color:#a2b3c4}
+#settings-button:active{background:#e2ebf1}
+#settings-button[hidden]{display:none!important}
+#settings-dialog{box-sizing:border-box;width:min(440px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 28px);overflow:auto;border:1px solid #d5dfe8;border-radius:16px;padding:0;background:#fff;color:#10243a;box-shadow:0 24px 80px #06192f47;font:15px/1.35 Arial,sans-serif}
+#settings-dialog::backdrop{background:#07192d80}
+#settings-dialog form{padding:24px;margin:0;display:grid;gap:18px}
+#settings-dialog h2{font:700 25px/1.1 Arial,sans-serif;letter-spacing:-.035em;margin:0}
+#settings-dialog .settings-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e4e9ef;padding-bottom:15px;gap:16px}
+#settings-dialog .settings-close{display:grid;place-items:center;width:44px;min-height:44px;color:#52677b;border-radius:7px;flex:none}
+#settings-dialog .settings-close:hover{background:#edf2f7;text-decoration:none}
+#settings-dialog .settings-close svg{width:19px;height:19px;color:currentColor;margin:0}
+#settings-dialog label{display:grid;gap:7px;min-width:0;font:650 13px/1.3 Arial,sans-serif;color:#31485e}
+#settings-dialog select{width:100%;min-height:46px;font:500 16px/1.1 Arial,sans-serif;border:1px solid #c9d5e0;border-radius:8px;background:#fff;color:#10243a;padding:9px 13px}
+#settings-dialog .settings-save{background:#0c1c30;color:#fff;border:1px solid #0c1c30;min-height:46px;border-radius:8px;font:700 15px Arial,sans-serif;margin-top:3px;padding:10px 16px}
+#settings-dialog .settings-save:hover{background:#193651;text-decoration:none}
+#settings-dialog [role=alert]{color:#a7242c;font-size:13px;margin:0}
+@media(max-width:650px){#settings-button{padding:0;width:44px;margin-right:8px}#settings-button span{display:none}#logo{font-size:clamp(22px,6.3vw,34px)}}
+@media(max-width:355px){#logo{font-size:clamp(18px,5.9vw,22px)}#settings-button{margin-right:5px}}
+.ask-language-note{font:13px/1.35 Arial,sans-serif;margin:8px 0 0;color:#516278}
 #menu{background:#004cad;color:white;width:48px;font-size:25px;border-radius:3px}
 nav{gap:3vw;min-height:55px}input{min-width:0;width:33%;margin-left:auto;border:1px solid #bbc1ca;padding:9px;border-radius:5px;font-size:16px}
 #drawer{padding:12px var(--pad);background:#eff5fc}#drawer button{margin-right:24px}
@@ -98,7 +119,6 @@ svg{display:block;width:clamp(35px,5vw,68px);margin:0 auto 10px;color:#004cad}
 #notice{padding:0 var(--pad)}[hidden]{display:none!important}
 @media(max-width:720px){nav{flex-wrap:wrap;gap:0;font-size:14px;padding-bottom:10px}input{width:100%}article{background-position:62% center;box-shadow:inset 140px 0 110px -70px #00132acc}h1{font-size:14vw}h1[data-long=true]{font-size:10vw}.hero-picker select{font-size:13px}.arrows small{font-size:10px}.profiles{overflow:auto}.profiles button{flex:none;width:22vw}h2{margin:22px 0 14px}.arrows{gap:2px}}
 nav{position:relative}
-.home-favorite{display:flex;align-items:center;gap:12px;padding:12px 0!important;margin:0!important;justify-content:flex-end}.home-favorite label{font-size:13px;font-weight:700;color:#415a71}.home-favorite select{min-height:44px;max-width:65%;border:1px solid #cbd6df;border-radius:8px;color:#112c46;background:white;padding:8px 10px;font:inherit}
 nav input[type=search]{border:1px solid #ccd6e2;border-radius:7px;background:#f4f7fa;color:#081d37;min-height:44px;padding:10px 14px}
 nav input[type=search]:focus{background:white;outline:2px solid #0052ae;outline-offset:1px}
 #matches{position:absolute;right:var(--pad);top:100%;width:min(540px,94vw);max-height:min(62dvh,580px);overflow:auto;overscroll-behavior:contain;background:white;color:#0a1e39;z-index:110;box-shadow:0 12px 30px #001c4626;border:1px solid #d6e0ea;border-top:3px solid #0052ae;border-radius:0 0 10px 10px;padding:0 14px 9px;font:16px/1.35 Arial,sans-serif}
@@ -176,15 +196,15 @@ nav input[type=search]{width:clamp(190px,27%,360px);flex:none}
 #section-nav{gap:clamp(5px,1vw,12px);padding-block:3px}
 #section-nav :is(button,a){min-height:44px;padding-inline:10px}
 #drawer button{padding-inline:10px}
-#locale-switch button[aria-pressed=true],#profile-seasons button[aria-pressed=true]{color:#fff;background:#0c1c30;border-color:#0c1c30;text-decoration:none;box-shadow:none;border-radius:4px}
-#locale-switch button:hover,#profile-seasons button:hover{text-decoration:none}
+#profile-seasons button[aria-pressed=true]{color:#fff;background:#0c1c30;border-color:#0c1c30;text-decoration:none;box-shadow:none;border-radius:4px}
+#profile-seasons button:hover{text-decoration:none}
 /* Lightweight Milano Cortina illustration pilot: stationary copy, decorative layers only. */
 article.milano-motion{overflow:hidden}
 .milano-motion-layer{position:absolute;background-position:0 0;background-size:100% 100%;background-repeat:no-repeat;transform-origin:0 0;pointer-events:none}
 .milano-motion-toggle{position:absolute;top:12px;right:var(--pad);width:44px;height:44px;border:1px solid #ffffff66;border-radius:4px;color:#fff;background:#09192eaa;font:700 21px/1 Arial;z-index:1}
 @media(prefers-reduced-motion:reduce){.milano-motion-layer,.milano-motion-toggle{display:none!important}}
 </style>
-<header><button id="logo" aria-label="${tr("MedalScope – Start","MedalScope – Home")}"><span class="brand-mark" aria-hidden="true"><img src="./medalscope-animation-poster.webp" width="256" height="256" decoding="async" alt=""></span><span class="brand-wordmark">MedalScope</span></button><div id="locale-switch" role="group" aria-label="${tr("Språk","Language")}"><button type="button" lang="sv" data-locale="sv" aria-label="Svenska" aria-pressed="${getLocale()==="sv"}">SV</button><span aria-hidden="true">|</span><button type="button" lang="en" data-locale="en" aria-label="English" aria-pressed="${getLocale()==="en"}">EN</button></div><button id="menu" aria-label="${tr("Meny","Menu")}" aria-controls="drawer" aria-expanded="false">☰</button></header>
+<header><button id="logo" aria-label="${tr("MedalScope – Start","MedalScope – Home")}"><span class="brand-mark" aria-hidden="true"><img src="./medalscope-animation-poster.webp" width="256" height="256" decoding="async" alt=""></span><span class="brand-wordmark">MedalScope</span></button><button id="settings-button" type="button" aria-label="${tr("Inställningar","Settings")}" aria-haspopup="dialog" title="${tr("Inställningar","Settings")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 3h3.2l.6 2.5a7 7 0 0 1 1.8 1.05l2.5-.73 1.6 2.77-1.88 1.8a7 7 0 0 1 0 2.12l1.88 1.8-1.6 2.77-2.5-.73a7 7 0 0 1-1.8 1.05l-.6 2.6h-3.2l-.6-2.6a7 7 0 0 1-1.8-1.05l-2.5.73-1.6-2.77 1.88-1.8a7 7 0 0 1 0-2.12L3.9 8.59l1.6-2.77 2.5.73A7 7 0 0 1 9.8 5.5z" transform="translate(0 .5)"/><circle cx="12" cy="12" r="3.1"/></svg><span>${tr("Inställningar","Settings")}</span></button><button id="menu" aria-label="${tr("Meny","Menu")}" aria-controls="drawer" aria-expanded="false">☰</button></header>
 <div style="position:relative"><nav aria-label="${tr("Huvudnavigation","Main navigation")}"><div class="main-links">${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div><input type="search" placeholder="${tr("Sök i hela arkivet","Search the entire archive")}" aria-label="${tr("Sök spel, sport, land eller idrottare","Search Games, sport, country or athlete")}" role="combobox" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" autocomplete="off"></nav><div id="matches" role="listbox" aria-label="${tr("Sökresultat","Search results")}" hidden></div></div>
 <div id="drawer" role="navigation" aria-label="${tr("Huvudmeny","Main menu")}" hidden>${Object.entries(links).map(([k,v])=>'<button data-go="'+k+'">'+v+'</button>').join('')}</div>
 <nav id="section-nav" aria-label="${tr("Inom vald avdelning","Within selected section")}" hidden></nav>
@@ -194,17 +214,26 @@ article.milano-motion{overflow:hidden}
 <section id="ask-os" aria-label="${tr("Fråga MedalScope","Ask MedalScope")}">
  <div class="ask-panel"><label for="ask-question">${tr("Fråga MedalScope","Ask MedalScope")}</label><form><input id="ask-question" name="question" type="text" maxlength="220" required autocomplete="off" placeholder="${tr("Vem vann herrarnas femmil 1988?","Who won the men’s 100 m in 2024?")}"><button type="submit">${tr("Sök","Search")} <span aria-hidden="true">→</span></button><button type="button" data-ask-cancel hidden>${tr("Avbryt","Cancel")}</button></form>${getLocale()==="en"?`<p class="ask-language-note">Ask about results, medals, athletes and Olympic editions. Specify the year and event where needed.</p>`:""}<div data-ask-output role="status" aria-live="polite" hidden></div></div>
 </section>
-<section class="home-favorite"><label for="home-favorite">${tr("Mitt OS-land","My Olympic nation")}</label><select id="home-favorite" aria-label="${tr("Välj favoritnation","Choose favourite nation")}"></select></section><section><div class="profile-header"><h2>${tr("Olympiska profiler","Olympic profiles")}</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="${tr("Föregående profiler","Previous profiles")}">‹</button><button id="profile-next" aria-label="${tr("Nästa profiler","Next profiles")}">›</button></div></div><div id="profile-seasons" role="group" aria-label="${tr("Filtrera medaljligan","Filter medal rankings")}"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">${tr("Totalt","Overall")}</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">${tr("Sommar-OS","Summer Olympics")}</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">${tr("Vinter-OS","Winter Olympics")}</button></div><div class="profile-filter-selects"><select id="profile-edition" aria-label="${tr("Välj OS-år","Choose Olympic edition")}" aria-controls="top-profiles"><option value="">${tr("Alla år","All years")}</option></select><select id="profile-sport" aria-label="${tr("Välj sport","Choose sport")}" aria-controls="top-profiles"><option value="">${tr("Alla sporter","All sports")}</option></select><select id="profile-country" aria-label="${tr("Välj land","Choose country")}" aria-controls="top-profiles"><option value="">${tr("Alla länder","All countries")}</option></select></div></div><div id="profile-status" class="profile-status" role="status">${tr("Läser in medaljligan…","Loading medal rankings…")}</div><div class="row profiles" id="top-profiles" aria-label="${tr("Flest OS-medaljer","Most Olympic medals")}"></div>
+<section><div class="profile-header"><h2>${tr("Olympiska profiler","Olympic profiles")}</h2><div class="profile-nav"><span class="profile-count" id="profile-count"></span><button id="profile-prev" aria-label="${tr("Föregående profiler","Previous profiles")}">‹</button><button id="profile-next" aria-label="${tr("Nästa profiler","Next profiles")}">›</button></div></div><div id="profile-seasons" role="group" aria-label="${tr("Filtrera medaljligan","Filter medal rankings")}"><div class="profile-season-buttons"><button type="button" data-profile-season="all" aria-pressed="true" aria-controls="top-profiles">${tr("Totalt","Overall")}</button><button type="button" data-profile-season="Summer" aria-pressed="false" aria-controls="top-profiles">${tr("Sommar-OS","Summer Olympics")}</button><button type="button" data-profile-season="Winter" aria-pressed="false" aria-controls="top-profiles">${tr("Vinter-OS","Winter Olympics")}</button></div><div class="profile-filter-selects"><select id="profile-edition" aria-label="${tr("Välj OS-år","Choose Olympic edition")}" aria-controls="top-profiles"><option value="">${tr("Alla år","All years")}</option></select><select id="profile-sport" aria-label="${tr("Välj sport","Choose sport")}" aria-controls="top-profiles"><option value="">${tr("Alla sporter","All sports")}</option></select><select id="profile-country" aria-label="${tr("Välj land","Choose country")}" aria-controls="top-profiles"><option value="">${tr("Alla länder","All countries")}</option></select></div></div><div id="profile-status" class="profile-status" role="status">${tr("Läser in medaljligan…","Loading medal rankings…")}</div><div class="row profiles" id="top-profiles" aria-label="${tr("Flest OS-medaljer","Most Olympic medals")}"></div>
 <div class="features">
 <button data-go="results"><img src="./sport-motion/posters/os-kollen-results-loop.webp" alt="" loading="lazy" decoding="async">${tr("Tävlingsresultat","Competition results")}</button>
 <button data-go="media"><img src="./media-banner.webp" alt="" loading="lazy">${tr("Senaste media","Latest media")}</button>
 </div></section>
 <section><details><summary>${tr("Bildkällor","Image sources")}</summary>${tr("OS-bilderna är AI-genererade illustrationer av olika upplagor, inte autentiska fotografier eller avbildningar av namngivna idrottare.","The Games images are AI-generated illustrations of editions, not authentic photographs or depictions of named athletes.")} <div id="credits"></div></details></section>
-</div>`
+</div>
+<dialog id="settings-dialog" aria-labelledby="settings-title">
+ <form>
+  <div class="settings-head"><h2 id="settings-title">${tr("Inställningar","Settings")}</h2><button class="settings-close" type="button" aria-label="${tr("Stäng","Close")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <label for="settings-language">${tr("Språk","Language")}<select id="settings-language"><option value="sv" lang="sv">Svenska</option><option value="en" lang="en">English</option></select></label>
+  <label for="settings-nation">${tr("Favoritland","Favourite country")}<select id="settings-nation"></select></label>
+  <label for="settings-year">${tr("Förvalt OS-år","Default Olympic year")}<select id="settings-year"><option value="">${tr("Alla OS","All Games")}</option>${[...new Set([...heroGames.map(g=>g.year),'1906'])].sort((a,b)=>Number(b)-Number(a)).map(year=>'<option value="'+year+'">'+year+'</option>').join('')}</select></label>
+  <p role="alert" hidden></p><button class="settings-save" type="submit">${tr("Spara","Save settings")}</button>
+ </form>
+</dialog>`
 const get=s=>ui.querySelector(s), main=document.querySelector('main')
 localizeArchiveControls(document)
 observeArchivePresentation(document)
-get('#locale-switch').addEventListener('click',event=>{const button=event.target.closest('button[data-locale]');if(!button)return;event.stopPropagation();if(button.dataset.locale!==getLocale())setLocale(button.dataset.locale)})
+
 const askHost=get('#ask-os'),askForm=askHost.querySelector('form')
 let askMounting=false
 async function startAsk(e){
@@ -230,18 +259,29 @@ async function startAsk(e){
 }
 askForm.addEventListener('submit',startAsk)
 
-const homeFavorite=get('#home-favorite')
-function syncHomeFavorite(codes){
+const settingsDialog=get('#settings-dialog'),settingsButton=get('#settings-button'),settingsNation=get('#settings-nation'),settingsYear=get('#settings-year'),settingsLanguage=get('#settings-language');
+function syncSettingsCountries(codes){
  const valid=[...new Set(codes.map(groupNoc).filter(c=>c&&c!=='UNK'))];
  if(favorite&&!valid.includes(favorite))valid.push(favorite)
  valid.sort((a,b)=>displayCountry(a).localeCompare(displayCountry(b),getFormatLocale()))
- homeFavorite.replaceChildren(...valid.map(c=>new Option(displayCountry(c),c)))
- homeFavorite.value=favorite||'SWE'
+ const selected=settingsDialog.open?settingsNation.value:favorite
+ settingsNation.replaceChildren(...valid.map(c=>new Option(displayCountry(c),c)))
+ settingsNation.value=valid.includes(selected)?selected:favorite||'SWE'
 }
-syncHomeFavorite([...Object.keys(iso),'AHO','AIN','ANZ','BOH','COR','CRT','EOR','EUA','EUN','FRG','GDR','IOA','IOP','MAL','MIX','NBO','NFL','OAR','RHO','ROC','RU1','SAA','SCG','TCH','TPE','UAR','URS','VNM','WIF','YAR','YMD','YUG'])
-homeFavorite.onchange=()=>{favorite=groupNoc(homeFavorite.value)||'SWE';localStorage.setItem('os.favorite',favorite);$('favorite').value=favorite}
-$('favorite').addEventListener('change',()=>syncHomeFavorite(Array.from($('favorite').options).map(o=>o.value)))
-archiveReady.then(()=>syncHomeFavorite(Array.from($('favorite').options).map(o=>o.value))).catch(()=>{})
+syncSettingsCountries([...Object.keys(iso),'AHO','AIN','ANZ','BOH','COR','CRT','EOR','EUA','EUN','FRG','GDR','IOA','IOP','MAL','MIX','NBO','NFL','OAR','RHO','ROC','RU1','SAA','SCG','TCH','TPE','UAR','URS','VNM','WIF','YAR','YMD','YUG'])
+archiveReady.then(()=>syncSettingsCountries(Array.from($('favorite').options).map(o=>o.value))).catch(()=>{})
+settingsButton.onclick=()=>{settingsLanguage.value=getLocale();settingsNation.value=favorite||'SWE';settingsYear.value=readDefaultYear();settingsDialog.querySelector('[role=alert]').hidden=true;settingsDialog.showModal();archiveLoadPromise().catch(()=>{})};
+settingsDialog.querySelector('.settings-close').onclick=()=>settingsDialog.close();
+settingsDialog.addEventListener('click',event=>{if(event.target===settingsDialog){const r=settingsDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)settingsDialog.close()}});
+settingsDialog.addEventListener('close',()=>settingsButton.focus({preventScroll:true}));
+settingsDialog.querySelector('form').onsubmit=event=>{
+ event.preventDefault();
+ const nation=groupNoc(settingsNation.value),year=settingsYear.value,language=settingsLanguage.value;
+ if(nation===favorite&&year===readDefaultYear()&&language===getLocale()){settingsDialog.close();return}
+ if(!storePreferences({year,nation})){const alert=settingsDialog.querySelector('[role=alert]');alert.textContent=tr("Inställningarna kunde inte sparas.","Settings could not be saved.");alert.hidden=false;return}
+ // Applying one atomic set of display defaults also refreshes all language labels.
+ setLocale(language);
+};
 
 // Use the very same silk presentation in the main archive and this shadow UI.
 for(const host of [document.head,ui]){const style=document.createElement('link');style.rel='stylesheet';style.href='./flag-silk.css';host.append(style)}
@@ -322,7 +362,7 @@ function actualKey(){
  if(!mediaPage.hidden)return 'media'
  if(!resultPage.hidden)return 'results'
  if(worldMapActive)return 'world'
- if(mode==='nations')return navKey==='medals'?'medals':'nations'
+ if(mode==='nations')return ['medals','sweden'].includes(navKey)?navKey:'nations'
  if(mode==='stats')return ['comparisons','board','history'].includes(navKey)?navKey:'history'
  return mode
 }
@@ -348,7 +388,7 @@ function countryDirectoryView(on){
  options.sort((a,b)=>priority(a)-priority(b)||a.label.localeCompare(b.label,getFormatLocale()))
  const heading=document.createElement('h2');heading.textContent=tr("Alla länder (","All countries (")+options.length+')'
  const grid=document.createElement('div');grid.className='nav3-country-grid'
- for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.code,true);b.append(document.createTextNode(o.label));b.onclick=()=>selectCountryPortrait(o.code);grid.append(b)}
+ for(const o of options){const b=document.createElement('button');b.type='button';b.innerHTML=flagHTML(o.code,true);b.append(document.createTextNode(o.label));b.onclick=()=>selectCountryPortrait(o.code,{year:$('year').value,season:$('season').value,sport:$('sport').value});grid.append(b)}
  countryDirectory.replaceChildren(heading,grid)
 }
 // Filter only the country grid, synchronously even on its first character.
@@ -364,9 +404,9 @@ function athleteDirectorySearchView(on){
 }
 function updateSection(){
  const onHome=!get('#home').hidden, current=detailContext||actualKey(), section=onHome&&!detailContext?'':sectionOf(current), contextual=get('#section-nav')
- get('#locale-switch').hidden=!onHome||!!detailContext
+ settingsButton.hidden=!onHome||!!detailContext
  topbar.hidden=worldMapActive
- $('favbox').hidden=current!=='sweden'
+ $('favbox').hidden=true
  ui.querySelectorAll('.main-links button,#drawer button').forEach(b=>{
   if(b.dataset.go===section)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')
  })
@@ -626,7 +666,7 @@ function mountHomeCardLoop({card,home,hero,dialog,src,className,poster="",allowe
  doc.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',sync);if(!reduced.addEventListener)reduced.addListener?.(sync)
  return ()=>{dead=true;observer.disconnect();mutation.disconnect();doc.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);if(!reduced.removeEventListener)reduced.removeListener?.(sync);remove()}
 }
-slide(0)
+slide(Math.max(0,slides.findIndex(s=>s.year===readDefaultYear())))
 mountHomeCardLoop({card:get('.features [data-go="results"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-results-loop.mp4',className:'results-card-loop',poster:'./sport-motion/posters/os-kollen-results-loop.webp'})
 mountHomeCardLoop({card:get('.features [data-go="media"]'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./os-kollen-media-rewind.mp4',className:'media-card-loop'})
 mountHomeCardLoop({card:get('#logo .brand-mark'),home:get('#home'),hero:get('article'),dialog:$('details'),src:'./medalscope-animation.mp4',poster:'./medalscope-animation-poster.webp',className:'medalscope-brand-loop',allowed:()=>brandHomeRoute(location.search,location.hash),unmountOnLeave:true})
@@ -673,12 +713,14 @@ async function go(key,term='',scope=null){
  if(worldMapActive)closeWorldMap()
  if(key==='media'){
    hideResults()
+   const existingMedia=!!startMedia;
    if(!startMedia){
      const {mountMedia}=await import('./media-page.mjs')
      if(id!==request)return
      startMedia=mountMedia(mediaPage,{home:()=>get('#logo').click(),sportLabel:displaySport,game:async id=>{const pending=++request,notice=get('#notice');notice.textContent=tr("Läser in spelen…","Loading the Games…");try{await archiveLoadPromise();if(pending!==request)return;notice.textContent='';const edition=lookupHero(id,editions);if(edition)openGame(edition)}catch{if(pending===request)notice.textContent=tr("Arkivet kunde inte läsas in.","Archive could not be loaded.")}},profile:id=>openRankedProfile('id:'+id),event:key=>{resultOrigin={label:tr("← Tillbaka till Media","← Back to Media"),back(){go('media')}};go('results','',{lopp:key})}})
    }
    main.hidden=true;get('#home').hidden=true;mediaPage.hidden=false
+   if(existingMedia)startMedia.applyDefaultYear?.()
    history.replaceState(null,'','?view=media');updateSection();window.scrollTo(0,0)
    return
  }
@@ -714,10 +756,11 @@ async function go(key,term='',scope=null){
  }
  showArchive()
  if(key==='world'){openWorldMap();history.replaceState(null,'','?world=1');updateSection()}
+ else if(key==='sweden'){selectCountryPortrait(favorite||'SWE',{},'sweden')}
  else {
  const legacy={medals:'nations',history:'stats',comparisons:'stats',board:'stats'}[key]||key
- const resetScope=['games','sports','nations','people'].includes(key)||(sectionOf(key)==='results'&&(previousKey==='results'||sectionOf(previousKey)!=='results'))
- if(resetScope){$('q').value='';$('sport').value='';$('season').value='';syncYears('');syncCountryOptions();setCountrySelection('');sportEditionChoice='';sportEventChoice=''}
+ const resetScope=['games','sports','nations','people','winners'].includes(key)||(sectionOf(key)==='results'&&(previousKey==='results'||sectionOf(previousKey)!=='results'))
+ if(resetScope){$('q').value='';$('sport').value='';$('season').value='';syncYears(readDefaultYear());syncCountryOptions();setCountrySelection('');sportEditionChoice='';sportEventChoice=''}
  const target=document.querySelector('#nav [data-mode="'+legacy+'"]')
  if(!target)throw Error('Unknown archive view')
  target.click()
@@ -725,7 +768,7 @@ async function go(key,term='',scope=null){
  if(legacy==='stats')document.body.dispatchEvent(new CustomEvent('os-stat-view',{detail:({comparisons:'duel',board:'board'})[key]||'overview'}))
  if(term){$('q').value=term;show()}
  if(key==='sports'&&scope?.sport&&sportsData().has(scope.sport)){
-  const [year,season]=(scope.edition||'').split('-');$('sport').value=scope.sport;$('season').value=season==='Summer'||season==='Winter'?season:'';syncYears(year||'');sportEditionChoice=year+'|'+season;sportEventChoice=scope.event||'';show()
+  const [year,season]=(scope.edition||'').split('-');$('sport').value=scope.sport;$('season').value=season==='Summer'||season==='Winter'?season:'';syncYears(year||readDefaultYear());sportEditionChoice=year?year+'|'+season:'';sportEventChoice=scope.event||'';show()
  }
  history.replaceState(null,'','?'+new URLSearchParams({view:key,...(key==='sports'&&scope?scope:{})}))
  updateSection()
@@ -975,7 +1018,7 @@ archiveReady.then(()=>{
  }
 }).catch(()=>{archiveSearchFailed=true;get('#notice').textContent=tr("Det gick inte att läsa in arkivet.","The archive could not be loaded.");refresh()})
 const topRail=get('#top-profiles'),editionSelect=get('#profile-edition'),sportSelect=get('#profile-sport'),countrySelect=get('#profile-country')
-let profileSeason='all',profileEdition='',profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
+let profileSeason='all',profileEdition=preferredEdition(readDefaultYear(),profileEditionOptions(heroGames).map(x=>x.id)),profileSport='',profileCountry='',profileSports=[],profileCountries=[],profileCards=[],profileObserver,profilesReady=false,quickProfilesReady=false
 const profileRankings=new Map(), portraitCredits=new Set()
 let listPortraitLoader=null;
 // Closing a profile rechecks already mounted, visible lists from the same licensed thumbnail cache. No new search or network budget.
@@ -1090,8 +1133,10 @@ function profileYearStrings(locale=document.documentElement.lang==='en'?'en':'sv
 }
 function setProfileEditions(){
  const locale=document.documentElement.lang==='en'?'en':'sv',copy=profileYearStrings(locale),options=profileEditionOptions(heroGames,profileSeason,locale);
- if(!options.some(x=>x.id===profileEdition))profileEdition='';
- editionSelect.replaceChildren(new Option(copy.all,''),...options.map(x=>{const option=new Option(x.label,x.id);option.title=x.fullLabel;option.setAttribute('aria-label',x.fullLabel);option.dataset.wide=String(x.wide);return option}));
+ const byId=new Map(options.map(x=>[x.id,x]));
+ const ids=addCombinedYears(options.map(x=>x.id));
+ if(!ids.includes(profileEdition))profileEdition=scopedYear(profileEdition)?preferredEdition(scopedYear(profileEdition),options.map(x=>x.id)):'';
+ editionSelect.replaceChildren(new Option(copy.all,''),...ids.map(id=>{const year=scopedYear(id),x=byId.get(id)||{id,label:year+' · '+tr('Alla spel','All Games'),fullLabel:year+' · '+tr('Alla spel','All Games'),wide:true};const option=new Option(x.label,x.id);option.title=x.fullLabel;option.setAttribute('aria-label',x.fullLabel);option.dataset.wide=String(x.wide);return option}));
  editionSelect.value=profileEdition;syncProfileEditionLabel(copy);
 }
 function syncProfileEditionLabel(copy=profileYearStrings()){
@@ -1126,10 +1171,10 @@ function rankHomeScope(){
  const key=JSON.stringify([profileSeason,profileSport,profileCountry,profileEdition])
  if(profileRankings.has(key))return profileRankings.get(key)
  if(!profilesReady)return null
- const [year,editionSeason]=profileEdition.split('-');
+ const combinedYear=profileEdition.startsWith('year:')?profileEdition.slice(5):'', [year,editionSeason]=profileEdition.split('-');
  const ranked=personList.filter(p=>p.summary.total>0)
   .map(p=>{
-   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&matchesNoc(r,profileCountry,true)&&(!profileEdition||(r.year===year&&(editionSeason==='Equestrian'?r.season==='Summer'&&r.sport==='Equestrianism':r.season===editionSeason&&!(year==='1956'&&editionSeason==='Summer'&&r.sport==='Equestrianism')))))
+   const scoped=p.records.filter(r=>(profileSeason==='all'||r.season===profileSeason)&&(!profileSport||r.sport===profileSport)&&matchesNoc(r,profileCountry,true)&&(!profileEdition||(combinedYear?r.year===combinedYear:r.year===year&&(editionSeason==='Equestrian'?r.season==='Summer'&&r.sport==='Equestrianism':r.season===editionSeason&&!(year==='1956'&&editionSeason==='Summer'&&r.sport==='Equestrianism')))))
    const summary=summarizePerson(p,scoped)
    const sports=[...new Set(scoped.filter(r=>['Gold','Silver','Bronze'].includes(r.medal)).map(r=>r.sport))]
    return {p,summary,sports,countries:summary.nocs}
@@ -1223,15 +1268,16 @@ attachResults({
  history:()=>mode==='stats'||(mode==='sweden'&&favoriteView==='medals'),
  limit:()=>limit,code:localeCode,flag:code=>flagHTML(code),drills:attachDrills
 })
-function selectCountryPortrait(code,scope={}){
+function selectCountryPortrait(code,scope={},route='nations'){
  if(!code){go('medals');return}
- navKey='nations';mode='nations';$('q').value='';$('contextCountryQuery').value=''
- $('season').value=scope.season||'';syncYears(scope.year||'');syncCountryOptions($('year').value,$('season').value);$('sport').value=scope.sport||'';setCountrySelection(code);limit=60;show()
- history.replaceState(null,'','?'+new URLSearchParams({country:groupNoc(code)}));updateSection();window.scrollTo(0,0)
+ navKey=route;mode='nations';$('q').value='';$('contextCountryQuery').value=''
+ $('season').value=scope.season||'';syncYears(scope.year??readDefaultYear());syncCountryOptions($('year').value,$('season').value);$('sport').value=scope.sport||'';setCountrySelection(code);limit=60;show()
+ history.replaceState(null,'','?'+new URLSearchParams(route==='sweden'?{view:'sweden'}:{country:groupNoc(code)}));updateSection();window.scrollTo(0,0)
 }
 document.body.addEventListener('os-medals',({detail:rows})=>{
  const country=$('country').value,season=$('season').value,year=$('year').value,sport=$('sport').value
- if(country){navKey='nations';updateSection()}
+ if(country){if(navKey!=='sweden')navKey='nations';updateSection()}
+ const portraitRoute=navKey==='sweden'?'sweden':'nations';
  const api={
   country,season,year,sport,rows,note:osDelegations.note(country),filtered:!!$('q').value.trim(),name:displayCountry,flag:flagHTML,edition:displayEdition,translate:displayLabel,
   code:localeCode,
@@ -1244,18 +1290,18 @@ document.body.addEventListener('os-medals',({detail:rows})=>{
   open:id=>openPersonById(id),
   openGame,gameLabel:g=>displayCity(g)+' '+g.year,
   history:()=>sport?aggregateSportAwards(sportData(sport)?.awards||[],{country,season,year}):historyRows(medals,country,season,year),
-  choose:code=>selectCountryPortrait(code,{season:country?'':season,year:country?'':year,sport:country?'':sport}),
+  choose:code=>selectCountryPortrait(code,{season,year,sport}),
   filter:(key,value)=>{
    const y=window.scrollY
    if(key==='reset'){$('sport').value='';$('season').value='';syncYears('')}
-   else if(key==='season'){$('season').value=value;syncYears('')}
+   else if(key==='season'){$('season').value=value;syncYears(year)}
    else if(key==='year')syncYears(value)
    else if(key==='sport')$('sport').value=value
    syncCountryOptions($('year').value,$('season').value);setCountrySelection(country);limit=60;show();updateSection();window.scrollTo(0,y)
   },
   results:()=>{
-   resultOrigin={label:tr("← Tillbaka till ","← Back to ")+displayCountry(country),back(){resultOrigin=null;showArchive();selectCountryPortrait(country,{season,year,sport})}}
-   go('results','',{...(year&&season?{edition:year+'-'+season}:{}),...(sport?{sport}:{})})
+   resultOrigin={label:tr("← Tillbaka till ","← Back to ")+displayCountry(country),back(){resultOrigin=null;showArchive();selectCountryPortrait(country,{season,year,sport},portraitRoute)}}
+   go('results','',{...(year?{edition:season?year+'-'+season:yearScope(year)}:{}),...(sport?{sport}:{})})
   },
   switchView:(target,edition)=>{
    if(edition){$('season').value=edition.season;syncYears(edition.year)}
@@ -1449,8 +1495,8 @@ mountInsights({
   mode='rankings'
   $('q').value=''
   $('rankCountryQuery').value=''
-  $('year').value=''
   $('season').value=''
+  syncYears(readDefaultYear())
   syncCountryOptions()
   setCountrySelection(code)
   limit=60

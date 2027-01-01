@@ -1,3 +1,4 @@
+import {readDefaultYear,preferredEdition,addCombinedYears,editionMatches,scopedYear} from './preferences.mjs';
 import {replayCaption} from './replay-captions-en.mjs';
 import {editionCity,eventLabel,countryName,originalSwedish,sportLabel} from './locale-labels.mjs';
 import {getLocale,t as lt,getFormatLocale} from './i18n.mjs';
@@ -393,7 +394,7 @@ export function mountResults(host,home){
  const q=s=>root.querySelector(s),sport=q('#discipline'),games=q('#games'),sort=q('#sort'),list=q('#list'),feature=q('#feature')
  const text=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el}
  const city=id=>editionCity(heroGames.find(g=>g.id===id)?.city||id.split('-')[1])
- const label=id=>city(id)+' '+id.split('-')[0]
+ const label=id=>scopedYear(id)?scopedYear(id)+' · '+lt('Alla spel','All Games'):city(id)+' '+id.split('-')[0]
  const localizedSport=raw=>sportLabel(raw,t(raw))
  let all=[],visible=[],highlights=[],pos=0,limit=20,pending
  let stopVideo=null
@@ -521,7 +522,7 @@ export function mountResults(host,home){
  }
  function render(){
    stopVideo?.()
-   const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&(!games.value||x.id===games.value))
+   const rows=all.filter(x=>(!sport.value||x.sport===sport.value)&&editionMatches(x,games.value))
    visible=rows.sort((a,b)=>sort.value==='sport'?localizedSport(a.sport).localeCompare(localizedSport(b.sport),getFormatLocale())||sortDate(a,b):sort.value==='old'?-sortDate(a,b):sortDate(a,b))
    q('#total').textContent=rows.length+(rows.length===1?lt(" gren"," event"):lt(" grenar"," events"))
    const n=new Set(rows.map(r=>r.sport)).size
@@ -532,10 +533,10 @@ export function mountResults(host,home){
    pos=Math.floor(Math.random()*highlights.length)||0;banner()
  }
  function refresh(){
-   const sports=[...new Set(all.filter(r=>!games.value||games.value===r.id).map(r=>r.sport))].sort((a,b)=>localizedSport(a).localeCompare(localizedSport(b),getFormatLocale()))
+   const sports=[...new Set(all.filter(r=>editionMatches(r,games.value)).map(r=>r.sport))].sort((a,b)=>localizedSport(a).localeCompare(localizedSport(b),getFormatLocale()))
    options(sport,sports,lt("Alla sporter","All sports"),localizedSport)
    const ids=[...new Set(all.filter(r=>!sport.value||sport.value===r.sport).sort(sortDate).map(r=>r.id))]
-   options(games,ids,lt("Alla OS","All Games"),label)
+   options(games,addCombinedYears(ids),lt("Alla OS","All Games"),label)
    render()
  }
  const rememberScope=()=>history.replaceState(null,'',resultURL({edition:games.value,sport:sport.value}))
@@ -562,8 +563,10 @@ export function mountResults(host,home){
    }else if(route.event&&edition&&sportName){exact=all.find(row=>row.id===edition&&row.sport===sportName&&row.event===route.event)}
    // Set both fields against the unfiltered catalog before filtering, so routes can move between arbitrary editions.
    sport.value='';games.value='';refresh()
-   if(edition&&all.some(row=>row.id===edition))games.value=edition
-   if(sportName&&all.some(row=>row.sport===sportName&&(!edition||row.id===edition)))sport.value=sportName
+   if(!edition&&!route.lopp&&!route.event)edition=preferredEdition(readDefaultYear(),all.filter(r=>!sportName||r.sport===sportName).map(r=>r.id));
+   if(scopedYear(edition))edition=preferredEdition(scopedYear(edition),all.filter(r=>!sportName||r.sport===sportName).map(r=>r.id));
+   if(edition&&all.some(row=>editionMatches(row,edition)))games.value=edition
+   if(sportName&&all.some(row=>row.sport===sportName&&editionMatches(row,edition)))sport.value=sportName
    refresh()
    const ix=exact?visible.indexOf(exact):-1
    if(ix>=0){if(ix>=limit){limit=ix+1;more()}const button=list.children[ix]?.querySelector('.open');if(button?.getAttribute('aria-expanded')==='false')button.click()}

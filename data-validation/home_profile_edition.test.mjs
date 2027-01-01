@@ -25,4 +25,7 @@ assert.deepEqual(go('Summer','1956-Summer','','SWE'),[['b',1,['SWE']]]);
 assert.deepEqual(go('Winter','2026-Winter','Ski Jumping','NOR'),[['b',1,['NOR']]]);
 assert.deepEqual(go('all','1956-Summer','Equestrianism'),[]);assert.deepEqual(go('all','1956-Equestrian','','NOR'),[]);
 assert.deepEqual(go('all',''),[['a',3,['SWE','NOR']],['b',2,['SWE','NOR']]]);
+assert.deepEqual(go('all','year:1956'),[['a',3,['SWE','NOR']],['b',1,['SWE']]]);
+assert.deepEqual(go('Summer','year:1956'),[['a',2,['SWE','NOR']],['b',1,['SWE']]]);
+assert.deepEqual(go('Winter','year:1956'),[['a',1,['NOR']]]);
 console.log('HOME EDITION OPTIONS, SV/EN labels, precise same-year scopes, historic NOC, medal deduplication, tie-break, empty and cache isolation PASS');

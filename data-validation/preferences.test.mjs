@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import {readDefaultYear,storePreferences,preferredEdition,addCombinedYears,editionMatches,yearScope,scopedYear} from '../public/preferences.mjs';
+import {resultScope,resultURL} from '../public/navigation.mjs';
+import {filterMedia,mediaYears,mediaEntries} from '../public/media-page.mjs';
+import fs from 'node:fs';
+const store=new Map([['os.favorite','NOR']]),storage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
+assert.equal(readDefaultYear(storage),'');
+assert.ok(storePreferences({nation:'NOR',year:'1992'},storage));
+assert.equal(readDefaultYear(storage),'1992');assert.equal(store.get('os.favorite'),'NOR');
+assert.equal(storePreferences({nation:'NOR',year:'bad'},storage),false);assert.equal(readDefaultYear(storage),'1992');
+assert.equal(readDefaultYear({getItem(){throw Error()}}),'');
+assert.ok(storePreferences({nation:'SWE',year:''},storage));assert.equal(readDefaultYear(storage),'');assert.equal(store.get('os.favorite'),'SWE');
+const ids=['2026-Winter','1992-Summer','1992-Winter','1956-Summer','1956-Equestrian','1956-Winter'];
+assert.equal(preferredEdition('',ids),'');assert.equal(preferredEdition('2026',ids),'2026-Winter');assert.equal(preferredEdition('1992',ids),'year:1992');assert.equal(preferredEdition('1956',ids),'year:1956');assert.equal(preferredEdition('1896',ids),'');
+assert.deepEqual(addCombinedYears(ids),['2026-Winter','year:1992','1992-Summer','1992-Winter','year:1956','1956-Summer','1956-Equestrian','1956-Winter']);
+assert.equal(scopedYear(yearScope('1992')),'1992');assert.equal(scopedYear('1992-Summer'),'');
+const cases=ids.map(id=>({id,year:Number(id.slice(0,4))}));
+assert.deepEqual(cases.filter(r=>editionMatches(r,'year:1992')).map(r=>r.id),ids.slice(1,3));
+assert.deepEqual(cases.filter(r=>editionMatches(r,'1956-Equestrian')).map(r=>r.id),['1956-Equestrian']);
+assert.equal(cases.filter(r=>editionMatches(r,'')).length,ids.length);
+assert.deepEqual(resultScope(new URLSearchParams(resultURL({edition:'year:1992',sport:'Athletics'}).slice(1))),{edition:'year:1992',sport:'Athletics'});
+assert.deepEqual(resultScope(new URLSearchParams('edition=1992-Summer&event=x')),{edition:'1992-Summer',event:'x'});
+assert.deepEqual(resultScope(new URLSearchParams('edition=year:bogus')),{});
+const film={title:'Two Games',editionIds:['1992-Summer','1994-Winter'],edition:'Lillehammer 1994',year:1994};
+assert.deepEqual(mediaYears(film),['1992','1994']);assert.equal(filterMedia([film],{year:'1992'}).length,1);assert.equal(filterMedia([film],{year:'1996'}).length,0);
+const all=mediaEntries();assert(all.length>=1108);assert(all.filter(x=>mediaYears(x).includes('1992')).length===filterMedia(all,{year:'1992'}).length);
+const premium=fs.readFileSync('public/premium.js','utf8');
+assert(premium.includes('selectCountryPortrait(favorite||\'SWE\',{},\'sweden\')'));assert(premium.includes("navKey=route;mode='nations'"));
+assert(!premium.includes('id="locale-switch"')&&!premium.includes('id="home-favorite"'));assert(premium.includes('settings-dialog'));
+const sw=fs.readFileSync('public/sw.js','utf8');assert(sw.includes("prefer")&&sw.includes("settings"));
+// An explicitly opened nation with no participation must not silently broaden
+// the query or disappear. The ordinary unselected country catalogue stays exact.
+const index=fs.readFileSync('public/index.html','utf8');
+const countryCode=index.slice(index.indexOf('let countryParticipationSource='),index.indexOf('function layoutContext()'));
+class Opt{constructor(textContent,value){this.textContent=textContent;this.value=value}}
+const master={options:['','NOR','AFG','SWE'].map(v=>new Opt(v,v))};
+const select={value:'',options:[],replaceChildren(...opts){this.options=opts;this.value=''},add(o){this.options.push(o)}};
+const controls={favorite:master,country:select,rankCountryQuery:{value:''},contextCountryQuery:{value:''}};
+const countryAPI=new Function('athletes','mode','buildParticipationCountries','participatingCountries','Option','$','groupNoc','osUi',countryCode+'return {syncCountryOptions,setCountrySelection,setMode:m=>mode=m}')([], 'nations',()=>new Set(['NOR']),x=>x,Opt,id=>controls[id],x=>x,x=>x);
+countryAPI.syncCountryOptions('2026','Winter');assert.deepEqual(select.options.map(o=>o.value),['','NOR']);
+countryAPI.setCountrySelection('AFG');countryAPI.syncCountryOptions('2026','Winter');
+assert.equal(select.value,'AFG');assert.deepEqual(select.options.map(o=>o.value),['','NOR','AFG']);
+countryAPI.setMode('people');countryAPI.syncCountryOptions('2026','Winter');assert.equal(select.value,'AFG');
+countryAPI.setMode('nations');countryAPI.setCountrySelection('');countryAPI.syncCountryOptions('2026','Winter');
+assert.deepEqual(select.options.map(o=>o.value),['','NOR']);
+console.log('DISPLAY PREFERENCES: shared local defaults, same-year editions, scoped links, multi-edition media, reused country portrait and one settings control PASS');

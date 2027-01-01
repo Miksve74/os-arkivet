@@ -1,3 +1,4 @@
+import {readDefaultYear,yearScope,scopedYear} from './preferences.mjs'
 import {getLocale,t,getFormatLocale} from './i18n.mjs'
 import {mediaLanguage,mediaDuration,mediaTitle,mediaDescription,mediaEdition} from './media-editorial-i18n.mjs'
 import {listRaceReplays} from './result-page.mjs'
@@ -22,9 +23,15 @@ export function mediaEntries(){
  const profiles=new Map(Object.entries(topProfiles).map(([id,p])=>[p.qid,{athleteId:id,athlete:p.curated?.title||p.name,sport:p.sport}]))
  return [...listRaceReplays().sort((a,b)=>b.year-a.year),...sortDocumentaries(listEditionFilms()),...listProfileInterviews().map(item=>({...item,...profiles.get(item.qid)}))]
 }
+export function mediaYears(item){
+ const ids=item.editionIds?.length?item.editionIds:[item.editionId];
+ const years=ids.filter(id=>typeof id==='string'&&/^\d{4}-(Summer|Winter|Equestrian)$/.test(id)).map(id=>id.slice(0,4));
+ if(item.year&&/^\d{4}$/.test(String(item.year)))years.push(String(item.year));
+ return [...new Set(years)];
+}
 export function filterMedia(items,{kind='',year='',edition='',sport='',athlete='',query=''}={}){
  const q=normalized(query).trim().split(/\s+/).filter(Boolean)
- return items.filter(item=>(!kind||item.kind===kind)&&(!year||String(item.year)===year)&&(!edition||item.edition===edition||item.editionLabels?.includes(edition))&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language,mediaTitle(item),mediaDescription(item),mediaEdition(item.edition),mediaLanguage(item.language)].join(' ')).includes(word)))
+ return items.filter(item=>(!kind||item.kind===kind)&&(!year||mediaYears(item).includes(year))&&(!edition||item.edition===edition||item.editionLabels?.includes(edition))&&(!sport||item.sport===sport)&&(!athlete||item.athleteId===athlete)&&q.every(word=>normalized([item.title,item.description,item.edition,item.athlete,item.sportLabel,item.source,item.language,mediaTitle(item),mediaDescription(item),mediaEdition(item.edition),mediaLanguage(item.language)].join(' ')).includes(word)))
 }
 const el=(tag,cls='',value='')=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;return node}
 // The same approved silent animation used on the home Media card. Keep its
@@ -94,7 +101,13 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   select.onchange=render;filters.append(wrapper);return select
  }
  filters.append(search)
- const year=makeSelect(t('OS','Games'),t("Alla spel","All Games"),[...new Map(items.filter(i=>i.year&&i.edition).sort((a,b)=>b.year-a.year).flatMap(i=>(i.editionLabels||[i.edition]).map(label=>[label,mediaEdition(label)]))).entries()])
+ const editionLabels=[...new Map(items.filter(i=>i.year&&i.edition).sort((a,b)=>b.year-a.year).flatMap(i=>(i.editionLabels||[i.edition]).map(label=>[label,mediaEdition(label)]))).entries()];
+ const combinedYears=[...new Set(items.flatMap(mediaYears))].sort((a,b)=>Number(b)-Number(a));
+ // Keep exact edition choices; group by year only where multiple editions exist.
+ const yearOptions=[];for(const y of combinedYears){const matches=editionLabels.filter(([label])=>label.endsWith(' '+y));if(matches.length!==1)yearOptions.push([yearScope(y),y+' · '+t('Alla spel','All Games')]);yearOptions.push(...matches)}
+ for(const entry of editionLabels)if(!yearOptions.some(x=>x[0]===entry[0]))yearOptions.push(entry);
+ const year=makeSelect(t('OS','Games'),t("Alla spel","All Games"),yearOptions);
+ function applyDefaultYear(){const y=readDefaultYear(),matches=yearOptions.filter(([value])=>value.endsWith(' '+y));year.value=yearOptions.some(([value])=>value===yearScope(y))?yearScope(y):y&&matches.length===1?matches[0][0]:'';render()}
  const sortNames=(a,b)=>a[1].localeCompare(b[1],getFormatLocale())
  const sport=makeSelect('Sport',t("Alla sporter","All sports"),[...new Map(items.filter(i=>i.sport).map(i=>[i.sport,i.sportLabel])).entries()].sort(sortNames))
  const athlete=makeSelect(t("Idrottare","Athlete"),t("Alla idrottare","All athletes"),[...new Map(items.filter(i=>i.athleteId).map(i=>[i.athleteId,i.athlete])).entries()].sort(sortNames))
@@ -135,7 +148,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   dialog.showModal();bannerMotion.sync();close.focus()
  }
  function render(){
-  const visible=filterMedia(items,{kind,edition:year.value,sport:sport.value,athlete:athlete.value,query:search.value})
+  const visible=filterMedia(items,{kind,edition:scopedYear(year.value)?'':year.value,year:scopedYear(year.value),sport:sport.value,athlete:athlete.value,query:search.value})
   count.textContent=visible.length+t(' inslag',visible.length===1?' item':' items')
   const frag=document.createDocumentFragment()
   for(const item of visible){
@@ -148,6 +161,6 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   if(!visible.length)frag.append(el('p','media-empty',t("Inga inslag matchar dina filter.","No items match your filters.")))
   grid.replaceChildren(frag)
  }
- render()
- return {close(){if(dialog.open)dialog.close();player.replaceChildren();bannerMotion.sync()}}
+ applyDefaultYear()
+ return {applyDefaultYear,close(){if(dialog.open)dialog.close();player.replaceChildren();bannerMotion.sync()}}
 }

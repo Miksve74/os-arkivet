@@ -21,7 +21,7 @@ export function sectionOf(key){
 export const activeTab=key=>({history:'medals',stats:'medals',board:'rankings'})[key]||key
 export function resultScope(params){
  const edition=params.get('edition'),sport=params.get('sport'),event=params.get('event'),lopp=params.get('lopp')
- return { ...(edition&&/^\d{4}-(Summer|Winter|Equestrian)$/.test(edition)?{edition}:{}),...(sport&&sport.length<=160?{sport}:{}),...(event&&event.length<=500?{event}:{}),...(lopp&&lopp.length<=180&&/^[\p{L}\p{N}-]+$/u.test(lopp)?{lopp}:{}) }
+ return { ...(edition&&/^(?:\d{4}-(?:Summer|Winter|Equestrian)|year:\d{4})$/.test(edition)?{edition}:{}),...(sport&&sport.length<=160?{sport}:{}),...(event&&event.length<=500?{event}:{}),...(lopp&&lopp.length<=180&&/^[\p{L}\p{N}-]+$/u.test(lopp)?{lopp}:{}) }
 }
 export function resultURL(scope={}){return '?'+new URLSearchParams({view:'results',...Object.fromEntries(Object.entries(scope).filter(([,v])=>v))})}
 export function initialNavigation(params){

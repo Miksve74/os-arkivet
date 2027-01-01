@@ -111,6 +111,7 @@ node data-validation/media-0500.test.mjs
 node data-validation/identity-kim-split.test.mjs
 node data-validation/media-banner-motion.test.mjs
 node data-validation/nav-premium-2155.test.mjs
+node data-validation/preferences.test.mjs
 node data-validation/test_locale_cache.mjs
 node data-validation/test_result_notes_locale.mjs
 node data-validation/build_sport_event_labels.cjs --check

@@ -108,7 +108,7 @@ export function renderCountryPortrait(host,api){
  head.append(el('div','portrait-eyebrow',lt("DEN OLYMPISKA MERITLISTAN","OLYMPIC RECORD")),el('h3','',lt("Medaljer","Medals")))
  const filters=el('div','portrait-filters')
  filters.append(select(lt("Säsong","Season"),[['',lt("Alla OS","All Games")],...['Summer','Winter'].filter(season=>o.games.some(g=>g.season===season)).map(season=>[season,api.translate(season)])],api.season,v=>api.filter('season',v)))
- const years=[...new Set(o.games.filter(g=>!api.season||g.season===api.season).map(g=>String(g.year)))].sort((a,b)=>Number(b)-Number(a))
+ const years=[...new Set([...o.games.filter(g=>!api.season||g.season===api.season).map(g=>String(g.year)),...(api.year?[api.year]:[])])].sort((a,b)=>Number(b)-Number(a))
  filters.append(select(lt("OS-år","Olympic year"),[['',lt("Alla år","All years")],...years.map(y=>[y,y])],api.year,v=>api.filter('year',v)))
  filters.append(select(lt("Idrott","Sport"),[['',lt("Alla idrotter","All sports")],...o.sports.sort((a,b)=>api.translate(a).localeCompare(api.translate(b),getFormatLocale())).map(s=>[s,api.translate(s)])],api.sport,v=>api.filter('sport',v)))
  filters.append(button(lt("Rensa filter","Clear filters"),()=>api.filter('reset',''),'portrait-reset'))

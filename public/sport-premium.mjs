@@ -167,7 +167,7 @@ export function createSportPremium(host,api){
   const scoped=state.event?base.filter(r=>sameSportEvent(r.event,state.event)):base;
   const nocs=[...new Set(scoped.map(r=>api.group(r.noc)).filter(Boolean))].sort((a,b)=>api.country(a,s.year).localeCompare(api.country(b,s.year),getLocale()));
   if(!nocs.includes(state.country))state.country='';
-  const editions=(state.tab==='results'?[]:[['all',t('Alla OS','All Games')]]).concat(state.options.map(e=>[key(e),state.options.filter(x=>x.year===e.year).length>1?api.editionLabel(e):e.year]));
+  const editions=[['all',t('Alla OS','All Games')]].concat(state.options.map(e=>[key(e),state.options.filter(x=>x.year===e.year).length>1?api.editionLabel(e):e.year]));
   const filters=host.querySelector('#sp-filters');
   filters.innerHTML=select('sp-year',t('OS-år','Games'),editions,state.edition)+select('sp-country',t('Land','Country'),[['',t('Alla nationer','All nations')],...nocs.map(n=>[n,api.country(n,s.year)])],state.country)+select('sp-event',t('Gren','Event'),[['',t('Alla grenar','All events')],...events.map(e=>[e,displayEvent(e)])],state.event);
   filters.querySelector('#sp-year').onchange=e=>{state.edition=e.target.value;state.event='';state.peopleLimit=60;buildFilters();renderPanel()};
@@ -179,7 +179,6 @@ export function createSportPremium(host,api){
  function setTab(tab){
   if(!tabs.includes(tab)||state.tab===tab)return;
   state.tab=tab;state.peopleLimit=60;
-  if(tab==='results'&&state.edition==='all')state.edition=key(state.options[0]);
   buildFilters();renderPanel();
  }
  function bindPanel(panel){
@@ -216,12 +215,29 @@ export function createSportPremium(host,api){
   },scope().event);
  }
  async function results(panel,token){
-  const s=scope(),available=api.hasResults(s.year,s.season,state.sport);
+  const s=scope(),available=s.year?api.hasResults(s.year,s.season,state.sport):state.options.some(e=>api.hasResults(e.year,e.season,state.sport));
   if(!available)state.resultKind='medals';
   panel.innerHTML=title(t('Tävlingsresultat','Competition results'))+'<div class="sp-subtabs" role="group" aria-label="'+t('Resultattyp','Result type')+'"><button type="button" data-sp-result-kind="all" aria-pressed="'+(state.resultKind==='all')+'"'+(available?'':' disabled')+'>'+t('Alla resultat','All results')+'</button><button type="button" data-sp-result-kind="medals" aria-pressed="'+(state.resultKind==='medals')+'">'+t('Medaljörer','Medallists')+'</button></div><div class="sp-result-content"></div>';
   for(const b of panel.querySelectorAll('[data-sp-result-kind]'))b.onclick=()=>{state.resultKind=b.dataset.spResultKind;renderPanel()};
   const out=panel.querySelector('.sp-result-content');
   if(state.resultKind==='medals'){medalResults(out);if(!available)out.prepend(Object.assign(document.createElement('p'),{className:'sp-empty',textContent:t('Fullständiga resultat saknas för det här urvalet.','Complete results are unavailable for this selection.')}));return}
+  if(!s.year){
+   const grouped=new Map();
+   for(const r of getRows()){
+    if(!api.hasResults(r.year,r.season,state.sport))continue;
+    const event=canonicalSportEvent(r.event),edition=key(r);
+    if(!grouped.has(event))grouped.set(event,new Set());
+    grouped.get(event).add(edition);
+   }
+   if(!grouped.size){out.innerHTML=empty(t('Inga tävlingsresultat i urvalet.','No competition results in the selection.'));return}
+   eventAccordion(out,[...grouped.keys()],event=>displayEvent(event),(body,event)=>{
+    const editions=state.options.filter(e=>grouped.get(event).has(key(e)));
+    const list=document.createElement('div');list.className='sp-result-editions';
+    for(const edition of editions){const button=document.createElement('button');button.type='button';button.className='sp-text-button';button.textContent=api.editionLabel(edition);button.onclick=()=>{state.edition=key(edition);state.event=event;buildFilters();renderPanel()};list.append(button)}
+    body.replaceChildren(list);
+   },s.event);
+   return;
+  }
   out.innerHTML=empty(t('Hämtar tävlingsresultat…','Loading competition results…'));
   try{const [d]=await Promise.all([api.loadResults(s.year,s.season,state.sport),api.prepareNotes()]);if(token!==revision||!out.isConnected)return;
    const matched=d.events.filter(e=>!s.event||sameSportEvent(e.event,s.event));
@@ -359,7 +375,7 @@ export function createSportPremium(host,api){
    if(activeSport!==sport||!state){
     const options=[...data.editions.values()].sort((a,b)=>Number(b.year)-Number(a.year)||a.season.localeCompare(b.season));
     const requested=options.find(e=>e.year===initial.year&&(!initial.season||e.season===initial.season));
-    state={sport,data,options,edition:key(requested||options[0]),country:initial.country||'',event:canonicalSportEvent(initial.event),tab:initial.event?'results':'overview',resultKind:'all',peopleKind:'medals',peopleLimit:60,medalSort:{key:'g',direction:'descending'},peopleSort:{key:'total',direction:'descending'},historyKind:'edition'};
+    state={sport,data,options,edition:requested?key(requested):'all',country:initial.country||'',event:canonicalSportEvent(initial.event),tab:initial.event?'results':'overview',resultKind:'all',peopleKind:'medals',peopleLimit:60,medalSort:{key:'g',direction:'descending'},peopleSort:{key:'total',direction:'descending'},historyKind:'edition'};
    }
    activeSport=sport;host.hidden=false;api.active(true);shell();
    if(getLocale()==='sv'&&sport!=='Alpine Skiing'&&!labels){
