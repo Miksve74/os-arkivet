@@ -93,6 +93,7 @@ node data-validation/test_profile_editorial_en_batch2.mjs
 node data-validation/medalist-names-1415.test.mjs
 node data-validation/medalist-names-1615.test.mjs
 node data-validation/medalist-names-1915.test.mjs
+node data-validation/medalist-names-2014.test.mjs
 node data-validation/danish-medalists-1915.test.mjs
 node data-validation/danish-medalists-2015.test.mjs
 node data-validation/medalist-names-2115.test.mjs
@@ -163,6 +164,7 @@ if [[ -n "$private_source" ]]; then
 else
   curl --fail --retry 2 -L "$csv_url" -o "$tmp/athletes.csv"
 fi
+python3 data-validation/medalist-names-2014.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/build_corrections.py "$tmp/athletes.csv" public/medal-corrections.json
 
 # In normal operation both previous production files are mandatory.
