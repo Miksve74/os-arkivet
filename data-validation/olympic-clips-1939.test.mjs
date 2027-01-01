@@ -20,7 +20,7 @@ for(const c of cases){
  const d=JSON.parse(bytes);assert.deepEqual([String(d.year),d.season,d.sport],[String(c.year),c.season,c.sport]);
  const e=d.events.filter(x=>x.event===c.event);assert.equal(e.length,1);assert.equal(e[0].rows.length,c.rowCount);
  const winner=e[0].rows.find(r=>r.rank===1&&r.status==='OK');assert.equal(winner.historicalTeam?.noc||winner.noc,c.winnerNoc);
- const clip=getReplay(c);assert(clip,c.event);assert.equal(clip.id,c.id);assert.equal(clip.key,c.key+'-'+c.year);assert.equal(clip.source,c.source);assert.equal(clip.start,0);
+ const clip=getReplay(c);assert(clip,c.event);assert.equal(clip.id,c.id);assert.equal(clip.key,c.key+'-'+c.year);assert.equal(clip.source,c.source);assert.equal(clip.start,c.start);
  assert.equal(list.filter(x=>x.id===c.id).length,1);assert.equal(all.filter(x=>x.id===c.id).length,1);
  assert.equal(getReplay({...c,year:1900}),undefined);
  assert.equal(getReplay({...c,season:c.season==='Winter'?'Summer':'Winter'}),undefined);
@@ -32,5 +32,5 @@ for(const c of cases){
  const en=replayCaption(clip,'en');assert.equal(en.title,c.titleEN);assert.equal(replayCaption({...clip,title:'Wrong'},'en'),null);
 }
 const nils=cases.find(c=>c.id==='qJz7IylFSq8');
-assert.equal(nils.start,0);assert(!nils.titleSV.includes('Nils'));assert(nils.descriptionSV.includes('Nils van der Poel'));
-console.log('PASS 20 user-confirmed official Olympic clips for 20 formerly uncovered sports; exact certified events/immutable rows, all 139 clips, 41 sports, exact bilingual captions; Nils full replay title honest');
+assert.equal(nils.start,5150);assert(nils.titleSV.includes('Nils van der Poel'));assert.equal(nils.timestampApprovalMessage,'Sentinel_2ca949194ad88191b3d94f35dcd48ddf');assert.equal(getReplay(nils).start,5150);
+console.log('PASS 20 user-confirmed official Olympic clips for 20 formerly uncovered sports; exact certified events/immutable rows, all 139 clips, 41 sports, exact bilingual captions; Nils exact user-verified start 1:25:50');
