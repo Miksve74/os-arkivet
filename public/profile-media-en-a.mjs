@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "montell-douglas-olympic-mindset": ["Montell Douglas om vägen från friidrott till bob och två olympiska spel","The Olympic Mindset Podcast · Acast","Montell Douglas on the journey from athletics to bobsleigh and two Olympic Games"],
+  "edvin-anger-skidextra": ["Edvin Anger om mental träning och tränarbytet i längdskidåkningen","Skidextra · Acast","Edvin Anger on mental training and changing coaches in cross-country skiing"],
+  "lutalo-muhammad-active-digital": ["Lutalo Muhammad om OS-karriären, familjen och sina förebilder","The Active Digital Podcast · Apple Podcasts","Lutalo Muhammad on his Olympic career, family and role models"],
   "jackie-narracott-female-athlete-project": ["Jackie Narracott om vägen till OS-silver i skeleton och karriärens utmaningar","The Female Athlete Project · Apple Podcasts","Jackie Narracott on her Olympic skeleton silver and career challenges"],
   "victor-montalvo-without-compromise": ["Victor Montalvo om breaking, familjens betydelse och vägen till Paris-OS","Without Compromise · Athletic Brewing · Apple Podcasts","Victor Montalvo on breaking, family and his road to the Paris Olympics"],
   "ruthie-bolton-talking-tigers": ["Ruthie Bolton om basketkarriären och livet som olympisk mästare","Talking Tigers · Auburn Athletics · Apple Podcasts","Ruthie Bolton on her basketball career and life as an Olympic champion"],
