@@ -41,7 +41,8 @@ export const sportMotion=Object.freeze({
   'Skeleton':'./sport-motion/skeleton.mp4',
   'Snowboarding':'./sport-motion/snowboarding.mp4',
   'Biathlon':'./sport-motion/biathlon.mp4',
-  'Cricket':'./sport-motion/cricket.mp4'
+  'Cricket':'./sport-motion/cricket.mp4',
+  'Archery':'./sport-motion/archery.mp4'
 });
 // Use known display metadata, not loadedmetadata: no format jump at playback.
 export function sportMotionPresentation(sport){

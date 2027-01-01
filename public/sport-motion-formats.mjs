@@ -41,6 +41,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/alpinism-edge.webp",
     "posterSha256": "233dafd1c0bc2071781a1a456ab378a28069ae63f3f5860fe33670f08ff3f941"
   },
+  "./sport-motion/archery.mp4": {
+    "method": "original",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "5f46b77229d5e488e00d8cdc829128be7afbd13cc532934a8a156b47df8dc4f1",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/archery.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "5f46b77229d5e488e00d8cdc829128be7afbd13cc532934a8a156b47df8dc4f1",
+    "poster": "./sport-motion/posters/archery.webp",
+    "posterSha256": "ceead8a5e9219702826a35877306c2ab4b1e0406806e1a53fe92f5c726d717ff"
+  },
   "./sport-motion/artistic-swimming.mp4": {
     "method": "panorama-edge-v1",
     "original": {
