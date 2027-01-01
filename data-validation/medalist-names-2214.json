@@ -1,0 +1,513 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1936-summer-wrestling-v1.json": "5a9a3f049290a1e0c1135e6e7121eda77cb0dc8e",
+    "public/results/1964-summer-canoeing-v1.json": "48d6d087994a68931d664db1286a14bb70097ca9",
+    "public/results/1988-summer-rowing-v1.json": "4904b9e0277294d0a8aff67edded4c0fd92752c8",
+    "public/results/1992-summer-rowing-v1.json": "e2a337ecb61101ad584755461978116401de36ad",
+    "public/results/1996-summer-rowing-v1.json": "471af285c474a694520521400d8fb0ef685739be",
+    "public/results/2000-summer-rowing-v1.json": "4662e89453c5f27f71e9ea37d68ca5b9169ad4df",
+    "public/results/2004-summer-rowing-v1.json": "9f8bcc9017298cdb7df7afe4e1933bb12fbfbc2d",
+    "public/results/2008-summer-rowing-v1.json": "3fdca9227ac0cfb2170c500debd3b3013e0eebb2",
+    "public/results/1960-summer-rowing-v1.json": "bdac99bad245258e65e702142db8e1cde8d4fe03",
+    "public/results/1964-summer-rowing-v1.json": "478774d6c69ead05cfdde6d0759772da2c00b248"
+  },
+  "cases": [
+    {
+      "id": "11420",
+      "original": "Edvns Bietags",
+      "name": "Edvīns Bietags",
+      "noc": "LAT",
+      "nocs": [
+        "LAT"
+      ],
+      "sport": "Wrestling",
+      "qid": "Q863215",
+      "olympediaId": "59240",
+      "dob": "1908-02-28",
+      "aliases": [
+        "Edvns Bietags",
+        "Edvins Bietags",
+        "Edwins Bietags"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Edvīns Bietags"
+        },
+        {
+          "lang": "no",
+          "title": "Edvīns Bietags"
+        }
+      ],
+      "scopes": [
+        [
+          "1936",
+          "Summer",
+          "LAT",
+          "Wrestling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "11420",
+          "Name": "Edvns Bietags",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Latvia",
+          "NOC": "LAT",
+          "Games": "1936 Summer",
+          "Year": "1936",
+          "Season": "Summer",
+          "City": "Berlin",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Light-Heavyweight, Greco-Roman",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1936",
+          "season": "Summer",
+          "noc": "LAT",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Light-Heavyweight, Greco-Roman",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Edvīns Bietags",
+          "rawTeam": "Latvia",
+          "path": "public/results/1936-summer-wrestling-v1.json"
+        }
+      ],
+      "evidence": "Exact one raw and one physical certified 1936 Summer LAT Greco-Roman light-heavyweight silver rank 2. Latvian Olympic Committee independent exact DOB and 87 kg silver, Olympedia and Wikidata P8286/P569 agree. Existing verified profile and bilingual curated story retained byte-for-byte; explicit scoped name patch only.",
+      "sources": [
+        "https://www.olympedia.org/athletes/59240",
+        "https://www.wikidata.org/wiki/Q863215",
+        "https://abc.olimpiade.lv/web/athlete/detail?id=26",
+        "https://losf.olimpiade.lv/en/olimpietis/313"
+      ],
+      "existingProfile": true,
+      "existingProfileSha256": "7fee99697725a892b19f3a4db515fcf9cf38be503bd57f38706602af5a56ffb6",
+      "existingEditorialSha256": "110aef627724239836f05079d5d1bddb7cc0daeb9341fd398fe3f98920155360"
+    },
+    {
+      "id": "16291",
+      "original": "Heinz Bker",
+      "name": "Heinz Büker",
+      "noc": "GER",
+      "nocs": [
+        "GER"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q109772",
+      "olympediaId": "9898",
+      "dob": "1941-07-06",
+      "aliases": [
+        "Heinz Bker",
+        "Heinz Buker",
+        "Heinz Bueker"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Heinz Büker"
+        },
+        {
+          "lang": "de",
+          "title": "Heinz Büker"
+        }
+      ],
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "GER",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "16291",
+          "Name": "Heinz Bker",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "179.0",
+          "Weight": "84.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1964 Summer",
+          "Year": "1964",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Kayak Doubles, 1,000 metres",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Doubles, 1,000 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Heinz Büker",
+          "rawTeam": "Germany",
+          "path": "public/results/1964-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "Exact one raw and one physical certified 1964 Summer GER kayak doubles K2 1,000 m bronze rank 3, 3:40.69. Official Tokyo roster pp564–565 confirms DOB 1941-07-06, 179cm and 84kg; official K2 final confirms Büker and Zander third. Preserve historical united German delegation GER, not FRG, original alias and all result fields. Olympedia and Wikidata P8286/P569 agree.",
+      "sources": [
+        "https://www.olympedia.org/athletes/9898",
+        "https://www.wikidata.org/wiki/Q109772",
+        "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1964/ENG/1964-RO-S-Tokyo-Vol_1_IV.pdf#page=59",
+        "https://digital.la84.org/digital/api/collection/p17103coll8/id/26768/download#page=1"
+      ]
+    },
+    {
+      "id": "19610",
+      "original": "Vclav Chalupa, Jr.",
+      "name": "Václav Chalupa, Jr.",
+      "noc": "TCH",
+      "nocs": [
+        "TCH",
+        "CZE"
+      ],
+      "sport": "Rowing",
+      "qid": "Q1339220",
+      "olympediaId": "36446",
+      "dob": "1967-12-07",
+      "aliases": [
+        "Vclav Chalupa, Jr.",
+        "Vaclav Chalupa Jr.",
+        "Vaclav Chalupa, Jr.",
+        "Václav Chalupa Jr.",
+        "Václav Chalupa"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Václav Chalupa"
+        },
+        {
+          "lang": "en",
+          "title": "Václav Chalupa"
+        }
+      ],
+      "scopes": [
+        [
+          "1988",
+          "Summer",
+          "TCH",
+          "Rowing",
+          1
+        ],
+        [
+          "1992",
+          "Summer",
+          "TCH",
+          "Rowing",
+          1
+        ],
+        [
+          "1996",
+          "Summer",
+          "CZE",
+          "Rowing",
+          1
+        ],
+        [
+          "2000",
+          "Summer",
+          "CZE",
+          "Rowing",
+          1
+        ],
+        [
+          "2004",
+          "Summer",
+          "CZE",
+          "Rowing",
+          1
+        ],
+        [
+          "2008",
+          "Summer",
+          "CZE",
+          "Rowing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1988",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Rowing",
+          "event": "Rowing Men's Quadruple Sculls",
+          "medal": "",
+          "rank": 11,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1988-summer-rowing-v1.json"
+        },
+        {
+          "year": "1992",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Rowing",
+          "event": "Rowing Men's Single Sculls",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1992-summer-rowing-v1.json"
+        },
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "CZE",
+          "sport": "Rowing",
+          "event": "Rowing Men's Single Sculls",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czech Republic",
+          "path": "public/results/1996-summer-rowing-v1.json"
+        },
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "CZE",
+          "sport": "Rowing",
+          "event": "Rowing Men's Single Sculls",
+          "medal": "",
+          "rank": 11,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czech Republic",
+          "path": "public/results/2000-summer-rowing-v1.json"
+        },
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "CZE",
+          "sport": "Rowing",
+          "event": "Rowing Men's Single Sculls",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czech Republic",
+          "path": "public/results/2004-summer-rowing-v1.json"
+        },
+        {
+          "year": "2008",
+          "season": "Summer",
+          "noc": "CZE",
+          "sport": "Rowing",
+          "event": "Rowing Men's Coxless Pairs",
+          "medal": "",
+          "rank": 8,
+          "status": "OK",
+          "certifiedName": "Václav Chalupa, Jr.",
+          "rawTeam": "Czech Republic",
+          "path": "public/results/2008-summer-rowing-v1.json"
+        }
+      ],
+      "rawRows": [
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czechoslovakia",
+          "NOC": "TCH",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Quadruple Sculls",
+          "Medal": ""
+        },
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czechoslovakia",
+          "NOC": "TCH",
+          "Games": "1992 Summer",
+          "Year": "1992",
+          "Season": "Summer",
+          "City": "Barcelona",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Single Sculls",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czech Republic",
+          "NOC": "CZE",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Single Sculls",
+          "Medal": ""
+        },
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "32.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czech Republic",
+          "NOC": "CZE",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Single Sculls",
+          "Medal": ""
+        },
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "36.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czech Republic",
+          "NOC": "CZE",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Single Sculls",
+          "Medal": ""
+        },
+        {
+          "ID": "19610",
+          "Name": "Vclav Chalupa, Jr.",
+          "Sex": "M",
+          "Age": "40.0",
+          "Height": "194.0",
+          "Weight": "100.0",
+          "Team": "Czech Republic",
+          "NOC": "CZE",
+          "Games": "2008 Summer",
+          "Year": "2008",
+          "Season": "Summer",
+          "City": "Beijing",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Coxless Pairs",
+          "Medal": ""
+        }
+      ],
+      "evidence": "Exact six raw and six physical certified Olympic rows: 1988 TCH M4x 11; 1992 TCH M1x silver 2; 1996 CZE M1x 5; 2000 CZE M1x 11; 2004 CZE M1x 5; 2008 CZE M2- 8. Czech NOC independently confirms DOB and all six ranks, rowing federation DOB; Olympedia and Wikidata exact P8286/P569. Keep junior marker in canonical display, historic delegations and aliases. Father 19608 O39974 Q50087259 DOB1934-10-31 distinct, 1960 and 1964 TCH coxed pairs, neither medal.",
+      "sources": [
+        "https://www.olympedia.org/athletes/36446",
+        "https://www.wikidata.org/wiki/Q1339220",
+        "https://www.olympijskytym.cz/en/athlete/vaclav-chalupa",
+        "https://www.czechrowing.cz/no-name19"
+      ]
+    }
+  ],
+  "distinctFatherCase": {
+    "id": "19608",
+    "original": "Vclav Chalupa",
+    "qid": "Q50087259",
+    "olympediaId": "39974",
+    "dob": "1934-10-31",
+    "rawRows": [
+      {
+        "ID": "19608",
+        "Name": "Vclav Chalupa",
+        "Sex": "M",
+        "Age": "25.0",
+        "Height": "186.0",
+        "Weight": "96.0",
+        "Team": "Czechoslovakia",
+        "NOC": "TCH",
+        "Games": "1960 Summer",
+        "Year": "1960",
+        "Season": "Summer",
+        "City": "Roma",
+        "Sport": "Rowing",
+        "Event": "Rowing Men's Coxed Pairs",
+        "Medal": ""
+      },
+      {
+        "ID": "19608",
+        "Name": "Vclav Chalupa",
+        "Sex": "M",
+        "Age": "29.0",
+        "Height": "186.0",
+        "Weight": "96.0",
+        "Team": "Czechoslovakia",
+        "NOC": "TCH",
+        "Games": "1964 Summer",
+        "Year": "1964",
+        "Season": "Summer",
+        "City": "Tokyo",
+        "Sport": "Rowing",
+        "Event": "Rowing Men's Coxed Pairs",
+        "Medal": ""
+      }
+    ],
+    "rows": [
+      {
+        "year": "1960",
+        "season": "Summer",
+        "noc": "TCH",
+        "sport": "Rowing",
+        "event": "Rowing Men's Coxed Pairs",
+        "medal": "",
+        "rank": null,
+        "status": "AC",
+        "certifiedName": "Václav Chalupa Sr.",
+        "rawTeam": "Czechoslovakia",
+        "path": "public/results/1960-summer-rowing-v1.json"
+      },
+      {
+        "year": "1964",
+        "season": "Summer",
+        "noc": "TCH",
+        "sport": "Rowing",
+        "event": "Rowing Men's Coxed Pairs",
+        "medal": "",
+        "rank": 5,
+        "status": "OK",
+        "certifiedName": "Vclav Chalupa",
+        "rawTeam": "Czechoslovakia",
+        "path": "public/results/1964-summer-rowing-v1.json"
+      }
+    ]
+  }
+}

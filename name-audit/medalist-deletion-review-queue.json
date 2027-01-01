@@ -8706,7 +8706,7 @@
     {
       "id": "11420",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Edvns Bietags",
@@ -8720,7 +8720,14 @@
           "supplement": "public/results/1936-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/122540"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Edvīns Bietags",
+        "source": "https://www.olympedia.org/athletes/59240",
+        "independentSource": "https://abc.olimpiade.lv/web/athlete/detail?id=26",
+        "scope": "Exact one raw and one physical certified 1936 Summer LAT Greco-Roman light-heavyweight silver rank 2. Latvian Olympic Committee independent exact DOB and 87 kg silver, Olympedia and Wikidata P8286/P569 agree. Existing verified profile and bilingual curated story retained byte-for-byte; explicit scoped name patch only."
+      }
     },
     {
       "id": "11634",
@@ -9433,7 +9440,7 @@
     {
       "id": "16291",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Heinz Bker",
@@ -9447,7 +9454,14 @@
           "supplement": "public/results/1964-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255240"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Heinz Büker",
+        "source": "https://www.olympedia.org/athletes/9898",
+        "independentSource": "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1964/ENG/1964-RO-S-Tokyo-Vol_1_IV.pdf#page=59",
+        "scope": "Exact one raw and one physical certified 1964 Summer GER kayak doubles K2 1,000 m bronze rank 3, 3:40.69. Official Tokyo roster pp564–565 confirms DOB 1941-07-06, 179cm and 84kg; official K2 final confirms Büker and Zander third. Preserve historical united German delegation GER, not FRG, original alias and all result fields. Olympedia and Wikidata P8286/P569 agree."
+      }
     },
     {
       "id": "16325",
@@ -9750,7 +9764,7 @@
     {
       "id": "19610",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Vclav Chalupa, Jr.",
@@ -9764,7 +9778,14 @@
           "supplement": "public/results/1992-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/159162"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-01",
+        "preferredName": "Václav Chalupa, Jr.",
+        "source": "https://www.olympedia.org/athletes/36446",
+        "independentSource": "https://www.olympijskytym.cz/en/athlete/vaclav-chalupa",
+        "scope": "Exact six raw and six physical certified Olympic rows: 1988 TCH M4x 11; 1992 TCH M1x silver 2; 1996 CZE M1x 5; 2000 CZE M1x 11; 2004 CZE M1x 5; 2008 CZE M2- 8. Czech NOC independently confirms DOB and all six ranks, rowing federation DOB; Olympedia and Wikidata exact P8286/P569. Keep junior marker in canonical display, historic delegations and aliases. Father 19608 O39974 Q50087259 DOB1934-10-31 distinct, 1960 and 1964 TCH coxed pairs, neither medal."
+      }
     },
     {
       "id": "19653",
@@ -21846,5 +21867,5 @@
       }
     }
   ],
-  "reviewedCount": 460
+  "reviewedCount": 463
 }
