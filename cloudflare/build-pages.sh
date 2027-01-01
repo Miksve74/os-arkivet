@@ -102,6 +102,7 @@ node data-validation/media-0200.test.mjs
 node data-validation/media-0230.test.mjs
 node data-validation/media-0300.test.mjs
 node data-validation/media-0330.test.mjs
+node data-validation/media-0400.test.mjs
 node data-validation/media-banner-motion.test.mjs
 node data-validation/nav-premium-2155.test.mjs
 node data-validation/test_locale_cache.mjs

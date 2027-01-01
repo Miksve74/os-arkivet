@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "guy-drut-belle-trace": ["Guy Drut om häcklöparkarriären och OS-guldet i Montréal 1976","Eurosport · Belle Trace avec Florence Masnada · Acast","Guy Drut on his hurdling career and Olympic gold at Montreal 1976"],
+  "franck-piccard-belle-trace": ["Franck Piccard om sina OS-medaljer i Calgary och Albertville","Eurosport · Belle Trace avec Florence Masnada · Acast","Franck Piccard on his Olympic medals in Calgary and Albertville"],
+  "jess-davis-savner-modern-pentathlon-press": ["Jessica Savner (Jess Davis) om modern femkamp och OS i Paris","Modern Pentathlon Press · Cassandra Steptoe & Danielle Martin · RSS.com","Jessica Savner (Jess Davis) on modern pentathlon and the Paris Olympics"],
   "oliver-zeidler-rowingcast": ["Oliver Zeidler om vägen från simning till världstoppen i rodd","RowingCast · Xavier Aniton & Cory Henderson · RSS.com","Oliver Zeidler on his journey from swimming to world-class rowing"],
   "craig-heap-misbehave": ["Craig Heap om gymnastikkarriären, OS och uthållighet","Misbehave · Laura Weaving & Sarah Callender · RSS.com","Craig Heap on his gymnastics career, the Olympics and resilience"],
   "danny-casper-inside-curling": ["Danny Casper om curlingkarriären och OS i Milano Cortina","Inside Curling with Kevin Martin & Jim Jerome · Acast","Danny Casper on his curling career and the Milano Cortina Olympics"],
