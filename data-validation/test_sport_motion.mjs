@@ -132,20 +132,21 @@ assert.match(css,/\.v2 \.sp-hero\.sp-hero-motion>img,\.v2 \.sp-hero\.sp-hero-mot
 assert.equal(sportMotion['Fencing'],undefined);
 assert.deepEqual(new Set(Object.keys(sportMotionFormats)),new Set(Object.values(sportMotion)));
 assert.equal(Object.keys(sportMotionFormats).length,31);
-const counts={};let derived=0;
+const counts={};let derived=0,borderCleaned=0;
+const reviewedBorderFilms=new Set(["alpine-skiing","alpinism","badminton","baseball","basketball","ski-jumping"].map(x=>"./sport-motion/"+x+".mp4"));
 for(const sport of Object.keys(sportMotion)){
  const p=sportMotionPresentation(sport);assert.equal(p.originalSrc,sportMotion[sport]);assert.equal(p.ratio,'16 / 9');assert(Math.abs(p.width/p.height-16/9)<.001);
  const format=sportMotionFormats[p.originalSrc];
  assert.equal(createHash('sha256').update(readFileSync('public/'+p.originalSrc.slice(2))).digest('hex'),format.original.sha256);
  const display=readFileSync('public/'+p.src.slice(2));assert.equal(createHash('sha256').update(display).digest('hex'),format.displaySha256);
- if(p.src!==p.originalSrc){assert.match(p.src,/^\.\/sport-motion\/wide\//);assert(display.length<=3900000);assert.equal(format.method,'panorama-edge-v1');}
+ if(p.src!==p.originalSrc){assert.match(p.src,/^\.\/sport-motion\/wide\//);assert(display.length<=3900000);assert.equal(format.method,reviewedBorderFilms.has(p.originalSrc)?'letterbox-edge-v1':'panorama-edge-v1');}
  const poster=readFileSync('public/'+p.poster.slice(2));assert.equal(poster.toString('ascii',8,12),'WEBP');assert(poster.length<175000);assert.equal(createHash('sha256').update(poster).digest('hex'),format.posterSha256);
 }
-for(const f of Object.values(sportMotionFormats)){const [a,b]=f.original.ratio;counts[a+'/'+b]=(counts[a+'/'+b]||0)+1;derived+=f.method==='panorama-edge-v1'?1:0;}
-assert.deepEqual(counts,{'16/9':7,'411/256':9,'453/256':9,'3/2':6});assert.equal(derived,24);
+for(const f of Object.values(sportMotionFormats)){const [a,b]=f.original.ratio;counts[a+'/'+b]=(counts[a+'/'+b]||0)+1;derived+=f.method==='panorama-edge-v1'?1:0;borderCleaned+=f.method==='letterbox-edge-v1'?1:0;}
+assert.deepEqual(counts,{'16/9':7,'411/256':9,'453/256':9,'3/2':6});assert.equal(derived,24);assert.equal(borderCleaned,6);
 assert.equal(sportMotionPresentation('Fencing'),null);
 assert.equal(sportMotionPresentation('Curling').ratio,'16 / 9');assert.equal(sportMotionPresentation('Curling').src,'./sport-motion/wide/curling.mp4');
-assert.equal(sportMotionPresentation('Alpine Skiing').src,'./sport-motion/alpine-skiing.mp4');
+assert.equal(sportMotionPresentation('Alpine Skiing').src,'./sport-motion/wide/alpine-skiing.mp4');
 assert.match(readFileSync('public/index.html','utf8'),/<link id="sport-premium-css" rel="stylesheet" href="\.\/sport-premium.css">/);
 assert.match(readFileSync('public/sport-premium.mjs','utf8'),/motion\?\.poster\|\|api.photo/);
-console.log('PASS 31 exact 16:9 display asset mappings, 24 independent derived files, unchanged originals and matching first frames');
+console.log('PASS 31 exact 16:9 display asset mappings, 24 panoramic and six letterbox-edge display files, unchanged originals and matching first frames');

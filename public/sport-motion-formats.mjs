@@ -2,7 +2,7 @@
 // Generated locally; original MP4 bytes and directory illustrations are unchanged.
 export const sportMotionFormats=Object.freeze({
   "./sport-motion/alpine-skiing.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -14,15 +14,15 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.033333
     },
-    "src": "./sport-motion/alpine-skiing.mp4",
+    "src": "./sport-motion/wide/alpine-skiing.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "1ac00989157072330f3a8ba5dd9d2ecb94fe3b9a922c9d3f62628160821212ed",
-    "poster": "./sport-motion/posters/alpine-skiing.webp",
-    "posterSha256": "e55da982959c30d083d4bc3ebd9bc46cd2b9ac3de168c77ecd776186dd947078"
+    "displaySha256": "a6a10fae9b66f699c5bc4434f129e616584f8beb11db3d01817fc0cc19c693c5",
+    "poster": "./sport-motion/posters/alpine-skiing-edge.webp",
+    "posterSha256": "028bfd5603dd5662ed3975280eba1c1571d9e32304e5610e84baed6db0cf0d34"
   },
   "./sport-motion/alpinism.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -34,12 +34,12 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.041667
     },
-    "src": "./sport-motion/alpinism.mp4",
+    "src": "./sport-motion/wide/alpinism.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "c363404d95e5bde11e1f65db75cce8840c150e95385d4d72dfe90f21a8f9c808",
-    "poster": "./sport-motion/posters/alpinism.webp",
-    "posterSha256": "cf9dde5aa08b73ae4266d29e04bca276c2c63d78ec98bfa01d92ab45eb40b204"
+    "displaySha256": "86d5d1a234f45ca4ece3412254252f0337beca0ed591cbb8ecc3a8412cea09ff",
+    "poster": "./sport-motion/posters/alpinism-edge.webp",
+    "posterSha256": "233dafd1c0bc2071781a1a456ab378a28069ae63f3f5860fe33670f08ff3f941"
   },
   "./sport-motion/artistic-swimming.mp4": {
     "method": "panorama-edge-v1",
@@ -62,7 +62,7 @@ export const sportMotionFormats=Object.freeze({
     "posterSha256": "5cd251eaeb96f3d1f0602f0ec226e187c61203ce61791fa734e85965c7035c34"
   },
   "./sport-motion/badminton.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -74,15 +74,15 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.041667
     },
-    "src": "./sport-motion/badminton.mp4",
+    "src": "./sport-motion/wide/badminton.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "4704662aa24400ff2ad999bcb660213f5a26e3cb1ed7f9fdbffddb943a770780",
-    "poster": "./sport-motion/posters/badminton.webp",
-    "posterSha256": "56bdbf4889e6c1b4564215fc8e50868923349627cc9992ec8a381bd1b6f1f913"
+    "displaySha256": "e38ba6603709866ee68ed7438e52dbc07c4ddf8ed9aa2375af7e2ace5c6ca43d",
+    "poster": "./sport-motion/posters/badminton-edge.webp",
+    "posterSha256": "80856567f95f7911e81ef29d806d319c0410f2afa53d34624f3191041a51be66"
   },
   "./sport-motion/baseball.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -94,15 +94,15 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.041667
     },
-    "src": "./sport-motion/baseball.mp4",
+    "src": "./sport-motion/wide/baseball.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "3070d6b4225f50ed13f43468221a4cd49206cc35948949d2b9ef123396cca40e",
-    "poster": "./sport-motion/posters/baseball.webp",
-    "posterSha256": "43250eb304c11af4f314015cd39b7dfcc27a4b6844a51e22c491fc445c695c87"
+    "displaySha256": "eb680bbc1d5d368fbdbf6536c82212bdfe49b4a82e706b2f3132130c74103c23",
+    "poster": "./sport-motion/posters/baseball-edge.webp",
+    "posterSha256": "3c94b641424f3d87830a95b310a000d65b558c482ef5d2cfa734b8cf34c3d47a"
   },
   "./sport-motion/basketball.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -114,12 +114,12 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.033333
     },
-    "src": "./sport-motion/basketball.mp4",
+    "src": "./sport-motion/wide/basketball.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "1d17ed8eaae04e82bc6e563b123c31d66540341de55684ee7be0e26656549b3a",
-    "poster": "./sport-motion/posters/basketball.webp",
-    "posterSha256": "73582308671c8156c854656be7e6fb33f3b8d3045cce8c83f9717b4e16cba9ee"
+    "displaySha256": "9af59bf7a2d269fdf4ba713735027f16e3a1d5a6de1b065c62306e1e25299c47",
+    "poster": "./sport-motion/posters/basketball-edge.webp",
+    "posterSha256": "8bda05f31de6cf4d8f5ebb5907d6b5a6bf2cac2ad419e46a662060ed95891ce2"
   },
   "./sport-motion/basque-pelota.mp4": {
     "method": "panorama-edge-v1",
@@ -482,7 +482,7 @@ export const sportMotionFormats=Object.freeze({
     "posterSha256": "2f6991c23c0268f3658f1eae797c8d8ebfcbb3b930a6f59f2f2e7f63955e1ed6"
   },
   "./sport-motion/ski-jumping.mp4": {
-    "method": "original",
+    "method": "letterbox-edge-v1",
     "original": {
       "ratio": [
         16,
@@ -494,12 +494,12 @@ export const sportMotionFormats=Object.freeze({
       "frames": 451,
       "duration": 15.041667
     },
-    "src": "./sport-motion/ski-jumping.mp4",
+    "src": "./sport-motion/wide/ski-jumping.mp4",
     "width": 1280,
     "height": 720,
-    "displaySha256": "b2879e6848b0d817e3fa8c2bef10df571ee26068d64ff249d670301e4a7cc867",
-    "poster": "./sport-motion/posters/ski-jumping.webp",
-    "posterSha256": "9d20508eaf593c0338b9431a179c02e732333baab84ce3c342ae7aaded67363d"
+    "displaySha256": "e5609a6863a802fe2aec75c72cb9bd5fd62810d79d9060a31cad2a840e7ecc52",
+    "poster": "./sport-motion/posters/ski-jumping-edge.webp",
+    "posterSha256": "d20a9eab8736fe8690a214d242d3bb052ef02969b64d3e24db5a80e1ef27c924"
   },
   "./sport-motion/ski-mountaineering.mp4": {
     "method": "panorama-edge-v1",

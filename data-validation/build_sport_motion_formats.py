@@ -16,6 +16,18 @@ TARGET=ROOT/'sport-motion-formats.mjs'
 PREFIX='// Uniform 16:9 display copies and matching first frames from approved original films.\n// Generated locally; original MP4 bytes and directory illustrations are unchanged.\nexport const sportMotionFormats=Object.freeze('
 MAX_BYTES=3_900_000
 METHOD='panorama-edge-v1'
+BORDER_METHOD='letterbox-edge-v1'
+# Exact approved sources with baked-in eight-pixel black bars at both edges.
+# Bind the cleanup to the reviewed original bytes; never blindly crop new films.
+BORDER_ORIGINALS={
+ 'alpine-skiing.mp4':'1ac00989157072330f3a8ba5dd9d2ecb94fe3b9a922c9d3f62628160821212ed',
+ 'alpinism.mp4':'c363404d95e5bde11e1f65db75cce8840c150e95385d4d72dfe90f21a8f9c808',
+ 'badminton.mp4':'4704662aa24400ff2ad999bcb660213f5a26e3cb1ed7f9fdbffddb943a770780',
+ 'baseball.mp4':'3070d6b4225f50ed13f43468221a4cd49206cc35948949d2b9ef123396cca40e',
+ 'basketball.mp4':'1d17ed8eaae04e82bc6e563b123c31d66540341de55684ee7be0e26656549b3a',
+ 'ski-jumping.mp4':'b2879e6848b0d817e3fa8c2bef10df571ee26068d64ff249d670301e4a7cc867',
+}
+
 
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def probe(path):
@@ -39,12 +51,20 @@ def maps(w,h,wd,hd,td):
  for name,arr in [('xmap',xm),('ymap',ym)]:
   p=td/(name+'.pgm');p.write_bytes(f'P5\n{wd} {hd}\n65535\n'.encode()+arr.astype('>u2').tobytes())
 
-def render(film,info,output):
+def render(film,info,output,letterbox=False):
  w,h=info['width'],info['height'];frames=int(info['nb_frames']);duration=float(info['duration']);fr=info['r_frame_rate'];wd,hd=1280,720
  output.parent.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
-  td=Path(tmp);maps(w,h,wd,hd,td)
-  args=['ffmpeg','-hide_banner','-loglevel','error','-filter_complex_threads','2','-i',str(film),'-loop','1','-framerate',fr,'-i',str(td/'xmap.pgm'),'-loop','1','-framerate',fr,'-i',str(td/'ymap.pgm'),'-filter_complex','[0:v]setsar=1[v];[v][1:v][2:v]remap[out]','-map','[out]','-frames:v',str(frames),'-an','-fps_mode','passthrough','-c:v','libx264','-threads','2','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart']
+  td=Path(tmp)
+  if letterbox:
+   assert (w,h)==(wd,hd)
+   # Extend the adjacent eight natural image rows into the encoded bars.
+   # The entire original 1280x704 active picture remains pixel-aligned.
+   args=['ffmpeg','-hide_banner','-loglevel','error','-i',str(film),'-vf','fillborders=top=8:bottom=8:mode=mirror,setsar=1','-map','0:v:0']
+  else:
+   maps(w,h,wd,hd,td)
+   args=['ffmpeg','-hide_banner','-loglevel','error','-filter_complex_threads','2','-i',str(film),'-loop','1','-framerate',fr,'-i',str(td/'xmap.pgm'),'-loop','1','-framerate',fr,'-i',str(td/'ymap.pgm'),'-filter_complex','[0:v]setsar=1[v];[v][1:v][2:v]remap[out]','-map','[out]']
+  args+=['-frames:v',str(frames),'-an','-fps_mode','passthrough','-c:v','libx264','-threads','2','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart']
   # The approved preview used CRF 20; Web display caps throughput so the
   # app still loads only one compact file. Re-encode only when size necessitates.
   rate=max(500,int((MAX_BYTES-150000)*8/duration/1000))
@@ -61,19 +81,22 @@ def render(film,info,output):
 
 def build_one(film,old,check):
  info=probe(film);w,h=info['width'],info['height'];a,b=ratio(info);source='./'+film.relative_to(ROOT).as_posix();source_sha=sha(film)
- display=film if (a,b)==(16,9) else ROOT/'sport-motion/wide'/film.name
- poster=ROOT/'sport-motion/posters'/f'{film.stem}.webp';p=old.get(source)
+ letterbox=film.name in BORDER_ORIGINALS
+ if letterbox:assert source_sha==BORDER_ORIGINALS[film.name],f'New original needs border review: {film.name}'
+ display=film if (a,b)==(16,9) and not letterbox else ROOT/'sport-motion/wide'/film.name
+ method=BORDER_METHOD if letterbox else METHOD if display!=film else 'original'
+ poster=ROOT/'sport-motion/posters'/f'{film.stem}{"-edge" if letterbox else ""}.webp';p=old.get(source)
  original={'ratio':[a,b],'width':w,'height':h,'sha256':source_sha,'frames':int(info['nb_frames']),'duration':float(info['duration'])}
- valid=isinstance(p,dict) and p.get('original')==original and p.get('method')==(METHOD if display!=film else 'original') and display.is_file() and poster.is_file() and p.get('displaySha256')==sha(display) and p.get('posterSha256')==sha(poster)
+ valid=isinstance(p,dict) and p.get('original')==original and p.get('method')==method and display.is_file() and poster.is_file() and p.get('displaySha256')==sha(display) and p.get('posterSha256')==sha(poster)
  if not valid:
   assert not check,f'Stale or missing display copy: {film.name}'
-  if display!=film: render(film,info,display)
+  if display!=film: render(film,info,display,letterbox)
   poster.parent.mkdir(parents=True,exist_ok=True)
   subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-i',str(display),'-frames:v','1','-vf','setsar=1','-c:v','libwebp','-quality','82','-y',str(poster)],check=True)
  di=probe(display);pi=probe(poster);assert ratio(di)==(16,9) and (pi['width'],pi['height'])==(di['width'],di['height']);assert int(di['nb_frames'])==original['frames'];assert abs(float(di['duration'])-original['duration'])<=max(.025,1/float(Fraction(info['avg_frame_rate']))+.001)
  assert sha(film)==source_sha and (display==film or display.stat().st_size<=MAX_BYTES)
  print('PASS',film.name,f'{w}x{h}→{di["width"]}x{di["height"]}',original['frames'],f'{float(di["duration"]):.6f}s',display.stat().st_size,flush=True)
- return source,{'method':METHOD if display!=film else 'original','original':original,'src':'./'+display.relative_to(ROOT).as_posix(),'width':di['width'],'height':di['height'],'displaySha256':sha(display),'poster':'./'+poster.relative_to(ROOT).as_posix(),'posterSha256':sha(poster)}
+ return source,{'method':method,'original':original,'src':'./'+display.relative_to(ROOT).as_posix(),'width':di['width'],'height':di['height'],'displaySha256':sha(display),'poster':'./'+poster.relative_to(ROOT).as_posix(),'posterSha256':sha(poster)}
 
 def build(check=False,jobs=2):
  old=json.JSONDecoder().raw_decode(TARGET.read_text().split('Object.freeze(',1)[1])[0] if TARGET.is_file() else {}
