@@ -40,6 +40,8 @@ check('exact','Hur många medaljer har Marit Bjorgen?',['15 medaljer','8 guld, 4
 // Reviewed used names must display correctly while the exact full source names still resolve.
 check('exact','Hur många medaljer har Thomas Lars Wassberg?',['Thomas Wassberg','4 medaljer','4 guld'])
 check('exact','Hur många medaljer har Jan Ingemar Stenmark?',['Ingemar Stenmark','3 medaljer','2 guld, 0 silver, 1 brons'])
+check('exact','Hur många medaljer har Tabitha Stoecker?',['Tabitha Stoecker','1 medalj','1 guld'])
+check('exact','Hur många medaljer har Tabi Stoecker?',['Tabitha Stoecker','1 medalj','1 guld'])
 for(const [term,name,fact] of [
  ['Phelps','Michael Phelps','28 medaljer'],['Björgen','Marit Bjørgen','15 medaljer'],['Sjöström','Sarah Sjöström','6 medaljer'],
  ['Svan','Gunde Svan','6 medaljer'],['Kalla','Charlotte Kalla','9 medaljer'],
@@ -98,6 +100,7 @@ let birth=check('birth','när är gund svan född?',['Gunde Svan','12 januari 19
 assert.ok(birth.r.birthSources.some(s=>s.url==='https://sok.se/idrottare/idrottare/g/gunde-svan.html'))
 assert.ok(birth.r.birthSources.some(s=>s.url==='https://www.olympedia.org/athletes/98002'))
 check('birth','När föddes Gunde Svan?',['12 januari 1962'])
+check('birth','När föddes Tabitha Stoecker?',['24 november 2000'])
 check('birth','När är Gert Fredriksson född?',['21 november 1919'])
 check('birth','When was Gert Fredriksson born?',['21 november 1919'])
 const unknownBirth=check('birth','När är Eriksson född?',null);assert.ok(unknownBirth.r.choices.length>1)
