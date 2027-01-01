@@ -1,7 +1,7 @@
 import {getLocale,t,getFormatLocale} from './i18n.mjs'
 import {mediaLanguage,mediaDuration,mediaTitle,mediaDescription,mediaEdition} from './media-editorial-i18n.mjs'
 import {listRaceReplays} from './result-page.mjs'
-import {listProfileInterviews,validAudioEmbed,validPodbeanEmbed,validLibsynEmbed,validModernLibsynEmbed,validPowerpressEmbed,validRssEmbed} from './profile-interviews.mjs'
+import {listProfileInterviews,validAudioEmbed,validPodbeanEmbed,validLibsynEmbed,validModernLibsynEmbed,validPowerpressEmbed,validRssEmbed,validAppleEmbed} from './profile-interviews.mjs'
 import {topProfiles} from './top-profiles.mjs'
 import {listEditionFilms} from './edition-films.mjs'
 const labels=()=>({clip:t('OS-klipp','Olympic clip'),interview:t('Intervju','Interview'),podcast:t('Podd','Podcast'),documentary:t('Dokumentär','Documentary')})
@@ -115,7 +115,7 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  function play(item,button){
   opener=button;title.textContent=mediaTitle(item);credit.textContent=[item.source,mediaLanguage(item.language),mediaDuration(item.duration),mediaEdition(item.edition)].filter(Boolean).join(' · ')
   const frame=el('iframe');frame.title=mediaTitle(item);frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true
-  if(item.type==='audio'&&validAudioEmbed(item.embed)){frame.src=item.embed;frame.className=validPodbeanEmbed(item.embed)?'media-audio media-podbean':validModernLibsynEmbed(item.embed)?'media-audio media-modern-libsyn':validLibsynEmbed(item.embed)?'media-audio media-libsyn':validPowerpressEmbed(item.embed)?'media-audio media-powerpress':validRssEmbed(item.embed)?'media-audio media-rss':'media-audio'}
+  if(item.type==='audio'&&validAudioEmbed(item.embed)){frame.src=item.embed;frame.className=validPodbeanEmbed(item.embed)?'media-audio media-podbean':validModernLibsynEmbed(item.embed)?'media-audio media-modern-libsyn':validLibsynEmbed(item.embed)?'media-audio media-libsyn':validPowerpressEmbed(item.embed)?'media-audio media-powerpress':validRssEmbed(item.embed)?'media-audio media-rss':validAppleEmbed(item.embed)?'media-audio media-apple':'media-audio'}
   else if(/^[A-Za-z0-9_-]{11}$/.test(item.id)){
    const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',hl:getLocale()})
    if(item.start>0)params.set('start',String(item.start))

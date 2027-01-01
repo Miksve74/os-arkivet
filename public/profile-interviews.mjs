@@ -2,6 +2,9 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q434190: Object.freeze({"id":"mellisa-hollingsworth-matt-schichter-2010","type":"audio","title":"Mellisa Hollingsworth om OS-bronset i Turin och vägen mot Vancouver 2010","source":"Matt Schichter Interviews · Apple Podcasts","language":"Engelska","duration":"6:16","embed":"https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096467"}),
+  Q1343097: Object.freeze({"id":"pierre-lueders-matt-schichter-2010","type":"audio","title":"Pierre Lueders om bobkarriären och OS på hemmaplan 2010","source":"Matt Schichter Interviews · Apple Podcasts","language":"Engelska","duration":"7:54","embed":"https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096765"}),
+  Q204229: Object.freeze({"id":"zina-kocher-matt-schichter-2010","type":"audio","title":"Zina Kocher inför OS i Vancouver 2010","source":"Matt Schichter Interviews · Apple Podcasts","language":"Engelska","duration":"7:39","embed":"https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096546"}),
   Q1849097: Object.freeze({"id":"niklas-edin-inside-curling-2026","type":"audio","title":"Niklas Edin om curlingkarriären och VM-guldet 2026","source":"Inside Curling · Kevin Martin & Jim Jerome · Acast","language":"Engelska","duration":"56:53","embed":"https://embed.acast.com/66a3e0096208aa89fe8ada98/69e3e3f4289eeb2c7b9531c0?bgColor=54728a&accentColor=F0F2F5"}),
   Q29017126: Object.freeze({"id":"sofia-scharback-empowered-performance","type":"audio","title":"Sofia Scharback om lagdynamik och sin väg till curlingtoppen","source":"Empowered Performance for Curlers · Stephanie Thompson · Libsyn","language":"Engelska","duration":"1:23:39","embed":"https://play.libsyn.com/embed/episode/id/31799392/height/192/theme/modern/size/large/thumbnail/no/custom-color/008080/time-start/00:00:00/hide-playlist/yes/download/yes/font-color/FFFFFF"}),
   Q367878: Object.freeze({"id":"mark-coleman-dynasty-effect","type":"audio","title":"Mark Coleman om brottningskarriären och livet efter OS","source":"The Dynasty Effect · RSS.com","language":"Engelska","duration":"1:49:26","embed":"https://player.rss.com/the-dynasty-effect/3002315?theme=default&v=3"}),
@@ -978,7 +981,10 @@ export function validPowerpressEmbed(value){return typeof value==='string'&&valu
 // Only exact RSS.com publisher Share embeds with demonstrated playback.
 const reviewedRssEmbeds=Object.freeze(["https://player.rss.com/the-dynasty-effect/3002315?theme=default&v=3","https://player.rss.com/tallpoppytalk-gracelewis/729840?theme=default&v=3","https://player.rss.com/tallpoppytalk-gracelewis/1085958?theme=default&v=3","https://player.rss.com/legacybattle/367332?theme=default&v=3","https://player.rss.com/disruptingwithashley/1380653?theme=default&v=3","https://player.rss.com/test-pod821/3294902?theme=default&v=3","https://player.rss.com/notinahuff/963830?theme=default&v=3","https://player.rss.com/notinahuff/1333382?theme=default&v=3","https://player.rss.com/questionandanswerwithshaneandandrea/3344724?theme=default&v=3","https://player.rss.com/the-womens-soccer-podcast/3051359?theme=default&v=3","https://player.rss.com/theboundlesspodcast/2081632?theme=default&v=3","https://player.rss.com/mikesafo/1822368?theme=default&v=3","https://player.rss.com/local-legends/523877?theme=default&v=3","https://player.rss.com/up-on-foil/2101212?theme=default&v=3"]);
 export function validRssEmbed(value){return typeof value==='string'&&reviewedRssEmbeds.includes(value)}
-export function validAudioEmbed(value){return validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)||validModernLibsynEmbed(value)||validPowerpressEmbed(value)||validRssEmbed(value)}
+// Only exact original publisher-provided Apple Podcasts embeds with demonstrated clock advancement and pause.
+const reviewedAppleEmbeds=Object.freeze(["https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096467","https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096765","https://embed.podcasts.apple.com/us/podcast/id6819005916?i=1000793096546"]);
+export function validAppleEmbed(value){return typeof value==='string'&&reviewedAppleEmbeds.includes(value)}
+export function validAudioEmbed(value){return validAppleEmbed(value)||validAcastEmbed(value)||validPodbeanEmbed(value)||validLibsynEmbed(value)||validModernLibsynEmbed(value)||validPowerpressEmbed(value)||validRssEmbed(value)}
 
 export function listProfileInterviews(){return Object.entries(interviews).map(([qid,clip])=>({...clip,qid,kind:clip.type==='audio'||clip.source==='Framgångspodden'?'podcast':'interview'}))}
 
@@ -1027,6 +1033,7 @@ const style=`
 .os-interview-audio iframe.os-interview-modern-libsyn{height:192px;min-height:192px}
 .os-interview-audio iframe.os-interview-powerpress{height:44px;min-height:44px;background:#fff}
 .os-interview-audio iframe.os-interview-rss{height:202px;min-height:202px;background:#fff}
+.os-interview-audio iframe.os-interview-apple{height:190px;min-height:190px;background:#fff}
 .os-interview .os-interview-credit{display:block;margin:7px 3px 0}
 .os-interview .os-interview-status{margin:4px 3px 0;padding:12px;background:#e8eff9;border-radius:8px;font-size:14px}
 @media(max-width:475px){.os-interview .os-interview-toggle{padding:12px}.os-interview .os-interview-body{padding:0 8px 8px}}
@@ -1083,7 +1090,7 @@ export function mountProfileInterview(before,qid,signal){
   if(audio){
    // Use the original publisher's official player, not a copied audio file or a link out.
    frame.allow='autoplay';
-   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';else if(validModernLibsynEmbed(clip.embed))frame.className='os-interview-modern-libsyn';else if(validLibsynEmbed(clip.embed))frame.className='os-interview-libsyn';else if(validPowerpressEmbed(clip.embed))frame.className='os-interview-powerpress';else if(validRssEmbed(clip.embed))frame.className='os-interview-rss';
+   frame.src=clip.embed;if(validPodbeanEmbed(clip.embed))frame.className='os-interview-podbean';else if(validModernLibsynEmbed(clip.embed))frame.className='os-interview-modern-libsyn';else if(validLibsynEmbed(clip.embed))frame.className='os-interview-libsyn';else if(validPowerpressEmbed(clip.embed))frame.className='os-interview-powerpress';else if(validRssEmbed(clip.embed))frame.className='os-interview-rss';else if(validAppleEmbed(clip.embed))frame.className='os-interview-apple';
   }else{
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
    frame.allowFullscreen=true;

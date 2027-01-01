@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "mellisa-hollingsworth-matt-schichter-2010": ["Mellisa Hollingsworth om OS-bronset i Turin och vägen mot Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Mellisa Hollingsworth on Olympic bronze in Turin and the road to Vancouver 2010"],
+  "pierre-lueders-matt-schichter-2010": ["Pierre Lueders om bobkarriären och OS på hemmaplan 2010","Matt Schichter Interviews · Apple Podcasts","Pierre Lueders on his bobsleigh career and the home Olympics in 2010"],
+  "zina-kocher-matt-schichter-2010": ["Zina Kocher inför OS i Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Zina Kocher ahead of the Vancouver 2010 Olympics"],
   "niklas-edin-inside-curling-2026": ["Niklas Edin om curlingkarriären och VM-guldet 2026","Inside Curling · Kevin Martin & Jim Jerome · Acast","Niklas Edin on his curling career and the 2026 world title"],
   "sofia-scharback-empowered-performance": ["Sofia Scharback om lagdynamik och sin väg till curlingtoppen","Empowered Performance for Curlers · Stephanie Thompson · Libsyn","Sofia Scharback on team dynamics and her journey to the top of curling"],
   "mark-coleman-dynasty-effect": ["Mark Coleman om brottningskarriären och livet efter OS","The Dynasty Effect · RSS.com","Mark Coleman on his wrestling career and life after the Olympics"],
