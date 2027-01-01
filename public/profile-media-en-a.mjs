@@ -1,5 +1,7 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "jessica-fox-uninterrupted": ["Jessica Fox om olympisk revansch och små förbättringar","Uninterrupted · Australian Women’s Health · Acast","Jessica Fox on Olympic redemption and one per cent improvements"],
+  "steven-bradbury-off-the-podium": ["Steven Bradbury om sin osannolika väg till Australiens första vinter-OS-guld","Off The Podium · Apple Podcasts","Steven Bradbury on his remarkable journey to Australia’s first Winter Olympic gold"],
   "kara-kohler-usrowing-tokyo": ["Kara Kohler och USA:s roddare inför Tokyo-OS","The Swing Of Things · USRowing · Acast","Kara Kohler and US rowers preparing for the Tokyo Olympics"],
   "colin-smith-allocator-olympic-silver": ["Colin Smith om vägen från OS-silver till finansvärlden","Allocator Media Podcast · Acast","Colin Smith on his journey from Olympic silver to investing"],
   "janel-jorgensen-lisa-wexler": ["Janel Jorgensen om OS-silvret och arbetet för cancerforskning","The Lisa Wexler Show · Acast","Janel Jorgensen on her Olympic silver and supporting cancer research"],
