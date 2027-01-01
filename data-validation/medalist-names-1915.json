@@ -1,0 +1,432 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1984-summer-football-v1.json": "62c5c1515bfad7de31d918d0808ab1fc282759d0",
+    "public/results/1964-summer-cycling-v1.json": "d5cb0e2ea2d4aeacbc0462999e884caeac82cba4",
+    "public/results/1968-summer-cycling-v1.json": "a2dffb617b5a8ebf41838820402ad74c955b6005",
+    "public/results/1976-summer-rowing-v1.json": "3e018bedb24b053dff49b86232ec9e5226f124d2",
+    "public/results/2004-summer-judo-v1.json": "871f22ab3d23f7e46ba288421555b9c3dca6f760",
+    "public/results/2008-summer-judo-v1.json": "62c697b67e50d00f1d8a5347ae47fb4af6b4c902",
+    "public/results/1948-summer-canoeing-v1.json": "985a5564c8d0aeb7e11d851d76ed57673943e678",
+    "public/results/1976-summer-wrestling-v1.json": "9a59a3edc8d0fe302b85ba315541e06efab75093"
+  },
+  "cases": [
+    {
+      "id": "15162",
+      "original": "Franois Brisson",
+      "name": "François Brisson",
+      "noc": "FRA",
+      "sport": "Football",
+      "qid": "Q1450943",
+      "olympediaId": "25053",
+      "dob": "1958-04-09",
+      "aliases": [
+        "Franois Brisson",
+        "Francois Brisson"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "François Brisson"
+        },
+        {
+          "lang": "en",
+          "title": "François Brisson"
+        }
+      ],
+      "scopes": [
+        [
+          "1984",
+          "Summer",
+          "FRA",
+          "Football",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1984",
+          "season": "Summer",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "François Brisson",
+          "rawTeam": "France",
+          "path": "public/results/1984-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Exact 1984 FRA football gold; FFF Olympic record confirms 5 matches, 3 goals and final goal. One raw and one physical certified row. Raw ID 15162 is not any other person’s external Olympedia ID. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/25053",
+        "https://www.wikidata.org/wiki/Q1450943",
+        "https://www.fff.fr/equipe-nationale/joueur/6727-brisson-francois/fiche.html"
+      ],
+      "existingProfile": false
+    },
+    {
+      "id": "24967",
+      "original": "Ji Daler",
+      "name": "Jiří Daler",
+      "noc": "TCH",
+      "sport": "Cycling",
+      "qid": "Q1414686",
+      "olympediaId": "14054",
+      "dob": "1940-03-08",
+      "aliases": [
+        "Ji Daler",
+        "Jiri Daler"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Jiří Daler"
+        }
+      ],
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "TCH",
+          "Cycling",
+          3
+        ],
+        [
+          "1968",
+          "Summer",
+          "TCH",
+          "Cycling",
+          2
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Individual Pursuit, 4,000 metres",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Jiří Daler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1964-summer-cycling-v1.json"
+        },
+        {
+          "year": "1964",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Road Race, Individual",
+          "medal": "",
+          "rank": null,
+          "status": "AC",
+          "certifiedName": "Jiří Daler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1964-summer-cycling-v1.json"
+        },
+        {
+          "year": "1964",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Jiří Daler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1964-summer-cycling-v1.json"
+        },
+        {
+          "year": "1968",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Individual Pursuit, 4,000 metres",
+          "medal": "",
+          "rank": null,
+          "status": "AC",
+          "certifiedName": "Jiří Daler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1968-summer-cycling-v1.json"
+        },
+        {
+          "year": "1968",
+          "season": "Summer",
+          "sport": "Cycling",
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Jiří Daler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1968-summer-cycling-v1.json"
+        }
+      ],
+      "evidence": "Exact 1964 and 1968 TCH cycling, five raw and five physical certified rows. Preserve two AC statuses without overall rank, 1964 road race start and 1968 individual pursuit qualification rank 14, not an overall certified rank. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/14054",
+        "https://www.wikidata.org/wiki/Q1414686",
+        "https://www.czechcyclingfederation.com/en/svaz/sin-slavy-ceskeho-svazu-cyklistky/",
+        "https://www.olympijskytym.cz/athlete/jiri-daler"
+      ],
+      "existingProfile": false
+    },
+    {
+      "id": "24905",
+      "original": "Sabine Dhne",
+      "name": "Sabine Dähne",
+      "noc": "GDR",
+      "sport": "Rowing",
+      "qid": "Q522297",
+      "olympediaId": "37529",
+      "dob": "1950-02-27",
+      "aliases": [
+        "Sabine Dhne",
+        "Sabine Dahne",
+        "Sabine Daehne"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Sabine Dähne"
+        },
+        {
+          "lang": "en",
+          "title": "Sabine Dähne"
+        }
+      ],
+      "scopes": [
+        [
+          "1976",
+          "Summer",
+          "GDR",
+          "Rowing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1976",
+          "season": "Summer",
+          "sport": "Rowing",
+          "event": "Rowing Women's Coxless Pairs",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Sabine Dähne",
+          "rawTeam": "East Germany",
+          "path": "public/results/1976-summer-rowing-v1.json"
+        }
+      ],
+      "evidence": "Exact 1976 GDR women’s coxless pair silver, rank 2 and time 4:01.64; World Rowing lists RDA and transliteration Daehne. One raw and one physical certified row. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/37529",
+        "https://www.wikidata.org/wiki/Q522297",
+        "https://worldrowing.com/athlete/2342"
+      ],
+      "existingProfile": false
+    },
+    {
+      "id": "13227",
+      "original": "Yvonne Bnisch",
+      "name": "Yvonne Bönisch",
+      "noc": "GER",
+      "sport": "Judo",
+      "qid": "Q452662",
+      "olympediaId": "106415",
+      "dob": "1980-12-29",
+      "aliases": [
+        "Yvonne Bnisch",
+        "Yvonne Boenisch",
+        "Yvonne Bonisch",
+        "Yvonne Snir-Bönisch"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Yvonne Bönisch"
+        },
+        {
+          "lang": "en",
+          "title": "Yvonne Bönisch"
+        },
+        {
+          "lang": "no",
+          "title": "Yvonne Bönisch"
+        }
+      ],
+      "scopes": [
+        [
+          "2004",
+          "Summer",
+          "GER",
+          "Judo",
+          1
+        ],
+        [
+          "2008",
+          "Summer",
+          "GER",
+          "Judo",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "2004",
+          "season": "Summer",
+          "sport": "Judo",
+          "event": "Judo Women's Lightweight",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Yvonne Bönisch",
+          "rawTeam": "Germany",
+          "path": "public/results/2004-summer-judo-v1.json"
+        },
+        {
+          "year": "2008",
+          "season": "Summer",
+          "sport": "Judo",
+          "event": "Judo Women's Lightweight",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Yvonne Bönisch",
+          "rawTeam": "Germany",
+          "path": "public/results/2008-summer-judo-v1.json"
+        }
+      ],
+      "evidence": "Existing verified profile/English story preserved byte-for-byte; independent Judo Austria verifies DOB and 2004 57 kg gold, Olympedia and raw/cert confirm 2008 rank 9. Two raw and two physical certified rows. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/106415",
+        "https://www.wikidata.org/wiki/Q452662",
+        "https://www.dosb.de/aktuelles/news/detail/yvonne-boenisch-im-olympischen-judofinale-bis-57-kg-siegreich",
+        "https://www.ijf.org/judoka/695",
+        "https://www.judoaustria.at/startschuss-fuer-yvonne/"
+      ],
+      "existingProfile": true
+    },
+    {
+      "id": "18018",
+      "original": "Frantiek apek",
+      "name": "František Čapek",
+      "noc": "TCH",
+      "sport": "Canoeing",
+      "qid": "Q3270497",
+      "olympediaId": "10839",
+      "dob": "1914-10-24",
+      "aliases": [
+        "Frantiek apek",
+        "Frantisek Capek"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "František Čapek"
+        },
+        {
+          "lang": "en",
+          "title": "František Čapek"
+        }
+      ],
+      "scopes": [
+        [
+          "1948",
+          "Summer",
+          "TCH",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1948",
+          "season": "Summer",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Singles, 10,000 metres",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "František Čapek",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1948-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "Exact 1948 TCH canoe singles 10,000 m, gold rank 1, one raw and one physical certified row. Same raw spelling held by distinct shooting ID 18017 (Olympedia 44325, DOB 1914-11-12); never merge or rename that ID. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/10839",
+        "https://www.wikidata.org/wiki/Q3270497",
+        "https://www.mo.gov.cz/avis/publikace/akropole/historie/arm_sport_ol_vit.pdf#page=1",
+        "https://www.olympijskytym.cz/athlete/frantisek-capek"
+      ],
+      "existingProfile": false
+    },
+    {
+      "id": "15670",
+      "original": "Hans-Dieter Brchert",
+      "name": "Hans-Dieter Brüchert",
+      "noc": "GDR",
+      "sport": "Wrestling",
+      "qid": "Q871649",
+      "olympediaId": "58280",
+      "dob": "1952-08-18",
+      "aliases": [
+        "Hans-Dieter Brchert",
+        "Hans-Dieter Bruchert",
+        "Hans-Dieter Bruechert"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Hans-Dieter Brüchert"
+        },
+        {
+          "lang": "en",
+          "title": "Hans-Dieter Brüchert"
+        }
+      ],
+      "scopes": [
+        [
+          "1976",
+          "Summer",
+          "GDR",
+          "Wrestling",
+          1
+        ]
+      ],
+      "rows": [
+        {
+          "year": "1976",
+          "season": "Summer",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Bantamweight, Freestyle",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Hans-Dieter Brüchert",
+          "rawTeam": "East Germany",
+          "path": "public/results/1976-summer-wrestling-v1.json"
+        }
+      ],
+      "evidence": "Exact 1976 GDR freestyle bantamweight silver rank 2, one raw and one physical certified row. UWW confirms exact DOB and historical GDR; regional federation confirms spelling Hans-Dieter. German national federation’s medal list has an inconsistent given-name typo Hans-Jürgen, not a basis for a change. Exact P8286 and P569 (day precision), independent NOC/federation, full raw and certified ID scope; retain original alias and all results.",
+      "sources": [
+        "https://www.olympedia.org/athletes/58280",
+        "https://www.wikidata.org/wiki/Q871649",
+        "https://whatsmat.uww.org/daten.php?spid=D5D7E8723F504DCD80B836FBBC9229AB",
+        "https://www.ringen-mv.de/?p=3299"
+      ],
+      "existingProfile": false
+    }
+  ],
+  "distinctShootingCase": {
+    "id": "18017",
+    "original": "Frantiek apek",
+    "noc": "TCH",
+    "sport": "Shooting",
+    "year": "1952",
+    "season": "Summer",
+    "event": "Shooting Men's Trap",
+    "medal": ""
+  }
+}
