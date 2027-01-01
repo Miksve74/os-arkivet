@@ -381,6 +381,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/gymnastics.webp",
     "posterSha256": "952d5082ef56a232c0e686cfb91c317a462a4c08b6b71040cec40af51f34c669"
   },
+  "./sport-motion/handball.mp4": {
+    "method": "panorama-edge-v1",
+    "original": {
+      "ratio": [
+        411,
+        256
+      ],
+      "width": 1156,
+      "height": 720,
+      "sha256": "08539a837a67ec86bb9805d3d3269aaab9197e78e9d924f8c2b748018635a68f",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/handball.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "217a2245d26aa56763ca4bce03a191a132519898243b15de1e12c8ac71ca64d5",
+    "poster": "./sport-motion/posters/handball.webp",
+    "posterSha256": "fb976fe576a6aefce49e720021d2ab18c74a1e04b165a8ed4edd4a6650576810"
+  },
   "./sport-motion/ice-hockey.mp4": {
     "method": "panorama-edge-v1",
     "original": {
@@ -600,6 +620,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "5257354d90de9c2884cf4fb3d3ec5544968cfd78882e3166e84760fd2be29218",
     "poster": "./sport-motion/posters/table-tennis.webp",
     "posterSha256": "3210fe0324599243cf5141cfaa740b2eb1d9200b3ea4c91160f1a3e28024d627"
+  },
+  "./sport-motion/tug-of-war.mp4": {
+    "method": "panorama-edge-v1",
+    "original": {
+      "ratio": [
+        453,
+        256
+      ],
+      "width": 1274,
+      "height": 720,
+      "sha256": "ebbc1108bbac7cd1f6dfff5d02fe855a0886a85ef5826c3616e7f1761643c3ad",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/tug-of-war.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "afe3a1e235d45b241756cac373331a9c87a6c99e88b2460782e85a8378123c7f",
+    "poster": "./sport-motion/posters/tug-of-war.webp",
+    "posterSha256": "59f9f33759a9e445f3ef460038bd551f51ab4dfbe1c776c2b8cdc56736e2f002"
   },
   "./sport-motion/wrestling.mp4": {
     "method": "panorama-edge-v1",

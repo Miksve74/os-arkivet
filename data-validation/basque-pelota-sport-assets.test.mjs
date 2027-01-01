@@ -8,7 +8,7 @@ const sport='Basque Pelota',poster='./sport-images/basque-pelota-pre-serve.webp'
 const sha=p=>createHash('sha256').update(readFileSync(new URL('../public/'+p.slice(2),import.meta.url))).digest('hex');
 assert.equal(sha(poster),'af96cc7697b302c1580482a05e44eebc326d47bf3727bdb9e71c087dfeac6cc4');
 assert.equal(sha(film),'927c192a11ccc26198cce532c61f1ef726534c6c43854533f1f2d0a56172bb5e');
-assert.equal(sportPhoto(sport),poster);assert.equal(sportMotion[sport],film);assert.equal(isHistoricalSport(sport),true);assert.equal(new Set(Object.values(sportMotion)).size,32);
+assert.equal(sportPhoto(sport),poster);assert.equal(sportMotion[sport],film);assert.equal(isHistoricalSport(sport),true);assert.equal(new Set(Object.values(sportMotion)).size,34);
 assert.equal(sportPhoto('Cricket'),'./sport-images/cricket-history-1900.webp');assert.equal(sportPhoto('Roque'),'./sport-images/roque.webp');assert.equal(sportPhoto('Snowboarding'),'./sport-images/snowboard-halfpipe.webp');
 const observers=[];
 class Element{
