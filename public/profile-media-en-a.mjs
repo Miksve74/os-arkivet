@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "ariel-torres-apex-karate": ["Ariel Torres om OS-kvalet och karaten i Tokyo","Apex Karate Performance Podcast · Apple Podcasts","Ariel Torres on Olympic qualifying and karate in Tokyo"],
+  "charlie-white-iron-butterfly": ["Charlie White om OS-guldet i isdans och vägen dit","The Iron Butterfly · Bleav · Apple Podcasts","Charlie White on Olympic ice dance gold and the road to it"],
+  "aron-baynes-view-from-the-rafters": ["Aron Baynes om NBA-karriären och återhämtningen efter skadan vid OS i Tokyo","View From The Rafters · Boston Celtics · Apple Podcasts","Aron Baynes on his NBA career and recovery from injury at the Tokyo Olympics"],
   "montell-douglas-olympic-mindset": ["Montell Douglas om vägen från friidrott till bob och två olympiska spel","The Olympic Mindset Podcast · Acast","Montell Douglas on the journey from athletics to bobsleigh and two Olympic Games"],
   "edvin-anger-skidextra": ["Edvin Anger om mental träning och tränarbytet i längdskidåkningen","Skidextra · Acast","Edvin Anger on mental training and changing coaches in cross-country skiing"],
   "lutalo-muhammad-active-digital": ["Lutalo Muhammad om OS-karriären, familjen och sina förebilder","The Active Digital Podcast · Apple Podcasts","Lutalo Muhammad on his Olympic career, family and role models"],
