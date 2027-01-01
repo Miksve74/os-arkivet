@@ -1,0 +1,311 @@
+{
+  "status": "Source-verified exact scoped presentation/identity repair; raw and certified source objects immutable.",
+  "rawRows": [
+    {
+      "id": "59982",
+      "name": "Kim Hyeon-Su",
+      "sex": "M",
+      "age": "23.0",
+      "height": "",
+      "weight": "",
+      "team": "South Korea",
+      "noc": "KOR",
+      "games": "1996 Summer",
+      "year": "1996",
+      "season": "Summer",
+      "city": "Atlanta",
+      "sport": "Football",
+      "event": "Football Men's Football",
+      "medal": ""
+    },
+    {
+      "id": "59983",
+      "name": "Kim Hyeon-Su",
+      "sex": "M",
+      "age": "20.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "South Korea",
+      "noc": "KOR",
+      "games": "2008 Summer",
+      "year": "2008",
+      "season": "Summer",
+      "city": "Beijing",
+      "sport": "Baseball",
+      "event": "Baseball Men's Baseball",
+      "medal": "Gold"
+    },
+    {
+      "id": "59982",
+      "name": "Kim Hyeon-Su",
+      "sex": "M",
+      "age": "32.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "KOR",
+      "noc": "KOR",
+      "games": "2020 Summer",
+      "year": "2020",
+      "season": "Summer",
+      "city": "Tokyo",
+      "sport": "Baseball",
+      "event": "Baseball Baseball, Men",
+      "medal": ""
+    },
+    {
+      "id": "59982",
+      "name": "Kim Hyeon-Su",
+      "sex": "M",
+      "age": "31.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "KOR",
+      "noc": "KOR",
+      "games": "2020 Summer",
+      "year": "2020",
+      "season": "Summer",
+      "city": "Tokyo",
+      "sport": "Rugby Sevens",
+      "event": "Rugby Sevens Rugby Sevens, Men",
+      "medal": ""
+    }
+  ],
+  "certs": [
+    {
+      "file": "public/results/1996-summer-football-v1.json",
+      "sha256": "69ce0fe9d4a761d3db7980701d67c3763c152d2c342435cf37f685c33fc4b54e",
+      "event": "Football Men's Football",
+      "row": {
+        "id": "59982",
+        "name": "Kim Hyeon-Su",
+        "noc": "KOR",
+        "rank": 11,
+        "status": "OK",
+        "medal": "",
+        "historicalTeam": {
+          "key": "kor",
+          "noc": "KOR",
+          "name": "Republic of Korea"
+        }
+      }
+    },
+    {
+      "file": "public/results/2008-summer-baseball-v1.json",
+      "sha256": "1bee049b2f4424c25402d419a10f004a935341d6f8ebfae647144fe1e5c2d706",
+      "event": "Baseball Men's Baseball",
+      "row": {
+        "id": "59983",
+        "name": "Kim Hyeon-Su",
+        "noc": "KOR",
+        "rank": 1,
+        "status": "OK",
+        "medal": "Gold",
+        "historicalTeam": {
+          "key": "republic-of-korea",
+          "noc": "KOR",
+          "name": "Republic of Korea"
+        },
+        "historicalDetail": "Tröjnummer: 50"
+      }
+    },
+    {
+      "file": "public/results/2020-summer-baseball-v1.json",
+      "sha256": "d725ae4964fe7d2eee28d896ea0f6d8baec6a727f2ebb23612f488fe736e6b6d",
+      "event": "Baseball Baseball, Men",
+      "row": {
+        "id": "59982",
+        "name": "Kim Hyeon-Su",
+        "noc": "KOR",
+        "rank": 4,
+        "status": "OK",
+        "medal": "",
+        "historicalTeam": {
+          "noc": "KOR",
+          "name": "Republic of Korea",
+          "key": "KOR"
+        }
+      }
+    },
+    {
+      "file": "public/results/2020-summer-rugby-sevens-v1.json",
+      "sha256": "6cb02d0d4b3b160f2a92b06a8942c3b8825e836afc6e6d8dc68d1815220788aa",
+      "event": "Rugby Sevens Rugby Sevens, Men",
+      "row": {
+        "id": "tokyo-rug-kor-kim-hyunsoo",
+        "name": "Kim Hyun-soo",
+        "noc": "KOR",
+        "rank": 12,
+        "status": "OK",
+        "medal": "",
+        "historicalTeam": {
+          "noc": "KOR",
+          "name": "Republic of Korea",
+          "key": "KOR"
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "59982",
+      "name": "Kim Hyun-su",
+      "sport": "Football",
+      "qid": "Q498482",
+      "oid": "102550",
+      "dob": "1973-02-14",
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Kim Hyun-su (footballer, born February 1973)"
+        }
+      ],
+      "sources": [
+        "https://www.olympedia.org/athletes/102550",
+        "https://www.wikidata.org/wiki/Q498482",
+        "https://www.kfa.or.kr/archive/player_record.php?search_val=%EA%B9%80%ED%98%84%EC%88%98"
+      ],
+      "evidence": "KFA lists exactly two distinct footballers same Korean name (Feb14 1973 Jeonnam, Mar13 1973 Daewoo), use February athlete only. KFA matches DOB and club; Olympedia matches Atlanta 1996 rank11, Wikidata exact P8286 and P569."
+    },
+    {
+      "id": "59983",
+      "name": "Kim Hyun-soo",
+      "sport": "Baseball",
+      "qid": "Q77840",
+      "oid": "113396",
+      "dob": "1988-01-12",
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Kim Hyun-soo"
+        },
+        {
+          "lang": "en",
+          "title": "Hyun-soo Kim"
+        }
+      ],
+      "sources": [
+        "https://www.olympedia.org/athletes/113396",
+        "https://www.wikidata.org/wiki/Q77840",
+        "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=8068",
+        "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=2800",
+        "https://koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=76290",
+        "https://www.koreabaseball.com/Record/Player/HitterDetail/SeasonReg.aspx?playerId=76290"
+      ],
+      "evidence": "KBO 2008 and 2020 official rosters explicitly verify same outfielder; KBO player DOB and Olympic 2020 rank4 exact, O/WD P8286 agree. Reattribute only exact raw 2020 Baseball row 59982 -> 59983 with sourceAthleteId=59982, resolve exact 2020 certified old row similarly in scope."
+    },
+    {
+      "id": "local-rugby-144932",
+      "name": "Kim Hyun-soo",
+      "sport": "Rugby Sevens",
+      "qid": "Q107766967",
+      "oid": "144932",
+      "dob": "1988-11-08",
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Kim Hyun-soo (rugby union)"
+        },
+        {
+          "lang": "no",
+          "title": "Kim Hyun-soo (rugbyspiller)"
+        }
+      ],
+      "sources": [
+        "https://www.olympedia.org/athletes/144932",
+        "https://www.wikidata.org/wiki/Q107766967",
+        "https://resources.world.rugby/worldrugby/document/2021/07/24/a03e658a-21af-4f21-a09f-257732640b76/Olympic-Games-Tokyo-2020-Men-s-team-profiles-and-biographies.pdf#page=29",
+        "https://www.ocagames.com/HZ_Info/AG2022-/en/results/rugby-sevens/athlete-profile-nrugmteam7-kor1-republic-of-korea.htm"
+      ],
+      "evidence": "World Rugby Olympic squad, Asia OCA player 8 Nov1988, Olympedia and WD exact P8286 + DOB. Exact raw 2020 Rugby row 59982 -> local-rugby-144932 with sourceAthleteId=59982 (or existing cert-ID if exact profile linkage supported), resolve exact certified existing string tokyo-rug-kor-kim-hyunsoo to local ID and preserve sourceAthleteId string. Never rewrite immutable result JSON."
+    }
+  ],
+  "implementation": "Follow verifiedHaraldAmundsenSplit pattern in public/index.html: all 4 exact raw rows expected in aggregate, atomically split exact 2 targets, idempotent and rollback if any drift; preserve all nonidentity fields incl mismatched raw height/weight, old 59982 always football, 59983 baseball two Games; no use global merge registry. Scope exact cert adapter in resolveScopedResultPerson. Add source-row guard and exact certificate sha256 tests, alias search and old/new profile route verification, profile seeds only exact QID and labels. Do not mix with Wang Zhen split, held separately.",
+  "correctedRows": [
+    {
+      "id": "59982",
+      "name": "Kim Hyun-su",
+      "sex": "M",
+      "age": "23.0",
+      "height": "",
+      "weight": "",
+      "team": "South Korea",
+      "noc": "KOR",
+      "games": "1996 Summer",
+      "year": "1996",
+      "season": "Summer",
+      "city": "Atlanta",
+      "sport": "Football",
+      "event": "Football Men's Football",
+      "medal": "",
+      "originalName": "Kim Hyeon-Su",
+      "nameAliases": [
+        "Kim Hyeon-Su"
+      ]
+    },
+    {
+      "id": "59983",
+      "name": "Kim Hyun-soo",
+      "sex": "M",
+      "age": "20.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "South Korea",
+      "noc": "KOR",
+      "games": "2008 Summer",
+      "year": "2008",
+      "season": "Summer",
+      "city": "Beijing",
+      "sport": "Baseball",
+      "event": "Baseball Men's Baseball",
+      "medal": "Gold",
+      "originalName": "Kim Hyeon-Su",
+      "nameAliases": [
+        "Kim Hyeon-Su"
+      ]
+    },
+    {
+      "id": "59983",
+      "name": "Kim Hyun-soo",
+      "sex": "M",
+      "age": "32.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "KOR",
+      "noc": "KOR",
+      "games": "2020 Summer",
+      "year": "2020",
+      "season": "Summer",
+      "city": "Tokyo",
+      "sport": "Baseball",
+      "event": "Baseball Baseball, Men",
+      "medal": "",
+      "originalName": "Kim Hyeon-Su",
+      "nameAliases": [
+        "Kim Hyeon-Su"
+      ],
+      "sourceAthleteId": "59982"
+    },
+    {
+      "id": "local-rugby-144932",
+      "name": "Kim Hyun-soo",
+      "sex": "M",
+      "age": "31.0",
+      "height": "188.0",
+      "weight": "95.0",
+      "team": "KOR",
+      "noc": "KOR",
+      "games": "2020 Summer",
+      "year": "2020",
+      "season": "Summer",
+      "city": "Tokyo",
+      "sport": "Rugby Sevens",
+      "event": "Rugby Sevens Rugby Sevens, Men",
+      "medal": "",
+      "originalName": "Kim Hyeon-Su",
+      "nameAliases": [
+        "Kim Hyeon-Su"
+      ],
+      "sourceAthleteId": "59982"
+    }
+  ]
+}

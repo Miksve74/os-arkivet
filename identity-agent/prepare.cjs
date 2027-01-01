@@ -13,7 +13,7 @@ const src=[
  slice('function correctParisGymnastNames(','function eventName('),
  slice('const verifiedProfileIds=','const archiveLoadPromise='),
 ].join('\n');
-const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,applyVerifiedDuplicateRows,linkVerifiedDuplicateProfiles,verifiedProfileIds};')();
+const api=new Function(src+'return {csv,athleteKey,summarizePerson,applyVerifiedBeijingTeamRows,applyVerifiedMedals,verifiedCorrections,applyVerifiedVancouverBiathlonMedals,removeVerifiedNonAthleteRows,correctParisGymnastNames,applyVerifiedMissingAthletes,splitKimHyunSoo,applyResultNameCorrections,resolveVerifiedNamePatches,linkKallaRecords,linkKenderesiRecords,applyVerifiedIdentitySplits,applyVerifiedDuplicateRows,linkVerifiedDuplicateProfiles,verifiedProfileIds};')();
 function prepare(base,corrections){
  const records=api.csv(fs.readFileSync(base,'utf8'));
  const extras=JSON.parse(fs.readFileSync(corrections,'utf8'));
@@ -22,6 +22,7 @@ function prepare(base,corrections){
  }
  const {loadVerifiedReallocations,applyVerifiedEventReallocations}=require('./reallocations.cjs');const reallocationAudit=applyVerifiedEventReallocations(records,loadVerifiedReallocations());assert.deepEqual(reallocationAudit.unresolved,[]);
  const {loadVerifiedRepairs,applyVerifiedIdentityRepairs}=require('./repairs.cjs');const repairs=loadVerifiedRepairs();const repairAudit=applyVerifiedIdentityRepairs(records,repairs,api.applyVerifiedMedals);assert.equal(repairAudit.unresolved.length,0,'Identity-related result repairs failed');
+ const kimSplitAudit=api.splitKimHyunSoo(records);assert.deepEqual(kimSplitAudit.unresolved,[]);
  const profiles=new Function(fs.readFileSync('public/top-profiles.mjs','utf8').replaceAll('export ','')+';return topProfiles;')();
  const nameData=JSON.parse(slice('const verifiedResultNames=','\nfunction applyResultNameCorrections(').slice('const verifiedResultNames='.length).trim().replace(/;$/,''));
  const {frontProfilePatches}=require('../data-validation/front_profile_patches.cjs');
