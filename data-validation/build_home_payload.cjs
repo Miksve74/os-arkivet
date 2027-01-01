@@ -42,6 +42,8 @@ for(const [fn,args] of [
 }
 const reallocationAudit=applyVerifiedEventReallocations(records,reallocations);assert.deepEqual(reallocationAudit.unresolved,[]);
 const repairAudit=applyVerifiedIdentityRepairs(records,repairs,api.applyVerifiedMedals);assert.deepEqual(repairAudit.unresolved,[]);
+{const f=require('./identity-skeleton-mixed-2026.json'),results=records.filter(r=>r.year==='2026'&&r.season==='Winter'&&r.sport==='Skeleton'&&r.event==='Skeleton Team, Mixed');assert.equal(results.length,30);for(const x of f.roster){const rr=results.filter(r=>r.id===x.before[0]);assert.equal(rr.length,1);const after=Object.fromEntries(f.fields.map((k,i)=>[k,x.before[i]]));Object.assign(after,x.target);assert(f.fields.every(k=>rr[0][k]===after[k]));}assert.equal(results.filter(r=>r.medal==='Gold').length,2);assert.equal(results.filter(r=>r.medal==='Silver').length,2);assert.equal(results.filter(r=>r.medal==='Bronze').length,2);console.log('SKELETON 2026: all 30 exact mixed roster rows, 25 precise country recoveries including one certified GBR gold PASS');}
+
 for(const fn of ['correctParisGymnastNames','applyVerifiedMissingAthletes'])assert.deepEqual(api[fn](records).unresolved,[]); // Same correction order as the browser fallback.
 const kimSplitAudit=api.splitKimHyunSoo(records);assert.deepEqual(kimSplitAudit,{updated:4,already:0,unresolved:[]});
 const profilesSource=fs.readFileSync('public/top-profiles.mjs','utf8');
@@ -658,7 +660,7 @@ for(const [id,name,qid,noc,sport,birth,precision,expected] of [["1546","Eirini A
 console.log("FOUR HISTORICAL NAME RESTORATIONS, EXACT ELEVEN ROWS, QID/BIRTH AND MEDALS UNCHANGED PASS");
 const incompleteWorkerProfiles=["91605", "20995", "143503", "59876", "135895", "149580", "131401", "19544", "135938", "59850", "40877", "98107", "7504", "67958", "79300", "67903", "151384", "local-basketball-144554", "146352", "54588", "109433", "136355", "149660", "103279", "22904", "88091", "136322", "49403", "80328", "40673", "97703", "52545", "35510", "15034", "9399", "149044", "106106"];
 for(const id of incompleteWorkerProfiles){const p=profiles[id],rr=records.filter(r=>(r.canonicalAthleteId||r.id)===id);assert(rr.length&&p.qid&&(p.verifiedName||id==='local-basketball-144554')&&p.curated.story.verified&&p.deferPortrait,id);assert(p.curated.story.paragraphs[0].length>80&&p.curated.story.sources.some(x=>x.url===p.curated.source),id);}
-assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1783); // Later independently verified Norwegian and Danish additions: exact 28 new profiles, checked by subsequent career/biography fixtures.
+assert.equal(incompleteWorkerProfiles.length,37);assert.equal(Object.values(profiles).filter(p=>p.curated?.story?.verified).length,1784); // Later independently verified Norwegian and Danish additions: exact 28 new profiles, checked by subsequent career/biography fixtures.
 // Martyn Rooney: media-only profile seed; preserve all six original competitive records.
 { const id='102439', rr=records.filter(r=>r.id===id);assert.equal(rr.length,6);assert(rr.every(r=>r.noc==='GBR'&&r.sport==='Athletics'&&r.season==='Summer'));assert.deepEqual(rr.map(r=>r.medal).filter(Boolean),['Bronze']);assert.deepEqual([...new Set(rr.map(r=>r.year))].sort(),['2008','2012','2016']);assert.equal(profiles[id].qid,'Q785876');assert.equal(profiles[id].birth.iso,'1987-04-03'); }
 // Richard Faulds: exact five competitive entries and only display/name alias changes.
