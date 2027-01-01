@@ -1,0 +1,776 @@
+{
+  "previousStage": "0400875da67c201b7663cf3034df4fe6fe0cd86d",
+  "fields": [
+    "id",
+    "name",
+    "sex",
+    "age",
+    "height",
+    "weight",
+    "team",
+    "noc",
+    "games",
+    "year",
+    "season",
+    "city",
+    "sport",
+    "event",
+    "medal"
+  ],
+  "pins": {
+    "2008-summer-athletics-v1.json": {
+      "blob": "fcf3248f5fa6437a38940d8c9e8ddfafd65f6c5d",
+      "sha256": "7eba49fbb69b5efc5d4707b5ee6450251d701788973b92c62eaf2210d93df30f"
+    },
+    "2022-winter-bobsleigh-v1.json": {
+      "blob": "e0bd8f271069ca6613737f4896187e19616fbe09",
+      "sha256": "26ccca8d4e3131e6391bf3d86370dfddf4f641739e8f3d4496731dc404e1ad8b"
+    },
+    "2026-winter-cross-country-skiing-v1.json": {
+      "blob": "0119055c6087c375e54d02dc1bf0bc8975422261",
+      "sha256": "004f0259c914d5baf085936c96110c0dbcafd2ea9a043870d78bc08c270a7188"
+    }
+  },
+  "records": [
+    {
+      "before": {
+        "id": "29704",
+        "name": "Montell Marcelle M. Douglas",
+        "sex": "F",
+        "age": "22.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "Great Britain",
+        "noc": "GBR",
+        "games": "2008 Summer",
+        "year": "2008",
+        "season": "Summer",
+        "city": "Beijing",
+        "sport": "Athletics",
+        "event": "Athletics Women's 100 metres",
+        "medal": ""
+      },
+      "after": {
+        "id": "29704",
+        "name": "Montell Marcelle M. Douglas",
+        "sex": "F",
+        "age": "22.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "Great Britain",
+        "noc": "GBR",
+        "games": "2008 Summer",
+        "year": "2008",
+        "season": "Summer",
+        "city": "Beijing",
+        "sport": "Athletics",
+        "event": "Athletics Women's 100 metres",
+        "medal": ""
+      },
+      "certFile": "2008-summer-athletics-v1.json",
+      "cert": {
+        "id": "29704",
+        "name": "Montell Douglas",
+        "noc": "GBR",
+        "rank": null,
+        "status": "AC",
+        "medal": "",
+        "historicalDetail": "Omgång 2, heat 2: plats 4."
+      },
+      "patch": null
+    },
+    {
+      "before": {
+        "id": "29704",
+        "name": "Montell Marcelle M. Douglas",
+        "sex": "F",
+        "age": "22.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "Great Britain",
+        "noc": "GBR",
+        "games": "2008 Summer",
+        "year": "2008",
+        "season": "Summer",
+        "city": "Beijing",
+        "sport": "Athletics",
+        "event": "Athletics Women's 4 x 100 metres Relay",
+        "medal": ""
+      },
+      "after": {
+        "id": "29704",
+        "name": "Montell Marcelle M. Douglas",
+        "sex": "F",
+        "age": "22.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "Great Britain",
+        "noc": "GBR",
+        "games": "2008 Summer",
+        "year": "2008",
+        "season": "Summer",
+        "city": "Beijing",
+        "sport": "Athletics",
+        "event": "Athletics Women's 4 x 100 metres Relay",
+        "medal": ""
+      },
+      "certFile": "2008-summer-athletics-v1.json",
+      "cert": {
+        "id": "29704",
+        "name": "Montell Douglas",
+        "noc": "GBR",
+        "rank": null,
+        "status": "DNF",
+        "medal": "",
+        "historicalTeam": {
+          "key": "gbr",
+          "noc": "GBR",
+          "name": "Great Britain"
+        },
+        "historicalDetail": "Omgång 2."
+      },
+      "patch": null
+    },
+    {
+      "before": {
+        "id": "153124",
+        "name": "Montell Douglas",
+        "sex": "F",
+        "age": "36.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "",
+        "noc": "",
+        "games": "2022 Winter",
+        "year": "2022",
+        "season": "Winter",
+        "city": "Beijing",
+        "sport": "Bobsleigh",
+        "event": "Bobsleigh Two, Women",
+        "medal": ""
+      },
+      "after": {
+        "id": "153124",
+        "name": "Montell Douglas",
+        "sex": "F",
+        "age": "36.0",
+        "height": "175.0",
+        "weight": "67.0",
+        "team": "",
+        "noc": "GBR",
+        "games": "2022 Winter",
+        "year": "2022",
+        "season": "Winter",
+        "city": "Beijing",
+        "sport": "Bobsleigh",
+        "event": "Bobsleigh Two, Women",
+        "medal": ""
+      },
+      "certFile": "2022-winter-bobsleigh-v1.json",
+      "cert": {
+        "name": "Montell Douglas",
+        "noc": "GBR",
+        "rank": 17,
+        "time": "4:08.85",
+        "status": "OK",
+        "historicalTeam": {
+          "key": "Two, Women-GBR-17",
+          "name": "Great Britain",
+          "noc": "GBR"
+        },
+        "medal": "",
+        "id": "153124"
+      },
+      "patch": {
+        "id": "153124",
+        "name": "Montell Douglas",
+        "year": "2022",
+        "season": "Winter",
+        "sport": "Bobsleigh",
+        "event": "Bobsleigh Two, Women",
+        "noc": "GBR",
+        "medal": "",
+        "action": "update",
+        "source": "https://www.teamgb.com/article/douglas-hangs-up-sled-after-bouncing-back-with-mcneill/wwj20Cx2CTnA2jTsA8tcE",
+        "resultFile": "2022-winter-bobsleigh-v1.json",
+        "rank": 17,
+        "time": "4:08.85",
+        "sex": "F",
+        "age": "36.0",
+        "verified_douglas_anger_country": true
+      }
+    },
+    {
+      "before": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing 10 kilometres (Freestyle), Men",
+        "medal": ""
+      },
+      "after": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing 10 kilometres (Freestyle), Men",
+        "medal": ""
+      },
+      "certFile": "2026-winter-cross-country-skiing-v1.json",
+      "cert": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "noc": "SWE",
+        "rank": 42,
+        "status": "OK",
+        "medal": "",
+        "time": "22:35.8"
+      },
+      "patch": null
+    },
+    {
+      "before": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "",
+        "noc": "",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+        "medal": ""
+      },
+      "after": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+        "medal": ""
+      },
+      "certFile": "2026-winter-cross-country-skiing-v1.json",
+      "cert": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "noc": "SWE",
+        "rank": 10,
+        "status": "OK",
+        "medal": "",
+        "teamOrder": 4,
+        "teamSize": 4,
+        "teamStage": "final",
+        "time": "1:07:53.3"
+      },
+      "patch": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "year": "2026",
+        "season": "Winter",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+        "noc": "SWE",
+        "medal": "",
+        "action": "update",
+        "source": "https://www.fis-ski.com/DB/general/results.html?competitorid=250564&raceid=49731&sectorcode=CC",
+        "resultFile": "2026-winter-cross-country-skiing-v1.json",
+        "rank": 10,
+        "time": "1:07:53.3",
+        "sex": "M",
+        "age": "23.0",
+        "verified_douglas_anger_country": true
+      }
+    },
+    {
+      "before": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
+        "medal": ""
+      },
+      "after": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Skiathlon (20 kilometres), Men",
+        "medal": ""
+      },
+      "certFile": "2026-winter-cross-country-skiing-v1.json",
+      "cert": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "noc": "SWE",
+        "rank": 37,
+        "status": "OK",
+        "medal": "",
+        "time": "49:26.8"
+      },
+      "patch": null
+    },
+    {
+      "before": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Sprint (Classical), Men",
+        "medal": ""
+      },
+      "after": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "SWE",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Sprint (Classical), Men",
+        "medal": ""
+      },
+      "certFile": "2026-winter-cross-country-skiing-v1.json",
+      "cert": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "noc": "SWE",
+        "rank": 20,
+        "status": "OK",
+        "medal": ""
+      },
+      "patch": null
+    },
+    {
+      "before": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "",
+        "noc": "",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+        "medal": ""
+      },
+      "after": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "sex": "M",
+        "age": "23.0",
+        "height": "",
+        "weight": "",
+        "team": "",
+        "noc": "SWE",
+        "games": "2026 Winter",
+        "year": "2026",
+        "season": "Winter",
+        "city": "Milano-Cortina",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+        "medal": ""
+      },
+      "certFile": "2026-winter-cross-country-skiing-v1.json",
+      "cert": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "noc": "SWE",
+        "rank": 10,
+        "status": "OK",
+        "medal": "",
+        "teamOrder": 2,
+        "teamSize": 2,
+        "teamStage": "final",
+        "teamQualification": {
+          "rank": 12,
+          "time": "5:55.20",
+          "qualified": true
+        },
+        "time": "18:46.67"
+      },
+      "patch": {
+        "id": "149300",
+        "name": "Edvin Anger",
+        "year": "2026",
+        "season": "Winter",
+        "sport": "Cross Country Skiing",
+        "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+        "noc": "SWE",
+        "medal": "",
+        "action": "update",
+        "source": "https://www.fis-ski.com/DB/general/results.html?competitorid=183083&raceid=49735&sectorcode=CC",
+        "resultFile": "2026-winter-cross-country-skiing-v1.json",
+        "rank": 10,
+        "time": "18:46.67",
+        "sex": "M",
+        "age": "23.0",
+        "verified_douglas_anger_country": true
+      }
+    }
+  ],
+  "patches": [
+    {
+      "id": "153124",
+      "name": "Montell Douglas",
+      "year": "2022",
+      "season": "Winter",
+      "sport": "Bobsleigh",
+      "event": "Bobsleigh Two, Women",
+      "noc": "GBR",
+      "medal": "",
+      "action": "update",
+      "source": "https://www.teamgb.com/article/douglas-hangs-up-sled-after-bouncing-back-with-mcneill/wwj20Cx2CTnA2jTsA8tcE",
+      "resultFile": "2022-winter-bobsleigh-v1.json",
+      "rank": 17,
+      "time": "4:08.85",
+      "sex": "F",
+      "age": "36.0",
+      "verified_douglas_anger_country": true
+    },
+    {
+      "id": "149300",
+      "name": "Edvin Anger",
+      "year": "2026",
+      "season": "Winter",
+      "sport": "Cross Country Skiing",
+      "event": "Cross Country Skiing Relay (4 × 7.5 kilometres), Men",
+      "noc": "SWE",
+      "medal": "",
+      "action": "update",
+      "source": "https://www.fis-ski.com/DB/general/results.html?competitorid=250564&raceid=49731&sectorcode=CC",
+      "resultFile": "2026-winter-cross-country-skiing-v1.json",
+      "rank": 10,
+      "time": "1:07:53.3",
+      "sex": "M",
+      "age": "23.0",
+      "verified_douglas_anger_country": true
+    },
+    {
+      "id": "149300",
+      "name": "Edvin Anger",
+      "year": "2026",
+      "season": "Winter",
+      "sport": "Cross Country Skiing",
+      "event": "Cross Country Skiing Team Sprint (Freestyle), Men",
+      "noc": "SWE",
+      "medal": "",
+      "action": "update",
+      "source": "https://www.fis-ski.com/DB/general/results.html?competitorid=183083&raceid=49735&sectorcode=CC",
+      "resultFile": "2026-winter-cross-country-skiing-v1.json",
+      "rank": 10,
+      "time": "18:46.67",
+      "sex": "M",
+      "age": "23.0",
+      "verified_douglas_anger_country": true
+    }
+  ],
+  "people": [
+    {
+      "id": "153124",
+      "members": [
+        "29704",
+        "153124"
+      ],
+      "name": "Montell Douglas",
+      "qid": "Q6905107",
+      "oid": "114747",
+      "dob": "1986-01-24",
+      "nocs": [
+        "GBR"
+      ],
+      "sport": "Bobsleigh",
+      "sports": [
+        "Athletics",
+        "Bobsleigh"
+      ],
+      "aliases": [
+        "Montell Marcelle M. Douglas",
+        "Montell Marcelle Douglas"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Montell Douglas"
+        },
+        {
+          "lang": "no",
+          "title": "Montell Douglas"
+        }
+      ],
+      "sv": [
+        "Montell Douglas representerade Storbritannien på 100 meter och i sprintstafett vid sommar-OS i Peking 2008. Hon bytte senare till bob och blev den första brittiska kvinnan att tävla i både sommar- och vinter-OS. I Peking 2022 slutade hon på 17:e plats i tvåmannabob tillsammans med Mica McNeill."
+      ],
+      "en": [
+        "Montell Douglas represented Great Britain in the 100 metres and sprint relay at the Beijing 2008 Summer Olympics. She later switched to bobsleigh and became the first British woman to compete at both the Summer and Winter Olympics. At Beijing 2022 she finished 17th in the two-woman event alongside Mica McNeill."
+      ],
+      "sources": [
+        [
+          "https://www.olympedia.org/athletes/114747",
+          "Olympedia",
+          "Exact one athlete, DOB 24 January 1986, summer athletics and winter bobsleigh results."
+        ],
+        [
+          "https://www.teamgb.com/article/douglas-hangs-up-sled-after-bouncing-back-with-mcneill/wwj20Cx2CTnA2jTsA8tcE",
+          "Team GB",
+          "British NOC confirms both 2008 track events and 2022 two-woman bobsleigh 17th with Mica McNeill, first British woman to compete at Summer and Winter Games."
+        ],
+        [
+          "https://www.wikidata.org/wiki/Q6905107",
+          "Wikidata",
+          "P8286=114747 and P569=1986-01-24, verified enwiki and nowiki sitelinks."
+        ],
+        [
+          "https://www.worldathletics.org/en/athletes/montell-douglas-14274921",
+          "World Athletics",
+          "Independent athletics profile and birth date."
+        ]
+      ]
+    },
+    {
+      "id": "149300",
+      "members": [
+        "149300"
+      ],
+      "name": "Edvin Anger",
+      "qid": "Q81901121",
+      "oid": "138981",
+      "dob": "2002-04-08",
+      "nocs": [
+        "SWE"
+      ],
+      "sport": "Cross Country Skiing",
+      "sports": [
+        "Cross Country Skiing"
+      ],
+      "aliases": [],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Edvin Anger"
+        },
+        {
+          "lang": "en",
+          "title": "Edvin Anger"
+        },
+        {
+          "lang": "no",
+          "title": "Edvin Anger"
+        }
+      ],
+      "sv": [
+        "Edvin Anger är en svensk längdåkare som gjorde debut i senior-OS vid Milano Cortina 2026. Han tävlade i tre individuella grenar samt i stafett och sprintstafett, där Sverige slutade tia i båda lagtävlingarna. Han tog guld i sprint och silver i cross vid ungdoms-OS 2020; dessa medaljer räknas inte i senior-OS."
+      ],
+      "en": [
+        "Edvin Anger is a Swedish cross-country skier who made his senior Olympic debut at Milano Cortina 2026. He raced in three individual events and both relays, with Sweden finishing tenth in the men’s relay and team sprint. He won sprint gold and cross-country cross silver at the 2020 Winter Youth Olympics; those medals are separate from his senior Olympic record."
+      ],
+      "sources": [
+        [
+          "https://www.olympedia.org/athletes/138981",
+          "Olympedia",
+          "Exact senior five events 2026 and separate 2020 youth results; DOB 8 April 2002."
+        ],
+        [
+          "https://www.wikidata.org/wiki/Q81901121",
+          "Wikidata",
+          "P8286=138981 and P569=2002-04-08 with sv/en/no exact sitelinks."
+        ],
+        [
+          "https://sok.se/idrottare/idrottare/e/edvin-anger.html",
+          "Sveriges Olympiska Kommitté",
+          "Swedish NOC athlete profile."
+        ],
+        [
+          "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=233196&sectorcode=CC&type=career",
+          "FIS",
+          "Official athlete identifier, Swedish country and 2026 Olympic debut."
+        ],
+        [
+          "https://www.fis-ski.com/DB/general/results.html?competitorid=250564&raceid=49731&sectorcode=CC",
+          "FIS",
+          "Official senior relay classification: SWE rank 10, Edvin Anger fourth leg, exact team."
+        ],
+        [
+          "https://www.fis-ski.com/DB/general/results.html?competitorid=183083&raceid=49735&sectorcode=CC",
+          "FIS",
+          "Official team sprint classification: SWE rank 10, Johan Häggström and Edvin Anger."
+        ]
+      ]
+    }
+  ],
+  "merge": {
+    "status": "verified",
+    "canonicalId": "153124",
+    "displayName": "Montell Douglas",
+    "sex": "F",
+    "birthDate": "1986-01-24",
+    "externalId": {
+      "namespace": "Olympedia",
+      "id": "114747",
+      "url": "https://www.olympedia.org/athletes/114747"
+    },
+    "sources": [
+      {
+        "url": "https://www.olympedia.org/athletes/114747",
+        "evidence": "Exact one athlete, DOB 24 January 1986, summer athletics and winter bobsleigh results."
+      },
+      {
+        "url": "https://www.teamgb.com/article/douglas-hangs-up-sled-after-bouncing-back-with-mcneill/wwj20Cx2CTnA2jTsA8tcE",
+        "evidence": "British NOC confirms both 2008 track events and 2022 two-woman bobsleigh 17th with Mica McNeill, first British woman to compete at Summer and Winter Games."
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6905107",
+        "evidence": "P8286=114747 and P569=1986-01-24, verified enwiki and nowiki sitelinks."
+      },
+      {
+        "url": "https://www.worldathletics.org/en/athletes/montell-douglas-14274921",
+        "evidence": "Independent athletics profile and birth date."
+      }
+    ],
+    "members": [
+      {
+        "id": "29704",
+        "names": [
+          "Montell Marcelle M. Douglas"
+        ],
+        "scopes": [
+          [
+            "2008",
+            "Summer",
+            "GBR",
+            "Athletics"
+          ]
+        ],
+        "exactRows": [
+          {
+            "year": "2008",
+            "season": "Summer",
+            "sport": "Athletics",
+            "event": "Athletics Women's 100 metres",
+            "age": "22.0",
+            "height": "175.0",
+            "weight": "67.0",
+            "team": "Great Britain",
+            "noc": "GBR",
+            "medal": ""
+          },
+          {
+            "year": "2008",
+            "season": "Summer",
+            "sport": "Athletics",
+            "event": "Athletics Women's 4 x 100 metres Relay",
+            "age": "22.0",
+            "height": "175.0",
+            "weight": "67.0",
+            "team": "Great Britain",
+            "noc": "GBR",
+            "medal": ""
+          }
+        ]
+      },
+      {
+        "id": "153124",
+        "names": [
+          "Montell Douglas"
+        ],
+        "scopes": [
+          [
+            "2022",
+            "Winter",
+            "GBR",
+            "Bobsleigh"
+          ]
+        ],
+        "exactRows": [
+          {
+            "year": "2022",
+            "season": "Winter",
+            "sport": "Bobsleigh",
+            "event": "Bobsleigh Two, Women",
+            "age": "36.0",
+            "height": "175.0",
+            "weight": "67.0",
+            "team": "",
+            "noc": "GBR",
+            "medal": ""
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "Montell Marcelle M. Douglas",
+      "Montell Marcelle Douglas"
+    ]
+  }
+}

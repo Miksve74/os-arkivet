@@ -73,6 +73,7 @@ node identity-agent/test.cjs
 node data-validation/identity-curling-mixed-2026.test.mjs
 node data-validation/identity-curling-mixed-2018-2022.test.mjs
 node data-validation/identity-skeleton-mixed-2026.test.mjs
+node data-validation/identity-douglas-anger-1415.test.mjs
 node identity-agent/delegation.test.cjs
 node data-validation/delegations.test.cjs
 node data-validation/countries.test.mjs
