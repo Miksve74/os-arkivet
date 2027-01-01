@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "matt-lindland-wrestling-mindset": ["Matt Lindland om grekisk-romersk brottning och rollen som tränare","Wrestling Mindset · Acast","Matt Lindland on Greco-Roman wrestling and his role as a coach"],
+  "mike-zadick-wrestling-mindset": ["Mike Zadick om brottarkarriären, familjelivet och ledarskap","Wrestling Mindset · Acast","Mike Zadick on his wrestling career, family life and leadership"],
+  "jden-cox-wrestling-mindset": ["J’den Cox om att övervinna rädsla och vägen genom elitbrottningen","Wrestling Mindset · Acast","J’den Cox on overcoming fear and his career in elite wrestling"],
+  "eric-guerrero-wrestling-mindset": ["Eric Guerrero om John Smiths betydelse och den amerikanska brottningen","Wrestling Mindset · Acast","Eric Guerrero on John Smith’s influence and American wrestling"],
   "victoria-azarenka-tennis-insider": ["Victoria Azarenka om tenniskarriären, pressen och livet som mamma","Tennis Insider Club · Acast","Victoria Azarenka on her tennis career, pressure and motherhood"],
   "naomi-osaka-tennis-insider": ["Naomi Osaka om tenniskarriären, moderskapet och återkomsten","Tennis Insider Club · Acast","Naomi Osaka on her tennis career, motherhood and comeback"],
   "jim-courier-tennis-insider": ["Jim Courier om vägen till världsettan, rivalerna och livet efter tennis","Tennis Insider Club · Acast","Jim Courier on reaching world No. 1, his rivals and life after tennis"],
