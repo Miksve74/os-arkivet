@@ -1,5 +1,9 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "isabelle-blanc-belle-trace": ["Isabelle Blanc om snowboardkarriären och OS-guldet 2002","Belle Trace avec Florence Masnada · Acast","Isabelle Blanc on her snowboarding career and Olympic gold in 2002"],
+  "carole-montillet-belle-trace": ["Carole Montillet om OS-guldet i störtlopp 2002","Eurosport · Belle Trace avec Florence Masnada · Acast","Carole Montillet on her 2002 Olympic downhill gold"],
+  "arnaud-tournant-belle-trace": ["Arnaud Tournant om bancykling, kilometervärldsrekordet och OS","Belle Trace avec Florence Masnada · Acast","Arnaud Tournant on track cycling, the kilometre record and the Olympics"],
+  "luc-alphand-belle-trace": ["Luc Alphand om alpina världscupen och vägen till rallysporten","Eurosport · Belle Trace avec Florence Masnada · Acast","Luc Alphand on the alpine World Cup and his move into rallying"],
   "coralie-balmy-belle-trace": ["Coralie Balmy om OS-bronset i London, simning och livet efter tävlingarna","Eurosport · Belle Trace avec Florence Masnada · Acast","Coralie Balmy on her London Olympic bronze, swimming and life after competition"],
   "siraba-dembele-belle-trace": ["Siraba Dembélé om OS-silvret i Rio, ledarskap och handbollskarriären","Eurosport · Belle Trace avec Florence Masnada · Acast","Siraba Dembélé on Olympic silver in Rio, leadership and her handball career"],
   "ali-traore-belle-trace": ["Ali Traoré om basketkarriären, OS i London och vägen till tränarrollen","Eurosport · Belle Trace avec Florence Masnada · Acast","Ali Traoré on his basketball career, London 2012 and becoming a coach"],
