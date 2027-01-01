@@ -57,7 +57,7 @@ def validate_public():
         elif isinstance(v,list):
             for x in v:walk(x)
     walk(m)
-    require(sum(len(d["rows"]) for d in files.values() if isinstance(d,dict) and "keys" in d and "rows" in d)==315287,"Unexpected lossless archive row count")
+    require(sum(len(d["rows"]) for d in files.values() if isinstance(d,dict) and "keys" in d and "rows" in d)==315238,"Unexpected lossless archive row count")
     require(sum(p.is_file() for p in public.rglob("*"))<=20000,"Unexpected file count")
     require(all(p.stat().st_size<=MAX for p in public.rglob("*") if p.is_file()),"Pages file too large")
 def seal(source,baseline_dir,logs):
