@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q469748: Object.freeze({"id":"malia-metella-extraterrien","type":"audio","title":"Malia Metella om simkarriären och utmaningen vid Titicacasjön","source":"Extraterrien · Acast","language":"Franska","duration":"1:40:17","embed":"https://embed.acast.com/85b0db36-e94b-4f90-a1ef-6d5919e60498/8841f2f6-2f6d-4005-89f5-47db8b049ab4"}),
   Q446751: Object.freeze({"id":"isabelle-blanc-belle-trace","type":"audio","title":"Isabelle Blanc om snowboardkarriären och OS-guldet 2002","source":"Belle Trace avec Florence Masnada · Acast","language":"Franska","duration":"59:20","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/67a0a2dea78c5e076765b6bb"}),
   Q259022: Object.freeze({"id":"carole-montillet-belle-trace","type":"audio","title":"Carole Montillet om OS-guldet i störtlopp 2002","source":"Eurosport · Belle Trace avec Florence Masnada · Acast","language":"Franska","duration":"42:13","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/61dd70fdf93e160013d1f998"}),
   Q559088: Object.freeze({"id":"arnaud-tournant-belle-trace","type":"audio","title":"Arnaud Tournant om bancykling, kilometervärldsrekordet och OS","source":"Belle Trace avec Florence Masnada · Acast","language":"Franska","duration":"1:03:00","embed":"https://embed.acast.com/178b0a7a-024e-410c-96b9-ed5d19751add/6795df34673aa382e182340c"}),

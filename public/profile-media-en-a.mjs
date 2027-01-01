@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "malia-metella-extraterrien": ["Malia Metella om simkarriären och utmaningen vid Titicacasjön","Extraterrien · Acast","Malia Metella on her swimming career and the Lake Titicaca challenge"],
   "isabelle-blanc-belle-trace": ["Isabelle Blanc om snowboardkarriären och OS-guldet 2002","Belle Trace avec Florence Masnada · Acast","Isabelle Blanc on her snowboarding career and Olympic gold in 2002"],
   "carole-montillet-belle-trace": ["Carole Montillet om OS-guldet i störtlopp 2002","Eurosport · Belle Trace avec Florence Masnada · Acast","Carole Montillet on her 2002 Olympic downhill gold"],
   "arnaud-tournant-belle-trace": ["Arnaud Tournant om bancykling, kilometervärldsrekordet och OS","Belle Trace avec Florence Masnada · Acast","Arnaud Tournant on track cycling, the kilometre record and the Olympics"],
