@@ -81,7 +81,7 @@ export function mountMediaBannerMotion({hero,host,dialog,doc=globalThis.document
  return {sync,dispose(){disposed=true;observer.disconnect();mutation.disconnect();doc.removeEventListener('visibilitychange',sync);reduced.removeEventListener?.('change',sync);if(!reduced.removeEventListener)reduced.removeListener?.(sync);win.navigator?.connection?.removeEventListener?.('change',sync);remove()}};
 }
 
-export function mountMedia(host,{home,sportLabel,profile,event,game}){
+export function mountMedia(host,{home,sportLabel,profile,event,game,onNavigation=()=>{}}){
  if(!document.getElementById('os-media-css')){
   const css=document.createElement('link');css.id='os-media-css';css.rel='stylesheet';css.href='./media-page.css';document.head.append(css)
  }
@@ -120,13 +120,13 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
  const dialogHeader=el('div','media-dialog-header'),title=el('h2');title.id='media-dialog-title';dialogHeader.append(title,close)
  const player=el('div','media-player'),credit=el('p','media-credit'),related=el('div','media-related-links')
  dialog.append(dialogHeader,player,credit,related)
- let opener=null
- dialog.addEventListener('close',()=>{player.replaceChildren();if(opener?.isConnected&&!host.hidden)opener.focus();opener=null})
+ let opener=null,activeItem=null,relatedNavigation=false
+ dialog.addEventListener('close',()=>{if(dialog.open)return;player.replaceChildren();if(opener?.isConnected&&!host.hidden)opener.focus();opener=null;activeItem=null;const related=relatedNavigation;relatedNavigation=false;onNavigation({closed:true,related})})
  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
  content.append(header,filters,count,grid);host.replaceChildren(hero,content,dialog)
  const bannerMotion=mountMediaBannerMotion({hero,host,dialog});
  function play(item,button){
-  opener=button;title.textContent=mediaTitle(item);credit.textContent=[item.source,mediaLanguage(item.language),mediaDuration(item.duration),mediaEdition(item.edition)].filter(Boolean).join(' · ')
+  opener=button;activeItem=items.indexOf(item);relatedNavigation=false;title.textContent=mediaTitle(item);credit.textContent=[item.source,mediaLanguage(item.language),mediaDuration(item.duration),mediaEdition(item.edition)].filter(Boolean).join(' · ')
   const frame=el('iframe');frame.title=mediaTitle(item);frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true
   if(item.type==='audio'&&validAudioEmbed(item.embed)){frame.src=item.embed;frame.className=validPodbeanEmbed(item.embed)?'media-audio media-podbean':validModernLibsynEmbed(item.embed)?'media-audio media-modern-libsyn':validLibsynEmbed(item.embed)?'media-audio media-libsyn':validPowerpressEmbed(item.embed)?'media-audio media-powerpress':validRssEmbed(item.embed)?'media-audio media-rss':validAppleEmbed(item.embed)?'media-audio media-apple':'media-audio'}
   else if(/^[A-Za-z0-9_-]{11}$/.test(item.id)){
@@ -138,29 +138,34 @@ export function mountMedia(host,{home,sportLabel,profile,event,game}){
   player.replaceChildren();if(frame.hasAttribute('src'))player.append(frame);else player.append(el('p','',t("Inslaget kan inte spelas just nu.","This item cannot be played right now.")))
   related.replaceChildren()
   function relatedButton(label,action){
-   const b=el('button','media-related',label);b.type='button';b.onclick=()=>{dialog.close();action()};related.append(b)
+   const b=el('button','media-related',label);b.type='button';b.onclick=()=>{relatedNavigation=true;dialog.close();action()};related.append(b)
   }
   if(item.key)relatedButton(t("Visa tävlingsresultat","View results"),()=>event(item.key))
   else if(item.editionId&&game){
    const ids=item.editionIds||[item.editionId]
    ids.forEach((id,i)=>relatedButton(ids.length>1?t('Visa ','View ')+mediaEdition(item.editionLabels[i]):t("Visa OS-sidan","View Games page"),()=>game(id)))
   }else if(item.athleteId)relatedButton(t("Visa idrottarprofil","View athlete profile"),()=>profile(item.athleteId))
-  dialog.showModal();bannerMotion.sync();close.focus()
+  if(!dialog.open)dialog.showModal();bannerMotion.sync();close.focus();onNavigation()
  }
  function render(){
   const visible=filterMedia(items,{kind,edition:scopedYear(year.value)?'':year.value,year:scopedYear(year.value),sport:sport.value,athlete:athlete.value,query:search.value})
   count.textContent=visible.length+t(' inslag',visible.length===1?' item':' items')
   const frag=document.createDocumentFragment()
   for(const item of visible){
-   const card=el('article','media-card'),button=el('button','media-play');button.type='button';button.setAttribute('aria-label',t('Öppna: ','Open: ')+mediaTitle(item))
+   const card=el('article','media-card'),button=el('button','media-play');button.type='button';button.dataset.mediaIndex=String(items.indexOf(item));button.setAttribute('aria-label',t('Öppna: ','Open: ')+mediaTitle(item))
    const image=el('div','media-image'),icon=el('span','media-play-icon',item.type==='audio'?'♫':'▶');icon.setAttribute('aria-hidden','true')
    if(item.type!=='audio'&&/^[A-Za-z0-9_-]{11}$/.test(item.id)){const img=el('img');img.src='https://i.ytimg.com/vi/'+item.id+'/hqdefault.jpg';img.loading='lazy';img.alt='';img.onerror=()=>img.remove();image.append(img)}
    image.append(icon);const info=el('div','media-info');info.append(el('small','media-kind',labels()[item.kind]),el('h3','',mediaTitle(item)),el('p','',[item.athlete,mediaEdition(item.edition),item.sportLabel,mediaDuration(item.duration)].filter(Boolean).join(' · ')))
    button.append(image,info);button.onclick=()=>play(item,button);card.append(button);frag.append(card)
   }
   if(!visible.length)frag.append(el('p','media-empty',t("Inga inslag matchar dina filter.","No items match your filters.")))
-  grid.replaceChildren(frag)
+  grid.replaceChildren(frag);onNavigation()
  }
  applyDefaultYear()
- return {applyDefaultYear,close(){if(dialog.open)dialog.close();player.replaceChildren();bannerMotion.sync()}}
+ return {applyDefaultYear,navigationState(){return {kind,year:year.value,sport:sport.value,athlete:athlete.value,query:search.value,item:dialog.open?activeItem:null}},restoreNavigation(state){
+  if(dialog.open)dialog.close();activeItem=null;player.replaceChildren();
+  kind=types.some(([key])=>key===state.kind)?state.kind:'';for(const tab of tabs.children)tab.setAttribute('aria-pressed',String(tab.dataset.kind===kind));
+  year.value=state.year||'';sport.value=state.sport||'';athlete.value=state.athlete||'';search.value=state.query||'';render();
+  if(Number.isSafeInteger(state.item)&&items[state.item]){const button=grid.querySelector('[data-media-index="'+state.item+'"]');if(button)play(items[state.item],button)}
+ },close(){if(dialog.open)dialog.close();activeItem=null;player.replaceChildren();bannerMotion.sync()}}
 }

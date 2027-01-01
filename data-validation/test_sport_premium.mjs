@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {premiumSportEnabled,scopedSportRows,orderSportMedals,rankSportPeople,canonicalSportEvent,sameSportEvent,sortSportEvents,alpineHistory} from '../public/sport-premium.mjs';
+import {premiumSportEnabled,scopedSportRows,orderSportMedals,rankSportPeople,canonicalSportEvent,sameSportEvent,sortSportEvents,alpineHistory,sportFilmFallback} from '../public/sport-premium.mjs';
 assert(premiumSportEnabled('Alpine Skiing'));
 for(const sp of ['Athletics','Cross Country Skiing','Judo','Ski Jumping','Alpinism'])assert(premiumSportEnabled(sp));
 assert(!premiumSportEnabled(''));
@@ -87,3 +87,14 @@ assert.deepEqual(historicalBob.map(r=>r.event),["Bobsleigh Men's Four/Five","Bob
 assert(bridge.includes('setHistoryEventNormalizer(canonicalSportEvent)'));
 assert(source.includes('historyFactsYear')&&source.includes('historyFactsSelected')&&source.includes('events across all Games'));
 console.log('PASS history event canonicalization across all sports, 8 bobsleigh labels -> 5 identities, year heading and distinct historical four/five preserved');
+
+// An image error queued while rapidly navigating Back must not read disposed state
+// or request the fallback image for the newly selected sport.
+let photoCalls=0,removed=0;const photo=sport=>{photoCalls++;assert.equal(sport,'Alpine Skiing');return './alpine.webp'};
+const thumb={isConnected:true,dataset:{},src:'',remove(){removed++}};
+sportFilmFallback(thumb,'Alpine Skiing',()=>false,photo);assert.equal(photoCalls,0);assert.equal(thumb.src,'');
+thumb.isConnected=false;sportFilmFallback(thumb,'Alpine Skiing',()=>true,photo);assert.equal(photoCalls,0);
+thumb.isConnected=true;sportFilmFallback(thumb,'Alpine Skiing',()=>true,photo);assert.equal(photoCalls,1);assert.equal(thumb.src,'./alpine.webp');
+sportFilmFallback(thumb,'Alpine Skiing',()=>false,photo);assert.equal(removed,0);
+sportFilmFallback(thumb,'Alpine Skiing',()=>true,photo);assert.equal(removed,1);assert.equal(photoCalls,1);
+console.log('PASS disposed sport thumbnail cannot access stale state or load a fallback while navigating Back');

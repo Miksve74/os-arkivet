@@ -28,7 +28,7 @@ sandbox.refreshSuggestions();sandbox.chooseSuggestion(0);assert.equal(calls,0);a
 delete input.dataset.searchScope;sandbox.refreshSuggestions();assert.equal(calls,1);assert.equal(input.attrs.get('aria-expanded'),'false');
 assert(src.includes("input.setAttribute('role','searchbox');input.removeAttribute('aria-autocomplete');input.setAttribute('aria-controls','country-directory')"));
 assert(src.includes("delete input.dataset.searchScope;lastCountrySignature='';input.setAttribute('role','combobox')"));
-assert(src.includes("$('q').addEventListener('input',()=>{if($('q').dataset.searchScope==='country')countryDirectoryView(true)})"));
+assert(src.includes("$('q').addEventListener('input',()=>{if($('q').dataset.searchScope==='country'){countryDirectoryView(true);queueHistory()}})"));
 assert(html.includes("if(id==='q'&&$('q').dataset.searchScope==='country')return;timer=setTimeout"));
 console.log('PASS scoped country search disables athlete suggestions and stale selection; other search suggestions remain available');
 

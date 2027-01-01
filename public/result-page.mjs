@@ -377,7 +377,8 @@ select{font-size:15px;padding-inline:5px}
 
 `
 
-export function mountResults(host,home){
+export function mountResults(host,home,onNavigation=null){
+ let currentRoute=null,openingLinked=false;const recordScope=scope=>{if(openingLinked)return;currentRoute=scope;if(onNavigation)onNavigation(scope);else history.replaceState(history.state,'',resultURL(scope))};
  const root=host.attachShadow({mode:'open'})
  root.innerHTML=`<style>${css}</style>
  <div class="hero"><img alt="" hidden><h1>${lt("Resultat","Results")}</h1>
@@ -514,7 +515,7 @@ export function mountResults(host,home){
        panel.hidden=!panel.hidden;b.setAttribute('aria-expanded',String(!panel.hidden));plus.textContent=panel.hidden?'+':'−'
        if(panel.hidden)panel.dispatchEvent(new Event('os-close-replay'))
        if(!panel.hidden&&!panel.dataset.ready)expand(r,panel)
-       history.replaceState(null,'',resultURL(panel.hidden?{edition:games.value,sport:sport.value}:{edition:r.id,sport:r.sport,event:r.event}))
+       recordScope(panel.hidden?{edition:games.value,sport:sport.value}:{edition:r.id,sport:r.sport,event:r.event})
      }
      box.append(b,panel);list.append(box)
    }
@@ -539,7 +540,7 @@ export function mountResults(host,home){
    options(games,addCombinedYears(ids),lt("Alla OS","All Games"),label)
    render()
  }
- const rememberScope=()=>history.replaceState(null,'',resultURL({edition:games.value,sport:sport.value}))
+ const rememberScope=()=>recordScope({edition:games.value,sport:sport.value})
  sport.onchange=games.onchange=()=>{refresh();rememberScope()};sort.onchange=render
  q('#reset').onclick=()=>{games.value=sport.value='';sort.value='recent';refresh();rememberScope()}
  q('#back').onclick=home
@@ -551,8 +552,7 @@ export function mountResults(host,home){
    if(b.getAttribute('aria-expanded')==='false')b.click()
    b.focus({preventScroll:true});b.scrollIntoView({block:'start'})
  }
- function openLinkedReplay(){
-   const route=resultScope(new URL(location.href).searchParams)
+ function openLinkedReplay(route=currentRoute||resultScope(new URL(location.href).searchParams)){
    let exact=null,edition=route.edition,sportName=route.sport
    if(edition==='1956-Equestrian'){edition='1956-Summer';sportName=sportName||'Equestrianism'}
    if(route.lopp){
@@ -569,7 +569,7 @@ export function mountResults(host,home){
    if(sportName&&all.some(row=>row.sport===sportName&&editionMatches(row,edition)))sport.value=sportName
    refresh()
    const ix=exact?visible.indexOf(exact):-1
-   if(ix>=0){if(ix>=limit){limit=ix+1;more()}const button=list.children[ix]?.querySelector('.open');if(button?.getAttribute('aria-expanded')==='false')button.click()}
+   if(ix>=0){if(ix>=limit){limit=ix+1;more()}const button=list.children[ix]?.querySelector('.open');if(button?.getAttribute('aria-expanded')==='false'){openingLinked=true;try{button.click()}finally{openingLinked=false}}}
  }
  async function init(){
    try{
@@ -587,6 +587,6 @@ export function mountResults(host,home){
      list.replaceChildren(retry)
    }
  }
- return origin=>{const footerBack=q('#back');footerBack.hidden=!origin;footerBack.textContent=origin?.label||lt("← Tillbaka","← Back");footerBack.onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||lt("← Tillbaka","← Back");back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
+ return (origin,scope)=>{currentRoute=scope??resultScope(new URL(location.href).searchParams);const footerBack=q('#back');footerBack.hidden=!origin;footerBack.textContent=origin?.label||lt("← Tillbaka","← Back");footerBack.onclick=origin?.back||home;const back=q('#origin-back');back.hidden=!origin;back.textContent=origin?.label||lt("← Tillbaka","← Back");back.onclick=origin?.back||home;if(!pending)pending=init();else if(all.length){openLinkedReplay()}}
 }
 

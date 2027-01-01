@@ -112,6 +112,12 @@ export const alpineHistory=Object.freeze({
  ]
 });
 
+// A late thumbnail error can arrive after Back has disposed the sport panel.
+export function sportFilmFallback(img,sport,isCurrent,photo){
+ if(!isCurrent()||!img.isConnected)return;
+ if(img.dataset.fallback){img.remove();return}
+ img.dataset.fallback='1';const fallback=photo(sport);if(fallback)img.src=fallback;else img.remove();
+}
 export function createSportPremium(host,api){
  let state=null,activeSport='',revision=0,mediaPromise=null,labelPromise=null,labels=null,stopMotion=()=>{};
  host.className='sport-premium-pilot';host.hidden=true;
@@ -297,13 +303,14 @@ export function createSportPremium(host,api){
   return '<ol class="sp-editorial-timeline">'+milestones.map(([y,copy])=>'<li><strong>'+y+'</strong><span>'+esc(copy)+'</span></li>').join('')+'</ol>';
  }
  async function featured(panel,token){
+  const sport=state.sport;
   if(!mediaPromise)mediaPromise=Promise.all([import('./media-page.mjs'),import('./media-editorial-i18n.mjs')]).then(([m,labels])=>({items:m.mediaEntries(),...labels})).catch(()=>null);
   const loaded=await mediaPromise;if(!loaded)return;const {items:media,mediaTitle,mediaDescription,mediaDuration,mediaEdition}=loaded;if(token!==revision||!panel.isConnected)return;
   const s=scope();const matches=media.filter(x=>x.sport===state.sport&&x.kind==='clip'&&/^[A-Za-z0-9_-]{11}$/.test(x.id));
   const list=[...matches].sort((a,b)=>Number(String(b.year)===s.year)-Number(String(a.year)===s.year)).slice(0,2);if(!list.length){panel.remove();return}
   const x=list[0], description=mediaDescription(x);
   panel.innerHTML=title(t('Utvalda filmer','Featured films'))+'<button type="button" class="sp-film sp-film-hero" data-sp-film="0"><span class="sp-film-image"><img src="https://i.ytimg.com/vi/'+x.id+'/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true" class="sp-play-triangle"></span></span><span class="sp-film-copy"><span class="sp-film-kicker">'+t('FILM','FILM')+'</span><strong>'+esc(mediaTitle(x))+'</strong>'+(description?'<span class="sp-film-description">'+esc(description)+'</span>':'')+'<small>'+esc([mediaDuration(x.duration),mediaEdition(x.edition),x.source].filter(Boolean).join(' · '))+'</small></span></button>'+(list.length>1?'<button type="button" class="sp-text-button sp-film-related" data-sp-film="1">'+esc(mediaTitle(list[1]))+' <span aria-hidden="true">›</span></button>':'');
-  for(const img of panel.querySelectorAll('.sp-film-image img')){img.addEventListener('error',()=>{if(img.dataset.fallback){img.remove();return}img.dataset.fallback='1';const fallback=api.photo(state.sport);if(fallback)img.src=fallback;else img.remove()},{once:false});if(img.complete&&!img.naturalWidth)img.dispatchEvent(new Event('error'));}
+  for(const img of panel.querySelectorAll('.sp-film-image img')){img.addEventListener('error',()=>sportFilmFallback(img,sport,()=>token===revision,api.photo),{once:false});if(img.complete&&!img.naturalWidth)img.dispatchEvent(new Event('error'));}
   for(const b of panel.querySelectorAll('[data-sp-film]'))b.onclick=()=>api.play(list[Number(b.dataset.spFilm)]);
  }
  async function history(panel,token){
@@ -311,6 +318,7 @@ export function createSportPremium(host,api){
   const content=panel.querySelector('.sp-history'),stats=panel.querySelector('.sp-history-stat');
   content.innerHTML=api.historyHTML(state.sport,s.year,s.season);const details=content.querySelector('details');if(details)details.open=true;
   const simplifyHistory=()=>{
+   if(token!==revision||!content.isConnected||!state)return;
    if(state.sport==='Basque Pelota'){
     const editorial=content.querySelector('.historyContent');if(!editorial||editorial.dataset.pelotaEditorial)return;
     editorial.dataset.pelotaEditorial='1';
@@ -352,7 +360,7 @@ export function createSportPremium(host,api){
  function renderPanel(){
   const token=++revision,panel=host.querySelector('#sp-panel');if(!panel)return;
   for(const b of host.querySelectorAll('[data-sp-tab]')){const active=b.dataset.spTab===state.tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1}
-  panel.setAttribute('aria-labelledby','sp-tab-'+state.tab);panel.dataset.view=state.tab;
+  panel.setAttribute('aria-labelledby','sp-tab-'+state.tab);panel.dataset.view=state.tab;api.navigation?.();
   if(state.tab==='results'){results(panel,token);return}
   if(state.tab==='medals'){
    panel.innerHTML=title(t('Medaljliga','Medal table'))+'<p class="sp-scope">'+esc(scopeText())+'</p>'+rankTable(awards())+'<p class="sp-source">'+t('Lagmedaljer räknas en gång per land och gren.','Team medals count once per country and event.')+'</p>';
@@ -383,6 +391,15 @@ export function createSportPremium(host,api){
     labelPromise.then(ready=>{if(ready&&activeSport===sport&&state&&getLocale()==='sv'){buildFilters();renderPanel()}});
    }
    return true;
+  },
+  navigationState(){if(!state)return null;return {sport:state.sport,edition:state.edition,country:state.country,event:state.event,tab:state.tab,resultKind:state.resultKind,peopleKind:state.peopleKind,peopleLimit:state.peopleLimit,medalSort:{...state.medalSort},peopleSort:{...state.peopleSort},historyKind:state.historyKind}},
+  restoreNavigation(saved){
+   if(!state||saved?.sport!==state.sport)return;
+   state.edition=saved.edition==='all'||state.options.some(e=>key(e)===saved.edition)?saved.edition:'all';
+   state.country=typeof saved.country==='string'?saved.country:'';state.event=typeof saved.event==='string'?saved.event:'';state.tab=tabs.includes(saved.tab)?saved.tab:'overview';
+   state.resultKind=['all','medals'].includes(saved.resultKind)?saved.resultKind:'all';state.peopleKind=['all','medals'].includes(saved.peopleKind)?saved.peopleKind:'medals';state.peopleLimit=Number.isSafeInteger(saved.peopleLimit)&&saved.peopleLimit>=60?Math.min(saved.peopleLimit,100000):60;
+   for(const name of ['medalSort','peopleSort']){const ord=saved[name];if(ord&&['g','s','b','total'].includes(ord.key)&&['ascending','descending'].includes(ord.direction))state[name]={key:ord.key,direction:ord.direction}}
+   state.historyKind=saved.historyKind==='cumulative'?'cumulative':'edition';buildFilters();renderPanel();
   },
   leave(){if(!activeSport)return;stopMotion();stopMotion=()=>{};revision++;activeSport='';state=null;host.hidden=true;host.replaceChildren();api.active(false)}
  };
