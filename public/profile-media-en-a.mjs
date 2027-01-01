@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "jason-myslicki-matt-schichter-2010": ["Jason Myslicki om nordisk kombination och OS på hemmaplan 2010","Matt Schichter Interviews · Apple Podcasts","Jason Myslicki on Nordic combined and the home Olympics in 2010"],
+  "conner-mantz-from-the-logo": ["Conner Mantz om maraton, OS i Paris och mental uthållighet","From The Logo with Jimmer Fredette · RSS.com","Conner Mantz on the marathon, the Paris Olympics and mental resilience"],
+  "james-ellington-champ-contender": ["James Ellington om sprintkarriären, OS-stafetten i Rio och vägen tillbaka","The Champ & Contender Podcast · Joseph J Jones & Fabian Collymore · RSS.com","James Ellington on his sprint career, the Rio Olympic relay and his comeback"],
   "emma-coburn-fueling-forward": ["Emma Coburn om hinderlöpning, tävlingsnerver och kost vid OS","The Fueling Forward Podcast · Maddie Alm · RSS.com","Emma Coburn on steeplechase, race-day nerves and nutrition at the Olympics"],
   "chandra-crawford-matt-schichter-2010": ["Chandra Crawford om sprintguldet i Turin och vägen mot Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Chandra Crawford on sprint gold in Turin and the road to Vancouver 2010"],
   "jeff-pain-matt-schichter-2010": ["Jeff Pain om skeleton, OS-silvret i Turin och Vancouver 2010","Matt Schichter Interviews · Apple Podcasts","Jeff Pain on skeleton, Olympic silver in Turin and Vancouver 2010"],
