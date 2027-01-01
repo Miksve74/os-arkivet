@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "niklas-edin-inside-curling-2026": ["Niklas Edin om curlingkarriären och VM-guldet 2026","Inside Curling · Kevin Martin & Jim Jerome · Acast","Niklas Edin on his curling career and the 2026 world title"],
+  "sofia-scharback-empowered-performance": ["Sofia Scharback om lagdynamik och sin väg till curlingtoppen","Empowered Performance for Curlers · Stephanie Thompson · Libsyn","Sofia Scharback on team dynamics and her journey to the top of curling"],
+  "mark-coleman-dynasty-effect": ["Mark Coleman om brottningskarriären och livet efter OS","The Dynasty Effect · RSS.com","Mark Coleman on his wrestling career and life after the Olympics"],
   "daniela-moroz-up-on-foil": ["Daniela Moroz om foil, utrustning och kitesegling","Up On Foil · Matthias Kaufmann · RSS.com","Daniela Moroz on foils, equipment and kite sailing"],
   "krishna-stanton-local-legends": ["Krishna Stanton om långdistanslöpning och sin karriär","Local Legends in Running · Oli Jones · RSS.com","Krishna Stanton on distance running and her career"],
   "deena-kastor-mike-safo": ["Deena Kastor om långdistanslöpning och OS-karriären","Mike Safo · RSS.com","Deena Kastor on distance running and her Olympic career"],
