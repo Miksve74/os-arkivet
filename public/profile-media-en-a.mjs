@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "victoria-azarenka-tennis-insider": ["Victoria Azarenka om tenniskarriären, pressen och livet som mamma","Tennis Insider Club · Acast","Victoria Azarenka on her tennis career, pressure and motherhood"],
+  "naomi-osaka-tennis-insider": ["Naomi Osaka om tenniskarriären, moderskapet och återkomsten","Tennis Insider Club · Acast","Naomi Osaka on her tennis career, motherhood and comeback"],
+  "jim-courier-tennis-insider": ["Jim Courier om vägen till världsettan, rivalerna och livet efter tennis","Tennis Insider Club · Acast","Jim Courier on reaching world No. 1, his rivals and life after tennis"],
   "donna-vekic-tennis-insider": ["Donna Vekić om OS-silvret i Paris och livet på tennistouren","Tennis Insider Club · Acast","Donna Vekić on her Olympic silver in Paris and life on the tennis tour"],
   "alex-corretja-tennis-insider": ["Àlex Corretja om tenniskarriären, världstoppen och tränarskapet","Tennis Insider Club · Acast","Àlex Corretja on his tennis career, the world’s top players and coaching"],
   "sloane-stephens-tennis-insider": ["Sloane Stephens om US Open-segern och vägen genom elittennisen","Tennis Insider Club · Acast","Sloane Stephens on winning the US Open and her career in elite tennis"],
