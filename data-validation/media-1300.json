@@ -1,0 +1,846 @@
+{
+  "researchBlobs": [
+    "9c450140788c5a6e9f10ce7e15d6fb82f4beff17",
+    "a7a76fcd1fa6133f78e20f5216d1604696c677ad"
+  ],
+  "previousRelease": "686261045a6fcc88963983f34aaecff1d62a4028",
+  "pins": {
+    "2026-winter-ski-jumping": "6668a0a6328ec9b6651e9c76fe75e9b327394d96",
+    "1976-winter-cross-country-skiing": "00f86361314fd6c11159b28d8d03d7213afb88c8",
+    "1980-winter-cross-country-skiing": "ad207388d0070b744eb4ad98a0ceea6f86c4b82d",
+    "1984-winter-cross-country-skiing": "84572181c8124c886abb06b94a1970716a70ca59",
+    "1988-winter-cross-country-skiing": "6f4c23173253c0336753fd8ec1f940f8adbb84fa",
+    "1976-winter-alpine-skiing": "e4913fc56f1c8665d2f14e2ab37e6d0221f3af38",
+    "1980-winter-alpine-skiing": "5aad5511f93e8ea01ab4b5b0ee5939cbc4ccb707",
+    "1988-winter-alpine-skiing": "c93ed9f0743798b05d9a3cf1e4a5e2314f630203",
+    "2022-winter-cross-country-skiing": "71ecfdd1c5e5a1e7fdbb4a79e67ee0f6009f8d58",
+    "2026-winter-cross-country-skiing": "0119055c6087c375e54d02dc1bf0bc8975422261"
+  },
+  "cases": [
+    {
+      "id": "148954",
+      "name": "Eirin Maria Kvandal",
+      "qid": "Q101045904",
+      "oid": "156939",
+      "dob": "2001-12-12",
+      "noc": "NOR",
+      "sport": "Ski Jumping",
+      "aliases": [
+        "Eirin Kvandal"
+      ],
+      "wiki": [
+        [
+          "sv",
+          "Eirin Maria Kvandal"
+        ],
+        [
+          "en",
+          "Eirin Maria Kvandal"
+        ],
+        [
+          "no",
+          "Eirin Kvandal"
+        ]
+      ],
+      "slug": "eirin-maria-kvandal-balcerski",
+      "titleSV": "Eirin Maria Kvandal om backhoppningen, skadorna och sin första världscupseger",
+      "titleEN": "Eirin Maria Kvandal on ski jumping, injuries and her first World Cup win",
+      "source": "BalcerSki podcast · Acast",
+      "language": "Engelska",
+      "url": "https://shows.acast.com/balcerski-podcast/episodes/balcerski-podcast-6-eirin-maria-kvandal",
+      "rss": "https://feeds.acast.com/public/shows/balcerski-podcast",
+      "guid": "6573afe6c19327001133f5f4",
+      "episode": "6573afe6c19327001133f5f4",
+      "date": "2023-12-09T00:08:01Z",
+      "duration": "35:11",
+      "embed": "https://embed.acast.com/645d70b5d35671001167feb0/6573afe6c19327001133f5f4",
+      "clock": "00:02→00:05 paused00:06 stable, exact native Share iframe188px",
+      "identitySources": [
+        "https://www.olympedia.org/athletes/156939",
+        "https://www.wikidata.org/wiki/Q101045904",
+        "https://www.teamnor.no/profiler/hopp/eirin-maria-kvandal/",
+        "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=227274&sectorcode=jp"
+      ],
+      "sv": "Eirin Maria Kvandal är en norsk backhoppare. Vid sitt första senior-OS i Milano Cortina 2026 blev hon femma i normalbacken, tog silver med laget i den mixade lagtävlingen och tog individuellt silver i stora backen. Hennes intervju från 2023 gjordes före OS-debuten.",
+      "en": "Eirin Maria Kvandal is a Norwegian ski jumper. At her first senior Olympics at Milano Cortina 2026, she finished fifth on the normal hill, won silver in the mixed team event and took individual silver on the large hill. Her 2023 interview was recorded before her Olympic debut.",
+      "members": [
+        "148954"
+      ],
+      "nocs": [
+        "NOR"
+      ],
+      "provider": "acast",
+      "languageEN": "English",
+      "newProfile": true,
+      "existingMedia": false,
+      "rssLink": "https://shows.acast.com/balcerski-podcast/episodes/balcerski-podcast-6-eirin-maria-kvandal",
+      "exactRSSDuration": "35:11",
+      "scopeNote": "3 exact rows all NOR: Normal Hill individual fifth, mixed team silver, Large Hill individual silver; new profile, no result edits; interview 2023 before Olympic debut.",
+      "raw": [
+        [
+          "148954",
+          "Eirin Maria Kvandal",
+          "2026",
+          "Winter",
+          "Ski Jumping",
+          "Ski Jumping Large Hill, Individual, Women",
+          "NOR",
+          "Silver"
+        ],
+        [
+          "148954",
+          "Eirin Maria Kvandal",
+          "2026",
+          "Winter",
+          "Ski Jumping",
+          "Ski Jumping Normal Hill, Individual, Women",
+          "NOR",
+          ""
+        ],
+        [
+          "148954",
+          "Eirin Maria Kvandal",
+          "2026",
+          "Winter",
+          "Ski Jumping",
+          "Ski Jumping Normal Hill, Team, Mixed",
+          "NOR",
+          "Silver"
+        ]
+      ],
+      "rows": [
+        [
+          "2026-winter-ski-jumping",
+          "148954",
+          "Ski Jumping Normal Hill, Individual, Women",
+          "Eirin Maria Kvandal",
+          "NOR",
+          5,
+          "OK",
+          ""
+        ],
+        [
+          "2026-winter-ski-jumping",
+          "148954",
+          "Ski Jumping Normal Hill, Team, Mixed",
+          "Eirin Maria Kvandal",
+          "NOR",
+          2,
+          "OK",
+          "Silver"
+        ],
+        [
+          "2026-winter-ski-jumping",
+          "148954",
+          "Ski Jumping Large Hill, Individual, Women",
+          "Eirin Maria Kvandal",
+          "NOR",
+          2,
+          "OK",
+          "Silver"
+        ]
+      ]
+    },
+    {
+      "id": "128857",
+      "name": "Thomas Wassberg",
+      "rawName": "Thomas Lars Wassberg",
+      "qid": "Q195578",
+      "oid": "98835",
+      "dob": "1956-03-27",
+      "noc": "SWE",
+      "sport": "Cross Country Skiing",
+      "aliases": [
+        "Thomas Lars Wassberg"
+      ],
+      "wiki": [
+        [
+          "sv",
+          "Thomas Wassberg"
+        ],
+        [
+          "en",
+          "Thomas Wassberg"
+        ],
+        [
+          "no",
+          "Thomas Wassberg"
+        ]
+      ],
+      "slug": "thomas-wassberg-maratonpodden",
+      "titleSV": "Thomas Wassberg om skidkarriären, OS-debuten och livet efter tävlandet",
+      "titleEN": "Thomas Wassberg on his skiing career, Olympic debut and life after competition",
+      "source": "Maratonpodden · Petra Månström · Acast",
+      "language": "Svenska",
+      "url": "https://shows.acast.com/maratonpodden/episodes/-24-thomaswassberg",
+      "rss": "https://feeds.acast.com/public/shows/maratonpodden",
+      "guid": "9154ee481720f54c3ff27fa12e702c0d",
+      "episode": "b50683c1-e6fb-4346-bd30-db7df2c1c626",
+      "date": "2015-02-20T08:51:07Z",
+      "duration": "57:40",
+      "embed": "https://embed.acast.com/e6ce1a9f-6e3d-4c7b-921b-4d1da8abeab6/b50683c1-e6fb-4346-bd30-db7df2c1c626",
+      "clock": "00:01→00:05 paused00:05 stable Share input00:06; native share188px; rechecked00:03→00:07 paused and remaining -58:25",
+      "identitySources": [
+        "https://www.olympedia.org/athletes/98835",
+        "https://www.wikidata.org/wiki/Q195578",
+        "https://sok.se/idrottare/idrottare/t/thomas-wassberg.html",
+        "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=65318&sectorcode=CC",
+        "https://maratonpodden.se/2015/02/"
+      ],
+      "sv": "Thomas Wassberg representerade Sverige i fyra vinter-OS. Han vann sitt första OS-guld på 15 kilometer i Lake Placid 1980. I Sarajevo 1984 vann han femmilen och stafetten, och i Calgary 1988 blev det ännu ett stafettguld. Hans olympiska karriär omfattade elva starter och fyra guld.",
+      "en": "Thomas Wassberg represented Sweden at four Winter Olympics. He won his first Olympic gold in the 15 kilometres at Lake Placid 1980. At Sarajevo 1984 he won the 50 kilometres and the relay, and at Calgary 1988 he took another relay gold. His Olympic career comprised eleven starts and four gold medals.",
+      "members": [
+        "128857"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "provider": "acast",
+      "languageEN": "Swedish",
+      "newProfile": true,
+      "existingMedia": false,
+      "rssLink": "https://shows.acast.com/maratonpodden/episodes/-24-thomaswassberg",
+      "exactRSSDuration": "57:40",
+      "scopeNote": "11 exact raw and cert rows 1976 (15km rank15, relay4),1980 (15km G,30km4,relay5),1984 (30km14,50km G,relay G),1988 (30km42,50km DNF,relay G). SOK confirms all exactly, 4 Games, 4 G. Full name raw Thomas Lars Wassberg, used name Thomas Wassberg, exact official QID/OID and DOB. No other names nearby. First interview original, not 2022 repeat excerpt. Add verified display/alias if permitted and scope 11 rows only.",
+      "raw": [
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1976",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 15 kilometres",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1976",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1980",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 15 kilometres",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1980",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 30 kilometres",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1980",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1984",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 30 kilometres",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1984",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1984",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 50 kilometres",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1988",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 30 kilometres",
+          "SWE",
+          ""
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1988",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "128857",
+          "Thomas Lars Wassberg",
+          "1988",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Men's 50 kilometres",
+          "SWE",
+          ""
+        ]
+      ],
+      "rows": [
+        [
+          "1976-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 15 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          15,
+          "OK",
+          ""
+        ],
+        [
+          "1976-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "Thomas Lars Wassberg",
+          "SWE",
+          4,
+          "OK",
+          ""
+        ],
+        [
+          "1980-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 15 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "1980-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 30 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          4,
+          "OK",
+          ""
+        ],
+        [
+          "1980-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "Thomas Lars Wassberg",
+          "SWE",
+          5,
+          "OK",
+          ""
+        ],
+        [
+          "1984-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 30 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          14,
+          "OK",
+          ""
+        ],
+        [
+          "1984-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 50 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "1984-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "Thomas Lars Wassberg",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "1988-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 30 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          42,
+          "OK",
+          ""
+        ],
+        [
+          "1988-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 50 kilometres",
+          "Thomas Lars Wassberg",
+          "SWE",
+          null,
+          "DNF",
+          ""
+        ],
+        [
+          "1988-winter-cross-country-skiing",
+          "128857",
+          "Cross Country Skiing Men's 4 x 10 kilometres Relay",
+          "Thomas Lars Wassberg",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ]
+      ]
+    },
+    {
+      "id": "114924",
+      "name": "Ingemar Stenmark",
+      "qid": "Q530",
+      "dob": "1956-03-18",
+      "noc": "SWE",
+      "sport": "Alpine Skiing",
+      "oid": "97826",
+      "aliases": [
+        "Jan Ingemar Stenmark"
+      ],
+      "wiki": [
+        [
+          "sv",
+          "Ingemar Stenmark"
+        ],
+        [
+          "en",
+          "Ingemar Stenmark"
+        ]
+      ],
+      "slug": "ingemar-stenmark-vintersportpodden",
+      "titleSV": "Ingemar Stenmark om den alpina karriären och tiden i världseliten",
+      "titleEN": "Ingemar Stenmark on his alpine skiing career and life at the top",
+      "source": "Vintersportpodden · Acast",
+      "language": "Svenska",
+      "url": "https://shows.acast.com/vintersportpodden/episodes/ingemar-stenmark",
+      "rss": "https://feeds.acast.com/public/shows/vintersportpodden",
+      "guid": "63db8372c6c95500111da1d9",
+      "episode": "63db8372c6c95500111da1d9",
+      "date": "2023-02-03T06:00:22Z",
+      "duration": "50:58",
+      "embed": "https://embed.acast.com/601da530e4726669fb0152b9/63db8372c6c95500111da1d9",
+      "clock": "01→03, pause observed at 04; native Share Embed exact",
+      "identitySources": [
+        "https://www.olympedia.org/athletes/97826",
+        "https://www.wikidata.org/wiki/Q530",
+        "https://olympicteamsweden.se/idrottare/idrottare/i/ingemar-stenmark.html",
+        "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=58663&sectorcode=AL&type=career"
+      ],
+      "sv": "Ingemar Stenmark tävlade för Sverige i tre vinter-OS och är en av alpinåkningens stora teknikspecialister. I Innsbruck 1976 tog han brons i storslalom. Fyra år senare vann han både slalom och storslalom i Lake Placid. Han återkom vid spelen i Calgary 1988 och blev femma i slalom.",
+      "en": "Ingemar Stenmark competed for Sweden at three Winter Olympics and is one of alpine skiing’s great technical specialists. He won giant slalom bronze at Innsbruck 1976. Four years later he won both slalom and giant slalom at Lake Placid. He returned at Calgary 1988 and finished fifth in the slalom.",
+      "members": [
+        "114924"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "provider": "acast",
+      "languageEN": "Swedish",
+      "newProfile": true,
+      "existingMedia": false,
+      "rssLink": "https://shows.acast.com/vintersportpodden/episodes/ingemar-stenmark",
+      "exactRSSDuration": "50:58",
+      "scopeNote": "P8286 97826 and P569 1956-03-18 verified directly in WD; 6 certified exact SWE starts 2G1B, 1984 barred/no start. Only scoped verified alias change, preserve results and original name. ",
+      "raw": [
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1976",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Giant Slalom",
+          "SWE",
+          "Bronze"
+        ],
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1976",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Slalom",
+          "SWE",
+          ""
+        ],
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1980",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Giant Slalom",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1980",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Slalom",
+          "SWE",
+          "Gold"
+        ],
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1988",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Giant Slalom",
+          "SWE",
+          ""
+        ],
+        [
+          "114924",
+          "Jan Ingemar Stenmark",
+          "1988",
+          "Winter",
+          "Alpine Skiing",
+          "Alpine Skiing Men's Slalom",
+          "SWE",
+          ""
+        ]
+      ],
+      "rows": [
+        [
+          "1976-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Giant Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          3,
+          "OK",
+          "Bronze"
+        ],
+        [
+          "1976-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          null,
+          "DNF",
+          ""
+        ],
+        [
+          "1980-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Giant Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "1980-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ],
+        [
+          "1988-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          5,
+          "OK",
+          ""
+        ],
+        [
+          "1988-winter-alpine-skiing",
+          "114924",
+          "Alpine Skiing Men's Giant Slalom",
+          "Ingemar Stenmark",
+          "SWE",
+          null,
+          "DNF",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "143967",
+      "name": "Maja Dahlqvist",
+      "qid": "Q18640273",
+      "dob": "1994-04-15",
+      "noc": "SWE",
+      "sport": "Cross Country Skiing",
+      "oid": "148990",
+      "aliases": [],
+      "wiki": [
+        [
+          "sv",
+          "Maja Dahlqvist"
+        ],
+        [
+          "en",
+          "Maja Dahlqvist"
+        ]
+      ],
+      "slug": "maja-dahlqvist-viaplay-vinter",
+      "titleSV": "Maja Dahlqvist om världscupen och flytten till Norge",
+      "titleEN": "Maja Dahlqvist on the World Cup and her move to Norway",
+      "source": "Viaplay Vinter Podcast · Acast",
+      "language": "Svenska",
+      "url": "https://shows.acast.com/viaplay-vinter-podcast/episodes/maja-dahlqvist-till-norge",
+      "rss": "https://feeds.acast.com/public/shows/viaplay-vinter-podcast",
+      "guid": "65b96850669ed100166c68e4",
+      "episode": "65b96850669ed100166c68e4",
+      "date": "2024-01-31T04:30:04Z",
+      "duration": "53:38",
+      "embed": "https://embed.acast.com/654522e98235ab00122f59c5/65b96850669ed100166c68e4",
+      "clock": "01→03 pause04; native Share Embed exact",
+      "identitySources": [
+        "https://www.olympedia.org/athletes/148990",
+        "https://www.wikidata.org/wiki/Q18640273",
+        "https://sok.se/idrottare/idrottare/m/maja-dahlqvist.html"
+      ],
+      "sv": "Maja Dahlqvist är en svensk längdåkare med sprint som specialitet. Vid OS i Peking 2022 vann hon två silver, i individuell sprint och sprintstafett, och brons i stafetten. I Milano Cortina 2026 tog hon guld i sprintstafett och brons i individuell sprint.",
+      "en": "Maja Dahlqvist is a Swedish cross-country skier specialising in sprint events. At Beijing 2022 she won silver in the individual sprint and team sprint and bronze in the relay. At Milano Cortina 2026 she won team sprint gold and individual sprint bronze.",
+      "members": [
+        "143967"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "provider": "acast",
+      "languageEN": "Swedish",
+      "newProfile": true,
+      "existingMedia": false,
+      "rssLink": "https://shows.acast.com/viaplay-vinter-podcast/episodes/maja-dahlqvist-till-norge",
+      "exactRSSDuration": "53:38",
+      "scopeNote": "Direct WD P8286=148990 and P569=1994-04-15; 5 raw/cert SWE starts 1G2S2B, correct country all rows, SOK confirms. Group programme with Ola Ravald and Tomas Pettersson; attach once to Maja, title based on guest discussion, no event-specific claim.",
+      "raw": [
+        [
+          "143967",
+          "Maja Dahlqvist",
+          "2022",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Relay (4 × 5 kilometres), Women",
+          "SWE",
+          "Bronze"
+        ],
+        [
+          "143967",
+          "Maja Dahlqvist",
+          "2022",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Sprint (Freestyle), Women",
+          "SWE",
+          "Silver"
+        ],
+        [
+          "143967",
+          "Maja Dahlqvist",
+          "2022",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Team Sprint (Classical), Women",
+          "SWE",
+          "Silver"
+        ],
+        [
+          "143967",
+          "Maja Dahlqvist",
+          "2026",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Sprint (Classical), Women",
+          "SWE",
+          "Bronze"
+        ],
+        [
+          "143967",
+          "Maja Dahlqvist",
+          "2026",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "SWE",
+          "Gold"
+        ]
+      ],
+      "rows": [
+        [
+          "2022-winter-cross-country-skiing",
+          "143967",
+          "Cross Country Skiing Relay (4 × 5 kilometres), Women",
+          "Maja Dahlqvist",
+          "SWE",
+          3,
+          "OK",
+          "Bronze"
+        ],
+        [
+          "2022-winter-cross-country-skiing",
+          "143967",
+          "Cross Country Skiing Sprint (Freestyle), Women",
+          "Maja Dahlqvist",
+          "SWE",
+          2,
+          "OK",
+          "Silver"
+        ],
+        [
+          "2022-winter-cross-country-skiing",
+          "143967",
+          "Cross Country Skiing Team Sprint (Classical), Women",
+          "Maja Dahlqvist",
+          "SWE",
+          2,
+          "OK",
+          "Silver"
+        ],
+        [
+          "2026-winter-cross-country-skiing",
+          "143967",
+          "Cross Country Skiing Sprint (Classical), Women",
+          "Maja Dahlqvist",
+          "SWE",
+          3,
+          "OK",
+          "Bronze"
+        ],
+        [
+          "2026-winter-cross-country-skiing",
+          "143967",
+          "Cross Country Skiing Team Sprint (Freestyle), Women",
+          "Maja Dahlqvist",
+          "SWE",
+          1,
+          "OK",
+          "Gold"
+        ]
+      ]
+    },
+    {
+      "id": "149373",
+      "name": "Johanna Hagström",
+      "qid": "Q22811348",
+      "dob": "1998-03-27",
+      "noc": "SWE",
+      "sport": "Cross Country Skiing",
+      "oid": "2301941",
+      "aliases": [],
+      "wiki": [
+        [
+          "sv",
+          "Johanna Hagström"
+        ],
+        [
+          "en",
+          "Johanna Hagström"
+        ]
+      ],
+      "slug": "johanna-hagstrom-skidextra",
+      "titleSV": "Johanna Hagström om världscupen och vägen mot VM",
+      "titleEN": "Johanna Hagström on the World Cup and preparations for the World Championships",
+      "source": "Skidextra · Acast",
+      "language": "Svenska",
+      "url": "https://shows.acast.com/skidextra-med-nordvall-och-hansson/episodes/davos-snack-och-prat-med-leo-och-johanna",
+      "rss": "https://feeds.acast.com/public/shows/skidextra-med-nordvall-och-hansson",
+      "guid": "6b212dc963b7181936af3c31",
+      "episode": "6b212dc963b7181936af3c31",
+      "date": "2026-12-15T12:08:41Z",
+      "duration": "56:13",
+      "embed": "https://embed.acast.com/68fb3d10deee754a728add17/6b212dc963b7181936af3c31",
+      "clock": "01→04 pause05, Share Embed exact",
+      "identitySources": [
+        "https://www.olympedia.org/athletes/2301941",
+        "https://www.wikidata.org/wiki/Q22811348",
+        "https://sok.se/idrottare/idrottare/j/johanna-hagstrom.html"
+      ],
+      "sv": "Johanna Hagström är en svensk längdåkare som blev trettonde i den klassiska sprinten vid vinter-OS i Milano Cortina 2026. Hon vann även guld i sprint och silver i en annan längdgren under ungdoms-OS i Lillehammer 2016; dessa ungdomsmedaljer ingår inte i hennes seniorolympiska statistik.",
+      "en": "Johanna Hagström is a Swedish cross-country skier who finished thirteenth in the classical sprint at Milano Cortina 2026. She also won sprint gold and silver in another cross-country event at the Lillehammer 2016 Winter Youth Olympics; those youth medals do not count towards her senior Olympic record.",
+      "members": [
+        "149373"
+      ],
+      "nocs": [
+        "SWE"
+      ],
+      "provider": "acast",
+      "languageEN": "Swedish",
+      "newProfile": true,
+      "existingMedia": false,
+      "rssLink": "https://shows.acast.com/skidextra-med-nordvall-och-hansson/episodes/davos-snack-och-prat-med-leo-och-johanna",
+      "exactRSSDuration": "56:13",
+      "scopeNote": "Exact P8286=2301941, P569=1998-03-27, SOK 13th 2026 classic sprint; 2016 YOG gold/silver explicitly not included in senior Olympic medal count. 1 raw/cert SWE. Includes Leo Johansson and wider Davos/WC recap, attach once to Johanna; do not attach others without independent exact verification.",
+      "raw": [
+        [
+          "149373",
+          "Johanna Hagström",
+          "2026",
+          "Winter",
+          "Cross Country Skiing",
+          "Cross Country Skiing Sprint (Classical), Women",
+          "SWE",
+          ""
+        ]
+      ],
+      "rows": [
+        [
+          "2026-winter-cross-country-skiing",
+          "149373",
+          "Cross Country Skiing Sprint (Classical), Women",
+          "Johanna Hagström",
+          "SWE",
+          13,
+          "OK",
+          ""
+        ]
+      ]
+    }
+  ],
+  "duplicateHeld": "Dave Culbert same original embed already exists Q5228613; not re-added. Maja and Eirin blank raw team entries already exactly repaired in prepared baseline; preserve those approved repairs."
+}

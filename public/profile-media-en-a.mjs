@@ -1,5 +1,10 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "eirin-maria-kvandal-balcerski": ["Eirin Maria Kvandal om backhoppningen, skadorna och sin första världscupseger","BalcerSki podcast · Acast","Eirin Maria Kvandal on ski jumping, injuries and her first World Cup win"],
+  "thomas-wassberg-maratonpodden": ["Thomas Wassberg om skidkarriären, OS-debuten och livet efter tävlandet","Maratonpodden · Petra Månström · Acast","Thomas Wassberg on his skiing career, Olympic debut and life after competition"],
+  "ingemar-stenmark-vintersportpodden": ["Ingemar Stenmark om den alpina karriären och tiden i världseliten","Vintersportpodden · Acast","Ingemar Stenmark on his alpine skiing career and life at the top"],
+  "maja-dahlqvist-viaplay-vinter": ["Maja Dahlqvist om världscupen och flytten till Norge","Viaplay Vinter Podcast · Acast","Maja Dahlqvist on the World Cup and her move to Norway"],
+  "johanna-hagstrom-skidextra": ["Johanna Hagström om världscupen och vägen mot VM","Skidextra · Acast","Johanna Hagström on the World Cup and preparations for the World Championships"],
   "jessica-fox-uninterrupted": ["Jessica Fox om olympisk revansch och små förbättringar","Uninterrupted · Australian Women’s Health · Acast","Jessica Fox on Olympic redemption and one per cent improvements"],
   "steven-bradbury-off-the-podium": ["Steven Bradbury om sin osannolika väg till Australiens första vinter-OS-guld","Off The Podium · Apple Podcasts","Steven Bradbury on his remarkable journey to Australia’s first Winter Olympic gold"],
   "kara-kohler-usrowing-tokyo": ["Kara Kohler och USA:s roddare inför Tokyo-OS","The Swing Of Things · USRowing · Acast","Kara Kohler and US rowers preparing for the Tokyo Olympics"],
