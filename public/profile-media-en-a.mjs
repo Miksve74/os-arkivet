@@ -1,5 +1,8 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "jackie-narracott-female-athlete-project": ["Jackie Narracott om vägen till OS-silver i skeleton och karriärens utmaningar","The Female Athlete Project · Apple Podcasts","Jackie Narracott on her Olympic skeleton silver and career challenges"],
+  "victor-montalvo-without-compromise": ["Victor Montalvo om breaking, familjens betydelse och vägen till Paris-OS","Without Compromise · Athletic Brewing · Apple Podcasts","Victor Montalvo on breaking, family and his road to the Paris Olympics"],
+  "ruthie-bolton-talking-tigers": ["Ruthie Bolton om basketkarriären och livet som olympisk mästare","Talking Tigers · Auburn Athletics · Apple Podcasts","Ruthie Bolton on her basketball career and life as an Olympic champion"],
   "tabitha-stoecker-gym-session": ["Tabitha Stoecker om OS-guldet och lärdomar från idrottskarriären","The Gym Session · Acast","Tabitha Stoecker on Olympic gold and lessons from her sporting career"],
   "jeremy-wariner-citius-mag": ["Jeremy Wariner om OS-karriären, tränarrollen och 400 meter","CITIUS MAG Podcast · Apple Podcasts","Jeremy Wariner on his Olympic career, coaching and the 400 metres"],
   "christine-sinclair-epicenter": ["Christine Sinclair om fotbollskarriären, ledarskap och livet efter tävlandet","Epicenter of Women’s Sports with Karina LeBlanc · Apple Podcasts","Christine Sinclair on her football career, leadership and life after competition"],
