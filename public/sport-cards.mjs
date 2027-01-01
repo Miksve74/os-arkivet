@@ -138,6 +138,42 @@ export function sportVisual(name,editions,iconHTML,{detail=false}={}){
  if(info.label)visual.append(elt('span','os-sport-season',info.label))
  return visual
 }
+// Held senior Games only. Cancelled 1916/1940/1944 and the optional 1906
+// Intercalated Games cannot interrupt a sport's programme continuity.
+// Positive 1906 archive entries and all edition counts are preserved.
+const heldYears=Object.freeze({
+ Summer:[1896,1900,1904,1908,1912,1920,1924,1928,1932,1936,1948,1952,1956,1960,1964,1968,1972,1976,1980,1984,1988,1992,1996,2000,2004,2008,2012,2016,2020,2024],
+ Winter:[1924,1928,1932,1936,1948,1952,1956,1960,1964,1968,1972,1976,1980,1984,1988,1992,1994,1998,2002,2006,2010,2014,2018,2022,2026]
+});
+// Reviewed 2027-01-01 against the confirmed next senior programmes.
+// LA28: https://la28.org/en/games-plan/olympics.html
+// Alpes 2030: https://stillmed.olympics.com/media/Documents/Olympic-Games/Alpes-2030/Alpes-2030-Event-Programme.pdf
+// Nordic combined removed: https://www.fis-ski.com/inside-fis/news/2025-26/fis-reaction-to-the-announcement-of-the-olympic-winter-games-alpes-2030-program
+// Keep the next programme and last held year together when new results arrive.
+// Returning sports do not get an open-ended *previous* period across a gap.
+const nextProgramme=Object.freeze({
+ Summer:{lastHeld:2024,sports:new Set(['Archery','Athletics','Badminton','Baseball','Basketball','Boxing','Canoeing','Cricket','Cycling','Diving','Equestrianism','Fencing','Football','Golf','Gymnastics','Handball','Hockey','Judo','Lacrosse','Modern Pentathlon','Rowing','Rugby Sevens','Sailing','Shooting','Skateboarding','Softball','Sport Climbing','Surfing','Swimming','Synchronized Swimming','Table Tennis','Taekwondo','Tennis','Triathlon','Volleyball','Water Polo','Weightlifting','Wrestling'])},
+ Winter:{lastHeld:2026,sports:new Set(['Alpine Skiing','Biathlon','Bobsleigh','Cross Country Skiing','Curling','Figure Skating','Freestyle Skiing','Ice Hockey','Luge','Short Track Speed Skating','Skeleton','Ski Jumping','Ski Mountaineering','Snowboarding','Speed Skating'])}
+});
+export function sportParticipationPeriods(sport,editions){
+ const occurrences=[...new Map(Array.from(editions,e=>{
+  const year=Number(e.year),season=e.season==='Equestrian'?'Summer':e.season;
+  return [year+'|'+season,{year,season}];
+ })).values()].filter(e=>Number.isInteger(e.year)&&e.year>=1896&&Object.hasOwn(heldYears,e.season)).sort((a,b)=>a.year-b.year||a.season.localeCompare(b.season));
+ if(!occurrences.length)return '';
+ const spans=[];let previous=null;
+ for(const e of occurrences){
+  // When a discipline moved from summer to winter programmes, e.g.
+  // figure skating or ice hockey, count only the held editions between
+  // those actual starts, not the unrelated summer games after the move.
+  const interrupted=previous&&[...new Set([previous.season,e.season])].some(season=>heldYears[season].some(year=>year>previous.year&&year<e.year));
+  if(!previous||interrupted)spans.push({first:e.year,last:e.year});
+  else spans.at(-1).last=e.year;
+  previous=e;
+ }
+ const current=nextProgramme[previous.season],ongoing=previous.year===current.lastHeld&&current.sports.has(sport);
+ return spans.map(({first,last},i)=>ongoing&&i===spans.length-1?first+'–':first===last?String(first):first+'–'+last).join(' · ');
+}
 export function decorateSport(tile,editions,iconHTML){
  if(tile.dataset.premiumCard)return
  const name=tile.dataset.sport,label=tile.querySelector('strong')?.textContent||name
@@ -146,9 +182,13 @@ export function decorateSport(tile,editions,iconHTML){
  const visual=sportVisual(name,editions,iconHTML)
  const content=elt('span','os-sport-content')
  const copy=elt('span','os-sport-copy')
- copy.append(elt('strong','',label),elt('small','',meta))
+ const periods=sportParticipationPeriods(name,editions)
+ const games=Array.from(editions).length,gameCount=lt(games+' OS',games+(games===1?' Game':' Games'))
+ copy.append(elt('strong','',label))
+ if(periods)copy.append(elt('small','os-sport-period',periods),elt('small','os-sport-games',gameCount))
+ else copy.append(elt('small','',meta))
  content.append(copy)
  tile.replaceChildren(visual,content)
  tile.dataset.premiumCard='true'
- tile.setAttribute('aria-label',[label,info.label,meta].filter(Boolean).join(', '))
+ tile.setAttribute('aria-label',[label,info.label,...(periods?[periods,gameCount]:[meta])].filter(Boolean).join(', '))
 }

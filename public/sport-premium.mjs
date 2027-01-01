@@ -16,6 +16,30 @@ const empty=message=>'<p class="sp-empty">'+esc(message)+'</p>';
 // alpine events. Only the view filter key is normalized; raw records stay immutable.
 export const canonicalSportEvent=raw=>exactSportEventAliases[raw]||String(raw??'').replace(/^Alpine Skiing (Men|Women)'s (Combined|Downhill|Giant Slalom|Slalom|Super G)$/,'Alpine Skiing $2, $1');
 export const sameSportEvent=(a,b)=>canonicalSportEvent(a)===canonicalSportEvent(b);
+// Editorial grouping only. Different archive spellings of the same event
+// (Men's Team / Team, Men) should appear once, but the result keys, athlete
+// IDs, rankings, medals, filters and link targets must remain untouched.
+export function editorialSportEventKey(sport,event){
+ const canonical=canonicalSportEvent(event),prefix=sport+' ';
+ if(!canonical.startsWith(prefix))return canonical;
+ const label=canonical.slice(prefix.length);
+ if(/, (Men|Women|Mixed)$/.test(label))return canonical;
+ const m=label.match(/^(Men's|Women's|Mixed) (.+)$/);
+ if(!m)return canonical;
+ const gender={"Men's":'Men',"Women's":'Women',Mixed:'Mixed'}[m[1]];
+ return prefix+m[2]+', '+gender;
+}
+export function editorialMedalDisciplineGroups(sport,records){
+ const groups=new Map();
+ for(const r of records){
+  if(!['Gold','Silver','Bronze'].includes(r.medal)||!r.event)continue;
+  const event=editorialSportEventKey(sport,r.event);
+  if(!groups.has(event))groups.set(event,{event,rawEvent:r.event});
+  else if(r.event===event)groups.get(event).rawEvent=r.event;
+ }
+ return [...groups.values()];
+}
+
 export const scopedSportRows=(rows,{year='',season='',country='',event=''},matches)=>
  rows.filter(r=>(!year||r.year===year)&&(!season||r.season===season)&&(!country||matches(r,country))&&(!event||sameSportEvent(r.event,event)));
 export const sortSportEvents=(events,label,locale)=>[...new Set(events.filter(Boolean))].sort((a,b)=>label(a).localeCompare(label(b),locale)||a.localeCompare(b));
@@ -211,11 +235,22 @@ export function createSportPremium(host,api){
   catch{if(token===revision&&out.isConnected)out.innerHTML=empty(t('Resultaten kunde inte läsas in. Försök igen.','Results could not be loaded. Please try again.'))}
  }
  // The overview is an editorial entry point, not a second statistics page.
- const editorialDiscipline=event=>{
-  if(state.sport!=='Alpine Skiing')return displayEvent(event);
+ const editorialDiscipline=({event,rawEvent})=>{
+  if(state.sport==='Table Tennis'){
+   // Compact labels in this sport's overview, without repeating the sport.
+   const short={'Singles, Men':t('Herrsingel',"Men's singles"),'Singles, Women':t('Damsingel',"Women's singles"),'Doubles, Men':t('Herrdubbel',"Men's doubles"),'Doubles, Women':t('Damdubbel',"Women's doubles"),'Doubles, Mixed':t('Mixeddubbel','Mixed doubles'),'Team, Men':t('Herrlag',"Men's team"),'Team, Women':t('Damlag',"Women's team")};
+   return short[event.replace(/^Table Tennis /,'')]||displayEvent(rawEvent);
+  }
+  if(state.sport!=='Alpine Skiing'){
+   if(getLocale()==='en'&&event.startsWith(state.sport+' ')){
+    const label=event.slice(state.sport.length+1),m=label.match(/^(.+), (Men|Women|Mixed)$/);
+    if(m)return ({Men:"Men's",Women:"Women's",Mixed:'Mixed'}[m[2]])+' '+m[1];
+   }
+   return displayEvent(rawEvent);
+  }
   const label=String(event).replace(/^Alpine Skiing /,'').replace(/^(Men's|Women's) /,'').replace(/, (Men|Women)$/,'');
   const short={'Combined':t('Kombination','Combined'),'Combined, Team':t('Lagkombination','Team combined'),'Downhill':t('Störtlopp','Downhill'),'Giant Slalom':t('Storslalom','Giant slalom'),'Slalom':'Slalom','Super G':'Super-G','Team, Mixed':t('Mixat lag','Mixed team'),'ski cross':t('Skicross','Ski cross')};
-  return short[label]||api.event(state.sport,event);
+  return short[label]||api.event(state.sport,rawEvent);
  };
  function overviewPeople(rows){
   const ranked=orderSportMedals(rows,'total','descending').slice(0,3);
@@ -223,7 +258,7 @@ export function createSportPremium(host,api){
   return '<div class="sp-profile-list">'+ranked.map(r=>{
    const years=[...new Set(r.records.map(x=>x.year))].sort((a,b)=>Number(a)-Number(b));
    const medals=[[r.g,t('guld','gold')],[r.s,'silver'],[r.b,t('brons','bronze')]].filter(([n])=>n).map(([n,l])=>n+' '+l).join(', ');
-   const disciplines=[...new Set(r.records.filter(x=>['Gold','Silver','Bronze'].includes(x.medal)).map(x=>editorialDiscipline(x.event)))];
+   const disciplines=editorialMedalDisciplineGroups(state.sport,r.records).map(editorialDiscipline).sort((a,b)=>a.localeCompare(b,getLocale()));
    return '<button class="sp-editorial-person" type="button" data-sp-person="'+esc(r.id)+'"><span class="portrait-star-thumb sp-editorial-portrait" data-portrait-id="'+esc(r.id)+'" data-portrait-name="'+esc(r.name)+'" aria-hidden="true"></span><span class="sp-editorial-copy"><strong>'+esc(r.name)+'</strong><span class="sp-editorial-meta">'+esc(r.nocs.map(n=>api.country(n,scope().year)).join(' · ')+' · '+years.join(', '))+'</span><span class="sp-editorial-medals">'+esc(medals)+(disciplines.length?' · '+esc(disciplines.join(', ')):'')+'</span></span></button>';
   }).join('')+'</div>';
  }

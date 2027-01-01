@@ -208,6 +208,8 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 .os-sport-copy{min-width:0;flex:1}
 .v2 .sportTile .os-sport-copy strong{font:700 17px/1.18 Arial,sans-serif;overflow-wrap:anywhere;letter-spacing:-.02em;color:#071733}
 .v2 .sportTile .os-sport-copy small{color:#52647c;font:13px/1.3 Arial,sans-serif;margin:6px 0 0;white-space:normal}
+.v2 .sportTile .os-sport-copy .os-sport-period{font-variant-numeric:tabular-nums;line-height:1.36}
+.v2 .sportTile .os-sport-copy .os-sport-games{margin-top:3px;font-size:12px;color:#526174}
 .v2 main[data-sport-view=detail] #sportBack{border:0;background:#eaf1fa;color:#004cad;min-height:44px;margin-bottom:12px;letter-spacing:0}
 .v2 .os-sport-detail-visual{border-radius:8px;overflow:hidden}
 .v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:3.3/1;min-height:140px;max-height:300px}
@@ -218,7 +220,7 @@ body.v2{--ink:#071733;--blue:#004cad;--line:#d5dfeb;background:white;color:var(-
 .v2 main[data-sport-view=detail] .sportResult{border-color:#d6e0ec;border-radius:8px;padding:16px}
 .v2 main[data-sport-view=detail] .contextFilters{border-radius:8px;padding:12px}
 @media(max-width:950px){.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
+@media(max-width:630px){.v2 main[data-sport-view] #sectionTop{padding:4px 0 12px;margin-bottom:12px}.v2 main[data-sport-view=directory] .sportDirectory{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v2 .os-sport-content{padding:10px 9px;min-height:75px}.v2 .sportTile .os-sport-copy strong{font-size:15px}.v2 .sportTile .os-sport-copy small{font-size:11.5px}.v2 .sportTile .os-sport-copy .os-sport-games{font-size:11.5px}.v2 .os-sport-season{font-size:9px;top:6px;left:6px}.v2 .os-sport-ai{font-size:9px}.v2 .os-sport-detail-visual .os-sport-visual{aspect-ratio:2.1/1;max-height:210px}}
 @media(prefers-reduced-motion:reduce){.v2 main[data-sport-view=directory] .sportTile{transition:none}}
 
 /* Athlete dossier: a compact editorial identity panel, Olympic career and results. */

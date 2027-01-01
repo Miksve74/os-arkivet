@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {editorialSportEventKey,editorialMedalDisciplineGroups,canonicalSportEvent} from '../public/sport-premium.mjs';
+const medal=(event,medal='Gold',year='2020')=>({event,medal,year,season:'Summer',sport:'Table Tennis',id:'72735',noc:'CHN'});
+// Exact six Ma Long gold rows (2012, 2016, 2020, 2024) in the prepared/certified archive.
+const ma=[medal("Table Tennis Men's Team",'Gold','2012'),medal("Table Tennis Men's Singles",'Gold','2016'),medal("Table Tennis Men's Team",'Gold','2016'),medal('Table Tennis Singles, Men','Gold','2020'),medal('Table Tennis Team, Men','Gold','2020'),medal('Table Tennis Team, Men','Gold','2024')];
+const original=JSON.stringify(ma);
+const groups=editorialMedalDisciplineGroups('Table Tennis',ma);
+assert.deepEqual(groups.map(g=>g.event).sort(),['Table Tennis Singles, Men','Table Tennis Team, Men']);
+assert.equal(ma.length,6);assert(ma.every(r=>r.medal==='Gold'));assert.equal(JSON.stringify(ma),original);
+assert.equal(canonicalSportEvent("Table Tennis Men's Team"),"Table Tennis Men's Team",'existing result filters and keys untouched');
+assert.equal(editorialSportEventKey('Table Tennis',"Table Tennis Men's Team"),'Table Tennis Team, Men');
+assert.equal(editorialSportEventKey('Table Tennis',"Table Tennis Women's Team"),'Table Tennis Team, Women');
+assert.equal(editorialSportEventKey('Table Tennis','Table Tennis Mixed Doubles'),'Table Tennis Doubles, Mixed');
+const distinct=editorialMedalDisciplineGroups('Table Tennis',[...ma,medal("Table Tennis Women's Team"),medal("Table Tennis Women's Singles"),medal("Table Tennis Men's Doubles"),medal('Table Tennis Mixed Doubles'),medal('Table Tennis Doubles, Mixed'),medal('Table Tennis Team, Mixed','')]);
+assert.equal(distinct.length,6);assert(distinct.some(g=>g.event==='Table Tennis Doubles, Mixed'));assert(!distinct.some(g=>g.event==='Table Tennis Team, Mixed'));
+const swim=editorialMedalDisciplineGroups('Swimming',[medal("Swimming Men's 100 metres Freestyle"),medal('Swimming 100 metres Freestyle, Men'),medal('Swimming 200 metres Freestyle, Men'),medal("Swimming Women's 100 metres Freestyle"),medal('Swimming 4 × 100 metres Freestyle Relay, Men')]);assert.equal(swim.length,4);
+const alpine=editorialMedalDisciplineGroups('Alpine Skiing',[medal("Alpine Skiing Men's Combined"),medal('Alpine Skiing Combined, Men'),medal('Alpine Skiing Combined, Team, Men'),medal('Alpine Skiing Team, Mixed')]);assert.equal(alpine.length,3);
+assert.equal(editorialSportEventKey('Swimming',"Table Tennis Men's Team"),"Table Tennis Men's Team",'never alias across sports');
+assert.equal(editorialSportEventKey('Athletics','Athletics 20 kilometres Walk, Men'),'Athletics 20 kilometres Walk, Men');
+assert.equal(editorialSportEventKey('Athletics','Athletics 50 kilometres Walk, Men'),'Athletics 50 kilometres Walk, Men');
+console.log('PASS Ma Long six immutable gold results in TWO summaries, team/singles/doubles/mixed distinctions, other sports and unchanged source filter keys');

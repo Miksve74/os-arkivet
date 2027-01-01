@@ -57,6 +57,8 @@ node data-validation/ask-external.test.mjs
 node data-validation/ask-structured.test.mjs
 node data-validation/results-card-loop.test.mjs
 node data-validation/sport-directory-order.test.mjs
+node data-validation/sport-participation-periods.test.mjs
+node data-validation/sport-editorial-discipline.test.mjs
 node data-validation/test_sport_motion.mjs
 node data-validation/medalscope-brand.test.mjs
 node --check data-validation/build_world_photos.mjs
