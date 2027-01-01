@@ -127,6 +127,7 @@ node data-validation/media-1400.test.mjs
 node data-validation/media-1500.test.mjs
 node data-validation/media-1530.test.mjs
 node data-validation/media-1600.test.mjs
+node data-validation/media-1700.test.mjs
 node data-validation/identity-kim-split.test.mjs
 node data-validation/media-banner-motion.test.mjs
 node data-validation/media-filter-layout.test.mjs

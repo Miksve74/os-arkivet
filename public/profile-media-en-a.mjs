@@ -1,5 +1,6 @@
 // Exact authored Swedish profile-media title/source pairs; English display only.
 export const englishProfileMediaA=Object.freeze({
+  "cindy-parlow-cone-adweek": ["Cindy Parlow Cone om vägen till ordförandeposten och lika villkor inom amerikansk fotboll","Adweek’s Most Powerful Women in Sports · Acast","Cindy Parlow Cone on her path to U.S. Soccer president and equal pay"],
   "kenny-jonsson-talkin-isles": ["Kenny Jönsson om NHL-karriären och tiden i Islanders","Talkin’ Isles · New York Islanders · Apple Podcasts","Kenny Jönsson on his NHL career and life with the Islanders"],
   "ariel-torres-apex-karate": ["Ariel Torres om OS-kvalet och karaten i Tokyo","Apex Karate Performance Podcast · Apple Podcasts","Ariel Torres on Olympic qualifying and karate in Tokyo"],
   "charlie-white-iron-butterfly": ["Charlie White om OS-guldet i isdans och vägen dit","The Iron Butterfly · Bleav · Apple Podcasts","Charlie White on Olympic ice dance gold and the road to it"],

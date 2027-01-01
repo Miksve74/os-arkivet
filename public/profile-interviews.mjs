@@ -2,6 +2,7 @@ import {getLocale,t} from './i18n.mjs';
 // Reviewed, rights-holder uploads only. The profile lookup must already have
 // matched the archive ID, sport and NOC in verifiedTopProfile.
 const interviews = Object.freeze({
+  Q459132: Object.freeze({"id":"cindy-parlow-cone-adweek","type":"audio","title":"Cindy Parlow Cone om vägen till ordförandeposten och lika villkor inom amerikansk fotboll","source":"Adweek’s Most Powerful Women in Sports · Acast","language":"Engelska","duration":"24:36","embed":"https://embed.acast.com/6244c9029b5ed00012635fbc/6483350642e3fb0011722095"}),
   Q1342482: Object.freeze({"id":"kenny-jonsson-talkin-isles","type":"audio","title":"Kenny Jönsson om NHL-karriären och tiden i Islanders","source":"Talkin’ Isles · New York Islanders · Apple Podcasts","language":"Engelska","duration":"25:28","embed":"https://embed.podcasts.apple.com/us/episode/1000686695423"}),
   Q107232947: Object.freeze({"id":"ariel-torres-apex-karate","type":"audio","title":"Ariel Torres om OS-kvalet och karaten i Tokyo","source":"Apex Karate Performance Podcast · Apple Podcasts","language":"Engelska","duration":"39:42","embed":"https://embed.podcasts.apple.com/us/episode/1000548699389"}),
   Q512025: Object.freeze({"id":"charlie-white-iron-butterfly","type":"audio","title":"Charlie White om OS-guldet i isdans och vägen dit","source":"The Iron Butterfly · Bleav · Apple Podcasts","language":"Engelska","duration":"57:22","embed":"https://embed.podcasts.apple.com/us/episode/1000544177886"}),
