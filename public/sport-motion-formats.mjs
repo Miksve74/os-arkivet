@@ -381,6 +381,46 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/equestrianism.webp",
     "posterSha256": "69e417c2950f13c33a9b2721c33372f780bad2609d6497a3531f35e6902f38b7"
   },
+  "./sport-motion/fencing.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "cc63adb04885877a948cf9cb94503beb11c9200ae184a2c89bffe699b5b363f4",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/fencing.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "3d4adf04955fff2757078f847fc5a876585b982359ba93ea92d319956a9bf521",
+    "poster": "./sport-motion/posters/fencing-edge.webp",
+    "posterSha256": "1746005921502dc0205f2b2565d3c5daf8cd42b843aeb5480bb9da81f08ec7aa"
+  },
+  "./sport-motion/field-hockey.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "ede66ee9162ec98d1c4ea1e5c6c0bb11bd2bd54f954f4fe1d3a1d2eafdc6451e",
+      "frames": 330,
+      "duration": 11.0
+    },
+    "src": "./sport-motion/wide/field-hockey.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "80f081a6f3af39bb1af40da365dcae2806ab47947282953865e22564d034a440",
+    "poster": "./sport-motion/posters/field-hockey.webp",
+    "posterSha256": "8677fcf9b3a10b6719ee07786bd11bdb10ea486480ba17a0d0d05f031b69c405"
+  },
   "./sport-motion/figure-skating.mp4": {
     "method": "panorama-edge-v1",
     "original": {
@@ -400,6 +440,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "0b87db6607afb61b856365eccfb294e040b0c83028b8993116126ad916ff5107",
     "poster": "./sport-motion/posters/figure-skating.webp",
     "posterSha256": "2970855bdd29c378e47ebd62c41c041b6019307447c0961b89a0eb56f9bfd743"
+  },
+  "./sport-motion/football.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "b0b131cd70540e6887c3d86748e62845a3f5d619db846065a12371672e489e9a",
+      "frames": 346,
+      "duration": 13.568627
+    },
+    "src": "./sport-motion/wide/football.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "c21a98c0395242b7cb939ea0bc7dfd352c0807c642a4d7503bc7523fb8f60f8c",
+    "poster": "./sport-motion/posters/football-edge.webp",
+    "posterSha256": "d03e056800a71c67b86da2169d6cbc79a2a0f7f370a7fb7df839420115283795"
   },
   "./sport-motion/freestyle-skiing.mp4": {
     "method": "panorama-edge-v1",
@@ -721,6 +781,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/sport-climbing.webp",
     "posterSha256": "9bd5de062bfe9a17c06ddcf8663173753dd2752ad4b2fed559d538b40173e436"
   },
+  "./sport-motion/swimming.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "d3517c953b57cd5995f8752ef8517cced1886de5f42c9a78f680394cda94d880",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/swimming.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "092eced4e2c0b6b9519f7e2e2ac90e876709686cefa978cb2e50af18e7bc67ec",
+    "poster": "./sport-motion/posters/swimming-edge.webp",
+    "posterSha256": "3555bff94e172d6199f3f94a469f5df04fa746fb039c2c60e6120939505de6ec"
+  },
   "./sport-motion/table-tennis.mp4": {
     "method": "panorama-edge-v1",
     "original": {
@@ -760,6 +840,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "afe3a1e235d45b241756cac373331a9c87a6c99e88b2460782e85a8378123c7f",
     "poster": "./sport-motion/posters/tug-of-war.webp",
     "posterSha256": "59f9f33759a9e445f3ef460038bd551f51ab4dfbe1c776c2b8cdc56736e2f002"
+  },
+  "./sport-motion/weightlifting.mp4": {
+    "method": "original",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "e473c6ff802f69ddfe6348336f5e6af4885a67d1f7157d8a39ca51272c9e848b",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/weightlifting.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "e473c6ff802f69ddfe6348336f5e6af4885a67d1f7157d8a39ca51272c9e848b",
+    "poster": "./sport-motion/posters/weightlifting.webp",
+    "posterSha256": "021ea2cc154a239fe3d06594b05674d7e8c3d5d3392804d7decffdc47fa309d7"
   },
   "./sport-motion/wrestling.mp4": {
     "method": "panorama-edge-v1",

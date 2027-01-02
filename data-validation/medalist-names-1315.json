@@ -1,0 +1,236 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1964-summer-football-v1.json": "10261d90dea0ae214774467352a4dcf6bf03280b",
+    "public/results/1960-summer-football-v1.json": "69e0906e9297d4b63aa55717a8f82be30b264ad3",
+    "public/results/1988-summer-wrestling-v1.json": "446874b2ecea3ba228097e55c8d62ba485bf1ebf"
+  },
+  "cases": [
+    {
+      "id": "39413",
+      "original": "Jn Geleta",
+      "name": "Ján Geleta",
+      "noc": "TCH",
+      "nocs": [
+        "TCH"
+      ],
+      "sport": "Football",
+      "qid": "Q329212",
+      "olympediaId": "27330",
+      "dob": "1943-09-13",
+      "birthPrecision": 11,
+      "aliases": [
+        "Jn Geleta",
+        "Jan Geleta",
+        "Ján Geleta"
+      ],
+      "wiki": {
+        "en": "Ján Geleta",
+        "cs": "Ján Geleta",
+        "de": "Ján Geleta"
+      },
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "TCH",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "39413",
+          "Name": "Jn Geleta",
+          "Sex": "M",
+          "Age": "21.0",
+          "Height": "171.0",
+          "Weight": "69.0",
+          "Team": "Czechoslovakia",
+          "NOC": "TCH",
+          "Games": "1964 Summer",
+          "Year": "1964",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Ján Geleta",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1964-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Exact Olympedia ID and Wikidata P8286/DOB; Slovak Olympic Committee and Czech Football Association confirm the 1964 Tokyo silver and seven Olympic matches. Historical TCH retained.",
+      "sources": [
+        "https://www.olympedia.org/athletes/27330",
+        "https://www.wikidata.org/wiki/Q329212",
+        "https://www.olympic.sk/sportovec/jan-geleta",
+        "https://www.fotbal.cz/facr/stribrny-olympionik-jan-geleta-slavi-petasedmdesat/a8563"
+      ]
+    },
+    {
+      "id": "38049",
+      "original": "Milan Gali",
+      "name": "Milan Galić",
+      "noc": "YUG",
+      "nocs": [
+        "YUG"
+      ],
+      "sport": "Football",
+      "qid": "Q2318901",
+      "olympediaId": "27903",
+      "dob": "1938-03-08",
+      "birthPrecision": 11,
+      "aliases": [
+        "Milan Gali",
+        "Milan Galic",
+        "Милан Галић",
+        "Milan Ilija Galić",
+        "Milan Galić"
+      ],
+      "wiki": {
+        "en": "Milan Galić",
+        "sv": "Milan Galić",
+        "sr": "Милан Галић"
+      },
+      "scopes": [
+        [
+          "1960",
+          "Summer",
+          "YUG",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "38049",
+          "Name": "Milan Gali",
+          "Sex": "M",
+          "Age": "22.0",
+          "Height": "173.0",
+          "Weight": "77.0",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1960 Summer",
+          "Year": "1960",
+          "Season": "Summer",
+          "City": "Roma",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1960",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Milan Galić",
+          "rawTeam": "Yugoslavia",
+          "path": "public/results/1960-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Exact Olympedia ID and Wikidata P8286/DOB; Serbian Football Association confirms 1960 Rome gold and opening goal in final. Historic YUG and raw height/weight retained.",
+      "sources": [
+        "https://www.olympedia.org/athletes/27903",
+        "https://www.wikidata.org/wiki/Q2318901",
+        "https://fss.rs/en/istorija/cetvrto-olimpijsko-finale-i-prva-zlatna-medalja-za-vecnost/"
+      ]
+    },
+    {
+      "id": "39451",
+      "original": "Necmi Genalp",
+      "name": "Necmi Gençalp",
+      "noc": "TUR",
+      "nocs": [
+        "TUR"
+      ],
+      "sport": "Wrestling",
+      "qid": "Q1366042",
+      "olympediaId": "60328",
+      "dob": "1960-01-01",
+      "birthPrecision": 11,
+      "aliases": [
+        "Necmi Genalp",
+        "Necmi Gencalp",
+        "Necmi Gençalp"
+      ],
+      "wiki": {
+        "en": "Necmi Gençalp",
+        "sv": "Necmi Gençalp",
+        "tr": "Necmi Gençalp"
+      },
+      "scopes": [
+        [
+          "1988",
+          "Summer",
+          "TUR",
+          "Wrestling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "39451",
+          "Name": "Necmi Genalp",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "179.0",
+          "Weight": "82.0",
+          "Team": "Turkey",
+          "NOC": "TUR",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Middleweight, Freestyle",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1988",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Middleweight, Freestyle",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Necmi Gençalp",
+          "rawTeam": "Turkey",
+          "path": "public/results/1988-summer-wrestling-v1.json"
+        }
+      ],
+      "evidence": "Exact Olympedia ID and direct Wikidata P8286/DOB; Turkish federation and ministry confirm Seoul 1988 freestyle middleweight silver; university biography confirms DOB and career. Historical TUR retained.",
+      "sources": [
+        "https://www.olympedia.org/athletes/60328",
+        "https://www.wikidata.org/wiki/Q1366042",
+        "https://www.tgf.tr/public/sampiyon-sporcular/149",
+        "https://mus.gsb.gov.tr/Public/Edit/images/SGM/kurumsal/istatistikler/OLIMPIYAT_YER_VE_TARIHLERI.pdf#page=3",
+        "https://yozgatpedia.bozok.edu.tr/Home/MaddeDetay?madde_guid=949B66EF-66B2-43FB-A05B-6C2D95990D20"
+      ]
+    }
+  ],
+  "staleCases": [],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

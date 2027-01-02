@@ -52,7 +52,13 @@ export const sportMotion=Object.freeze({
   'Art Competitions':'./sport-motion/art-competitions.mp4',
   'Jeu De Paume':'./sport-motion/jeu-de-paume.mp4',
   'Diving':'./sport-motion/diving.mp4',
-  'Jeu de Paume':'./sport-motion/jeu-de-paume.mp4'
+  'Jeu de Paume':'./sport-motion/jeu-de-paume.mp4',
+  'Fencing':'./sport-motion/fencing.mp4',
+  'Football':'./sport-motion/football.mp4',
+  'Hockey':'./sport-motion/field-hockey.mp4',
+  'Field Hockey':'./sport-motion/field-hockey.mp4',
+  'Weightlifting':'./sport-motion/weightlifting.mp4',
+  'Swimming':'./sport-motion/swimming.mp4'
 });
 // Use known display metadata, not loadedmetadata: no format jump at playback.
 export function sportMotionPresentation(sport){

@@ -11919,7 +11919,7 @@
     {
       "id": "38049",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Milan Gali",
@@ -11933,7 +11933,14 @@
           "supplement": "public/results/1960-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33739"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Milan Galić",
+        "source": "https://www.olympedia.org/athletes/27903",
+        "independentSource": "https://fss.rs/en/istorija/cetvrto-olimpijsko-finale-i-prva-zlatna-medalja-za-vecnost/",
+        "scope": "Exact Olympedia ID and Wikidata P8286/DOB; Serbian Football Association confirms 1960 Rome gold and opening goal in final. Historic YUG and raw height/weight retained."
+      }
     },
     {
       "id": "38207",
@@ -12080,7 +12087,7 @@
     {
       "id": "39413",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jn Geleta",
@@ -12094,12 +12101,19 @@
           "supplement": "public/results/1964-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33775"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Ján Geleta",
+        "source": "https://www.olympedia.org/athletes/27330",
+        "independentSource": "https://www.olympic.sk/sportovec/jan-geleta",
+        "scope": "Exact Olympedia ID and Wikidata P8286/DOB; Slovak Olympic Committee and Czech Football Association confirm the 1964 Tokyo silver and seven Olympic matches. Historical TCH retained."
+      }
     },
     {
       "id": "39451",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Necmi Genalp",
@@ -12113,7 +12127,14 @@
           "supplement": "public/results/1988-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/130015"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Necmi Gençalp",
+        "source": "https://www.olympedia.org/athletes/60328",
+        "independentSource": "https://www.tgf.tr/public/sampiyon-sporcular/149",
+        "scope": "Exact Olympedia ID and direct Wikidata P8286/DOB; Turkish federation and ministry confirm Seoul 1988 freestyle middleweight silver; university biography confirms DOB and career. Historical TUR retained."
+      }
     },
     {
       "id": "39467",
@@ -22166,5 +22187,5 @@
       }
     }
   ],
-  "reviewedCount": 524
+  "reviewedCount": 527
 }

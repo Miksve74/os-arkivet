@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion,sportMotionPresentation} from '../public/sport-motion.mjs';
 import {sportMotionFormats} from '../public/sport-motion-formats.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey','Luge','Short Track Speed Skating','Ski Mountaineering','Skeleton','Snowboarding','Biathlon','Cricket','Archery','Handball','Tug-Of-War','Tug of War','Aeronautics','Breaking','Sport Climbing','Art Competitions','Jeu De Paume','Diving','Jeu de Paume']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey','Luge','Short Track Speed Skating','Ski Mountaineering','Skeleton','Snowboarding','Biathlon','Cricket','Archery','Handball','Tug-Of-War','Tug of War','Aeronautics','Breaking','Sport Climbing','Art Competitions','Jeu De Paume','Diving','Jeu de Paume','Fencing','Football','Hockey','Field Hockey','Weightlifting','Swimming']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -133,7 +133,7 @@ assert.match(source,/hero\.classList\.add\('sp-hero-motion'\)/);
 assert.match(source,/video\.remove\(\);control\.remove\(\);hero\.classList\.remove\('sp-hero-motion'\)/);
 assert.match(css,/\.v2 \.sp-hero\.sp-hero-motion\{width:100%;aspect-ratio:var\(--sp-film-ratio,16\/9\);min-height:0;max-height:none;/);
 assert.match(css,/\.v2 \.sp-hero\.sp-hero-motion>img,\.v2 \.sp-hero\.sp-hero-motion>\.sp-hero-video\{object-fit:contain;object-position:center\}/);
-assert.equal(sportMotion['Fencing'],undefined);
+assert.equal(sportMotion['Fencing'],'./sport-motion/fencing.mp4');
 assert.equal(sportMotion.Handball,'./sport-motion/handball.mp4');
 assert.equal(sportMotion['Tug-Of-War'],'./sport-motion/tug-of-war.mp4');
 assert.equal(sportMotion['Tug of War'],sportMotion['Tug-Of-War']);
@@ -141,10 +141,10 @@ assert.equal(createHash('sha256').update(readFileSync('public/sport-motion/tug-o
 assert(!sw.includes('tug-of-war.mp4'));
 assert(!sw.includes('handball.mp4'));
 assert.deepEqual(new Set(Object.keys(sportMotionFormats)),new Set(Object.values(sportMotion)));
-assert.equal(Object.keys(sportMotionFormats).length,40);
+assert.equal(Object.keys(sportMotionFormats).length,45);
 const counts={};let derived=0,borderCleaned=0,pillarCleaned=0;
-const reviewedBorderFilms=new Set(["alpine-skiing","alpinism","badminton","baseball","basketball","ski-jumping","art-competitions","jeu-de-paume","diving"].map(x=>"./sport-motion/"+x+".mp4"));
-const reviewedPillarFilms=new Set(['./sport-motion/breaking.mp4','./sport-motion/sport-climbing.mp4']);
+const reviewedBorderFilms=new Set(["alpine-skiing","alpinism","badminton","baseball","basketball","ski-jumping","art-competitions","jeu-de-paume","diving","fencing","football","swimming"].map(x=>"./sport-motion/"+x+".mp4"));
+const reviewedPillarFilms=new Set(['./sport-motion/breaking.mp4','./sport-motion/sport-climbing.mp4','./sport-motion/field-hockey.mp4']);
 for(const sport of Object.keys(sportMotion)){
  const p=sportMotionPresentation(sport);assert.equal(p.originalSrc,sportMotion[sport]);assert.equal(p.ratio,'16 / 9');assert(Math.abs(p.width/p.height-16/9)<.001);
  const format=sportMotionFormats[p.originalSrc];
@@ -154,13 +154,13 @@ for(const sport of Object.keys(sportMotion)){
  const poster=readFileSync('public/'+p.poster.slice(2));assert.equal(poster.toString('ascii',8,12),'WEBP');assert(poster.length<175000);assert.equal(createHash('sha256').update(poster).digest('hex'),format.posterSha256);
 }
 for(const f of Object.values(sportMotionFormats)){const [a,b]=f.original.ratio;counts[a+'/'+b]=(counts[a+'/'+b]||0)+1;derived+=f.method==='panorama-edge-v1'?1:0;borderCleaned+=f.method==='letterbox-edge-v1'?1:0;pillarCleaned+=f.method==='pillarbox-edge-v1'?1:0;}
-assert.deepEqual(counts,{'16/9':13,'411/256':10,'453/256':11,'3/2':6});assert.equal(derived,27);assert.equal(borderCleaned,9);assert.equal(pillarCleaned,2);
-assert.equal(sportMotionPresentation('Fencing'),null);
+assert.deepEqual(counts,{'16/9':18,'411/256':10,'453/256':11,'3/2':6});assert.equal(derived,27);assert.equal(borderCleaned,12);assert.equal(pillarCleaned,3);
+assert.equal(sportMotionPresentation('Fencing').ratio,'16 / 9');
 assert.equal(sportMotionPresentation('Curling').ratio,'16 / 9');assert.equal(sportMotionPresentation('Curling').src,'./sport-motion/wide/curling.mp4');
 assert.equal(sportMotionPresentation('Alpine Skiing').src,'./sport-motion/wide/alpine-skiing.mp4');
 assert.match(readFileSync('public/index.html','utf8'),/<link id="sport-premium-css" rel="stylesheet" href="\.\/sport-premium.css">/);
 assert.match(readFileSync('public/sport-premium.mjs','utf8'),/motion\?\.poster\|\|api.photo/);
-console.log('PASS 40 exact 16:9 display asset mappings, 27 panoramic, nine thin-border and two pillarbox-edge display files, unchanged originals and matching first frames');
+console.log('PASS 45 exact 16:9 display asset mappings, 27 panoramic, twelve thin-border and three pillarbox-edge display files, unchanged originals and matching first frames');
 
 // User-approved six new films: fail closed on exact original file hashes and lazy fetch.
 assert.equal(sportMotion["Aeronautics"],'./sport-motion/aeronautics.mp4');
@@ -177,3 +177,19 @@ assert.equal(sportMotion["Diving"],'./sport-motion/diving.mp4');
 {const b=readFileSync('public/sport-motion/diving.mp4');assert.equal(b.length,3600686);assert.equal(createHash('sha256').update(b).digest('hex'),'5df4dbe1d7245309e4e17ae0d155851d1f164dff44e99b9a5ba53316f7cbb1bb');assert(!sw.includes('diving.mp4'));}
 assert.equal(sportMotion['Jeu de Paume'],sportMotion['Jeu De Paume']);
 console.log('PASS six new exact user-approved original sport films, lazy assets and aliases');
+
+assert.equal(sportMotion['Fencing'],'./sport-motion/fencing.mp4');
+{const b=readFileSync('public/sport-motion/fencing.mp4');assert.equal(b.length,3623978);assert.equal(createHash('sha256').update(b).digest('hex'),'cc63adb04885877a948cf9cb94503beb11c9200ae184a2c89bffe699b5b363f4');assert(!sw.includes('fencing.mp4'));}
+assert.equal(sportMotion['Football'],'./sport-motion/football.mp4');
+{const b=readFileSync('public/sport-motion/football.mp4');assert.equal(b.length,3634500);assert.equal(createHash('sha256').update(b).digest('hex'),'b0b131cd70540e6887c3d86748e62845a3f5d619db846065a12371672e489e9a');assert(!sw.includes('football.mp4'));}
+assert.equal(sportMotion['Hockey'],'./sport-motion/field-hockey.mp4');
+{const b=readFileSync('public/sport-motion/field-hockey.mp4');assert.equal(b.length,3629196);assert.equal(createHash('sha256').update(b).digest('hex'),'ede66ee9162ec98d1c4ea1e5c6c0bb11bd2bd54f954f4fe1d3a1d2eafdc6451e');assert(!sw.includes('field-hockey.mp4'));}
+assert.equal(sportMotion['Field Hockey'],'./sport-motion/field-hockey.mp4');
+{const b=readFileSync('public/sport-motion/field-hockey.mp4');assert.equal(b.length,3629196);assert.equal(createHash('sha256').update(b).digest('hex'),'ede66ee9162ec98d1c4ea1e5c6c0bb11bd2bd54f954f4fe1d3a1d2eafdc6451e');assert(!sw.includes('field-hockey.mp4'));}
+assert.equal(sportMotion['Weightlifting'],'./sport-motion/weightlifting.mp4');
+{const b=readFileSync('public/sport-motion/weightlifting.mp4');assert.equal(b.length,3221768);assert.equal(createHash('sha256').update(b).digest('hex'),'e473c6ff802f69ddfe6348336f5e6af4885a67d1f7157d8a39ca51272c9e848b');assert(!sw.includes('weightlifting.mp4'));}
+console.log('PASS four new exact owner-approved sport films and aliases');
+
+assert.equal(sportMotion.Swimming,'./sport-motion/swimming.mp4');
+{const b=readFileSync('public/sport-motion/swimming.mp4');assert.equal(b.length,3626750);assert.equal(createHash('sha256').update(b).digest('hex'),'d3517c953b57cd5995f8752ef8517cced1886de5f42c9a78f680394cda94d880');assert(!sw.includes('swimming.mp4'));}
+console.log('PASS owner-approved swimming film');

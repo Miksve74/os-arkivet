@@ -30,7 +30,7 @@ with sync_playwright() as pw:
   expect(page.locator('html')).to_have_attribute('lang',lang)
   page.wait_for_function("(document.querySelector('[data-sport=\\'Freestyle Skiing\\']')||document.body.firstElementChild?.shadowRoot?.querySelector('[data-sport=\\'Freestyle Skiing\\']'))!==null",timeout=120000)
   expected_size=None
-  for sport,asset,cardposter in [('Alpine Skiing','alpine-skiing.mp4',None),('Curling','curling.mp4',None),('Cricket','cricket.mp4',None),('Freestyle Skiing','freestyle-skiing.mp4','freestyle-skiing-film-poster.webp'),('Gymnastics','gymnastics.mp4','gymnastics-film-poster.webp'),('Golf','golf.mp4',None),('Ice Hockey','ice-hockey.mp4',None)]:
+  for sport,asset,cardposter in [('Alpine Skiing','alpine-skiing.mp4',None),('Curling','curling.mp4',None),('Cricket','cricket.mp4',None),('Freestyle Skiing','freestyle-skiing.mp4','freestyle-skiing-film-poster.webp'),('Gymnastics','gymnastics.mp4','gymnastics-film-poster.webp'),('Golf','golf.mp4',None),('Ice Hockey','ice-hockey.mp4',None),('Fencing','fencing.mp4',None),('Football','football.mp4',None),('Hockey','field-hockey.mp4',None),('Weightlifting','weightlifting.mp4',None),('Swimming','swimming.mp4',None)]:
    f=formats['./sport-motion/'+asset];ratio=16/9;source_w=f['width'];source_h=f['height'];poster=f['poster'].split('/')[-1];display_src=f['src']
    sporttile=page.locator('[data-sport="'+sport+'"]:visible').first
    expect(sporttile).to_be_visible(timeout=50000)
@@ -62,8 +62,8 @@ with sync_playwright() as pw:
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(w,lang,sport,'overflow')
    assert hero.locator('h1').is_visible();assert hero.locator('.sp-motion-control').is_visible()
    page.locator('[data-sp-back]').click();expect(page.locator('[data-sport="'+sport+'"]:visible').first).to_be_visible(timeout=50000)
-  # Static fencing hero retains former banner geometry, no video controls.
-  page.locator('[data-sport="Fencing"]:visible').first.click();hero=page.locator('.sp-hero');expect(hero).to_be_visible();expect(hero.locator('video')).to_have_count(0)
+  # Static judo hero retains former banner geometry, no video controls.
+  page.locator('[data-sport="Judo"]:visible').first.click();hero=page.locator('.sp-hero');expect(hero).to_be_visible();expect(hero.locator('video')).to_have_count(0)
   assert not hero.evaluate('(el)=>el.classList.contains("sp-hero-motion")')
   assert abs(hero.evaluate('el=>el.getBoundingClientRect().width/el.getBoundingClientRect().height')-16/9)>.15
   assert not errors,errors[:5]
