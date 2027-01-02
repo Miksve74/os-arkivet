@@ -70,6 +70,7 @@ Object.assign(dedicated,{
   "Softball": "softball",
   "Sport Climbing": "sport-climbing",
   "Surfing": "surfing",
+  "Swimming": "swimming-race",
   "Synchronized Swimming": "artistic-swimming",
   "Synchronised Swimming": "artistic-swimming",
   "Artistic Swimming": "artistic-swimming",

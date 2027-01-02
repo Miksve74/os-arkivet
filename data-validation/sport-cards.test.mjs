@@ -78,3 +78,9 @@ for (const [sport,asset,digest] of [
 assert.equal(sportPhoto('Rhythmic Gymnastics'),'./sport-images/rhythmic-gymnastics.webp');
 assert.equal(sportPhoto('Trampoline Gymnastics'),'./sport-images/trampoline.webp');
 console.log('PASS matching opening frames for freestyle and artistic gymnastics and unaffected separate gymnastics disciplines');
+
+// User-approved dedicated swimming race artwork: keep shared Paris 2024 edition artwork unchanged.
+assert.equal(sportPhoto('Swimming'),'./sport-images/swimming-race.webp');
+assert.equal(createHash('sha256').update(readFileSync(new URL('../public/sport-images/swimming-race.webp',import.meta.url))).digest('hex'),'d4b92e85ac1a99e79e35327437878df9b7ad75bca4839ad97c7fca3fefc105c7');
+assert.equal(isHistoricalSport('Swimming'),false);
+console.log('Verified exact dedicated Swimming card, no historical treatment or shared edition replacement');

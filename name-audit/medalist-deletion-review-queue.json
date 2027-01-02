@@ -7949,7 +7949,7 @@
     {
       "id": "5128",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "already_corrected_this_batch",
       "matches": [
         {
           "original": "Dumitru Armel",
@@ -7963,7 +7963,15 @@
           "supplement": "public/results/1924-summer-rugby-v1.json",
           "sourcePage": "https://www.olympedia.org/results/31513"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Dumitru Armășel",
+        "source": "https://www.olympedia.org/athletes/18101",
+        "independentSource": "https://rugbyromania.ro/100-de-ani-de-la-prima-medalie-olimpica-cucerita-de-sportul-romanesc/",
+        "canonicalId": "5128",
+        "scope": "Existing exact display/alias correction and source-reviewed Romanian rugby bronze in 1924: queue receipt only."
+      }
     },
     {
       "id": "5286",
@@ -8585,7 +8593,7 @@
     {
       "id": "9067",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Clment Beaud",
@@ -8599,7 +8607,14 @@
           "supplement": "public/results/2000-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/34161"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Clément Beaud",
+        "source": "https://www.olympedia.org/athletes/91007",
+        "independentSource": "https://synafoc.divisionafrica.org/fr/souvenir-souvenir-il-y-20-ans-le-cameroun-decrochait-le-graal-olympique-1444",
+        "scope": "National footballers union confirms midfield role and Cameroon's 2000 gold squad. Olympedia and direct Wikidata P8286 and DOB agree. Preserve raw weight."
+      }
     },
     {
       "id": "9262",
@@ -10434,7 +10449,7 @@
     {
       "id": "24764",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Issaka Dabor",
@@ -10448,7 +10463,14 @@
           "supplement": "public/results/1972-summer-boxing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/24219"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Issaka Daboré",
+        "source": "https://www.olympedia.org/athletes/4807",
+        "independentSource": "https://www.lesahel.org/deces-de-issaka-dabore-figure-emblematique-de-la-boxe-au-niger-il-avait-du-punch-et-il-se-battait-courageusement-pour-honorer-le-niger/",
+        "scope": "National government newspaper confirms preferred name and three Games; official Tokyo report confirms 1940 birth year; ANOC confirms 1972 bronze. Olympedia and direct Wikidata P8286 agree on year only. Preserve Niger NIG."
+      }
     },
     {
       "id": "24905",
@@ -10583,7 +10605,7 @@
     {
       "id": "25910",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Amy-Cathrine de Bary",
@@ -10597,7 +10619,14 @@
           "supplement": "public/results/1984-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/185354"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Amy-Cathérine de Bary",
+        "source": "https://www.olympedia.org/athletes/11305",
+        "independentSource": "https://www.swissolympicteam.ch/dam/jcr%3A57317195-b21f-4277-b802-834406e4bbe1/Alle-Schweizer-Medaillen_Sommerspiele_seit-1896_FR_180612.pdf#page=7",
+        "scope": "Swiss Olympic Committee confirms preferred name and silver team, FEI and Olympedia confirm individual 27th and horse Aintree. Direct Wikidata P8286 and DOB agree."
+      }
     },
     {
       "id": "26785",
@@ -10726,7 +10755,7 @@
     {
       "id": "29088",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Rza Doan",
@@ -10740,7 +10769,14 @@
           "supplement": "public/results/1956-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/124077"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Rıza Doğan",
+        "source": "https://www.olympedia.org/athletes/60313",
+        "independentSource": "https://www.tgf.tr/public/sampiyon-sporcular/135",
+        "scope": "Turkish Wrestling Federation confirms preferred name, 1956 Greco-Roman silver and 1958 world gold. Olympedia and Wikidata direct P8286 agree on birth year 1931 only; no exact day or death date asserted."
+      }
     },
     {
       "id": "29098",
@@ -22102,5 +22138,5 @@
       }
     }
   ],
-  "reviewedCount": 515
+  "reviewedCount": 520
 }

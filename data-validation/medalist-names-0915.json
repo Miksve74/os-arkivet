@@ -1,0 +1,522 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/2000-summer-football-v1.json": "5c4e3fa9230d70e4407ceb4410d8c3c83ccccbb8",
+    "public/results/1984-summer-equestrianism-v1.json": "60037af976abfec42b11609311ce126cfbd0f019",
+    "public/results/1956-summer-wrestling-v1.json": "8eaaa0b94c19774b37380a60c69427986a38ad89",
+    "public/results/1964-summer-boxing-v1.json": "a37d12f341207dc73ce10edaa4da0edd1edec8b7",
+    "public/results/1968-summer-boxing-v1.json": "947ae2fae844b72c2e46d2a59703cbb6a6c6e7d7",
+    "public/results/1972-summer-boxing-v1.json": "005ec78b0a3f34e625fafc17c7d7a5cbb5053527",
+    "public/results/1924-summer-rugby-v1.json": "eec8a3c17c8bcc94c3e7ce134c6febe823939c3e"
+  },
+  "cases": [
+    {
+      "id": "9067",
+      "original": "Clment Beaud",
+      "name": "Clément Beaud",
+      "noc": "CMR",
+      "nocs": [
+        "CMR"
+      ],
+      "sport": "Football",
+      "qid": "Q1439253",
+      "olympediaId": "91007",
+      "dob": "1980-12-07",
+      "birthPrecision": 11,
+      "aliases": [
+        "Clment Beaud",
+        "Clement Beaud"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Clément Beaud"
+        },
+        {
+          "lang": "en",
+          "title": "Clément Beaud"
+        },
+        {
+          "lang": "fr",
+          "title": "Clément Beaud"
+        }
+      ],
+      "scopes": [
+        [
+          "2000",
+          "Summer",
+          "CMR",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "9067",
+          "Name": "Clment Beaud",
+          "Sex": "M",
+          "Age": "19.0",
+          "Height": "184.0",
+          "Weight": "81.0",
+          "Team": "Cameroon",
+          "NOC": "CMR",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "CMR",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Clément Beaud",
+          "rawTeam": "Cameroon",
+          "path": "public/results/2000-summer-football-v1.json"
+        }
+      ],
+      "evidence": "National footballers union confirms midfield role and Cameroon's 2000 gold squad. Olympedia and direct Wikidata P8286 and DOB agree. Preserve raw weight.",
+      "sources": [
+        "https://www.olympedia.org/athletes/91007",
+        "https://www.wikidata.org/wiki/Q1439253",
+        "https://synafoc.divisionafrica.org/fr/souvenir-souvenir-il-y-20-ans-le-cameroun-decrochait-le-graal-olympique-1444"
+      ]
+    },
+    {
+      "id": "25910",
+      "original": "Amy-Cathrine de Bary",
+      "name": "Amy-Cathérine de Bary",
+      "noc": "SUI",
+      "nocs": [
+        "SUI"
+      ],
+      "sport": "Equestrianism",
+      "qid": "Q16106545",
+      "olympediaId": "11305",
+      "dob": "1944-01-29",
+      "birthPrecision": 11,
+      "aliases": [
+        "Amy-Cathrine de Bary",
+        "Amy-Catherine de Bary"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Amy-Cathérine de Bary"
+        },
+        {
+          "lang": "en",
+          "title": "Amy-Cathérine de Bary"
+        },
+        {
+          "lang": "fr",
+          "title": "Amy-Cathérine de Bary"
+        },
+        {
+          "lang": "de",
+          "title": "Amy-Cathérine de Bary"
+        }
+      ],
+      "scopes": [
+        [
+          "1984",
+          "Summer",
+          "SUI",
+          "Equestrianism",
+          2
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "25910",
+          "Name": "Amy-Cathrine de Bary",
+          "Sex": "F",
+          "Age": "40.0",
+          "Height": "170.0",
+          "Weight": "59.0",
+          "Team": "Switzerland",
+          "NOC": "SUI",
+          "Games": "1984 Summer",
+          "Year": "1984",
+          "Season": "Summer",
+          "City": "Los Angeles",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Dressage, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "25910",
+          "Name": "Amy-Cathrine de Bary",
+          "Sex": "F",
+          "Age": "40.0",
+          "Height": "170.0",
+          "Weight": "59.0",
+          "Team": "Switzerland",
+          "NOC": "SUI",
+          "Games": "1984 Summer",
+          "Year": "1984",
+          "Season": "Summer",
+          "City": "Los Angeles",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Dressage, Team",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1984",
+          "season": "Summer",
+          "noc": "SUI",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Dressage, Individual",
+          "medal": "",
+          "rank": 27,
+          "status": "OK",
+          "certifiedName": "Amy-Cathérine de Bary",
+          "rawTeam": "Switzerland",
+          "path": "public/results/1984-summer-equestrianism-v1.json"
+        },
+        {
+          "year": "1984",
+          "season": "Summer",
+          "noc": "SUI",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Dressage, Team",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Amy-Cathérine de Bary",
+          "rawTeam": "Switzerland",
+          "path": "public/results/1984-summer-equestrianism-v1.json"
+        }
+      ],
+      "evidence": "Swiss Olympic Committee confirms preferred name and silver team, FEI and Olympedia confirm individual 27th and horse Aintree. Direct Wikidata P8286 and DOB agree.",
+      "sources": [
+        "https://www.olympedia.org/athletes/11305",
+        "https://www.wikidata.org/wiki/Q16106545",
+        "https://www.swissolympicteam.ch/dam/jcr%3A57317195-b21f-4277-b802-834406e4bbe1/Alle-Schweizer-Medaillen_Sommerspiele_seit-1896_FR_180612.pdf#page=7",
+        "https://www.fei.org/history/olympic-games/1984-los-angeles-united-states-america"
+      ]
+    },
+    {
+      "id": "29088",
+      "original": "Rza Doan",
+      "name": "Rıza Doğan",
+      "noc": "TUR",
+      "nocs": [
+        "TUR"
+      ],
+      "sport": "Wrestling",
+      "qid": "Q349197",
+      "olympediaId": "60313",
+      "dob": "1931-01-01",
+      "birthPrecision": 9,
+      "aliases": [
+        "Rza Doan",
+        "Riza Dogan",
+        "Riza Doğan"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Rıza Doğan"
+        },
+        {
+          "lang": "de",
+          "title": "Rıza Doğan"
+        },
+        {
+          "lang": "tr",
+          "title": "Rıza Doğan"
+        },
+        {
+          "lang": "fr",
+          "title": "Riza Doğan"
+        }
+      ],
+      "scopes": [
+        [
+          "1956",
+          "Summer",
+          "TUR",
+          "Wrestling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "29088",
+          "Name": "Rza Doan",
+          "Sex": "M",
+          "Age": "",
+          "Height": "",
+          "Weight": "",
+          "Team": "Turkey",
+          "NOC": "TUR",
+          "Games": "1956 Summer",
+          "Year": "1956",
+          "Season": "Summer",
+          "City": "Melbourne",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Lightweight, Greco-Roman",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1956",
+          "season": "Summer",
+          "noc": "TUR",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Lightweight, Greco-Roman",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Rıza Doğan",
+          "rawTeam": "Turkey",
+          "path": "public/results/1956-summer-wrestling-v1.json"
+        }
+      ],
+      "evidence": "Turkish Wrestling Federation confirms preferred name, 1956 Greco-Roman silver and 1958 world gold. Olympedia and Wikidata direct P8286 agree on birth year 1931 only; no exact day or death date asserted.",
+      "sources": [
+        "https://www.olympedia.org/athletes/60313",
+        "https://www.wikidata.org/wiki/Q349197",
+        "https://www.tgf.tr/public/sampiyon-sporcular/135",
+        "https://www.olimpiyatkomitesi.org.tr/Upload/Olimpiyat_Dunyasi/s53/files/assets/downloads/publication.pdf#page=87"
+      ]
+    },
+    {
+      "id": "24764",
+      "original": "Issaka Dabor",
+      "name": "Issaka Daboré",
+      "noc": "NIG",
+      "nocs": [
+        "NIG"
+      ],
+      "sport": "Boxing",
+      "qid": "Q1318148",
+      "olympediaId": "4807",
+      "dob": "1940-01-01",
+      "birthPrecision": 9,
+      "aliases": [
+        "Issaka Dabor",
+        "Issake Daboré",
+        "Issake Dabore",
+        "Issaka Dabore",
+        "Issaka Daborg"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Issaka Daborg"
+        },
+        {
+          "lang": "en",
+          "title": "Issake Dabore"
+        },
+        {
+          "lang": "de",
+          "title": "Issaka Daboré"
+        },
+        {
+          "lang": "fr",
+          "title": "Issaka Daboré"
+        }
+      ],
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "NIG",
+          "Boxing",
+          1
+        ],
+        [
+          "1968",
+          "Summer",
+          "NIG",
+          "Boxing",
+          1
+        ],
+        [
+          "1972",
+          "Summer",
+          "NIG",
+          "Boxing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "24764",
+          "Name": "Issaka Dabor",
+          "Sex": "M",
+          "Age": "",
+          "Height": "163.0",
+          "Weight": "64.0",
+          "Team": "Niger",
+          "NOC": "NIG",
+          "Games": "1964 Summer",
+          "Year": "1964",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Boxing",
+          "Event": "Boxing Men's Welterweight",
+          "Medal": ""
+        },
+        {
+          "ID": "24764",
+          "Name": "Issaka Dabor",
+          "Sex": "M",
+          "Age": "",
+          "Height": "163.0",
+          "Weight": "64.0",
+          "Team": "Niger",
+          "NOC": "NIG",
+          "Games": "1968 Summer",
+          "Year": "1968",
+          "Season": "Summer",
+          "City": "Mexico City",
+          "Sport": "Boxing",
+          "Event": "Boxing Men's Light-Welterweight",
+          "Medal": ""
+        },
+        {
+          "ID": "24764",
+          "Name": "Issaka Dabor",
+          "Sex": "M",
+          "Age": "",
+          "Height": "163.0",
+          "Weight": "64.0",
+          "Team": "Niger",
+          "NOC": "NIG",
+          "Games": "1972 Summer",
+          "Year": "1972",
+          "Season": "Summer",
+          "City": "Munich",
+          "Sport": "Boxing",
+          "Event": "Boxing Men's Light-Welterweight",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "noc": "NIG",
+          "sport": "Boxing",
+          "event": "Boxing Men's Welterweight",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Issaka Daboré",
+          "rawTeam": "Niger",
+          "path": "public/results/1964-summer-boxing-v1.json"
+        },
+        {
+          "year": "1968",
+          "season": "Summer",
+          "noc": "NIG",
+          "sport": "Boxing",
+          "event": "Boxing Men's Light-Welterweight",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Issaka Daboré",
+          "rawTeam": "Niger",
+          "path": "public/results/1968-summer-boxing-v1.json"
+        },
+        {
+          "year": "1972",
+          "season": "Summer",
+          "noc": "NIG",
+          "sport": "Boxing",
+          "event": "Boxing Men's Light-Welterweight",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Issaka Daboré",
+          "rawTeam": "Niger",
+          "path": "public/results/1972-summer-boxing-v1.json"
+        }
+      ],
+      "evidence": "National government newspaper confirms preferred name and three Games; official Tokyo report confirms 1940 birth year; ANOC confirms 1972 bronze. Olympedia and direct Wikidata P8286 agree on year only. Preserve Niger NIG.",
+      "sources": [
+        "https://www.olympedia.org/athletes/4807",
+        "https://www.wikidata.org/wiki/Q1318148",
+        "https://www.lesahel.org/deces-de-issaka-dabore-figure-emblematique-de-la-boxe-au-niger-il-avait-du-punch-et-il-se-battait-courageusement-pour-honorer-le-niger/",
+        "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1964/ENG/1964-RO-S-Tokyo-Vol_1_IV.pdf#page=75",
+        "https://www.anocolympic.org/wp-content/uploads/nocs-media/1499859663_newsletter-august-eng-2014.pdf#page=12"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "5128",
+      "canonicalId": "5128",
+      "name": "Dumitru Armășel",
+      "qid": "Q433670",
+      "olympediaId": "18101",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "5128"
+      ],
+      "rawRows": [
+        {
+          "ID": "5128",
+          "Name": "Dumitru Armel",
+          "Sex": "M",
+          "Age": "",
+          "Height": "",
+          "Weight": "",
+          "Team": "Romania",
+          "NOC": "ROU",
+          "Games": "1924 Summer",
+          "Year": "1924",
+          "Season": "Summer",
+          "City": "Paris",
+          "Sport": "Rugby",
+          "Event": "Rugby Men's Rugby",
+          "Medal": "Bronze"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "5128",
+          "name": "Dumitru Armășel",
+          "sex": "M",
+          "age": "",
+          "height": "",
+          "weight": "",
+          "team": "Romania",
+          "noc": "ROU",
+          "games": "1924 Summer",
+          "year": "1924",
+          "season": "Summer",
+          "city": "Paris",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Bronze",
+          "originalName": "Dumitru Armel",
+          "nameAliases": [
+            "Dumitru Armel",
+            "Dumitru Armasel",
+            "Dumitru Armăşel"
+          ],
+          "mixedTeamMembership": null,
+          "mixedTeamAward": null
+        }
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}
