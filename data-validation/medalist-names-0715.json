@@ -1,0 +1,821 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1920-summer-rugby-v1.json": "85976284742fbb3480d4a39c665c6c30768cd71d",
+    "public/results/1972-summer-cycling-v1.json": "47909bc497fbf3f8b70af205a443495d389b2294",
+    "public/results/1964-summer-football-v1.json": "10261d90dea0ae214774467352a4dcf6bf03280b",
+    "public/results/1980-summer-wrestling-v1.json": "6ca24263c508d42141e882edc3f3da3b1772e067",
+    "public/results/1972-summer-hockey-v1.json": "c382f66d4c8eb20d1a797d9af2940d6937ab73e6",
+    "public/results/1976-summer-hockey-v1.json": "8735b2f97458a12a5fb68496961c968af6a71091",
+    "public/results/1936-summer-hockey-v1.json": "242459532a23ad8612acac3c8c43a0ba0a31b2b5",
+    "public/results/1928-summer-gymnastics-v1.json": "003ebbb8b2d1a490fe29e869775d974c2e5307f9"
+  },
+  "cases": [
+    {
+      "id": "23631",
+      "original": "Ren Crabos",
+      "name": "René Crabos",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Rugby",
+      "qid": "Q3426056",
+      "olympediaId": "17879",
+      "dob": "1899-02-07",
+      "aliases": [
+        "Ren Crabos",
+        "Rene Crabos"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "René Crabos"
+        },
+        {
+          "lang": "no",
+          "title": "René Crabos"
+        }
+      ],
+      "scopes": [
+        [
+          "1920",
+          "Summer",
+          "FRA",
+          "Rugby",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "23631",
+          "Name": "Ren Crabos",
+          "Sex": "M",
+          "Age": "21.0",
+          "Height": "167.0",
+          "Weight": "68.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1920 Summer",
+          "Year": "1920",
+          "Season": "Summer",
+          "City": "Antwerpen",
+          "Sport": "Rugby",
+          "Event": "Rugby Men's Rugby",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1920",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "René Crabos",
+          "rawTeam": "France",
+          "path": "public/results/1920-summer-rugby-v1.json"
+        }
+      ],
+      "evidence": "French Rugby Federation confirms exact preferred name, DOB and 1920 French silver medal scope; 1924 manager not competitor. Olympedia and Wikidata direct P8286/DOB match. Preserve the single exact raw/cert row.",
+      "sources": [
+        "https://www.olympedia.org/athletes/17879",
+        "https://www.wikidata.org/wiki/Q3426056",
+        "https://liguenormandie.ffr.fr/faq/regles-des-competitions/qui-est-rene-crabos",
+        "https://api.www.ffr.fr/wp-content/uploads/2019/06/Centenaire_complet_BAT.pdf#page=31"
+      ]
+    },
+    {
+      "id": "22511",
+      "original": "Jrgen Colombo",
+      "name": "Jürgen Colombo",
+      "noc": "FRG",
+      "nocs": [
+        "FRG"
+      ],
+      "sport": "Cycling",
+      "qid": "Q66834",
+      "olympediaId": "13974",
+      "dob": "1949-09-02",
+      "aliases": [
+        "Jrgen Colombo",
+        "Jurgen Colombo",
+        "Juergen Colombo"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Jürgen Colombo"
+        },
+        {
+          "lang": "en",
+          "title": "Jürgen Colombo"
+        }
+      ],
+      "scopes": [
+        [
+          "1972",
+          "Summer",
+          "FRG",
+          "Cycling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "22511",
+          "Name": "Jrgen Colombo",
+          "Sex": "M",
+          "Age": "22.0",
+          "Height": "175.0",
+          "Weight": "74.0",
+          "Team": "West Germany",
+          "NOC": "FRG",
+          "Games": "1972 Summer",
+          "Year": "1972",
+          "Season": "Summer",
+          "City": "Munich",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1972",
+          "season": "Summer",
+          "noc": "FRG",
+          "sport": "Cycling",
+          "event": "Cycling Men's Team Pursuit, 4,000 metres",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Jürgen Colombo",
+          "rawTeam": "West Germany",
+          "path": "public/results/1972-summer-cycling-v1.json"
+        }
+      ],
+      "evidence": "German federal sports report confirms exact name and 1972 team pursuit gold; official Montreal 1976 historical table confirms 1972 roster and 4:22.14. Exact Olympedia and Wikidata P8286/DOB agree. Preserve historic FRG and certified result.",
+      "sources": [
+        "https://www.olympedia.org/athletes/13974",
+        "https://www.wikidata.org/wiki/Q66834",
+        "https://dserver.bundestag.de/btd/07/010/0701040.pdf#page=71",
+        "https://digital.la84.org/digital/api/collection/p17103coll8/id/30215/download#page=176"
+      ]
+    },
+    {
+      "id": "24488",
+      "original": "udovt Cvetler",
+      "name": "Ľudovít Cvetler",
+      "noc": "TCH",
+      "nocs": [
+        "TCH"
+      ],
+      "sport": "Football",
+      "qid": "Q2749009",
+      "olympediaId": "27328",
+      "dob": "1938-09-17",
+      "aliases": [
+        "udovt Cvetler",
+        "Ludovit Cvetler"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Ľudovít Cvetler"
+        }
+      ],
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "TCH",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "24488",
+          "Name": "udovt Cvetler",
+          "Sex": "M",
+          "Age": "26.0",
+          "Height": "171.0",
+          "Weight": "69.0",
+          "Team": "Czechoslovakia",
+          "NOC": "TCH",
+          "Games": "1964 Summer",
+          "Year": "1964",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "noc": "TCH",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Ľudovít Cvetler",
+          "rawTeam": "Czechoslovakia",
+          "path": "public/results/1964-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Slovak and Czech Olympic Committees confirm 1964 Czechoslovak men's football silver; Slovak NOC exact DOB, cross-ID Wikidata P8286=27328 and Olympedia agree. Preserve historical TCH, not modern SVK.",
+      "sources": [
+        "https://www.olympedia.org/athletes/27328",
+        "https://www.wikidata.org/wiki/Q2749009",
+        "https://www.olympic.sk/sportovec/ludovit-cvetler",
+        "https://www.olympijskytym.cz/athlete/ludovit-cvetler"
+      ]
+    },
+    {
+      "id": "29835",
+      "original": "Jan Dogowicz",
+      "name": "Jan Dołgowicz",
+      "noc": "POL",
+      "nocs": [
+        "POL"
+      ],
+      "sport": "Wrestling",
+      "qid": "Q320666",
+      "olympediaId": "59625",
+      "dob": "1954-12-21",
+      "aliases": [
+        "Jan Dogowicz",
+        "Jan Dolgowicz"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Jan Dołgowicz"
+        },
+        {
+          "lang": "en",
+          "title": "Jan Dołgowicz"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "POL",
+          "Wrestling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "29835",
+          "Name": "Jan Dogowicz",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "178.0",
+          "Weight": "82.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Middleweight, Greco-Roman",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Middleweight, Greco-Roman",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Jan Dołgowicz",
+          "rawTeam": "Poland",
+          "path": "public/results/1980-summer-wrestling-v1.json"
+        }
+      ],
+      "evidence": "Polish NOC main biography, Olympedia and direct Wikidata P8286/DOB agree on 21 December; NOC bibliography cites alternate 12 December in one secondary reference. Exact 1980 Greco-Roman silver confirmed. No result or bout changes; omit DOB in editorial.",
+      "sources": [
+        "https://www.olympedia.org/athletes/59625",
+        "https://www.wikidata.org/wiki/Q320666",
+        "https://olimpijski.pl/olimpijczycy/jan-dolgowicz/",
+        "https://olimpijski.pl/igrzyska_letnie/moskwa-1980/"
+      ]
+    },
+    {
+      "id": "30082",
+      "original": "Horst Drse",
+      "name": "Horst Dröse",
+      "noc": "FRG",
+      "nocs": [
+        "FRG"
+      ],
+      "sport": "Hockey",
+      "qid": "Q328218",
+      "olympediaId": "18980",
+      "dob": "1949-11-23",
+      "aliases": [
+        "Horst Drse",
+        "Horst Drose",
+        "Horst Droese"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Horst Dröse"
+        },
+        {
+          "lang": "en",
+          "title": "Horst Dröse"
+        },
+        {
+          "lang": "no",
+          "title": "Horst Dröse"
+        }
+      ],
+      "scopes": [
+        [
+          "1972",
+          "Summer",
+          "FRG",
+          "Hockey",
+          1
+        ],
+        [
+          "1976",
+          "Summer",
+          "FRG",
+          "Hockey",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "30082",
+          "Name": "Horst Drse",
+          "Sex": "M",
+          "Age": "22.0",
+          "Height": "176.0",
+          "Weight": "75.0",
+          "Team": "West Germany",
+          "NOC": "FRG",
+          "Games": "1972 Summer",
+          "Year": "1972",
+          "Season": "Summer",
+          "City": "Munich",
+          "Sport": "Hockey",
+          "Event": "Hockey Men's Hockey",
+          "Medal": "Gold"
+        },
+        {
+          "ID": "30082",
+          "Name": "Horst Drse",
+          "Sex": "M",
+          "Age": "26.0",
+          "Height": "176.0",
+          "Weight": "75.0",
+          "Team": "West Germany",
+          "NOC": "FRG",
+          "Games": "1976 Summer",
+          "Year": "1976",
+          "Season": "Summer",
+          "City": "Montreal",
+          "Sport": "Hockey",
+          "Event": "Hockey Men's Hockey",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1972",
+          "season": "Summer",
+          "noc": "FRG",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Horst Dröse",
+          "rawTeam": "West Germany",
+          "path": "public/results/1972-summer-hockey-v1.json"
+        },
+        {
+          "year": "1976",
+          "season": "Summer",
+          "noc": "FRG",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Horst Dröse",
+          "rawTeam": "West Germany",
+          "path": "public/results/1976-summer-hockey-v1.json"
+        }
+      ],
+      "evidence": "German federal sports report and DHB confirm 1972 West Germany gold; original club archive 1976 team photo/roster confirms Montreal fifth place. Olympedia and direct Wikidata P8286/DOB agree. Distinct from uncle Karl Dröse, preserve both exact rows and historic FRG.",
+      "sources": [
+        "https://www.olympedia.org/athletes/18980",
+        "https://www.wikidata.org/wiki/Q328218",
+        "https://dserver.bundestag.de/btd/07/010/0701040.pdf#page=61",
+        "https://storage.googleapis.com/dhb-assets-prod/media/08/dhz-50jahregold-keller-krause-2022.pdf#page=1",
+        "https://www.rrk-online.de/chronik/chron76.htm"
+      ]
+    },
+    {
+      "id": "30083",
+      "original": "Karl Drse",
+      "name": "Karl Dröse",
+      "noc": "GER",
+      "nocs": [
+        "GER"
+      ],
+      "sport": "Hockey",
+      "qid": "Q239669",
+      "olympediaId": "18981",
+      "dob": "1913-12-27",
+      "aliases": [
+        "Karl Drse",
+        "Karl Drose",
+        "Karl Droese",
+        "Johann Karl Dröse"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Karl Dröse"
+        },
+        {
+          "lang": "en",
+          "title": "Karl Dröse"
+        },
+        {
+          "lang": "no",
+          "title": "Karl Dröse"
+        }
+      ],
+      "scopes": [
+        [
+          "1936",
+          "Summer",
+          "GER",
+          "Hockey",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "30083",
+          "Name": "Karl Drse",
+          "Sex": "M",
+          "Age": "22.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1936 Summer",
+          "Year": "1936",
+          "Season": "Summer",
+          "City": "Berlin",
+          "Sport": "Hockey",
+          "Event": "Hockey Men's Hockey",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1936",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Karl Dröse",
+          "rawTeam": "Germany",
+          "path": "public/results/1936-summer-hockey-v1.json"
+        }
+      ],
+      "evidence": "Deutsches Historisches Museum authentic Olympic credential and DOSB medal roster confirm German 1936 field hockey goalkeeper and silver. Olympedia and direct Wikidata P8286/DOB agree. Distinct from nephew Horst, historic GER preserved.",
+      "sources": [
+        "https://www.olympedia.org/athletes/18981",
+        "https://www.wikidata.org/wiki/Q239669",
+        "https://www.dhm.de/lemo/bestand/objekt/teilnehmerausweis-fuer-die-olympischen-spiele-1936",
+        "https://cdn.dosb.de/user_upload/Leistungssport/Dokumente/London2012_DOSB_Mannschaftsbroschuere.pdf#page=47"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "4564",
+      "canonicalId": "4564",
+      "name": "Edvard Antosiewicz",
+      "qid": "Q4067213",
+      "olympediaId": "31484",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "4564"
+      ],
+      "rawRows": [
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Horizontal Bar",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Horse Vault",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Individual All-Around",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Parallel Bars",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Pommelled Horse",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Rings",
+          "Medal": ""
+        },
+        {
+          "ID": "4564",
+          "Name": "Edvard Antonijevi",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Gymnastics",
+          "Event": "Gymnastics Men's Team All-Around",
+          "Medal": "Bronze"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Horizontal Bar",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Horse Vault",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Individual All-Around",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Parallel Bars",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Pommelled Horse",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Rings",
+          "medal": "",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        },
+        {
+          "id": "4564",
+          "name": "Edvard Antosiewicz",
+          "sex": "M",
+          "age": "25.0",
+          "height": "",
+          "weight": "",
+          "team": "Yugoslavia",
+          "noc": "YUG",
+          "games": "1928 Summer",
+          "year": "1928",
+          "season": "Summer",
+          "city": "Amsterdam",
+          "sport": "Gymnastics",
+          "event": "Gymnastics Men's Team All-Around",
+          "medal": "Bronze",
+          "originalName": "Edvard Antonijevi",
+          "nameAliases": [
+            "Edvard Antonijevi",
+            "Edvard Antonijevič",
+            "Edward Antosiewicz"
+          ]
+        }
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

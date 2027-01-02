@@ -7903,7 +7903,7 @@
     {
       "id": "4564",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "already_corrected_this_batch",
       "matches": [
         {
           "original": "Edvard Antonijevi",
@@ -7917,7 +7917,15 @@
           "supplement": "public/results/1928-summer-gymnastics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/70075"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Edvard Antosiewicz",
+        "canonicalId": "4564",
+        "source": "https://www.olympedia.org/athletes/31484",
+        "independentSource": "https://olympic.si/igre/amsterdam-1928",
+        "scope": "Existing exact correction verified in complete live archive and immutable raw scope; diagnostic queue reconciliation only. Slovenian NOC confirms preferred Edvard Antosiewicz and bronze team plus all-around rank26. Certified literal Edvard Antonijevič remains alias; preserve death-year discrepancy and all seven historic YUG scope rows."
+      }
     },
     {
       "id": "4842",
@@ -10017,7 +10025,7 @@
     {
       "id": "22511",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrgen Colombo",
@@ -10031,7 +10039,14 @@
           "supplement": "public/results/1972-summer-cycling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/154269"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jürgen Colombo",
+        "source": "https://www.olympedia.org/athletes/13974",
+        "independentSource": "https://dserver.bundestag.de/btd/07/010/0701040.pdf#page=71",
+        "scope": "German federal sports report confirms exact name and 1972 team pursuit gold; official Montreal 1976 historical table confirms 1972 roster and 4:22.14. Exact Olympedia and Wikidata P8286/DOB agree. Preserve historic FRG and certified result."
+      }
     },
     {
       "id": "23007",
@@ -10126,7 +10141,7 @@
     {
       "id": "23631",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ren Crabos",
@@ -10140,7 +10155,14 @@
           "supplement": "public/results/1920-summer-rugby-v1.json",
           "sourcePage": "https://www.olympedia.org/results/31509"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "René Crabos",
+        "source": "https://www.olympedia.org/athletes/17879",
+        "independentSource": "https://liguenormandie.ffr.fr/faq/regles-des-competitions/qui-est-rene-crabos",
+        "scope": "French Rugby Federation confirms exact preferred name, DOB and 1920 French silver medal scope; 1924 manager not competitor. Olympedia and Wikidata direct P8286/DOB match. Preserve the single exact raw/cert row."
+      }
     },
     {
       "id": "23856",
@@ -10327,7 +10349,7 @@
     {
       "id": "24488",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "udovt Cvetler",
@@ -10341,7 +10363,14 @@
           "supplement": "public/results/1964-summer-football-v1.json",
           "sourcePage": "https://www.olympedia.org/results/33775"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Ľudovít Cvetler",
+        "source": "https://www.olympedia.org/athletes/27328",
+        "independentSource": "https://www.olympic.sk/sportovec/ludovit-cvetler",
+        "scope": "Slovak and Czech Olympic Committees confirm 1964 Czechoslovak men's football silver; Slovak NOC exact DOB, cross-ID Wikidata P8286=27328 and Olympedia agree. Preserve historical TCH, not modern SVK."
+      }
     },
     {
       "id": "24561",
@@ -10761,7 +10790,7 @@
     {
       "id": "29835",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jan Dogowicz",
@@ -10775,12 +10804,19 @@
           "supplement": "public/results/1980-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/128645"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jan Dołgowicz",
+        "source": "https://www.olympedia.org/athletes/59625",
+        "independentSource": "https://olimpijski.pl/olimpijczycy/jan-dolgowicz/",
+        "scope": "Polish NOC main biography, Olympedia and direct Wikidata P8286/DOB agree on 21 December; NOC bibliography cites alternate 12 December in one secondary reference. Exact 1980 Greco-Roman silver confirmed. No result or bout changes; omit DOB in editorial."
+      }
     },
     {
       "id": "30082",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Horst Drse",
@@ -10794,12 +10830,19 @@
           "supplement": "public/results/1972-summer-hockey-v1.json",
           "sourcePage": "https://www.olympedia.org/results/35882"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Horst Dröse",
+        "source": "https://www.olympedia.org/athletes/18980",
+        "independentSource": "https://dserver.bundestag.de/btd/07/010/0701040.pdf#page=61",
+        "scope": "German federal sports report and DHB confirm 1972 West Germany gold; original club archive 1976 team photo/roster confirms Montreal fifth place. Olympedia and direct Wikidata P8286/DOB agree. Distinct from uncle Karl Dröse, preserve both exact rows and historic FRG."
+      }
     },
     {
       "id": "30083",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Karl Drse",
@@ -10813,7 +10856,14 @@
           "supplement": "public/results/1936-summer-hockey-v1.json",
           "sourcePage": "https://www.olympedia.org/results/35547"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Karl Dröse",
+        "source": "https://www.olympedia.org/athletes/18981",
+        "independentSource": "https://www.dhm.de/lemo/bestand/objekt/teilnehmerausweis-fuer-die-olympischen-spiele-1936",
+        "scope": "Deutsches Historisches Museum authentic Olympic credential and DOSB medal roster confirm German 1936 field hockey goalkeeper and silver. Olympedia and direct Wikidata P8286/DOB agree. Distinct from nephew Horst, historic GER preserved."
+      }
     },
     {
       "id": "30295",
@@ -22031,5 +22081,5 @@
       }
     }
   ],
-  "reviewedCount": 505
+  "reviewedCount": 512
 }
