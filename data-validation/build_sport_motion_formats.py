@@ -48,6 +48,7 @@ PILLAR_ORIGINALS={
  'breaking.mp4':('80b0e322c7a9c412c463d0b31b818c5eef9722103deaba5e974907bbb52ab051',62,62),
  'sport-climbing.mp4':('82f8fb43d5696971280ce0a1f8d72f645fefe147c77a175884d74aaf097d0dcb',62,62),
  'field-hockey.mp4':('ede66ee9162ec98d1c4ea1e5c6c0bb11bd2bd54f954f4fe1d3a1d2eafdc6451e',62,62),
+ 'sailing.mp4':('eb5030c0a1c0081c603efbacfce6e0836606f885b8e20c3a5bbb63d817542584',62,62),
 }
 
 

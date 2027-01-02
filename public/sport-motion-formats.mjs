@@ -641,6 +641,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/roque.webp",
     "posterSha256": "3ea4ffd07ffbf4c198ea241fe9ba3774575693fc6d37ad905a737d4053cffec3"
   },
+  "./sport-motion/sailing.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "eb5030c0a1c0081c603efbacfce6e0836606f885b8e20c3a5bbb63d817542584",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/sailing.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "7c0730e02d1c9056dfb78a3d0d95e05b36c822aa981d302ecd624d4f4aeec32f",
+    "poster": "./sport-motion/posters/sailing.webp",
+    "posterSha256": "23aced0339a0277362c9f7cc896fe996339feb7f19e8715aba084ea0ca49752f"
+  },
   "./sport-motion/short-track.mp4": {
     "method": "panorama-edge-v1",
     "original": {

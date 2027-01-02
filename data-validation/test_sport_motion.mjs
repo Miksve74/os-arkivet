@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {sportMotion,mountSportMotion,sportMotionPresentation} from '../public/sport-motion.mjs';
 import {sportMotionFormats} from '../public/sport-motion-formats.mjs';
-assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey','Luge','Short Track Speed Skating','Ski Mountaineering','Skeleton','Snowboarding','Biathlon','Cricket','Archery','Handball','Tug-Of-War','Tug of War','Aeronautics','Breaking','Sport Climbing','Art Competitions','Jeu De Paume','Diving','Jeu de Paume','Fencing','Football','Hockey','Field Hockey','Weightlifting','Swimming']);
+assert.deepEqual(Object.keys(sportMotion),['Alpinism','Alpine Skiing','Ski Jumping','Badminton','Baseball','Basketball','Basque Pelota','Table Tennis','Boxing','Golf','Synchronized Swimming','Synchronised Swimming','Artistic Swimming','Equestrianism','Equestrian','Cross Country Skiing','Cross-Country Skiing','Roque','Athletics','Curling','Gymnastics','Artistic Gymnastics','Freestyle Skiing','Wrestling','Speed Skating','Nordic Combined','Bobsleigh','Bobsled','Figure Skating','Ice Hockey','Luge','Short Track Speed Skating','Ski Mountaineering','Skeleton','Snowboarding','Biathlon','Cricket','Archery','Handball','Tug-Of-War','Tug of War','Aeronautics','Breaking','Sport Climbing','Art Competitions','Jeu De Paume','Diving','Jeu de Paume','Fencing','Football','Hockey','Field Hockey','Weightlifting','Swimming','Sailing']);
 assert.equal(sportMotion.Alpinism,'./sport-motion/alpinism.mp4');
 assert.equal(sportMotion['Alpine Skiing'],'./sport-motion/alpine-skiing.mp4');
 const alpine=readFileSync('public/sport-motion/alpine-skiing.mp4');
@@ -141,10 +141,10 @@ assert.equal(createHash('sha256').update(readFileSync('public/sport-motion/tug-o
 assert(!sw.includes('tug-of-war.mp4'));
 assert(!sw.includes('handball.mp4'));
 assert.deepEqual(new Set(Object.keys(sportMotionFormats)),new Set(Object.values(sportMotion)));
-assert.equal(Object.keys(sportMotionFormats).length,45);
+assert.equal(Object.keys(sportMotionFormats).length,46);
 const counts={};let derived=0,borderCleaned=0,pillarCleaned=0;
 const reviewedBorderFilms=new Set(["alpine-skiing","alpinism","badminton","baseball","basketball","ski-jumping","art-competitions","jeu-de-paume","diving","fencing","football","swimming"].map(x=>"./sport-motion/"+x+".mp4"));
-const reviewedPillarFilms=new Set(['./sport-motion/breaking.mp4','./sport-motion/sport-climbing.mp4','./sport-motion/field-hockey.mp4']);
+const reviewedPillarFilms=new Set(['./sport-motion/breaking.mp4','./sport-motion/sport-climbing.mp4','./sport-motion/field-hockey.mp4','./sport-motion/sailing.mp4']);
 for(const sport of Object.keys(sportMotion)){
  const p=sportMotionPresentation(sport);assert.equal(p.originalSrc,sportMotion[sport]);assert.equal(p.ratio,'16 / 9');assert(Math.abs(p.width/p.height-16/9)<.001);
  const format=sportMotionFormats[p.originalSrc];
@@ -154,13 +154,13 @@ for(const sport of Object.keys(sportMotion)){
  const poster=readFileSync('public/'+p.poster.slice(2));assert.equal(poster.toString('ascii',8,12),'WEBP');assert(poster.length<175000);assert.equal(createHash('sha256').update(poster).digest('hex'),format.posterSha256);
 }
 for(const f of Object.values(sportMotionFormats)){const [a,b]=f.original.ratio;counts[a+'/'+b]=(counts[a+'/'+b]||0)+1;derived+=f.method==='panorama-edge-v1'?1:0;borderCleaned+=f.method==='letterbox-edge-v1'?1:0;pillarCleaned+=f.method==='pillarbox-edge-v1'?1:0;}
-assert.deepEqual(counts,{'16/9':18,'411/256':10,'453/256':11,'3/2':6});assert.equal(derived,27);assert.equal(borderCleaned,12);assert.equal(pillarCleaned,3);
+assert.deepEqual(counts,{'16/9':19,'411/256':10,'453/256':11,'3/2':6});assert.equal(derived,27);assert.equal(borderCleaned,12);assert.equal(pillarCleaned,4);
 assert.equal(sportMotionPresentation('Fencing').ratio,'16 / 9');
 assert.equal(sportMotionPresentation('Curling').ratio,'16 / 9');assert.equal(sportMotionPresentation('Curling').src,'./sport-motion/wide/curling.mp4');
 assert.equal(sportMotionPresentation('Alpine Skiing').src,'./sport-motion/wide/alpine-skiing.mp4');
 assert.match(readFileSync('public/index.html','utf8'),/<link id="sport-premium-css" rel="stylesheet" href="\.\/sport-premium.css">/);
 assert.match(readFileSync('public/sport-premium.mjs','utf8'),/motion\?\.poster\|\|api.photo/);
-console.log('PASS 45 exact 16:9 display asset mappings, 27 panoramic, twelve thin-border and three pillarbox-edge display files, unchanged originals and matching first frames');
+console.log('PASS 46 exact 16:9 display asset mappings, 27 panoramic, twelve thin-border and four pillarbox-edge display files, unchanged originals and matching first frames');
 
 // User-approved six new films: fail closed on exact original file hashes and lazy fetch.
 assert.equal(sportMotion["Aeronautics"],'./sport-motion/aeronautics.mp4');
@@ -193,3 +193,7 @@ console.log('PASS four new exact owner-approved sport films and aliases');
 assert.equal(sportMotion.Swimming,'./sport-motion/swimming.mp4');
 {const b=readFileSync('public/sport-motion/swimming.mp4');assert.equal(b.length,3626750);assert.equal(createHash('sha256').update(b).digest('hex'),'d3517c953b57cd5995f8752ef8517cced1886de5f42c9a78f680394cda94d880');assert(!sw.includes('swimming.mp4'));}
 console.log('PASS owner-approved swimming film');
+
+assert.equal(sportMotion.Sailing,'./sport-motion/sailing.mp4');
+{const b=readFileSync('public/sport-motion/sailing.mp4');assert.equal(b.length,3579870);assert.equal(createHash('sha256').update(b).digest('hex'),'eb5030c0a1c0081c603efbacfce6e0836606f885b8e20c3a5bbb63d817542584');assert(!sw.includes('sailing.mp4'));}
+console.log('PASS owner-approved sailing film with pillarbox correction');
