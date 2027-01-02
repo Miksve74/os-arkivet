@@ -17,7 +17,8 @@ PREFIX='// Uniform 16:9 display copies and matching first frames from approved o
 MAX_BYTES=3_900_000
 METHOD='panorama-edge-v1'
 BORDER_METHOD='letterbox-edge-v1'
-# Exact approved sources with baked-in eight-pixel black bars at both edges.
+PILLAR_METHOD='pillarbox-edge-v1'
+# Exact approved sources with baked-in thin black bars at their edges.
 # Bind the cleanup to the reviewed original bytes; never blindly crop new films.
 BORDER_ORIGINALS={
  'alpine-skiing.mp4':'1ac00989157072330f3a8ba5dd9d2ecb94fe3b9a922c9d3f62628160821212ed',
@@ -26,6 +27,22 @@ BORDER_ORIGINALS={
  'baseball.mp4':'3070d6b4225f50ed13f43468221a4cd49206cc35948949d2b9ef123396cca40e',
  'basketball.mp4':'1d17ed8eaae04e82bc6e563b123c31d66540341de55684ee7be0e26656549b3a',
  'ski-jumping.mp4':'b2879e6848b0d817e3fa8c2bef10df571ee26068d64ff249d670301e4a7cc867',
+ 'art-competitions.mp4':'55055d78cfcd7a0b5b56c7e45a8dd029a0f20a713357853646168e9ea2cb4fe6',
+ 'jeu-de-paume.mp4':'2ba25d1ed052e18388f96889a60725e73c51ba22513f5c5c399c9aaf384505df',
+ 'diving.mp4':'5df4dbe1d7245309e4e17ae0d155851d1f164dff44e99b9a5ba53316f7cbb1bb',
+}
+# The new 16:9 copies contain these exact thin bars in the encoded source.
+# Values are derived from whole-frame inspection across every decoded frame.
+BORDER_FIELDS={
+ 'art-competitions.mp4':'top=8:bottom=7',
+ 'jeu-de-paume.mp4':'left=3:right=3',
+ 'diving.mp4':'left=3:right=3',
+}
+# 8:5 source content was padded to 16:9 by the supplied compression.
+# 62 pixels per edge are padded columns (up to 2px codec ringing), not athletes.
+PILLAR_ORIGINALS={
+ 'breaking.mp4':('80b0e322c7a9c412c463d0b31b818c5eef9722103deaba5e974907bbb52ab051',62,62),
+ 'sport-climbing.mp4':('82f8fb43d5696971280ce0a1f8d72f645fefe147c77a175884d74aaf097d0dcb',62,62),
 }
 
 
@@ -51,7 +68,7 @@ def maps(w,h,wd,hd,td):
  for name,arr in [('xmap',xm),('ymap',ym)]:
   p=td/(name+'.pgm');p.write_bytes(f'P5\n{wd} {hd}\n65535\n'.encode()+arr.astype('>u2').tobytes())
 
-def render(film,info,output,letterbox=False):
+def render(film,info,output,letterbox=False,pillar=None):
  w,h=info['width'],info['height'];frames=int(info['nb_frames']);duration=float(info['duration']);fr=info['r_frame_rate'];wd,hd=1280,720
  output.parent.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
@@ -60,10 +77,12 @@ def render(film,info,output,letterbox=False):
    assert (w,h)==(wd,hd)
    # Extend the adjacent eight natural image rows into the encoded bars.
    # The entire original 1280x704 active picture remains pixel-aligned.
-   args=['ffmpeg','-hide_banner','-loglevel','error','-i',str(film),'-vf','fillborders=top=8:bottom=8:mode=mirror,setsar=1','-map','0:v:0']
+   args=['ffmpeg','-hide_banner','-loglevel','error','-i',str(film),'-vf','fillborders='+BORDER_FIELDS.get(film.name,'top=8:bottom=8')+':mode=mirror,setsar=1','-map','0:v:0']
   else:
-   maps(w,h,wd,hd,td)
-   args=['ffmpeg','-hide_banner','-loglevel','error','-filter_complex_threads','2','-i',str(film),'-loop','1','-framerate',fr,'-i',str(td/'xmap.pgm'),'-loop','1','-framerate',fr,'-i',str(td/'ymap.pgm'),'-filter_complex','[0:v]setsar=1[v];[v][1:v][2:v]remap[out]','-map','[out]']
+   l,r=pillar[1:] if pillar else (0,0)
+   active=w-l-r;maps(active,h,wd,hd,td)
+   crop=f'crop={active}:{h}:{l}:0,' if pillar else ''
+   args=['ffmpeg','-hide_banner','-loglevel','error','-filter_complex_threads','2','-i',str(film),'-loop','1','-framerate',fr,'-i',str(td/'xmap.pgm'),'-loop','1','-framerate',fr,'-i',str(td/'ymap.pgm'),'-filter_complex','[0:v]'+crop+'setsar=1[v];[v][1:v][2:v]remap[out]','-map','[out]']
   args+=['-frames:v',str(frames),'-an','-fps_mode','passthrough','-c:v','libx264','-threads','2','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart']
   # The approved preview used CRF 20; Web display caps throughput so the
   # app still loads only one compact file. Re-encode only when size necessitates.
@@ -83,14 +102,16 @@ def build_one(film,old,check):
  info=probe(film);w,h=info['width'],info['height'];a,b=ratio(info);source='./'+film.relative_to(ROOT).as_posix();source_sha=sha(film)
  letterbox=film.name in BORDER_ORIGINALS
  if letterbox:assert source_sha==BORDER_ORIGINALS[film.name],f'New original needs border review: {film.name}'
- display=film if (a,b)==(16,9) and not letterbox else ROOT/'sport-motion/wide'/film.name
- method=BORDER_METHOD if letterbox else METHOD if display!=film else 'original'
+ pillar=PILLAR_ORIGINALS.get(film.name)
+ if pillar:assert source_sha==pillar[0] and (w,h)==(1280,720),f'New original needs pillar review: {film.name}'
+ display=film if (a,b)==(16,9) and not letterbox and not pillar else ROOT/'sport-motion/wide'/film.name
+ method=BORDER_METHOD if letterbox else PILLAR_METHOD if pillar else METHOD if display!=film else 'original'
  poster=ROOT/'sport-motion/posters'/f'{film.stem}{"-edge" if letterbox else ""}.webp';p=old.get(source)
  original={'ratio':[a,b],'width':w,'height':h,'sha256':source_sha,'frames':int(info['nb_frames']),'duration':float(info['duration'])}
  valid=isinstance(p,dict) and p.get('original')==original and p.get('method')==method and display.is_file() and poster.is_file() and p.get('displaySha256')==sha(display) and p.get('posterSha256')==sha(poster)
  if not valid:
   assert not check,f'Stale or missing display copy: {film.name}'
-  if display!=film: render(film,info,display,letterbox)
+  if display!=film: render(film,info,display,letterbox,pillar)
   poster.parent.mkdir(parents=True,exist_ok=True)
   subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-i',str(display),'-frames:v','1','-vf','setsar=1','-c:v','libwebp','-quality','82','-y',str(poster)],check=True)
  di=probe(display);pi=probe(poster);assert ratio(di)==(16,9) and (pi['width'],pi['height'])==(di['width'],di['height']);assert int(di['nb_frames'])==original['frames'];assert abs(float(di['duration'])-original['duration'])<=max(.025,1/float(Fraction(info['avg_frame_rate']))+.001)

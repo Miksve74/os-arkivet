@@ -1,6 +1,26 @@
 // Uniform 16:9 display copies and matching first frames from approved original films.
 // Generated locally; original MP4 bytes and directory illustrations are unchanged.
 export const sportMotionFormats=Object.freeze({
+  "./sport-motion/aeronautics.mp4": {
+    "method": "panorama-edge-v1",
+    "original": {
+      "ratio": [
+        453,
+        256
+      ],
+      "width": 1274,
+      "height": 720,
+      "sha256": "b9fa37efacb5fce917fd87a85452a286290cd72f96154442aa055db09cb91bc1",
+      "frames": 451,
+      "duration": 15.041667
+    },
+    "src": "./sport-motion/wide/aeronautics.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "8ea116068ce0d9791a31141272d655cd1467ea57e217806340d63b6094827597",
+    "poster": "./sport-motion/posters/aeronautics.webp",
+    "posterSha256": "6502aacb9834de4e67229b73462c81b331d3ef56e6da038fd28ed353a2810b0d"
+  },
   "./sport-motion/alpine-skiing.mp4": {
     "method": "letterbox-edge-v1",
     "original": {
@@ -60,6 +80,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "5f46b77229d5e488e00d8cdc829128be7afbd13cc532934a8a156b47df8dc4f1",
     "poster": "./sport-motion/posters/archery.webp",
     "posterSha256": "ceead8a5e9219702826a35877306c2ab4b1e0406806e1a53fe92f5c726d717ff"
+  },
+  "./sport-motion/art-competitions.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "55055d78cfcd7a0b5b56c7e45a8dd029a0f20a713357853646168e9ea2cb4fe6",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/art-competitions.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "7b92aa807709318fdaad10a5bda4e3b0c1cbf5a2d87f87e9d371667960e44d83",
+    "poster": "./sport-motion/posters/art-competitions-edge.webp",
+    "posterSha256": "722c14d97a2bf5568a89f8ebe25a3d92db81a8ceff2656334a803030d6db452e"
   },
   "./sport-motion/artistic-swimming.mp4": {
     "method": "panorama-edge-v1",
@@ -221,6 +261,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/boxing.webp",
     "posterSha256": "2e41c954882d6409c2cf4097b7ae39795b355fb109d744e7b60ef50950298a71"
   },
+  "./sport-motion/breaking.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "80b0e322c7a9c412c463d0b31b818c5eef9722103deaba5e974907bbb52ab051",
+      "frames": 354,
+      "duration": 11.8
+    },
+    "src": "./sport-motion/wide/breaking.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "045c6d44cd1cfbe6b5fd414e3bda84130de6f544d8bf74bf61b4d41245a9ab4a",
+    "poster": "./sport-motion/posters/breaking.webp",
+    "posterSha256": "42ca6d6098cc6ecba24b4037589f3bdbc9d8801fa2940e5c5b65a3e9812c1f7e"
+  },
   "./sport-motion/cricket.mp4": {
     "method": "panorama-edge-v1",
     "original": {
@@ -280,6 +340,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "b630288402da0a6df312f9d702b362069561b79571c7217ffadd8d6a099061da",
     "poster": "./sport-motion/posters/curling.webp",
     "posterSha256": "d8b3cdbb9cc7a4ade961b2cc12d799185cfdd425ede15ae3944ef4579f88f5b5"
+  },
+  "./sport-motion/diving.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "5df4dbe1d7245309e4e17ae0d155851d1f164dff44e99b9a5ba53316f7cbb1bb",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/diving.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "2e939f43c4260fb5d471cfd2c14705f2772a785c6b6f1523850fb3a6dba2bde6",
+    "poster": "./sport-motion/posters/diving-edge.webp",
+    "posterSha256": "9bf2c8d9066b6b34afd41e348cf904d95273cdae7e7de09577599df84fbdc98a"
   },
   "./sport-motion/equestrianism.mp4": {
     "method": "panorama-edge-v1",
@@ -420,6 +500,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "226ff32d8e7a29e8a44d8228186ba77666366767a11d167f7bd39d3495b12e54",
     "poster": "./sport-motion/posters/ice-hockey.webp",
     "posterSha256": "b2649e910d7d4ed03e30ebfb7e8a142fd260de2a734e6e8ce8c6b4f2b0e494fe"
+  },
+  "./sport-motion/jeu-de-paume.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "2ba25d1ed052e18388f96889a60725e73c51ba22513f5c5c399c9aaf384505df",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/jeu-de-paume.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "f827a544b9d58071d3b7bf7e9393194188059b5e6b4025c56c33518761d7c353",
+    "poster": "./sport-motion/posters/jeu-de-paume-edge.webp",
+    "posterSha256": "ba5f62395562140cc60261965d069ca25511e0165a39c1c3ca82c13fa4780349"
   },
   "./sport-motion/luge.mp4": {
     "method": "panorama-edge-v1",
@@ -600,6 +700,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "17fea6aa81ede2b5a86003b73802c4edf84748b4edbbc85c257e50677e298d45",
     "poster": "./sport-motion/posters/speed-skating.webp",
     "posterSha256": "93c7ccdf422e667e703b8284935ad2547fcc4bc8e12d2e67a2fd4496d23f7ffe"
+  },
+  "./sport-motion/sport-climbing.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "82f8fb43d5696971280ce0a1f8d72f645fefe147c77a175884d74aaf097d0dcb",
+      "frames": 398,
+      "duration": 14.740741
+    },
+    "src": "./sport-motion/wide/sport-climbing.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "31361d77a9e961328f54c92e11917bf4f81fb4b94ab687845bd542f898177f63",
+    "poster": "./sport-motion/posters/sport-climbing.webp",
+    "posterSha256": "9bd5de062bfe9a17c06ddcf8663173753dd2752ad4b2fed559d538b40173e436"
   },
   "./sport-motion/table-tennis.mp4": {
     "method": "panorama-edge-v1",
