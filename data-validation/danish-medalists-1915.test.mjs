@@ -46,5 +46,18 @@ for(const c of cases){
  }
 }
 assert.equal(checked,5);assert.equal(Object.keys(pins).length,6);
-for(const id of hold){assert.equal(topProfiles[id],undefined);assert.equal(queue.candidates.find(x=>x.id===id).review.status,'hold_source_conflict');}
-console.log('PASS four exact Danish identity/display corrections, five unchanged certified rows and two held conflicts.');
+for(const id of hold){
+ if(id==='113602'){
+  // Identity and result classification are separate: newly verified identity
+  // has exact DOB, Olympic road race and time in two official sources.
+  assert.equal(topProfiles[id].qid,'Q529118');
+  assert.equal(topProfiles[id].birth.iso,'1965-04-20');
+  const review=queue.candidates.find(x=>x.id===id);
+  assert.equal(review.status,'verified_name_patch');
+  assert.match(review.review.resultDiscrepancyHold,/rank 59.*rank 58/);
+  const event=JSON.parse(fs.readFileSync('public/results/2000-summer-cycling-v1.json','utf8')).events.find(e=>e.event==="Cycling Men's Road Race, Individual");
+  const row=event.rows.find(r=>r.id===id);
+  assert.deepEqual([row.rank,row.status,row.medal,row.time],[58,'OK','','5:30:46']);
+ }else{assert.equal(topProfiles[id],undefined);assert.equal(queue.candidates.find(x=>x.id===id).review.status,'hold_source_conflict');}
+}
+console.log('PASS four exact Danish identity/display corrections, five unchanged certified rows and two conflicts retained; Sørensen identity independently resolved, Sydney classification still held.');

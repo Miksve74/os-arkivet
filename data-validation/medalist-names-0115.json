@@ -1,0 +1,875 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1920-summer-football-v1.json": "5a504706d0be761a4b51caae4aa1cf21122be3e1",
+    "public/results/1924-summer-football-v1.json": "7de01401e9a6b7e3063fb58cbd45ea506a01beab",
+    "public/results/1996-summer-football-v1.json": "953777349ff0ad3f5f31ac37f10408a9e9afde6b",
+    "public/results/1996-summer-cycling-v1.json": "6e7c8a23539f3e701f4f3220266ebb08d840cf2a",
+    "public/results/2000-summer-cycling-v1.json": "afa8184b98b257c4125764afa57bf3e837fc7f1a",
+    "public/results/1988-summer-canoeing-v1.json": "3289a214a945fcd058e65a6ff613e448164aed83",
+    "public/results/1980-summer-wrestling-v1.json": "6ca24263c508d42141e882edc3f3da3b1772e067"
+  },
+  "cases": [
+    {
+      "id": "7416",
+      "original": "Flix Balyu",
+      "name": "Félix Balyu",
+      "noc": "BEL",
+      "nocs": [
+        "BEL"
+      ],
+      "sport": "Football",
+      "qid": "Q3092373",
+      "olympediaId": "24086",
+      "dob": "1891-08-05",
+      "aliases": [
+        "Flix Balyu",
+        "Felix Balyu"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Félix Balyu"
+        },
+        {
+          "lang": "en",
+          "title": "Félix Balyu"
+        }
+      ],
+      "scopes": [
+        [
+          "1920",
+          "Summer",
+          "BEL",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "7416",
+          "Name": "Flix Balyu",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Belgium",
+          "NOC": "BEL",
+          "Games": "1920 Summer",
+          "Year": "1920",
+          "Season": "Summer",
+          "City": "Antwerpen",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1920",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Félix Balyu",
+          "rawTeam": "Belgium",
+          "path": "public/results/1920-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Royal Belgian FA confirms the exact date of birth and participation against Spain in 1920. Olympedia and Wikidata P8286/P569 identify one Belgian football gold-medallist. One raw row and one certified row, exact NOC/sport/event/medal; no merge.",
+      "sources": [
+        "https://www.olympedia.org/athletes/24086",
+        "https://www.wikidata.org/wiki/Q3092373",
+        "https://static.rbfa.be/project/publiek/jrinteren/speler_PH_94.htm"
+      ]
+    },
+    {
+      "id": "8515",
+      "original": "Dsir Bastin",
+      "name": "Désiré Bastin",
+      "noc": "BEL",
+      "nocs": [
+        "BEL"
+      ],
+      "sport": "Football",
+      "qid": "Q2012942",
+      "olympediaId": "24087",
+      "dob": "1900-03-04",
+      "aliases": [
+        "Dsir Bastin",
+        "Desire Bastin"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Désiré Bastin"
+        },
+        {
+          "lang": "en",
+          "title": "Désiré Bastin"
+        },
+        {
+          "lang": "no",
+          "title": "Désiré Bastin"
+        }
+      ],
+      "scopes": [
+        [
+          "1920",
+          "Summer",
+          "BEL",
+          "Football",
+          1
+        ],
+        [
+          "1924",
+          "Summer",
+          "BEL",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "8515",
+          "Name": "Dsir Bastin",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "172.0",
+          "Weight": "70.0",
+          "Team": "Belgium",
+          "NOC": "BEL",
+          "Games": "1920 Summer",
+          "Year": "1920",
+          "Season": "Summer",
+          "City": "Antwerpen",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Gold"
+        },
+        {
+          "ID": "8515",
+          "Name": "Dsir Bastin",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "172.0",
+          "Weight": "70.0",
+          "Team": "Belgium",
+          "NOC": "BEL",
+          "Games": "1924 Summer",
+          "Year": "1924",
+          "Season": "Summer",
+          "City": "Paris",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1920",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Désiré Bastin",
+          "rawTeam": "Belgium",
+          "path": "public/results/1920-summer-football-v1.json"
+        },
+        {
+          "year": "1924",
+          "season": "Summer",
+          "noc": "BEL",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Désiré Bastin",
+          "rawTeam": "Belgium",
+          "path": "public/results/1924-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Royal Belgian FA confirms the exact date of birth, 1920 semi-final and final, and 1924 Sweden match. Olympedia and Wikidata P8286/P569 agree. Two exact raw and certified BEL football tournament rows, 1920 gold and 1924 rank 9; no merge.",
+      "sources": [
+        "https://www.olympedia.org/athletes/24087",
+        "https://www.wikidata.org/wiki/Q2012942",
+        "https://static.rbfa.be/project/publiek/jrinteren/speler_PH_96.htm"
+      ]
+    },
+    {
+      "id": "19653",
+      "original": "Jos Antonio Chamot",
+      "name": "José Antonio Chamot",
+      "noc": "ARG",
+      "nocs": [
+        "ARG"
+      ],
+      "sport": "Football",
+      "qid": "Q350279",
+      "olympediaId": "23917",
+      "dob": "1969-05-17",
+      "aliases": [
+        "Jos Antonio Chamot",
+        "Jose Antonio Chamot",
+        "José Chamot",
+        "Jose Chamot"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "José Chamot"
+        },
+        {
+          "lang": "en",
+          "title": "José Chamot"
+        },
+        {
+          "lang": "no",
+          "title": "José Chamot"
+        }
+      ],
+      "scopes": [
+        [
+          "1996",
+          "Summer",
+          "ARG",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "19653",
+          "Name": "Jos Antonio Chamot",
+          "Sex": "M",
+          "Age": "27.0",
+          "Height": "185.0",
+          "Weight": "74.0",
+          "Team": "Argentina",
+          "NOC": "ARG",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "ARG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "José Antonio Chamot",
+          "rawTeam": "Argentina",
+          "path": "public/results/1996-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Argentine Football Association confirms overage selection and silver at Atlanta 1996, AC Milan official roster confirms the full accented name, and CONMEBOL roster confirms 1969-05-17. Exact P8286/P569. One ARG football raw and certified silver row. Birthplace discrepancies omitted, preserve result.",
+      "sources": [
+        "https://www.olympedia.org/athletes/23917",
+        "https://www.wikidata.org/wiki/Q350279",
+        "https://www.afa.com.ar/e/posts/medalleroolimpico-atlanta-1996",
+        "https://www.afa.com.ar/a/posts/todos-los-planteles-argentinos-en-juegos-olimpicos",
+        "https://www.acmilan.com/en/roster-archive/men-first-team-archive/acmilan-1999-roster",
+        "https://www.spfcpedia.com.br/ebooks/2021-05-04_revista-conmebol_054.pdf#page=33"
+      ]
+    },
+    {
+      "id": "113602",
+      "original": "Rolf Srensen",
+      "name": "Rolf Sørensen",
+      "noc": "DEN",
+      "nocs": [
+        "DEN"
+      ],
+      "sport": "Cycling",
+      "qid": "Q529118",
+      "olympediaId": "16775",
+      "dob": "1965-04-20",
+      "aliases": [
+        "Rolf Srensen",
+        "Rolf Sorensen",
+        "Rolf Soerensen"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Rolf Sørensen"
+        },
+        {
+          "lang": "en",
+          "title": "Rolf Sørensen"
+        },
+        {
+          "lang": "no",
+          "title": "Rolf Sørensen"
+        }
+      ],
+      "scopes": [
+        [
+          "1996",
+          "Summer",
+          "DEN",
+          "Cycling",
+          1
+        ],
+        [
+          "2000",
+          "Summer",
+          "DEN",
+          "Cycling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "113602",
+          "Name": "Rolf Srensen",
+          "Sex": "M",
+          "Age": "31.0",
+          "Height": "182.0",
+          "Weight": "66.0",
+          "Team": "Denmark",
+          "NOC": "DEN",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's Road Race, Individual",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "113602",
+          "Name": "Rolf Srensen",
+          "Sex": "M",
+          "Age": "35.0",
+          "Height": "182.0",
+          "Weight": "66.0",
+          "Team": "Denmark",
+          "NOC": "DEN",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's Road Race, Individual",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "DEN",
+          "sport": "Cycling",
+          "event": "Cycling Men's Road Race, Individual",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Rolf Sørensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/1996-summer-cycling-v1.json"
+        },
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "DEN",
+          "sport": "Cycling",
+          "event": "Cycling Men's Road Race, Individual",
+          "medal": "",
+          "rank": 58,
+          "status": "OK",
+          "certifiedName": "Rolf Sørensen",
+          "rawTeam": "Denmark",
+          "path": "public/results/2000-summer-cycling-v1.json"
+        }
+      ],
+      "evidence": "Exact date of birth supported by Olympedia, Wikidata P8286/P569 and Lex. Danish cycling federation confirms Atlanta 1996 silver; Sydney 2000 official report confirms same identity, road race and time 5:30:46. Current immutable certificate rank 58 differs from original report rank 59; retain rank 58 and hold that result discrepancy separately. Only independently verified name/alias, no position or medal edit.",
+      "sources": [
+        "https://www.olympedia.org/athletes/16775",
+        "https://www.wikidata.org/wiki/Q529118",
+        "https://www.cyklingdanmark.dk/om-dcu/rekorder-mestre-og-priser",
+        "https://lex.dk/Rolf_S%C3%B8rensen",
+        "https://digital.la84.org/digital/api/collection/p17103coll8/id/49125/page/0/inline/p17103coll8_49125_0#page=27"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "73764",
+      "canonicalId": "142905",
+      "name": "Rafał Majka",
+      "qid": "Q1363271",
+      "olympediaId": "135495",
+      "status": "verified_existing_identity_merge",
+      "members": [
+        "73764",
+        "142905"
+      ],
+      "rawRows": [
+        {
+          "ID": "73764",
+          "Name": "Rafa Majka",
+          "Sex": "M",
+          "Age": "26.0",
+          "Height": "173.0",
+          "Weight": "61.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's Road Race, Individual",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "142905",
+          "Name": "Rafał Majka",
+          "Sex": "M",
+          "Age": "30.0",
+          "Height": "173.0",
+          "Weight": "61.0",
+          "Team": "POL",
+          "NOC": "POL",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Cycling",
+          "Event": "Cycling Road Road Race, Men",
+          "Medal": ""
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "73764",
+          "name": "Rafał Majka",
+          "sex": "M",
+          "age": "26.0",
+          "height": "173.0",
+          "weight": "61.0",
+          "team": "Poland",
+          "noc": "POL",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Cycling",
+          "event": "Cycling Men's Road Race, Individual",
+          "medal": "Bronze",
+          "canonicalAthleteId": "142905",
+          "originalName": "Rafa Majka",
+          "nameAliases": [
+            "Rafał Majka",
+            "Rafa Majka"
+          ]
+        },
+        {
+          "id": "142905",
+          "name": "Rafał Majka",
+          "sex": "M",
+          "age": "30.0",
+          "height": "173.0",
+          "weight": "61.0",
+          "team": "POL",
+          "noc": "POL",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Cycling",
+          "event": "Cycling Road Road Race, Men",
+          "medal": "",
+          "canonicalAthleteId": "142905",
+          "originalName": "Rafał Majka",
+          "nameAliases": [
+            "Rafał Majka",
+            "Rafa Majka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68878",
+      "canonicalId": "137966",
+      "name": "Pénélope Leprévost",
+      "qid": "Q2120529",
+      "olympediaId": "123140",
+      "status": "verified_existing_identity_merge",
+      "members": [
+        "68878",
+        "137966"
+      ],
+      "rawRows": [
+        {
+          "ID": "68878",
+          "Name": "Pnlope Leprvost",
+          "Sex": "F",
+          "Age": "31.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2012 Summer",
+          "Year": "2012",
+          "Season": "Summer",
+          "City": "London",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "68878",
+          "Name": "Pnlope Leprvost",
+          "Sex": "F",
+          "Age": "31.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2012 Summer",
+          "Year": "2012",
+          "Season": "Summer",
+          "City": "London",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Team",
+          "Medal": ""
+        },
+        {
+          "ID": "68878",
+          "Name": "Pnlope Leprvost",
+          "Sex": "F",
+          "Age": "36.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "68878",
+          "Name": "Pnlope Leprvost",
+          "Sex": "F",
+          "Age": "36.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Team",
+          "Medal": "Gold"
+        },
+        {
+          "ID": "137966",
+          "Name": "Pénélope Leprévost",
+          "Sex": "F",
+          "Age": "39.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "FRA",
+          "NOC": "FRA",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Equestrianism",
+          "Event": "Equestrian Jumping Individual, Open",
+          "Medal": ""
+        },
+        {
+          "ID": "137966",
+          "Name": "Pénélope Leprévost",
+          "Sex": "F",
+          "Age": "39.0",
+          "Height": "175.0",
+          "Weight": "55.0",
+          "Team": "",
+          "NOC": "",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Equestrianism",
+          "Event": "Equestrian Jumping Team, Open",
+          "Medal": ""
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "68878",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "36.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Individual",
+          "medal": "",
+          "canonicalAthleteId": "137966",
+          "originalName": "Pnlope Leprvost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ]
+        },
+        {
+          "id": "68878",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "36.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Team",
+          "medal": "Gold",
+          "canonicalAthleteId": "137966",
+          "originalName": "Pnlope Leprvost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ]
+        },
+        {
+          "id": "137966",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "39.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "FRA",
+          "noc": "FRA",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Equestrianism",
+          "event": "Equestrian Jumping Individual, Open",
+          "medal": "",
+          "canonicalAthleteId": "137966",
+          "originalName": "Pénélope Leprévost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ]
+        },
+        {
+          "id": "137966",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "39.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "",
+          "noc": "",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Equestrianism",
+          "event": "Equestrian Jumping Team, Open",
+          "medal": "",
+          "canonicalAthleteId": "137966",
+          "originalName": "Pénélope Leprévost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ]
+        },
+        {
+          "id": "68878",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "31.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "2012 Summer",
+          "year": "2012",
+          "season": "Summer",
+          "city": "London",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Individual",
+          "medal": "",
+          "originalName": "Pnlope Leprvost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ],
+          "canonicalAthleteId": "137966"
+        },
+        {
+          "id": "68878",
+          "name": "Pénélope Leprévost",
+          "sex": "F",
+          "age": "31.0",
+          "height": "175.0",
+          "weight": "55.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "2012 Summer",
+          "year": "2012",
+          "season": "Summer",
+          "city": "London",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Team",
+          "medal": "",
+          "originalName": "Pnlope Leprvost",
+          "nameAliases": [
+            "Pénélope Leprévost",
+            "Pnlope Leprvost"
+          ],
+          "canonicalAthleteId": "137966"
+        }
+      ]
+    },
+    {
+      "id": "11412",
+      "canonicalId": "11412",
+      "name": "Roman Bierła",
+      "qid": "Q434508",
+      "olympediaId": "59615",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "11412"
+      ],
+      "rawRows": [
+        {
+          "ID": "11412",
+          "Name": "Roman Biera",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "187.0",
+          "Weight": "103.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "Medal": "Silver"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "11412",
+          "name": "Roman Bierła",
+          "sex": "M",
+          "age": "23.0",
+          "height": "187.0",
+          "weight": "103.0",
+          "team": "Poland",
+          "noc": "POL",
+          "games": "1980 Summer",
+          "year": "1980",
+          "season": "Summer",
+          "city": "Moskva",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "medal": "Silver",
+          "originalName": "Roman Biera",
+          "nameAliases": [
+            "Roman Biera",
+            "Roman Bierla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11066",
+      "canonicalId": "11066",
+      "name": "Joël Bettin",
+      "qid": "Q3187360",
+      "olympediaId": "9597",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "11066"
+      ],
+      "rawRows": [
+        {
+          "ID": "11066",
+          "Name": "Jol Bettin",
+          "Sex": "M",
+          "Age": "21.0",
+          "Height": "184.0",
+          "Weight": "76.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "Medal": "Bronze"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "11066",
+          "name": "Joël Bettin",
+          "sex": "M",
+          "age": "21.0",
+          "height": "184.0",
+          "weight": "76.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "1988 Summer",
+          "year": "1988",
+          "season": "Summer",
+          "city": "Seoul",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "medal": "Bronze",
+          "originalName": "Jol Bettin",
+          "nameAliases": [
+            "Jol Bettin",
+            "Joel Bettin"
+          ]
+        }
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

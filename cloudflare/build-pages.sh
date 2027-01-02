@@ -96,6 +96,7 @@ node data-validation/medalist-names-1915.test.mjs
 node data-validation/medalist-names-2014.test.mjs
 node data-validation/medalist-names-2114.test.mjs
 node data-validation/medalist-names-2214.test.mjs
+node data-validation/medalist-names-0115.test.mjs
 node data-validation/danish-medalists-1915.test.mjs
 node data-validation/danish-medalists-2015.test.mjs
 node data-validation/medalist-names-2115.test.mjs
@@ -169,6 +170,7 @@ fi
 python3 data-validation/medalist-names-2014.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-2114.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-2214.raw.test.py "$tmp/athletes.csv"
+python3 data-validation/medalist-names-0115.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/build_corrections.py "$tmp/athletes.csv" public/medal-corrections.json
 
 # In normal operation both previous production files are mandatory.
