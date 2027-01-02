@@ -8358,7 +8358,7 @@
     {
       "id": "8024",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Franois Barouh",
@@ -8372,7 +8372,14 @@
           "supplement": "public/results/1984-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255727"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "François Barouh",
+        "source": "https://www.olympedia.org/athletes/9594",
+        "independentSource": "https://www.secrets-du-kayak.org/blog/francois-barouh",
+        "scope": "1980 official report verifies sixth in K4 final, time 3:17.60; French Olympic Committee confirms François Barouh's 1984 K4 bronze, distinct from son Maxence. Athlete interview, Olympedia and direct Wikidata P8286/DOB agree. Preserve both precise France scope rows."
+      }
     },
     {
       "id": "8245",
@@ -11266,7 +11273,7 @@
     {
       "id": "33116",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrgen Eschert",
@@ -11280,7 +11287,14 @@
           "supplement": "public/results/1964-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255264"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jürgen Eschert",
+        "source": "https://www.olympedia.org/athletes/9818",
+        "independentSource": "https://www.brandenburg.de/cms/detail.php/143982",
+        "scope": "German Canoe Federation confirms exact preferred name and Tokyo 1964 C1 1000m gold; Brandenburg government confirms the Unified Team of Germany and later Potsdam canoe work. Olympedia and direct Wikidata P8286/DOB agree. Preserve historic GER, not GDR."
+      }
     },
     {
       "id": "33537",
@@ -11815,7 +11829,7 @@
     {
       "id": "37810",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jan-Willem Gabrils",
@@ -11829,7 +11843,14 @@
           "supplement": "public/results/2004-summer-rowing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/159787"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jan-Willem Gabriëls",
+        "source": "https://www.olympedia.org/athletes/104471",
+        "independentSource": "https://worldrowing.com/athlete/15460",
+        "scope": "Netherlands rowing federation verifies exact diaeresis and Athens 2004 men's eight silver; World Rowing verifies DOB and Beijing 2008 four B-final second place (overall eighth), time 6:06.37. Olympedia and Wikidata direct P8286/DOB agree. Preserve both exact historic Netherlands rows; raw weight is not edited."
+      }
     },
     {
       "id": "38049",
@@ -22081,5 +22102,5 @@
       }
     }
   ],
-  "reviewedCount": 512
+  "reviewedCount": 515
 }

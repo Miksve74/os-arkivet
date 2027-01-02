@@ -1,0 +1,334 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1964-summer-canoeing-v1.json": "48d6d087994a68931d664db1286a14bb70097ca9",
+    "public/results/2004-summer-rowing-v1.json": "9f8bcc9017298cdb7df7afe4e1933bb12fbfbc2d",
+    "public/results/2008-summer-rowing-v1.json": "3fdca9227ac0cfb2170c500debd3b3013e0eebb2",
+    "public/results/1980-summer-canoeing-v1.json": "b83235313bbc821efca7f32be8d9be1a8c47e3ef",
+    "public/results/1984-summer-canoeing-v1.json": "ad97ca8d494e3145dab3f5322329db796358234d"
+  },
+  "cases": [
+    {
+      "id": "33116",
+      "original": "Jrgen Eschert",
+      "name": "Jürgen Eschert",
+      "noc": "GER",
+      "nocs": [
+        "GER"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q469492",
+      "olympediaId": "9818",
+      "dob": "1941-08-24",
+      "aliases": [
+        "Jrgen Eschert",
+        "Jurgen Eschert",
+        "Juergen Eschert"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Jürgen Eschert"
+        },
+        {
+          "lang": "de",
+          "title": "Jürgen Eschert"
+        },
+        {
+          "lang": "fr",
+          "title": "Jürgen Eschert"
+        }
+      ],
+      "scopes": [
+        [
+          "1964",
+          "Summer",
+          "GER",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "33116",
+          "Name": "Jrgen Eschert",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "176.0",
+          "Weight": "73.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1964 Summer",
+          "Year": "1964",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Singles, 1,000 metres",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Singles, 1,000 metres",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Jürgen Eschert",
+          "rawTeam": "Germany",
+          "path": "public/results/1964-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "German Canoe Federation confirms exact preferred name and Tokyo 1964 C1 1000m gold; Brandenburg government confirms the Unified Team of Germany and later Potsdam canoe work. Olympedia and direct Wikidata P8286/DOB agree. Preserve historic GER, not GDR.",
+      "sources": [
+        "https://www.olympedia.org/athletes/9818",
+        "https://www.wikidata.org/wiki/Q469492",
+        "https://www.brandenburg.de/cms/detail.php/143982",
+        "https://www.kanu.de/Erstes-Kanu-Olympiagold-vor-fuenfzig-Jahren-war-der-Auftakt-fuer-weitere-29-olympische-Medaillen-59688.html"
+      ]
+    },
+    {
+      "id": "37810",
+      "original": "Jan-Willem Gabrils",
+      "name": "Jan-Willem Gabriëls",
+      "noc": "NED",
+      "nocs": [
+        "NED"
+      ],
+      "sport": "Rowing",
+      "qid": "Q2331474",
+      "olympediaId": "104471",
+      "dob": "1979-01-21",
+      "aliases": [
+        "Jan-Willem Gabrils",
+        "Jan-Willem Gabriels",
+        "Jan Willem Gabriels"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Jan-Willem Gabriëls"
+        },
+        {
+          "lang": "en",
+          "title": "Jan-Willem Gabriëls"
+        },
+        {
+          "lang": "no",
+          "title": "Jan-Willem Gabriëls"
+        }
+      ],
+      "scopes": [
+        [
+          "2004",
+          "Summer",
+          "NED",
+          "Rowing",
+          1
+        ],
+        [
+          "2008",
+          "Summer",
+          "NED",
+          "Rowing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "37810",
+          "Name": "Jan-Willem Gabrils",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "195.0",
+          "Weight": "99.0",
+          "Team": "Netherlands",
+          "NOC": "NED",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Coxed Eights",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "37810",
+          "Name": "Jan-Willem Gabrils",
+          "Sex": "M",
+          "Age": "29.0",
+          "Height": "195.0",
+          "Weight": "99.0",
+          "Team": "Netherlands",
+          "NOC": "NED",
+          "Games": "2008 Summer",
+          "Year": "2008",
+          "Season": "Summer",
+          "City": "Beijing",
+          "Sport": "Rowing",
+          "Event": "Rowing Men's Coxless Fours",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "NED",
+          "sport": "Rowing",
+          "event": "Rowing Men's Coxed Eights",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Jan-Willem Gabriëls",
+          "rawTeam": "Netherlands",
+          "path": "public/results/2004-summer-rowing-v1.json"
+        },
+        {
+          "year": "2008",
+          "season": "Summer",
+          "noc": "NED",
+          "sport": "Rowing",
+          "event": "Rowing Men's Coxless Fours",
+          "medal": "",
+          "rank": 8,
+          "status": "OK",
+          "certifiedName": "Jan-Willem Gabriëls",
+          "rawTeam": "Netherlands",
+          "path": "public/results/2008-summer-rowing-v1.json"
+        }
+      ],
+      "evidence": "Netherlands rowing federation verifies exact diaeresis and Athens 2004 men's eight silver; World Rowing verifies DOB and Beijing 2008 four B-final second place (overall eighth), time 6:06.37. Olympedia and Wikidata direct P8286/DOB agree. Preserve both exact historic Netherlands rows; raw weight is not edited.",
+      "sources": [
+        "https://www.olympedia.org/athletes/104471",
+        "https://www.wikidata.org/wiki/Q2331474",
+        "https://worldrowing.com/athlete/15460",
+        "https://storage.knrb.nl/2016/10/Olympische-medaillewinnaars-1900-2016-3.pdf#page=3"
+      ]
+    },
+    {
+      "id": "8024",
+      "original": "Franois Barouh",
+      "name": "François Barouh",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q3083904",
+      "olympediaId": "9594",
+      "dob": "1955-01-16",
+      "aliases": [
+        "Franois Barouh",
+        "Francois Barouh"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "François Barouh"
+        },
+        {
+          "lang": "en",
+          "title": "François Barouh"
+        },
+        {
+          "lang": "fr",
+          "title": "François Barouh"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "FRA",
+          "Canoeing",
+          1
+        ],
+        [
+          "1984",
+          "Summer",
+          "FRA",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "8024",
+          "Name": "Franois Barouh",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "186.0",
+          "Weight": "80.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "8024",
+          "Name": "Franois Barouh",
+          "Sex": "M",
+          "Age": "29.0",
+          "Height": "186.0",
+          "Weight": "80.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1984 Summer",
+          "Year": "1984",
+          "Season": "Summer",
+          "City": "Los Angeles",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "medal": "",
+          "rank": 6,
+          "status": "OK",
+          "certifiedName": "François Barouh",
+          "rawTeam": "France",
+          "path": "public/results/1980-summer-canoeing-v1.json"
+        },
+        {
+          "year": "1984",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "François Barouh",
+          "rawTeam": "France",
+          "path": "public/results/1984-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "1980 official report verifies sixth in K4 final, time 3:17.60; French Olympic Committee confirms François Barouh's 1984 K4 bronze, distinct from son Maxence. Athlete interview, Olympedia and direct Wikidata P8286/DOB agree. Preserve both precise France scope rows.",
+      "sources": [
+        "https://www.olympedia.org/athletes/9594",
+        "https://www.wikidata.org/wiki/Q3083904",
+        "https://www.secrets-du-kayak.org/blog/francois-barouh",
+        "https://digital.la84.org/digital/api/collection/p17103coll8/id/30856/download#page=189",
+        "https://www.equipedefrance.com/article/les-jeux-mediterraneens-de-tarente-2026-sont-ouverts"
+      ]
+    }
+  ],
+  "staleCases": [],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}
