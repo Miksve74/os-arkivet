@@ -1,0 +1,884 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1928-summer-football-v1.json": "d15a2f223c6e8f36864f86e7a66529a50cf9c710",
+    "public/results/1992-summer-cycling-v1.json": "c05b21379c1655e2373a97811d3e2fccadd657a0",
+    "public/results/1956-summer-football-v1.json": "0c6ff47d1a5e43b50b7d2403881c08e4f6fd4501",
+    "public/results/1992-summer-archery-v1.json": "50af5591e22edffa1f8c17fb03bf2b34ee7c541c",
+    "public/results/1996-summer-archery-v1.json": "31bccd80afe45e1f3902f9ac4f335d235f18ff2f",
+    "public/results/2000-summer-archery-v1.json": "9002b3d486e33610d7b9510a76a40d17758ffaae",
+    "public/results/1980-summer-judo-v1.json": "c6f45bca2b58facfa04f3e6b3ba0ff5697e2eb63",
+    "public/results/1984-summer-judo-v1.json": "b46f36115dd953a8ca3717eba59dbd44bb394fca",
+    "public/results/1988-summer-judo-v1.json": "5b244b9973d9b9cd47ad5d1d0241545e13d4e842",
+    "public/results/1936-summer-canoeing-v1.json": "ccc9845dfc1cd0597e8c902006f889a5fafa1500",
+    "public/results/1952-summer-hockey-v1.json": "725827096acd1e9d3895d1f80624fa36b8744671",
+    "public/results/1956-summer-hockey-v1.json": "36b5c62cc359cad73e8df9191be16ad7765faf3f"
+  },
+  "cases": [
+    {
+      "id": "13527",
+      "original": "Ren Borjas",
+      "name": "René Borjas",
+      "noc": "URU",
+      "nocs": [
+        "URU"
+      ],
+      "sport": "Football",
+      "qid": "Q2500080",
+      "olympediaId": "27652",
+      "dob": "1897-12-23",
+      "aliases": [
+        "Ren Borjas",
+        "Rene Borjas"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "René Borjas"
+        }
+      ],
+      "scopes": [
+        [
+          "1928",
+          "Summer",
+          "URU",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "13527",
+          "Name": "Ren Borjas",
+          "Sex": "M",
+          "Age": "30.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Uruguay",
+          "NOC": "URU",
+          "Games": "1928 Summer",
+          "Year": "1928",
+          "Season": "Summer",
+          "City": "Amsterdam",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1928",
+          "season": "Summer",
+          "noc": "URU",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "René Borjas",
+          "rawTeam": "Uruguay",
+          "path": "public/results/1928-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Uruguayan Football Association confirms the accented name and the 1928 Olympic gold campaign; Olympedia and Wikidata P8286 and P569 match. Disputed death date and birthplace omitted.",
+      "sources": [
+        "https://www.olympedia.org/athletes/27652",
+        "https://www.wikidata.org/wiki/Q2500080",
+        "https://www.auf.org.uy/rene-borjas/",
+        "https://www.auf.org.uy/juegos-olimpicos-1928/"
+      ]
+    },
+    {
+      "id": "14162",
+      "original": "Herv Boussard",
+      "name": "Hervé Boussard",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Cycling",
+      "qid": "Q1754630",
+      "olympediaId": "13697",
+      "dob": "1966-03-08",
+      "aliases": [
+        "Herv Boussard",
+        "Herve Boussard"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Hervé Boussard"
+        },
+        {
+          "lang": "en",
+          "title": "Hervé Boussard"
+        }
+      ],
+      "scopes": [
+        [
+          "1992",
+          "Summer",
+          "FRA",
+          "Cycling",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "14162",
+          "Name": "Herv Boussard",
+          "Sex": "M",
+          "Age": "26.0",
+          "Height": "185.0",
+          "Weight": "69.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1992 Summer",
+          "Year": "1992",
+          "Season": "Summer",
+          "City": "Barcelona",
+          "Sport": "Cycling",
+          "Event": "Cycling Men's 100 kilometres Team Time Trial",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1992",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Cycling",
+          "event": "Cycling Men's 100 kilometres Team Time Trial",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Hervé Boussard",
+          "rawTeam": "France",
+          "path": "public/results/1992-summer-cycling-v1.json"
+        }
+      ],
+      "evidence": "Contemporary municipal interview and obituary confirm the name and Barcelona 100km team time trial bronze. Exact O/WD DOB and P8286; disputed death day omitted.",
+      "sources": [
+        "https://www.olympedia.org/athletes/13697",
+        "https://www.wikidata.org/wiki/Q1754630",
+        "https://archives.aubervilliers.fr/Deces-d-un-ancien-P-tits-gars-d",
+        "https://archives.aubervilliers.fr/IMG/pdf/5c132_1992-09_opt_cle03f8c3.pdf#page=44"
+      ]
+    },
+    {
+      "id": "11639",
+      "original": "Ibrahim Biogradli",
+      "name": "Ibrahim Biogradlić",
+      "noc": "YUG",
+      "nocs": [
+        "YUG"
+      ],
+      "sport": "Football",
+      "qid": "Q5488242",
+      "olympediaId": "27876",
+      "dob": "1931-03-08",
+      "aliases": [
+        "Ibrahim Biogradli",
+        "Ibrahim Biogradlic",
+        "Ibro Biogradlić"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Ibrahim Biogradlić"
+        },
+        {
+          "lang": "en",
+          "title": "Ibrahim Biogradlić"
+        },
+        {
+          "lang": "no",
+          "title": "Ibrahim Biogradlić"
+        }
+      ],
+      "scopes": [
+        [
+          "1956",
+          "Summer",
+          "YUG",
+          "Football",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "11639",
+          "Name": "Ibrahim Biogradli",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Yugoslavia",
+          "NOC": "YUG",
+          "Games": "1956 Summer",
+          "Year": "1956",
+          "Season": "Summer",
+          "City": "Melbourne",
+          "Sport": "Football",
+          "Event": "Football Men's Football",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1956",
+          "season": "Summer",
+          "noc": "YUG",
+          "sport": "Football",
+          "event": "Football Men's Football",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Ibrahim Biogradlić",
+          "rawTeam": "Yugoslavia",
+          "path": "public/results/1956-summer-football-v1.json"
+        }
+      ],
+      "evidence": "Official Melbourne report, Croatian Olympians association and club commemoration confirm the historical YUG football silver and identity. Exact O/WD DOB and P8286; do not infer club appearance totals.",
+      "sources": [
+        "https://www.olympedia.org/athletes/27876",
+        "https://www.wikidata.org/wiki/Q5488242",
+        "https://www.olimpijci.hr/uploads/files/Kovaci_hrvatskih_olimpijskih_odlicja.pdf#page=11",
+        "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1956/ENG/1956-RO-S-Melbourne_VI.pdf#page=8"
+      ]
+    },
+    {
+      "id": "35971",
+      "original": "Sbastien Flte",
+      "name": "Sébastien Flute",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Archery",
+      "qid": "Q1311057",
+      "olympediaId": "471",
+      "dob": "1972-03-25",
+      "aliases": [
+        "Sbastien Flte",
+        "Sébastien Flûte",
+        "Sebastien Flute",
+        "Seb Flute"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Sébastien Flute"
+        },
+        {
+          "lang": "en",
+          "title": "Sébastien Flute"
+        },
+        {
+          "lang": "no",
+          "title": "Sébastien Flute"
+        }
+      ],
+      "scopes": [
+        [
+          "1992",
+          "Summer",
+          "FRA",
+          "Archery",
+          2
+        ],
+        [
+          "1996",
+          "Summer",
+          "FRA",
+          "Archery",
+          2
+        ],
+        [
+          "2000",
+          "Summer",
+          "FRA",
+          "Archery",
+          2
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1992 Summer",
+          "Year": "1992",
+          "Season": "Summer",
+          "City": "Barcelona",
+          "Sport": "Archery",
+          "Event": "Archery Men's Individual",
+          "Medal": "Gold"
+        },
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1992 Summer",
+          "Year": "1992",
+          "Season": "Summer",
+          "City": "Barcelona",
+          "Sport": "Archery",
+          "Event": "Archery Men's Team",
+          "Medal": ""
+        },
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Archery",
+          "Event": "Archery Men's Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Archery",
+          "Event": "Archery Men's Team",
+          "Medal": ""
+        },
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Archery",
+          "Event": "Archery Men's Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "35971",
+          "Name": "Sbastien Flte",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "170.0",
+          "Weight": "58.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Archery",
+          "Event": "Archery Men's Team",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1992",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Individual",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/1992-summer-archery-v1.json"
+        },
+        {
+          "year": "1992",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Team",
+          "medal": "",
+          "rank": 4,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/1992-summer-archery-v1.json"
+        },
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Individual",
+          "medal": "",
+          "rank": 39,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/1996-summer-archery-v1.json"
+        },
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Team",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/1996-summer-archery-v1.json"
+        },
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Individual",
+          "medal": "",
+          "rank": 8,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/2000-summer-archery-v1.json"
+        },
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Archery",
+          "event": "Archery Men's Team",
+          "medal": "",
+          "rank": 11,
+          "status": "OK",
+          "certifiedName": "Sébastien Flûte",
+          "rawTeam": "France",
+          "path": "public/results/2000-summer-archery-v1.json"
+        }
+      ],
+      "evidence": "World Archery, French federation, athlete's own site and Olympic Museum corroborate preferred surname Flute. Cert/O alternate Flûte retained exactly as alias; six FRA Archery rows for 1992, 1996, 2000, no medal/status changes.",
+      "sources": [
+        "https://www.olympedia.org/athletes/471",
+        "https://www.wikidata.org/wiki/Q1311057",
+        "https://www.ffta.fr/paris-2024/histoire-du-tir-a-larc-aux-jeux/les-archers-m%C3%A9daill%C3%A9s",
+        "https://www.worldarchery.sport/news/139145/best-olympic-archers-all-time-12-sebastien-flute",
+        "https://www.worldarchery.sport/fr/news/201890/champion-olympique-sebastien-flute-rejoint-lequipe-du-centre-dexcellence",
+        "https://sebastienflute.com/fr/fullstory-fr/"
+      ]
+    },
+    {
+      "id": "18385",
+      "original": "Wlter Carmona",
+      "name": "Walter Carmona",
+      "noc": "BRA",
+      "nocs": [
+        "BRA"
+      ],
+      "sport": "Judo",
+      "qid": "Q7964514",
+      "olympediaId": "33556",
+      "dob": "1957-06-21",
+      "aliases": [
+        "Wlter Carmona",
+        "Wálter Carmona"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Walter Carmona"
+        },
+        {
+          "lang": "en",
+          "title": "Walter Carmona"
+        },
+        {
+          "lang": "no",
+          "title": "Walter Carmona"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "BRA",
+          "Judo",
+          2
+        ],
+        [
+          "1984",
+          "Summer",
+          "BRA",
+          "Judo",
+          1
+        ],
+        [
+          "1988",
+          "Summer",
+          "BRA",
+          "Judo",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "18385",
+          "Name": "Wlter Carmona",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "183.0",
+          "Weight": "86.0",
+          "Team": "Brazil",
+          "NOC": "BRA",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Judo",
+          "Event": "Judo Men's Middleweight",
+          "Medal": ""
+        },
+        {
+          "ID": "18385",
+          "Name": "Wlter Carmona",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "183.0",
+          "Weight": "86.0",
+          "Team": "Brazil",
+          "NOC": "BRA",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Judo",
+          "Event": "Judo Men's Open Class",
+          "Medal": ""
+        },
+        {
+          "ID": "18385",
+          "Name": "Wlter Carmona",
+          "Sex": "M",
+          "Age": "27.0",
+          "Height": "183.0",
+          "Weight": "86.0",
+          "Team": "Brazil",
+          "NOC": "BRA",
+          "Games": "1984 Summer",
+          "Year": "1984",
+          "Season": "Summer",
+          "City": "Los Angeles",
+          "Sport": "Judo",
+          "Event": "Judo Men's Middleweight",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "18385",
+          "Name": "Wlter Carmona",
+          "Sex": "M",
+          "Age": "31.0",
+          "Height": "183.0",
+          "Weight": "86.0",
+          "Team": "Brazil",
+          "NOC": "BRA",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Judo",
+          "Event": "Judo Men's Middleweight",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "noc": "BRA",
+          "sport": "Judo",
+          "event": "Judo Men's Middleweight",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Wálter Carmona",
+          "rawTeam": "Brazil",
+          "path": "public/results/1980-summer-judo-v1.json"
+        },
+        {
+          "year": "1980",
+          "season": "Summer",
+          "noc": "BRA",
+          "sport": "Judo",
+          "event": "Judo Men's Open Class",
+          "medal": "",
+          "rank": 10,
+          "status": "OK",
+          "certifiedName": "Wálter Carmona",
+          "rawTeam": "Brazil",
+          "path": "public/results/1980-summer-judo-v1.json"
+        },
+        {
+          "year": "1984",
+          "season": "Summer",
+          "noc": "BRA",
+          "sport": "Judo",
+          "event": "Judo Men's Middleweight",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Wálter Carmona",
+          "rawTeam": "Brazil",
+          "path": "public/results/1984-summer-judo-v1.json"
+        },
+        {
+          "year": "1988",
+          "season": "Summer",
+          "noc": "BRA",
+          "sport": "Judo",
+          "event": "Judo Men's Middleweight",
+          "medal": "",
+          "rank": 13,
+          "status": "OK",
+          "certifiedName": "Wálter Carmona",
+          "rawTeam": "Brazil",
+          "path": "public/results/1988-summer-judo-v1.json"
+        }
+      ],
+      "evidence": "Brazilian NOC first-hand interview and IJF use preferred Walter Carmona; exact alternate Wálter preserved. Four BRA judo rows, three Olympic editions.",
+      "sources": [
+        "https://www.olympedia.org/athletes/33556",
+        "https://www.wikidata.org/wiki/Q7964514",
+        "https://www.cob.org.br/eventos/hall-da-fama/walter-carmona",
+        "https://www.cob.org.br/time-brasil/medalhistas-olimpicos/walter-carmona",
+        "https://www.ijf.org/judoka/53756/results?results_rank_group=all"
+      ]
+    },
+    {
+      "id": "17657",
+      "original": "Helmut Cmmerer",
+      "name": "Helmut Cämmerer",
+      "noc": "GER",
+      "nocs": [
+        "GER"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q215377",
+      "olympediaId": "9900",
+      "dob": "1911-05-05",
+      "aliases": [
+        "Helmut Cmmerer",
+        "Helmut Cammerer"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Helmut Cämmerer"
+        },
+        {
+          "lang": "no",
+          "title": "Helmut Cämmerer"
+        }
+      ],
+      "scopes": [
+        [
+          "1936",
+          "Summer",
+          "GER",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "17657",
+          "Name": "Helmut Cmmerer",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1936 Summer",
+          "Year": "1936",
+          "Season": "Summer",
+          "City": "Berlin",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Kayak Singles, 1,000 metres",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1936",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Singles, 1,000 metres",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Helmut Cämmerer",
+          "rawTeam": "Germany",
+          "path": "public/results/1936-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "German NOC and ICF official report confirm the 1936 kayak 1000m silver, Olympic original report and exact O/WD agree. No result or time changes.",
+      "sources": [
+        "https://www.olympedia.org/athletes/9900",
+        "https://www.wikidata.org/wiki/Q215377",
+        "https://www.teamdeutschland.de/sportarten/details/kanu-rennsport",
+        "https://www.canoeicf.com/sites/default/files/1936_berlin_canoe.pdf#page=2"
+      ]
+    },
+    {
+      "id": "14952",
+      "original": "Gnther Brennecke",
+      "name": "Günther Brennecke",
+      "noc": "GER",
+      "nocs": [
+        "GER"
+      ],
+      "sport": "Hockey",
+      "qid": "Q1561374",
+      "olympediaId": "18965",
+      "dob": "1927-01-13",
+      "aliases": [
+        "Gnther Brennecke",
+        "Gunther Brennecke",
+        "Günter Brennecke"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Günther Brennecke"
+        },
+        {
+          "lang": "en",
+          "title": "Günther Brennecke"
+        },
+        {
+          "lang": "no",
+          "title": "Günther Brennecke"
+        }
+      ],
+      "scopes": [
+        [
+          "1952",
+          "Summer",
+          "GER",
+          "Hockey",
+          1
+        ],
+        [
+          "1956",
+          "Summer",
+          "GER",
+          "Hockey",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "14952",
+          "Name": "Gnther Brennecke",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1952 Summer",
+          "Year": "1952",
+          "Season": "Summer",
+          "City": "Helsinki",
+          "Sport": "Hockey",
+          "Event": "Hockey Men's Hockey",
+          "Medal": ""
+        },
+        {
+          "ID": "14952",
+          "Name": "Gnther Brennecke",
+          "Sex": "M",
+          "Age": "29.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1956 Summer",
+          "Year": "1956",
+          "Season": "Summer",
+          "City": "Melbourne",
+          "Sport": "Hockey",
+          "Event": "Hockey Men's Hockey",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1952",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Günther Brennecke",
+          "rawTeam": "Germany",
+          "path": "public/results/1952-summer-hockey-v1.json"
+        },
+        {
+          "year": "1956",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Hockey",
+          "event": "Hockey Men's Hockey",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Günther Brennecke",
+          "rawTeam": "Germany",
+          "path": "public/results/1956-summer-hockey-v1.json"
+        }
+      ],
+      "evidence": "German NOC official handbook, state sports association and contemporary source match the 1952 and 1956 hockey player; use NOC name, retain alternate Günter. Historical GER NOC preserved.",
+      "sources": [
+        "https://www.olympedia.org/athletes/18965",
+        "https://www.wikidata.org/wiki/Q1561374",
+        "https://cdn.dosb.de/user_upload/Leistungssport/Dokumente/London2012_DOSB_Mannschaftsbroschuere.pdf#page=47",
+        "https://bc.wbp.lodz.pl/Content/111194/GlosRobotniczy1952nr170_z.pdf#page=4",
+        "https://www.lsb-niedersachsen.de/fileadmin/daten/dokumente/Leistungssport/Olympische_und_Paralympische_Spiele_1952-2022.pdf#page=1"
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}
