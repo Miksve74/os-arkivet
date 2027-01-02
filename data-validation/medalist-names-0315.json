@@ -1,0 +1,778 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1932-summer-athletics-v1.json": "da5cd17bab760198708599dcf65938f95d4bb34c",
+    "public/results/1936-summer-athletics-v1.json": "c664f98c66f5e5035a4b7b114406067819ac5293",
+    "public/results/1980-summer-shooting-v1.json": "ed409e1e70dee2e3c0f9188d350914966f5165a6",
+    "public/results/1988-summer-shooting-v1.json": "ae3486e5adb09746c3f0bbb99650bfdcc319bde4",
+    "public/results/1992-summer-shooting-v1.json": "c6a345ae300bab8a1073501d027b674b26a2a5b0",
+    "public/results/1996-summer-shooting-v1.json": "824a41efb37d1c817efc6985beb9f8041c4c96f6",
+    "public/results/2004-summer-boxing-v1.json": "2c1fb609ae8232872359b8d81e780e8f2280aafb",
+    "public/results/2008-summer-boxing-v1.json": "c55e07b157efb3fcd656b7c54e7b76c6b7f8fea3",
+    "public/results/1912-summer-shooting-v1.json": "2fe6a42619a79f654ace4700c63f42f335ede180",
+    "public/results/2016-summer-equestrianism-v1.json": "7d03d9f8e7058108421198a42a9d479286ac2474",
+    "public/results/2020-summer-equestrianism-v1.json": "291f02dc767abeb0313282e874126ceb8a0b56c2"
+  },
+  "cases": [
+    {
+      "id": "24982",
+      "original": "Jnis Dli",
+      "name": "Jānis Daliņš",
+      "noc": "LAT",
+      "nocs": [
+        "LAT"
+      ],
+      "sport": "Athletics",
+      "qid": "Q946328",
+      "olympediaId": "73076",
+      "dob": "1904-11-05",
+      "aliases": [
+        "Jnis Dli",
+        "Jānis Dāliņš",
+        "Janis Dalins"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Jānis Daliņš"
+        }
+      ],
+      "scopes": [
+        [
+          "1932",
+          "Summer",
+          "LAT",
+          "Athletics",
+          1
+        ],
+        [
+          "1936",
+          "Summer",
+          "LAT",
+          "Athletics",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "24982",
+          "Name": "Jnis Dli",
+          "Sex": "M",
+          "Age": "27.0",
+          "Height": "180.0",
+          "Weight": "",
+          "Team": "Latvia",
+          "NOC": "LAT",
+          "Games": "1932 Summer",
+          "Year": "1932",
+          "Season": "Summer",
+          "City": "Los Angeles",
+          "Sport": "Athletics",
+          "Event": "Athletics Men's 50 kilometres Walk",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "24982",
+          "Name": "Jnis Dli",
+          "Sex": "M",
+          "Age": "31.0",
+          "Height": "180.0",
+          "Weight": "",
+          "Team": "Latvia",
+          "NOC": "LAT",
+          "Games": "1936 Summer",
+          "Year": "1936",
+          "Season": "Summer",
+          "City": "Berlin",
+          "Sport": "Athletics",
+          "Event": "Athletics Men's 50 kilometres Walk",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1932",
+          "season": "Summer",
+          "noc": "LAT",
+          "sport": "Athletics",
+          "event": "Athletics Men's 50 kilometres Walk",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Jānis Dāliņš",
+          "rawTeam": "Latvia",
+          "path": "public/results/1932-summer-athletics-v1.json"
+        },
+        {
+          "year": "1936",
+          "season": "Summer",
+          "noc": "LAT",
+          "sport": "Athletics",
+          "event": "Athletics Men's 50 kilometres Walk",
+          "medal": "",
+          "rank": null,
+          "status": "DNF",
+          "certifiedName": "Jānis Dāliņš",
+          "rawTeam": "Latvia",
+          "path": "public/results/1936-summer-athletics-v1.json"
+        }
+      ],
+      "evidence": "Latvian NOC and National Encyclopedia confirm native short-a surname, exact DOB and both Olympic editions. Preserve certified alternate Dāliņš and 1936 DNF. Olympedia and WD P8286 agree.",
+      "sources": [
+        "https://www.olympedia.org/athletes/73076",
+        "https://www.wikidata.org/wiki/Q946328",
+        "https://abc.olimpiade.lv/web/athlete/detail?id=24",
+        "https://enciklopedija.lv/skirklis/60350"
+      ]
+    },
+    {
+      "id": "25124",
+      "original": "Jrg Damme",
+      "name": "Jörg Damme",
+      "noc": "GDR",
+      "nocs": [
+        "GDR",
+        "GER"
+      ],
+      "sport": "Shooting",
+      "qid": "Q1715278",
+      "olympediaId": "42521",
+      "dob": "1959-05-09",
+      "aliases": [
+        "Jrg Damme",
+        "Joerg Damme"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Jörg Damme"
+        }
+      ],
+      "scopes": [
+        [
+          "1980",
+          "Summer",
+          "GDR",
+          "Shooting",
+          1
+        ],
+        [
+          "1988",
+          "Summer",
+          "GDR",
+          "Shooting",
+          1
+        ],
+        [
+          "1992",
+          "Summer",
+          "GER",
+          "Shooting",
+          1
+        ],
+        [
+          "1996",
+          "Summer",
+          "GER",
+          "Shooting",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "25124",
+          "Name": "Jrg Damme",
+          "Sex": "M",
+          "Age": "21.0",
+          "Height": "190.0",
+          "Weight": "104.0",
+          "Team": "East Germany",
+          "NOC": "GDR",
+          "Games": "1980 Summer",
+          "Year": "1980",
+          "Season": "Summer",
+          "City": "Moskva",
+          "Sport": "Shooting",
+          "Event": "Shooting Mixed Trap",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "25124",
+          "Name": "Jrg Damme",
+          "Sex": "M",
+          "Age": "29.0",
+          "Height": "190.0",
+          "Weight": "104.0",
+          "Team": "East Germany",
+          "NOC": "GDR",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Shooting",
+          "Event": "Shooting Mixed Trap",
+          "Medal": ""
+        },
+        {
+          "ID": "25124",
+          "Name": "Jrg Damme",
+          "Sex": "M",
+          "Age": "33.0",
+          "Height": "190.0",
+          "Weight": "104.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1992 Summer",
+          "Year": "1992",
+          "Season": "Summer",
+          "City": "Barcelona",
+          "Sport": "Shooting",
+          "Event": "Shooting Mixed Trap",
+          "Medal": ""
+        },
+        {
+          "ID": "25124",
+          "Name": "Jrg Damme",
+          "Sex": "M",
+          "Age": "37.0",
+          "Height": "190.0",
+          "Weight": "104.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "1996 Summer",
+          "Year": "1996",
+          "Season": "Summer",
+          "City": "Atlanta",
+          "Sport": "Shooting",
+          "Event": "Shooting Men's Trap",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1980",
+          "season": "Summer",
+          "noc": "GDR",
+          "sport": "Shooting",
+          "event": "Shooting Mixed Trap",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Jörg Damme",
+          "rawTeam": "East Germany",
+          "path": "public/results/1980-summer-shooting-v1.json"
+        },
+        {
+          "year": "1988",
+          "season": "Summer",
+          "noc": "GDR",
+          "sport": "Shooting",
+          "event": "Shooting Mixed Trap",
+          "medal": "",
+          "rank": 15,
+          "status": "OK",
+          "certifiedName": "Jrg Damme",
+          "rawTeam": "East Germany",
+          "path": "public/results/1988-summer-shooting-v1.json"
+        },
+        {
+          "year": "1992",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Shooting",
+          "event": "Shooting Mixed Trap",
+          "medal": "",
+          "rank": 4,
+          "status": "OK",
+          "certifiedName": "Jrg Damme",
+          "rawTeam": "Germany",
+          "path": "public/results/1992-summer-shooting-v1.json"
+        },
+        {
+          "year": "1996",
+          "season": "Summer",
+          "noc": "GER",
+          "sport": "Shooting",
+          "event": "Shooting Men's Trap",
+          "medal": "",
+          "rank": 20,
+          "status": "OK",
+          "certifiedName": "Jrg Damme",
+          "rawTeam": "Germany",
+          "path": "public/results/1996-summer-shooting-v1.json"
+        }
+      ],
+      "evidence": "ISSF confirms exact DOB and all four ranks and scores, DSB confirms preferred name and Moscow bronze, historical GDR then GER scope. Preserve literal raw-name certificate variants.",
+      "sources": [
+        "https://www.olympedia.org/athletes/42521",
+        "https://www.wikidata.org/wiki/Q1715278",
+        "https://www.dsb.de/schiesssport/sport/leistungssport/olympische-spiele/hall-of-fame",
+        "https://www.issf-sports.org/athletes/SHGERM0905195901"
+      ]
+    },
+    {
+      "id": "28862",
+      "original": "Khdafi Djelkhir",
+      "name": "Khedafi Djelkhir",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Boxing",
+      "qid": "Q935278",
+      "olympediaId": "106208",
+      "dob": "1983-10-26",
+      "aliases": [
+        "Khdafi Djelkhir",
+        "Khédafi Djelkhir"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Khedafi Djelkhir"
+        },
+        {
+          "lang": "en",
+          "title": "Khedafi Djelkhir"
+        },
+        {
+          "lang": "no",
+          "title": "Khedafi Djelkhir"
+        }
+      ],
+      "scopes": [
+        [
+          "2004",
+          "Summer",
+          "FRA",
+          "Boxing",
+          1
+        ],
+        [
+          "2008",
+          "Summer",
+          "FRA",
+          "Boxing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "28862",
+          "Name": "Khdafi Djelkhir",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "164.0",
+          "Weight": "57.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Boxing",
+          "Event": "Boxing Men's Featherweight",
+          "Medal": ""
+        },
+        {
+          "ID": "28862",
+          "Name": "Khdafi Djelkhir",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "164.0",
+          "Weight": "57.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2008 Summer",
+          "Year": "2008",
+          "Season": "Summer",
+          "City": "Beijing",
+          "Sport": "Boxing",
+          "Event": "Boxing Men's Featherweight",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Boxing",
+          "event": "Boxing Men's Featherweight",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Khédafi Djelkhir",
+          "rawTeam": "France",
+          "path": "public/results/2004-summer-boxing-v1.json"
+        },
+        {
+          "year": "2008",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Boxing",
+          "event": "Boxing Men's Featherweight",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Khédafi Djelkhir",
+          "rawTeam": "France",
+          "path": "public/results/2008-summer-boxing-v1.json"
+        }
+      ],
+      "evidence": "NOC official name Khedafi and exact DOB; federation first-hand interview confirms Athens and Beijing, also uses Khédafi spelling. Preserve certificate alternate, no Rio participation inferred.",
+      "sources": [
+        "https://www.olympedia.org/athletes/106208",
+        "https://www.wikidata.org/wiki/Q935278",
+        "https://www.equipedefrance.com/athlete/khedafi-djelkhir",
+        "https://www.ffboxe.com/djelkhir-je-veux-etre-le-meilleur-a-rio/"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "13798",
+      "canonicalId": "13798",
+      "name": "Erik Boström",
+      "qid": "Q3431739",
+      "olympediaId": "44156",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "13798"
+      ],
+      "rawRows": [
+        {
+          "ID": "13798",
+          "Name": "Erik Bostrm",
+          "Sex": "M",
+          "Age": "42.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Sweden",
+          "NOC": "SWE",
+          "Games": "1912 Summer",
+          "Year": "1912",
+          "Season": "Summer",
+          "City": "Stockholm",
+          "Sport": "Shooting",
+          "Event": "Shooting Men's Dueling Pistol, 30 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "13798",
+          "Name": "Erik Bostrm",
+          "Sex": "M",
+          "Age": "42.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Sweden",
+          "NOC": "SWE",
+          "Games": "1912 Summer",
+          "Year": "1912",
+          "Season": "Summer",
+          "City": "Stockholm",
+          "Sport": "Shooting",
+          "Event": "Shooting Men's Free Pistol, 50 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "13798",
+          "Name": "Erik Bostrm",
+          "Sex": "M",
+          "Age": "42.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Sweden",
+          "NOC": "SWE",
+          "Games": "1912 Summer",
+          "Year": "1912",
+          "Season": "Summer",
+          "City": "Stockholm",
+          "Sport": "Shooting",
+          "Event": "Shooting Men's Free Pistol, 50 metres, Team",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "13798",
+          "Name": "Erik Bostrm",
+          "Sex": "M",
+          "Age": "42.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Sweden",
+          "NOC": "SWE",
+          "Games": "1912 Summer",
+          "Year": "1912",
+          "Season": "Summer",
+          "City": "Stockholm",
+          "Sport": "Shooting",
+          "Event": "Shooting Men's Small-Bore Rifle, Any Position, 50 metres",
+          "Medal": ""
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "13798",
+          "name": "Erik Boström",
+          "sex": "M",
+          "age": "42.0",
+          "height": "",
+          "weight": "",
+          "team": "Sweden",
+          "noc": "SWE",
+          "games": "1912 Summer",
+          "year": "1912",
+          "season": "Summer",
+          "city": "Stockholm",
+          "sport": "Shooting",
+          "event": "Shooting Men's Dueling Pistol, 30 metres",
+          "medal": "",
+          "originalName": "Erik Bostrm",
+          "nameAliases": [
+            "Erik Bostrm"
+          ]
+        },
+        {
+          "id": "13798",
+          "name": "Erik Boström",
+          "sex": "M",
+          "age": "42.0",
+          "height": "",
+          "weight": "",
+          "team": "Sweden",
+          "noc": "SWE",
+          "games": "1912 Summer",
+          "year": "1912",
+          "season": "Summer",
+          "city": "Stockholm",
+          "sport": "Shooting",
+          "event": "Shooting Men's Free Pistol, 50 metres",
+          "medal": "",
+          "originalName": "Erik Bostrm",
+          "nameAliases": [
+            "Erik Bostrm"
+          ]
+        },
+        {
+          "id": "13798",
+          "name": "Erik Boström",
+          "sex": "M",
+          "age": "42.0",
+          "height": "",
+          "weight": "",
+          "team": "Sweden",
+          "noc": "SWE",
+          "games": "1912 Summer",
+          "year": "1912",
+          "season": "Summer",
+          "city": "Stockholm",
+          "sport": "Shooting",
+          "event": "Shooting Men's Free Pistol, 50 metres, Team",
+          "medal": "Silver",
+          "originalName": "Erik Bostrm",
+          "nameAliases": [
+            "Erik Bostrm"
+          ]
+        },
+        {
+          "id": "13798",
+          "name": "Erik Boström",
+          "sex": "M",
+          "age": "42.0",
+          "height": "",
+          "weight": "",
+          "team": "Sweden",
+          "noc": "SWE",
+          "games": "1912 Summer",
+          "year": "1912",
+          "season": "Summer",
+          "city": "Stockholm",
+          "sport": "Shooting",
+          "event": "Shooting Men's Small-Bore Rifle, Any Position, 50 metres",
+          "medal": "",
+          "originalName": "Erik Bostrm",
+          "nameAliases": [
+            "Erik Bostrm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27912",
+      "canonicalId": "27912",
+      "name": "Daniel Deußer",
+      "qid": "Q1160440",
+      "olympediaId": "134153",
+      "status": "verified_existing_identity_merge",
+      "members": [
+        "27912",
+        "137938"
+      ],
+      "rawRows": [
+        {
+          "ID": "27912",
+          "Name": "Daniel Deuer",
+          "Sex": "M",
+          "Age": "34.0",
+          "Height": "190.0",
+          "Weight": "76.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "27912",
+          "Name": "Daniel Deuer",
+          "Sex": "M",
+          "Age": "34.0",
+          "Height": "190.0",
+          "Weight": "76.0",
+          "Team": "Germany",
+          "NOC": "GER",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Mixed Jumping, Team",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "137938",
+          "Name": "Daniel Deußer",
+          "Sex": "M",
+          "Age": "38.0",
+          "Height": "190.0",
+          "Weight": "76.0",
+          "Team": "GER",
+          "NOC": "GER",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Equestrianism",
+          "Event": "Equestrian Jumping Individual, Open",
+          "Medal": ""
+        },
+        {
+          "ID": "137938",
+          "Name": "Daniel Deußer",
+          "Sex": "M",
+          "Age": "38.0",
+          "Height": "190.0",
+          "Weight": "76.0",
+          "Team": "",
+          "NOC": "",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Equestrianism",
+          "Event": "Equestrian Jumping Team, Open",
+          "Medal": ""
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "27912",
+          "name": "Daniel Deußer",
+          "sex": "M",
+          "age": "34.0",
+          "height": "190.0",
+          "weight": "76.0",
+          "team": "Germany",
+          "noc": "GER",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Individual",
+          "medal": "",
+          "canonicalAthleteId": "27912",
+          "originalName": "Daniel Deuer",
+          "nameAliases": [
+            "Daniel Deußer",
+            "Daniel Deuer"
+          ]
+        },
+        {
+          "id": "27912",
+          "name": "Daniel Deußer",
+          "sex": "M",
+          "age": "34.0",
+          "height": "190.0",
+          "weight": "76.0",
+          "team": "Germany",
+          "noc": "GER",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Mixed Jumping, Team",
+          "medal": "Bronze",
+          "canonicalAthleteId": "27912",
+          "originalName": "Daniel Deuer",
+          "nameAliases": [
+            "Daniel Deußer",
+            "Daniel Deuer"
+          ]
+        },
+        {
+          "id": "137938",
+          "name": "Daniel Deußer",
+          "sex": "M",
+          "age": "38.0",
+          "height": "190.0",
+          "weight": "76.0",
+          "team": "GER",
+          "noc": "GER",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Equestrianism",
+          "event": "Equestrian Jumping Individual, Open",
+          "medal": "",
+          "canonicalAthleteId": "27912",
+          "originalName": "Daniel Deußer",
+          "nameAliases": [
+            "Daniel Deußer",
+            "Daniel Deuer"
+          ]
+        },
+        {
+          "id": "137938",
+          "name": "Daniel Deußer",
+          "sex": "M",
+          "age": "38.0",
+          "height": "190.0",
+          "weight": "76.0",
+          "team": "",
+          "noc": "",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Equestrianism",
+          "event": "Equestrian Jumping Team, Open",
+          "medal": "",
+          "canonicalAthleteId": "27912",
+          "originalName": "Daniel Deußer",
+          "nameAliases": [
+            "Daniel Deußer",
+            "Daniel Deuer"
+          ]
+        }
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

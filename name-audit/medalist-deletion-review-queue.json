@@ -9193,7 +9193,7 @@
     {
       "id": "13798",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "already_corrected_this_batch",
       "matches": [
         {
           "original": "Erik Bostrm",
@@ -9207,7 +9207,16 @@
           "supplement": "public/results/1912-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51572"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Erik Boström",
+        "canonicalId": "13798",
+        "source": "https://www.olympedia.org/athletes/44156",
+        "independentSource": "https://sok.se/idrottare/idrottare/e/erik-bostrom.html",
+        "scope": "Existing exact correction verified in complete live archive and immutable raw scope; diagnostic queue reconciliation only.",
+        "resultDiscrepancyHold": "Individual free pistol score: official SOK 468, certified 443; retain immutable certificate, no result change."
+      }
     },
     {
       "id": "13806",
@@ -10437,7 +10446,7 @@
     {
       "id": "24982",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jnis Dli",
@@ -10451,12 +10460,19 @@
           "supplement": "public/results/1932-summer-athletics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/58015"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jānis Daliņš",
+        "source": "https://www.olympedia.org/athletes/73076",
+        "independentSource": "https://abc.olimpiade.lv/web/athlete/detail?id=24",
+        "scope": "Latvian NOC and National Encyclopedia confirm native short-a surname, exact DOB and both Olympic editions. Preserve certified alternate Dāliņš and 1936 DNF. Olympedia and WD P8286 agree."
+      }
     },
     {
       "id": "25124",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Jrg Damme",
@@ -10470,7 +10486,14 @@
           "supplement": "public/results/1980-summer-shooting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/51755"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Jörg Damme",
+        "source": "https://www.olympedia.org/athletes/42521",
+        "independentSource": "https://www.dsb.de/schiesssport/sport/leistungssport/olympische-spiele/hall-of-fame",
+        "scope": "ISSF confirms exact DOB and all four ranks and scores, DSB confirms preferred name and Moscow bronze, historical GDR then GER scope. Preserve literal raw-name certificate variants."
+      }
     },
     {
       "id": "25265",
@@ -10565,7 +10588,7 @@
     {
       "id": "27912",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_existing_identity_merge",
       "matches": [
         {
           "original": "Daniel Deuer",
@@ -10579,7 +10602,15 @@
           "supplement": "public/results/2016-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/358444"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Daniel Deußer",
+        "canonicalId": "27912",
+        "source": "https://www.olympedia.org/athletes/134153",
+        "independentSource": "https://www.teamdeutschland.de/team/details/daniel-deusser",
+        "scope": "Existing exact correction verified in complete live archive and immutable raw scope; diagnostic queue reconciliation only."
+      }
     },
     {
       "id": "27939",
@@ -10610,7 +10641,7 @@
     {
       "id": "28862",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Khdafi Djelkhir",
@@ -10624,7 +10655,14 @@
           "supplement": "public/results/2008-summer-boxing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/258310"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Khedafi Djelkhir",
+        "source": "https://www.olympedia.org/athletes/106208",
+        "independentSource": "https://www.equipedefrance.com/athlete/khedafi-djelkhir",
+        "scope": "NOC official name Khedafi and exact DOB; federation first-hand interview confirms Athens and Beijing, also uses Khédafi spelling. Preserve certificate alternate, no Rio participation inferred."
+      }
     },
     {
       "id": "29088",
@@ -21970,5 +22008,5 @@
       }
     }
   ],
-  "reviewedCount": 496
+  "reviewedCount": 501
 }
