@@ -691,12 +691,12 @@
     },
     "CRT": {
       "added": 0,
-      "attempts": 50,
+      "attempts": 51,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2027-01-01T22:26:52.468255+00:00",
+      "last_run": "2027-01-02T01:37:50.936731+00:00",
       "quality_version": 2,
       "raw_ids": 8,
       "reference_people": 0,
@@ -899,12 +899,12 @@
     },
     "EUN": {
       "added": 0,
-      "attempts": 57,
+      "attempts": 58,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2027-01-01T21:28:07.511321+00:00",
+      "last_run": "2027-01-02T01:37:50.936731+00:00",
       "quality_version": 2,
       "raw_ids": 604,
       "reference_people": 22,
@@ -1965,12 +1965,12 @@
     },
     "NFL": {
       "added": 0,
-      "attempts": 50,
+      "attempts": 51,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2027-01-01T22:26:52.468255+00:00",
+      "last_run": "2027-01-02T01:37:50.936731+00:00",
       "quality_version": 2,
       "raw_ids": 1,
       "reference_people": 0,
@@ -2251,12 +2251,12 @@
     },
     "ROT": {
       "added": 0,
-      "attempts": 50,
+      "attempts": 51,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2027-01-01T21:28:07.511321+00:00",
+      "last_run": "2027-01-02T01:37:50.936731+00:00",
       "quality_version": 2,
       "raw_ids": 10,
       "reference_people": 0,
@@ -2836,12 +2836,12 @@
     },
     "UNK": {
       "added": 0,
-      "attempts": 50,
+      "attempts": 51,
       "candidates": 0,
       "complete": false,
       "held": 0,
       "last_error": "insufficient unique reference persons",
-      "last_run": "2027-01-01T22:26:52.468255+00:00",
+      "last_run": "2027-01-02T01:37:50.936731+00:00",
       "quality_version": 2,
       "raw_ids": 2,
       "reference_people": 0,
@@ -3059,12 +3059,12 @@
   "last_batch": {
     "added": 0,
     "candidates": 0,
-    "created": "2027-01-01T22:57:28.697556+00:00",
+    "created": "2027-01-02T01:37:50.936731+00:00",
     "errors": [],
     "held": 0
   },
   "medalist_deletion_review": {
-    "independently_reviewed": 480,
+    "independently_reviewed": 486,
     "next_priority": [
       {
         "curatedEvidence": {
@@ -3118,29 +3118,6 @@
           "curatedPortrait": false,
           "verifiedQid": false
         },
-        "id": "7416",
-        "matches": [
-          {
-            "candidate": "Félix Balyu",
-            "event": "Football Men's Football",
-            "medal": "Gold",
-            "noc": "BEL",
-            "original": "Flix Balyu",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/33556",
-            "sport": "Football",
-            "supplement": "public/results/1920-summer-football-v1.json",
-            "year": "1920"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
         "id": "8024",
         "matches": [
           {
@@ -3154,29 +3131,6 @@
             "sport": "Canoeing",
             "supplement": "public/results/1984-summer-canoeing-v1.json",
             "year": "1984"
-          }
-        ],
-        "medalCount": 1
-      },
-      {
-        "curatedEvidence": {
-          "curatedBiographyEvidence": false,
-          "curatedPortrait": false,
-          "verifiedQid": false
-        },
-        "id": "8515",
-        "matches": [
-          {
-            "candidate": "Désiré Bastin",
-            "event": "Football Men's Football",
-            "medal": "Gold",
-            "noc": "BEL",
-            "original": "Dsir Bastin",
-            "season": "Summer",
-            "sourcePage": "https://www.olympedia.org/results/33556",
-            "sport": "Football",
-            "supplement": "public/results/1920-summer-football-v1.json",
-            "year": "1920"
           }
         ],
         "medalCount": 1
@@ -3295,11 +3249,57 @@
           }
         ],
         "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "10241",
+        "matches": [
+          {
+            "candidate": "Gheorghe Benția",
+            "event": "Rugby Men's Rugby",
+            "medal": "Bronze",
+            "noc": "ROU",
+            "original": "Gheorghe Benia",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/31513",
+            "sport": "Rugby",
+            "supplement": "public/results/1924-summer-rugby-v1.json",
+            "year": "1924"
+          }
+        ],
+        "medalCount": 1
+      },
+      {
+        "curatedEvidence": {
+          "curatedBiographyEvidence": false,
+          "curatedPortrait": false,
+          "verifiedQid": false
+        },
+        "id": "11634",
+        "matches": [
+          {
+            "candidate": "Léon Binoche",
+            "event": "Rugby Men's Rugby",
+            "medal": "Gold",
+            "noc": "FRA",
+            "original": "Lon Binoche",
+            "season": "Summer",
+            "sourcePage": "https://www.olympedia.org/results/31500",
+            "sport": "Rugby",
+            "supplement": "public/results/1900-summer-rugby-v1.json",
+            "year": "1900"
+          }
+        ],
+        "medalCount": 1
       }
     ],
     "observed_outside_strict_unresolved": 0,
     "total": 821,
-    "unresolved": 341
+    "unresolved": 335
   },
   "metrics": {
     "coverage_gated_countries": 223,
@@ -3308,8 +3308,8 @@
     "open_review_cases": 416,
     "open_review_unique_ids": 416,
     "raw_unique_ids": 157377,
-    "registered_corrected_unique_raw_ids": 9809,
-    "registered_correction_entries": 9812,
+    "registered_corrected_unique_raw_ids": 9813,
+    "registered_correction_entries": 9816,
     "unique_ids_in_coverage_gated_countries": 153527,
     "unique_ids_in_gated_or_legacy_plausible_countries": 153527,
     "unique_ids_not_yet_in_coverage_gated_countries": 3850,
