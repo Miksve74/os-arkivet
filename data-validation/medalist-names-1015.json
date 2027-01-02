@@ -1,0 +1,418 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/1948-winter-ice-hockey-v1.json": "edf007f905e88cb8de79e4bb19764405bf26108b",
+    "public/results/1952-winter-ice-hockey-v1.json": "c91a5627f25b88344f014184738750da12b0c8a2",
+    "public/results/1952-summer-equestrianism-v1.json": "8b7500b7bc0b034fc0102bf77684d0d97e751cdd",
+    "public/results/1924-summer-rugby-v1.json": "eec8a3c17c8bcc94c3e7ce134c6febe823939c3e"
+  },
+  "cases": [
+    {
+      "id": "30864",
+      "original": "Walter Paul Drst",
+      "name": "Walter Paul Dürst",
+      "noc": "SUI",
+      "nocs": [
+        "SUI"
+      ],
+      "sport": "Ice Hockey",
+      "qid": "Q550988",
+      "olympediaId": "85372",
+      "dob": "1927-02-28",
+      "birthPrecision": 11,
+      "aliases": [
+        "Walter Paul Drst",
+        "Walter Paul Durst",
+        "Walter Dürst",
+        "Walter Duerst",
+        "Watschga"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Walter Paul Dürst"
+        },
+        {
+          "lang": "en",
+          "title": "Walter Dürst"
+        },
+        {
+          "lang": "de",
+          "title": "Walter Dürst"
+        }
+      ],
+      "scopes": [
+        [
+          "1948",
+          "Winter",
+          "SUI",
+          "Ice Hockey",
+          1
+        ],
+        [
+          "1952",
+          "Winter",
+          "SUI",
+          "Ice Hockey",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "30864",
+          "Name": "Walter Paul Drst",
+          "Sex": "M",
+          "Age": "20.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Switzerland",
+          "NOC": "SUI",
+          "Games": "1948 Winter",
+          "Year": "1948",
+          "Season": "Winter",
+          "City": "Sankt Moritz",
+          "Sport": "Ice Hockey",
+          "Event": "Ice Hockey Men's Ice Hockey",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "30864",
+          "Name": "Walter Paul Drst",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Switzerland",
+          "NOC": "SUI",
+          "Games": "1952 Winter",
+          "Year": "1952",
+          "Season": "Winter",
+          "City": "Oslo",
+          "Sport": "Ice Hockey",
+          "Event": "Ice Hockey Men's Ice Hockey",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "1948",
+          "season": "Winter",
+          "noc": "SUI",
+          "sport": "Ice Hockey",
+          "event": "Ice Hockey Men's Ice Hockey",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Walter Paul Dürst",
+          "rawTeam": "Switzerland",
+          "path": "public/results/1948-winter-ice-hockey-v1.json"
+        },
+        {
+          "year": "1952",
+          "season": "Winter",
+          "noc": "SUI",
+          "sport": "Ice Hockey",
+          "event": "Ice Hockey Men's Ice Hockey",
+          "medal": "",
+          "rank": 5,
+          "status": "OK",
+          "certifiedName": "Walter Paul Dürst",
+          "rawTeam": "Switzerland",
+          "path": "public/results/1952-winter-ice-hockey-v1.json"
+        }
+      ],
+      "evidence": "IIHF 2025 record book identifies Walter born 28 February 1927 with 1948 and 1952 Olympic games and bronze; explicitly separates younger Walter born 1950 and brother Hans. Swiss Olympic confirms the 1948 bronze roster. Olympedia and direct Wikidata P8286 and DOB agree. Never merge with his son or brother.",
+      "sources": [
+        "https://www.olympedia.org/athletes/85372",
+        "https://www.wikidata.org/wiki/Q550988",
+        "https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/4_sport/g_and_r/2025_iihf_g_and_r_book.pdf#page=589",
+        "https://www.swissolympic.ch/dam/jcr%3Ab83f659c-fd97-4e6e-9014-d7e4bbd34265/Alle-Schweizer-Medaillen-Winterspiele_seit_1924_V24_DE.pdf#page=2"
+      ]
+    },
+    {
+      "id": "31314",
+      "original": "Ricardo Echeverra",
+      "name": "Ricardo Echeverría",
+      "noc": "CHI",
+      "nocs": [
+        "CHI"
+      ],
+      "sport": "Equestrianism",
+      "qid": "Q5574168",
+      "olympediaId": "11916",
+      "dob": "1918-05-31",
+      "birthPrecision": 11,
+      "aliases": [
+        "Ricardo Echeverra",
+        "Ricardo Echeverria",
+        "Ricardo Echeverría Vergara",
+        "Cato"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Ricardo Echeverría"
+        },
+        {
+          "lang": "es",
+          "title": "Ricardo Echeverría"
+        },
+        {
+          "lang": "de",
+          "title": "Ricardo Echeverría"
+        },
+        {
+          "lang": "fr",
+          "title": "Ricardo Echeverría"
+        }
+      ],
+      "scopes": [
+        [
+          "1952",
+          "Summer",
+          "CHI",
+          "Equestrianism",
+          2
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "31314",
+          "Name": "Ricardo Echeverra",
+          "Sex": "M",
+          "Age": "34.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Chile",
+          "NOC": "CHI",
+          "Games": "1952 Summer",
+          "Year": "1952",
+          "Season": "Summer",
+          "City": "Helsinki",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Men's Jumping, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "31314",
+          "Name": "Ricardo Echeverra",
+          "Sex": "M",
+          "Age": "34.0",
+          "Height": "",
+          "Weight": "",
+          "Team": "Chile",
+          "NOC": "CHI",
+          "Games": "1952 Summer",
+          "Year": "1952",
+          "Season": "Summer",
+          "City": "Helsinki",
+          "Sport": "Equestrianism",
+          "Event": "Equestrianism Men's Jumping, Team",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1952",
+          "season": "Summer",
+          "noc": "CHI",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Men's Jumping, Individual",
+          "medal": "",
+          "rank": 28,
+          "status": "OK",
+          "certifiedName": "Ricardo Echeverría",
+          "rawTeam": "Chile",
+          "path": "public/results/1952-summer-equestrianism-v1.json"
+        },
+        {
+          "year": "1952",
+          "season": "Summer",
+          "noc": "CHI",
+          "sport": "Equestrianism",
+          "event": "Equestrianism Men's Jumping, Team",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Ricardo Echeverría",
+          "rawTeam": "Chile",
+          "path": "public/results/1952-summer-equestrianism-v1.json"
+        }
+      ],
+      "evidence": "Chilean equestrian federation confirms birth 31 May 1918 in Antofagasta and 1952 silver, official Helsinki report confirms both individual rank 28 and team silver on Lindo Peal; Olympedia and Wikidata exact P8286 agree. Do not copy erroneous English Wikipedia death year; not used.",
+      "sources": [
+        "https://www.olympedia.org/athletes/11916",
+        "https://www.wikidata.org/wiki/Q5574168",
+        "https://fedech.cl/archivo-ecuestre/capitan-echeverria-el-legado-imborrable-de-un-icono-ecuestre-chileno/",
+        "https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1952/ENG/1952-RO-S-Helsinki_IV.pdf#page=69"
+      ]
+    },
+    {
+      "id": "9391",
+      "original": "Louis Bguet",
+      "name": "Louis Béguet",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Rugby",
+      "qid": "Q1810642",
+      "olympediaId": "17868",
+      "dob": "1894-12-07",
+      "birthPrecision": 11,
+      "aliases": [
+        "Louis Bguet",
+        "Louis Beguet"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Louis Béguet"
+        },
+        {
+          "lang": "fr",
+          "title": "Louis Béguet"
+        },
+        {
+          "lang": "no",
+          "title": "Louis Béguet"
+        }
+      ],
+      "scopes": [
+        [
+          "1924",
+          "Summer",
+          "FRA",
+          "Rugby",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "9391",
+          "Name": "Louis Bguet",
+          "Sex": "M",
+          "Age": "29.0",
+          "Height": "172.0",
+          "Weight": "99.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1924 Summer",
+          "Year": "1924",
+          "Season": "Summer",
+          "City": "Paris",
+          "Sport": "Rugby",
+          "Event": "Rugby Men's Rugby",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1924",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Louis Béguet",
+          "rawTeam": "France",
+          "path": "public/results/1924-summer-rugby-v1.json"
+        }
+      ],
+      "evidence": "Official Paris 1924 report confirms L. Beguet in French front row in the final, defeat 17–3 to USA. Musée de Bretagne confirms name. Olympedia and direct Wikidata P8286/DOB agree, with French authority and civil register source.",
+      "sources": [
+        "https://www.olympedia.org/athletes/17868",
+        "https://www.wikidata.org/wiki/Q1810642",
+        "https://digital.la84.org/digital/collection/p17103coll8/id/13184/",
+        "https://bcd.bzh/becedia/fr/louis-beguet-un-rugbyman-nantais-en-finale-des-jo-de-paris-18-mai-1924"
+      ]
+    },
+    {
+      "id": "30733",
+      "original": "Clment Dupont",
+      "name": "Clément Dupont",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Rugby",
+      "qid": "Q1810697",
+      "olympediaId": "17881",
+      "dob": "1899-04-11",
+      "birthPrecision": 11,
+      "aliases": [
+        "Clment Dupont",
+        "Clement Dupont",
+        "Clément Bernard Dupont"
+      ],
+      "wiki": [
+        {
+          "lang": "en",
+          "title": "Clément Dupont"
+        },
+        {
+          "lang": "fr",
+          "title": "Clément Dupont"
+        },
+        {
+          "lang": "no",
+          "title": "Clément Dupont"
+        }
+      ],
+      "scopes": [
+        [
+          "1924",
+          "Summer",
+          "FRA",
+          "Rugby",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "30733",
+          "Name": "Clment Dupont",
+          "Sex": "M",
+          "Age": "25.0",
+          "Height": "165.0",
+          "Weight": "68.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1924 Summer",
+          "Year": "1924",
+          "Season": "Summer",
+          "City": "Paris",
+          "Sport": "Rugby",
+          "Event": "Rugby Men's Rugby",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1924",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Rugby",
+          "event": "Rugby Men's Rugby",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Clément Dupont",
+          "rawTeam": "France",
+          "path": "public/results/1924-summer-rugby-v1.json"
+        }
+      ],
+      "evidence": "Original Paris 1924 report names C. Dupont as French scrum-half in final defeat to USA. Olympedia exact birth 11 April 1899 and measurements 165 cm/68 kg match raw row; direct Wikidata P8286 and DOB agree; 1993 Mérignac civil record index confirms exact birth date and full name Clément Bernard Dupont, so reference query URL with 18 April does not establish a conflicting date.",
+      "sources": [
+        "https://www.olympedia.org/athletes/17881",
+        "https://www.wikidata.org/wiki/Q1810697",
+        "https://digital.la84.org/digital/collection/p17103coll8/id/13184/",
+        "https://www.acte-deces.fr/acte-de-deces-merignac-33-1993"
+      ]
+    }
+  ],
+  "staleCases": [],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

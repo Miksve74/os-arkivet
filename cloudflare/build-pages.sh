@@ -102,6 +102,7 @@ node data-validation/medalist-names-0315.test.mjs
 node data-validation/medalist-names-0415.test.mjs
 node data-validation/medalist-names-0715.test.mjs
 node data-validation/medalist-names-0915.test.mjs
+node data-validation/medalist-names-1015.test.mjs
 node data-validation/medalist-names-0815.test.mjs
 node data-validation/danish-medalists-1915.test.mjs
 node data-validation/danish-medalists-2015.test.mjs
@@ -182,6 +183,7 @@ python3 data-validation/medalist-names-0315.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-0415.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-0715.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-0915.raw.test.py "$tmp/athletes.csv"
+python3 data-validation/medalist-names-1015.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/medalist-names-0815.raw.test.py "$tmp/athletes.csv"
 python3 data-validation/build_corrections.py "$tmp/athletes.csv" public/medal-corrections.json
 

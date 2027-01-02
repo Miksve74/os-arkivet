@@ -8657,7 +8657,7 @@
     {
       "id": "9391",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Louis Bguet",
@@ -8671,7 +8671,14 @@
           "supplement": "public/results/1924-summer-rugby-v1.json",
           "sourcePage": "https://www.olympedia.org/results/31513"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Louis Béguet",
+        "source": "https://www.olympedia.org/athletes/17868",
+        "independentSource": "https://digital.la84.org/digital/collection/p17103coll8/id/13184/",
+        "scope": "Official Paris 1924 report confirms L. Beguet in French front row in the final, defeat 17–3 to USA. Musée de Bretagne confirms name. Olympedia and direct Wikidata P8286/DOB agree, with French authority and civil register source."
+      }
     },
     {
       "id": "10241",
@@ -10975,7 +10982,7 @@
     {
       "id": "30733",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Clment Dupont",
@@ -10989,7 +10996,14 @@
           "supplement": "public/results/1924-summer-rugby-v1.json",
           "sourcePage": "https://www.olympedia.org/results/31513"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Clément Dupont",
+        "source": "https://www.olympedia.org/athletes/17881",
+        "independentSource": "https://digital.la84.org/digital/collection/p17103coll8/id/13184/",
+        "scope": "Original Paris 1924 report names C. Dupont as French scrum-half in final defeat to USA. Olympedia exact birth 11 April 1899 and measurements 165 cm/68 kg match raw row; direct Wikidata P8286 and DOB agree; 1993 Mérignac civil record index confirms exact birth date and full name Clément Bernard Dupont, so reference query URL with 18 April does not establish a conflicting date."
+      }
     },
     {
       "id": "30768",
@@ -11065,7 +11079,7 @@
     {
       "id": "30864",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Walter Paul Drst",
@@ -11079,7 +11093,14 @@
           "supplement": "public/results/1948-winter-ice-hockey-v1.json",
           "sourcePage": "https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/4_sport/g_and_r/2025_iihf_g_and_r_book.pdf#page=195; Olympedia 20123; https://www.iihf.com/en/statichub/4837/1946-1956; official report PDF pp. 67–69"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Walter Paul Dürst",
+        "source": "https://www.olympedia.org/athletes/85372",
+        "independentSource": "https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/4_sport/g_and_r/2025_iihf_g_and_r_book.pdf#page=589",
+        "scope": "IIHF 2025 record book identifies Walter born 28 February 1927 with 1948 and 1952 Olympic games and bronze; explicitly separates younger Walter born 1950 and brother Hans. Swiss Olympic confirms the 1948 bronze roster. Olympedia and direct Wikidata P8286 and DOB agree. Never merge with his son or brother."
+      }
     },
     {
       "id": "30969",
@@ -11136,7 +11157,7 @@
     {
       "id": "31314",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Ricardo Echeverra",
@@ -11150,7 +11171,14 @@
           "supplement": "public/results/1952-summer-equestrianism-v1.json",
           "sourcePage": "https://www.olympedia.org/results/185150"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Ricardo Echeverría",
+        "source": "https://www.olympedia.org/athletes/11916",
+        "independentSource": "https://fedech.cl/archivo-ecuestre/capitan-echeverria-el-legado-imborrable-de-un-icono-ecuestre-chileno/",
+        "scope": "Chilean equestrian federation confirms birth 31 May 1918 in Antofagasta and 1952 silver, official Helsinki report confirms both individual rank 28 and team silver on Lindo Peal; Olympedia and Wikidata exact P8286 agree. Do not copy erroneous English Wikipedia death year; not used."
+      }
     },
     {
       "id": "31618",
@@ -22138,5 +22166,5 @@
       }
     }
   ],
-  "reviewedCount": 520
+  "reviewedCount": 524
 }
