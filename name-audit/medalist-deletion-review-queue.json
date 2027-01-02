@@ -7719,7 +7719,7 @@
     {
       "id": "1546",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "already_corrected_this_batch",
       "matches": [
         {
           "original": "Eirini Andili",
@@ -7735,11 +7735,12 @@
         }
       ],
       "review": {
-        "date": "2026-12-26",
+        "date": "2027-01-02",
         "preferredName": "Eirini Aindili",
+        "canonicalId": "1546",
         "source": "https://www.olympedia.org/athletes/91347",
         "independentSource": "https://www.gymnastics.sport/site/athletes/bio_detail.php?id=51787",
-        "scope": "GRE 2000 rhythmic group bronze, FIG standard Latin display Eirini Aindili; mixed-script snapshot candidate Aϊndili remains strict gate hold rather than forcing less appropriate display."
+        "scope": "Existing exact correction verified in complete live archive and immutable raw scope; diagnostic queue reconciliation only. FIG standard Latin Aindili; literal mixed-script certified Aϊndili kept as alias."
       }
     },
     {
@@ -7823,7 +7824,7 @@
     {
       "id": "2715",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "already_corrected_this_batch",
       "matches": [
         {
           "original": "mile Ali Khan",
@@ -7837,7 +7838,15 @@
           "supplement": "public/results/1920-summer-athletics-v1.json",
           "sourcePage": "https://www.olympedia.org/results/57175"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Émile Ali Khan",
+        "canonicalId": "2715",
+        "source": "https://www.olympedia.org/athletes/68026",
+        "independentSource": "https://worldathletics.org/athletes/-/14989364",
+        "scope": "Existing exact correction verified in complete live archive and immutable raw scope; diagnostic queue reconciliation only. Museum confirms both 1920 finals; preserve existing Ali-Khan alias and distinguish from Aly Khan."
+      }
     },
     {
       "id": "4410",
@@ -8878,7 +8887,7 @@
     {
       "id": "12273",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hans-Jrg Bliesener",
@@ -8892,7 +8901,14 @@
           "supplement": "public/results/1988-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/255835"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Hans-Jörg Bliesener",
+        "source": "https://www.olympedia.org/athletes/9811",
+        "independentSource": "https://www.kanu.de/DKV-trauert-um-Kanu-Olympiasieger-Andr-Wohllebe-57370.html",
+        "scope": "German Canoe Federation and official 1988 ICF report corroborate the East German K4 1000m bronze and preferred name; preserve official Hans-Joerg variant. Exact Olympedia and Wikidata P8286/DOB agree. Historical GDR, team name and certified time unchanged."
+      }
     },
     {
       "id": "12478",
@@ -8987,7 +9003,7 @@
     {
       "id": "12867",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "ric Boisse",
@@ -9001,7 +9017,14 @@
           "supplement": "public/results/2004-summer-fencing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/117149"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Éric Boisse",
+        "source": "https://www.olympedia.org/athletes/106060",
+        "independentSource": "https://www.equipedefrance.com/athlete/eric-boisse",
+        "scope": "French NOC and Olympedia confirm Éric Boisse, exact birth date and 2004 team gold. FIE official report confirms fourth individual. Wikidata P8286=106060 and DOB agree; exact SV/EN/NO article title Érik Boisse preserved. Distinct from father Philippe; both raw/cert scoped FRA Fencing rows preserved."
+      }
     },
     {
       "id": "13076",
@@ -22008,5 +22031,5 @@
       }
     }
   ],
-  "reviewedCount": 501
+  "reviewedCount": 505
 }

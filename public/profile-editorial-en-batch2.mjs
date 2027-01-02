@@ -1,6 +1,8 @@
 // Local editorial translations only; exact archive ID, QID (including null) and Swedish paragraph equality required.
 // This sidecar is loaded on demand only for English profile presentation.
 export const englishEditorialById=Object.freeze({
+  "12867": {"qid":"Q2604821","sv":["Éric Boisse vann OS-guld i lagtävlingen i värja för Frankrike i Aten 2004. Han blev även fyra i den individuella värjtävlingen."],"en":["Éric Boisse won team épée gold for France at Athens 2004. He also finished fourth in the individual épée event."]},
+  "12273": {"qid":"Q443614","sv":["Hans-Jörg Bliesener tog OS-brons för Östtyskland i fyrmanskajak över 1 000 meter i Seoul 1988."],"en":["Hans-Jörg Bliesener won Olympic bronze for East Germany in the four-man kayak over 1,000 metres at Seoul 1988."]},
   "24982": {"qid":"Q946328","sv":["Jānis Daliņš tog silver på 50 kilometer gång vid OS i Los Angeles 1932 för Lettland. Han deltog även i Berlin 1936 men bröt loppet."],"en":["Jānis Daliņš won silver in the 50-kilometre walk for Latvia at Los Angeles 1932. He also competed at Berlin 1936 but did not finish."]},
   "25124": {"qid":"Q1715278","sv":["Jörg Damme tog brons i trap vid OS i Moskva 1980 för Östtyskland. Han tävlade även 1988, 1992 och 1996, de två senare spelen för det återförenade Tyskland."],"en":["Jörg Damme won trap bronze for East Germany at Moscow 1980. He also competed in 1988, 1992 and 1996, representing reunified Germany in the latter two Games."]},
   "28862": {"qid":"Q935278","sv":["Khedafi Djelkhir representerade Frankrike i boxning vid OS i Aten 2004 och Peking 2008. Han tog silver i fjädervikt i Peking."],"en":["Khedafi Djelkhir represented France in boxing at Athens 2004 and Beijing 2008. He won featherweight silver in Beijing."]},

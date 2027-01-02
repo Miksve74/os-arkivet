@@ -1,0 +1,362 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/2004-summer-fencing-v1.json": "e1ef8d64b76c46955ace7c6a1877ea26a08f9dd0",
+    "public/results/1988-summer-canoeing-v1.json": "3289a214a945fcd058e65a6ff613e448164aed83",
+    "public/results/1920-summer-athletics-v1.json": "356f665e57218f8b98676c3390e02927b3ed57a8",
+    "public/results/2000-summer-gymnastics-v1.json": "13a76df342ef43790b842abfbbda63b896616f39"
+  },
+  "cases": [
+    {
+      "id": "12867",
+      "original": "ric Boisse",
+      "name": "Éric Boisse",
+      "noc": "FRA",
+      "nocs": [
+        "FRA"
+      ],
+      "sport": "Fencing",
+      "qid": "Q2604821",
+      "olympediaId": "106060",
+      "dob": "1980-03-14",
+      "aliases": [
+        "ric Boisse",
+        "Érik Boisse",
+        "Eric Boisse",
+        "Erik Boisse"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Érik Boisse"
+        },
+        {
+          "lang": "en",
+          "title": "Érik Boisse"
+        },
+        {
+          "lang": "no",
+          "title": "Érik Boisse"
+        }
+      ],
+      "scopes": [
+        [
+          "2004",
+          "Summer",
+          "FRA",
+          "Fencing",
+          2
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "12867",
+          "Name": "ric Boisse",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "180.0",
+          "Weight": "70.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Fencing",
+          "Event": "Fencing Men's epee, Individual",
+          "Medal": ""
+        },
+        {
+          "ID": "12867",
+          "Name": "ric Boisse",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "180.0",
+          "Weight": "70.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Fencing",
+          "Event": "Fencing Men's epee, Team",
+          "Medal": "Gold"
+        }
+      ],
+      "rows": [
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Fencing",
+          "event": "Fencing Men's epee, Individual",
+          "medal": "",
+          "rank": 4,
+          "status": "OK",
+          "certifiedName": "Éric Boisse",
+          "rawTeam": "France",
+          "path": "public/results/2004-summer-fencing-v1.json"
+        },
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "FRA",
+          "sport": "Fencing",
+          "event": "Fencing Men's epee, Team",
+          "medal": "Gold",
+          "rank": 1,
+          "status": "OK",
+          "certifiedName": "Éric Boisse",
+          "rawTeam": "France",
+          "path": "public/results/2004-summer-fencing-v1.json"
+        }
+      ],
+      "evidence": "French NOC and Olympedia confirm Éric Boisse, exact birth date and 2004 team gold. FIE official report confirms fourth individual. Wikidata P8286=106060 and DOB agree; exact SV/EN/NO article title Érik Boisse preserved. Distinct from father Philippe; both raw/cert scoped FRA Fencing rows preserved.",
+      "sources": [
+        "https://www.olympedia.org/athletes/106060",
+        "https://www.wikidata.org/wiki/Q2604821",
+        "https://www.equipedefrance.com/athlete/eric-boisse",
+        "https://static.fie.org/uploads/3/18906-Moral%20report%202004%20ang.pdf#page=17"
+      ]
+    },
+    {
+      "id": "12273",
+      "original": "Hans-Jrg Bliesener",
+      "name": "Hans-Jörg Bliesener",
+      "noc": "GDR",
+      "nocs": [
+        "GDR"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q443614",
+      "olympediaId": "9811",
+      "dob": "1966-04-06",
+      "aliases": [
+        "Hans-Jrg Bliesener",
+        "Hans-Joerg Bliesener",
+        "Hans-Jorg Bliesener"
+      ],
+      "wiki": [
+        {
+          "lang": "sv",
+          "title": "Hans-Jörg Bliesener"
+        },
+        {
+          "lang": "en",
+          "title": "Hans-Jörg Bliesener"
+        },
+        {
+          "lang": "no",
+          "title": "Hans-Jörg Bliesener"
+        }
+      ],
+      "scopes": [
+        [
+          "1988",
+          "Summer",
+          "GDR",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "12273",
+          "Name": "Hans-Jrg Bliesener",
+          "Sex": "M",
+          "Age": "22.0",
+          "Height": "185.0",
+          "Weight": "89.0",
+          "Team": "East Germany",
+          "NOC": "GDR",
+          "Games": "1988 Summer",
+          "Year": "1988",
+          "Season": "Summer",
+          "City": "Seoul",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "Medal": "Bronze"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1988",
+          "season": "Summer",
+          "noc": "GDR",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Kayak Fours, 1,000 metres",
+          "medal": "Bronze",
+          "rank": 3,
+          "status": "OK",
+          "certifiedName": "Hans-Jörg Bliesener",
+          "rawTeam": "East Germany",
+          "path": "public/results/1988-summer-canoeing-v1.json"
+        }
+      ],
+      "evidence": "German Canoe Federation and official 1988 ICF report corroborate the East German K4 1000m bronze and preferred name; preserve official Hans-Joerg variant. Exact Olympedia and Wikidata P8286/DOB agree. Historical GDR, team name and certified time unchanged.",
+      "sources": [
+        "https://www.olympedia.org/athletes/9811",
+        "https://www.wikidata.org/wiki/Q443614",
+        "https://www.kanu.de/DKV-trauert-um-Kanu-Olympiasieger-Andr-Wohllebe-57370.html",
+        "https://www.canoeicf.com/sites/default/files/1988_seoul_canoe.pdf#page=7"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "2715",
+      "canonicalId": "2715",
+      "name": "Émile Ali Khan",
+      "qid": "Q274879",
+      "olympediaId": "68026",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "2715"
+      ],
+      "rawRows": [
+        {
+          "ID": "2715",
+          "Name": "mile Ali Khan",
+          "Sex": "M",
+          "Age": "17.0",
+          "Height": "180.0",
+          "Weight": "69.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1920 Summer",
+          "Year": "1920",
+          "Season": "Summer",
+          "City": "Antwerpen",
+          "Sport": "Athletics",
+          "Event": "Athletics Men's 100 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "2715",
+          "Name": "mile Ali Khan",
+          "Sex": "M",
+          "Age": "17.0",
+          "Height": "180.0",
+          "Weight": "69.0",
+          "Team": "France",
+          "NOC": "FRA",
+          "Games": "1920 Summer",
+          "Year": "1920",
+          "Season": "Summer",
+          "City": "Antwerpen",
+          "Sport": "Athletics",
+          "Event": "Athletics Men's 4 x 100 metres Relay",
+          "Medal": "Silver"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "2715",
+          "name": "Émile Ali Khan",
+          "sex": "M",
+          "age": "17.0",
+          "height": "180.0",
+          "weight": "69.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "1920 Summer",
+          "year": "1920",
+          "season": "Summer",
+          "city": "Antwerpen",
+          "sport": "Athletics",
+          "event": "Athletics Men's 100 metres",
+          "medal": "",
+          "originalName": "mile Ali Khan",
+          "nameAliases": [
+            "mile Ali Khan",
+            "Émile Ali-Khan",
+            "Emile Ali Khan",
+            "Musood “Émile” Ali Khan"
+          ]
+        },
+        {
+          "id": "2715",
+          "name": "Émile Ali Khan",
+          "sex": "M",
+          "age": "17.0",
+          "height": "180.0",
+          "weight": "69.0",
+          "team": "France",
+          "noc": "FRA",
+          "games": "1920 Summer",
+          "year": "1920",
+          "season": "Summer",
+          "city": "Antwerpen",
+          "sport": "Athletics",
+          "event": "Athletics Men's 4 x 100 metres Relay",
+          "medal": "Silver",
+          "originalName": "mile Ali Khan",
+          "nameAliases": [
+            "mile Ali Khan",
+            "Émile Ali-Khan",
+            "Emile Ali Khan",
+            "Musood “Émile” Ali Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1546",
+      "canonicalId": "1546",
+      "name": "Eirini Aindili",
+      "qid": "Q187929",
+      "olympediaId": "91347",
+      "status": "already_corrected_this_batch",
+      "members": [
+        "1546"
+      ],
+      "rawRows": [
+        {
+          "ID": "1546",
+          "Name": "Eirini Andili",
+          "Sex": "F",
+          "Age": "17.0",
+          "Height": "167.0",
+          "Weight": "45.0",
+          "Team": "Greece",
+          "NOC": "GRE",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Gymnastics",
+          "Event": "Rhythmic Gymnastics Women's Group",
+          "Medal": "Bronze"
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "1546",
+          "name": "Eirini Aindili",
+          "sex": "F",
+          "age": "17.0",
+          "height": "167.0",
+          "weight": "45.0",
+          "team": "Greece",
+          "noc": "GRE",
+          "games": "2000 Summer",
+          "year": "2000",
+          "season": "Summer",
+          "city": "Sydney",
+          "sport": "Gymnastics",
+          "event": "Rhythmic Gymnastics Women's Group",
+          "medal": "Bronze",
+          "originalName": "Eirini Andili",
+          "nameAliases": [
+            "Eirini Andili",
+            "Eirini Aϊndili",
+            "Irini Aindili",
+            "Ειρήνη Αϊνδιλή"
+          ]
+        }
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}
