@@ -1155,3 +1155,11 @@ Country-only repair: Montell 2022 GBR and Edvin 2026 SWE relay/team sprint, no t
 - Milan Gali → Milan Galić 38049/Q2318901/O27903, birth 1938-03-08. Exact Olympedia ID and Wikidata P8286/DOB; Serbian Football Association confirms 1960 Rome gold and opening goal in final. Historic YUG and raw height/weight retained. https://fss.rs/en/istorija/cetvrto-olimpijsko-finale-i-prva-zlatna-medalja-za-vecnost/.
 - Necmi Genalp → Necmi Gençalp 39451/Q1366042/O60328, birth 1960-01-01. Exact Olympedia ID and direct Wikidata P8286/DOB; Turkish federation and ministry confirm Seoul 1988 freestyle middleweight silver; university biography confirms DOB and career. Historical TUR retained. https://www.tgf.tr/public/sampiyon-sporcular/149.
 - Full fixture data-validation/medalist-names-1315.json. No merge or result changes. HOLD Lorenzo Fernández conflicting birth date, Liliana Geneș and Michael Glöckner missing direct P8286 or primary proof.
+
+
+### 2027-01-02 14:15 UTC — Two independently verified names and one existing merge receipt
+- Hong Anh Tun → Hoàng Anh Tuấn 48962/Q531749/O116303, birth 1985-02-12. Exact Olympedia ID and direct Wikidata P8286/DOB; IWF verifies 2008 Beijing 56 kg silver, 290 kg total and Vietnamese athlete of the year. Japanese Weightlifting Association official list verifies date of birth and nationality. All result fields unchanged. https://iwf.sport/2009/03/31/olympic-silver-medal-weightlifter-honoured/.
+- Daniel Jdraszko → Daniel Jędraszko 54144/Q3701638/O90229, birth 1976-04-06. Exact Olympedia ID and direct Wikidata P8286/DOB; Polish NOC verifies the complete four-start scope in Sydney, Athens and Beijing including the C1 heat and C2 silver. Exact certified AC/null rank, heat detail, historical team, medal and all timing preserved; raw height retained. https://olimpijski.pl/en/olimpijczycy/daniel-jedraszko/.
+- Existing Cenk İldem 51818 → 142706, exact three prepared records and already verified registry O123611; queue receipt only, no duplicate merge or biography.
+- Full fixture data-validation/medalist-names-20270102-1415.json. No result or medal changes; explicit AC/null rank remains certified.
+- HOLD Slavomír Kňazovický direct Wikidata P8286 not established and secondary DOB conflict; no speculative correction.

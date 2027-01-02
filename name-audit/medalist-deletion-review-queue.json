@@ -13063,7 +13063,7 @@
     {
       "id": "48962",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Hong Anh Tun",
@@ -13077,7 +13077,14 @@
           "supplement": "public/results/2008-summer-weightlifting-v1.json",
           "sourcePage": "https://www.olympedia.org/results/262997"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Hoàng Anh Tuấn",
+        "source": "https://www.olympedia.org/athletes/116303",
+        "independentSource": "https://iwf.sport/2009/03/31/olympic-silver-medal-weightlifter-honoured/",
+        "scope": "Exact Olympedia ID and direct Wikidata P8286/DOB; IWF verifies 2008 Beijing 56 kg silver, 290 kg total and Vietnamese athlete of the year. Japanese Weightlifting Association official list verifies date of birth and nationality. All result fields unchanged."
+      }
     },
     {
       "id": "49056",
@@ -13428,7 +13435,7 @@
     {
       "id": "51818",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_existing_identity_merge",
       "matches": [
         {
           "original": "Cenk ldem",
@@ -13442,7 +13449,15 @@
           "supplement": "public/results/2016-summer-wrestling-v1.json",
           "sourcePage": "https://www.olympedia.org/results/355680"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Cenk İldem",
+        "canonicalId": "142706",
+        "source": "https://www.olympedia.org/athletes/123611",
+        "independentSource": "https://olimpiyat.org.tr/olimpiyat-madalyalarimiz",
+        "scope": "Existing verified members 51818 and 142706, precise P8286 123611, NOC and Olympedia DOB 1986-01-05, London/Olympic Rio bronze and Tokyo scope; three original prepared rows already canonical, no merge or result change."
+      }
     },
     {
       "id": "51822",
@@ -13612,7 +13627,7 @@
     {
       "id": "54144",
       "medalCount": 1,
-      "status": "unverified_review_required",
+      "status": "verified_name_patch",
       "matches": [
         {
           "original": "Daniel Jdraszko",
@@ -13626,7 +13641,14 @@
           "supplement": "public/results/2000-summer-canoeing-v1.json",
           "sourcePage": "https://www.olympedia.org/results/256259"
         }
-      ]
+      ],
+      "review": {
+        "date": "2027-01-02",
+        "preferredName": "Daniel Jędraszko",
+        "source": "https://www.olympedia.org/athletes/90229",
+        "independentSource": "https://olimpijski.pl/en/olimpijczycy/daniel-jedraszko/",
+        "scope": "Exact Olympedia ID and direct Wikidata P8286/DOB; Polish NOC verifies the complete four-start scope in Sydney, Athens and Beijing including the C1 heat and C2 silver. Exact certified AC/null rank, heat detail, historical team, medal and all timing preserved; raw height retained."
+      }
     },
     {
       "id": "54354",
@@ -22187,5 +22209,5 @@
       }
     }
   ],
-  "reviewedCount": 527
+  "reviewedCount": 530
 }

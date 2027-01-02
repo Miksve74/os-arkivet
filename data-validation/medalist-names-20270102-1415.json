@@ -1,0 +1,511 @@
+{
+  "rawSha256": "b010d575cf3d3f2e2eb8b73b1a4fb833c0766a56fe66ab7b213dab73af6fdded",
+  "pins": {
+    "public/results/2008-summer-weightlifting-v1.json": "9c336ecd72385f731411b6cc4e232e0f4832e631",
+    "public/results/2000-summer-canoeing-v1.json": "d6d8a1e168271a1273b1a851e39e07ef58854850",
+    "public/results/2004-summer-canoeing-v1.json": "71210002e5b7e17af8cf35d2c9d6def805b5e249",
+    "public/results/2008-summer-canoeing-v1.json": "9f8aeeb844b5977b02c200ddf275d5ec8f6c6313",
+    "public/results/2012-summer-wrestling-v1.json": "b194e8a873b739325f7be0e9bd314aed1436c773",
+    "public/results/2016-summer-wrestling-v1.json": "51a4691aa27389c2649a14e9936508a2da3bf50c",
+    "public/results/2020-summer-wrestling-v1.json": "d9da152c7df76f1422b13524f96a347477e748d3"
+  },
+  "cases": [
+    {
+      "id": "48962",
+      "original": "Hong Anh Tun",
+      "name": "Hoàng Anh Tuấn",
+      "noc": "VIE",
+      "nocs": [
+        "VIE"
+      ],
+      "sport": "Weightlifting",
+      "qid": "Q531749",
+      "olympediaId": "116303",
+      "dob": "1985-02-12",
+      "birthPrecision": 11,
+      "aliases": [
+        "Hong Anh Tun",
+        "Hoang Anh Tuan"
+      ],
+      "wiki": {
+        "en": "Hoàng Anh Tuấn",
+        "vi": "Hoàng Anh Tuấn (vận động viên)"
+      },
+      "scopes": [
+        [
+          "2008",
+          "Summer",
+          "VIE",
+          "Weightlifting",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "48962",
+          "Name": "Hong Anh Tun",
+          "Sex": "M",
+          "Age": "23.0",
+          "Height": "152.0",
+          "Weight": "56.0",
+          "Team": "Vietnam",
+          "NOC": "VIE",
+          "Games": "2008 Summer",
+          "Year": "2008",
+          "Season": "Summer",
+          "City": "Beijing",
+          "Sport": "Weightlifting",
+          "Event": "Weightlifting Men's Bantamweight",
+          "Medal": "Silver"
+        }
+      ],
+      "rows": [
+        {
+          "year": "2008",
+          "season": "Summer",
+          "noc": "VIE",
+          "sport": "Weightlifting",
+          "event": "Weightlifting Men's Bantamweight",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Hoàng Anh Tuấn",
+          "rawTeam": "Vietnam",
+          "path": "public/results/2008-summer-weightlifting-v1.json",
+          "certifiedRecord": {
+            "id": "48962",
+            "name": "Hoàng Anh Tuấn",
+            "noc": "VIE",
+            "rank": 2,
+            "status": "OK",
+            "medal": "Silver",
+            "score": 290
+          }
+        }
+      ],
+      "evidence": "Exact Olympedia ID and direct Wikidata P8286/DOB; IWF verifies 2008 Beijing 56 kg silver, 290 kg total and Vietnamese athlete of the year. Japanese Weightlifting Association official list verifies date of birth and nationality. All result fields unchanged.",
+      "sources": [
+        "https://www.olympedia.org/athletes/116303",
+        "https://www.wikidata.org/wiki/Q531749",
+        "https://iwf.sport/2009/03/31/olympic-silver-medal-weightlifter-honoured/",
+        "https://www.j-w-a.or.jp/data/Data/2008/Goodluck2008.pdf#page=2"
+      ]
+    },
+    {
+      "id": "54144",
+      "original": "Daniel Jdraszko",
+      "name": "Daniel Jędraszko",
+      "noc": "POL",
+      "nocs": [
+        "POL"
+      ],
+      "sport": "Canoeing",
+      "qid": "Q3701638",
+      "olympediaId": "90229",
+      "dob": "1976-04-06",
+      "birthPrecision": 11,
+      "aliases": [
+        "Daniel Jdraszko",
+        "Daniel Jedraszko"
+      ],
+      "wiki": {
+        "sv": "Daniel Jędraszko",
+        "en": "Daniel Jędraszko",
+        "pl": "Daniel Jędraszko"
+      },
+      "scopes": [
+        [
+          "2000",
+          "Summer",
+          "POL",
+          "Canoeing",
+          2
+        ],
+        [
+          "2004",
+          "Summer",
+          "POL",
+          "Canoeing",
+          1
+        ],
+        [
+          "2008",
+          "Summer",
+          "POL",
+          "Canoeing",
+          1
+        ]
+      ],
+      "rawRows": [
+        {
+          "ID": "54144",
+          "Name": "Daniel Jdraszko",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "192.0",
+          "Weight": "92.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "Medal": "Silver"
+        },
+        {
+          "ID": "54144",
+          "Name": "Daniel Jdraszko",
+          "Sex": "M",
+          "Age": "24.0",
+          "Height": "192.0",
+          "Weight": "92.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "2000 Summer",
+          "Year": "2000",
+          "Season": "Summer",
+          "City": "Sydney",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Singles, 1,000 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "54144",
+          "Name": "Daniel Jdraszko",
+          "Sex": "M",
+          "Age": "28.0",
+          "Height": "192.0",
+          "Weight": "92.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "2004 Summer",
+          "Year": "2004",
+          "Season": "Summer",
+          "City": "Athina",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "Medal": ""
+        },
+        {
+          "ID": "54144",
+          "Name": "Daniel Jdraszko",
+          "Sex": "M",
+          "Age": "32.0",
+          "Height": "192.0",
+          "Weight": "92.0",
+          "Team": "Poland",
+          "NOC": "POL",
+          "Games": "2008 Summer",
+          "Year": "2008",
+          "Season": "Summer",
+          "City": "Beijing",
+          "Sport": "Canoeing",
+          "Event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "Medal": ""
+        }
+      ],
+      "rows": [
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Singles, 1,000 metres",
+          "medal": "",
+          "rank": null,
+          "status": "AC",
+          "certifiedName": "Daniel Jędraszko",
+          "rawTeam": "Poland",
+          "path": "public/results/2000-summer-canoeing-v1.json",
+          "certifiedRecord": {
+            "id": "54144",
+            "name": "Daniel Jędraszko",
+            "noc": "POL",
+            "rank": null,
+            "status": "AC",
+            "medal": "",
+            "historicalDetail": "Omgång 1, heat 2, plats 9"
+          }
+        },
+        {
+          "year": "2000",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "medal": "Silver",
+          "rank": 2,
+          "status": "OK",
+          "certifiedName": "Daniel Jędraszko",
+          "rawTeam": "Poland",
+          "path": "public/results/2000-summer-canoeing-v1.json",
+          "certifiedRecord": {
+            "id": "54144",
+            "name": "Daniel Jędraszko",
+            "noc": "POL",
+            "rank": 2,
+            "status": "OK",
+            "medal": "Silver",
+            "historicalTeam": {
+              "noc": "POL",
+              "key": "pol",
+              "name": "Poland"
+            },
+            "time": "1:51.536"
+          }
+        },
+        {
+          "year": "2004",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Daniel Jędraszko",
+          "rawTeam": "Poland",
+          "path": "public/results/2004-summer-canoeing-v1.json",
+          "certifiedRecord": {
+            "id": "54144",
+            "name": "Daniel Jędraszko",
+            "noc": "POL",
+            "rank": 9,
+            "status": "OK",
+            "medal": "",
+            "historicalTeam": {
+              "noc": "POL",
+              "key": "pol",
+              "name": "Poland"
+            },
+            "time": "1:42.046"
+          }
+        },
+        {
+          "year": "2008",
+          "season": "Summer",
+          "noc": "POL",
+          "sport": "Canoeing",
+          "event": "Canoeing Men's Canadian Doubles, 500 metres",
+          "medal": "",
+          "rank": 9,
+          "status": "OK",
+          "certifiedName": "Daniel Jędraszko",
+          "rawTeam": "Poland",
+          "path": "public/results/2008-summer-canoeing-v1.json",
+          "certifiedRecord": {
+            "id": "54144",
+            "name": "Daniel Jędraszko",
+            "noc": "POL",
+            "rank": 9,
+            "status": "OK",
+            "medal": "",
+            "historicalTeam": {
+              "noc": "POL",
+              "key": "pol",
+              "name": "Poland"
+            },
+            "time": "1:44.389"
+          }
+        }
+      ],
+      "evidence": "Exact Olympedia ID and direct Wikidata P8286/DOB; Polish NOC verifies the complete four-start scope in Sydney, Athens and Beijing including the C1 heat and C2 silver. Exact certified AC/null rank, heat detail, historical team, medal and all timing preserved; raw height retained.",
+      "sources": [
+        "https://www.olympedia.org/athletes/90229",
+        "https://www.wikidata.org/wiki/Q3701638",
+        "https://olimpijski.pl/en/olimpijczycy/daniel-jedraszko/"
+      ]
+    }
+  ],
+  "staleCases": [
+    {
+      "id": "51818",
+      "status": "verified_existing_identity_merge",
+      "canonicalId": "142706",
+      "members": [
+        "51818",
+        "142706"
+      ],
+      "name": "Cenk İldem",
+      "olympediaId": "123611",
+      "qid": "Q555534",
+      "dob": "1986-01-05",
+      "rawRows": [
+        {
+          "ID": "51818",
+          "Name": "Cenk ldem",
+          "Sex": "M",
+          "Age": "26.0",
+          "Height": "180.0",
+          "Weight": "98.0",
+          "Team": "Turkey",
+          "NOC": "TUR",
+          "Games": "2012 Summer",
+          "Year": "2012",
+          "Season": "Summer",
+          "City": "London",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "Medal": ""
+        },
+        {
+          "ID": "51818",
+          "Name": "Cenk ldem",
+          "Sex": "M",
+          "Age": "30.0",
+          "Height": "180.0",
+          "Weight": "98.0",
+          "Team": "Turkey",
+          "NOC": "TUR",
+          "Games": "2016 Summer",
+          "Year": "2016",
+          "Season": "Summer",
+          "City": "Rio de Janeiro",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "Medal": "Bronze"
+        },
+        {
+          "ID": "142706",
+          "Name": "Cenk İldem",
+          "Sex": "M",
+          "Age": "34.0",
+          "Height": "180.0",
+          "Weight": "98.0",
+          "Team": "TUR",
+          "NOC": "TUR",
+          "Games": "2020 Summer",
+          "Year": "2020",
+          "Season": "Summer",
+          "City": "Tokyo",
+          "Sport": "Wrestling",
+          "Event": "Wrestling Heavyweight, Greco-Roman (≤97 kg), Men",
+          "Medal": ""
+        }
+      ],
+      "preparedRows": [
+        {
+          "id": "51818",
+          "name": "Cenk İldem",
+          "sex": "M",
+          "age": "26.0",
+          "height": "180.0",
+          "weight": "98.0",
+          "team": "Turkey",
+          "noc": "TUR",
+          "games": "2012 Summer",
+          "year": "2012",
+          "season": "Summer",
+          "city": "London",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "medal": "",
+          "canonicalAthleteId": "142706",
+          "originalName": "Cenk ldem",
+          "nameAliases": [
+            "Cenk İldem",
+            "Cenk ldem"
+          ]
+        },
+        {
+          "id": "51818",
+          "name": "Cenk İldem",
+          "sex": "M",
+          "age": "30.0",
+          "height": "180.0",
+          "weight": "98.0",
+          "team": "Turkey",
+          "noc": "TUR",
+          "games": "2016 Summer",
+          "year": "2016",
+          "season": "Summer",
+          "city": "Rio de Janeiro",
+          "sport": "Wrestling",
+          "event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "medal": "Bronze",
+          "canonicalAthleteId": "142706",
+          "originalName": "Cenk ldem",
+          "nameAliases": [
+            "Cenk İldem",
+            "Cenk ldem"
+          ]
+        },
+        {
+          "id": "142706",
+          "name": "Cenk İldem",
+          "sex": "M",
+          "age": "34.0",
+          "height": "180.0",
+          "weight": "98.0",
+          "team": "TUR",
+          "noc": "TUR",
+          "games": "2020 Summer",
+          "year": "2020",
+          "season": "Summer",
+          "city": "Tokyo",
+          "sport": "Wrestling",
+          "event": "Wrestling Heavyweight, Greco-Roman (≤97 kg), Men",
+          "medal": "",
+          "canonicalAthleteId": "142706",
+          "originalName": "Cenk İldem",
+          "nameAliases": [
+            "Cenk İldem",
+            "Cenk ldem"
+          ]
+        }
+      ],
+      "certifiedRows": [
+        {
+          "id": "51818",
+          "event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "path": "public/results/2012-summer-wrestling-v1.json",
+          "certifiedRecord": {
+            "id": "51818",
+            "name": "Cenk İldem",
+            "noc": "TUR",
+            "rank": 11,
+            "status": "OK",
+            "medal": ""
+          }
+        },
+        {
+          "id": "51818",
+          "event": "Wrestling Men's Heavyweight, Greco-Roman",
+          "path": "public/results/2016-summer-wrestling-v1.json",
+          "certifiedRecord": {
+            "id": "51818",
+            "name": "Cenk İldem",
+            "noc": "TUR",
+            "rank": 3,
+            "status": "OK",
+            "medal": "Bronze"
+          }
+        },
+        {
+          "id": "142706",
+          "event": "Wrestling Heavyweight, Greco-Roman (≤97 kg), Men",
+          "path": "public/results/2020-summer-wrestling-v1.json",
+          "certifiedRecord": {
+            "id": "142706",
+            "name": "Cenk İldem",
+            "noc": "TUR",
+            "rank": 12,
+            "status": "OK",
+            "medal": ""
+          }
+        }
+      ],
+      "sources": [
+        "https://www.olympedia.org/athletes/123611",
+        "https://www.wikidata.org/wiki/Q555534",
+        "https://olimpiyat.org.tr/olimpiyat-madalyalarimiz",
+        "https://api.olimpiyat.org.tr/upload/Olimpiyat_Dunyasi/s57/files/assets/basic-html/page47.html",
+        "https://uww.org/articles/olympic-champs-focken-lorincz-among-stars-who-announced-retirement-21",
+        "https://uww.org/article/news-and-notes-greco-roman-wrestling-66kg-and-98kg-final-session"
+      ]
+    }
+  ],
+  "unchangedMergeRegistrySha256": "ea6c41df24458d5082cb9cb036299b95f1e5ac4e4cda9e5c81d343903588fa0e"
+}

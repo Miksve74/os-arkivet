@@ -59,7 +59,10 @@ export const sportMotion=Object.freeze({
   'Field Hockey':'./sport-motion/field-hockey.mp4',
   'Weightlifting':'./sport-motion/weightlifting.mp4',
   'Swimming':'./sport-motion/swimming.mp4',
-  'Sailing':'./sport-motion/sailing.mp4'
+  'Sailing':'./sport-motion/sailing.mp4',
+  'Water Polo':'./sport-motion/water-polo.mp4',
+  'Lacrosse':'./sport-motion/lacrosse.mp4',
+  'Modern Pentathlon':'./sport-motion/modern-pentathlon.mp4'
 });
 // Use known display metadata, not loadedmetadata: no format jump at playback.
 export function sportMotionPresentation(sport){

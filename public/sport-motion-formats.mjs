@@ -581,6 +581,26 @@ export const sportMotionFormats=Object.freeze({
     "poster": "./sport-motion/posters/jeu-de-paume-edge.webp",
     "posterSha256": "ba5f62395562140cc60261965d069ca25511e0165a39c1c3ca82c13fa4780349"
   },
+  "./sport-motion/lacrosse.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "d18ff9b23f2aba4d58a4fb432b008aadbbbb50c8f74c4b9188cd6caf478629ce",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/lacrosse.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "88885f24e90eb4a982d8f35dcd7423ce25133baee434499bc818df11c3d4eeed",
+    "poster": "./sport-motion/posters/lacrosse.webp",
+    "posterSha256": "11332add61c077caefaaef62a4be0af13f32d72cdbbc7d21a7604ce98e99c8a3"
+  },
   "./sport-motion/luge.mp4": {
     "method": "panorama-edge-v1",
     "original": {
@@ -600,6 +620,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "23c6f8b2f4950c2df5a6a8aa2ba67dce853c656e71a3a9f2acfaf21edb1e6d70",
     "poster": "./sport-motion/posters/luge.webp",
     "posterSha256": "02a85deab29ff15f7522e39e176f7a1d36d298e37ff8d4bc940c3954c1caccf5"
+  },
+  "./sport-motion/modern-pentathlon.mp4": {
+    "method": "letterbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "69327abbeb769595ff952f0742ac39aeef96054bc060b6d288485b3c8396a5b9",
+      "frames": 451,
+      "duration": 15.033333
+    },
+    "src": "./sport-motion/wide/modern-pentathlon.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "fbcf11e58e53e7f623a77701ab8b1828ca1b2c4cd0a513e8928019a36eb429ef",
+    "poster": "./sport-motion/posters/modern-pentathlon-edge.webp",
+    "posterSha256": "31c018100b3385b6ecf4408c079c0e21f5fb2ec703100d71b40a0590b5248b6b"
   },
   "./sport-motion/nordic-combined.mp4": {
     "method": "panorama-edge-v1",
@@ -860,6 +900,26 @@ export const sportMotionFormats=Object.freeze({
     "displaySha256": "afe3a1e235d45b241756cac373331a9c87a6c99e88b2460782e85a8378123c7f",
     "poster": "./sport-motion/posters/tug-of-war.webp",
     "posterSha256": "59f9f33759a9e445f3ef460038bd551f51ab4dfbe1c776c2b8cdc56736e2f002"
+  },
+  "./sport-motion/water-polo.mp4": {
+    "method": "pillarbox-edge-v1",
+    "original": {
+      "ratio": [
+        16,
+        9
+      ],
+      "width": 1280,
+      "height": 720,
+      "sha256": "7e7ca47add283ef34e13e332849f1a61ef7775fbb5e78bd3da41de8b81968f2e",
+      "frames": 439,
+      "duration": 14.633333
+    },
+    "src": "./sport-motion/wide/water-polo.mp4",
+    "width": 1280,
+    "height": 720,
+    "displaySha256": "417f958450b7f3992d86640162e28d7cc0c3ce3cf6a71a83cb836eed45dc9928",
+    "poster": "./sport-motion/posters/water-polo.webp",
+    "posterSha256": "0fabb3152772dedc75d8e824920ea52422d7fd2f1ac79c5e37d6ce59bbad1d85"
   },
   "./sport-motion/weightlifting.mp4": {
     "method": "original",

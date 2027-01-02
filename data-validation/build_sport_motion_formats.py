@@ -33,6 +33,7 @@ BORDER_ORIGINALS={
  'fencing.mp4':'cc63adb04885877a948cf9cb94503beb11c9200ae184a2c89bffe699b5b363f4',
  'football.mp4':'b0b131cd70540e6887c3d86748e62845a3f5d619db846065a12371672e489e9a',
  'swimming.mp4':'d3517c953b57cd5995f8752ef8517cced1886de5f42c9a78f680394cda94d880',
+ 'modern-pentathlon.mp4':'69327abbeb769595ff952f0742ac39aeef96054bc060b6d288485b3c8396a5b9',
 }
 # The new 16:9 copies contain these exact thin bars in the encoded source.
 # Values are derived from whole-frame inspection across every decoded frame.
@@ -41,6 +42,7 @@ BORDER_FIELDS={
  'jeu-de-paume.mp4':'left=3:right=3',
  'diving.mp4':'left=3:right=3',
  'swimming.mp4':'left=3:right=3',
+ 'modern-pentathlon.mp4':'left=3:right=3',
 }
 # 8:5 source content was padded to 16:9 by the supplied compression.
 # 62 pixels per edge are padded columns (up to 2px codec ringing), not athletes.
@@ -49,6 +51,8 @@ PILLAR_ORIGINALS={
  'sport-climbing.mp4':('82f8fb43d5696971280ce0a1f8d72f645fefe147c77a175884d74aaf097d0dcb',62,62),
  'field-hockey.mp4':('ede66ee9162ec98d1c4ea1e5c6c0bb11bd2bd54f954f4fe1d3a1d2eafdc6451e',62,62),
  'sailing.mp4':('eb5030c0a1c0081c603efbacfce6e0836606f885b8e20c3a5bbb63d817542584',62,62),
+ 'water-polo.mp4':('7e7ca47add283ef34e13e332849f1a61ef7775fbb5e78bd3da41de8b81968f2e',62,62),
+ 'lacrosse.mp4':('d18ff9b23f2aba4d58a4fb432b008aadbbbb50c8f74c4b9188cd6caf478629ce',62,62),
 }
 
 
